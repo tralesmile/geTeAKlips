@@ -339,6 +339,29 @@
    ],
    "id": "1795878664",
    "date": "2026-11-28"
+  },
+  {
+   "league": "Ligue 1 (Francuska)",
+   "home": "Paris Saint-Germain",
+   "away": "Lorient",
+   "kickoff": "20:45",
+   "tip": "1",
+   "tip_name": "Pobeda domaćina",
+   "confidence": 3,
+   "reasons": [
+    "PSG je lider sa 26 bodova, Lorient je 10. sa 16 posle 11 kola",
+    "PSG vodi 18:4 u pobedama u 30 duela, ali Lorient je neporažen u poslednja 2 (2-2)",
+    "PSG bez Douea, Kvarackelije i Nuna Mendesa; Dembele i Marquinhos se vraćaju"
+   ],
+   "caption": "PSG dočekuje Lorient na Parku prinčeva kao jasan lider Ligue 1, a gosti su tek deseti. Lorient je u poslednja dva duela uzeo bod, a Pariz je oslabljen odsustvom Douea, Kvarackelije i Nuna Mendesa. Ipak, povratak Dembelea i Marquinhosa i domaći teren daju PSG-u prednost. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.sportsmole.co.uk/football/psg/preview/psg-vs-lorient-prediction-team-news-lineups_609863.html",
+    "https://tips.gg/article/where-to-watch-paris-saint-germain-vs-lorient-28-11-2026/",
+    "https://www.livescore.com/en/news/football/team/paris-saint-germain/daily/saturday-paris-saint-germain-daily-news-20261128/",
+    "https://www.whoscored.com/matches/1984204/preview/france-ligue-1-2026-2027-paris-saint-germain-lorient"
+   ],
+   "id": "1795889512",
+   "date": "2026-11-28"
   }
  ]
 }
