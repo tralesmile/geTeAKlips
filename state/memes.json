@@ -607,5 +607,47 @@
   "mode": "relatable",
   "posted_at": 1795885967,
   "request_id": "7e265d7e022a4254b7356a836a2961fd"
+ },
+ {
+  "format": "chat",
+  "topic": "baba i kad dolaze gosti",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Baba",
+    "text": "Sutra dolazi tetka sa decom, samo na kafu."
+   },
+   {
+    "from": "Ja",
+    "text": "Ok, onda samo kafa i keks."
+   },
+   {
+    "from": "Baba",
+    "text": "Naravno. Napravila sam sarmu, pitu, torte i supu, da ne misle da nemamo."
+   },
+   {
+    "from": "Mama",
+    "text": "Majko, rekli ste samo kafa."
+   },
+   {
+    "from": "Baba",
+    "text": "I jeste samo kafa. Ostalo je tu u slučaju da neko slučajno ogladni."
+   },
+   {
+    "from": "Ćale",
+    "text": "Ja već gladan od jutros."
+   }
+  ],
+  "jokes": [],
+  "caption": "Kod nas \"samo na kafu\" znači minimum tri gognoda i frižider koji pukne od hrane 😂 Koja je najveća količina hrane koju je vaša baba spremila za \"samo kafu\"?",
+  "comment": "Ko je kod vas pojeo poslednje parče torte? 🅰️ Ćale ili 🅱️ Gost",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1795900246,
+  "request_id": "2166b602754d4bfbab0aafa8e1c9a6da"
  }
 ]
