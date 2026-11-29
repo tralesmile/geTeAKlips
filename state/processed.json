@@ -189,6 +189,16 @@
       ],
       "result": "error:Command '['ffmpeg', '-v', 'error', '-i', '/home/runner/work/geTeAKlips/geTeAKlips/work/01a221e4-8c60-7b6e-8e3d-a3cd9d2ba",
       "at": "2026-11-29 10:26"
+    },
+    {
+      "id": "01a218b0-06d8-7ef1-b2e4-b416a65bc15f",
+      "streamer": "mireoriginal",
+      "window": [
+        2729,
+        8129
+      ],
+      "result": "ok:2",
+      "at": "2026-11-29 11:05"
     }
   ],
   "progress": {
@@ -206,7 +216,8 @@
     "01a224d1-4c10-7327-83a7-a14fe39bf861": 26880.0,
     "01a222cc-e4d8-7405-853f-f8c280ef7c7e": 36952.0,
     "01a1f46b-05e8-799a-b036-bceafb750f68": 1266.0,
-    "01a221e4-8c60-7b6e-8e3d-a3cd9d2baed5": 49894.0
+    "01a221e4-8c60-7b6e-8e3d-a3cd9d2baed5": 49894.0,
+    "01a218b0-06d8-7ef1-b2e4-b416a65bc15f": 8129.0
   },
   "moments_done": [
     "tw:4107031754",
