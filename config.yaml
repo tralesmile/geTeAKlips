@@ -97,8 +97,8 @@ chunk_hours: 3
 min_new_minutes: 20
 # How many clips to cut from each chunk.
 clips_per_vod: 8
-clip_min_seconds: 15
-clip_max_seconds: 35
+clip_min_seconds: 12
+clip_max_seconds: 25   # shorter = more people watch to the end
 # Moments are picked by popularity first (Twitch community clips by views,
 # YouTube most-replayed). At most this many popular moments per streamer per run.
 moments_per_run: 5
