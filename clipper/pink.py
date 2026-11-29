@@ -140,7 +140,7 @@ def ask_claude(cfg, prompt):
             "https://api.anthropic.com/v1/messages",
             headers={"x-api-key": os.environ["ANTHROPIC_API_KEY"],
                      "anthropic-version": "2023-06-01", "content-type": "application/json"},
-            json={"model": cfg.get("llm_model", "claude-sonnet-5-5"), "max_tokens": 3000,
+            json={"model": cfg.get("llm_model", "claude-sonnet-5-5"), "max_tokens": 12000,
                   "messages": [{"role": "user", "content": prompt}]},
             timeout=300)
         r.raise_for_status()
