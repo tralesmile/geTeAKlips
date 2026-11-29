@@ -209,10 +209,12 @@ posting:
       streamers: [pink]
       platforms: [instagram]
       times: ["14:07", "16:07", "20:07", "23:07"]   # memes post at 13/18/22
-    dom:                           # Dom + Clix
+    dom:                           # Biciklom: Dom + Clix + Lacy (83% US viewers)
+      streamers: [lacy]            # Lacy also posts here (dom, clix added by profile)
       platforms: [tiktok, youtube]
       mirror: {profile: default, platforms: [instagram]}   # also to carczarr IG
-      times: ["13:07", "16:07", "19:07"]        # new account: max 3/day
+      # US prime time: 1pm-9pm New York (Skopje = New York + 6 h)
+      times: ["19:07", "21:07", "23:07", "01:07", "03:07"]
 
 # Yugoslovenko meme page (profile "tips"): original memes about trending
 # reality-TV news. No TV footage is used; Claude writes the joke, we design it.
