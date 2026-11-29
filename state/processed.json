@@ -129,6 +129,66 @@
       ],
       "result": "ok:5",
       "at": "2026-11-29 00:06"
+    },
+    {
+      "id": "01a1e5f4-3fc0-741a-8561-ee66278a7fc7",
+      "streamer": "delic",
+      "window": [
+        9508,
+        14908
+      ],
+      "result": "ok:7",
+      "at": "2026-11-29 09:20"
+    },
+    {
+      "id": "01a222f4-6238-79d0-b6f3-fc064fff14c5",
+      "streamer": "mireoriginal",
+      "window": [
+        16027,
+        21427
+      ],
+      "result": "error:Command '['ffmpeg', '-v', 'error', '-i', '/home/runner/work/geTeAKlips/geTeAKlips/work/01a222f4-6238-79d0-b6f3-fc064fff1",
+      "at": "2026-11-29 09:21"
+    },
+    {
+      "id": "01a224d1-4c10-7327-83a7-a14fe39bf861",
+      "streamer": "ljatif",
+      "window": [
+        21480,
+        26880
+      ],
+      "result": "ok:8",
+      "at": "2026-11-29 09:45"
+    },
+    {
+      "id": "01a222cc-e4d8-7405-853f-f8c280ef7c7e",
+      "streamer": "zile",
+      "window": [
+        31552,
+        36952
+      ],
+      "result": "ok:8",
+      "at": "2026-11-29 10:17"
+    },
+    {
+      "id": "01a1f46b-05e8-799a-b036-bceafb750f68",
+      "streamer": "lux27",
+      "window": [
+        0,
+        1266
+      ],
+      "result": "ok:3",
+      "at": "2026-11-29 10:25"
+    },
+    {
+      "id": "01a221e4-8c60-7b6e-8e3d-a3cd9d2baed5",
+      "streamer": "genije",
+      "window": [
+        44494,
+        49894
+      ],
+      "result": "error:Command '['ffmpeg', '-v', 'error', '-i', '/home/runner/work/geTeAKlips/geTeAKlips/work/01a221e4-8c60-7b6e-8e3d-a3cd9d2ba",
+      "at": "2026-11-29 10:26"
     }
   ],
   "progress": {
@@ -140,7 +200,13 @@
     "01a1f251-0b40-71d3-989b-8dfe35e54e0f": 50566.0,
     "v2940760392": 1246.0,
     "v2941986361": 11327.0,
-    "v2941936181": 2166.0
+    "v2941936181": 2166.0,
+    "01a1e5f4-3fc0-741a-8561-ee66278a7fc7": 14908.0,
+    "01a222f4-6238-79d0-b6f3-fc064fff14c5": 21427.0,
+    "01a224d1-4c10-7327-83a7-a14fe39bf861": 26880.0,
+    "01a222cc-e4d8-7405-853f-f8c280ef7c7e": 36952.0,
+    "01a1f46b-05e8-799a-b036-bceafb750f68": 1266.0,
+    "01a221e4-8c60-7b6e-8e3d-a3cd9d2baed5": 49894.0
   },
   "moments_done": [
     "tw:4107031754",
