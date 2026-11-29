@@ -413,6 +413,29 @@
    ],
    "id": "1795965066",
    "date": "2026-11-29"
+  },
+  {
+   "league": "Ligue 1 (Francuska)",
+   "home": "Lion",
+   "away": "Monako",
+   "kickoff": "20:45",
+   "tip": "1X",
+   "tip_name": "Dupla šansa: Lion ne gubi",
+   "confidence": 3,
+   "reasons": [
+    "Monako bez pobede u poslednjih 6 ligaških mečeva (2 poraza, 4 remija)",
+    "Lion je 4. sa 20 bodova, Monako 8. sa 17; domaćin ima 3 domaće pobede u nizu",
+    "Monako bez Fatija, Goljovina i Idumboa; Lion bez Šulca i Mortona"
+   ],
+   "caption": "Lion dočekuje Monako koji u ligi već šest kola nema pobedu i igra bez nekoliko važnih igrača. Domaćin je u dobroj seriji na svom terenu, ali Monako je dobio tri od poslednja četiri duela, pa biramo sigurniju varijantu 1X. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.sportsmole.co.uk/football/lyon/preview/lyon-vs-monaco-prediction-team-news-lineups_610042.html",
+    "https://www.whoscored.com/matches/1984196/preview/france-ligue-1-2026-2027-lyon-monaco",
+    "https://www.forebet.com/en/football-match-previews/32575-lyon-eye-home-advantage-amidst-monacos-gritty-unbeaten-run",
+    "https://www.rotowire.com/soccer/article/lyon-vs-monaco-prediction-predicted-lineups-team-news-148281"
+   ],
+   "id": "1795975901",
+   "date": "2026-11-29"
   }
  ]
 }
