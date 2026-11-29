@@ -62,7 +62,8 @@ def lang_cfg(cfg, streamer):
         return cfg
     return dict(cfg, language=lang, whisper_model=streamer.get("whisper_model", "small"),
                 caption_model=streamer.get("caption_model", "small"),
-                chunk_hours=streamer.get("chunk_hours", 1.5))
+                chunk_hours=streamer.get("chunk_hours", 1.5),
+                clips_per_vod=streamer.get("clips_per_vod", 2))   # only the best moments
 
 
 def clip_words(path, cfg, streamer=None):
@@ -82,7 +83,7 @@ def clip_words(path, cfg, streamer=None):
         initial_prompt=prompt)
     # drop words whisper is unsure about (often game audio / music, not the streamer)
     return [(w.start, w.end, w.word) for s in segments for w in (s.words or [])
-            if getattr(w, "probability", 1.0) >= 0.4]
+            if getattr(w, "probability", 1.0) >= (0.2 if cfg.get("language") else 0.4)]
 
 
 def media_duration(path):
