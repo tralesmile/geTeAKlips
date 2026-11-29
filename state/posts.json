@@ -1341,5 +1341,36 @@
    "youtube"
   ],
   "links": {}
+ },
+ {
+  "name": "20261129211105_00_lacy_v2943681257_7340.mp4",
+  "request_id": "39b0dbe117734e2986e4ac165faa0254",
+  "posted_at": 1795990289,
+  "streamer": "lacy",
+  "hook": "Lacy loses it over this song",
+  "title": "Lacy Can't Handle This Song Moment in GTA 6 Stream",
+  "layout": "irl",
+  "source": "twitch-vod",
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "links": {}
+ },
+ {
+  "name": "20261129161054_00_clix_v2943708948_2574.mp4",
+  "request_id": "ca866faa6abd4088a4a38ada89db762f",
+  "posted_at": 1795990341,
+  "streamer": "clix",
+  "hook": "Clix announces his winter arc prime",
+  "title": "Clix Announces His Winter Arc Prime Mid-Stream | GTA 6",
+  "layout": "irl",
+  "source": "twitch-vod",
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "links": {}
  }
 ]
