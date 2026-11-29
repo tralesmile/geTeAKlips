@@ -72,25 +72,75 @@ streamers:
     credit: "Dom"
     hashtags: "#dasgasdom3"
     paid_partnership: true
-  - name: balkan
+  # ---- Balkan streamer moments TikTok (@marlog2, profile gta) ----
+  # 94% of this account's viewers are in North Macedonia / the Balkans, so it
+  # posts the biggest Serbian-language Kick streamers with Serbian captions.
+  # (guh left out: mostly gambling streams.) No campaign alerts.
+  - name: delic
     profile: gta
-    # "Balkan streamer moments" TikTok (@marlog2): most-clipped fresh moments of
-    # the biggest Serbian-language Twitch streamers. 94% of this account's
-    # viewers are in North Macedonia / the Balkans. Serbian captions + hooks.
-    # Not for campaign submissions, so no phone alerts.
-    pool:
-      delic: "Delić"
-      mireoriginal: "Mire"
-      ljatif: "Ljatif"
-      guh: "Guh"
-      zile: "Zile"
-      lux27: "Lux27"
-      genije: "Genije"
+    url: https://kick.com/delic/videos
+    credit: "Delić"
     language: sr
+    whisper_model: base        # fast transcript of the stream; captions use small
+    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
     focus: "(any game, IRL or just chatting)"
     tag: ""
-    tags: "#balkan #srbija #strim #twitch #smesno #viral"
-    credit: "Balkan strimeri"
+    tags: "#balkan #srbija #kick #strim #smesno #viral"
+    notify: false
+  - name: mireoriginal
+    profile: gta
+    url: https://kick.com/mireoriginal/videos
+    credit: "Mire"
+    language: sr
+    whisper_model: base        # fast transcript of the stream; captions use small
+    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    focus: "(any game, IRL or just chatting)"
+    tag: ""
+    tags: "#balkan #srbija #kick #strim #smesno #viral"
+    notify: false
+  - name: ljatif
+    profile: gta
+    url: https://kick.com/ljatif/videos
+    credit: "Ljatif"
+    language: sr
+    whisper_model: base        # fast transcript of the stream; captions use small
+    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    focus: "(any game, IRL or just chatting)"
+    tag: ""
+    tags: "#balkan #srbija #kick #strim #smesno #viral"
+    notify: false
+  - name: zile
+    profile: gta
+    url: https://kick.com/zile/videos
+    credit: "Zile"
+    language: sr
+    whisper_model: base        # fast transcript of the stream; captions use small
+    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    focus: "(any game, IRL or just chatting)"
+    tag: ""
+    tags: "#balkan #srbija #kick #strim #smesno #viral"
+    notify: false
+  - name: lux27
+    profile: gta
+    url: https://kick.com/lux27/videos
+    credit: "Lux27"
+    language: sr
+    whisper_model: base        # fast transcript of the stream; captions use small
+    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    focus: "(any game, IRL or just chatting)"
+    tag: ""
+    tags: "#balkan #srbija #kick #strim #smesno #viral"
+    notify: false
+  - name: genije
+    profile: gta
+    url: https://kick.com/genije/videos
+    credit: "Genije"
+    language: sr
+    whisper_model: base        # fast transcript of the stream; captions use small
+    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    focus: "(any game, IRL or just chatting)"
+    tag: ""
+    tags: "#balkan #srbija #kick #strim #smesno #viral"
     notify: false
 
 # Only look at the newest N VODs of each channel.

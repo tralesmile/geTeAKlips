@@ -61,7 +61,8 @@ def lang_cfg(cfg, streamer):
     if not lang:
         return cfg
     return dict(cfg, language=lang, whisper_model=streamer.get("whisper_model", "small"),
-                caption_model=streamer.get("caption_model", "small"))
+                caption_model=streamer.get("caption_model", "small"),
+                chunk_hours=streamer.get("chunk_hours", 1.5))
 
 
 def clip_words(path, cfg, streamer=None):
@@ -268,7 +269,7 @@ def main():
         # (scheduled runs can be hours late), so replacements are made in time
         have = queued_clip_count(streamer["name"],
                                  max(cfg.get("max_clip_age_hours", 36) - 6, 1))
-        if have >= target:
+        if have >= streamer.get("queue_target", target):
             print(f"{streamer['name']}: {have} clips waiting, enough for now")
             continue
         # 1) moments viewers liked most (Twitch clips, YouTube most-replayed)
