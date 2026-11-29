@@ -1265,5 +1265,20 @@
    "youtube"
   ],
   "links": {}
+ },
+ {
+  "name": "20261129170415_00_kaicenat_clip1148126909_0.mp4",
+  "request_id": "e54b2f54725646bb8130b18667dcb52d",
+  "posted_at": 1795972348,
+  "streamer": "kaicenat",
+  "hook": "Kai Cenat runs the W method",
+  "title": "Kai Cenat Goes Full W Method in GTA 6",
+  "layout": "split",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "links": {}
  }
 ]
