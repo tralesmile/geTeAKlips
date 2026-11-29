@@ -676,5 +676,27 @@
   "mode": "relatable",
   "posted_at": 1795954320,
   "request_id": "8646044815144d1484115358a6d6564b"
+ },
+ {
+  "format": "jokes",
+  "topic": "Perica, deda, ćale, baba",
+  "label": "VICEVI",
+  "text": "",
+  "title": "4 viceva za danas, drugi me slomio",
+  "items": [],
+  "slides": [],
+  "chat": [],
+  "jokes": [
+   "Učiteljica: Perica, kako si rešio zadatak koji niko u razredu nije mogao?\nPerica: Pitao sam ćaleta.\nUčiteljica: I on je znao?\nPerica: Ne, ali je pola sata pričao kako je on u moje vreme to radio bez kalkulatora, pa sam u međuvremenu rešio sam.",
+   "Unuk pita dedu: Dedo, kako ti se sviđa novi pametni telefon?\nDeda: Odličan! Samo što mi se svi žale da me ne mogu dobiti.\nUnuk: Pa što?\nDeda: Pa ostavljam ga na punjaču, da se ne istroši.",
+   "Navigacija: Skrenite desno.\nĆale: Ma kakvo desno, ja ovuda vozim trideset godina.\nNavigacija: Preračunavam...\nĆale: Vidiš, i ona priznaje da sam bio u pravu.",
+   "Baba na pijaci: Koliko su paradajzi?\nProdavac: Sto dinara kilo.\nBaba: A kod Mice su osamdeset.\nProdavac: Pa idite kod Mice.\nBaba: Nema ih, rasprodala je sve.\nProdavac: Kad ih ja nemam, dajem ih po pedeset!"
+  ],
+  "caption": "Četiri nova viceva, pošalji ih onome ko uvek zna bolji put 😂🚗 Koji vic je tvoj favorit?",
+  "comment": "Koji je najbolji? 1️⃣, 2️⃣, 3️⃣ ili 4️⃣? Obeleži ćaleta koji ne sluša navigaciju 👇",
+  "as_reel": true,
+  "mode": "vicevi",
+  "posted_at": 1795979805,
+  "request_id": "94d08b52f8de42dd8c3ac27592881e91"
  }
 ]
