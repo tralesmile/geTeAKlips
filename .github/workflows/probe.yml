@@ -15,14 +15,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install "yt-dlp[default]"
-      - name: Kick channel videos (Dom)
+      - name: Balkan streamers on Twitch vs Kick
         run: |
-          for u in "https://kick.com/dasgasd3m/videos" "https://kick.com/dasgasd3m"; do
-            echo "== $u"; yt-dlp --flat-playlist -J --playlist-end 5 "$u" > k.json 2>k.err || tail -3 k.err
-            python -c "import json;d=json.load(open('k.json'));print(d.get('title'),d.get('_type'));[print(e.get('id'),e.get('title'),e.get('duration'),e.get('url')) for e in (d.get('entries') or [])[:5]]" 2>/dev/null || true
+          for l in delic mireoriginal ljatif guh zile lux27 genije; do
+            for u in "https://www.twitch.tv/$l/videos?filter=archive" "https://kick.com/$l/videos" "https://kick.com/$l/clips"; do
+              n=$(timeout 60 yt-dlp --flat-playlist -J --playlist-end 5 "$u" 2>/dev/null | python -c "import json,sys;d=json.load(sys.stdin);e=d.get('entries') or [];print(len(e), (e[0].get('title') or '')[:50] if e else '')" 2>/dev/null)
+              echo "$l | $u | ${n:-error}"
+            done
           done
-      - name: Kick one VOD info
-        run: |
-          U=$(python -c "import json;d=json.load(open('k.json'));print(d['entries'][0]['url'])" 2>/dev/null) || exit 0
-          yt-dlp -J "$U" > v.json 2>v.err || tail -3 v.err
-          python -c "import json;d=json.load(open('v.json'));print({k:d.get(k) for k in ('title','duration','timestamp','uploader')})" || true
