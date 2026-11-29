@@ -39,20 +39,36 @@ def kick_fix(url):
     return ["--downloader-args", "ffmpeg_i:-extension_picky 0"] if "kick.com" in url else []
 
 
+def _download(cmd, find, tries=3):
+    """Run yt-dlp until it writes a non-empty file. Kick sometimes hands out a
+    playlist that ffmpeg can't seek in ("Output file is empty, nothing was
+    encoded") and a fresh request usually gets a working one."""
+    for attempt in range(1, tries + 1):
+        for f in find():
+            f.unlink(missing_ok=True)
+        run(cmd)
+        files = [f for f in find() if f.stat().st_size > 20_000]
+        if files:
+            return files[0]
+        print(f"download came back empty (try {attempt}/{tries})", file=sys.stderr)
+        time.sleep(5 * attempt)
+    raise RuntimeError("download came back empty after retries")
+
+
 def download_audio(url, start, end, folder):
-    run(ytdlp_base() + kick_fix(url) + ["-f", "bestaudio/worst",
+    cmd = ytdlp_base() + kick_fix(url) + ["-f", "bestaudio/worst",
                         "--download-sections", f"*{start:.0f}-{end:.0f}",
-                        "-o", str(folder / "audio.%(ext)s"), url])
-    return next(folder.glob("audio.*"))
+                        "-o", str(folder / "audio.%(ext)s"), url]
+    return _download(cmd, lambda: list(folder.glob("audio.*")))
 
 
 def download_section(url, start, end, dst):
-    run(ytdlp_base() + kick_fix(url) + [
+    cmd = ytdlp_base() + kick_fix(url) + [
         "-f", "bv*[height<=1080]+ba/b[height<=1080]/b",
         "--download-sections", f"*{start:.1f}-{end:.1f}",
         "--force-keyframes-at-cuts", "--merge-output-format", "mp4",
-        "-o", str(dst), url])
-    return dst
+        "-o", str(dst), url]
+    return _download(cmd, lambda: [dst] if dst.exists() else [])
 
 
 def lang_cfg(cfg, streamer):
