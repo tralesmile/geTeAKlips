@@ -316,7 +316,9 @@
     "https://www.espn.com/soccer/story/_/id/50603609/real-madrid-vs-alaves-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups"
    ],
    "id": "1795867948",
-   "date": "2026-11-28"
+   "date": "2026-11-28",
+   "won": false,
+   "score": "1:2"
   },
   {
    "league": "Serie A (13. kolo)",
@@ -338,7 +340,9 @@
     "https://www.spaziocalcio.it/calcio-italiano/serie-a/pronostico-inter-genoa-quote-1x2-probabili-formazioni-e-dove-vederla/"
    ],
    "id": "1795878664",
-   "date": "2026-11-28"
+   "date": "2026-11-28",
+   "won": true,
+   "score": "4:0"
   },
   {
    "league": "Ligue 1 (Francuska)",
@@ -361,7 +365,31 @@
     "https://www.whoscored.com/matches/1984204/preview/france-ligue-1-2026-2027-paris-saint-germain-lorient"
    ],
    "id": "1795889512",
-   "date": "2026-11-28"
+   "date": "2026-11-28",
+   "won": true,
+   "score": "2:0"
+  },
+  {
+   "league": "Španija – La Liga (14. kolo)",
+   "home": "Deportivo La Korunja",
+   "away": "Barselona",
+   "kickoff": "16:15",
+   "tip": "2",
+   "tip_name": "Pobeda Barselone (gost)",
+   "confidence": 4,
+   "reasons": [
+    "Barsa je dobila sva gostovanja u La Ligi ove sezone i vodi sa 36 bodova",
+    "Depor je prethodno izgubio 1:3 od Alavesa, a poslednji put je Barsu ugostio 2018.",
+    "Izostaju Fermin, Bernal i Espart, ali Yamal i Rodri su spremni"
+   ],
+   "caption": "Lider La Lige gostuje novajliji. Barsa je dobila sva gostovanja u ligi, a Depor dolazi posle poraza od Alavesa. Nedostaju Fermin, Bernal i Espart, ali Yamal i Raphinha su tu, pa je gostujuća pobeda realan tip. Igrate li i vi ovaj tip? 🔵🔴",
+   "sources": [
+    "https://footballwhispers.com/blog/deportivo-la-coruna-vs-barcelona-prediction-29-11-2026/",
+    "https://www.infobae.com/america/agencias/2026/11/28/previa-del-rc-deportivo-fc-barcelona/",
+    "https://www.afrik-foot.com/en-ng/deportivo-vs-barcelona-preview-team-news"
+   ],
+   "id": "1795954372",
+   "date": "2026-11-29"
   }
  ]
 }
