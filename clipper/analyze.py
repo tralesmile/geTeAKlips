@@ -180,6 +180,13 @@ def pick_clips(transcript, cfg, credit, duration, window_start=0.0, n=None, hint
     prompt = PROMPT.format(credit=credit, n=n, hint=hint, learn=winners_note(), focus=focus,
                            min_s=cfg["clip_min_seconds"],
                            max_s=cfg["clip_max_seconds"], transcript=transcript)
+    if cfg.get("language") == "sr":
+        prompt += ("\n\nIMPORTANT: this stream is in Serbian/Croatian/Bosnian and the clips are "
+                   "for a Balkan audience. It may be any game or just chatting, so ignore the "
+                   "'GTA 6' rules unless they really play GTA. Write hook, title, comment and "
+                   "caption in Serbian latinica (no Cyrillic), natural Balkan slang, the way a "
+                   "Balkan meme page would. Hook max 7 words and names the streamer, e.g. "
+                   "'Delić nije očekivao ovo' or 'Ljatif izgubio živce'.")
     resp = requests.post(
         "https://api.anthropic.com/v1/messages",
         headers={"x-api-key": os.environ["ANTHROPIC_API_KEY"],

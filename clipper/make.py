@@ -55,6 +55,15 @@ def download_section(url, start, end, dst):
     return dst
 
 
+def lang_cfg(cfg, streamer):
+    """Non-English streamers (language: sr): multilingual Whisper models, Serbian text."""
+    lang = streamer.get("language")
+    if not lang:
+        return cfg
+    return dict(cfg, language=lang, whisper_model=streamer.get("whisper_model", "small"),
+                caption_model=streamer.get("caption_model", "small"))
+
+
 def clip_words(path, cfg, streamer=None):
     """Word-level captions for one short clip. Uses a more accurate model than the
     long-stream transcript, and primes it with names and GTA words so they're
@@ -63,6 +72,9 @@ def clip_words(path, cfg, streamer=None):
     names = ", ".join(x.get("credit", x["name"]) for x in cfg["streamers"])
     prompt = (f"{streamer.get('credit', '') if streamer else ''} streaming GTA 6. "
               f"{names}. Vice City, Leonida, Jason, Lucia, chat, bro, cops, mission.")
+    if cfg.get("language") == "sr":
+        prompt = (f"{streamer.get('credit', '') if streamer else ''} strimuje. "
+                  "Srpski, latinica. Brate, čet, aj, ajde, šta, kako, jao.")
     segments, _ = model.transcribe(
         analyze.load_audio_16k(path), language=cfg.get("language"), word_timestamps=True,
         beam_size=5, vad_filter=True, condition_on_previous_text=False,
@@ -111,10 +123,13 @@ def render_clip(streamer, url, c, folder, base, cfg):
         peak = c["peak"] - c["start"] if c.get("peak") else None
         out, layout = edit.render(raw, folder / f"{base}.mp4", words, c["hook"], credit,
                                   peak=peak, facecam=streamer.get("facecam"),
-                                  streamer=streamer.get("cam_key", streamer["name"]))
+                                  streamer=streamer.get("cam_key", streamer["name"]),
+                                  tag=streamer.get("tag", "GTA 6"))
         meta = dict(c, credit=credit, streamer=streamer["name"], vod=url, layout=layout,
                     cover_ms=getattr(edit.render, "cover_ms", 500),
                     made_at=int(time.time()))
+        if streamer.get("tags") is not None:   # own hashtags (e.g. Balkan account)
+            meta["tags"] = streamer["tags"]
         (folder / f"{base}.json").write_text(json.dumps(meta, indent=2))
         run(["gh", "release", "upload", "queue", out, folder / f"{base}.json", "--clobber"])
         raw.unlink(missing_ok=True)
@@ -246,7 +261,9 @@ def main():
     ensure_queue_release()
     target = cfg.get("clips_per_streamer", 8)
 
-    for streamer in cfg["streamers"]:
+    base_cfg = cfg
+    for streamer in base_cfg["streamers"]:
+        cfg = lang_cfg(base_cfg, streamer)
         # don't count clips that will go stale before the next posting slot
         # (scheduled runs can be hours late), so replacements are made in time
         have = queued_clip_count(streamer["name"],

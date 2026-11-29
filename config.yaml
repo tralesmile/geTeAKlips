@@ -72,20 +72,25 @@ streamers:
     credit: "Dom"
     hashtags: "#dasgasdom3"
     paid_partnership: true
-  - name: gtatop
+  - name: balkan
     profile: gta
-    # "GTA 6 Top Moments" account: the most-viewed fresh GTA 6 moments from
-    # streamers who openly allow clipping (Reach / Content Rewards campaigns).
+    # "Balkan streamer moments" TikTok (@marlog2): most-clipped fresh moments of
+    # the biggest Serbian-language Twitch streamers. 94% of this account's
+    # viewers are in North Macedonia / the Balkans. Serbian captions + hooks.
     # Not for campaign submissions, so no phone alerts.
     pool:
-      lacy: "Lacy"
-      clix: "Clix"
-      kaicenat: "Kai Cenat"
-      jasontheween: "JasonTheWeen"
-      stableronaldo: "Stable Ronaldo"
-      yourragegaming: "YourRAGE"
-    gta_only: true
-    credit: "GTA 6"
+      delic: "Delić"
+      mireoriginal: "Mire"
+      ljatif: "Ljatif"
+      guh: "Guh"
+      zile: "Zile"
+      lux27: "Lux27"
+      genije: "Genije"
+    language: sr
+    focus: "(any game, IRL or just chatting)"
+    tag: ""
+    tags: "#balkan #srbija #strim #twitch #smesno #viral"
+    credit: "Balkan strimeri"
     notify: false
 
 # Only look at the newest N VODs of each channel.
