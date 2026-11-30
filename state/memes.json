@@ -769,5 +769,47 @@
   "mode": "relatable",
   "posted_at": 1796040707,
   "request_id": "fc3c99cfb2234dd096116bd27bcc1397"
+ },
+ {
+  "format": "chat",
+  "topic": "mama i ćale: ko gasi grejanje",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Hladno je u kući, upali malo grejanje"
+   },
+   {
+    "from": "Ćale",
+    "text": "Obuci džemper"
+   },
+   {
+    "from": "Mama",
+    "text": "Obukla sam dva"
+   },
+   {
+    "from": "Ćale",
+    "text": "Obuci i treći, ja sam ga kupio za nešto"
+   },
+   {
+    "from": "Ja",
+    "text": "Ćale, napolju je 18 stepeni"
+   },
+   {
+    "from": "Ćale",
+    "text": "Računaj da je grejanje u kvaru dok ne padne prvi sneg"
+   }
+  ],
+  "jokes": [],
+  "caption": "Svaka kuća ima jednog ćaleta koji čuva termostat kao državnu tajnu 😭🔥 Koji je kod vas datum kad se zvanično pali grejanje?",
+  "comment": "Ko kod vas drži termostat? 🅰️ Ćale 🅱️ Mama 🅲 Niko ne sme da ga dira",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1796058765,
+  "request_id": "30a34e3d860d428e94bf7dac96eae8f2"
  }
 ]
