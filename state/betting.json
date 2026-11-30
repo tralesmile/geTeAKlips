@@ -389,7 +389,9 @@
     "https://www.afrik-foot.com/en-ng/deportivo-vs-barcelona-preview-team-news"
    ],
    "id": "1795954372",
-   "date": "2026-11-29"
+   "date": "2026-11-29",
+   "won": true,
+   "score": "1:5"
   },
   {
    "league": "Serie A",
@@ -412,7 +414,9 @@
     "https://www.pronosticisportivi.it/pronostici/calcio/serie-a/pronostico-roma-monza-29-novembre-2026-ore-18-00/"
    ],
    "id": "1795965066",
-   "date": "2026-11-29"
+   "date": "2026-11-29",
+   "won": true,
+   "score": "4:0"
   },
   {
    "league": "Ligue 1 (Francuska)",
@@ -435,7 +439,31 @@
     "https://www.rotowire.com/soccer/article/lyon-vs-monaco-prediction-predicted-lineups-team-news-148281"
    ],
    "id": "1795975901",
-   "date": "2026-11-29"
+   "date": "2026-11-29",
+   "won": false,
+   "score": "1:3"
+  },
+  {
+   "league": "Serie A (Italija)",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "kickoff": "18:30",
+   "tip": "3+",
+   "tip_name": "Tri ili više golova na meču",
+   "confidence": 3,
+   "reasons": [
+    "Lecce: 4 od poslednjih 5 domaćih mečeva imalo 3+ gola, kod kuće prima 2+ po meču",
+    "Atalanta primila 24 gola u 12 kola, najviše u ovoj fazi sezone od 1994/95",
+    "Lecce bez Kabe u sredini, Atalanta bez Carnesecchija i Hiena; Krstović ima 7 golova"
+   ],
+   "caption": "Lecce je 15. na tabeli i izgubio je poslednje tri utakmice kod kuće, a Atalanta ima najlošiju odbranu u ovoj fazi sezone u poslednjih 30 godina. Obe ekipe imaju problema u defanzivi, pa očekujemo otvorenu utakmicu sa najmanje tri gola. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.eurosport.it/scommesse/lecce-atalanta-pronostico-scommesse-30-11-2026/",
+    "https://www.tuttosport.com/news/calcio/serie-a/2026/11/30-152892074/lecce-atalanta_probabili_formazioni_aggiornate_e_diretta_dove_si_vede_in_tv_e_streaming",
+    "https://sport.sky.it/calcio/serie-a/2026/11/29/lecce-atalanta-probabili-formazioni-13-giornata"
+   ],
+   "id": "1796040757",
+   "date": "2026-11-30"
   }
  ]
 }
