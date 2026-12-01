@@ -1707,5 +1707,35 @@
    "youtube"
   ],
   "links": {}
+ },
+ {
+  "name": "20261201181101_00_kaicenat_v2945762113_1096.mp4",
+  "request_id": "32c78832f0784af5934d521f0724ef39",
+  "posted_at": 1796155982,
+  "streamer": "kaicenat",
+  "hook": "Kai Cenat freestyles for 50 gifted subs",
+  "title": "Kai Cenat Drops a Freestyle Live on Stream in GTA 6",
+  "layout": "irl",
+  "source": "twitch-vod",
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "links": {}
+ },
+ {
+  "name": "20261201121300_01_clix_clip516355024_0.mp4",
+  "request_id": "c80b391dcab74651ab8948caf0af3a3d",
+  "posted_at": 1796156103,
+  "streamer": "clix",
+  "hook": "Clix cannot believe what just happened",
+  "title": "Clix Gets Confused Mid-Chaos in GTA 6",
+  "layout": "split",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "links": {}
  }
 ]
