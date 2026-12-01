@@ -540,6 +540,28 @@
    ],
    "id": "1796127290",
    "date": "2026-12-01"
+  },
+  {
+   "league": "DFB Pokal (osmina finala)",
+   "home": "Bajern Minhen",
+   "away": "Herta Berlin",
+   "kickoff": "20:45",
+   "tip": "1X",
+   "tip_name": "Bajern ne gubi u regularnom delu (pobeda ili nerešeno)",
+   "confidence": 4,
+   "reasons": [
+    "Bajern je bez pobede u 3 meča, ali igra kod kuće protiv drugoligaša",
+    "Herta 14 pobeda u 15 mečeva, ali je to 2. Bundesliga, ne Bajern nivo",
+    "Fale Kejn, Nojer i Musijala, a Olise i Dijaz su opcije; Kompani: 'finale'"
+   ],
+   "caption": "Bajern je u mini krizi (3 meča bez pobede, mnogo povreda), a Herta dolazi sa skoro savršenim učinkom ove sezone. Ipak, Alijanc arena, kvalitet klupe i motivacija da prekinu crni niz čine da Bajern teško gubi u regularnih 90 minuta. Igrate li i vi 1X na ovaj meč?",
+   "sources": [
+    "https://www.sportschau.de/regional/rbb/rbb-vor-pokalspiel-darum-koennte-hertha-die-bayern-tatsaechlich-schlagen-100.html",
+    "https://www.fussballnationalmannschaft.net/fussball-heute-fc-bayern-vorschau-hertha-dfb-pokal-achtelfinale-123344915.html",
+    "https://utakmicedanas.rs/league/football-dfb-pokal"
+   ],
+   "id": "1796138106",
+   "date": "2026-12-01"
   }
  ]
 }
