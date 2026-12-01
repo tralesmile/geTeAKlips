@@ -562,6 +562,28 @@
    ],
    "id": "1796138106",
    "date": "2026-12-01"
+  },
+  {
+   "league": "DFB Pokal (osmina finala)",
+   "home": "Borussia Menhengladbah",
+   "away": "Darmštat 98",
+   "kickoff": "20:45",
+   "tip": "2+",
+   "tip_name": "Dva ili više golova na meču",
+   "confidence": 4,
+   "reasons": [
+    "Darmštat u 2. ligi: 6 gostovanja, 6 poraza, gol-razlika 1:17",
+    "Gladbah 18. u Bundesligi (5 bodova), ali je veliki favorit; Sander suspendovan",
+    "Darmštat bez 5 igrača, među njima Marseiler i Verkooijen; Gladbah dobija Bolina"
+   ],
+   "caption": "Darmštat je ove sezone na gostovanjima izgubio svih šest utakmica uz gol-razliku 1:17, a Gladbah kod kuće očajnički traži pobedu posle krize u ligi. Čak i uz Sanderovu suspenziju, očekujemo otvorenu utakmicu pod reflektorima sa bar dva gola. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://lomazoma.com/vor-dem-pokal-achtelfinale-so-bereitet-sich-gladbach-auf-den-ernstfall-vor/",
+    "https://antenne.nrw/nrw/gladbach-gegen-darmstadt-pokal-fight-als-mutmacher-fuer-die-fohlen/",
+    "https://www.kicker.de/mgladbach-gegen-darmstadt-2026-dfb-pokal-5275752/aufstellung"
+   ],
+   "id": "1796148716",
+   "date": "2026-12-01"
   }
  ]
 }
