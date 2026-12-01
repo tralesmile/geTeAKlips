@@ -1737,5 +1737,36 @@
    "youtube"
   ],
   "links": {}
+ },
+ {
+  "name": "20261201202803_00_lacy_clip3167696967_3.mp4",
+  "request_id": "54ad3835b86c49a28b6d9e2f79c465f7",
+  "posted_at": 1796163071,
+  "streamer": "lacy",
+  "hook": "Lacy plans the craziest bridge jump",
+  "title": "Lacy Plans a Wild Bridge Jump in GTA 6",
+  "layout": "split",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "links": {}
+ },
+ {
+  "name": "20261201122731_01_dom_01a1f251-0b40-71d3-989b-8dfe35e54e0f_0.mp4",
+  "request_id": "ba248872b28c44718835df14aae6628d",
+  "posted_at": 1796163125,
+  "streamer": "dom",
+  "hook": "Dom plays GTA 6 upside down",
+  "title": "Dom Flies Upside Down and Dies in GTA 6",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "links": {}
  }
 ]
