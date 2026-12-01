@@ -838,5 +838,28 @@
   "request_id": "dbb4cf0d103742f684b55509750e6f71",
   "likes": 0,
   "views": 139
+ },
+ {
+  "format": "carousel",
+  "topic": "svadba, svaki put isto",
+  "label": "SVADBA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [
+   "Svaka svadba u 4 slike (bio si, znaš)",
+   "Pozivnica kaže 18h. Mladenci stižu u 20h, a ćale gladan od 17h.",
+   "Tetka: \"Ti si sledeća!\"\nJa: pijem sok i pravim se da ne čujem",
+   "Ćale: \"Idemo u ponoć, sutra radim.\"\nĆale u 3h ujutru: \"Još jednu pesmu\"",
+   "Baba kolače krišom pakuje u salvetu \"za sutra\""
+  ],
+  "chat": [],
+  "jokes": [],
+  "caption": "Svadba je jedini događaj na kom svi znaju kako će se završiti, a opet ostanemo do kraja 😅 Označi tetku koja ti svaki put postavi ono pitanje!",
+  "comment": "Ko prvi ode sa svadbe u tvojoj porodici? 🅰️ Mama ili 🅱️ Ćale (nikad)",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1796127238,
+  "request_id": "41fef956555c45e5899738e993ad7397"
  }
 ]

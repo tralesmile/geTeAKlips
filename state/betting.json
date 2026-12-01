@@ -463,7 +463,9 @@
     "https://sport.sky.it/calcio/serie-a/2026/11/29/lecce-atalanta-probabili-formazioni-13-giornata"
    ],
    "id": "1796040757",
-   "date": "2026-11-30"
+   "date": "2026-11-30",
+   "won": true,
+   "score": "1:2"
   },
   {
    "league": "Primeira Liga (Portugalija)",
@@ -487,7 +489,9 @@
     "https://www.skysports.com/football-scores-fixtures/2026-11-30"
    ],
    "id": "1796051476",
-   "date": "2026-11-30"
+   "date": "2026-11-30",
+   "won": true,
+   "score": "4:0"
   },
   {
    "league": "La Liga",
@@ -510,7 +514,32 @@
     "https://www.tipmantips.com/news/espanyol-v-getafe-tips-prediction-bet-builder-la-liga/"
    ],
    "id": "1796062316",
-   "date": "2026-11-30"
+   "date": "2026-11-30",
+   "won": true,
+   "score": "0:0"
+  },
+  {
+   "league": "Premier League",
+   "home": "Coventry",
+   "away": "Ipswich",
+   "kickoff": "21:00",
+   "tip": "2+",
+   "tip_name": "Minimum 2 gola na meču",
+   "confidence": 4,
+   "reasons": [
+    "Obe ekipe primile po 24 gola u 12 kola, Ipswich još nema čist gol",
+    "Ipswich primio 15 golova u 6 gostovanja; Coventry 10 od 13 golova daje kod kuće",
+    "Coventry bez Awonijija i Rajta, ali oba tima igraju otvoreno, bod im je važan"
+   ],
+   "caption": "Dvoboj dva novajlija sa po 12 bodova, a nijedan ne zna da čuva mrežu. Ipswich je primio gol u svakoj od poslednjih 6 utakmica, Coventry kod kuće pravi golove, a ugrožen je i oko 20 poena. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.sportsmole.co.uk/football/coventry-city/preview/coventry-vs-ipswich-prediction-team-news-lineups_610158.html",
+    "https://www.rotowire.com/soccer/article/coventry-vs-ipswich-prediction-lineups-team-news-149453",
+    "https://sports.yahoo.com/soccer/articles/ipswich-town-xi-vs-coventry-060600866.html",
+    "https://www.whoscored.com/matches/1983845/preview/england-premier-league-2026-2027-coventry-ipswich"
+   ],
+   "id": "1796127290",
+   "date": "2026-12-01"
   }
  ]
 }
