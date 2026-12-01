@@ -861,5 +861,47 @@
   "mode": "relatable",
   "posted_at": 1796127238,
   "request_id": "41fef956555c45e5899738e993ad7397"
+ },
+ {
+  "format": "chat",
+  "topic": "mama i kesa za povratak",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Krećem sad, samo ranac, ništa ne nosim"
+   },
+   {
+    "from": "Mama",
+    "text": "Stavila sam ti malo hrane u kesu"
+   },
+   {
+    "from": "Ja",
+    "text": "Mama, nemoj, imam sve u gradu"
+   },
+   {
+    "from": "Mama",
+    "text": "Samo sarmu, ajvar, 2 tegle i pola pogače"
+   },
+   {
+    "from": "Ćale",
+    "text": "I ja sam ti ubacio flašu rakije"
+   },
+   {
+    "from": "Mama",
+    "text": "Eto, nećeš biti gladan do Nove godine"
+   }
+  ],
+  "jokes": [],
+  "caption": "Odeš sa rančićem, vratiš se sa pola špajza 😂🧺 Šta je najluđe što ste ikad poneli od kuće?",
+  "comment": "Šta vam mama uvek spakuje? 🅰️ Sarma ili 🅱️ Ajvar",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1796145645,
+  "request_id": "9cab3122da144f1abd8d7a856d1d6bf6"
  }
 ]
