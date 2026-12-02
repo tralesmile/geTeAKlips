@@ -344,6 +344,22 @@ def all_failed(resp):
                                for r in items)
 
 
+POSTED_TAG = "posted"
+
+
+def keep_for_compilation(name, meta_name, meta, cfg):
+    """Keep a copy of posted clips that feed a daily YouTube Top 3 (clipper/compile.py)."""
+    wanted = {s for c in cfg.get("youtube_compilations", []) for s in c["streamers"]}
+    if meta.get("streamer") not in wanted:
+        return
+    if run(["gh", "release", "view", POSTED_TAG], check=False):
+        run(["gh", "release", "create", POSTED_TAG, "--title", "Posted clips (for YouTube Top 3)",
+             "--notes", "Kept ~3 days for the daily YouTube compilation.", "--prerelease"],
+            check=False)
+    run(["gh", "release", "upload", POSTED_TAG, WORK / name, WORK / meta_name, "--clobber"],
+        check=False)
+
+
 def post_one(profile, acct, cfg, assets, turns):
     """Post this account's next clip. Returns True if something was posted."""
     if acct.get("kind") in ("memes", "betting"):  # image accounts: make a fresh post
@@ -417,6 +433,7 @@ def post_one(profile, acct, cfg, assets, turns):
         notify(meta, final, cfg)
     log_post(name, meta, resp, platforms)
     mirror(name, meta, cfg, acct.get("mirror"))
+    keep_for_compilation(name, meta_name, meta, cfg)
     for n in (name, meta_name):
         if n in names:
             if run(["gh", "release", "delete-asset", QUEUE_TAG, n, "-y"], check=False):

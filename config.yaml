@@ -183,10 +183,10 @@ posting:
   window_minutes: 45
   profiles:
     default:                       # Lacy
-      platforms: [tiktok, instagram, youtube]   # X dropped: ~0 views
+      platforms: [tiktok, instagram]   # YouTube gets the daily Top 3 instead (compile.py)
       times: ["14:07", "17:07", "20:07", "23:07"]   # back to 4/day (6/day got TikTok 0-view posts)
     kai:                           # Kai Cenat
-      platforms: [tiktok, youtube]
+      platforms: [tiktok]          # YouTube gets the daily Top 3 instead
       mirror: {profile: default, platforms: [instagram]}   # also to carczarr IG
       # best, steadiest account (550-900 views/post): 4/day since 2 Dec
       times: ["13:07", "15:07", "18:07", "21:07"]
@@ -212,7 +212,7 @@ posting:
       times: ["14:07", "16:07", "20:07", "23:07"]   # memes post at 13/18/22
     dom:                           # Biciklom: Dom + Clix (83% US viewers)
       # (Lacy removed 2 Dec: his clips got 2-5 views here; TikTok hid them)
-      platforms: [tiktok, youtube]
+      platforms: [tiktok]          # YouTube gets the daily Top 3 instead
       mirror: {profile: default, platforms: [instagram]}   # also to carczarr IG
       # US prime time: 1pm-9pm New York (Skopje = New York + 6 h)
       times: ["19:07", "21:07", "23:07", "01:07", "03:07"]
@@ -258,3 +258,13 @@ pink:
   clip_max: 30
   whisper_model: small
   hashtags: "#pinkovezvezde #yugoslovenko #balkan #srbija #smesno #viralno"
+
+# Daily "Top 3 of the day" YouTube Short per channel (clipper/compile.py,
+# workflow compile.yml, 21:17 Skopje). Plain re-uploads got ~0 views on YouTube.
+youtube_compilations:
+  - {name: "Lacy", upload_user: default, streamers: [lacy],
+     card_sub: "LACY • TOP 3 OF THE DAY", tags: "#lacy #gta6 #streamer #shorts"}
+  - {name: "Kai Cenat", upload_user: kai, streamers: [kaicenat],
+     card_sub: "KAI CENAT • TOP 3 OF THE DAY", tags: "#kaicenat #streamer #funny #shorts"}
+  - {name: "Clix & Dom", upload_user: dom, streamers: [clix, dom],
+     card_sub: "TOP 3 OF THE DAY", tags: "#clix #gta6 #streamer #shorts"}

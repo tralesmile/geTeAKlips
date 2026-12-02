@@ -1,0 +1,51 @@
+name: YouTube Top 3
+
+on:
+  schedule:
+    - cron: "17 20 * * *"   # 21:17 Skopje
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = only render to the preview release, don't post"
+        default: "0"
+      force:
+        description: "1 = post again even if already posted today"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compile
+  cancel-in-progress: false
+
+jobs:
+  top3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: pip install pyyaml requests pillow
+      - name: Fresh stats (to rank by TikTok views)
+        continue-on-error: true
+        env:
+          UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+        run: python -m clipper.stats
+      - name: Make and post Top 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          FORCE: ${{ inputs.force }}
+        run: python -m clipper.compile
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "clip-bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || (git commit -m "Update compilations" && for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*7)); done)
