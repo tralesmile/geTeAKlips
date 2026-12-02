@@ -201,6 +201,8 @@ def pick_clips(transcript, cfg, credit, duration, window_start=0.0, n=None, hint
               "max_tokens": 12000,
               "messages": [{"role": "user", "content": prompt}]},
         timeout=300)
+    if resp.status_code >= 400:  # show the API's reason (billing, bad model, ...)
+        print(f"Claude API {resp.status_code}: {resp.text[:300]}", file=sys.stderr)
     resp.raise_for_status()
     data = resp.json()
     text = "".join(b.get("text", "") for b in data["content"])

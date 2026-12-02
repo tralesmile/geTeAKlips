@@ -8,6 +8,8 @@ import sys
 import time
 from pathlib import Path
 
+import requests
+
 from . import analyze, edit, popular
 from .common import (STATE_FILE, WORK, ensure_queue_release, load_config, load_state,
                      queued_clip_count, run, save_state, ytdlp_base)
@@ -178,6 +180,17 @@ def process_moment(streamer, m, cfg, index):
     return made
 
 
+def api_failure(e):
+    """True for errors from the Claude API or the network (outage, rate limit,
+    billing): the footage itself is fine, so it should be tried again later
+    instead of being marked as done."""
+    if isinstance(e, (requests.ConnectionError, requests.Timeout)):
+        return True
+    resp = getattr(e, "response", None)
+    return isinstance(e, requests.HTTPError) and resp is not None and \
+        "api.anthropic.com" in str(getattr(resp, "url", ""))
+
+
 def overlaps(m, done_windows):
     for a, b in done_windows.get(m["vod"], []):
         inter = min(b, m["end"]) - max(a, m["start"])
@@ -212,6 +225,8 @@ def clip_popular(streamer, need, state, cfg):
             made += process_moment(who, m, cfg, i)
         except Exception as e:
             print(f"moment failed: {str(e)[:300]}", file=sys.stderr)
+            if api_failure(e):
+                continue  # try this moment again next run
         state["moments_done"] = (state["moments_done"] + [m["key"]])[-500:]
         windows.setdefault(m["vod"], []).append([m["start"], m["end"]])
         windows[m["vod"]] = windows[m["vod"]][-100:]
@@ -317,6 +332,8 @@ def main():
                 result = process_window(streamer, vod, start, end, cfg)
             except Exception as e:
                 print(f"window failed: {e}", file=sys.stderr)
+                if api_failure(e):
+                    break  # Claude API/network problem: retry this window next run
                 result = f"error:{str(e)[:120]}"
             progress[vod["id"]] = max(progress.get(vod["id"], 0.0), end)
             state["processed"].append({"id": vod["id"], "streamer": streamer["name"],
