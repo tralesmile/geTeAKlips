@@ -539,7 +539,9 @@
     "https://www.whoscored.com/matches/1983845/preview/england-premier-league-2026-2027-coventry-ipswich"
    ],
    "id": "1796127290",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "won": true,
+   "score": "2:0"
   },
   {
    "league": "DFB Pokal (osmina finala)",
@@ -561,7 +563,9 @@
     "https://utakmicedanas.rs/league/football-dfb-pokal"
    ],
    "id": "1796138106",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "won": true,
+   "score": "6:1"
   },
   {
    "league": "DFB Pokal (osmina finala)",
@@ -583,7 +587,31 @@
     "https://www.kicker.de/mgladbach-gegen-darmstadt-2026-dfb-pokal-5275752/aufstellung"
    ],
    "id": "1796148716",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "won": true,
+   "score": "1:2"
+  },
+  {
+   "league": "Premier liga",
+   "home": "Manchester City",
+   "away": "Leeds United",
+   "kickoff": "20:30",
+   "tip": "GG",
+   "tip_name": "Oba tima daju gol",
+   "confidence": 3,
+   "reasons": [
+    "City šest ligaških mečeva zaredom bez čistog gola, 1 clean sheet kod kuće",
+    "Leeds u formi: 3 pobede zaredom, Calvert-Lewin i Okafor imaju 10 ligaških golova",
+    "Oba tima davala gol u 4 od 6 City mečeva na Etihadu; Semenyo i Joseph izostaju"
+   ],
+   "caption": "City je bez pobede u pet ligaških mečeva i nijednom nije sačuvao mrežu u poslednjih šest. Leeds stiže u odličnoj formi sa tri uzastopne pobede i opasnim napadom. Očekujemo da Haaland i društvo pogode, ali i da Leeds nađe put do mreže. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.tntsports.co.uk/betting/tips/manchester-city-vs-leeds-prediction-tips-and-odds-premier-league-02-12-26/",
+    "https://www.sofascore.com/news/manchester-city-vs-leeds-united-preview-can-leeds-end-citys-six-game-run",
+    "https://www.afrik-foot.com/en-ng/manchester-city-vs-leeds-united-1-12-26"
+   ],
+   "id": "1796213823",
+   "date": "2026-12-02"
   }
  ]
 }
