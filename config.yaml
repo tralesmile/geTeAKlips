@@ -82,7 +82,7 @@ streamers:
     credit: "Delić"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -93,7 +93,7 @@ streamers:
     credit: "Mire"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -104,7 +104,7 @@ streamers:
     credit: "Ljatif"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -115,7 +115,7 @@ streamers:
     credit: "Zile"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -126,7 +126,7 @@ streamers:
     credit: "Lux27"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -137,7 +137,7 @@ streamers:
     credit: "Genije"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 1            # 6 streamers x 1 = enough for 2 posts a day
+    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -188,8 +188,8 @@ posting:
     kai:                           # Kai Cenat
       platforms: [tiktok, youtube]
       mirror: {profile: default, platforms: [instagram]}   # also to carczarr IG
-      # new account: max 3/day for the first weeks (TikTok flags new accounts that post a lot)
-      times: ["15:07", "18:07", "21:07"]
+      # best, steadiest account (550-900 views/post): 4/day since 2 Dec
+      times: ["13:07", "15:07", "18:07", "21:07"]
     gta:                           # GTA 6 Top Moments (many streamers)
       platforms: [tiktok]
       # TikTok restricted this new account for posting too much (until Nov 30);
@@ -206,11 +206,12 @@ posting:
       times: ["13:07", "16:07", "19:07"]
     pink:                          # Pinkove Zvezde clips -> Yugoslovenko IG (Reels)
       upload_user: tips
-      streamers: [pink]
+      # Pinkove Zvezde (inbox) first; when there's none, Balkan Kick streamer clips
+      streamers: [pink, delic, mireoriginal, ljatif, zile, lux27, genije]
       platforms: [instagram]
       times: ["14:07", "16:07", "20:07", "23:07"]   # memes post at 13/18/22
-    dom:                           # Biciklom: Dom + Clix + Lacy (83% US viewers)
-      streamers: [lacy]            # Lacy also posts here (dom, clix added by profile)
+    dom:                           # Biciklom: Dom + Clix (83% US viewers)
+      # (Lacy removed 2 Dec: his clips got 2-5 views here; TikTok hid them)
       platforms: [tiktok, youtube]
       mirror: {profile: default, platforms: [instagram]}   # also to carczarr IG
       # US prime time: 1pm-9pm New York (Skopje = New York + 6 h)
@@ -226,10 +227,10 @@ memes:
   # what each posting time is for: relatable = everyday Balkan life, mostly family
   # group-chat memes (best performer); vicevi = swipeable joke carousel.
   # (reality = Zadruga/Elita memes: switched off, they didn't land)
-  slots: {"13:07": relatable, "18:07": vicevi, "22:07": relatable}
+  slots: {"13:07": relatable, "18:07": relatable, "22:07": relatable}   # vicevi dropped 2 Dec (98 avg views)
   story: true            # also put each meme in the Instagram Story
   reels: true            # post memes as short Reels (chat reveal / zoom / joke by joke)
-  vicevi_days: [2, 6]    # vicevi carousel only on Wednesday and Sunday (Mon=0)
+  vicevi_days: []    # vicevi carousel only on Wednesday and Sunday (Mon=0)
 
 # Football tips page (Instagram of Upload-Post profile "gta"): 3 tips a day from
 # today's real fixtures (Claude web search), short analysis, yesterday's record.

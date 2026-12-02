@@ -115,7 +115,8 @@ MODES = {
                  "se svi poistovete: porodica (mama, ćale, baba, deda, tetke), slava, svadbe, "
                  "komšije, plata, škola/posao, prevoz, Jugo-nostalgija. Pratiocima su "
                  "NAJBOLJI porodični čet memeovi (format \"chat\"), pa koristi \"chat\" "
-                 "u većini slučajeva. NE pravi memeove o rijalitiju (Zadruga, Elita) ni o "
+                 "u većini slučajeva; drugi najbolji je \"breaking\" (lažna udarna vest o "
+                 "svakodnevnoj situaciji, npr. 'HITNO: Mama pronašla kesu u kesi'). NE pravi memeove o rijalitiju (Zadruga, Elita) ni o "
                  "poznatim ličnostima.",
     "vicevi": "Napravi \"jokes\" objavu: 3 do 5 kratkih, stvarno smešnih ORIGINALNIH viceva "
               "u balkanskom duhu (Perica, baba i deda, ćale i sin, komšija, učiteljica, "
