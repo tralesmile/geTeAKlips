@@ -359,6 +359,36 @@
       ],
       "result": "error:400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages",
       "at": "2026-12-02 18:25"
+    },
+    {
+      "id": "v2945635510",
+      "streamer": "clix",
+      "window": [
+        7899,
+        18699
+      ],
+      "result": "error:400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages",
+      "at": "2026-12-02 19:28"
+    },
+    {
+      "id": "01a234f0-7aa8-7c8b-a12c-7206138d751a",
+      "streamer": "dom",
+      "window": [
+        19571,
+        30371
+      ],
+      "result": "error:400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages",
+      "at": "2026-12-02 19:33"
+    },
+    {
+      "id": "01a23270-20f8-73c0-b1fe-1b12522db8fb",
+      "streamer": "zile",
+      "window": [
+        25901,
+        31301
+      ],
+      "result": "error:400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages",
+      "at": "2026-12-02 19:37"
     }
   ],
   "progress": {
@@ -391,7 +421,10 @@
     "v2946812994": 11784.0,
     "01a233dc-3418-70bf-b684-cda6e6456c6f": 12212.0,
     "01a22e5c-2340-75b3-98e4-aef1cb2e427f": 2691.0,
-    "v2946556805": 20125.0
+    "v2946556805": 20125.0,
+    "v2945635510": 18699.0,
+    "01a234f0-7aa8-7c8b-a12c-7206138d751a": 30371.0,
+    "01a23270-20f8-73c0-b1fe-1b12522db8fb": 31301.0
   },
   "moments_done": [
     "tw:4107031754",
@@ -645,7 +678,15 @@
     "tw:2144148853",
     "tw:706839386",
     "tw:1953973407",
-    "tw:3426906601"
+    "tw:3426906601",
+    "tw:5676161",
+    "tw:84959902",
+    "tw:1436928704",
+    "tw:103829609",
+    "tw:2180979075",
+    "tw:3717743825",
+    "tw:105448474",
+    "tw:1025766247"
   ],
   "moment_windows": {
     "v2934866208": [
@@ -2058,6 +2099,54 @@
       [
         0.0,
         9.0
+      ]
+    ],
+    "clip5676161": [
+      [
+        0.0,
+        26.0
+      ]
+    ],
+    "clip84959902": [
+      [
+        0.0,
+        30.0
+      ]
+    ],
+    "clip1436928704": [
+      [
+        0.0,
+        19.0
+      ]
+    ],
+    "clip103829609": [
+      [
+        0.0,
+        15.0
+      ]
+    ],
+    "clip2180979075": [
+      [
+        0.0,
+        30.0
+      ]
+    ],
+    "clip3717743825": [
+      [
+        0.0,
+        30.0
+      ]
+    ],
+    "clip105448474": [
+      [
+        0.0,
+        30.0
+      ]
+    ],
+    "clip1025766247": [
+      [
+        0.0,
+        30.0
       ]
     ]
   }
