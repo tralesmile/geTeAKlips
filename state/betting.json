@@ -611,7 +611,32 @@
     "https://www.afrik-foot.com/en-ng/manchester-city-vs-leeds-united-1-12-26"
    ],
    "id": "1796213823",
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "won": false,
+   "score": "2:0"
+  },
+  {
+   "league": "Premier liga (Engleska)",
+   "home": "Tottenham",
+   "away": "Fulham",
+   "kickoff": "21:00",
+   "tip": "1X",
+   "tip_name": "Tottenham ne gubi (pobeda ili remi)",
+   "confidence": 4,
+   "reasons": [
+    "Spursi: 15 bodova iz 6 kola, primili samo 2 gola",
+    "Fulham u 9 mečeva nijednom nije dao više od jednog gola",
+    "Fulham bez Andersena, Bobba i Smit Roua; Bergval i Adarabiojo spremni"
+   ],
+   "caption": "Tottenham je u odličnoj formi, ima čvrstu odbranu i igra kod kuće protiv Fulhama, koji je 17. na tabeli i oslabljen povredama. Istina, Fulham je u poslednjih 5 duela 4 puta pobedio, pa biramo sigurniji tip 1X umesto čiste pobede. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-fulham-prediction-team-news-lineups_610267.html",
+    "https://www.spurs-web.com/tottenham-match-previews/tottenham-hotspur-vs-fulham-premier-league-preview-team-news-score-prediction/",
+    "https://www.goal.com/en-gb/news/tottenham-hotspur-v-fulham-preview-team-news-injury-latest/blt955b278db1518113",
+    "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
+   ],
+   "id": "1796300153",
+   "date": "2026-12-03"
   }
  ]
 }
