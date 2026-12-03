@@ -1012,5 +1012,47 @@
   "mode": "relatable",
   "posted_at": 1796300103,
   "request_id": "0ae7e20ff4e441d997682dd4a7d4e317"
+ },
+ {
+  "format": "chat",
+  "topic": "mama i ćale: šta ima za ručak",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Mama, šta ima za ručak?"
+   },
+   {
+    "from": "Mama",
+    "text": "Šta god da skuvam, ti ćeš reći da nećeš."
+   },
+   {
+    "from": "Ja",
+    "text": "Pa ne znam još, reci šta je."
+   },
+   {
+    "from": "Mama",
+    "text": "Pasulj."
+   },
+   {
+    "from": "Ja",
+    "text": "Ah, nema veze, pojeo bih nešto drugo."
+   },
+   {
+    "from": "Mama",
+    "text": "Vidiš. Znala sam."
+   }
+  ],
+  "jokes": [],
+  "caption": "Mama je uvek korak ispred, čak i kad ručak još nije ni na šporetu 😂 Koliko puta ste ovo čuli?",
+  "comment": "Šta vam je mama najčešće spremala kad ste rekli da nećete? 🍲 Pasulj ili 🥘 sarma?",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1796318006,
+  "request_id": "a9f0cffd562449f4a2a8536f37302e0f"
  }
 ]
