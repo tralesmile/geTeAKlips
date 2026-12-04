@@ -1100,5 +1100,47 @@
   "mode": "relatable",
   "posted_at": 1796386538,
   "request_id": "e63cf5e341e9435abb18c46a45f8f97f"
+ },
+ {
+  "format": "chat",
+  "topic": "ćale i račun za struju",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ćale",
+    "text": "Ko je ostavio upaljeno svetlo u hodniku?"
+   },
+   {
+    "from": "Ja",
+    "text": "Ja sam bio u sobi, nisam ni izlazio"
+   },
+   {
+    "from": "Ćale",
+    "text": "Svetlo gori, brojilo se vrti, a niko nije kriv"
+   },
+   {
+    "from": "Mama",
+    "text": "Ti si juče gledao TV u mraku sa upaljenim sijalicama u tri sobe"
+   },
+   {
+    "from": "Ćale",
+    "text": "To je bilo drugo, to je bio ambijent"
+   },
+   {
+    "from": "Baba",
+    "text": "U moje vreme smo se palili sveće i niko nije cvilio"
+   }
+  ],
+  "jokes": [],
+  "caption": "Svako domaćinstvo ima jednog generala za gašenje svetla, a on je uvek prvi koji zaboravi da ugasi svoje 💡😅 Ko je kod vas glavni za struju?",
+  "comment": "Ko kod vas najviše gnjavi oko gašenja svetla? 🅰️ Ćale ili 🅱️ Mama",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1796404450,
+  "request_id": "950a782be9074287a745c385f1ad3026"
  }
 ]
