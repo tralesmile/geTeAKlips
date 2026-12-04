@@ -712,6 +712,29 @@
    ],
    "id": "1796386589",
    "date": "2026-12-04"
+  },
+  {
+   "league": "Ligue 1 (Francuska)",
+   "home": "Tuluz",
+   "away": "Pari Sen Žermen",
+   "kickoff": "20:45",
+   "tip": "2",
+   "tip_name": "Pobeda gosta (PSG)",
+   "confidence": 4,
+   "reasons": [
+    "PSG ima 9 uzastopnih pobeda u Ligue 1, a 7 u nizu u gostima",
+    "PSG je dao 2+ gola u 6 od poslednjih 9 duela sa Tuluzom",
+    "Tuluz bez kapitena Nikolasena i prima gol 4 utakmice zaredom"
+   ],
+   "caption": "PSG dolazi u Tuluz sa devet uzastopnih pobeda u ligi i sedam u nizu u gostima. Nedostaju Kvarachelija i Due, ali Dembele i društvo imaju dovoljno oružja. Tuluz je u dobroj formi, ali ostaje bez kapitena Nikolasena u odbrani. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.whoscored.com/matches/1984113/preview/france-ligue-1-2026-2027-toulouse-paris-saint-germain",
+    "https://sports.yahoo.com/soccer/articles/preview-toulouse-vs-psg-team-184500243.html",
+    "https://thefootballfaithful.com/toulouse-vs-psg-match-preview-team-news/",
+    "https://utakmicedanas.rs/tv-program"
+   ],
+   "id": "1796397112",
+   "date": "2026-12-04"
   }
  ]
 }
