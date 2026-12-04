@@ -2496,5 +2496,33 @@
    "instagram"
   ],
   "links": {}
+ },
+ {
+  "name": "20261204181113_01_kaicenat_clip1580180115_6.mp4",
+  "request_id": "1ad0d66068674152acc91138772101c9",
+  "posted_at": 1796415046,
+  "streamer": "kaicenat",
+  "hook": "Kai Cenat gets genuinely scared by the game",
+  "title": "Kai Cenat Gets Creeped Out Playing GTA 6",
+  "layout": "irl",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok"
+  ],
+  "links": {}
+ },
+ {
+  "name": "20261204110245_02_clix_clip3441508812_1.mp4",
+  "request_id": "a8e2185bf9b548daab3ddaf63d6ba6d2",
+  "posted_at": 1796415151,
+  "streamer": "clix",
+  "hook": "Clix reacts the second GTA 6 starts",
+  "title": "Clix's First Reaction Playing GTA 6",
+  "layout": "irl",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok"
+  ],
+  "links": {}
  }
 ]
