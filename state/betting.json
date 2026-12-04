@@ -636,7 +636,9 @@
     "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
    ],
    "id": "1796300153",
-   "date": "2026-12-03"
+   "date": "2026-12-03",
+   "won": true,
+   "score": "1:1"
   },
   {
    "league": "Kup Italije (osmina finala)",
@@ -659,7 +661,9 @@
     "https://www.goal.com/it/notizie/formazioni-juventus-sassuolo-di-coppa-italia-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blt843fcd997b23f6db"
    ],
    "id": "1796310752",
-   "date": "2026-12-03"
+   "date": "2026-12-03",
+   "won": true,
+   "score": "2:1"
   },
   {
    "league": "KNVB Beker (Holandija, 2. kolo)",
@@ -682,7 +686,32 @@
     "https://pontianakpost.jawapos.com/sepak-bola/2612030028/prediksi-skor-ajax-vs-den-bosch-di-knvb-beker-maarten-paes-hindari-kejutan-naga-biru-putih"
    ],
    "id": "1796321557",
-   "date": "2026-12-03"
+   "date": "2026-12-03",
+   "won": true,
+   "score": "5:2"
+  },
+  {
+   "league": "Bundesliga (Nemačka)",
+   "home": "Bayern Minhen",
+   "away": "Paderborn",
+   "kickoff": "20:30",
+   "tip": "3+",
+   "tip_name": "Tri ili više golova na meču",
+   "confidence": 4,
+   "reasons": [
+    "Bajern neporažen u ligi (6 pobeda, 5 remija), ali dva remija zaredom",
+    "Bajern je u poslednja 4 duela s Paderbornom pobeđivao sa 3+ gola",
+    "Bajern bez 9+ igrača (Kimmich, Kejn, Musiala); Paderborn prošli put dao 8:1"
+   ],
+   "caption": "Bajern je odigrao dva remija zaredom i muči ga lista povreda, ali Olise je opet spreman. Paderborn je prošle nedelje postigao 8 golova, a Bajern je u poslednja četiri duela s njima uvek davao 3+. Ovo liči na meč sa golovima na obe strane. Igrate li i vi ovaj tip? 👇⚽",
+   "sources": [
+    "https://www.whoscored.com/matches/1995489/preview/germany-bundesliga-2026-2027-bayern-munich-paderborn",
+    "https://www.goal.com/en/news/vincent-kompany-bayern-munich-paderborn-michael-olise-jonas-urbig/blt5a8b61e3900c869d",
+    "https://onefootball.com/en/news/bayern-munich-vs-paderborn-preview-team-news-and-predicted-lineups-43893310",
+    "https://news.bet365.com/en-gb/article/football-bayern-munich-paderborn-prediction-and-tips/2026120212342763464"
+   ],
+   "id": "1796386589",
+   "date": "2026-12-04"
   }
  ]
 }
