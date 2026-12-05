@@ -1188,5 +1188,47 @@
   "mode": "relatable",
   "posted_at": 1796472918,
   "request_id": "a23c0d44932c4baab655f6157b7d1934"
+ },
+ {
+  "format": "chat",
+  "topic": "mama i javi kad stigneš",
+  "label": "MAMA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Javi kad stigneš"
+   },
+   {
+    "from": "Ja",
+    "text": "Stigao sam"
+   },
+   {
+    "from": "Mama",
+    "text": "Jesi?? Što ne javi odmah"
+   },
+   {
+    "from": "Ja",
+    "text": "Pa upravo sam ti javio, prošao je minut"
+   },
+   {
+    "from": "Mama",
+    "text": "Ja već pola sata gledam kroz prozor"
+   },
+   {
+    "from": "Ja",
+    "text": "Mama, ti živiš u drugom gradu"
+   }
+  ],
+  "jokes": [],
+  "caption": "Putovanje nije gotovo dok mama ne dobije poruku, a i tad ima primedbe 😅 Pošalji ovo mami koja uvek gleda kroz prozor 😂 Koliko brzo ti javiš kad stigneš?",
+  "comment": "Koliko minuta mama čeka poruku pre nego što pozove? 🅰️ 5 min ili 🅱️ ona već zove dok si na putu",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1796490763,
+  "request_id": "d92d23b863974b27849568f841abb4aa"
  }
 ]
