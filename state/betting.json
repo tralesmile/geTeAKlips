@@ -711,7 +711,9 @@
     "https://news.bet365.com/en-gb/article/football-bayern-munich-paderborn-prediction-and-tips/2026120212342763464"
    ],
    "id": "1796386589",
-   "date": "2026-12-04"
+   "date": "2026-12-04",
+   "won": false,
+   "score": "1:0"
   },
   {
    "league": "Ligue 1 (Francuska)",
@@ -734,7 +736,9 @@
     "https://utakmicedanas.rs/tv-program"
    ],
    "id": "1796397112",
-   "date": "2026-12-04"
+   "date": "2026-12-04",
+   "won": true,
+   "score": "0:2"
   },
   {
    "league": "Serija A (Italija)",
@@ -756,7 +760,32 @@
     "https://sport.sky.it/calcio/serie-a/2026/12/04/probabili-formazioni-serie-a-giornata-14-ultime-news"
    ],
    "id": "1796407914",
-   "date": "2026-12-04"
+   "date": "2026-12-04",
+   "won": false,
+   "score": "1:0"
+  },
+  {
+   "league": "Engleska - Premier liga",
+   "home": "Bournemouth",
+   "away": "Hull City",
+   "kickoff": "16:00",
+   "tip": "1",
+   "tip_name": "Pobeda domaćina",
+   "confidence": 4,
+   "reasons": [
+    "Bournemouth 12 mečeva bez poraza (11 pobeda, 1 remi) u svim takmičenjima",
+    "Hull bez kažnjenog strelca McBurnieja, a do 16 igrača moglo bi da izostane",
+    "Domaćin nije primio gol u poslednja 3 meča na Vitality stadionu"
+   ],
+   "caption": "Bournemouth je u odličnoj formi sa 12 mečeva bez poraza, a Hull dolazi sa prepunom ambulantom i bez najboljeg strelca McBurnieja (suspendovan). Domaćin ima i Kluiverta nazad posle suspenzije, pa vidimo Bournemouth kao jasnog favorita u ovom meču. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.sportsmole.co.uk/football/bournemouth/injury-news/news/problems-16-players-could-miss-bournemouth-vs-hull-match_610525.html",
+    "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-hull-city-05-12-26-premier-league/",
+    "https://thefalse9.com/2026/12/bournemouth-vs-hull-city-predicted-lineup-team-news-5-december.html",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "id": "1796472964",
+   "date": "2026-12-05"
   }
  ]
 }
