@@ -809,6 +809,28 @@
    ],
    "id": "1796483491",
    "date": "2026-12-05"
+  },
+  {
+   "league": "Serie A",
+   "home": "Napoli",
+   "away": "Lecce",
+   "kickoff": "20:45",
+   "tip": "1",
+   "tip_name": "Pobeda domaćina",
+   "confidence": 3,
+   "reasons": [
+    "Lecce izgubio 5 od poslednjih 6 ligaških mečeva, 15. mesto sa 10 bodova",
+    "Napoli bez poraza u 8 duela sa Leccem (6 pobeda), poslednji 2-1 u martu",
+    "Lecce bez Veige (susp.), Tiaga Gabriela, Kabe, Pierottija i Ilića - šupljikava odbrana"
+   ],
+   "caption": "Napoli na Maradoni dočekuje Lecce koji je izgubio 5 od poslednjih 6 mečeva i igra bez nekoliko ključnih igrača, pre svega u odbrani. Napoli je i sam oslabljen (De Bruyne, Lobotka), ali je bez poraza u 8 duela protiv Leccea i mora da se vrati ka evropskim mestima. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.sportsmole.co.uk/football/napoli/preview/napoli-vs-lecce-prediction-team-news-lineups_610428.html",
+    "https://www.winonbetonline.com/napoli-vs-lecce-preview/",
+    "https://sport.sky.it/calcio/serie-a/2026/12/04/napoli-lecce-probabili-formazioni-14-giornata"
+   ],
+   "id": "1796494345",
+   "date": "2026-12-05"
   }
  ]
 }

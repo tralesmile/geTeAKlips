@@ -2709,5 +2709,33 @@
    "tiktok"
   ],
   "links": {}
+ },
+ {
+  "name": "20261205110200_00_genije_01a240b9-a530-722c-b0eb-70d821181152_80317.mp4",
+  "request_id": "7e933a8efc75411d81bd2eb7e8269843",
+  "posted_at": 1796494296,
+  "streamer": "genije",
+  "hook": "Genije prekida stream zbog tu\u0161iranja",
+  "title": "Genije mora prvo da se istu\u0161ira usred strima",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "links": {}
+ },
+ {
+  "name": "20261205171651_02_clix_clip2268714163_31.mp4",
+  "request_id": "cfc8cc7777bc4c7da986a0a024dc97e9",
+  "posted_at": 1796494448,
+  "streamer": "clix",
+  "hook": "Clix finds out where Tofer is really going",
+  "title": "Clix Roasts Tofer's Big Plans in GTA 6",
+  "layout": "gameplay",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok"
+  ],
+  "links": {}
  }
 ]
