@@ -1059,7 +1059,7 @@
   "posted_at": 1796318006,
   "request_id": "a9f0cffd562449f4a2a8536f37302e0f",
   "likes": 1,
-  "views": 464
+  "views": 466
  },
  {
   "format": "breaking",
@@ -1341,6 +1341,8 @@
   "as_reel": true,
   "mode": "relatable",
   "posted_at": 1796591443,
-  "request_id": "aded9cfeb5f64eeeb9034d3916fc0369"
+  "request_id": "aded9cfeb5f64eeeb9034d3916fc0369",
+  "likes": 0,
+  "views": 189
  }
 ]
