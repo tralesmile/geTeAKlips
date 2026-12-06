@@ -860,6 +860,29 @@
    ],
    "id": "1796559357",
    "date": "2026-12-06"
+  },
+  {
+   "league": "Premier liga",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "kickoff": "17:30",
+   "tip": "X2",
+   "tip_name": "Dvostruka šansa: remi ili pobeda Arsenala",
+   "confidence": 4,
+   "reasons": [
+    "Arsenal prvi sa 30 bodova, samo jedan poraz u 13 kola; 4 remija zaredom",
+    "Arsenal dobio svih 5 poslednjih liga duela sa Totenhemom, golovi 14:5",
+    "Saka i Zubimendi ne igraju, ali Totenham ima 5 povređenih (Simons, Odobert...)"
+   ],
+   "caption": "Arsenal je lider sa 30 bodova i izgubio je samo jednom u 13 kola. Pobedio je Totenhem u svih pet poslednjih liga duela. Totenham je u formi (3 mečа bez poraza), pa je realno da Arsenal ne ode kući praznih ruku, i to na gostovanju bez Sake i Zubimendija. Zato biramo X2. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.goal.com/en-gb/news/tottenham-hotspur-v-arsenal-preview-team-news-injury-latest/bltccb995142b57b05b",
+    "https://www.tntsports.co.uk/betting/tips/tottenham-vs-arsenal-prediction-tips-and-odds-0612-26/",
+    "https://www.arsenal.com/news/preview-tottenham-hotspur-v-arsenal-acqRx8o7Zy6O",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "id": "1796569850",
+   "date": "2026-12-06"
   }
  ]
 }
