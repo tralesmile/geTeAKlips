@@ -1256,6 +1256,48 @@
   "posted_at": 1796505072,
   "request_id": "f07d5fb370ab4f208e8923eca52d1554",
   "likes": 0,
-  "views": 157
+  "views": 154
+ },
+ {
+  "format": "chat",
+  "topic": "baba i daljinski sa selotejpom",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Babo, kupio sam ti novi televizor, pametni, sa novim daljinskim"
+   },
+   {
+    "from": "Baba",
+    "text": "Hvala sine. Ali stari daljinski ne bacaj"
+   },
+   {
+    "from": "Ja",
+    "text": "Babo, on ne radi već 8 godina"
+   },
+   {
+    "from": "Baba",
+    "text": "Radi, samo treba da se drži baterija prstom i da se cilja u ćošak"
+   },
+   {
+    "from": "Ja",
+    "text": "A novi što ti dođe uz televizor?"
+   },
+   {
+    "from": "Baba",
+    "text": "Taj sam stavila u najlon u vitrinu, da se ne ošteti"
+   }
+  ],
+  "jokes": [],
+  "caption": "Novi daljinski u najlonu, stari na selotejpu, i svi znamo koji se zapravo koristi 😂 Kod koga je isto stanje u kući?",
+  "comment": "Ko kod kuće ima daljinski koji radi samo ako ga držiš pod uglom? 📺👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1796559305,
+  "request_id": "9e491e9c91544972a72a42ad301256de"
  }
 ]

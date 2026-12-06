@@ -785,7 +785,9 @@
     "https://www.skysports.com/football-scores-fixtures"
    ],
    "id": "1796472964",
-   "date": "2026-12-05"
+   "date": "2026-12-05",
+   "won": false,
+   "score": "0:2"
   },
   {
    "league": "La Liga (Španija)",
@@ -808,7 +810,9 @@
     "https://www.whoscored.com/articles/ZKw25MgpZUKpc0zmoyDaYg/show/cng111-20261205-barcelona-vs-celta-vigo-prediction-1796472295"
    ],
    "id": "1796483491",
-   "date": "2026-12-05"
+   "date": "2026-12-05",
+   "won": true,
+   "score": "4:1"
   },
   {
    "league": "Serie A",
@@ -830,7 +834,32 @@
     "https://sport.sky.it/calcio/serie-a/2026/12/04/napoli-lecce-probabili-formazioni-14-giornata"
    ],
    "id": "1796494345",
-   "date": "2026-12-05"
+   "date": "2026-12-05",
+   "won": false,
+   "score": "0:1"
+  },
+  {
+   "league": "Serie A",
+   "home": "AC Milan",
+   "away": "Parma",
+   "kickoff": "20:45",
+   "tip": "Milan 2+ gola",
+   "tip_name": "Domaćin daje 2 ili više golova",
+   "confidence": 4,
+   "reasons": [
+    "Milan 4 pobede zaredom u Seriji A; Parma 3 poraza (0-3 Frosinone, 1-5 Roma)",
+    "Parma 19. na tabeli, 9 poraza u 13 kola, 6 poraza u zadnjih 8 liga mečeva",
+    "Milan: Modrić i Pavlović se vraćaju, Gila van; Parma bez Romera i Britschgija"
+   ],
+   "caption": "Milan je u odličnoj formi i ima 4 pobede zaredom, a Parma je na dnu tabele posle tri uzastopna poraza i prima mnogo golova. Na San Siru očekujemo da Rossoneri reše stvar već u regularnom delu, a većina prognoza ide na 3-0 ili 3-1. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://sempremilan.com/serie-a-preview-ac-milan-vs-parma-2026-27",
+    "https://sports.yahoo.com/soccer/articles/serie-preview-ac-milan-vs-100500168.html",
+    "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-parma-prediction-team-news-lineups_610512.html",
+    "https://www.whoscored.com/articles/VydFNKcT50G776CC2WnIKw/show/cng111-20261206-ac-milan-vs-parma-prediction-1796557810"
+   ],
+   "id": "1796559357",
+   "date": "2026-12-06"
   }
  ]
 }
