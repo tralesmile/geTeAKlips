@@ -48,4 +48,4 @@ jobs:
           git config user.name "clip-bot"
           git config user.email "clip-bot@users.noreply.github.com"
           git add state/
-          git diff --cached --quiet || (git commit -m "Update compilations" && for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*7)); done)
+          git diff --cached --quiet || (git commit -m "Update compilations" && for i in 1 2 3 4; do git pull --rebase -X theirs && python -m clipper.mergeposts && git push && break; sleep $((i*7)); done)
