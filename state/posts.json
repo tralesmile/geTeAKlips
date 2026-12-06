@@ -3067,5 +3067,33 @@
   "links": {
    "YouTube": "https://www.youtube.com/watch?v=QbuFd5maIvE"
   }
+ },
+ {
+  "name": "20261206201209_00_lacy_clip293620771_0.mp4",
+  "request_id": "020c9d7291594d0884239ea391989704",
+  "posted_at": 1796595061,
+  "streamer": "lacy",
+  "hook": "Lacy holds a funeral for a legend",
+  "title": "Lacy Holds a Funeral Live on Stream | GTA 6",
+  "layout": "split",
+  "source": "twitch-clip",
+  "platforms": [
+   "instagram"
+  ],
+  "links": {}
+ },
+ {
+  "name": "20261205181214_02_dom_01a23fc5-a070-772b-8931-29dd231ba74b_15821.mp4",
+  "request_id": "b9365bd1d782411d85b009991355ad1e",
+  "posted_at": 1796595115,
+  "streamer": "dom",
+  "hook": "Dom discovers a secret car feature",
+  "title": "Dom Finds a Hidden Drag Race Option in GTA 6",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "links": {}
  }
 ]
