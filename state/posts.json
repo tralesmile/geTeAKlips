@@ -3021,31 +3021,51 @@
   "links": {}
  },
  {
-  "name": "20261206181047_00_kaicenat_v2950148853_3954.mp4",
-  "request_id": "591096ffc764476a8c73438a12b07f7c",
-  "posted_at": 1796587956,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat loses it over this GTA 6 radio",
-  "title": "Kai Cenat Reacts to the GTA 6 Radio Out of Nowhere",
-  "layout": "split",
-  "source": "twitch-vod",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261206121611_01_genije_01a245d8-8ef0-7d45-b852-0b9dcf406f5b_81905.mp4",
-  "request_id": "99090e1056c141c48577b4800af3ea80",
-  "posted_at": 1796588035,
-  "streamer": "genije",
-  "hook": "Genije \u010dita tekst i totalno puca",
-  "title": "Genije \u010dita tekst pesme u\u017eivo i ne mo\u017ee da se zaustavi",
-  "layout": "split",
+  "name": "top3_default_20261206.mp4",
+  "request_id": "4df08a80f78f4b649dcd6daf8d7bdeb5",
+  "posted_at": 1796588180,
+  "streamer": "top3-default",
+  "hook": "Top 3 Lacy moments of the day \ud83d\ude02 06.12. #shorts",
+  "title": "Top 3 Lacy moments of the day \ud83d\ude02 06.12. #shorts",
+  "layout": "top3",
   "source": null,
   "platforms": [
-   "tiktok"
+   "youtube"
   ],
-  "links": {}
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=3RCCWVqQKCA"
+  }
+ },
+ {
+  "name": "top3_kai_20261206.mp4",
+  "request_id": "722c2c42029845c7bab1cf8f1bd3c431",
+  "posted_at": 1796588251,
+  "streamer": "top3-kai",
+  "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 06.12. #shorts",
+  "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 06.12. #shorts",
+  "layout": "top3",
+  "source": null,
+  "platforms": [
+   "youtube"
+  ],
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=kjuc-37w0Qc"
+  }
+ },
+ {
+  "name": "top3_dom_20261206.mp4",
+  "request_id": "8023cc58a43f486aa828075e9d469b23",
+  "posted_at": 1796588332,
+  "streamer": "top3-dom",
+  "hook": "Top 3 Clix & Dom moments of the day \ud83d\ude02 06.12. #shorts",
+  "title": "Top 3 Clix & Dom moments of the day \ud83d\ude02 06.12. #shorts",
+  "layout": "top3",
+  "source": null,
+  "platforms": [
+   "youtube"
+  ],
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=QbuFd5maIvE"
+  }
  }
 ]
