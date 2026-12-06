@@ -1,46 +1,6 @@
 {
- "updated": 1796562944,
+ "updated": 1796566582,
  "posts": [
-  {
-   "name": "20261129074737_01_lacy_v2943681257_13757.mp4",
-   "request_id": "1645bbf7587540a0af4ede2cbd7be532",
-   "posted_at": 1795957965,
-   "streamer": "lacy",
-   "hook": "Lacy's break up with the Christmas tree",
-   "title": "Lacy Can't Figure Out the Christmas Tree Lights in GTA 6",
-   "layout": "gameplay",
-   "source": "twitch-vod",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "links": {},
-   "per_platform": {
-    "youtube": {
-     "views": 5,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    },
-    "instagram": {
-     "views": 153,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    },
-    "tiktok": {
-     "views": 127,
-     "likes": 1,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 285,
-   "likes": 1,
-   "comments": 3,
-   "shares": 0
-  },
   {
    "name": "20261129075029_00_kaicenat_clip1429306369_13.mp4",
    "request_id": "d1bf73a9d33a4e34bcc551974a1d1a97",
@@ -1380,13 +1340,13 @@
      "shares": 0
     },
     "tiktok": {
-     "views": 680,
+     "views": 681,
      "likes": 7,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 680,
+   "views": 681,
    "likes": 7,
    "comments": 2,
    "shares": 1
@@ -1406,13 +1366,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 980,
+     "views": 983,
      "likes": 16,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 980,
+   "views": 983,
    "likes": 16,
    "comments": 1,
    "shares": 0
@@ -1850,13 +1810,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 407,
+     "views": 408,
      "likes": 5,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 407,
+   "views": 408,
    "likes": 5,
    "comments": 1,
    "shares": 1
@@ -1902,13 +1862,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 4250,
+     "views": 4252,
      "likes": 51,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 4250,
+   "views": 4252,
    "likes": 51,
    "comments": 1,
    "shares": 2
@@ -2040,7 +2000,7 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 492,
+     "views": 493,
      "likes": 4,
      "comments": 1,
      "shares": 0
@@ -2052,7 +2012,7 @@
      "shares": 0
     }
    },
-   "views": 678,
+   "views": 679,
    "likes": 5,
    "comments": 2,
    "shares": 0
@@ -2098,13 +2058,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1260,
+     "views": 1261,
      "likes": 13,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 1260,
+   "views": 1261,
    "likes": 13,
    "comments": 1,
    "shares": 1
@@ -2457,13 +2417,13 @@
      "shares": 0
     },
     "tiktok": {
-     "views": 415,
+     "views": 416,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 454,
+   "views": 455,
    "likes": 3,
    "comments": 2,
    "shares": 0
@@ -2620,13 +2580,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 10330,
+     "views": 10374,
      "likes": 131,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 10330,
+   "views": 10374,
    "likes": 131,
    "comments": 1,
    "shares": 2
@@ -2646,13 +2606,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1015,
+     "views": 1016,
      "likes": 33,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 1015,
+   "views": 1016,
    "likes": 33,
    "comments": 0,
    "shares": 0
@@ -2868,13 +2828,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 103,
+     "views": 104,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 103,
+   "views": 104,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -2946,13 +2906,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 543,
+     "views": 549,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 543,
+   "views": 549,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -3142,13 +3102,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 247,
+     "views": 250,
      "likes": 1,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 247,
+   "views": 250,
    "likes": 1,
    "comments": 0,
    "shares": 0
@@ -3306,7 +3266,7 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 327,
+     "views": 328,
      "likes": 11,
      "comments": 1,
      "shares": 0
@@ -3318,7 +3278,7 @@
      "shares": 0
     }
    },
-   "views": 341,
+   "views": 342,
    "likes": 11,
    "comments": 2,
    "shares": 0
@@ -3364,13 +3324,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 132,
+     "views": 133,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 132,
+   "views": 133,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -3416,14 +3376,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 49,
-     "likes": 1,
+     "views": 130,
+     "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 49,
-   "likes": 1,
+   "views": 130,
+   "likes": 3,
    "comments": 1,
    "shares": 0
   },
@@ -3442,13 +3402,39 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 24,
+     "views": 27,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 24,
+   "views": 27,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261206105619_00_lacy_clip1541262260_2.mp4",
+   "request_id": "dcabf76a9a0a4387b861fe556ea72447",
+   "posted_at": 1796562670,
+   "streamer": "lacy",
+   "hook": "Lacy cannot believe what just happened",
+   "title": "Lacy's Wildest Reaction Yet | GTA 6 Stream Moment",
+   "layout": "irl",
+   "source": "twitch-clip",
+   "platforms": [
+    "instagram"
+   ],
+   "links": {},
+   "per_platform": {
+    "instagram": {
+     "views": 138,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 138,
    "likes": 0,
    "comments": 1,
    "shares": 0
