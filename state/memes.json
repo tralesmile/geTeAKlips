@@ -1301,5 +1301,46 @@
   "request_id": "9e491e9c91544972a72a42ad301256de",
   "likes": 0,
   "views": 231
+ },
+ {
+  "format": "chat",
+  "topic": "ćale i popravka sam",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Curi voda ispod sudopere"
+   },
+   {
+    "from": "Ćale",
+    "text": "Ne zovi majstora, to je 5 minuta posla"
+   },
+   {
+    "from": "Ja",
+    "text": "Ćale, imaš li ključ za to?"
+   },
+   {
+    "from": "Ćale",
+    "text": "Imam. Samo da ga nađem."
+   },
+   {
+    "from": "Mama",
+    "text": "Evo već tri sata, kuhinja pod vodom"
+   },
+   {
+    "from": "Ćale",
+    "text": "Komšija Mile stiže za 10 minuta. Samo ne govori da sam ga ja zvao."
+   }
+  ],
+  "caption": "5 minuta posla, a kuhinja pod vodom 😂 Svaki ćale ima svog komšiju Mileta u rezervi. Koliko je kod tebe trajalo to \"5 minuta\"?",
+  "comment": "Ko kod vas popravlja stvari? 🅰️ Ćale 🅱️ Komšija Mile",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1796591443,
+  "request_id": "aded9cfeb5f64eeeb9034d3916fc0369"
  }
 ]
