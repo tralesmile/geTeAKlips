@@ -1,39 +1,6 @@
 {
- "updated": 1796566582,
+ "updated": 1796570039,
  "posts": [
-  {
-   "name": "20261129075029_00_kaicenat_clip1429306369_13.mp4",
-   "request_id": "d1bf73a9d33a4e34bcc551974a1d1a97",
-   "posted_at": 1795961511,
-   "streamer": "kaicenat",
-   "hook": "Kai Cenat is giving away PS5s",
-   "title": "Kai Cenat Shows Off Huge PlayStation Giveaway Stack | GTA 6 Stream",
-   "layout": "gameplay",
-   "source": "twitch-clip",
-   "platforms": [
-    "tiktok",
-    "youtube"
-   ],
-   "links": {},
-   "per_platform": {
-    "youtube": {
-     "views": 0,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    },
-    "tiktok": {
-     "views": 630,
-     "likes": 7,
-     "comments": 1,
-     "shares": 1
-    }
-   },
-   "views": 630,
-   "likes": 7,
-   "comments": 2,
-   "shares": 1
-  },
   {
    "name": "20261129074943_00_clix_v2943708948_2417.mp4",
    "request_id": "76959610a4a6465f95e7cdefacbb8aeb",
@@ -1862,13 +1829,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 4252,
+     "views": 4254,
      "likes": 51,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 4252,
+   "views": 4254,
    "likes": 51,
    "comments": 1,
    "shares": 2
@@ -2580,13 +2547,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 10374,
+     "views": 10416,
      "likes": 131,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 10374,
+   "views": 10416,
    "likes": 131,
    "comments": 1,
    "shares": 2
@@ -2776,13 +2743,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 156,
+     "views": 157,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 156,
+   "views": 157,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -2906,13 +2873,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 549,
+     "views": 555,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 549,
+   "views": 555,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -3044,7 +3011,7 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 165,
+     "views": 166,
      "likes": 1,
      "comments": 1,
      "shares": 0
@@ -3056,7 +3023,7 @@
      "shares": 0
     }
    },
-   "views": 445,
+   "views": 446,
    "likes": 4,
    "comments": 2,
    "shares": 0
@@ -3102,13 +3069,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 250,
+     "views": 251,
      "likes": 1,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 250,
+   "views": 251,
    "likes": 1,
    "comments": 0,
    "shares": 0
@@ -3128,13 +3095,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 207,
+     "views": 208,
      "likes": 13,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 207,
+   "views": 208,
    "likes": 13,
    "comments": 0,
    "shares": 0
@@ -3376,14 +3343,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 130,
-     "likes": 3,
+     "views": 241,
+     "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 130,
-   "likes": 3,
+   "views": 241,
+   "likes": 4,
    "comments": 1,
    "shares": 0
   },
@@ -3402,13 +3369,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 27,
+     "views": 31,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 27,
+   "views": 31,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -3428,13 +3395,65 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 138,
+     "views": 140,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 138,
+   "views": 140,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261205232026_00_ljatif_01a247cc-1da8-7ceb-b17f-ca1bb34d8fb8_4656.mp4",
+   "request_id": "065e203c2dd14d649b3603bbbe0c07b4",
+   "posted_at": 1796566288,
+   "streamer": "ljatif",
+   "hook": "Ljatif umro za dve sekunde",
+   "title": "Ljatif umire odmah i ne mo\u017ee da veruje | Ljatif highlights",
+   "layout": "split",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 26,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 26,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261206131046_00_kaicenat_clip2574212138_11.mp4",
+   "request_id": "a8fc466715a24fda9911b0688822cefb",
+   "posted_at": 1796566403,
+   "streamer": "kaicenat",
+   "hook": "Kai Cenat tells Lazy to give it up",
+   "title": "Kai Cenat Roasts Lazy: \"Just Give It Up\" | GTA 6 Stream",
+   "layout": "split",
+   "source": "twitch-clip",
+   "platforms": [
+    "tiktok"
+   ],
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 67,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 67,
    "likes": 0,
    "comments": 1,
    "shares": 0
