@@ -483,6 +483,10 @@ def make_and_post(profile, acct, cfg, mode=None, force_format=None):
     if mode == "bonus" and not is_hot(news):
         print(f"[{profile}] no big reality moment tonight; skipping the bonus meme")
         return False
+    if not force_format and mode == "relatable":
+        # only the 2 formats that work (6 Dec): chat (best), breaking every 3rd post
+        last = [h.get("format") for h in history[-2:]]
+        force_format = "breaking" if last == ["chat", "chat"] else "chat"
     meme = write_meme(cfg, news, history, mode, force_format)
     print(f"[{profile}] meme: {json.dumps(meme, ensure_ascii=False)[:500]}")
     WORK.mkdir(exist_ok=True)

@@ -82,7 +82,7 @@ streamers:
     credit: "Delić"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
+    queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -93,7 +93,7 @@ streamers:
     credit: "Mire"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
+    queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -104,7 +104,7 @@ streamers:
     credit: "Ljatif"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
+    queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -115,7 +115,7 @@ streamers:
     credit: "Zile"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
+    queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -126,7 +126,7 @@ streamers:
     credit: "Lux27"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
+    queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -137,7 +137,7 @@ streamers:
     credit: "Genije"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 2            # feeds @marlog2 (2/day) + yugoslovenko Reels
+    queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -182,9 +182,15 @@ posting:
   timezone: Europe/Skopje
   window_minutes: 45
   profiles:
-    default:                       # Lacy
-      platforms: [tiktok, instagram]   # YouTube gets the daily Top 3 instead (compile.py)
-      times: ["14:07", "17:07", "20:07", "23:07"]   # back to 4/day (6/day got TikTok 0-view posts)
+    default:                       # Lacy: carczarr Instagram (+ YouTube Top 3)
+      # TikTok dropped 6 Dec: carczarr's TikTok is 94% Macedonian -> Balkan account (balkan2)
+      platforms: [instagram]
+      times: ["14:07", "17:07", "20:07", "23:07"]
+    balkan2:                       # carczarr TikTok = 2nd Balkan streamer account (6 Dec)
+      upload_user: default
+      streamers: [delic, mireoriginal, ljatif, zile, lux27, genije]
+      platforms: [tiktok]
+      times: ["15:07", "19:07", "23:07"]
     kai:                           # Kai Cenat
       platforms: [tiktok]          # YouTube gets the daily Top 3 instead
       mirror: {profile: default, platforms: [instagram]}   # also to carczarr IG
@@ -194,7 +200,7 @@ posting:
       platforms: [tiktok]
       # TikTok restricted this new account for posting too much (until Nov 30);
       # restart gently with 2/day
-      times: ["13:07", "19:07"]
+      times: ["13:07", "17:07", "21:07"]   # 3/day since 6 Dec (1,826 avg views)
     tips:                          # Yugoslovenko: original Serbian memes (no clips)
       kind: memes
       platforms: [instagram]
@@ -209,13 +215,13 @@ posting:
       # Pinkove Zvezde (inbox) first; when there's none, Balkan Kick streamer clips
       streamers: [pink, delic, mireoriginal, ljatif, zile, lux27, genije]
       platforms: [instagram]
-      times: ["14:07", "16:07", "20:07", "23:07"]   # memes post at 13/18/22
+      times: ["16:07", "20:07"]   # 2/day since 6 Dec; memes post at 13/18/22
     dom:                           # Biciklom: Dom + Clix (83% US viewers)
       # (Lacy removed 2 Dec: his clips got 2-5 views here; TikTok hid them)
       platforms: [tiktok]          # YouTube gets the daily Top 3 instead
       mirror: {profile: default, platforms: [instagram]}   # also to carczarr IG
       # US prime time: 1pm-9pm New York (Skopje = New York + 6 h)
-      times: ["19:07", "21:07", "23:07", "01:07", "03:07"]
+      times: ["21:07", "23:07", "01:07"]   # 3/day since 6 Dec (3pm-7pm New York)
 
 # Yugoslovenko meme page (profile "tips"): original memes about trending
 # reality-TV news. No TV footage is used; Claude writes the joke, we design it.

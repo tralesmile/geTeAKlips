@@ -191,7 +191,13 @@ def pick_clips(transcript, cfg, credit, duration, window_start=0.0, n=None, hint
                    "'GTA 6' rules unless they really play GTA. Write hook, title, comment and "
                    "caption in Serbian latinica (no Cyrillic), natural Balkan slang, the way a "
                    "Balkan meme page would. Hook max 7 words and names the streamer, e.g. "
-                   "'Delić nije očekivao ovo' or 'Ljatif izgubio živce'.")
+                   "'Delić nije očekivao ovo' or 'Ljatif izgubio živce'. What goes viral with this "
+                   "audience: MONEY (big wins, losing money, prices, debts), getting robbed or "
+                   "scammed, arguments and fights, women/relationship drama and shocked "
+                   "reactions. Strongly prefer those moments; skip quiet ones (eating, "
+                   "showering, waiting, menus). Our best hooks so far: 'Ljatif opet opljačkan "
+                   "usred snimanja', 'Zile ostao bez teksta zbog love', 'Mire se posvađao oko "
+                   "tuđe žene'.")
     resp = requests.post(
         "https://api.anthropic.com/v1/messages",
         headers={"x-api-key": os.environ["ANTHROPIC_API_KEY"],

@@ -184,6 +184,11 @@ def upload(group, video, picks, cfg):
                   ("categoryId", "20"), ("thumb_offset", "1000")],
             files={"video": (video.name, f, "video/mp4")}, timeout=900)
     print(f"[top3 {who}] {r.status_code} {r.text[:400]}")
+    if r.status_code < 300:       # into state/posts.json so the daily stats track its views
+        from .post import log_post
+        log_post(video.name.replace(".mp4", f"_{time.strftime('%Y%m%d')}.mp4"),
+                 {"streamer": f"top3-{group['upload_user']}", "title": title,
+                  "hook": title, "layout": "top3"}, r, ["youtube"])
     return r.status_code < 300
 
 
@@ -197,7 +202,15 @@ def main():
     except Exception:
         done = {}
     now = time.time()
-    today = time.strftime("%Y-%m-%d")
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    local = datetime.now(ZoneInfo(cfg["posting"].get("timezone", "UTC")))
+    today = local.strftime("%Y-%m-%d")
+    # The backup timer starts this every hour: only post between 21:00 and 23:59 Skopje
+    if not (21 <= local.hour <= 23) and os.environ.get("FORCE") != "1" \
+            and os.environ.get("DRY_RUN") != "1":
+        print(f"[top3] {local:%H:%M}: Top 3 goes out between 21:00 and 23:59; not now")
+        return
     names = {a["name"] for a in all_assets}
     for g in groups:
         key = g["upload_user"]
