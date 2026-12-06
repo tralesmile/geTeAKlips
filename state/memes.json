@@ -925,7 +925,7 @@
   "posted_at": 1796159499,
   "request_id": "d6083758511b47748e8d51105c12fd09",
   "likes": 2,
-  "views": 246
+  "views": 247
  },
  {
   "format": "breaking",
@@ -1103,7 +1103,7 @@
   "posted_at": 1796386538,
   "request_id": "e63cf5e341e9435abb18c46a45f8f97f",
   "likes": 0,
-  "views": 156
+  "views": 157
  },
  {
   "format": "chat",
@@ -1189,7 +1189,7 @@
   "posted_at": 1796472918,
   "request_id": "a23c0d44932c4baab655f6157b7d1934",
   "likes": 0,
-  "views": 251
+  "views": 252
  },
  {
   "format": "chat",
@@ -1300,48 +1300,6 @@
   "posted_at": 1796559305,
   "request_id": "9e491e9c91544972a72a42ad301256de",
   "likes": 0,
-  "views": 203
- },
- {
-  "format": "chat",
-  "topic": "baba i poklon za maturu",
-  "label": "PORODICA",
-  "text": "",
-  "title": "",
-  "items": [],
-  "slides": [],
-  "chat": [
-   {
-    "from": "Baba",
-    "text": "Sine, sutra dolazim kod tebe, ne kuvaj ništa"
-   },
-   {
-    "from": "Ja",
-    "text": "Super babo, nema potrebe da nosiš ništa"
-   },
-   {
-    "from": "Baba",
-    "text": "Naravno, ništa ne nosim"
-   },
-   {
-    "from": "Ja",
-    "text": "Hvala ti"
-   },
-   {
-    "from": "Baba",
-    "text": "Samo pite, sarmu, kolače i malo sira. To nije ništa."
-   },
-   {
-    "from": "Ja",
-    "text": "Babo, imam dve ruke i jedan frižider"
-   }
-  ],
-  "jokes": [],
-  "caption": "Baba kaže da ništa ne nosi, a stiže kao kamion za snabdevanje 😭🥧 Šta je tvoja baba poslednje donela kad je rekla 'ništa'?",
-  "comment": "Šta baba najčešće donese 'samo malo'? 🅰️ pitu ili 🅱️ ceo ručak?",
-  "as_reel": true,
-  "mode": "relatable",
-  "posted_at": 1796577202,
-  "request_id": "0c43d668447f4d05a349622b1572a0bd"
+  "views": 216
  }
 ]
