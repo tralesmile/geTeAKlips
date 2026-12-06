@@ -883,6 +883,28 @@
    ],
    "id": "1796569850",
    "date": "2026-12-06"
+  },
+  {
+   "league": "Liga 1 (Francuska)",
+   "home": "Marseille",
+   "away": "Nice",
+   "kickoff": "20:45",
+   "tip": "GG",
+   "tip_name": "Oba tima daju gol",
+   "confidence": 4,
+   "reasons": [
+    "Forma: Marseille 21 bod, Nice 20; Nice pobedio Troyes 4-1 (Wahi hat-trik)",
+    "Marseille kod kuće daje 15 golova u 6 mečeva, ali je primio 11 – ima rupa",
+    "Izostaju Cornelius i Emerson (Marseille); Nice bez Diopa, Kondogbia pod znakom pitanja"
+   ],
+   "caption": "Derbi Mediterana na Velodromu: Marseille je jak kod kuće i puno daje, ali prima golove i bez dvojice odbrambenih igrača. Nice dolazi sa 4-1 pobedom i Wahijem u formi, pa je teško očekivati da gost ostane bez gola. Naš tip je GG. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.whoscored.com/articles/7svFTR4TLU6HNYbNb9z1cA/show/cng111-20261206-marseille-vs-nice-prediction-1796557869",
+    "https://sportnewsafrica.com/en/news/amine-gouiri-against-elye-wahi-the-stakes-team-news-and-three-keys-to-marseille-v-nice/",
+    "https://www.football.com/gh/news/166142"
+   ],
+   "id": "1796580733",
+   "date": "2026-12-06"
   }
  ]
 }
