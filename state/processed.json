@@ -729,6 +729,16 @@
       ],
       "result": "ok:2",
       "at": "2026-12-07 18:51"
+    },
+    {
+      "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
+      "streamer": "genije",
+      "window": [
+        43437,
+        48837
+      ],
+      "result": "ok:0",
+      "at": "2026-12-07 19:19"
     }
   ],
   "progress": {
