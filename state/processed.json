@@ -639,6 +639,56 @@
       ],
       "result": "error:download came back empty after retries",
       "at": "2026-12-07 12:14"
+    },
+    {
+      "id": "01a1e5f4-3fc0-741a-8561-ee66278a7fc7",
+      "streamer": "delic",
+      "window": [
+        4108,
+        9508
+      ],
+      "result": "ok:2",
+      "at": "2026-12-07 12:37"
+    },
+    {
+      "id": "01a246ab-2518-7c01-a2d1-0bcb21844972",
+      "streamer": "mireoriginal",
+      "window": [
+        1426,
+        6826
+      ],
+      "result": "ok:2",
+      "at": "2026-12-07 12:51"
+    },
+    {
+      "id": "01a247cc-1da8-7ceb-b17f-ca1bb34d8fb8",
+      "streamer": "ljatif",
+      "window": [
+        0,
+        4656
+      ],
+      "result": "ok:2",
+      "at": "2026-12-07 13:01"
+    },
+    {
+      "id": "01a24ba5-1dd0-7be1-b5ec-880d7bbe9aa8",
+      "streamer": "zile",
+      "window": [
+        31108,
+        36508
+      ],
+      "result": "ok:2",
+      "at": "2026-12-07 13:21"
+    },
+    {
+      "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
+      "streamer": "genije",
+      "window": [
+        75837,
+        81237
+      ],
+      "result": "error:download came back empty after retries",
+      "at": "2026-12-07 13:27"
     }
   ],
   "progress": {
@@ -1055,7 +1105,8 @@
     "tw:576584322",
     "tw:4181106509",
     "tw:2832153335",
-    "tw:2485427882"
+    "tw:2485427882",
+    "tw:2244379503"
   ],
   "moment_windows": {
     "v2934866208": [
@@ -3063,6 +3114,12 @@
       ]
     ],
     "clip2485427882": [
+      [
+        0.0,
+        60.0
+      ]
+    ],
+    "clip2244379503": [
       [
         0.0,
         60.0
