@@ -1,46 +1,6 @@
 {
- "updated": 1796649319,
+ "updated": 1796651599,
  "posts": [
-  {
-   "name": "20261130105642_01_lacy_v2944697080_3853.mp4",
-   "request_id": "135ec3981902496097f9dcbf4680ab6f",
-   "posted_at": 1796044318,
-   "streamer": "lacy",
-   "hook": "Lacy watches a guy go completely insane",
-   "title": "Lacy Can't Believe What He Just Watched in GTA 6",
-   "layout": "irl",
-   "source": "twitch-vod",
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "links": {},
-   "per_platform": {
-    "youtube": {
-     "views": 0,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    },
-    "instagram": {
-     "views": 173,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    },
-    "tiktok": {
-     "views": 132,
-     "likes": 3,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 305,
-   "likes": 3,
-   "comments": 3,
-   "shares": 0
-  },
   {
    "name": "20261130105908_01_kaicenat_clip1072907504_3.mp4",
    "request_id": "04953622ec0d46fcbd40932bd0dfc032",
@@ -1445,13 +1405,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 4390,
+     "views": 4391,
      "likes": 53,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 4390,
+   "views": 4391,
    "likes": 53,
    "comments": 1,
    "shares": 2
@@ -2163,13 +2123,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 10862,
+     "views": 10868,
      "likes": 138,
      "comments": 1,
      "shares": 3
     }
    },
-   "views": 10862,
+   "views": 10868,
    "likes": 138,
    "comments": 1,
    "shares": 3
@@ -2685,13 +2645,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 268,
+     "views": 269,
      "likes": 2,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 268,
+   "views": 269,
    "likes": 2,
    "comments": 0,
    "shares": 0
@@ -2985,13 +2945,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 263,
+     "views": 264,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 263,
+   "views": 264,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -3037,14 +2997,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 479,
-     "likes": 1,
+     "views": 490,
+     "likes": 2,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 479,
-   "likes": 1,
+   "views": 490,
+   "likes": 2,
    "comments": 1,
    "shares": 1
   },
@@ -3063,13 +3023,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 632,
+     "views": 633,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 632,
+   "views": 633,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -3089,13 +3049,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 174,
+     "views": 175,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 174,
+   "views": 175,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -3141,13 +3101,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 2542,
+     "views": 2590,
      "likes": 18,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 2542,
+   "views": 2590,
    "likes": 18,
    "comments": 1,
    "shares": 0
@@ -3193,13 +3153,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 131,
+     "views": 133,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 131,
+   "views": 133,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -3297,13 +3257,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 301,
+     "views": 313,
      "likes": 6,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 301,
+   "views": 313,
    "likes": 6,
    "comments": 1,
    "shares": 0
@@ -3459,14 +3419,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 68,
-     "likes": 3,
+     "views": 108,
+     "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 68,
-   "likes": 3,
+   "views": 108,
+   "likes": 4,
    "comments": 1,
    "shares": 0
   },
@@ -3485,14 +3445,40 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 35,
+     "views": 62,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 35,
+   "views": 62,
    "likes": 1,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261207105548_00_lacy_clip2832153335_0.mp4",
+   "request_id": "9d7a89b4c0d4416685d98ee8d6bb01db",
+   "posted_at": 1796649215,
+   "streamer": "lacy",
+   "hook": "Lacy corrects chat on live stream",
+   "title": "Lacy Corrects Chat: Kills vs Eliminations | GTA 6 Stream",
+   "layout": "irl",
+   "source": "twitch-clip",
+   "platforms": [
+    "instagram"
+   ],
+   "links": {},
+   "per_platform": {
+    "instagram": {
+     "views": 84,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 84,
+   "likes": 0,
    "comments": 1,
    "shares": 0
   }
