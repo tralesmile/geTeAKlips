@@ -319,7 +319,9 @@ def main():
             # some sites (Kick) give the length only in the channel listing
             duration = info["duration"] or vod.get("duration") or 0
             window = next_window(vod, duration, progress, cfg) if duration else None
-            if not window and manual and duration:
+            # Balkan streamers (language set): also work back through older parts
+            # of their last streams, otherwise there aren't enough clips for 8 slots
+            if not window and (manual or streamer.get("language")) and duration:
                 # hand-added VODs are finished streams: once the newest part is
                 # done, keep going backwards chunk by chunk (older parts)
                 window = earlier_window(vod, duration, state, cfg)
