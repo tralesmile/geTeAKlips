@@ -709,6 +709,16 @@
       ],
       "result": "error:download came back empty after retries",
       "at": "2026-12-07 16:44"
+    },
+    {
+      "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
+      "streamer": "genije",
+      "window": [
+        54237,
+        59637
+      ],
+      "result": "error:download came back empty after retries",
+      "at": "2026-12-07 17:21"
     }
   ],
   "progress": {
@@ -1130,7 +1140,9 @@
     "tw:36968922",
     "tw:2565054738",
     "tw:2611696225",
-    "tw:782971073"
+    "tw:782971073",
+    "tw:935969942",
+    "tw:467433889"
   ],
   "moment_windows": {
     "v2934866208": [
@@ -3171,6 +3183,18 @@
       [
         1996.5,
         2095.0
+      ]
+    ],
+    "clip935969942": [
+      [
+        0.0,
+        60.0
+      ]
+    ],
+    "clip467433889": [
+      [
+        0.0,
+        30.0
       ]
     ]
   }
