@@ -957,6 +957,29 @@
    ],
    "id": "1796656287",
    "date": "2026-12-07"
+  },
+  {
+   "league": "Serie A",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "kickoff": "20:45",
+   "tip": "1X",
+   "tip_name": "Fiorentina neće izgubiti (pobeda domaćina ili remi)",
+   "confidence": 3,
+   "reasons": [
+    "Cagliari bez pobede u 4 gostovanja i bez gola više od 200 minuta",
+    "Fiorentina neporažena u 10 od poslednjih 11 duela sa Cagliarijem u Serie A",
+    "Cagliari bez Koflera i Mine u odbrani; Viole fale Viery i Pongracic"
+   ],
+   "caption": "Fiorentina je na dnu tabele i još nema pobedu kao domaćin, ali Cagliari je u padu: četiri uzastopna gostujuća poraza i više od 200 minuta bez gola. Gosti su i bez Koflera i Mine u odbrani, a Viola je istorijski neporažena u 10 od 11 duela. Zato je 1X sigurniji izbor od čiste pobede domaćina. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.eurosport.it/calcio/serie-a/2026-2027/fiorentina-cagliari-probabili-formazioni-statistiche-quando-e-dove-vederla_sto23361252/story.shtml",
+    "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-cagliari-prediction-team-news-lineups_610583.html",
+    "https://footballwhispers.com/blog/fiorentina-vs-cagliari-prediction-7-12-2026/",
+    "https://www.tuttosport.com/news/calcio/serie-a/2026/12/05-153049375/fiorentina-cagliari_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming"
+   ],
+   "id": "1796667123",
+   "date": "2026-12-07"
   }
  ]
 }
