@@ -859,7 +859,9 @@
     "https://www.whoscored.com/articles/VydFNKcT50G776CC2WnIKw/show/cng111-20261206-ac-milan-vs-parma-prediction-1796557810"
    ],
    "id": "1796559357",
-   "date": "2026-12-06"
+   "date": "2026-12-06",
+   "won": false,
+   "score": "1:0"
   },
   {
    "league": "Premier liga",
@@ -882,7 +884,9 @@
     "https://www.skysports.com/football-scores-fixtures"
    ],
    "id": "1796569850",
-   "date": "2026-12-06"
+   "date": "2026-12-06",
+   "won": true,
+   "score": "1:1"
   },
   {
    "league": "Liga 1 (Francuska)",
@@ -904,7 +908,32 @@
     "https://www.football.com/gh/news/166142"
    ],
    "id": "1796580733",
-   "date": "2026-12-06"
+   "date": "2026-12-06",
+   "won": false,
+   "score": "1:0"
+  },
+  {
+   "league": "Španija - La Liga",
+   "home": "Sevilja",
+   "away": "Malaga",
+   "kickoff": "21:00",
+   "tip": "1",
+   "tip_name": "Pobeda domaćina (Sevilja)",
+   "confidence": 4,
+   "reasons": [
+    "Sevilja je peta sa 22 boda, Malaga poslednja sa 5 i bez pobede u 14 kola",
+    "Malaga je izgubila svih 7 gostujućih mečeva, Sevilja dala 12 golova u 2 utakmice",
+    "Malaga ne pobeđuje na Pisuanu od 2012, a gostima nedostaju Lobete i Ochoa"
+   ],
+   "caption": "Sevilja je peta na tabeli i dolazi posle dve uverljive pobede (4-2 i 8-1) sa 12 golova. Malaga je poslednja, bez pobede posle 14 kola i bez gostujuće pobede u sezoni. Kvota oko 1.45 deluje realno za pobedu domaćina. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.whoscored.com/matches/1994036/preview/spain-laliga-2026-2027-sevilla-malaga",
+    "https://theplayoffs.news/en/sevilla-vs-malaga-prediction-la-liga/",
+    "https://www.football.com/ng/news/166524",
+    "https://www.sportsmole.co.uk/football/sevilla/preview/sevilla-vs-malaga-prediction-team-news-lineups_610607.html"
+   ],
+   "id": "1796645811",
+   "date": "2026-12-07"
   }
  ]
 }
