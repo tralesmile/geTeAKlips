@@ -944,7 +944,7 @@
   "posted_at": 1796213773,
   "request_id": "97a393cfefce4bcabf2d1fe2ff990237",
   "likes": 3,
-  "views": 296
+  "views": 297
  },
  {
   "format": "chat",
@@ -1059,7 +1059,7 @@
   "posted_at": 1796318006,
   "request_id": "a9f0cffd562449f4a2a8536f37302e0f",
   "likes": 1,
-  "views": 466
+  "views": 468
  },
  {
   "format": "breaking",
@@ -1103,7 +1103,7 @@
   "posted_at": 1796386538,
   "request_id": "e63cf5e341e9435abb18c46a45f8f97f",
   "likes": 0,
-  "views": 157
+  "views": 158
  },
  {
   "format": "chat",
@@ -1343,7 +1343,7 @@
   "posted_at": 1796591443,
   "request_id": "aded9cfeb5f64eeeb9034d3916fc0369",
   "likes": 0,
-  "views": 209
+  "views": 211
  },
  {
   "format": "breaking",
@@ -1362,48 +1362,6 @@
   "posted_at": 1796645762,
   "request_id": "9241304b736f446687fe767772fa8e5a",
   "likes": 1,
-  "views": 265
- },
- {
-  "format": "chat",
-  "topic": "baba i prva pomoć: rakija",
-  "label": "PORODICA",
-  "text": "",
-  "title": "",
-  "items": [],
-  "slides": [],
-  "chat": [
-   {
-    "from": "Ja",
-    "text": "Boli me grlo, mislim da me hvata prehlada"
-   },
-   {
-    "from": "Baba",
-    "text": "Popij rakiju sa medom"
-   },
-   {
-    "from": "Ja",
-    "text": "Babo, ne pijem, i nije mi baš dobro"
-   },
-   {
-    "from": "Baba",
-    "text": "Onda stavi rakiju na čarapu i spavaj sa čarapom"
-   },
-   {
-    "from": "Ćale",
-    "text": "Meni je ona to davala i za zub i za glavu i za stomak"
-   },
-   {
-    "from": "Baba",
-    "text": "I eto, vidiš da si živ"
-   }
-  ],
-  "label_note": "",
-  "caption": "Rakija: lek, melem i savet za sve boljke od 1389. 😂🥃 Za šta je tebi baba prepisivala rakiju?",
-  "comment": "Šta je kod vas lek za sve? 🅰️ Rakija 🅱️ Čaj od lipe",
-  "as_reel": true,
-  "mode": "relatable",
-  "posted_at": 1796663569,
-  "request_id": "1ff704a94479497985f69e3cee36adf9"
+  "views": 271
  }
 ]
