@@ -3367,45 +3367,19 @@
   }
  },
  {
-  "name": "20261207201047_00_lacy_clip3936169259_7.mp4",
-  "request_id": "b4e132cf4efc4f0eb56fb3619f2ded3c",
-  "posted_at": 1796681483,
-  "streamer": "lacy",
-  "hook": "Lacy did NOT expect this screen",
-  "title": "Lacy Freaks Out Over Surprise Run Twist in GTA 6",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261207135741_00_ljatif_01a247cc-1da8-7ceb-b17f-ca1bb34d8fb8_0.mp4",
-  "request_id": "a4d82a9b96074db8b1d339166373bb83",
-  "posted_at": 1796681542,
-  "streamer": "ljatif",
-  "hook": "Ljatif oplja\u010dkan 17 dana zaredom",
-  "title": "Ljatif puca od muke: isti kom\u0161ija ga raiduje 17 dana zaredom",
-  "layout": "split",
+  "name": "top3_dom_20261207.mp4",
+  "request_id": "e6498d8bfe9b4f75975b83406dd1f128",
+  "posted_at": 1796681747,
+  "streamer": "top3-dom",
+  "hook": "Top 3 Clix & Dom moments of the day \ud83d\ude02 07.12. #shorts",
+  "title": "Top 3 Clix & Dom moments of the day \ud83d\ude02 07.12. #shorts",
+  "layout": "top3",
   "source": null,
   "platforms": [
-   "tiktok"
+   "youtube"
   ],
-  "links": {}
- },
- {
-  "name": "20261207171330_00_clix_clip935969942_3.mp4",
-  "request_id": "192b3291e74a41b38ab577484b1ec7a4",
-  "posted_at": 1796681607,
-  "streamer": "clix",
-  "hook": "Clix pays your rent for a year",
-  "title": "Clix Offers To Pay Rent For A Year In GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=C_fA4Ek3W1I"
+  }
  }
 ]
