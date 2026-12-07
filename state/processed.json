@@ -629,6 +629,16 @@
       ],
       "result": "ok:2",
       "at": "2026-12-07 02:21"
+    },
+    {
+      "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
+      "streamer": "genije",
+      "window": [
+        81237,
+        86637
+      ],
+      "result": "error:download came back empty after retries",
+      "at": "2026-12-07 12:14"
     }
   ],
   "progress": {
@@ -685,7 +695,8 @@
     "01a246e2-7540-744b-b733-a6101b3b0acb": 36281.0,
     "01a245d8-8ef0-7d45-b852-0b9dcf406f5b": 87305.0,
     "01a24a3c-eec8-7219-9272-09c7d941cef3": 15227.0,
-    "01a24ba5-1dd0-7be1-b5ec-880d7bbe9aa8": 41908.0
+    "01a24ba5-1dd0-7be1-b5ec-880d7bbe9aa8": 41908.0,
+    "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f": 86637.0
   },
   "moments_done": [
     "tw:4107031754",
