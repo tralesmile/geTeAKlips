@@ -267,11 +267,45 @@ def inbox(cfg, pcfg):
     return made
 
 
+def from_links(cfg, pcfg):
+    """Episodes you give as links (pink.videos in config): clip each one once into
+    many moments, so it lasts for days (e.g. 14 clips = 7 days at 2 a day)."""
+    state = load_state()
+    done = state.setdefault("links_done", [])
+    made = 0
+    for v in pcfg.get("videos") or []:
+        url, n = (v, 14) if isinstance(v, str) else (v["url"], v.get("clips", 14))
+        if url in done:
+            continue
+        folder = WORK / "pink"
+        folder.mkdir(parents=True, exist_ok=True)
+        raw = folder / "episode.mp4"
+        print(f"[pink] link: {url} -> {n} clips")
+        try:
+            run(ytdlp_base() + ["-f", "bv*[height<=720]+ba/b[height<=720]/b",
+                                "--merge-output-format", "mp4", "-o", str(raw), url])
+            info = json.loads(run(ytdlp_base() + ["-J", "--no-playlist", url], capture=True))
+            got = clip_file(raw, info.get("title", "Pinkove zvezde"), url,
+                            info.get("id", "link"), cfg, pcfg, n)
+        except Exception as e:
+            print(f"[pink] link {url} failed: {str(e)[-500:]}", file=sys.stderr)
+            got = 0
+        raw.unlink(missing_ok=True)
+        if got:
+            done.append(url)
+            made += got
+        save_state(state)
+    return made
+
+
 def main():
     cfg = load_config()
     pcfg = cfg.get("pink") or {}
     if not pcfg.get("enabled", True):
         return
+    made_links = from_links(cfg, pcfg)
+    if made_links:
+        print(f"[pink] {made_links} clips from your links")
     made_inbox = inbox(cfg, pcfg)       # your uploads first (no YouTube needed)
     if made_inbox:
         print(f"[pink] {made_inbox} clips from the inbox")

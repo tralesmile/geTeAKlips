@@ -180,8 +180,13 @@ def save_turns(turns):
     POSTING_STATE.write_text(json.dumps({"profiles": turns}, indent=1))
 
 
-def pick_clip(clips, names, last=None):
-    """Take turns between this account's streamers; post each one's newest clip."""
+def pick_clip(clips, names, last=None, priority=()):
+    """Take turns between this account's streamers; post each one's newest clip.
+    Streamers in `priority` (e.g. Pinkove Zvezde) always go first when they have one."""
+    for who in priority:
+        mine = [c for c in clips if clip_streamer(c) == who]
+        if mine:
+            return sorted(mine, key=lambda c: c)[0]     # oldest first: in episode order
     start = names.index(last) + 1 if last in names else 0
     for k in range(len(names)):
         who = names[(start + k) % len(names)]
@@ -269,7 +274,8 @@ def profiles(cfg):
                      "upload_user": p.get("upload_user", name),
                      # extra slots that post only to extra_platforms (no mirror)
                      "extra_times": p.get("extra_times", []),
-                     "extra_platforms": p.get("extra_platforms", [])}
+                     "extra_platforms": p.get("extra_platforms", []),
+                     "priority": p.get("priority", [])}
     if not out:  # old single-account config
         out[posting.get("upload_post_user", "default")] = {
             "platforms": posting.get("platforms", []), "times": posting.get("times", []),
@@ -374,7 +380,8 @@ def post_one(profile, acct, cfg, assets, turns):
         return False  # nothing taken from the clip queue
     names = {a["name"] for a in assets}
     clips = [a["name"] for a in assets if a["name"].endswith(".mp4")]
-    name = pick_clip(clips, acct["streamers"], turns.get(profile, {}).get("last"))
+    name = pick_clip(clips, acct["streamers"], turns.get(profile, {}).get("last"),
+                     acct.get("priority", []))
     if not name:
         print(f"[{profile}] no clips waiting for {', '.join(acct['streamers'])}")
         return False
