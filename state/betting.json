@@ -934,6 +934,29 @@
    ],
    "id": "1796645811",
    "date": "2026-12-07"
+  },
+  {
+   "league": "Škotska Premijer liga",
+   "home": "Hibernian",
+   "away": "Rangers",
+   "kickoff": "21:00",
+   "tip": "2",
+   "tip_name": "Pobeda gosta (Rangers)",
+   "confidence": 4,
+   "reasons": [
+    "Rangers: 14 pobeda u poslednjih 16 mečeva, neporaženi u 8 gostovanja",
+    "Hibs izgubio 6 od 8 kod kuće, bez suspendovanog Newella i petorice povređenih",
+    "Hibs je u avgustu slavio 2-1, ali Rangers je 2. sa 39 bodova naspram 17"
+   ],
+   "caption": "Rangers stiže na Easter Road kao jedini tim lige bez poraza u gostima, a Hibs je kod kuće u velikim problemima i bez Newella. Hibs jeste pobedio Rangers u avgustu, ali razlika u formi i kvalitetu je sada velika. Igrate li i vi pobedu gosta?",
+   "sources": [
+    "https://www.sportsmole.co.uk/football/hibernian/preview/hibernian-vs-rangers-prediction-team-news-lineups_610588.html",
+    "https://www.football.com/gh/news/166619",
+    "https://footballwhispers.com/blog/hibernian-vs-rangers-prediction-07-12-2026/",
+    "https://www.skysports.com/football-scores-fixtures"
+   ],
+   "id": "1796656287",
+   "date": "2026-12-07"
   }
  ]
 }
