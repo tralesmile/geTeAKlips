@@ -933,7 +933,9 @@
     "https://www.sportsmole.co.uk/football/sevilla/preview/sevilla-vs-malaga-prediction-team-news-lineups_610607.html"
    ],
    "id": "1796645811",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "won": true,
+   "score": "6:1"
   },
   {
    "league": "Škotska Premijer liga",
@@ -956,7 +958,9 @@
     "https://www.skysports.com/football-scores-fixtures"
    ],
    "id": "1796656287",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "won": true,
+   "score": "1:2"
   },
   {
    "league": "Serie A",
@@ -979,7 +983,32 @@
     "https://www.tuttosport.com/news/calcio/serie-a/2026/12/05-153049375/fiorentina-cagliari_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming"
    ],
    "id": "1796667123",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "won": true,
+   "score": "3:1"
+  },
+  {
+   "league": "Liga šampiona",
+   "home": "Bajern Minhen",
+   "away": "Slavia Prag",
+   "kickoff": "21:00",
+   "tip": "1 & 2+",
+   "tip_name": "Pobeda Bajerna i ukupno 2+ gola na meču",
+   "confidence": 4,
+   "reasons": [
+    "Slavia je 35. od 36 timova, ima 1 bod i 12 gostovanja u LŠ bez pobede",
+    "Bajern ima 40 mečeva bez poraza kao domaćin u grupnoj fazi LŠ (rekord)",
+    "Fale Kejn, Musiala i Nojer, ali Bajern ima 13 golova u 5 kola LŠ"
+   ],
+   "caption": "Bajern posle poraza u Lilu mora pobedu da bi ostao u igri za direktan plasman u osminu finala, a gostuje im Slavia, pretposlednja na tabeli bez gostujuće pobede u LŠ. Kejn i Musiala su van stroja, ali Bajern na Alijanc areni skoro nikad ne gubi, a Slavia prima mnogo golova. Tip je pobeda domaćina uz 2+ gola. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-fc-bayern-vs.-slavia-prague-cl-md-6",
+    "https://www.sportskeeda.com/football/bayern-munich-vs-slavia-praha-prediction-betting-tips-december-8th-2026",
+    "https://www.whoscored.com/matches/2029112/preview/europe-champions-league-2026-2027-bayern-munich-slavia-prague",
+    "https://tips.gg/article/bayern-munich-vs-slavia-prague-08-12-2026/"
+   ],
+   "id": "1796732159",
+   "date": "2026-12-08"
   }
  ]
 }
