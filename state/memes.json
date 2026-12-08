@@ -1362,7 +1362,7 @@
   "posted_at": 1796645762,
   "request_id": "9241304b736f446687fe767772fa8e5a",
   "likes": 1,
-  "views": 322
+  "views": 330
  },
  {
   "format": "chat",
@@ -1410,47 +1410,6 @@
   "posted_at": 1796732108,
   "request_id": "0e0b47d57ff14595af60b52ffbcb2263",
   "likes": 1,
-  "views": 236
- },
- {
-  "format": "chat",
-  "topic": "baba i grožđe za zimnicu",
-  "label": "PORODICA",
-  "text": "",
-  "title": "",
-  "items": [],
-  "slides": [],
-  "chat": [
-   {
-    "from": "Baba",
-    "text": "Sine, dolazi li ko u nedelju?"
-   },
-   {
-    "from": "Ja",
-    "text": "Babo, dolazim ja, ali samo na ručak, imam obaveze posle"
-   },
-   {
-    "from": "Baba",
-    "text": "Ma dobro, samo dođi. Ništa ne kuvam."
-   },
-   {
-    "from": "Ja",
-    "text": "Ok, onda ću pojesti nešto pre"
-   },
-   {
-    "from": "Baba",
-    "text": "Nemoj, nemoj. Ništa ne kuvam, samo malo sarmice, pite, supe i pečenje."
-   },
-   {
-    "from": "Ja",
-    "text": "Babo, to je cela slava"
-   }
-  ],
-  "caption": "Baba \"ništa ne kuva\", a stol se lomi 😭🍲 Pošalji ovo baki koja uvek kaže da ništa nije spremila! Koliko vas odlazi kući gladno? Niko 😂",
-  "comment": "Koliko jela baba spremi kad kaže \"ništa ne kuvam\"? 🅰️ 3-4 jela ili 🅱️ ceo stol 🍽️",
-  "as_reel": true,
-  "mode": "relatable",
-  "posted_at": 1796749979,
-  "request_id": "816102f8a8e44917894dd63c427464d6"
+  "views": 237
  }
 ]
