@@ -1,72 +1,6 @@
 {
- "updated": 1796760851,
+ "updated": 1796764456,
  "posts": [
-  {
-   "name": "20261201181101_00_kaicenat_v2945762113_1096.mp4",
-   "request_id": "32c78832f0784af5934d521f0724ef39",
-   "posted_at": 1796155982,
-   "streamer": "kaicenat",
-   "hook": "Kai Cenat freestyles for 50 gifted subs",
-   "title": "Kai Cenat Drops a Freestyle Live on Stream in GTA 6",
-   "layout": "irl",
-   "source": "twitch-vod",
-   "platforms": [
-    "tiktok",
-    "youtube"
-   ],
-   "links": {},
-   "per_platform": {
-    "youtube": {
-     "views": 0,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    },
-    "tiktok": {
-     "views": 669,
-     "likes": 9,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 669,
-   "likes": 9,
-   "comments": 2,
-   "shares": 0
-  },
-  {
-   "name": "20261201121300_01_clix_clip516355024_0.mp4",
-   "request_id": "c80b391dcab74651ab8948caf0af3a3d",
-   "posted_at": 1796156103,
-   "streamer": "clix",
-   "hook": "Clix cannot believe what just happened",
-   "title": "Clix Gets Confused Mid-Chaos in GTA 6",
-   "layout": "split",
-   "source": "twitch-clip",
-   "platforms": [
-    "tiktok",
-    "youtube"
-   ],
-   "links": {},
-   "per_platform": {
-    "youtube": {
-     "views": 0,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    },
-    "tiktok": {
-     "views": 399,
-     "likes": 5,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 399,
-   "likes": 5,
-   "comments": 2,
-   "shares": 0
-  },
   {
    "name": "20261201202803_00_lacy_clip3167696967_3.mp4",
    "request_id": "54ad3835b86c49a28b6d9e2f79c465f7",
@@ -254,13 +188,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1074,
+     "views": 1076,
      "likes": 16,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1074,
+   "views": 1076,
    "likes": 16,
    "comments": 1,
    "shares": 0
@@ -313,13 +247,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 184,
+     "views": 185,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 184,
+   "views": 185,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -450,13 +384,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 789,
+     "views": 790,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 789,
+   "views": 790,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -698,13 +632,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 487,
+     "views": 488,
      "likes": 5,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 487,
+   "views": 488,
    "likes": 5,
    "comments": 1,
    "shares": 2
@@ -750,13 +684,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 4537,
+     "views": 4541,
      "likes": 57,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 4537,
+   "views": 4541,
    "likes": 57,
    "comments": 1,
    "shares": 2
@@ -946,13 +880,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1294,
+     "views": 1295,
      "likes": 14,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 1294,
+   "views": 1295,
    "likes": 14,
    "comments": 1,
    "shares": 1
@@ -1272,13 +1206,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 925,
+     "views": 926,
      "likes": 17,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 925,
+   "views": 926,
    "likes": 17,
    "comments": 1,
    "shares": 0
@@ -1468,15 +1402,15 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 11295,
-     "likes": 141,
-     "comments": 1,
+     "views": 11313,
+     "likes": 142,
+     "comments": 2,
      "shares": 3
     }
    },
-   "views": 11295,
-   "likes": 141,
-   "comments": 1,
+   "views": 11313,
+   "likes": 142,
+   "comments": 2,
    "shares": 3
   },
   {
@@ -1794,13 +1728,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 620,
+     "views": 621,
      "likes": 6,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 620,
+   "views": 621,
    "likes": 6,
    "comments": 1,
    "shares": 0
@@ -1853,13 +1787,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 206,
+     "views": 207,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 206,
+   "views": 207,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -1905,13 +1839,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 174,
+     "views": 175,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 174,
+   "views": 175,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -1990,13 +1924,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 307,
+     "views": 308,
      "likes": 3,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 307,
+   "views": 308,
    "likes": 3,
    "comments": 0,
    "shares": 0
@@ -2290,13 +2224,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 303,
+     "views": 305,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 303,
+   "views": 305,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -2394,13 +2328,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 183,
+     "views": 184,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 183,
+   "views": 184,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -2446,13 +2380,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 3278,
+     "views": 3291,
      "likes": 23,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 3278,
+   "views": 3291,
    "likes": 23,
    "comments": 1,
    "shares": 0
@@ -2602,13 +2536,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1276,
+     "views": 1279,
      "likes": 14,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1276,
+   "views": 1279,
    "likes": 14,
    "comments": 1,
    "shares": 0
@@ -2658,13 +2592,13 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 1213,
+     "views": 1219,
      "likes": 7,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 1213,
+   "views": 1219,
    "likes": 7,
    "comments": 0,
    "shares": 0
@@ -2790,13 +2724,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 3340,
+     "views": 3354,
      "likes": 41,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 3340,
+   "views": 3354,
    "likes": 41,
    "comments": 1,
    "shares": 2
@@ -2842,13 +2776,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 2787,
+     "views": 2803,
      "likes": 27,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 2787,
+   "views": 2803,
    "likes": 27,
    "comments": 1,
    "shares": 1
@@ -2868,13 +2802,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 869,
+     "views": 873,
      "likes": 9,
      "comments": 1,
      "shares": 5
     }
    },
-   "views": 869,
+   "views": 873,
    "likes": 9,
    "comments": 1,
    "shares": 5
@@ -2946,13 +2880,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 604,
+     "views": 607,
      "likes": 7,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 604,
+   "views": 607,
    "likes": 7,
    "comments": 1,
    "shares": 0
@@ -3050,13 +2984,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 137,
+     "views": 139,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 137,
+   "views": 139,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -3102,13 +3036,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 245,
+     "views": 248,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 245,
+   "views": 248,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -3316,13 +3250,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 456,
+     "views": 457,
      "likes": 11,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 456,
+   "views": 457,
    "likes": 11,
    "comments": 1,
    "shares": 0
@@ -3342,13 +3276,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 217,
+     "views": 240,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 217,
+   "views": 240,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -3368,16 +3302,16 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 20411,
-     "likes": 374,
+     "views": 22193,
+     "likes": 407,
      "comments": 5,
-     "shares": 16
+     "shares": 17
     }
    },
-   "views": 20411,
-   "likes": 374,
+   "views": 22193,
+   "likes": 407,
    "comments": 5,
-   "shares": 16
+   "shares": 17
   },
   {
    "name": "20261208121059_00_lacy_v2952629697_625.mp4",
@@ -3394,13 +3328,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 125,
+     "views": 135,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 125,
+   "views": 135,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -3420,13 +3354,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 332,
+     "views": 393,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 332,
+   "views": 393,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -3446,13 +3380,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 661,
+     "views": 676,
      "likes": 10,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 661,
+   "views": 676,
    "likes": 10,
    "comments": 1,
    "shares": 0
@@ -3472,13 +3406,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 176,
+     "views": 179,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 176,
+   "views": 179,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -3524,14 +3458,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 661,
-     "likes": 5,
+     "views": 843,
+     "likes": 9,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 661,
-   "likes": 5,
+   "views": 843,
+   "likes": 9,
    "comments": 1,
    "shares": 0
   },
@@ -3550,14 +3484,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 291,
-     "likes": 8,
+     "views": 473,
+     "likes": 12,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 291,
-   "likes": 8,
+   "views": 473,
+   "likes": 12,
    "comments": 1,
    "shares": 0
   },
@@ -3576,13 +3510,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 40,
+     "views": 45,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 40,
+   "views": 45,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -3602,13 +3536,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 141,
+     "views": 144,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 141,
+   "views": 144,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -3628,15 +3562,177 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 150,
+     "views": 160,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 150,
+   "views": 160,
    "likes": 0,
    "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261208171326_00_kaicenat_clip2377225276_11.mp4",
+   "request_id": "a211312f827346af91b699f46b4d951e",
+   "posted_at": 1796760681,
+   "streamer": "kaicenat",
+   "hook": "Kai Cenat on the greatest feeling ever",
+   "title": "Kai Cenat Gets Real About Living His Childhood Dream | GTA 6",
+   "layout": "irl",
+   "source": "twitch-clip",
+   "platforms": [
+    "tiktok"
+   ],
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 43,
+     "likes": 1,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 43,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261207212335_01_genije_01a24b0f-dae0-7d87-8b36-00e0aa20aa1f_32637.mp4",
+   "request_id": "aabcd6b7c77a4e82898bb67a476b8827",
+   "posted_at": 1796760768,
+   "streamer": "genije",
+   "hook": "Genije ostao bez plena zbog buga",
+   "title": "Genije ostao bez plena, bag mu pojeo sve",
+   "layout": "gameplay",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 50,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0
+    }
+   },
+   "views": 50,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "name": "20261208171152_00_clix_v2952351504_4344.mp4",
+   "request_id": "133ed977406a4674af4e93aff88f02e9",
+   "posted_at": 1796760823,
+   "streamer": "clix",
+   "hook": "Clix's insane first eval game with Veno",
+   "title": "Clix Teams Up With Veno x Rapid in Insane First Eval Game",
+   "layout": "split",
+   "source": "twitch-vod",
+   "platforms": [
+    "tiktok"
+   ],
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 1,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 1,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "top3_default_20261208.mp4",
+   "request_id": "54cfaf862bc1486a8f0421dfa8da549a",
+   "posted_at": 1796760940,
+   "streamer": "top3-default",
+   "hook": "Top 3 Lacy moments of the day \ud83d\ude02 08.12. #shorts",
+   "title": "Top 3 Lacy moments of the day \ud83d\ude02 08.12. #shorts",
+   "layout": "top3",
+   "source": null,
+   "platforms": [
+    "youtube"
+   ],
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=94ME3mrWzRs"
+   },
+   "per_platform": {
+    "youtube": {
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 2
+    }
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 2
+  },
+  {
+   "name": "top3_kai_20261208.mp4",
+   "request_id": "f13c1c92164f41c2971f55db923a7bc1",
+   "posted_at": 1796760994,
+   "streamer": "top3-kai",
+   "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 08.12. #shorts",
+   "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 08.12. #shorts",
+   "layout": "top3",
+   "source": null,
+   "platforms": [
+    "youtube"
+   ],
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=HJuMv41LPX0"
+   },
+   "per_platform": {
+    "youtube": {
+     "views": 182,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   },
+   "views": 182,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "name": "top3_dom_20261208.mp4",
+   "request_id": "79059f283b37448cb847ef7c10882814",
+   "posted_at": 1796761127,
+   "streamer": "top3-dom",
+   "hook": "Top 3 Clix & Dom moments of the day \ud83d\ude02 08.12. #shorts",
+   "title": "Top 3 Clix & Dom moments of the day \ud83d\ude02 08.12. #shorts",
+   "layout": "top3",
+   "source": null,
+   "platforms": [
+    "youtube"
+   ],
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=e_YIwWMqxc8"
+   },
+   "per_platform": {
+    "youtube": {
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
    "shares": 0
   }
  ]
