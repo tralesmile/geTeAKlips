@@ -809,6 +809,46 @@
       ],
       "result": "ok:2",
       "at": "2026-12-08 17:28"
+    },
+    {
+      "id": "01a1e5f4-3fc0-741a-8561-ee66278a7fc7",
+      "streamer": "delic",
+      "window": [
+        0,
+        4108
+      ],
+      "result": "ok:2",
+      "at": "2026-12-08 19:01"
+    },
+    {
+      "id": "01a23c9a-1688-702d-9ccb-76c76ad4612a",
+      "streamer": "mireoriginal",
+      "window": [
+        9925,
+        15325
+      ],
+      "result": "ok:2",
+      "at": "2026-12-08 19:11"
+    },
+    {
+      "id": "01a242d8-a500-7c68-a8ee-ab4524c4b5bb",
+      "streamer": "ljatif",
+      "window": [
+        786,
+        6186
+      ],
+      "result": "ok:2",
+      "at": "2026-12-08 19:24"
+    },
+    {
+      "id": "01a251aa-c1f8-774f-a573-897d63125fcd",
+      "streamer": "zile",
+      "window": [
+        14814,
+        20214
+      ],
+      "result": "ok:2",
+      "at": "2026-12-08 19:44"
     }
   ],
   "progress": {
