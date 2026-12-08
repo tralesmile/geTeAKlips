@@ -1009,6 +1009,29 @@
    ],
    "id": "1796732159",
    "date": "2026-12-08"
+  },
+  {
+   "league": "Liga šampiona",
+   "home": "Viljareal",
+   "away": "Sabah",
+   "kickoff": "18:45",
+   "tip": "1",
+   "tip_name": "Pobeda domaćina",
+   "confidence": 4,
+   "reasons": [
+    "Viljareal ima 4 pobede zaredom, u 5. kolu je u Pragu slavio 1:0",
+    "Sabah: 4 poraza u 5 mečeva LŠ, bez gostujuće pobede (1:4 od Vikinga)",
+    "Viljareal je 24. i treba bodove; Sabah je bez suspendovanog McCarthyja"
+   ],
+   "caption": "Viljareal je u najboljoj formi sezone, sa 4 pobede zaredom, a igra kod kuće protiv Sabaha. Sabah je izgubio 4 od 5 mečeva u Ligi šampiona i još nema gostujuću pobedu. Domaćinu su potrebni bodovi za plasman u top 24, a kvota na pobedu je oko 1.17-1.20. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.flashscore.es/noticias/futbol-champions-league-26-27-previa-jornada-6-real-madrid-barcelona/8nXamYvJ/",
+    "https://www.press.rs/sport/fudbal/villarreal-i-sabah-u-borbi-za-plej-of-lige-sampiona-vazan-okrsaj-u-la-ceramici",
+    "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html",
+    "https://www.mozzartsport.com/fudbal/vesti/najava-dana-utorak-8-decembar-liga-sampiona-se-uz-mozzart-relax-oprasta-od-2026/560745"
+   ],
+   "id": "1796742650",
+   "date": "2026-12-08"
   }
  ]
 }
