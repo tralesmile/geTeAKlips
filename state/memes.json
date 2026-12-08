@@ -1362,7 +1362,7 @@
   "posted_at": 1796645762,
   "request_id": "9241304b736f446687fe767772fa8e5a",
   "likes": 1,
-  "views": 318
+  "views": 322
  },
  {
   "format": "chat",
@@ -1408,6 +1408,8 @@
   "as_reel": true,
   "mode": "relatable",
   "posted_at": 1796732108,
-  "request_id": "0e0b47d57ff14595af60b52ffbcb2263"
+  "request_id": "0e0b47d57ff14595af60b52ffbcb2263",
+  "likes": 1,
+  "views": 215
  }
 ]
