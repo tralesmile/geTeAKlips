@@ -906,7 +906,7 @@
   "posted_at": 1796145645,
   "request_id": "9cab3122da144f1abd8d7a856d1d6bf6",
   "likes": 0,
-  "views": 209
+  "views": 210
  },
  {
   "format": "tweet",
@@ -1170,7 +1170,7 @@
   "posted_at": 1796418652,
   "request_id": "20ec3fe8e3344f6298bdada15b7e55e2",
   "likes": 0,
-  "views": 144
+  "views": 145
  },
  {
   "format": "breaking",
@@ -1256,7 +1256,7 @@
   "posted_at": 1796505072,
   "request_id": "f07d5fb370ab4f208e8923eca52d1554",
   "likes": 0,
-  "views": 163
+  "views": 165
  },
  {
   "format": "chat",
@@ -1362,6 +1362,6 @@
   "posted_at": 1796645762,
   "request_id": "9241304b736f446687fe767772fa8e5a",
   "likes": 1,
-  "views": 318
+  "views": 322
  }
 ]
