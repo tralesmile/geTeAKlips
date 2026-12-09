@@ -1084,6 +1084,28 @@
    ],
    "id": "1796818509",
    "date": "2026-12-09"
+  },
+  {
+   "league": "Liga šampiona",
+   "home": "Borusija Dortmund",
+   "away": "Inter",
+   "kickoff": "21:00",
+   "tip": "GG",
+   "tip_name": "Oba tima daju gol",
+   "confidence": 4,
+   "reasons": [
+    "Dortmund: GG u 75% utakmica ove sezone, defanziva načeta u Evropi",
+    "Inter: u poslednjih 5 mečeva 4:0 protiv Đenove i dva remija 4:4",
+    "Izostanci: Dortmund bez 10 igrača, Inter bez Bastonija i Čalhanoglua"
+   ],
+   "caption": "Dortmund i Inter stižu sa desetkovanim odbrambenim linijama, a obe ekipe imaju kvalitet napred (Giraši, Lautaro, Esposito). Dortmund je u oba domaća evropska meča imao GG i preko 2.5 golova, a Inter u poslednjim mečevima redovno daje i prima golove. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://footballwhispers.com/blog/borussia-dortmund-vs-inter-milan-prediction-9-12-2026/",
+    "https://theplayoffs.news/en/borussia-dortmund-vs-inter-prediction-champions-league/",
+    "https://thehardtackle.com/round-up/2026/12/09/borussia-dortmund-vs-inter-milan-preview-prediction-probable-lineups-tactics-team-news-key-stats/"
+   ],
+   "id": "1796829211",
+   "date": "2026-12-09"
   }
  ]
 }
