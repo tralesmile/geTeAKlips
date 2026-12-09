@@ -65,9 +65,13 @@ Liga Evrope, Superliga Srbije...). Ne izmišljaj utakmice, rezultate ni povrede:
 koristi samo ono što si našao. Već objavljeni tipovi danas (NE ponavljaj utakmicu):
 {used}
 
-Izaberi JEDNU utakmicu gde imaš najjači argument i JEDAN tip, npr. 1, X, 2, 1X, X2,
-12, GG, NG, 2+, 3+, 0-2, "1 & 3+", "domaćin daje gol"... Biraj realno (ne preteruj
-sa rizikom). Analiza na srpskom, LATINICOM: 3 kratke činjenice (forma, međusobni
+Izaberi JEDNU utakmicu i JEDAN SIGURAN tip. Stranica živi od visokog procenta
+pogodaka, ne od visoke kvote: biraj tipove sa kvotom oko 1.30-1.70, npr. dupla šansa
+(1X, X2), 1-3 golova / 2+ golova kada oba tima daju golove, favorit pobeđuje (1 ili 2)
+samo kad je favorit jasno jači i u formi, "domaćin daje gol". IZBEGAVAJ: X (nerešeno),
+tačan rezultat, kombinacije ("1 & 3+"), 3+ i 4+, autsajdere i utakmice gde je favorit
+oslabljen povredama ili rotacijom. Ako danas posle {earliest} nema dovoljno sigurnog
+tipa, vrati samo {{"skip": true}} - bolje da preskočimo nego da promašimo. Analiza na srpskom, LATINICOM: 3 kratke činjenice (forma, međusobni
 dueli, povrede/izostanci, motivacija), svaka max 90 znakova.
 
 Vrati SAMO JSON:
@@ -165,6 +169,9 @@ def make_and_post(profile, acct, cfg):
         used="\n".join(f"- {t['home']} - {t['away']}" for t in used) or "- (nema)")
     tip = _claude(cfg, prompt)
     print(f"[{profile}] tip: {json.dumps(tip, ensure_ascii=False)[:500]}")
+    if tip.get("skip"):
+        print(f"[{profile}] no safe enough tip right now; skipping this slot")
+        return True
     WORK.mkdir(exist_ok=True)
     img = render(tip, record, b.get("handle", ""), str(WORK / f"tip_{int(time.time())}"))
     lines = [f"⚽ {tip['home']} - {tip['away']} ({tip['league']}, {tip['kickoff']})",

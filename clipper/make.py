@@ -297,6 +297,8 @@ def main():
     base_cfg = cfg
     for streamer in base_cfg["streamers"]:
         cfg = lang_cfg(base_cfg, streamer)
+        if streamer.get("paused"):
+            continue
         # don't count clips that will go stale before the next posting slot
         # (scheduled runs can be hours late), so replacements are made in time
         have = queued_clip_count(streamer["name"],

@@ -37,6 +37,7 @@ streamers:
     hashtags: "#LACY"        # campaign: required hashtag
   - name: clix
     profile: dom
+    paused: true             # 9 Dec: ~150 views/post on Biciklom; not clipped or posted
     campaigns:
       - {label: "Clix", url: "https://whop.com/experiences/exp_KZckYGtrnbujDg/campaigns/985dc674-c75e-44fc-ac87-1b1506324389"}
       - {label: "CORE", url: "https://whop.com/experiences/exp_6DJh0DkDMhATvG/campaigns/2886f500-f062-48dd-a9b4-9de5725f8186", note: "only if 2+ CORE members are in the clip"}
@@ -200,11 +201,11 @@ posting:
       platforms: [tiktok]
       # TikTok restricted this new account for posting too much (until Nov 30);
       # restart gently with 2/day
-      times: ["13:07", "17:07", "21:07"]   # 3/day since 6 Dec (1,826 avg views)
+      times: ["13:07", "16:07", "19:07", "22:07"]   # 4/day since 9 Dec (5,900 avg, 40K hit)
     tips:                          # Yugoslovenko: original Serbian memes (no clips)
       kind: memes
       platforms: [instagram]
-      times: ["13:07", "18:07", "22:07"]
+      times: ["13:07", "16:07", "18:07", "22:07"]
     gtatips:                       # football tips (Serbian) on the gta profile's Instagram
       upload_user: gta
       kind: betting
@@ -216,13 +217,13 @@ posting:
       streamers: [pink, delic, mireoriginal, ljatif, zile, lux27, genije]
       priority: [pink]             # Pinkove Zvezde clips always first
       platforms: [instagram]
-      times: ["16:07", "20:07"]   # 2/day since 6 Dec; memes post at 13/18/22
+      times: ["20:07"]   # 1/day since 9 Dec; memes post at 13/16/18/22
     dom:                           # Biciklom: Dom + Clix (83% US viewers)
       # (Lacy removed 2 Dec: his clips got 2-5 views here; TikTok hid them)
       platforms: [tiktok]          # YouTube gets the daily Top 3 instead
       mirror: {profile: default, platforms: [instagram]}   # also to carczarr IG
       # US prime time: 1pm-9pm New York (Skopje = New York + 6 h)
-      times: ["21:07", "23:07", "01:07"]   # 3/day since 6 Dec (3pm-7pm New York)
+      times: ["21:07", "00:07"]   # Dom only, 2/day since 9 Dec (3pm & 6pm New York)
 
 # Yugoslovenko meme page (profile "tips"): original memes about trending
 # reality-TV news. No TV footage is used; Claude writes the joke, we design it.
@@ -234,7 +235,7 @@ memes:
   # what each posting time is for: relatable = everyday Balkan life, mostly family
   # group-chat memes (best performer); vicevi = swipeable joke carousel.
   # (reality = Zadruga/Elita memes: switched off, they didn't land)
-  slots: {"13:07": relatable, "18:07": relatable, "22:07": relatable}   # vicevi dropped 2 Dec (98 avg views)
+  slots: {"13:07": relatable, "16:07": breaking, "18:07": relatable, "22:07": relatable}   # 9 Dec: +16:07 breaking
   story: true            # also put each meme in the Instagram Story
   reels: true            # post memes as short Reels (chat reveal / zoom / joke by joke)
   vicevi_days: []    # vicevi carousel only on Wednesday and Sunday (Mon=0)
@@ -272,9 +273,13 @@ pink:
 # Daily "Top 3 of the day" YouTube Short per channel (clipper/compile.py,
 # workflow compile.yml, 21:17 Skopje). Plain re-uploads got ~0 views on YouTube.
 youtube_compilations:
-  - {name: "Lacy", upload_user: default, streamers: [lacy],
-     card_sub: "LACY • TOP 3 OF THE DAY", tags: "#lacy #gta6 #streamer #shorts"}
+  # carczarr YouTube (was Lacy, 0 views): Balkan Top 3 in Serbian since 9 Dec
+  - {name: "Balkan strimeri", upload_user: default,
+     streamers: [delic, mireoriginal, ljatif, zile, lux27, genije],
+     title: "Top 3 Balkan strimeri dana 😂 {day} #shorts",
+     card_sub: "BALKAN STRIMERI • TOP 3 DANA", end_big: "1, 2 ILI 3?",
+     end_line: "Koji je najbolji? Piši u komentarima",
+     tags: "#balkan #srbija #strim #kick #smesno #shorts"}
   - {name: "Kai Cenat", upload_user: kai, streamers: [kaicenat],
      card_sub: "KAI CENAT • TOP 3 OF THE DAY", tags: "#kaicenat #streamer #funny #shorts"}
-  - {name: "Clix & Dom", upload_user: dom, streamers: [clix, dom],
-     card_sub: "TOP 3 OF THE DAY", tags: "#clix #gta6 #streamer #shorts"}
+  # Clix & Dom Top 3 stopped 9 Dec (0 views)

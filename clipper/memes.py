@@ -477,6 +477,8 @@ def make_and_post(profile, acct, cfg, mode=None, force_format=None):
     m = cfg.get("memes", {})
     history = load_history()
     mode = mode or pick_mode(cfg)
+    if mode == "breaking":                 # slot that always posts a breaking-news meme
+        mode, force_format = "relatable", force_format or "breaking"
     news = headlines(m.get("queries", ["Zadruga", "Pinkove zvezde", "rijaliti Pink"]),
                      max_age_h=6 if mode == "bonus" else 36) if mode in ("reality", "bonus") else []
     print(f"[{profile}] mode {mode}, {len(news)} headlines")

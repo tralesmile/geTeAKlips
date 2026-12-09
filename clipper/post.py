@@ -281,7 +281,7 @@ def profiles(cfg):
             "platforms": posting.get("platforms", []), "times": posting.get("times", []),
             "streamers": []}
     first = next(k for k, v in out.items() if v["kind"] == "clips" and not v["streamers"])
-    for st in cfg["streamers"]:
+    for st in (s for s in cfg["streamers"] if not s.get("paused")):
         out.get(st.get("profile", first), out[first])["streamers"].append(st["name"])
     return out
 
