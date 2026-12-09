@@ -1,65 +1,6 @@
 {
- "updated": 1796822151,
+ "updated": 1796825660,
  "posts": [
-  {
-   "name": "20261202105657_00_lacy_clip3817042890_0.mp4",
-   "request_id": "da174e00967549c585d9e724c2e08da3",
-   "posted_at": 1796217411,
-   "streamer": "lacy",
-   "hook": "Lacy drops a $25,000 tournament",
-   "title": "Lacy Announces $25,000 Tournament With Clix",
-   "layout": "split",
-   "source": "twitch-clip",
-   "platforms": [
-    "tiktok",
-    "instagram"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 266,
-     "likes": 3,
-     "comments": 1,
-     "shares": 0
-    },
-    "instagram": {
-     "views": 173,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 439,
-   "likes": 3,
-   "comments": 2,
-   "shares": 0
-  },
-  {
-   "name": "20261201234705_01_mireoriginal_01a2323c-bcb8-7c1d-aaaa-037a8b96b096_11196.mp4",
-   "request_id": "3ba77123eb62482aaa91db96ddc979f4",
-   "posted_at": 1796217507,
-   "streamer": "mireoriginal",
-   "hook": "Mire ugledao Wranglera i poludio",
-   "title": "Mire poludi kad vidi Wranglera na stream-u",
-   "layout": "split",
-   "source": null,
-   "platforms": [
-    "instagram"
-   ],
-   "links": {},
-   "per_platform": {
-    "instagram": {
-     "views": 185,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 185,
-   "likes": 0,
-   "comments": 1,
-   "shares": 0
-  },
   {
    "name": "20261202110015_00_kaicenat_clip1505693390_22.mp4",
    "request_id": "4717e8788c354303b8d9d82478eb8506",
@@ -486,13 +427,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 4655,
+     "views": 4662,
      "likes": 58,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 4655,
+   "views": 4662,
    "likes": 58,
    "comments": 1,
    "shares": 2
@@ -1119,13 +1060,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 151,
+     "views": 152,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 151,
+   "views": 152,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -1204,14 +1145,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 14194,
-     "likes": 173,
+     "views": 14455,
+     "likes": 175,
      "comments": 2,
      "shares": 4
     }
    },
-   "views": 14194,
-   "likes": 173,
+   "views": 14455,
+   "likes": 175,
    "comments": 2,
    "shares": 4
   },
@@ -1890,7 +1831,7 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 339,
+     "views": 340,
      "likes": 11,
      "comments": 1,
      "shares": 0
@@ -1902,7 +1843,7 @@
      "shares": 0
     }
    },
-   "views": 382,
+   "views": 383,
    "likes": 11,
    "comments": 2,
    "shares": 0
@@ -2182,13 +2123,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 3449,
+     "views": 3455,
      "likes": 23,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 3449,
+   "views": 3455,
    "likes": 23,
    "comments": 1,
    "shares": 0
@@ -2338,13 +2279,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1376,
+     "views": 1379,
      "likes": 17,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1376,
+   "views": 1379,
    "likes": 17,
    "comments": 1,
    "shares": 0
@@ -2526,13 +2467,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 3585,
+     "views": 3601,
      "likes": 42,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 3585,
+   "views": 3601,
    "likes": 42,
    "comments": 1,
    "shares": 2
@@ -2578,13 +2519,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 2949,
+     "views": 2954,
      "likes": 31,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 2949,
+   "views": 2954,
    "likes": 31,
    "comments": 1,
    "shares": 1
@@ -2604,13 +2545,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 903,
+     "views": 907,
      "likes": 9,
      "comments": 1,
      "shares": 5
     }
    },
-   "views": 903,
+   "views": 907,
    "likes": 9,
    "comments": 1,
    "shares": 5
@@ -2682,13 +2623,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 714,
+     "views": 717,
      "likes": 8,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 714,
+   "views": 717,
    "likes": 8,
    "comments": 1,
    "shares": 0
@@ -2734,13 +2675,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 478,
+     "views": 479,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 478,
+   "views": 479,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -2838,13 +2779,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 347,
+     "views": 350,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 347,
+   "views": 350,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -2920,13 +2861,13 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 1174,
+     "views": 1028,
      "likes": 14,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 1174,
+   "views": 1028,
    "likes": 14,
    "comments": 0,
    "shares": 0
@@ -3104,14 +3045,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 41215,
-     "likes": 792,
+     "views": 42012,
+     "likes": 812,
      "comments": 5,
      "shares": 25
     }
    },
-   "views": 41215,
-   "likes": 792,
+   "views": 42012,
+   "likes": 812,
    "comments": 5,
    "shares": 25
   },
@@ -3260,14 +3201,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 3032,
-     "likes": 34,
+     "views": 3081,
+     "likes": 35,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 3032,
-   "likes": 34,
+   "views": 3081,
+   "likes": 35,
    "comments": 1,
    "shares": 2
   },
@@ -3312,13 +3253,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 214,
+     "views": 217,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 214,
+   "views": 217,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -3390,13 +3331,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 502,
+     "views": 520,
      "likes": 6,
      "comments": 2,
      "shares": 0
     }
    },
-   "views": 502,
+   "views": 520,
    "likes": 6,
    "comments": 2,
    "shares": 0
@@ -3416,13 +3357,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 219,
+     "views": 222,
      "likes": 2,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 219,
+   "views": 222,
    "likes": 2,
    "comments": 0,
    "shares": 0
@@ -3442,14 +3383,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 172,
-     "likes": 3,
+     "views": 177,
+     "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 172,
-   "likes": 3,
+   "views": 177,
+   "likes": 4,
    "comments": 1,
    "shares": 0
   },
@@ -3552,13 +3493,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 117,
+     "views": 118,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 117,
+   "views": 118,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -3578,13 +3519,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 338,
+     "views": 351,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 338,
+   "views": 351,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -3604,13 +3545,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 263,
+     "views": 264,
      "likes": 9,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 263,
+   "views": 264,
    "likes": 9,
    "comments": 1,
    "shares": 0
@@ -3630,13 +3571,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 163,
+     "views": 172,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 163,
+   "views": 172,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -3656,13 +3597,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 27,
+     "views": 35,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 27,
+   "views": 35,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -3682,13 +3623,39 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 42,
+     "views": 76,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 42,
+   "views": 76,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261209121045_00_lacy_v2953135566_19023.mp4",
+   "request_id": "2b94c7a030b94b66a187e9e0e4507ca5",
+   "posted_at": 1796821911,
+   "streamer": "lacy",
+   "hook": "Lacy crashes and can't stop apologizing",
+   "title": "Lacy Crashes and Keeps Saying Sorry | GTA 6",
+   "layout": "gameplay",
+   "source": "twitch-vod",
+   "platforms": [
+    "instagram"
+   ],
+   "links": {},
+   "per_platform": {
+    "instagram": {
+     "views": 5,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 5,
    "likes": 0,
    "comments": 1,
    "shares": 0
