@@ -3919,5 +3919,33 @@
    "instagram"
   ],
   "links": {}
+ },
+ {
+  "name": "20261209191050_01_kaicenat_clip1041654038_7.mp4",
+  "request_id": "78ec36ea5a49422380fa5ab3e65f16c4",
+  "posted_at": 1796847056,
+  "streamer": "kaicenat",
+  "hook": "Kai Cenat is left speechless",
+  "title": "Kai Cenat Reacts Live to GTA 6 and Has No Words",
+  "layout": "split",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok"
+  ],
+  "links": {}
+ },
+ {
+  "name": "20261209191949_00_dom_01a25922-1aa8-726a-9f23-872069ec5a20_19137.mp4",
+  "request_id": "de586f0130aa419983a2224fcbb815f7",
+  "posted_at": 1796847134,
+  "streamer": "dom",
+  "hook": "Dom gets hit with an Error mid-chase",
+  "title": "Dom Gets a Game Error in the Middle of a Chase | GTA 6",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "links": {}
  }
 ]
