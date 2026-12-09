@@ -1474,5 +1474,47 @@
   "request_id": "5c480aa0a4904b75a5c0a37dccbf2ae0",
   "likes": 1,
   "views": 209
+ },
+ {
+  "format": "chat",
+  "topic": "ćale i stari šraf iz kutije",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Ćale, mogu da bacim onu kutiju sa starim šrafovima iz garaže? Zauzima pola police"
+   },
+   {
+    "from": "Ćale",
+    "text": "Ne diraj ništa"
+   },
+   {
+    "from": "Ja",
+    "text": "Tu je 400 šrafova, ni jedan se ne poklapa"
+   },
+   {
+    "from": "Ćale",
+    "text": "Svaki je tu s razlogom"
+   },
+   {
+    "from": "Ja",
+    "text": "Kojim?"
+   },
+   {
+    "from": "Ćale",
+    "text": "Čim zatreba baš taj, znaćeš kome da zahvališ"
+   }
+  ],
+  "jokes": [],
+  "caption": "Ćale ne baca ništa, on to zove 'strateška rezerva' 😂🔩 Ima li i vaš ćale svoju kutiju koju niko ne sme da dotakne?",
+  "comment": "Šta ćale kod vas čuva 'za svaki slučaj'? 👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1796850733,
+  "request_id": "f5b236be58c84ce0a8631c067db51067"
  }
 ]
