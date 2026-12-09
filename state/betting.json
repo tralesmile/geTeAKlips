@@ -1008,7 +1008,9 @@
     "https://tips.gg/article/bayern-munich-vs-slavia-prague-08-12-2026/"
    ],
    "id": "1796732159",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "won": false,
+   "score": "3:5"
   },
   {
    "league": "Liga šampiona",
@@ -1031,7 +1033,9 @@
     "https://www.mozzartsport.com/fudbal/vesti/najava-dana-utorak-8-decembar-liga-sampiona-se-uz-mozzart-relax-oprasta-od-2026/560745"
    ],
    "id": "1796742650",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "won": true,
+   "score": "4:2"
   },
   {
    "league": "Liga šampiona",
@@ -1054,7 +1058,32 @@
     "https://www.mozzartsport.com/fudbal/vesti/najava-dana-utorak-8-decembar-liga-sampiona-se-uz-mozzart-relax-oprasta-od-2026/560745"
    ],
    "id": "1796753548",
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "won": true,
+   "score": "1:1"
+  },
+  {
+   "league": "Liga šampiona",
+   "home": "Liverpul",
+   "away": "Porto",
+   "kickoff": "21:00",
+   "tip": "1X",
+   "tip_name": "Liverpul pobeđuje ili igra nerešeno (dupla šansa)",
+   "confidence": 4,
+   "reasons": [
+    "Liverpul nikad nije izgubio od Porta u LŠ: 7 pobeda, 3 remija",
+    "Liverpul 5. sa 12 bodova, Porto tek 22. sa 6 – Anfield traži reakciju na 0:3",
+    "Rizik: rotacija i Porto u formi (W-D-W-W-D), zato 1X, a ne samo 1"
+   ],
+   "caption": "Liverpul na Anfildu dočekuje Porto, protiv koga u Ligi šampiona nikad nije izgubio. Posle 0:3 od Čelsija očekuje se reakcija domaćina. Porto je u dobroj formi i moguća je rotacija, pa biramo sigurniju dvostruku šansu 1X. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://news.7msport.com/news/newsdata/20261208/277292.shtml",
+    "https://www.rotowire.com/soccer/article/liverpool-vs-porto-prediction-predicted-lineups-team-news-150547",
+    "https://www.whoscored.com/matches/2029129/preview/europe-champions-league-2026-2027-liverpool-fc-porto",
+    "https://khelnow.com/football/liverpool-vs-fc-porto-preview-champions-league-202612"
+   ],
+   "id": "1796818509",
+   "date": "2026-12-09"
   }
  ]
 }
