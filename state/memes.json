@@ -1103,7 +1103,7 @@
   "posted_at": 1796386538,
   "request_id": "e63cf5e341e9435abb18c46a45f8f97f",
   "likes": 0,
-  "views": 165
+  "views": 166
  },
  {
   "format": "chat",
@@ -1362,7 +1362,7 @@
   "posted_at": 1796645762,
   "request_id": "9241304b736f446687fe767772fa8e5a",
   "likes": 1,
-  "views": 360
+  "views": 361
  },
  {
   "format": "chat",
@@ -1490,6 +1490,8 @@
   "as_reel": true,
   "mode": "relatable",
   "posted_at": 1796915567,
-  "request_id": "7051dce2d84f4a34b135bfb6b8235a68"
+  "request_id": "7051dce2d84f4a34b135bfb6b8235a68",
+  "likes": 1,
+  "views": 190
  }
 ]
