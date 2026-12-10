@@ -1083,7 +1083,9 @@
     "https://khelnow.com/football/liverpool-vs-fc-porto-preview-champions-league-202612"
    ],
    "id": "1796818509",
-   "date": "2026-12-09"
+   "date": "2026-12-09",
+   "won": false,
+   "score": "1:2"
   },
   {
    "league": "Liga šampiona",
@@ -1105,7 +1107,9 @@
     "https://thehardtackle.com/round-up/2026/12/09/borussia-dortmund-vs-inter-milan-preview-prediction-probable-lineups-tactics-team-news-key-stats/"
    ],
    "id": "1796829211",
-   "date": "2026-12-09"
+   "date": "2026-12-09",
+   "won": true,
+   "score": "2:1"
   },
   {
    "league": "Liga šampiona",
@@ -1128,7 +1132,31 @@
     "https://www.telecomasia.net/sports-betting/tips/football/uefa-champions-league/lask-linz-vs-fenerbahce-match-prediction-9-december-2026/"
    ],
    "id": "1796840062",
-   "date": "2026-12-09"
+   "date": "2026-12-09",
+   "won": true,
+   "score": "2:2"
+  },
+  {
+   "league": "Liga Evrope",
+   "home": "Bayer Leverkusen",
+   "away": "Besiktas",
+   "kickoff": "21:00",
+   "tip": "1",
+   "tip_name": "Pobeda domaćina (Bayer Leverkusen)",
+   "confidence": 4,
+   "reasons": [
+    "Leverkusen: 4 pobede zaredom u Bundesligi, poslednja 3-1 protiv Gledbaha",
+    "Besiktas bez Vlahovića, Murilja i Agbadua – oslabljen napad i odbrana",
+    "Obe ekipe jure top 8: Bayer ima 12 bodova, Besiktas 10 – domaćin favorit"
+   ],
+   "caption": "Leverkusen na svom terenu dočekuje Besiktas bez Vlahovića, Murilja i Agbadua. Bayer ima seriju od 4 uzastopne pobede u Bundesligi, a Schick je u odličnoj formi. Kvota za domaćina je oko 1.50-1.58. Igrate li i vi ovaj tip? 🔥⚽",
+   "sources": [
+    "https://www.soccernews.com/prediction-bayer-leverkusen-vs-besiktas/409783/",
+    "https://news.7msport.com/news/newsdata/20261209/277338.shtml",
+    "https://www.whoscored.com/matches/2029646/preview/europe-europa-league-2026-2027-bayer-leverkusen-besiktas"
+   ],
+   "id": "1796904907",
+   "date": "2026-12-10"
   }
  ]
 }
