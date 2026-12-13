@@ -59,7 +59,7 @@ def drop_stale(assets, cfg):
     return kept
 
 
-def log_post(name, meta, resp, platforms, profile=None, user=None):
+def log_post(name, meta, resp, platforms, profile=None, user=None, extra_links=None):
     """Remember each post (for the daily stats job)."""
     try:
         request_id = resp.json().get("request_id")
@@ -75,7 +75,9 @@ def log_post(name, meta, resp, platforms, profile=None, user=None):
                 "source": meta.get("source"), "platforms": platforms,
                 "hook_style": meta.get("hook_style"), "recycled_from": meta.get("recycled_from"),
                 "profile": profile, "user": user,
-                "links": post_links(resp.text)})
+                "links": dict(post_links(resp.text), **{
+                    {"instagram": "Instagram", "youtube": "YouTube"}.get(k, k): v
+                    for k, v in (extra_links or {}).items() if v})})
     POSTS_LOG.write_text(json.dumps(log[-400:], indent=1))
 
 
@@ -391,6 +393,47 @@ def test_plan(profile, acct, clip, what, meta=None):
     print(f"[{profile}] TEST: {what} {clip or ''}")
 
 
+class FakeResp:
+    """Looks like an Upload-Post response, for posts made only through direct APIs."""
+    status_code = 200
+
+    def __init__(self, data):
+        self._d = data
+        self.text = json.dumps(data)
+
+    def json(self):
+        return self._d
+
+
+def post_direct(profile, acct, cfg, name, meta, platforms):
+    """Post to accounts connected in Clip Studio. Returns ({Platform: link}, platforms)."""
+    from . import direct
+    links = {}
+    fields = None
+    for plat in platforms:
+        acc = direct.target(cfg, profile, plat)
+        if not acc or plat not in ("instagram", "youtube"):
+            continue
+        if fields is None:
+            fields = dict(build_fields(meta, cfg, [plat], acct.get("upload_user", profile)))
+        try:
+            if plat == "instagram":
+                r = direct.post_instagram(acc, WORK / name, fields.get("instagram_title", ""),
+                                          fields.get("first_comment", ""), meta.get("cover_ms"))
+            else:
+                r = direct.post_youtube(acc, WORK / name, fields.get("youtube_title", ""),
+                                        fields.get("instagram_title", ""))
+                if r.get("private"):
+                    log_error(f"direct/{profile}", "YouTube kept the upload private: the Google API "
+                              "project needs YouTube's audit before uploads can be public")
+            links[plat] = r.get("link") or ""
+            print(f"[{profile}] {plat} direct: {r}")
+        except Exception as e:
+            print(f"[{profile}] {plat} direct failed, using Upload-Post: {e}", file=sys.stderr)
+            log_error(f"direct/{profile}", f"{plat}: {e}")
+    return links, list(platforms)
+
+
 def post_one(profile, acct, cfg, assets, turns):
     """Post this account's next clip. Returns True if something was posted."""
     dry = os.environ.get("DRY_RUN") == "1"
@@ -461,6 +504,20 @@ def post_one(profile, acct, cfg, assets, turns):
         print(f"[{profile}]", r.status_code, r.text[:2000])
         return r
 
+    # accounts connected in Clip Studio → Accounts post directly; the rest via Upload-Post
+    direct_links, all_platforms = post_direct(profile, acct, cfg, name, meta, platforms)
+    platforms = [p for p in platforms if p not in direct_links]
+    if not platforms:
+        resp = FakeResp({"success": True, "results": {
+            k: {"success": True, "url": v} for k, v in direct_links.items()}})
+        log_post(name, meta, resp, all_platforms, profile, acct.get("upload_user", profile))
+        mirror(name, meta, cfg, acct.get("mirror"))
+        keep_for_compilation(name, meta_name, meta, cfg)
+        for n in (name, meta_name, name[:-4] + ".jpg"):
+            if n in names:
+                run(["gh", "release", "delete-asset", QUEUE_TAG, n, "-y"], check=False)
+        print(f"[{profile}] posted {name} directly: {direct_links}")
+        return True
     resp = upload(platforms)
     if resp.status_code >= 300 and "x" in platforms:
         platforms = [p for p in platforms if p != "x"]   # never let X block a post
@@ -487,7 +544,8 @@ def post_one(profile, acct, cfg, assets, turns):
     st = next((x for x in cfg["streamers"] if x["name"] == meta.get("streamer")), {})
     if st.get("notify", True) and meta.get("notify", True):
         notify(meta, final, cfg)
-    log_post(name, meta, resp, platforms, profile, acct.get("upload_user", profile))
+    log_post(name, meta, resp, all_platforms, profile, acct.get("upload_user", profile),
+             direct_links)
     mirror(name, meta, cfg, acct.get("mirror"))
     keep_for_compilation(name, meta_name, meta, cfg)
     for n in (name, meta_name, name[:-4] + ".jpg"):

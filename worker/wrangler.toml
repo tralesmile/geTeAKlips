@@ -1,0 +1,18 @@
+# Clip Studio API — free Cloudflare Worker: login, connected accounts, GitHub actions.
+# Deployed by .github/workflows/worker.yml (needs CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID).
+name = "clipstudio-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["17 3 * * *"]   # daily: refresh Instagram tokens before they expire
+
+# KV namespace for connected-account tokens; the deploy workflow creates it and fills the id
+[[kv_namespaces]]
+binding = "TOKENS"
+id = "REPLACE_KV_ID"
+
+[vars]
+REPO = "tralesmile/geTeAKlips"
+APP_URL = "https://tralesmile.github.io/geTeAKlips/app.html"
+ALLOWED_USERS = "tralesmile"

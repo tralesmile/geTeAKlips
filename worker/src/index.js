@@ -1,0 +1,189 @@
+/* Clip Studio API (Cloudflare Worker, free plan).
+ *
+ *  /auth/login, /auth/callback   Sign in with GitHub (only ALLOWED_USERS)
+ *  /me                           who is signed in
+ *  /gh/<path>                    GitHub API for the signed-in owner (start runs, save settings, delete clips)
+ *  /accounts                     connected Instagram / YouTube accounts (no tokens shown)
+ *  /connect/instagram|youtube    connect an account (official OAuth); callbacks store tokens in KV
+ *  /bot/token/<id>               fresh access token for the posting bot (X-Bot-Secret)
+ *
+ * Secrets (wrangler secret put): GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, SESSION_SECRET, GH_PAT,
+ *   BOT_SECRET, IG_APP_ID, IG_APP_SECRET, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET
+ */
+const IG_SCOPES = "instagram_business_basic,instagram_business_content_publish,instagram_business_manage_comments";
+const YT_SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube.force-ssl";
+
+const enc = new TextEncoder();
+const b64u = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const b64uStr = s => b64u(enc.encode(s));
+const unb64u = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0)));
+
+async function hmac(secret, data) {
+  const key = await crypto.subtle.importKey("raw", enc.encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  return b64u(await crypto.subtle.sign("HMAC", key, enc.encode(data)));
+}
+async function sign(env, payload) {
+  const body = b64uStr(JSON.stringify(payload));
+  return `${body}.${await hmac(env.SESSION_SECRET, body)}`;
+}
+async function verify(env, token) {
+  if (!token || !token.includes(".")) return null;
+  const [body, sig] = token.split(".");
+  if (sig !== await hmac(env.SESSION_SECRET, body)) return null;
+  const p = JSON.parse(unb64u(body));
+  return p.exp && p.exp > Date.now() / 1000 ? p : null;
+}
+
+function cors(env, res) {
+  const h = new Headers(res.headers);
+  h.set("Access-Control-Allow-Origin", new URL(env.APP_URL).origin);
+  h.set("Access-Control-Allow-Headers", "Authorization, Content-Type");
+  h.set("Access-Control-Allow-Methods", "GET, POST, PUT, DELETE, OPTIONS");
+  return new Response(res.body, { status: res.status, headers: h });
+}
+const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json" } });
+const redirect = url => Response.redirect(url, 302);
+
+async function session(env, req) {
+  const t = (req.headers.get("Authorization") || "").replace(/^Bearer /, "");
+  const s = await verify(env, t);
+  return s && s.kind === "session" ? s : null;
+}
+
+/* ---------- connected accounts (KV) ---------- */
+async function listAccounts(env) {
+  const out = [];
+  const list = await env.TOKENS.list({ prefix: "acct:" });
+  for (const k of list.keys) {
+    const a = await env.TOKENS.get(k.name, "json");
+    if (a) out.push({ id: a.id, platform: a.platform, name: a.name, picture: a.picture || null, connected_at: a.connected_at, expires: a.expires || null, note: a.note || "" });
+  }
+  return out;
+}
+async function saveAccount(env, a) { await env.TOKENS.put(`acct:${a.id}`, JSON.stringify(a)); }
+
+async function freshToken(env, id) {
+  const a = await env.TOKENS.get(`acct:${id}`, "json");
+  if (!a) return null;
+  const now = Date.now() / 1000;
+  if (a.platform === "instagram") {
+    if (a.expires && a.expires - now < 20 * 86400) {     // long-lived tokens last 60 days: refresh early
+      const r = await fetch(`https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${a.token}`);
+      const d = await r.json();
+      if (d.access_token) { a.token = d.access_token; a.expires = now + (d.expires_in || 5184000); await saveAccount(env, a); }
+    }
+    return { token: a.token, user_id: a.user_id, platform: a.platform, name: a.name };
+  }
+  if (a.platform === "youtube") {
+    if (!a.access || (a.access_exp || 0) - now < 300) {
+      const r = await fetch("https://oauth2.googleapis.com/token", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({ client_id: env.GOOGLE_CLIENT_ID, client_secret: env.GOOGLE_CLIENT_SECRET, refresh_token: a.refresh, grant_type: "refresh_token" }) });
+      const d = await r.json();
+      if (!d.access_token) return { error: d.error_description || d.error || "refresh failed" };
+      a.access = d.access_token; a.access_exp = now + (d.expires_in || 3600); await saveAccount(env, a);
+    }
+    return { token: a.access, channel_id: a.channel_id, platform: a.platform, name: a.name };
+  }
+  return null;
+}
+
+/* ---------- routes ---------- */
+async function handle(req, env) {
+  const url = new URL(req.url), path = url.pathname;
+  const self = `${url.origin}`;
+
+  // --- GitHub login ---
+  if (path === "/auth/login") {
+    const state = await sign(env, { kind: "state", exp: Date.now() / 1000 + 600 });
+    return redirect(`https://github.com/login/oauth/authorize?client_id=${env.GITHUB_CLIENT_ID}&redirect_uri=${encodeURIComponent(self + "/auth/callback")}&scope=read:user&state=${state}`);
+  }
+  if (path === "/auth/callback") {
+    if (!await verify(env, url.searchParams.get("state"))) return new Response("Login expired, try again.", { status: 400 });
+    const t = await (await fetch("https://github.com/login/oauth/access_token", { method: "POST", headers: { accept: "application/json", "content-type": "application/json" },
+      body: JSON.stringify({ client_id: env.GITHUB_CLIENT_ID, client_secret: env.GITHUB_CLIENT_SECRET, code: url.searchParams.get("code") }) })).json();
+    const u = await (await fetch("https://api.github.com/user", { headers: { Authorization: `Bearer ${t.access_token}`, "User-Agent": "clipstudio" } })).json();
+    const allowed = env.ALLOWED_USERS.split(",").map(s => s.trim().toLowerCase());
+    if (!u.login || !allowed.includes(u.login.toLowerCase())) return new Response(`Sorry, ${u.login || "this account"} has no access to Clip Studio.`, { status: 403 });
+    const s = await sign(env, { kind: "session", user: u.login, avatar: u.avatar_url, exp: Date.now() / 1000 + 30 * 86400 });
+    return redirect(`${env.APP_URL}#login=${s}`);
+  }
+
+  // --- bot (GitHub Actions) ---
+  if (path.startsWith("/bot/")) {
+    if (req.headers.get("X-Bot-Secret") !== env.BOT_SECRET) return json({ error: "forbidden" }, 403);
+    if (path === "/bot/accounts") return json(await listAccounts(env));
+    const m = path.match(/^\/bot\/token\/(.+)$/);
+    if (m) return json(await freshToken(env, decodeURIComponent(m[1])) || { error: "unknown account" });
+    return json({ error: "not found" }, 404);
+  }
+
+  // --- OAuth callbacks for connecting accounts (state carries the signed session) ---
+  if (path === "/connect/instagram/callback" || path === "/connect/youtube/callback") {
+    const st = await verify(env, url.searchParams.get("state"));
+    if (!st || st.kind !== "connect") return new Response("Link expired — start again from Clip Studio.", { status: 400 });
+    const code = url.searchParams.get("code");
+    if (!code) return redirect(`${env.APP_URL}#accounts&error=${encodeURIComponent(url.searchParams.get("error_description") || "cancelled")}`);
+    try {
+      if (path.includes("instagram")) {
+        const short = await (await fetch("https://api.instagram.com/oauth/access_token", { method: "POST",
+          body: new URLSearchParams({ client_id: env.IG_APP_ID, client_secret: env.IG_APP_SECRET, grant_type: "authorization_code", redirect_uri: self + "/connect/instagram/callback", code }) })).json();
+        if (!short.access_token) throw new Error(short.error_message || JSON.stringify(short));
+        const long = await (await fetch(`https://graph.instagram.com/access_token?grant_type=ig_exchange_token&client_secret=${env.IG_APP_SECRET}&access_token=${short.access_token}`)).json();
+        const token = long.access_token || short.access_token;
+        const me = await (await fetch(`https://graph.instagram.com/me?fields=user_id,username,profile_picture_url&access_token=${token}`)).json();
+        const id = `ig:${me.user_id || short.user_id}`;
+        await saveAccount(env, { id, platform: "instagram", name: "@" + (me.username || "instagram"), picture: me.profile_picture_url, user_id: String(me.user_id || short.user_id),
+          token, expires: Date.now() / 1000 + (long.expires_in || 3600), connected_at: Date.now() / 1000 });
+      } else {
+        const t = await (await fetch("https://oauth2.googleapis.com/token", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" },
+          body: new URLSearchParams({ client_id: env.GOOGLE_CLIENT_ID, client_secret: env.GOOGLE_CLIENT_SECRET, code, grant_type: "authorization_code", redirect_uri: self + "/connect/youtube/callback" }) })).json();
+        if (!t.refresh_token) throw new Error(t.error_description || "no refresh token (remove the app in your Google account and connect again)");
+        const ch = await (await fetch("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", { headers: { Authorization: `Bearer ${t.access_token}` } })).json();
+        const c = (ch.items || [])[0] || {};
+        await saveAccount(env, { id: `yt:${c.id}`, platform: "youtube", name: c.snippet?.title || "YouTube channel", picture: c.snippet?.thumbnails?.default?.url,
+          channel_id: c.id, refresh: t.refresh_token, access: t.access_token, access_exp: Date.now() / 1000 + (t.expires_in || 3600), connected_at: Date.now() / 1000,
+          note: "Uploads stay private until Google audits the API project" });
+      }
+      return redirect(`${env.APP_URL}#accounts&connected=1`);
+    } catch (e) {
+      return redirect(`${env.APP_URL}#accounts&error=${encodeURIComponent(String(e.message || e).slice(0, 200))}`);
+    }
+  }
+
+  // --- everything below needs a signed-in owner ---
+  const s = await session(env, req);
+  const connectToken = url.searchParams.get("session");
+  if (path === "/connect/instagram" || path === "/connect/youtube") {
+    const ss = await verify(env, connectToken);       // opened as a page, so the session comes in the URL
+    if (!ss || ss.kind !== "session") return new Response("Please sign in to Clip Studio first.", { status: 401 });
+    const state = await sign(env, { kind: "connect", user: ss.user, exp: Date.now() / 1000 + 900 });
+    if (path === "/connect/instagram")
+      return redirect(`https://www.instagram.com/oauth/authorize?enable_fb_login=0&force_authentication=1&client_id=${env.IG_APP_ID}&redirect_uri=${encodeURIComponent(self + "/connect/instagram/callback")}&response_type=code&scope=${IG_SCOPES}&state=${state}`);
+    return redirect(`https://accounts.google.com/o/oauth2/v2/auth?client_id=${env.GOOGLE_CLIENT_ID}&redirect_uri=${encodeURIComponent(self + "/connect/youtube/callback")}&response_type=code&scope=${encodeURIComponent(YT_SCOPES)}&access_type=offline&prompt=consent%20select_account&state=${state}`);
+  }
+  if (!s) return json({ error: "not signed in" }, 401);
+  if (path === "/me") return json({ user: s.user, avatar: s.avatar });
+  if (path === "/accounts" && req.method === "GET") return json(await listAccounts(env));
+  const del = path.match(/^\/accounts\/(.+)$/);
+  if (del && req.method === "DELETE") { await env.TOKENS.delete(`acct:${decodeURIComponent(del[1])}`); return json({ ok: true }); }
+  if (path.startsWith("/gh/")) {
+    const ghPath = path.slice(4) + url.search;
+    if (!ghPath.startsWith(`repos/${env.REPO}/`)) return json({ error: "only this repo" }, 403);
+    const r = await fetch(`https://api.github.com/${ghPath}`, { method: req.method,
+      headers: { Authorization: `Bearer ${env.GH_PAT}`, Accept: req.headers.get("Accept") || "application/vnd.github+json", "User-Agent": "clipstudio", "content-type": "application/json" },
+      body: ["GET", "HEAD"].includes(req.method) ? undefined : await req.text() });
+    return new Response(r.body, { status: r.status, headers: { "content-type": r.headers.get("content-type") || "application/json" } });
+  }
+  return json({ error: "not found" }, 404);
+}
+
+export default {
+  async fetch(req, env) {
+    if (req.method === "OPTIONS") return cors(env, new Response(null, { status: 204 }));
+    try { return cors(env, await handle(req, env)); }
+    catch (e) { return cors(env, json({ error: String(e.message || e) }, 500)); }
+  },
+  async scheduled(event, env) {          // keep Instagram tokens alive
+    for (const a of await listAccounts(env)) if (a.platform === "instagram") await freshToken(env, a.id);
+  },
+};

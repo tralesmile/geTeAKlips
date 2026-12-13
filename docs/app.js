@@ -4,7 +4,7 @@
 const REPO = "tralesmile/geTeAKlips", BRANCH = "main", TZ = "Europe/Skopje";
 const PLAT = { tiktok: ["TT", "tt"], instagram: ["IG", "ig"], youtube: ["YT", "yt"] };
 const COLORS = ["#ffd60a", "#4cc9f0", "#ff7ad9", "#3ddc97", "#ffb347", "#a78bfa", "#ff6b6b", "#8ad1c2", "#c0c0c0"];
-const S = { token: localStorage.getItem("cs_token") || "", data: null, assets: null, studioSha: null };
+const S = { token: localStorage.getItem("cs_token") || "", session: localStorage.getItem("cs_session") || "", apiUrl: "", data: null, assets: null, studioSha: null };
 
 /* ---------- helpers ---------- */
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -24,8 +24,11 @@ const ago = ts => { const m = (now() - ts) / 60; return m < 60 ? `${m | 0} min a
 
 async function api(path, opts = {}) {
   const headers = Object.assign({ Accept: "application/vnd.github+json" }, opts.headers || {});
-  if (S.token) headers.Authorization = `Bearer ${S.token}`;
-  const r = await fetch(`https://api.github.com/${path}`, Object.assign({}, opts, { headers }));
+  let base = "https://api.github.com/";
+  if (S.apiUrl && S.session) { base = S.apiUrl + "/gh/"; headers.Authorization = `Bearer ${S.session}`; }
+  else if (S.token) headers.Authorization = `Bearer ${S.token}`;
+  const r = await fetch(base + path, Object.assign({}, opts, { headers }));
+  if (r.status === 401 && S.apiUrl && S.session) { logout(); throw new Error("signed out"); }
   if (!r.ok && r.status !== 204) throw new Error(`${r.status} ${(await r.text()).slice(0, 160)}`);
   return r.status === 204 ? null : r.json();
 }
@@ -346,6 +349,7 @@ function settingsSection() {
 }
 views.settings = () => `
   <h1>Control</h1><div class="sub">Settings, runs, problems and your keys.</div>
+  ${S.me ? `<div class="card spread" style="margin-bottom:6px"><div class="row">${S.me.avatar ? `<img src="${esc(S.me.avatar)}" style="width:32px;height:32px;border-radius:50%">` : ""}<div>Signed in as <b>${esc(S.me.user)}</b></div></div><button class="small" onclick="logout()">Sign out</button></div>` : ""}
   ${settingsSection()}
   <h2>Run now</h2>
   <div class="grid cards">
@@ -362,7 +366,7 @@ views.settings = () => `
   <h2>Problems</h2><div class="card list">${problemsList(40)}</div>
   <p class="muted" style="font-size:13px">Pinkove Zvezde episodes: upload the video file <a href="https://github.com/${REPO}/releases/tag/pink-inbox" target="_blank">to the inbox</a>, then press “Process Pinkove Zvezde”.</p>
   <h2>Recent runs</h2><div class="card list" id="runs"><p class="muted">Loading…</p></div>
-  <h2>GitHub token</h2>
+  <div ${S.apiUrl ? 'style="display:none"' : ""}><h2>GitHub token</h2>
   <div class="card">
     <p style="margin-top:0">Needed to change things (read-only works without it). It stays only in this browser.</p>
     <ol class="muted" style="font-size:13px;padding-left:18px">
@@ -373,7 +377,7 @@ views.settings = () => `
     <div class="row"><input id="tok" type="password" placeholder="github_pat_…" value="${S.token ? "••••••••" : ""}" style="flex:1;min-width:200px">
     <button class="primary" onclick="saveToken()">Save</button>${S.token ? `<button class="danger" onclick="clearToken()">Remove</button>` : ""}</div>
     <p class="muted" style="font-size:13px">${S.token ? "✓ Token saved on this device." : "No token on this device."}</p>
-  </div>
+  </div></div>
   <h2>Gemini key (for “Ask AI”)</h2>
   <div class="card"><p class="muted" style="margin-top:0;font-size:13px">Free key from <a href="https://aistudio.google.com/apikey" target="_blank">aistudio.google.com</a>. Stays only in this browser.</p>
     <div class="row"><input id="gkey" type="password" placeholder="AIza…" value="${localStorage.getItem("cs_gemini") ? "••••••••" : ""}" style="flex:1;min-width:200px">
@@ -405,7 +409,54 @@ async function loadRuns() {
 }
 window.saveToken = () => { const v = $("#tok").value.trim(); if (!v || v.startsWith("•")) return; localStorage.setItem("cs_token", v); S.token = v; toast("Token saved ✓"); boot(); };
 window.clearToken = () => { localStorage.removeItem("cs_token"); S.token = ""; render(); };
-function needToken() { if (S.token) return true; toast("Add your GitHub token in Control first"); location.hash = "#settings"; return false; }
+function needToken() {
+  if ((S.apiUrl && S.session) || S.token) return true;
+  toast(S.apiUrl ? "Sign in first" : "Add your GitHub token in Control first"); location.hash = S.apiUrl ? "#overview" : "#settings"; return false;
+}
+async function cs(path, opts = {}) {            // Clip Studio API (accounts)
+  const r = await fetch(S.apiUrl + path, Object.assign({}, opts, { headers: Object.assign({ Authorization: `Bearer ${S.session}`, "content-type": "application/json" }, opts.headers || {}) }));
+  if (r.status === 401) { logout(); throw new Error("signed out"); }
+  return r.json();
+}
+window.logout = () => { localStorage.removeItem("cs_session"); S.session = ""; S.me = null; render(); };
+function loginScreen() {
+  return `<div style="max-width:420px;margin:12vh auto;text-align:center"><h1 style="font-size:30px">Clip <span style="color:var(--accent)">Studio</span></h1>
+    <p class="muted">Sign in to manage your accounts, posts and schedule.</p>
+    <a href="${S.apiUrl}/auth/login"><button class="primary" style="padding:12px 22px;font-size:16px">Sign in with GitHub</button></a>
+    <p class="muted" style="font-size:12px;margin-top:18px">Only the owner's GitHub account can sign in.</p></div>`;
+}
+
+/* ---------- accounts: connect + what goes where ---------- */
+views.accounts = () => {
+  if (!S.apiUrl) return `<h1>Accounts</h1><div class="banner">The Clip Studio API isn't set up yet (see the setup steps), so accounts can't be connected here.</div>`;
+  const accs = S.accounts || [], P = S.data.profiles, direct = S.data.studio.direct || {};
+  const err = new URLSearchParams(location.hash.split("&").slice(1).join("&")).get("error");
+  const opt = (prof, pl) => {
+    const cur = (direct[prof] || {})[pl] || "";
+    const list = accs.filter(a => a.platform === pl);
+    return `<select style="width:auto;min-width:150px" onchange="setDirect('${prof}','${pl}',this.value)"><option value="">Upload-Post</option>${list.map(a => `<option value="${esc(a.id)}" ${cur === a.id ? "selected" : ""}>${esc(a.name)} (direct)</option>`).join("")}</select>`;
+  };
+  return `<h1>Accounts</h1><div class="sub">Connect your accounts once, then choose what posts where.</div>
+  ${err ? `<div class="banner" style="background:#2c1218;border-color:#5a1d28;color:#ffb3bf">Connecting failed: ${esc(err)}</div>` : ""}
+  <h2>Connected</h2>
+  <div class="card list">${accs.map(a => `<div class="item">${a.picture ? `<img src="${esc(a.picture)}" style="width:36px;height:36px;border-radius:50%">` : ""}
+    <div class="main"><b>${esc(a.name)}</b> ${platPill(a.platform)}<div class="muted" style="font-size:12px">connected ${ago(a.connected_at)}${a.note ? " · " + esc(a.note) : ""}</div></div>
+    <button class="small danger" onclick="disconnect('${esc(a.id)}')">Disconnect</button></div>`).join("") || '<p class="muted">Nothing connected yet.</p>'}
+    <div class="row" style="margin-top:10px"><button class="primary" onclick="connectAcc('instagram')">+ Connect Instagram</button><button onclick="connectAcc('youtube')">+ Connect YouTube</button></div>
+    <p class="muted" style="font-size:12px">TikTok: posting through your own TikTok app needs TikTok's approval first — until then TikTok goes through Upload-Post or the “Post manually” button.</p></div>
+  <h2>What goes where</h2>
+  <div class="card" style="overflow-x:auto"><table><tr><th>Posting slot</th><th>TikTok</th><th>Instagram</th><th>YouTube</th></tr>
+    ${Object.values(P).filter(p => p.kind === "clips" || p.kind === "memes").map(p => `<tr><td><b>${esc(label(p.name))}</b><div class="muted" style="font-size:12px">${esc(p.streamers.join(", ") || p.kind)}</div></td>
+      <td>${p.platforms.includes("tiktok") ? '<span class="muted">Upload-Post</span>' : '<span class="muted">—</span>'}</td>
+      <td>${p.platforms.includes("instagram") ? opt(p.name, "instagram") : '<span class="muted">—</span>'}</td>
+      <td>${p.platforms.includes("youtube") ? opt(p.name, "youtube") : '<span class="muted">—</span>'}</td></tr>`).join("")}</table>
+    <p class="muted" style="font-size:12px">Turn platforms on/off per slot in <a href="#schedule">Schedule</a>. “Direct” posts skip Upload-Post; if a direct post fails, Upload-Post is used as backup.</p>
+    <button class="primary" onclick="saveStudio()" ${S.dirty ? "" : "disabled"}>Save</button></div>`;
+};
+window.setDirect = (prof, pl, id) => { const st = S.data.studio; st.direct ||= {}; st.direct[prof] ||= {}; if (id) st.direct[prof][pl] = id; else delete st.direct[prof][pl]; S.dirty = true; render(); };
+window.connectAcc = pl => { location.href = `${S.apiUrl}/connect/${pl}?session=${encodeURIComponent(S.session)}`; };
+window.disconnect = async id => { if (!confirm("Disconnect this account?")) return; await cs(`/accounts/${encodeURIComponent(id)}`, { method: "DELETE" }); await loadAccounts(); render(); };
+async function loadAccounts() { try { S.accounts = await cs("/accounts"); } catch { S.accounts = []; } }
 
 /* ---------- problems ---------- */
 function problemsBanner() {
@@ -517,7 +568,8 @@ window.askAI = async () => {
 
 /* ---------- router ---------- */
 function render() {
-  const tab = (location.hash || "#overview").slice(1);
+  if (S.apiUrl && !S.session) { $("#view").innerHTML = loginScreen(); document.querySelector("nav.side").style.display = "none"; return; }
+  const tab = (location.hash || "#overview").slice(1).split("&")[0];
   document.querySelectorAll("a.tab").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
   if (!S.data) return;
   try { $("#view").innerHTML = (views[tab] || views.overview)(); }
@@ -525,6 +577,12 @@ function render() {
   if (tab === "settings") loadRuns();
 }
 async function boot() {
+  try { S.apiUrl = ((await (await fetch("api.json", { cache: "no-store" })).json()).url || "").replace(/\/$/, ""); } catch { S.apiUrl = ""; }
+  const m = location.hash.match(/login=([^&]+)/);
+  if (m) { S.session = m[1]; localStorage.setItem("cs_session", S.session); history.replaceState(null, "", location.pathname + "#overview"); }
+  if (S.apiUrl && !S.session) { document.querySelector("nav.side").style.display = "none"; $("#view").innerHTML = loginScreen(); return; }
+  document.querySelector("nav.side").style.display = "";
+  if (S.apiUrl) { try { S.me = await cs("/me"); } catch { return; } await loadAccounts(); }
   try { await load(); } catch (e) { $("#view").innerHTML = `<p>Couldn't load data: ${esc(e.message)}</p>`; return; }
   render();
 }
