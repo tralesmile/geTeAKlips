@@ -184,7 +184,8 @@ def api_failure(e):
     """True for errors from the Claude API or the network (outage, rate limit,
     billing): the footage itself is fine, so it should be tried again later
     instead of being marked as done."""
-    if isinstance(e, (requests.ConnectionError, requests.Timeout)):
+    from .llm import LLMError
+    if isinstance(e, (requests.ConnectionError, requests.Timeout, LLMError)):
         return True
     resp = getattr(e, "response", None)
     return isinstance(e, requests.HTTPError) and resp is not None and \

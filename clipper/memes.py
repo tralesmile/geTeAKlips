@@ -147,23 +147,15 @@ def write_meme(cfg, news, history, mode="reality", force_format=None):
     if force_format:
         prompt += f'\n\nOVAJ PUT format MORA biti "{force_format}".'
     for attempt in range(3):
-        resp = requests.post(
-            "https://api.anthropic.com/v1/messages",
-            headers={"x-api-key": os.environ["ANTHROPIC_API_KEY"],
-                     "anthropic-version": "2023-06-01", "content-type": "application/json"},
-            json={"model": cfg.get("llm_model", "claude-sonnet-5-5"), "max_tokens": 12000,
-                  "messages": [{"role": "user", "content": prompt}]},
-            timeout=180)
-        resp.raise_for_status()
-        text = "".join(b.get("text", "") for b in resp.json()["content"])
+        from .llm import complete
+        text = complete(cfg, prompt, 12000)
         match = re.search(r"\{.*\}", text, re.S)
         if match:
             try:
                 return json.loads(match.group(0))
             except ValueError:
                 pass
-        print(f"meme reply not usable (attempt {attempt + 1}): {text[:600]} | "
-              f"raw: {json.dumps(resp.json(), ensure_ascii=False)[:800]}")
+        print(f"meme reply not usable (attempt {attempt + 1}): {text[:800]}")
     raise RuntimeError("Claude did not return a usable meme")
 
 

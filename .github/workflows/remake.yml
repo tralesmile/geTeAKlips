@@ -33,6 +33,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
           REMAKE: ${{ inputs.clips }}
         run: python -m clipper.remake

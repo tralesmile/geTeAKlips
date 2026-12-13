@@ -136,15 +136,8 @@ Ako nema ničeg dovoljno dobrog, vrati {{"clips": []}}."""
 
 def ask_claude(cfg, prompt):
     for _ in range(3):
-        r = requests.post(
-            "https://api.anthropic.com/v1/messages",
-            headers={"x-api-key": os.environ["ANTHROPIC_API_KEY"],
-                     "anthropic-version": "2023-06-01", "content-type": "application/json"},
-            json={"model": cfg.get("llm_model", "claude-sonnet-5-5"), "max_tokens": 12000,
-                  "messages": [{"role": "user", "content": prompt}]},
-            timeout=300)
-        r.raise_for_status()
-        text = "".join(b.get("text", "") for b in r.json()["content"])
+        from .llm import complete
+        text = complete(cfg, prompt, 12000)
         m = re.search(r"\{.*\}", text, re.S)
         if m:
             try:

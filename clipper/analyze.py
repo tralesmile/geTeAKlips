@@ -198,22 +198,10 @@ def pick_clips(transcript, cfg, credit, duration, window_start=0.0, n=None, hint
                    "showering, waiting, menus). Our best hooks so far: 'Ljatif opet opljačkan "
                    "usred snimanja', 'Zile ostao bez teksta zbog love', 'Mire se posvađao oko "
                    "tuđe žene'.")
-    resp = requests.post(
-        "https://api.anthropic.com/v1/messages",
-        headers={"x-api-key": os.environ["ANTHROPIC_API_KEY"],
-                 "anthropic-version": "2023-06-01",
-                 "content-type": "application/json"},
-        json={"model": cfg.get("llm_model", "claude-sonnet-5-5"),
-              "max_tokens": 12000,
-              "messages": [{"role": "user", "content": prompt}]},
-        timeout=300)
-    if resp.status_code >= 400:  # show the API's reason (billing, bad model, ...)
-        print(f"Claude API {resp.status_code}: {resp.text[:300]}", file=sys.stderr)
-    resp.raise_for_status()
-    data = resp.json()
-    text = "".join(b.get("text", "") for b in data["content"])
+    from .llm import complete
+    text = complete(cfg, prompt, 12000)
     if not re.search(r"\[.*\]", text, re.S):
         # show why (truncated, refusal, empty transcript) so failures can be fixed
-        print(f"model reply without JSON array (stop_reason={data.get('stop_reason')}, "
-              f"transcript {len(transcript)} chars): {text[:300]!r}", file=sys.stderr)
+        print(f"model reply without JSON array (transcript {len(transcript)} chars): "
+              f"{text[:300]!r}", file=sys.stderr)
     return parse_clips(text, dict(cfg, clips_per_vod=n), duration, window_start)

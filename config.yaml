@@ -287,3 +287,8 @@ youtube_compilations:
   - {name: "Kai Cenat", upload_user: kai, streamers: [kaicenat],
      card_sub: "KAI CENAT • TOP 3 OF THE DAY", tags: "#kaicenat #streamer #funny #shorts"}
   # Clix & Dom Top 3 stopped 9 Dec (0 views)
+
+# AI for picking moments, hooks, memes and tips (clipper/llm.py). Gemini's free
+# tier first; Claude only if Gemini fails or has no key (GEMINI_API_KEY secret).
+llm:
+  order: [gemini, claude]

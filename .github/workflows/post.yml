@@ -45,6 +45,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           FORCE_POST: ${{ inputs.force && '1' || '0' }}
           POST_PROFILE: ${{ inputs.profile }}

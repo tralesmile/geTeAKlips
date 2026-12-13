@@ -27,18 +27,8 @@ DISCLAIMER = "18+ · Igraj odgovorno · Tip nije garancija"
 def _claude(cfg, prompt, searches=8):
     """Claude with live web search; returns the parsed JSON object it answers with."""
     for attempt in range(3):
-        r = requests.post(
-            "https://api.anthropic.com/v1/messages",
-            headers={"x-api-key": os.environ["ANTHROPIC_API_KEY"],
-                     "anthropic-version": "2023-06-01", "content-type": "application/json"},
-            json={"model": cfg.get("llm_model", "claude-sonnet-5-5"), "max_tokens": 4000,
-                  "tools": [{"type": "web_search_20250305", "name": "web_search",
-                             "max_uses": searches}],
-                  "messages": [{"role": "user", "content": prompt}]},
-            timeout=300)
-        r.raise_for_status()
-        text = "".join(b.get("text", "") for b in r.json().get("content", [])
-                       if b.get("type") == "text")
+        from .llm import complete
+        text = complete(cfg, prompt, 4000, search=searches)
         m = re.search(r"\{.*\}", text, re.S)
         if m:
             try:
