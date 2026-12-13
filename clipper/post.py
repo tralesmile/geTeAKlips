@@ -166,7 +166,8 @@ def notify(meta, response_text, cfg=None):
 
 def newest_first(name):
     stamp, index = name.split("_")[:2]
-    return (-int(stamp), int(index))  # newest batch first, best clip of the batch first
+    # newest batch first, best clip of the batch first; re-posted winners ("r") count as best
+    return (-int(stamp), int(index) if index.isdigit() else -1)
 
 
 def load_turns():
