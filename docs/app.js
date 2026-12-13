@@ -136,7 +136,7 @@ views.overview = () => {
   return `
   <h1>Overview</h1><div class="sub">Last 7 days · data updated ${d.stats.updated ? ago(d.stats.updated) : "—"}</div>
   ${problemsBanner()}
-  ${!S.token ? `<div class="banner">Read-only mode. Add your GitHub token in <a href="#settings">Control</a> to change schedules, delete clips and start runs.</div>` : ""}
+  ${!S.token && !S.session ? `<div class="banner">Read-only mode. Add your GitHub token in <a href="#settings">Control</a> to change schedules, delete clips and start runs.</div>` : ""}
   <div class="grid kpis">
     ${kpi(fmt(total), "views (7 days)")}${kpi(posts7, "posts (7 days)")}${kpi(fmt(posts7 ? Math.round(total / posts7) : 0), "avg views / post")}
     ${kpi(best ? fmt(best.views) : "—", "best post", best ? `<div class="muted t" style="font-size:12px">${esc(best.post.hook || "")}</div>` : "")}
@@ -379,8 +379,8 @@ views.settings = () => `
     <p class="muted" style="font-size:13px">${S.token ? "✓ Token saved on this device." : "No token on this device."}</p>
   </div></div>
   <h2>Gemini key (for “Ask AI”)</h2>
-  <div class="card"><p class="muted" style="margin-top:0;font-size:13px">Free key from <a href="https://aistudio.google.com/apikey" target="_blank">aistudio.google.com</a>. Stays only in this browser.</p>
-    <div class="row"><input id="gkey" type="password" placeholder="AIza…" value="${localStorage.getItem("cs_gemini") ? "••••••••" : ""}" style="flex:1;min-width:200px">
+  <div class="card"><p class="muted" style="margin-top:0;font-size:13px">Free key from <a href="https://aistudio.google.com/apikey" target="_blank">aistudio.google.com</a>. ${S.session ? `Saved on the Clip Studio server, so it works on every device you sign in on. <span id="keyinfo"></span>` : "Stays only in this browser (sign in to keep it on the server)."}</p>
+    <div class="row"><input id="gkey" type="password" placeholder="AIza… (you can paste several, comma separated)" style="flex:1;min-width:200px">
     <button class="primary" onclick="saveGkey()">Save</button></div></div>`;
 const runBtn = (wf, text, inputs) => `<button class="card" style="text-align:left" onclick='runWf("${wf}",${JSON.stringify(inputs)})'>${text}</button>`;
 window.runWf = async (wf, inputs) => {
@@ -540,7 +540,27 @@ window.analyzeVideo = () => {
   const url = $("#vurl").value.trim(); if (!url) return toast("Paste a link first");
   runWf("analyze-video.yml", { url, question: $("#vq").value.trim() });
 };
-window.saveGkey = () => { const v = $("#gkey").value.trim(); if (!v || v.startsWith("•")) return; localStorage.setItem("cs_gemini", v); toast("Gemini key saved ✓"); };
+window.saveGkey = async () => {
+  const v = $("#gkey").value.trim(); if (!v || v.startsWith("•")) return;
+  if (S.session) {
+    const r = await cs("/keys", { method: "PUT", body: JSON.stringify({ gemini: v }) });
+    if (r.error) return toast(r.error, 5000);
+    localStorage.removeItem("cs_gemini"); $("#gkey").value = ""; toast("Saved on the server ✓"); loadKeyInfo(); return;
+  }
+  localStorage.setItem("cs_gemini", v); toast("Gemini key saved ✓");
+};
+async function loadKeyInfo() {
+  const el = $("#keyinfo"); if (!el || !S.session) return;
+  try { const k = await cs("/keys"); el.textContent = k.gemini ? `✓ ${k.gemini} key${k.gemini > 1 ? "s" : ""} ready (includes the bot's keys).` : "No key yet."; } catch (e) { }
+}
+async function migrateKeys() {           // move keys saved in this browser to the server once signed in
+  if (!S.session) return;
+  const g = localStorage.getItem("cs_gemini");
+  try {
+    if (g) { const r = await cs("/keys", { method: "PUT", body: JSON.stringify({ gemini: g }) }); if (r.ok) localStorage.removeItem("cs_gemini"); }
+    if (S.token) { const r = await cs("/keys", { method: "PUT", body: JSON.stringify({ github: S.token }) }); if (r.ok) { localStorage.removeItem("cs_token"); S.token = ""; } }
+  } catch (e) { }
+}
 function aiContext() {
   const r7 = rows(7), by = {};
   for (const x of r7) { const k = accLabel(x.account) + " / " + x.platform; (by[k] ||= { posts: 0, views: 0 }); by[k].posts++; by[k].views += x.views; }
@@ -549,12 +569,17 @@ function aiContext() {
   return JSON.stringify({ last7days_by_account: by, top_posts: top, schedule: sched, recent_problems: (S.data.errors || []).slice(-10).map(e => `${e.source}: ${e.message.slice(0, 150)}`), queue_size: (S.data.queue?.clips || []).length });
 }
 window.askAI = async () => {
-  const key = localStorage.getItem("cs_gemini"); if (!key) { toast("Add your free Gemini key in Control first"); location.hash = "#settings"; return; }
+  const key = localStorage.getItem("cs_gemini"); if (!key && !S.session) { toast("Add your free Gemini key in Control first"); location.hash = "#settings"; return; }
   const q = $("#ask").value.trim(); if (!q) return;
   S.chat = [...(S.chat || []), { role: "user", text: q }]; render();
   const sys = "You are the assistant inside Clip Studio, a dashboard for an automated short-video business (clip accounts on TikTok/Instagram/YouTube, a Serbian meme Instagram, a football tips Instagram). Answer briefly and concretely using this live data:\n" + aiContext();
   const contents = [{ role: "user", parts: [{ text: sys }] }, { role: "model", parts: [{ text: "Got it." }] },
     ...S.chat.map(m => ({ role: m.role === "user" ? "user" : "model", parts: [{ text: m.text }] }))];
+  if (S.session) {
+    try { const d = await cs("/ai", { method: "POST", body: JSON.stringify({ contents }) });
+      S.chat.push({ role: "ai", text: d.text || ("Sorry: " + (d.error || "no answer")) }); render(); $("#chat").scrollTop = 1e9; return; }
+    catch (e) { S.chat.push({ role: "ai", text: "Sorry: " + e.message }); render(); return; }
+  }
   for (const model of ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"]) {
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key }, body: JSON.stringify({ contents }) });
@@ -574,7 +599,7 @@ function render() {
   if (!S.data) return;
   try { $("#view").innerHTML = (views[tab] || views.overview)(); }
   catch (e) { $("#view").innerHTML = `<p class="muted">Error: ${esc(e.message)}</p>`; console.error(e); }
-  if (tab === "settings") loadRuns();
+  if (tab === "settings") { loadRuns(); loadKeyInfo(); }
 }
 async function boot() {
   try { const a = await (await fetch("api.json", { cache: "no-store" })).json(); S.apiUrl = a.login ? (a.url || "").replace(/\/$/, "") : ""; } catch { S.apiUrl = ""; }
@@ -582,7 +607,7 @@ async function boot() {
   if (m) { S.session = m[1]; localStorage.setItem("cs_session", S.session); history.replaceState(null, "", location.pathname + "#overview"); }
   if (S.apiUrl && !S.session) { document.querySelector("nav.side").style.display = "none"; $("#view").innerHTML = loginScreen(); return; }
   document.querySelector("nav.side").style.display = "";
-  if (S.apiUrl) { try { S.me = await cs("/me"); } catch { return; } await loadAccounts(); }
+  if (S.apiUrl) { try { S.me = await cs("/me"); } catch { return; } await migrateKeys(); await loadAccounts(); }
   try { await load(); } catch (e) { $("#view").innerHTML = `<p>Couldn't load data: ${esc(e.message)}</p>`; return; }
   render();
 }

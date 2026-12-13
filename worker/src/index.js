@@ -6,6 +6,8 @@
  *  /accounts                     connected Instagram / YouTube accounts (no tokens shown)
  *  /connect/instagram|youtube    connect an account (official OAuth); callbacks store tokens in KV
  *  /bot/token/<id>               fresh access token for the posting bot (X-Bot-Secret)
+ *  /keys                         keys saved from the app (Gemini, GitHub) — kept on the server, never sent back
+ *  /ai                           Ask AI through the saved Gemini keys (rotates on quota)
  *
  * Secrets (wrangler secret put): GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, SESSION_SECRET, GH_PAT,
  *   BOT_SECRET, IG_APP_ID, IG_APP_SECRET, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET
@@ -61,6 +63,29 @@ async function listAccounts(env) {
   return out;
 }
 async function saveAccount(env, a) { await env.TOKENS.put(`acct:${a.id}`, JSON.stringify(a)); }
+
+/* ---------- keys saved from the app (KV, never returned) ---------- */
+async function geminiKeys(env) {
+  const saved = (await env.TOKENS.get("cfg:gemini", "json")) || [];
+  const fromEnv = String(env.GEMINI_KEYS || "").split(/[\s,]+/).filter(Boolean);
+  return [...new Set([...saved, ...fromEnv])];
+}
+async function ghToken(env) { return env.GH_PAT || await env.TOKENS.get("cfg:github"); }
+async function askGemini(env, body) {
+  const keys = await geminiKeys(env);
+  if (!keys.length) return json({ error: "No Gemini key saved yet" }, 400);
+  for (const model of ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"])
+    for (const key of keys) {
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+        { method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key }, body: JSON.stringify(body) });
+      if (r.status === 429 || r.status === 403 || r.status === 400) continue;   // quota / bad key: try the next one
+      if (!r.ok) break;                                                          // model problem: try the next model
+      const d = await r.json();
+      const text = (d.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || "").join("");
+      if (text) return json({ text, model });
+    }
+  return json({ error: "All Gemini keys are out of quota or invalid" }, 502);
+}
 
 async function freshToken(env, id) {
   const a = await env.TOKENS.get(`acct:${id}`, "json");
@@ -166,11 +191,28 @@ async function handle(req, env) {
   if (path === "/accounts" && req.method === "GET") return json(await listAccounts(env));
   const del = path.match(/^\/accounts\/(.+)$/);
   if (del && req.method === "DELETE") { await env.TOKENS.delete(`acct:${decodeURIComponent(del[1])}`); return json({ ok: true }); }
+  if (path === "/keys" && req.method === "GET") {
+    const saved = (await env.TOKENS.get("cfg:gemini", "json")) || [];
+    return json({ gemini: (await geminiKeys(env)).length, gemini_saved: saved.length, github: !!(await ghToken(env)) });
+  }
+  if (path === "/keys" && req.method === "PUT") {
+    const b = await req.json();
+    if (b.gemini) {
+      const saved = (await env.TOKENS.get("cfg:gemini", "json")) || [];
+      const add = String(b.gemini).split(/[\s,]+/).filter(k => k.startsWith("AIza"));
+      if (!add.length) return json({ error: "That doesn't look like a Gemini key (starts with AIza)" }, 400);
+      await env.TOKENS.put("cfg:gemini", JSON.stringify([...new Set([...saved, ...add])]));
+    }
+    if (b.clear_gemini) await env.TOKENS.delete("cfg:gemini");
+    if (b.github) await env.TOKENS.put("cfg:github", String(b.github).trim());
+    return json({ ok: true });
+  }
+  if (path === "/ai" && req.method === "POST") return askGemini(env, await req.json());
   if (path.startsWith("/gh/")) {
     const ghPath = path.slice(4) + url.search;
     if (!ghPath.startsWith(`repos/${env.REPO}/`)) return json({ error: "only this repo" }, 403);
     const r = await fetch(`https://api.github.com/${ghPath}`, { method: req.method,
-      headers: { Authorization: `Bearer ${env.GH_PAT}`, Accept: req.headers.get("Accept") || "application/vnd.github+json", "User-Agent": "clipstudio", "content-type": "application/json" },
+      headers: { Authorization: `Bearer ${await ghToken(env)}`, Accept: req.headers.get("Accept") || "application/vnd.github+json", "User-Agent": "clipstudio", "content-type": "application/json" },
       body: ["GET", "HEAD"].includes(req.method) ? undefined : await req.text() });
     return new Response(r.body, { status: r.status, headers: { "content-type": r.headers.get("content-type") || "application/json" } });
   }
