@@ -25,9 +25,20 @@ jobs:
           id=$(wrangler kv namespace list | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const l=JSON.parse(s.slice(s.indexOf("[")));const n=l.find(x=>x.title.endsWith("TOKENS")||x.title==="clipstudio-tokens");console.log(n?n.id:"")})')
           if [ -z "$id" ]; then wrangler kv namespace create clipstudio-tokens; id=$(wrangler kv namespace list | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const l=JSON.parse(s.slice(s.indexOf("[")));console.log(l.find(x=>x.title==="clipstudio-tokens"||x.title.endsWith("TOKENS")).id)})'); fi
           sed -i "s/REPLACE_KV_ID/$id/" wrangler.toml
+      - name: workers.dev address (created once)
+        run: |
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain"
+          cur=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$api" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{console.log(JSON.parse(s).result?.subdomain||"")}catch{console.log("")}})')
+          if [ -z "$cur" ]; then
+            name="clipstudio-$(echo $CLOUDFLARE_ACCOUNT_ID | cut -c1-6)"
+            curl -s -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" \
+              --data "{\"subdomain\":\"$name\"}" "$api" | head -c 400; echo
+          else echo "subdomain: $cur"; fi
       - name: Deploy
         working-directory: worker
-        run: wrangler deploy 2>&1 | tee deploy.log
+        run: |
+          set -o pipefail
+          wrangler deploy 2>&1 | tee deploy.log
       - name: Secrets
         working-directory: worker
         env:
