@@ -150,7 +150,7 @@ def render_clip(streamer, url, c, folder, base, cfg):
         out, layout = edit.render(raw, folder / f"{base}.mp4", words, c["hook"], credit,
                                   peak=peak, facecam=streamer.get("facecam"),
                                   streamer=streamer.get("cam_key", streamer["name"]),
-                                  tag=streamer.get("tag", "GTA 6"))
+                                  tag=streamer.get("tag", ""))
         meta = dict(c, credit=credit, streamer=streamer["name"], vod=url, layout=layout,
                     cover_ms=getattr(edit.render, "cover_ms", 500),
                     made_at=int(time.time()))
