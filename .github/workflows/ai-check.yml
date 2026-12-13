@@ -1,0 +1,35 @@
+name: AI check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml requests
+      - name: Ask each provider and model one question
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python - <<'PY'
+          from clipper import llm
+          from clipper.common import load_config
+          print("gemini keys found:", len(llm.gemini_keys()))
+          body = {"contents": [{"role": "user", "parts": [{"text": "Reply with the word OK and a JSON array [1,2]."}]}],
+                  "generationConfig": {"maxOutputTokens": 8192}}
+          for m in llm.GEMINI_MODELS:
+              r = llm.gemini_request(body, m, timeout=60)
+              print(m, r.status_code, (llm.reply_text(r.json()) if r.status_code < 300 else r.text)[:300].replace("\n", " "))
+          try:
+              print("complete():", llm.complete(load_config(), "Say OK")[:100])
+          except Exception as e:
+              print("complete() failed:", e)
+          PY
