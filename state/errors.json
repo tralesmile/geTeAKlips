@@ -976,5 +976,29 @@
   "source": "pinkove-zvezde",
   "message": "command failed (1): yt-dlp\n",
   "run": "49138624240"
+ },
+ {
+  "at": 1797185399,
+  "source": "post/balkan2",
+  "message": "invalid literal for int() with base 10: 'r'",
+  "run": "49145008270"
+ },
+ {
+  "at": 1797185399,
+  "source": "post/gta",
+  "message": "no clip waiting for this account's slot",
+  "run": "49145008270"
+ },
+ {
+  "at": 1797185399,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49145008270"
+ },
+ {
+  "at": 1797185399,
+  "source": "post/gtatips",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49145008270"
  }
 ]
