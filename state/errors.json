@@ -190,5 +190,11 @@
   "source": "pinkove-zvezde",
   "message": "command failed (1): yt-dlp\n",
   "run": "49107781689"
+ },
+ {
+  "at": 1797167396,
+  "source": "post/default",
+  "message": "no clip waiting for this account's slot",
+  "run": "49113566184"
  }
 ]
