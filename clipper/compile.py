@@ -21,7 +21,7 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
-from .common import WORK, load_config, run
+from .common import log_error, WORK, load_config, run
 
 POSTED = "posted"
 STATE = Path("state/compilations.json")
@@ -248,6 +248,7 @@ def main():
                 done[key] = today
         except Exception as e:
             print(f"[top3 {g['name']}] failed: {str(e)[:500]}", file=sys.stderr)
+            log_error("youtube-top3", f"{g['name']}: {e}")
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(done, indent=1))
     # forget copies older than 3 days

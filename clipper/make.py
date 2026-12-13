@@ -11,7 +11,7 @@ from pathlib import Path
 import requests
 
 from . import analyze, edit, popular
-from .common import (STATE_FILE, WORK, ensure_queue_release, load_config, load_state,
+from .common import (log_error, STATE_FILE, WORK, ensure_queue_release, load_config, load_state,
                      queued_clip_count, run, save_state, ytdlp_base)
 
 
@@ -156,6 +156,7 @@ def render_clip(streamer, url, c, folder, base, cfg):
         return 1
     except Exception as e:  # one bad clip shouldn't kill the run
         print(f"clip {base} failed: {str(e)[:500]}", file=sys.stderr)
+        log_error("clips", f"clip {base}: {e}")
         return 0
 
 
@@ -226,6 +227,7 @@ def clip_popular(streamer, need, state, cfg):
             made += process_moment(who, m, cfg, i)
         except Exception as e:
             print(f"moment failed: {str(e)[:300]}", file=sys.stderr)
+            log_error(f"clips/{streamer['name']}", f"moment: {e}")
             if api_failure(e):
                 continue  # try this moment again next run
         state["moments_done"] = (state["moments_done"] + [m["key"]])[-500:]
@@ -283,6 +285,7 @@ def candidate_videos(streamer, cfg):
             vids += listed
         except Exception as e:
             print(f"could not list {streamer['name']}: {e}", file=sys.stderr)
+            log_error(f"clips/{streamer['name']}", f"could not list videos: {e}")
     manual = [v for v in vids if v["id"] is None]
     listed = sorted([v for v in vids if v["id"] is not None], key=lambda v: not is_gta(v["title"]))
     return manual + listed
@@ -337,6 +340,7 @@ def main():
                 result = process_window(streamer, vod, start, end, cfg)
             except Exception as e:
                 print(f"window failed: {e}", file=sys.stderr)
+                log_error(f"clips/{streamer['name']}", f"stream part: {e}")
                 if api_failure(e):
                     break  # Claude API/network problem: retry this window next run
                 result = f"error:{str(e)[:120]}"

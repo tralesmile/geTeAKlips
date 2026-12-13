@@ -11,7 +11,7 @@ import uuid
 
 import requests
 
-from .common import (ROOT, WORK, QUEUE_TAG, clip_streamer, load_config,
+from .common import (log_error, ROOT, WORK, QUEUE_TAG, clip_streamer, load_config,
                      queue_assets, run)
 
 POSTING_STATE = ROOT / "state" / "posting.json"
@@ -254,6 +254,7 @@ def platform_failures(text):
 
 
 def alert(title, message):
+    log_error("post", f"{title}: {message}")
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if topic:
         try:
@@ -481,6 +482,7 @@ def main():
                 assets = drop_already_posted(queue_assets())
         except Exception as e:  # one account's problem shouldn't block the others
             print(f"[{profile}] error: {e}", file=sys.stderr)
+            log_error(f"post/{profile}", e)
             failed = True
     write_queue_index()
     if failed:

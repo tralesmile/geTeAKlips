@@ -115,3 +115,27 @@ def queued_clip_count(streamer=None, max_age_hours=None):
     return sum(1 for a in queue_assets() if a["name"].endswith(".mp4")
                and (streamer is None or clip_streamer(a["name"]) == streamer)
                and (max_age_hours is None or clip_age_hours(a["name"]) <= max_age_hours))
+
+
+def log_error(source, message, **extra):
+    """Record a problem in state/errors.json (shown in Clip Studio). Never raises."""
+    try:
+        import time as _t
+        path = ROOT / "state" / "errors.json"
+        try:
+            items = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            items = []
+        msg = str(message)[:500]
+        last = items[-1] if items else {}
+        if last.get("source") == source and last.get("message") == msg and \
+                _t.time() - last.get("at", 0) < 3600:
+            last["count"] = last.get("count", 1) + 1        # same error again: count it
+            last["at"] = int(_t.time())
+        else:
+            items.append(dict({"at": int(_t.time()), "source": source, "message": msg,
+                               "run": os.environ.get("GITHUB_RUN_ID")}, **extra))
+        path.parent.mkdir(exist_ok=True)
+        path.write_text(json.dumps(items[-300:], indent=1, ensure_ascii=False), encoding="utf-8")
+    except Exception:
+        pass

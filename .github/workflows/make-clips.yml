@@ -38,6 +38,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
         run: python -m clipper.make
       - name: Make Pinkove Zvezde clips (Yugoslovenko)
@@ -46,6 +47,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
         run: python -m clipper.pink
       - name: Save progress

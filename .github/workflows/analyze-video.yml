@@ -1,0 +1,49 @@
+name: Analyze a video
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Video link (YouTube, TikTok, Instagram, Kick...)"
+        required: true
+      question:
+        description: "Optional question for the AI"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: analyze-video
+  cancel-in-progress: false
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: pip install pyyaml requests "yt-dlp[default]"
+      - name: Analyze
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
+          VIDEO_URL: ${{ inputs.url }}
+          QUESTION: ${{ inputs.question }}
+        run: python -m clipper.analyze_video
+      - name: Save result
+        if: always()
+        run: |
+          git config user.name "clip-bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || (git commit -m "Video analysis" && for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*7)); done)

@@ -44,15 +44,16 @@ const getJSON = async (p, dflt) => { try { return JSON.parse(await getFile(p)); 
 
 /* ---------- data model ---------- */
 async function load() {
-  const [cfgText, studio, stats, posts, queue, posting, memes, betting] = await Promise.all([
+  const [cfgText, studio, stats, posts, queue, posting, memes, betting, errors, reports, analyses] = await Promise.all([
     getFile("config.yaml"), getJSON("studio.json", {}), getJSON("state/stats.json", { posts: [] }),
     getJSON("state/posts.json", []), getJSON("state/queue.json", null), getJSON("state/posting.json", {}),
-    getJSON("state/memes.json", []), getJSON("state/betting.json", { tips: [] })]);
+    getJSON("state/memes.json", []), getJSON("state/betting.json", { tips: [] }), getJSON("state/errors.json", []),
+    getJSON("state/reports/index.json", []), getJSON("state/analyses/index.json", [])]);
   const cfg = jsyaml.load(cfgText);
   applyStudio(cfg, studio);
   const statsBy = Object.fromEntries((stats.posts || []).map(p => [p.name + "|" + p.posted_at, p]));
   const allPosts = (Array.isArray(posts) ? posts : posts.posts || []).map(p => Object.assign({}, p, statsBy[p.name + "|" + p.posted_at] || {}));
-  S.data = { cfg, studio, stats, posts: allPosts, queue, posting, memes, betting, profiles: profilesOf(cfg) };
+  S.data = { cfg, studio, stats, posts: allPosts, queue, posting, memes, betting, errors, reports, analyses, profiles: profilesOf(cfg) };
 }
 function applyStudio(cfg, studio) {
   const profs = cfg.posting.profiles;
@@ -127,6 +128,7 @@ views.overview = () => {
   const tips = d.betting.tips.filter(t => t.won === true || t.won === false).slice(-15), won = tips.filter(t => t.won).length;
   return `
   <h1>Overview</h1><div class="sub">Last 7 days · data updated ${d.stats.updated ? ago(d.stats.updated) : "—"}</div>
+  ${problemsBanner()}
   ${!S.token ? `<div class="banner">Read-only mode. Add your GitHub token in <a href="#settings">Control</a> to change schedules, delete clips and start runs.</div>` : ""}
   <div class="grid kpis">
     ${kpi(fmt(total), "views (7 days)")}${kpi(posts7, "posts (7 days)")}${kpi(fmt(posts7 ? Math.round(total / posts7) : 0), "avg views / post")}
@@ -196,7 +198,9 @@ views.queue = () => {
       <div class="hook">${esc(c.hook || c.name)}</div>
       <div class="muted" style="font-size:13px">${esc(c.caption || "")}</div>
       <div class="muted" style="font-size:12px">${esc(c.streamer)} · made ${c.made_at ? ago(c.made_at) : "?"}</div>
-      <div class="row">${goes(c).map(p => `<button class="small" onclick="postClip('${esc(c.name)}','${p.name}')">▶ Post now → ${esc(label(p.name))}</button>`).join("")}
+      <div class="row">${goes(c).map(p => `<button class="small" onclick="postClip('${esc(c.name)}','${p.name}')">▶ Post now → ${esc(label(p.name))}</button>`).join("")}</div>
+      <div class="row"><button class="small" onclick="shareClip('${esc(c.name)}')">📲 Post manually (TikTok/IG app)</button>
+      <button class="small" onclick="copyCap('${esc(c.name)}')">📋 Copy caption</button>
       <button class="small danger" onclick="delClip('${esc(c.name)}')">🗑 Delete</button></div>
     </div>`).join("")}</div>
   ${clips.length > (S.qmore || 12) ? `<p><button onclick="S.qmore=(S.qmore||12)+12;render()">Show more</button></p>` : ""}`;
@@ -257,12 +261,14 @@ window.saveStudio = async () => {
 };
 
 views.posts = () => {
-  const f = S.pf || (S.pf = { acc: "", pl: "", days: 7, sort: "new", q: "" });
+  const f = S.pf || (S.pf = { acc: "", pl: "", days: 7, sort: "new", q: "", st: "", min: 0 });
   let r = rows(+f.days);
   if (f.acc) r = r.filter(x => x.account === f.acc);
+  if (f.st) r = r.filter(x => x.post.streamer === f.st);
+  if (+f.min) r = r.filter(x => x.views >= +f.min);
   if (f.pl) r = r.filter(x => x.platform === f.pl);
   if (f.q) r = r.filter(x => ((x.post.hook || "") + x.post.streamer).toLowerCase().includes(f.q.toLowerCase()));
-  r.sort(f.sort === "views" ? (a, b) => b.views - a.views : (a, b) => b.post.posted_at - a.post.posted_at);
+  r.sort(f.sort === "views" ? (a, b) => b.views - a.views : f.sort === "likes" ? (a, b) => b.likes - a.likes : (a, b) => b.post.posted_at - a.post.posted_at);
   const accs = [...new Set(rows(+f.days).map(x => x.account))];
   const tv = r.reduce((a, x) => a + x.views, 0);
   return `<h1>Posts</h1><div class="sub">${r.length} posts · ${fmt(tv)} views · ${fmt(r.length ? Math.round(tv / r.length) : 0)} avg</div>
@@ -270,7 +276,9 @@ views.posts = () => {
     <select onchange="S.pf.days=this.value;render()">${[1, 3, 7, 14, 30, 9999].map(d => `<option value="${d}" ${+f.days === d ? "selected" : ""}>${d === 9999 ? "All time" : d === 1 ? "Today" : "Last " + d + " days"}</option>`).join("")}</select>
     <select onchange="S.pf.acc=this.value;render()"><option value="">All accounts</option>${accs.map(a => `<option value="${esc(a)}" ${f.acc === a ? "selected" : ""}>${esc(accLabel(a))}</option>`).join("")}</select>
     <select onchange="S.pf.pl=this.value;render()"><option value="">All platforms</option>${Object.keys(PLAT).map(p => `<option value="${p}" ${f.pl === p ? "selected" : ""}>${p}</option>`).join("")}</select>
-    <select onchange="S.pf.sort=this.value;render()"><option value="new">Newest</option><option value="views" ${f.sort === "views" ? "selected" : ""}>Most views</option></select>
+    <select onchange="S.pf.st=this.value;render()"><option value="">All streamers</option>${[...new Set(S.data.posts.map(p => p.streamer))].sort().map(x => `<option ${f.st === x ? "selected" : ""}>${esc(x)}</option>`).join("")}</select>
+    <select onchange="S.pf.min=this.value;render()">${[0, 100, 500, 1000, 5000, 10000].map(v => `<option value="${v}" ${+f.min === v ? "selected" : ""}>${v ? "≥ " + fmt(v) + " views" : "Any views"}</option>`).join("")}</select>
+    <select onchange="S.pf.sort=this.value;render()"><option value="new">Newest</option><option value="views" ${f.sort === "views" ? "selected" : ""}>Most views</option><option value="likes" ${f.sort === "likes" ? "selected" : ""}>Most likes</option></select>
     <input placeholder="Search…" value="${esc(f.q)}" onchange="S.pf.q=this.value;render()">
   </div>
   <div class="card list">${r.slice(0, 200).map(postItem).join("") || '<p class="muted">No posts.</p>'}</div>`;
@@ -287,7 +295,9 @@ views.settings = () => `
     ${runBtn("meme-now.yml", "😂 Post a meme now", { mode: "relatable" })}
     ${runBtn("tip-now.yml", "⚽ Post a tip now", {})}
     ${runBtn("pink-now.yml", "⭐ Process Pinkove Zvezde", {})}
+    ${runBtn("analysis.yml", "🧠 Write AI report now", {})}
   </div>
+  <h2>Problems</h2><div class="card list">${problemsList(40)}</div>
   <p class="muted" style="font-size:13px">Pinkove Zvezde episodes: upload the video file <a href="https://github.com/${REPO}/releases/tag/pink-inbox" target="_blank">to the inbox</a>, then press “Process Pinkove Zvezde”.</p>
   <h2>Recent runs</h2><div class="card list" id="runs"><p class="muted">Loading…</p></div>
   <h2>GitHub token</h2>
@@ -301,7 +311,11 @@ views.settings = () => `
     <div class="row"><input id="tok" type="password" placeholder="github_pat_…" value="${S.token ? "••••••••" : ""}" style="flex:1;min-width:200px">
     <button class="primary" onclick="saveToken()">Save</button>${S.token ? `<button class="danger" onclick="clearToken()">Remove</button>` : ""}</div>
     <p class="muted" style="font-size:13px">${S.token ? "✓ Token saved on this device." : "No token on this device."}</p>
-  </div>`;
+  </div>
+  <h2>Gemini key (for “Ask AI”)</h2>
+  <div class="card"><p class="muted" style="margin-top:0;font-size:13px">Free key from <a href="https://aistudio.google.com/apikey" target="_blank">aistudio.google.com</a>. Stays only in this browser.</p>
+    <div class="row"><input id="gkey" type="password" placeholder="AIza…" value="${localStorage.getItem("cs_gemini") ? "••••••••" : ""}" style="flex:1;min-width:200px">
+    <button class="primary" onclick="saveGkey()">Save</button></div></div>`;
 const runBtn = (wf, text, inputs) => `<button class="card" style="text-align:left" onclick='runWf("${wf}",${JSON.stringify(inputs)})'>${text}</button>`;
 window.runWf = async (wf, inputs) => {
   if (!needToken()) return;
@@ -309,8 +323,8 @@ window.runWf = async (wf, inputs) => {
   catch (e) { toast("Failed: " + e.message, 5000); }
 };
 window.postClip = (name, profile) => runWf("post.yml", { force: true, profile, clip: name });
-window.delClip = async name => {
-  if (!needToken() || !confirm("Delete this clip from the queue?")) return;
+window.delClip = async (name, sure) => {
+  if (!needToken() || (!sure && !confirm("Delete this clip from the queue?"))) return;
   try {
     const rel = await api(`repos/${REPO}/releases/tags/queue`);
     for (const a of rel.assets.filter(a => a.name === name || a.name === name.replace(/\.mp4$/, ".json")))
@@ -330,6 +344,105 @@ async function loadRuns() {
 window.saveToken = () => { const v = $("#tok").value.trim(); if (!v || v.startsWith("•")) return; localStorage.setItem("cs_token", v); S.token = v; toast("Token saved ✓"); boot(); };
 window.clearToken = () => { localStorage.removeItem("cs_token"); S.token = ""; render(); };
 function needToken() { if (S.token) return true; toast("Add your GitHub token in Control first"); location.hash = "#settings"; return false; }
+
+/* ---------- problems ---------- */
+function problemsBanner() {
+  const e = (S.data.errors || []).filter(x => x.at > now() - 86400);
+  if (!e.length) return "";
+  return `<div class="banner" style="background:#2c1218;border-color:#5a1d28;color:#ffb3bf">⚠️ ${e.length} problem${e.length > 1 ? "s" : ""} in the last 24 h — latest: ${esc(e[e.length - 1].source)}: ${esc(e[e.length - 1].message.slice(0, 120))} · <a href="#settings">see all</a></div>`;
+}
+function problemsList(n) {
+  const e = [...(S.data.errors || [])].reverse().slice(0, n);
+  if (!e.length) return '<p class="muted">No problems recorded. 🎉</p>';
+  return e.map(x => `<div class="item"><span class="dot fail"></span><div class="main"><div><b>${esc(x.source)}</b>${x.count > 1 ? ` <span class="pill">×${x.count}</span>` : ""}</div>
+    <div class="muted" style="font-size:13px;word-break:break-word">${esc(x.message)}</div></div>
+    <div class="right muted" style="font-size:12px;min-width:70px">${ago(x.at)}${x.run ? `<br><a href="https://github.com/${REPO}/actions/runs/${x.run}" target="_blank">log</a>` : ""}</div></div>`).join("");
+}
+
+/* ---------- manual posting ---------- */
+const clipBy = name => (S.data.queue?.clips || []).find(c => c.name === name) || {};
+window.copyCap = async name => {
+  const c = clipBy(name), st = S.data.cfg.streamers.find(s => s.name === c.streamer) || {};
+  const text = [c.caption || c.hook || "", st.tags || st.hashtags || ""].join(" ").trim();
+  try { await navigator.clipboard.writeText(text); toast("Caption copied ✓"); } catch { prompt("Copy the caption:", text); }
+};
+window.shareClip = async name => {
+  const c = clipBy(name);
+  await copyCap(name);
+  try {
+    toast("Preparing video…");
+    const blob = await (await fetch(c.url)).blob();
+    const file = new File([blob], "clip.mp4", { type: "video/mp4" });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      await navigator.share({ files: [file], text: c.caption || c.hook || "" });
+      if (S.token && confirm("Posted it? Remove this clip from the queue so the bot doesn't post it again?")) delClip(name, true);
+      return;
+    }
+    throw new Error("no share");
+  } catch (e) {
+    // fallback: open the video (long-press / ⋯ → save), then post from the app
+    window.open(c.url, "_blank");
+    toast("Video opened: save it, then post it in TikTok. Caption is copied.", 6000);
+  }
+};
+
+/* ---------- insights: reports, video analysis, ask AI ---------- */
+function md(t) {
+  return esc(t).replace(/^### (.*)$/gm, "<h4>$1</h4>").replace(/^## (.*)$/gm, '<h3 style="margin:14px 0 6px">$1</h3>')
+    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/^\s*[-*] (.*)$/gm, "<li>$1</li>").replace(/(<li>.*<\/li>\n?)+/g, m => `<ul>${m}</ul>`)
+    .replace(/\n{2,}/g, "<br>");
+}
+views.insights = () => {
+  const reps = [...(S.data.reports || [])].reverse(), an = [...(S.data.analyses || [])].reverse();
+  return `<h1>Insights</h1><div class="sub">AI reports every Monday and Thursday, video breakdowns and questions.</div>
+  <h2>Ask AI about your accounts</h2>
+  <div class="card"><div id="chat" class="list" style="max-height:420px;overflow:auto">${(S.chat || []).map(m => `<div class="item" style="display:block"><b>${m.role === "user" ? "You" : "AI"}</b><div style="font-size:14px">${m.role === "user" ? esc(m.text) : md(m.text)}</div></div>`).join("")}</div>
+    <div class="row" style="margin-top:8px"><input id="ask" placeholder="e.g. Which streamer should I post more of?" style="flex:1;min-width:200px" onkeydown="if(event.key==='Enter')askAI()"><button class="primary" onclick="askAI()">Ask</button></div></div>
+  <h2>Analyze a video</h2>
+  <div class="card"><div class="grid" style="gap:8px"><input id="vurl" placeholder="YouTube / TikTok / Instagram link"><input id="vq" placeholder="Question (optional): why did this go viral?">
+    <div><button class="primary" onclick="analyzeVideo()">Analyze</button> <span class="muted" style="font-size:13px">Takes 1–3 minutes; result appears below.</span></div></div>
+    <div class="list" style="margin-top:8px">${an.slice(0, 15).map(a => `<div class="item" style="display:block"><div class="spread"><a href="#" onclick="openAnalysis(${a.at});return false">${esc(a.url)}</a><span class="muted" style="font-size:12px">${ago(a.at)}</span></div>
+      ${a.question ? `<div class="muted" style="font-size:13px">${esc(a.question)}</div>` : ""}<div id="an_${a.at}"></div></div>`).join("") || '<p class="muted">No analyses yet.</p>'}</div></div>
+  <h2>AI reports</h2>
+  <div class="card list">${reps.slice(0, 12).map((r, i) => `<div class="item" style="display:block"><div class="spread"><a href="#" onclick="openReport('${r.date}');return false"><b>${r.date}</b></a><span class="muted" style="font-size:12px">${fmt(r.views)} views · ${r.posts} posts</span></div><div id="rep_${r.date}"></div></div>`).join("") || '<p class="muted">The first report comes on Monday or Thursday morning (or press “Write AI report now” in Control).</p>'}</div>`;
+};
+window.openReport = async d => {
+  const el = $("#rep_" + d); if (el.innerHTML) { el.innerHTML = ""; return; }
+  const r = await getJSON(`state/reports/${d}.json`, null); el.innerHTML = r ? `<div style="font-size:14px">${md(r.text)}</div>` : "Not found";
+};
+window.openAnalysis = async at => {
+  const el = $("#an_" + at); if (el.innerHTML) { el.innerHTML = ""; return; }
+  const r = await getJSON(`state/analyses/${at}.json`, null); el.innerHTML = r ? `<div style="font-size:14px">${md(r.text)}</div>` : "Not found";
+};
+window.analyzeVideo = () => {
+  const url = $("#vurl").value.trim(); if (!url) return toast("Paste a link first");
+  runWf("analyze-video.yml", { url, question: $("#vq").value.trim() });
+};
+window.saveGkey = () => { const v = $("#gkey").value.trim(); if (!v || v.startsWith("•")) return; localStorage.setItem("cs_gemini", v); toast("Gemini key saved ✓"); };
+function aiContext() {
+  const r7 = rows(7), by = {};
+  for (const x of r7) { const k = accLabel(x.account) + " / " + x.platform; (by[k] ||= { posts: 0, views: 0 }); by[k].posts++; by[k].views += x.views; }
+  const top = [...r7].sort((a, b) => b.views - a.views).slice(0, 15).map(x => ({ hook: x.post.hook, streamer: x.post.streamer, account: accLabel(x.account), platform: x.platform, views: x.views }));
+  const sched = Object.values(S.data.profiles).map(p => ({ account: label(p.name), kind: p.kind, times: p.times, platforms: p.platforms, streamers: p.streamers, paused: p.paused }));
+  return JSON.stringify({ last7days_by_account: by, top_posts: top, schedule: sched, recent_problems: (S.data.errors || []).slice(-10).map(e => `${e.source}: ${e.message.slice(0, 150)}`), queue_size: (S.data.queue?.clips || []).length });
+}
+window.askAI = async () => {
+  const key = localStorage.getItem("cs_gemini"); if (!key) { toast("Add your free Gemini key in Control first"); location.hash = "#settings"; return; }
+  const q = $("#ask").value.trim(); if (!q) return;
+  S.chat = [...(S.chat || []), { role: "user", text: q }]; render();
+  const sys = "You are the assistant inside Clip Studio, a dashboard for an automated short-video business (clip accounts on TikTok/Instagram/YouTube, a Serbian meme Instagram, a football tips Instagram). Answer briefly and concretely using this live data:\n" + aiContext();
+  const contents = [{ role: "user", parts: [{ text: sys }] }, { role: "model", parts: [{ text: "Got it." }] },
+    ...S.chat.map(m => ({ role: m.role === "user" ? "user" : "model", parts: [{ text: m.text }] }))];
+  for (const model of ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"]) {
+    try {
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key }, body: JSON.stringify({ contents }) });
+      if (!r.ok) continue;
+      const d = await r.json(), text = (d.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || "").join("");
+      if (text) { S.chat.push({ role: "ai", text }); render(); $("#chat").scrollTop = 1e9; return; }
+    } catch (e) { }
+  }
+  S.chat.push({ role: "ai", text: "Sorry, the AI didn't answer (key or quota problem). Try again in a minute." }); render();
+};
 
 /* ---------- router ---------- */
 function render() {

@@ -20,7 +20,7 @@ from pathlib import Path
 import requests
 
 from . import analyze, edit
-from .common import (WORK, load_config, queued_clip_count, run, ytdlp_base)
+from .common import (log_error, WORK, load_config, queued_clip_count, run, ytdlp_base)
 
 STATE = Path("state/pink.json")
 NAME = "pink"
@@ -210,6 +210,7 @@ def clip_file(raw, title, source, key, cfg, pcfg, n):
             print(f"[pink] queued {base}: {pick['hook']}")
         except Exception as e:
             print(f"[pink] clip {key}#{j} failed: {str(e)[:400]}", file=sys.stderr)
+            log_error("pinkove-zvezde", e)
     return made
 
 
@@ -256,6 +257,7 @@ def inbox(cfg, pcfg):
             raw.unlink(missing_ok=True)
         except Exception as e:
             print(f"[pink] inbox {a['name']} failed: {str(e)[:400]}", file=sys.stderr)
+            log_error("pinkove-zvezde", e)
         run(["gh", "release", "delete-asset", INBOX, a["name"], "-y"], check=False)
     return made
 
@@ -282,6 +284,7 @@ def from_links(cfg, pcfg):
                             info.get("id", "link"), cfg, pcfg, n)
         except Exception as e:
             print(f"[pink] link {url} failed: {str(e)[-500:]}", file=sys.stderr)
+            log_error("pinkove-zvezde", e)
             got = 0
         raw.unlink(missing_ok=True)
         if got:
@@ -326,6 +329,7 @@ def main():
             made += make_one(m, cfg, pcfg, i)
         except Exception as e:
             print(f"[pink] {m['key']} failed: {str(e)[:400]}", file=sys.stderr)
+            log_error("pinkove-zvezde", e)
         save_state(state)
     print(f"[pink] made {made}")
 

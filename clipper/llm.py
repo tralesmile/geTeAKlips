@@ -17,10 +17,44 @@ class LLMError(RuntimeError):
     pass
 
 
+def gemini_keys():
+    """All Gemini keys: GEMINI_API_KEYS (comma/space/newline separated) plus
+    GEMINI_API_KEY, GEMINI_API_KEY_2 ... GEMINI_API_KEY_9. When one hits its free
+    quota (429), the next one is used."""
+    keys = []
+    for part in (os.environ.get("GEMINI_API_KEYS") or "").replace(",", " ").split():
+        keys.append(part.strip())
+    for n in [""] + [f"_{i}" for i in range(2, 10)]:
+        if os.environ.get(f"GEMINI_API_KEY{n}"):
+            keys.append(os.environ[f"GEMINI_API_KEY{n}"].strip())
+    return list(dict.fromkeys(k for k in keys if k))
+
+
+_dead_keys = set()     # keys that hit their quota during this run
+
+
+def gemini_request(body, model, timeout=300):
+    """POST generateContent, rotating keys on quota errors. Returns the Response."""
+    keys = [k for k in gemini_keys() if k not in _dead_keys]
+    if not keys:
+        raise LLMError("no Gemini key (or all keys out of quota)")
+    r = None
+    for key in keys:
+        for attempt in range(2):
+            r = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                headers={"x-goog-api-key": key, "content-type": "application/json"},
+                json=body, timeout=timeout)
+            if r.status_code != 429:
+                return r
+            if "PerDay" in r.text or "per day" in r.text.lower() or attempt:
+                _dead_keys.add(key)          # daily quota gone: next key
+                break
+            time.sleep(35)                   # per-minute limit: wait once
+    return r
+
+
 def _gemini(prompt, max_tokens, search, cfg):
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        raise LLMError("no GEMINI_API_KEY")
     models = (cfg.get("llm") or {}).get("gemini_models") or GEMINI_MODELS
     body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"maxOutputTokens": max(max_tokens, 8192), "temperature": 0.9}}
@@ -28,25 +62,21 @@ def _gemini(prompt, max_tokens, search, cfg):
         body["tools"] = [{"google_search": {}}]
     last = ""
     for model in models:
-        for attempt in range(2):
-            r = requests.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                headers={"x-goog-api-key": key, "content-type": "application/json"},
-                json=body, timeout=300)
-            if r.status_code == 429 and attempt == 0:      # free tier: requests per minute
-                time.sleep(35)
-                continue
-            if r.status_code >= 400:
-                last = f"{model} {r.status_code}: {r.text[:200]}"
-                break                                       # try the next model
-            cands = r.json().get("candidates") or []
-            text = "".join(p.get("text", "") for c in cands[:1]
-                           for p in (c.get("content") or {}).get("parts", []) if not p.get("thought"))
-            if text.strip():
-                return text
-            last = f"{model}: empty reply ({(cands[:1] or [{}])[0].get('finishReason')})"
-            break
+        r = gemini_request(body, model)
+        if r.status_code >= 400:
+            last = f"{model} {r.status_code}: {r.text[:200]}"
+            continue                                        # try the next model
+        text = reply_text(r.json())
+        if text.strip():
+            return text
+        last = f"{model}: empty reply"
     raise LLMError(f"Gemini failed: {last}")
+
+
+def reply_text(data):
+    cands = data.get("candidates") or []
+    return "".join(p.get("text", "") for c in cands[:1]
+                   for p in (c.get("content") or {}).get("parts", []) if not p.get("thought"))
 
 
 def _claude(prompt, max_tokens, search, cfg):
@@ -81,4 +111,6 @@ def complete(cfg, prompt, max_tokens=12000, search=0):
             return text
         except (LLMError, requests.RequestException) as e:
             errors.append(f"{name}: {str(e)[:200]}")
+    from .common import log_error
+    log_error("ai", "all AI providers failed: " + " | ".join(errors))
     raise LLMError("all AI providers failed: " + " | ".join(errors))
