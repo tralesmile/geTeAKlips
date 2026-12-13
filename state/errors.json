@@ -1,38 +1,194 @@
 [
  {
-  "at": 1797163820,
-  "source": "post/kai",
-  "message": "no clip waiting for this account's slot",
-  "run": "49107779900"
- },
- {
-  "at": 1797163820,
-  "source": "post/gta",
-  "message": "no clip waiting for this account's slot",
-  "run": "49107779900"
- },
- {
-  "at": 1797163820,
+  "at": 1797163857,
   "source": "ai",
   "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
-  "run": "49107779900"
+  "run": "49107781689"
  },
  {
-  "at": 1797163820,
-  "source": "post/tips",
-  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
-  "run": "49107779900"
+  "at": 1797163857,
+  "source": "clips/lacy",
+  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
  },
  {
-  "at": 1797163821,
+  "at": 1797163859,
   "source": "ai",
   "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
-  "run": "49107779900"
+  "run": "49107781689"
  },
  {
-  "at": 1797163821,
-  "source": "post/gtatips",
+  "at": 1797163859,
+  "source": "clips/lacy",
+  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797163867,
+  "source": "ai",
   "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
-  "run": "49107779900"
+  "run": "49107781689"
+ },
+ {
+  "at": 1797163867,
+  "source": "clips/lacy",
+  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797163889,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797163889,
+  "source": "clips/lacy",
+  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797163892,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797163892,
+  "source": "clips/lacy",
+  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164400,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164400,
+  "source": "clips/lacy",
+  "message": "stream part: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164416,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164416,
+  "source": "clips/kaicenat",
+  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164433,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164433,
+  "source": "clips/kaicenat",
+  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164439,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164439,
+  "source": "clips/kaicenat",
+  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164444,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164444,
+  "source": "clips/kaicenat",
+  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164452,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797164452,
+  "source": "clips/kaicenat",
+  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797165100,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797165100,
+  "source": "clips/dom",
+  "message": "stream part: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797165825,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797165825,
+  "source": "clips/mireoriginal",
+  "message": "stream part: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797166448,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797166448,
+  "source": "clips/ljatif",
+  "message": "stream part: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797166898,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797166898,
+  "source": "clips/zile",
+  "message": "stream part: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797167092,
+  "source": "clips/genije",
+  "message": "stream part: download came back empty after retries",
+  "run": "49107781689"
+ },
+ {
+  "at": 1797167098,
+  "source": "pinkove-zvezde",
+  "message": "command failed (1): yt-dlp\n",
+  "run": "49107781689"
  }
 ]

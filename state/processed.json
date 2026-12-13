@@ -999,6 +999,16 @@
       ],
       "result": "error:download came back empty after retries",
       "at": "2026-12-13 11:51"
+    },
+    {
+      "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
+      "streamer": "genije",
+      "window": [
+        110190,
+        115590
+      ],
+      "result": "error:download came back empty after retries",
+      "at": "2026-12-13 13:04"
     }
   ],
   "progress": {
