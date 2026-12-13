@@ -1,5 +1,5 @@
 {
- "updated": 1797196309,
+ "updated": 1797199084,
  "clips": [
   {
    "name": "20261213130452_r_zile_01a2565d-2a60-7637-baba-a4a9813a9f81_26546.mp4",
@@ -219,6 +219,97 @@
    "hook": "Zašto Ljatif krije cenu ove kamere",
    "title": "Ljatif otkrio cenu Bakine kamere od 3000 evra",
    "caption": "Ljatif otkrio koliko zapravo kosta kamera od Bake Praseta koju je slomio na ledu! Sta bi vi uradili?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261213211017_01_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213211017_01_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213211017_01_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
+   "made_at": 1797196401,
+   "hook": "Zašto su Ljatifa ubili bez milosti",
+   "title": "Ljatif molio za milost pa popio metak u glavu",
+   "caption": "Ljatif pokusao da se spasi i molio da ga ne ubiju ali je odmah dobio metak! Sta kazete na ovo?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261213212545_00_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213212545_00_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213212545_00_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.mp4",
+   "made_at": 1797197246,
+   "hook": "Zile uleteo u zasedu sa Lambom",
+   "title": "Zile uleteo u zasedu sa Lambom!",
+   "caption": "Zile uleteo pravo u zasedu sa Lambom i nastao je potpuni haos na RP serveru! Kako biste vi reagovali u ovoj situaciji?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261213212545_01_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213212545_01_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213212545_01_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.mp4",
+   "made_at": 1797197333,
+   "hook": "Zašto Zile ovoliko paniči na serveru?",
+   "title": "Zile poludeo usred pljačke banke!",
+   "caption": "Zile se iznervirao usred pljačke jer se plaši da će ceo RP server da se stvori tu! Da li biste vi smeli da obijate banku ovako?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261213214117_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_13005.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213214117_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_13005.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213214117_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_13005.mp4",
+   "made_at": 1797198134,
+   "hook": "Mire objasnio kako se zaboravlja bivša",
+   "title": "Mire ima najjači lek za slomljeno srce",
+   "caption": "Mire u lajvu objasnio kako najlakše zaboraviti bivšu i nastaviti dalje sa životom bez stresa. Da li se slažete sa njim?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261213214117_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_13005.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213214117_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_13005.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213214117_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_13005.mp4",
+   "made_at": 1797198193,
+   "hook": "Mire poludeo zbog komentara u četu",
+   "title": "Mire poludeo na lika iz četa pa mu lupio tajmaut",
+   "caption": "Mire izgubio živce kada mu je lik u četu napisao da se blamira, pa je odmah reagovao. Da li je streamer preterao ovde?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261213215216_00_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213215216_00_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213215216_00_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
+   "made_at": 1797198763,
+   "hook": "Ljatif objasnio dramu oko bačenog telefona",
+   "title": "Ljatif otkrio šta se stvarno desilo sa telefonom",
+   "caption": "Ljatif je konačno ispričao šta se desilo iza kamera kad je Baka bacio telefon. Kako biste vi reagovali na ovo?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261213215216_01_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213215216_01_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213215216_01_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
+   "made_at": 1797198798,
+   "hook": "Koliko Ljatif duguje Baki za kameru?",
+   "title": "Ljatif otkrio koliko košta Bakina kamera",
+   "caption": "Ljatif otkriva koliko zapravo košta kamera koju je uzeo od Bake Praseta. Da li je preterana cena za kameru?",
    "layout": "split",
    "duration": null
   }

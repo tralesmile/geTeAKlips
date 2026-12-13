@@ -1,0 +1,22 @@
+{
+ "secrets": {
+  "ALERT_EMAIL": false,
+  "ANTHROPIC_API_KEY": true,
+  "CLOUDFLARE_ACCOUNT_ID": true,
+  "CLOUDFLARE_API_TOKEN": true,
+  "CS_GH_PAT": true,
+  "CS_GITHUB_CLIENT_ID": true,
+  "CS_GITHUB_CLIENT_SECRET": true,
+  "CS_SECRET": true,
+  "GEMINI_API_KEY": false,
+  "GEMINI_API_KEYS": true,
+  "GEMINI_API_KEY_2": false,
+  "GEMINI_API_KEY_3": false,
+  "GOOGLE_CLIENT_ID": false,
+  "GOOGLE_CLIENT_SECRET": false,
+  "IG_APP_SECRET": true,
+  "NTFY_TOPIC": true,
+  "UPLOAD_POST_API_KEY": true,
+  "YTDLP_COOKIES": true
+ }
+}
