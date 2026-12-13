@@ -43,6 +43,7 @@ def token(acc_id):
 def post_instagram(acc_id, video, caption, first_comment="", cover_ms=None):
     t = token(acc_id)
     uid, tok = t["user_id"], t["token"]
+    IG = t.get("api") or "https://graph.instagram.com/v23.0"   # Unified login accounts use graph.facebook.com
     params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200],
               "share_to_feed": "true", "access_token": tok}
     if cover_ms:

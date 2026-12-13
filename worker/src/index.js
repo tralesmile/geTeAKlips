@@ -92,6 +92,7 @@ async function freshToken(env, id) {
   if (!a) return null;
   const now = Date.now() / 1000;
   if (a.platform === "instagram") {
+    if (a.api) return { token: a.token, user_id: a.user_id, platform: a.platform, name: a.name, api: a.api };
     if (a.expires && a.expires - now < 20 * 86400) {     // long-lived tokens last 60 days: refresh early
       const r = await fetch(`https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${a.token}`);
       const d = await r.json();
@@ -149,7 +150,18 @@ async function handle(req, env) {
     const code = url.searchParams.get("code");
     if (!code) return redirect(`${env.APP_URL}#accounts&error=${encodeURIComponent(url.searchParams.get("error_description") || "cancelled")}`);
     try {
-      if (path.includes("instagram")) {
+      if (path.includes("instagram") && env.IG_CONFIG_ID) {
+        const FB = "https://graph.facebook.com/v23.0";
+        const t = await (await fetch(`${FB}/oauth/access_token?` + new URLSearchParams({ client_id: env.IG_APP_ID, client_secret: env.IG_APP_SECRET,
+          redirect_uri: self + "/connect/instagram/callback", code }))).json();
+        if (!t.access_token) throw new Error(t.error?.message || JSON.stringify(t));
+        const list = await (await fetch(`${FB}/me/assigned_instagram_accounts?fields=id,username,profile_picture_url&access_token=${t.access_token}`)).json();
+        const accs = list.data || [];
+        if (!accs.length) throw new Error(list.error?.message || "No Instagram account was shared. Connect again and tick your Instagram account.");
+        for (const ig of accs)
+          await saveAccount(env, { id: `ig:${ig.id}`, platform: "instagram", name: "@" + (ig.username || ig.id), picture: ig.profile_picture_url || null,
+            user_id: String(ig.id), token: t.access_token, api: FB, connected_at: Date.now() / 1000 });
+      } else if (path.includes("instagram")) {
         const short = await (await fetch("https://api.instagram.com/oauth/access_token", { method: "POST",
           body: new URLSearchParams({ client_id: env.IG_APP_ID, client_secret: env.IG_APP_SECRET, grant_type: "authorization_code", redirect_uri: self + "/connect/instagram/callback", code }) })).json();
         if (!short.access_token) throw new Error(short.error_message || JSON.stringify(short));
@@ -182,6 +194,8 @@ async function handle(req, env) {
     const ss = await verify(env, connectToken);       // opened as a page, so the session comes in the URL
     if (!ss || ss.kind !== "session") return new Response("Please sign in to Clip Studio first.", { status: 401 });
     const state = await sign(env, { kind: "connect", user: ss.user, exp: Date.now() / 1000 + 900 });
+    if (path === "/connect/instagram" && env.IG_CONFIG_ID)        // Unified login (Facebook Login for Business)
+      return redirect(`https://www.facebook.com/v23.0/dialog/oauth?client_id=${env.IG_APP_ID}&redirect_uri=${encodeURIComponent(self + "/connect/instagram/callback")}&config_id=${env.IG_CONFIG_ID}&response_type=code&state=${state}`);
     if (path === "/connect/instagram")
       return redirect(`https://www.instagram.com/oauth/authorize?enable_fb_login=0&force_authentication=1&client_id=${env.IG_APP_ID}&redirect_uri=${encodeURIComponent(self + "/connect/instagram/callback")}&response_type=code&scope=${IG_SCOPES}&state=${state}`);
     return redirect(`https://accounts.google.com/o/oauth2/v2/auth?client_id=${env.GOOGLE_CLIENT_ID}&redirect_uri=${encodeURIComponent(self + "/connect/youtube/callback")}&response_type=code&scope=${encodeURIComponent(YT_SCOPES)}&access_type=offline&prompt=consent%20select_account&state=${state}`);
