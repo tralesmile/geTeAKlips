@@ -15,6 +15,10 @@ on:
         description: "Only this account (default, kai, dom). Empty = all"
         required: false
         default: ""
+      clip:
+        description: "Post this exact queued clip (file name), from Clip Studio"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -44,6 +48,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           FORCE_POST: ${{ inputs.force && '1' || '0' }}
           POST_PROFILE: ${{ inputs.profile }}
+          POST_CLIP: ${{ inputs.clip }}
         run: python -m clipper.post
       - name: Save whose turn it is
         if: always()

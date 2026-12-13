@@ -14,7 +14,28 @@ QUEUE_TAG = "queue"
 
 def load_config():
     with open(ROOT / "config.yaml", encoding="utf-8") as f:
-        return yaml.safe_load(f)
+        cfg = yaml.safe_load(f)
+    return apply_studio(cfg)
+
+
+def apply_studio(cfg):
+    """Settings changed in the Clip Studio website (studio.json) win over config.yaml:
+    per-account posting times, platforms and pause; per-streamer pause."""
+    try:
+        studio = json.loads((ROOT / "studio.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return cfg
+    profs = cfg.get("posting", {}).get("profiles", {})
+    for name, o in (studio.get("profiles") or {}).items():
+        if name in profs:
+            for k in ("times", "platforms", "paused"):
+                if k in o:
+                    profs[name][k] = o[k]
+    for st in cfg.get("streamers", []):
+        o = (studio.get("streamers") or {}).get(st["name"])
+        if o and "paused" in o:
+            st["paused"] = o["paused"]
+    return cfg
 
 
 def load_state():

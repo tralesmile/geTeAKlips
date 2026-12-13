@@ -59,7 +59,7 @@ def drop_stale(assets, cfg):
     return kept
 
 
-def log_post(name, meta, resp, platforms):
+def log_post(name, meta, resp, platforms, profile=None, user=None):
     """Remember each post (for the daily stats job)."""
     try:
         request_id = resp.json().get("request_id")
@@ -73,6 +73,7 @@ def log_post(name, meta, resp, platforms):
                 "streamer": meta.get("streamer"), "hook": meta.get("hook"),
                 "title": meta.get("title"), "layout": meta.get("layout"),
                 "source": meta.get("source"), "platforms": platforms,
+                "profile": profile, "user": user,
                 "links": post_links(resp.text)})
     POSTS_LOG.write_text(json.dumps(log[-400:], indent=1))
 
@@ -267,6 +268,8 @@ def profiles(cfg):
     posting = cfg["posting"]
     out = {}
     for name, p in (posting.get("profiles") or {}).items():
+        if p.get("paused"):            # paused in Clip Studio
+            continue
         out[name] = {"platforms": p.get("platforms", posting.get("platforms", [])),
                      "times": p.get("times", posting.get("times", [])),
                      "streamers": list(p.get("streamers", [])),   # e.g. pink
@@ -382,6 +385,9 @@ def post_one(profile, acct, cfg, assets, turns):
     clips = [a["name"] for a in assets if a["name"].endswith(".mp4")]
     name = pick_clip(clips, acct["streamers"], turns.get(profile, {}).get("last"),
                      acct.get("priority", []))
+    wanted = os.environ.get("POST_CLIP", "").strip()   # "Post now" from Clip Studio
+    if wanted and wanted in clips:
+        name = wanted
     if not name:
         print(f"[{profile}] no clips waiting for {', '.join(acct['streamers'])}")
         return False
@@ -438,7 +444,7 @@ def post_one(profile, acct, cfg, assets, turns):
     st = next((x for x in cfg["streamers"] if x["name"] == meta.get("streamer")), {})
     if st.get("notify", True) and meta.get("notify", True):
         notify(meta, final, cfg)
-    log_post(name, meta, resp, platforms)
+    log_post(name, meta, resp, platforms, profile, acct.get("upload_user", profile))
     mirror(name, meta, cfg, acct.get("mirror"))
     keep_for_compilation(name, meta_name, meta, cfg)
     for n in (name, meta_name):
@@ -476,8 +482,37 @@ def main():
         except Exception as e:  # one account's problem shouldn't block the others
             print(f"[{profile}] error: {e}", file=sys.stderr)
             failed = True
+    write_queue_index()
     if failed:
         sys.exit(1)
+
+
+def write_queue_index():
+    """state/queue.json: every waiting clip with its texts, for the Clip Studio website."""
+    try:
+        tmp = WORK / "qidx"
+        tmp.mkdir(parents=True, exist_ok=True)
+        run(["gh", "release", "download", "queue", "-p", "*.json", "-D", tmp, "--clobber"],
+            check=False)
+        repo = os.environ.get("GITHUB_REPOSITORY", "tralesmile/geTeAKlips")
+        out = []
+        for a in queue_assets():
+            n = a["name"] if isinstance(a, dict) else a
+            if not n.endswith(".mp4"):
+                continue
+            try:
+                meta = json.loads((tmp / (n[:-4] + ".json")).read_text())
+            except (OSError, ValueError):
+                meta = {}
+            out.append({"name": n, "streamer": clip_streamer(n),
+                        "url": f"https://github.com/{repo}/releases/download/queue/{n}",
+                        "made_at": meta.get("made_at"), "hook": meta.get("hook"),
+                        "title": meta.get("title"), "caption": meta.get("caption"),
+                        "layout": meta.get("layout"), "duration": meta.get("duration")})
+        (ROOT / "state" / "queue.json").write_text(json.dumps(
+            {"updated": int(time.time()), "clips": out}, indent=1, ensure_ascii=False))
+    except Exception as e:
+        print(f"queue index failed: {e}", file=sys.stderr)
 
 
 if __name__ == "__main__":
