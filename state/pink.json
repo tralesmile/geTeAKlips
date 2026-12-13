@@ -9,5 +9,8 @@
   "Uu7f_J40VB4:124"
  ],
  "videos": {},
- "links_done": []
+ "links_done": [],
+ "links_failed": {
+  "https://www.youtube.com/watch?v=oxIFf_Er2QQ": 1
+ }
 }
