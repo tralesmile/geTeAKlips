@@ -577,7 +577,7 @@ function render() {
   if (tab === "settings") loadRuns();
 }
 async function boot() {
-  try { S.apiUrl = ((await (await fetch("api.json", { cache: "no-store" })).json()).url || "").replace(/\/$/, ""); } catch { S.apiUrl = ""; }
+  try { const a = await (await fetch("api.json", { cache: "no-store" })).json(); S.apiUrl = a.login ? (a.url || "").replace(/\/$/, "") : ""; } catch { S.apiUrl = ""; }
   const m = location.hash.match(/login=([^&]+)/);
   if (m) { S.session = m[1]; localStorage.setItem("cs_session", S.session); history.replaceState(null, "", location.pathname + "#overview"); }
   if (S.apiUrl && !S.session) { document.querySelector("nav.side").style.display = "none"; $("#view").innerHTML = loginScreen(); return; }
