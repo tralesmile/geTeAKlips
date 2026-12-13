@@ -21,7 +21,7 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
-from .common import log_error, WORK, load_config, run
+from .common import log_error, switch, WORK, load_config, run
 
 POSTED = "posted"
 STATE = Path("state/compilations.json")
@@ -194,7 +194,7 @@ def upload(group, video, picks, cfg):
 
 def main():
     cfg = load_config()
-    groups = cfg.get("youtube_compilations", [])
+    groups = cfg.get("youtube_compilations", []) if switch("top3") else []
     all_assets = assets()
     views, posted_at = tiktok_views()
     try:
@@ -251,9 +251,9 @@ def main():
             log_error("youtube-top3", f"{g['name']}: {e}")
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(done, indent=1))
-    # forget copies older than 3 days
+    # forget copies older than 8 days (kept for the Top 3 and for re-posting winners)
     for a in all_assets:
-        if now - stamp_of(a["name"]) > 3 * 86400:
+        if now - stamp_of(a["name"]) > 8 * 86400:
             run(["gh", "api", "-X", "DELETE",
                  f"repos/{os.environ['GITHUB_REPOSITORY']}/releases/assets/{a['id']}"],
                 check=False)

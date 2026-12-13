@@ -41,6 +41,11 @@ jobs:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
         run: python -m clipper.make
+      - name: Re-post winners
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m clipper.recycle
       - name: Make Pinkove Zvezde clips (Yugoslovenko)
         continue-on-error: true
         env:

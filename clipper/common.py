@@ -28,14 +28,42 @@ def apply_studio(cfg):
     profs = cfg.get("posting", {}).get("profiles", {})
     for name, o in (studio.get("profiles") or {}).items():
         if name in profs:
-            for k in ("times", "platforms", "paused"):
+            for k in ("times", "platforms", "paused", "approval", "auto_times"):
                 if k in o:
                     profs[name][k] = o[k]
     for st in cfg.get("streamers", []):
-        o = (studio.get("streamers") or {}).get(st["name"])
-        if o and "paused" in o:
-            st["paused"] = o["paused"]
+        o = (studio.get("streamers") or {}).get(st["name"]) or {}
+        for k in ("paused", "queue_target"):
+            if k in o:
+                st[k] = o[k]
+    cfg["studio"] = studio
     return cfg
+
+
+SWITCH_DEFAULTS = {"posting": True, "clip_making": True, "memes": True, "tips": True,
+                   "top3": True, "pinkove_zvezde": True, "recycle": True, "radar": True,
+                   "reports": True, "radar_auto": False}
+
+
+def switch(name):
+    """Global on/off switches from Clip Studio's Settings (studio.json "switches")."""
+    try:
+        studio = json.loads((ROOT / "studio.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        studio = {}
+    return bool((studio.get("switches") or {}).get(name, SWITCH_DEFAULTS.get(name, True)))
+
+
+def make_thumb(video, at_ms=500):
+    """Small cover image next to a clip (for Clip Studio's queue). Returns the path."""
+    jpg = Path(str(video)[:-4] + ".jpg")
+    try:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{max(at_ms, 0) / 1000:.2f}",
+                        "-i", str(video), "-frames:v", "1", "-vf", "scale=360:-2", "-q:v", "5",
+                        str(jpg)], check=True, capture_output=True)
+        return jpg
+    except Exception:
+        return None
 
 
 def load_state():

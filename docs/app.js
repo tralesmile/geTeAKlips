@@ -49,23 +49,27 @@ async function load() {
     getJSON("state/posts.json", []), getJSON("state/queue.json", null), getJSON("state/posting.json", {}),
     getJSON("state/memes.json", []), getJSON("state/betting.json", { tips: [] }), getJSON("state/errors.json", []),
     getJSON("state/reports/index.json", []), getJSON("state/analyses/index.json", [])]);
+  const [suggested, test, radar] = await Promise.all([getJSON("state/suggested_times.json", null),
+    getJSON("state/test.json", null), getJSON("state/radar.json", null)]);
   const cfg = jsyaml.load(cfgText);
+  S.studioOrig = JSON.parse(JSON.stringify(studio));
   applyStudio(cfg, studio);
   const statsBy = Object.fromEntries((stats.posts || []).map(p => [p.name + "|" + p.posted_at, p]));
   const allPosts = (Array.isArray(posts) ? posts : posts.posts || []).map(p => Object.assign({}, p, statsBy[p.name + "|" + p.posted_at] || {}));
-  S.data = { cfg, studio, stats, posts: allPosts, queue, posting, memes, betting, errors, reports, analyses, profiles: profilesOf(cfg) };
+  S.data = { cfg, studio, stats, posts: allPosts, queue, posting, memes, betting, errors, reports, analyses, suggested, test, radar, profiles: profilesOf(cfg) };
 }
 function applyStudio(cfg, studio) {
   const profs = cfg.posting.profiles;
   for (const [n, o] of Object.entries(studio.profiles || {}))
-    if (profs[n]) for (const k of ["times", "platforms", "paused"]) if (k in o) profs[n][k] = o[k];
+    if (profs[n]) for (const k of ["times", "platforms", "paused", "approval", "auto_times"]) if (k in o) profs[n][k] = o[k];
   for (const st of cfg.streamers) { const o = (studio.streamers || {})[st.name]; if (o && "paused" in o) st.paused = o.paused; }
 }
 function profilesOf(cfg) {
   const out = {}, posting = cfg.posting;
   for (const [n, p] of Object.entries(posting.profiles)) {
     out[n] = { name: n, kind: p.kind || "clips", paused: !!p.paused, platforms: p.platforms || posting.platforms || [],
-      times: p.times || posting.times || [], streamers: [...(p.streamers || [])], mirror: p.mirror || null, user: p.upload_user || n };
+      times: p.times || posting.times || [], streamers: [...(p.streamers || [])], mirror: p.mirror || null, user: p.upload_user || n,
+      approval: p.approval || "auto", auto_times: !!p.auto_times };
   }
   const first = Object.keys(out).find(k => out[k].kind === "clips" && !out[k].streamers.length);
   for (const st of cfg.streamers) {
@@ -188,17 +192,21 @@ views.queue = () => {
   clips = [...clips].sort((a, b) => (b.made_at || 0) - (a.made_at || 0));
   const streamers = [...new Set(q.clips.map(c => c.streamer))].sort();
   const goes = c => Object.values(P).filter(p => !p.paused && p.streamers.includes(c.streamer));
+  const manualAccs = Object.values(P).filter(p => p.approval === "manual" && !p.paused);
   return `<h1>Queue</h1><div class="sub">${q.clips.length} clips waiting · list updated ${ago(q.updated)}</div>
+  ${manualAccs.length ? `<div class="banner">Approval needed for: ${manualAccs.map(p => esc(label(p.name))).join(", ")}. Approve clips below, then press Save. <button class="small primary" onclick="saveStudio()" ${S.dirty ? "" : "disabled"}>Save approvals</button></div>` : ""}
   <div class="filters">
     <select onchange="S.qf.acc=this.value;render()"><option value="">All accounts</option>${Object.values(P).filter(p => p.kind === "clips").map(p => `<option value="${p.name}" ${f.acc === p.name ? "selected" : ""}>${esc(label(p.name))}</option>`).join("")}</select>
     <select onchange="S.qf.st=this.value;render()"><option value="">All streamers</option>${streamers.map(s => `<option ${f.st === s ? "selected" : ""}>${s}</option>`).join("")}</select>
   </div>
   <div class="grid cards">${clips.slice(0, S.qmore || 12).map(c => `
-    <div class="card clip"><video src="${esc(c.url)}" preload="metadata" controls playsinline></video>
+    <div class="card clip"><video src="${esc(c.url)}" ${c.thumb ? `poster="${esc(c.thumb)}" preload="none"` : 'preload="metadata"'} controls playsinline></video>
+      <div class="row">${approvedSet().has(c.name) ? '<span class="pill on">✅ approved</span>' : ""}${c.hook_style ? `<span class="pill">hook ${c.hook_style}</span>` : ""}${c.name.split("_")[1] === "r" ? '<span class="pill tt">♻ re-post of a winner</span>' : ""}</div>
       <div class="hook">${esc(c.hook || c.name)}</div>
       <div class="muted" style="font-size:13px">${esc(c.caption || "")}</div>
       <div class="muted" style="font-size:12px">${esc(c.streamer)} · made ${c.made_at ? ago(c.made_at) : "?"}</div>
       <div class="row">${goes(c).map(p => `<button class="small" onclick="postClip('${esc(c.name)}','${p.name}')">▶ Post now → ${esc(label(p.name))}</button>`).join("")}</div>
+      ${goes(c).some(p => p.approval === "manual") ? `<div class="row"><button class="small ${approvedSet().has(c.name) ? "" : "primary"}" onclick="toggleApprove('${esc(c.name)}')">${approvedSet().has(c.name) ? "↩ Un-approve" : "✅ Approve for posting"}</button></div>` : ""}
       <div class="row"><button class="small" onclick="shareClip('${esc(c.name)}')">📲 Post manually (TikTok/IG app)</button>
       <button class="small" onclick="copyCap('${esc(c.name)}')">📋 Copy caption</button>
       <button class="small danger" onclick="delClip('${esc(c.name)}')">🗑 Delete</button></div>
@@ -224,6 +232,10 @@ views.schedule = () => {
       <div class="chips">${[...p.times].sort().map(t => `<span class="chip">${t}<button onclick="editTime('${p.name}','${t}',false)">✕</button></span>`).join("")}</div>
       <div class="row" style="margin-top:8px"><input type="time" id="t_${p.name}" style="width:130px"><button class="small" onclick="editTime('${p.name}',$('#t_${p.name}').value,true)">+ Add time</button></div>
       <div class="row" style="margin-top:10px">${["tiktok", "instagram", "youtube"].map(pl => `<label class="toggle"><input type="checkbox" ${p.platforms.includes(pl) ? "checked" : ""} onchange="editPlat('${p.name}','${pl}',this.checked)"> ${PLAT[pl][0]}</label>`).join("")}</div>
+      ${p.kind === "clips" ? `<div class="row" style="margin-top:10px;font-size:13px">
+        <label>Posting: <select style="width:auto" onchange="editProf('${p.name}','approval',this.value)"><option value="auto">Automatic</option><option value="manual" ${p.approval === "manual" ? "selected" : ""}>Only clips I approve</option></select></label>
+        <label class="toggle"><input type="checkbox" ${p.auto_times ? "checked" : ""} onchange="editProf('${p.name}','auto_times',this.checked)"> Auto best times</label></div>
+        ${suggestBox(p)}` : ""}
     </div>`).join("")}</div>
   <h2>Streamers</h2>
   <div class="card list">${cfg.streamers.map(st => {
@@ -233,6 +245,20 @@ views.schedule = () => {
       <label class="toggle"><input type="checkbox" ${st.paused ? "" : "checked"} onchange="editStreamer('${st.name}',!this.checked)"> on</label></div>`;
   }).join("")}</div>
   <p><button class="primary" id="saveBtn" onclick="saveStudio()" ${S.dirty ? "" : "disabled"}>Save changes</button> <span class="muted">${S.dirty ? "Unsaved changes" : ""}</span></p>`;
+};
+function suggestBox(p) {
+  const s = S.data.suggested?.accounts?.[p.name]; if (!s) return "";
+  const same = s.suggested.join() === [...p.times].sort().join();
+  return `<div class="muted" style="font-size:12px;margin-top:8px">Avg views by hour: ${Object.entries(s.avg_by_hour).map(([h, v]) => `${h.slice(0, 2)}h <b style="color:var(--text)">${fmt(v)}</b>`).join(" · ")}
+    ${same ? "<br>✓ Current times match the suggestion" : `<br>Suggested: <b style="color:var(--accent)">${s.suggested.join(", ")}</b> <button class="small" onclick='applySuggestion("${p.name}")'>Apply</button>`}</div>`;
+}
+window.applySuggestion = n => { studioProf(n).times = [...S.data.suggested.accounts[n].suggested]; changed(); toast("Applied — press Save"); };
+const approvedSet = () => new Set(S.data.studio.approved || []);
+window.toggleApprove = name => {
+  const st = S.data.studio, set = approvedSet();
+  set.has(name) ? set.delete(name) : set.add(name);
+  const live = new Set((S.data.queue?.clips || []).map(c => c.name));
+  st.approved = [...set].filter(n => live.has(n)); S.dirty = true; render();
 };
 function studioProf(n) {
   const st = S.data.studio, p = S.data.profiles[n];
@@ -252,10 +278,22 @@ window.saveStudio = async () => {
   if (!needToken()) return;
   try {
     const cur = await api(`repos/${REPO}/contents/studio.json?ref=${BRANCH}`).catch(() => null);
-    const body = JSON.stringify(S.data.studio, null, 2) + "\n";
+    // merge: keep changes the bot made meanwhile (radar, auto times), apply only what you changed here
+    const server = cur ? JSON.parse(decodeURIComponent(escape(atob(cur.content.replace(/\n/g, ""))))) : {};
+    const mine = S.data.studio, orig = S.studioOrig || {}, same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+    const merged = Object.assign({}, server);
+    for (const k of new Set([...Object.keys(mine), ...Object.keys(orig)])) {
+      if (["profiles", "streamers"].includes(k)) {
+        merged[k] = Object.assign({}, server[k] || {});
+        for (const n of new Set([...Object.keys(mine[k] || {}), ...Object.keys(orig[k] || {})]))
+          if (!same((mine[k] || {})[n], (orig[k] || {})[n])) merged[k][n] = Object.assign({}, (server[k] || {})[n] || {}, (mine[k] || {})[n] || {});
+      } else if (!same(mine[k], orig[k])) merged[k] = mine[k];
+    }
+    const body = JSON.stringify(merged, null, 2) + "\n";
     await api(`repos/${REPO}/contents/studio.json`, { method: "PUT", body: JSON.stringify({
       message: "Clip Studio: schedule/settings change", branch: BRANCH, sha: cur?.sha,
       content: btoa(unescape(encodeURIComponent(body))) }) });
+    S.data.studio = merged; S.studioOrig = JSON.parse(JSON.stringify(merged));
     S.dirty = false; toast("Saved ✓ Applies from the next run"); render();
   } catch (e) { toast("Save failed: " + e.message, 5000); }
 };
@@ -284,8 +322,31 @@ views.posts = () => {
   <div class="card list">${r.slice(0, 200).map(postItem).join("") || '<p class="muted">No posts.</p>'}</div>`;
 };
 
+const SWITCHES = [["posting", "Posting (all accounts)", "Master switch for every post"], ["clip_making", "Making new clips", "Downloads + AI picking of moments"],
+  ["memes", "Yugoslovenko memes", ""], ["tips", "Tipsterko tips", ""], ["top3", "YouTube Top 3", ""], ["pinkove_zvezde", "Pinkove Zvezde clips", ""],
+  ["recycle", "Re-post winners", "Clips with 5K+ views go to your other accounts"], ["reports", "AI reports (Mon + Thu)", ""],
+  ["radar", "Trend radar (daily)", ""], ["radar_auto", "Radar may pause / boost streamers itself", "Off = only suggestions"]];
+const DEF_ON = { radar_auto: false };
+const sw = k => (S.data.studio.switches || {})[k] ?? (DEF_ON[k] ?? true);
+window.setSwitch = (k, v) => { S.data.studio.switches ||= {}; S.data.studio.switches[k] = v; S.dirty = true; render(); };
+window.allSwitches = on => { S.data.studio.switches ||= {}; for (const [k] of SWITCHES) if (k !== "radar_auto") S.data.studio.switches[k] = on; S.dirty = true; render(); toast(on ? "Everything on — press Save" : "Everything paused — press Save"); };
+function settingsSection() {
+  const t = S.data.test;
+  return `<h2>Settings</h2>
+  <div class="card list">${SWITCHES.map(([k, name, hint]) => `<div class="item"><div class="main"><b>${name}</b>${hint ? `<div class="muted" style="font-size:12px">${hint}</div>` : ""}</div>
+    <label class="toggle"><input type="checkbox" ${sw(k) ? "checked" : ""} onchange="setSwitch('${k}',this.checked)"> ${sw(k) ? "on" : "off"}</label></div>`).join("")}
+    <div class="item"><div class="main"><b>Accounts</b><div class="muted" style="font-size:12px">Turn single accounts on/off, approval mode and auto times in <a href="#schedule">Schedule</a>.</div></div></div>
+  </div>
+  <div class="row" style="margin-top:10px"><button class="primary" onclick="saveStudio()" ${S.dirty ? "" : "disabled"}>Save settings</button>
+    <button class="danger" onclick="allSwitches(false)">⛔ Pause everything</button><button onclick="allSwitches(true)">▶ Resume everything</button></div>
+  <h2>Test run</h2>
+  <div class="card"><p style="margin-top:0" class="muted">Shows what every account would post right now — nothing gets posted.</p>
+    <button onclick='runWf("post.yml",{dry_run:"1"})'>🧪 Run a test</button>
+    ${t ? `<div class="list" style="margin-top:8px"><div class="muted" style="font-size:12px">Last test ${ago(t.at)}${t.posting_switch === false ? " · posting is switched OFF" : ""}</div>${t.plan.map(x => `<div class="item"><div class="main"><b>${esc(label(x.profile))}</b><div class="muted" style="font-size:13px">${esc(x.what)}${x.hook ? ` — “${esc(x.hook)}”` : ""}</div></div></div>`).join("")}</div>` : ""}</div>`;
+}
 views.settings = () => `
-  <h1>Control</h1><div class="sub">Start runs and connect your GitHub token.</div>
+  <h1>Control</h1><div class="sub">Settings, runs, problems and your keys.</div>
+  ${settingsSection()}
   <h2>Run now</h2>
   <div class="grid cards">
     ${runBtn("post.yml", "📤 Post what's due now", {})}
@@ -296,6 +357,7 @@ views.settings = () => `
     ${runBtn("tip-now.yml", "⚽ Post a tip now", {})}
     ${runBtn("pink-now.yml", "⭐ Process Pinkove Zvezde", {})}
     ${runBtn("analysis.yml", "🧠 Write AI report now", {})}
+    ${runBtn("radar.yml", "📡 Run trend radar now", {})}
   </div>
   <h2>Problems</h2><div class="card list">${problemsList(40)}</div>
   <p class="muted" style="font-size:13px">Pinkove Zvezde episodes: upload the video file <a href="https://github.com/${REPO}/releases/tag/pink-inbox" target="_blank">to the inbox</a>, then press “Process Pinkove Zvezde”.</p>
@@ -403,9 +465,18 @@ views.insights = () => {
     <div><button class="primary" onclick="analyzeVideo()">Analyze</button> <span class="muted" style="font-size:13px">Takes 1–3 minutes; result appears below.</span></div></div>
     <div class="list" style="margin-top:8px">${an.slice(0, 15).map(a => `<div class="item" style="display:block"><div class="spread"><a href="#" onclick="openAnalysis(${a.at});return false">${esc(a.url)}</a><span class="muted" style="font-size:12px">${ago(a.at)}</span></div>
       ${a.question ? `<div class="muted" style="font-size:13px">${esc(a.question)}</div>` : ""}<div id="an_${a.at}"></div></div>`).join("") || '<p class="muted">No analyses yet.</p>'}</div></div>
+  <h2>Experiments</h2>
+  <div class="grid cards">${hookAB()}
+    <div class="card"><b>Trend radar</b><div class="muted" style="font-size:13px;margin:6px 0">${S.data.radar ? `Updated ${ago(S.data.radar.updated)} · ${S.data.radar.rows.filter(r => r.action).length} suggestions` : "First check runs today at 10:41."}</div><a href="radar.html"><button class="small">Open the radar →</button></a></div></div>
   <h2>AI reports</h2>
   <div class="card list">${reps.slice(0, 12).map((r, i) => `<div class="item" style="display:block"><div class="spread"><a href="#" onclick="openReport('${r.date}');return false"><b>${r.date}</b></a><span class="muted" style="font-size:12px">${fmt(r.views)} views · ${r.posts} posts</span></div><div id="rep_${r.date}"></div></div>`).join("") || '<p class="muted">The first report comes on Monday or Thursday morning (or press “Write AI report now” in Control).</p>'}</div>`;
 };
+function hookAB() {
+  const by = {};
+  for (const x of rows(14)) { const st = x.post.hook_style; if (!st) continue; (by[st] ||= []).push(x.views); }
+  const cell = k => by[k] ? `<div><div class="big">${fmt(Math.round(by[k].reduce((a, b) => a + b, 0) / by[k].length))}</div><div class="muted" style="font-size:12px">${k === "A" ? "Statement hooks" : "Question hooks"} · ${by[k].length} posts</div></div>` : `<div class="muted" style="font-size:13px">${k}: no data yet</div>`;
+  return `<div class="card"><b>Hook A/B test</b><div class="spread" style="margin-top:8px">${cell("A")}${cell("B")}</div></div>`;
+}
 window.openReport = async d => {
   const el = $("#rep_" + d); if (el.innerHTML) { el.innerHTML = ""; return; }
   const r = await getJSON(`state/reports/${d}.json`, null); el.innerHTML = r ? `<div style="font-size:14px">${md(r.text)}</div>` : "Not found";

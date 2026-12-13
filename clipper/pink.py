@@ -20,7 +20,7 @@ from pathlib import Path
 import requests
 
 from . import analyze, edit
-from .common import (log_error, WORK, load_config, queued_clip_count, run, ytdlp_base)
+from .common import (log_error, make_thumb, switch, WORK, load_config, queued_clip_count, run, ytdlp_base)
 
 STATE = Path("state/pink.json")
 NAME = "pink"
@@ -204,7 +204,9 @@ def clip_file(raw, title, source, key, cfg, pcfg, n):
                     "cover_ms": getattr(edit.render, "cover_ms", 500),
                     "made_at": int(time.time())}
             (folder / f"{base}.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
-            run(["gh", "release", "upload", "queue", out, folder / f"{base}.json", "--clobber"])
+            thumb = make_thumb(out, meta["cover_ms"])
+            run(["gh", "release", "upload", "queue", out, folder / f"{base}.json",
+                 *([thumb] if thumb else []), "--clobber"])
             cut.unlink(missing_ok=True)
             made += 1
             print(f"[pink] queued {base}: {pick['hook']}")
@@ -297,7 +299,7 @@ def from_links(cfg, pcfg):
 def main():
     cfg = load_config()
     pcfg = cfg.get("pink") or {}
-    if not pcfg.get("enabled", True):
+    if not pcfg.get("enabled", True) or not switch("pinkove_zvezde") or not switch("clip_making"):
         return
     made_links = from_links(cfg, pcfg)
     if made_links:

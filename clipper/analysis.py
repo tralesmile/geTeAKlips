@@ -80,6 +80,103 @@ def summary(cfg):
     return out
 
 
+ALLOWED_HOURS = list(range(13, 24)) + [0, 1, 2, 3]     # hours the posting runs cover (Skopje)
+
+
+def account_of(post, platform, profs, tz):
+    """Which account a post ran on (new posts store it; older ones: nearest slot)."""
+    if post.get("profile"):
+        return post["profile"]
+    at = datetime.fromtimestamp(post["posted_at"], tz)
+    m = at.hour * 60 + at.minute
+    best, dist = None, 9999
+    for name, acct in profs.items():
+        if post["streamer"] in acct.get("streamers", []) and platform in acct.get("platforms", []):
+            for t in acct.get("times") or []:
+                d = abs(int(t[:2]) * 60 + int(t[3:5]) - m)
+                d = min(d, 1440 - d)
+                if d < dist:
+                    best, dist = name, d
+    return best
+
+
+def best_times(cfg):
+    """Per clip account: average views by posting hour (last 14 days) and a suggested
+    schedule: keep the strong hours, swap the weakest for an untested hour (exploring)."""
+    import random
+    from .post import profiles
+    tz = ZoneInfo(cfg["posting"].get("timezone", "UTC"))
+    profs = profiles(cfg)
+    stats = load("state/stats.json", {"posts": []})["posts"]
+    hours = collections.defaultdict(lambda: collections.defaultdict(list))
+    for p in stats:
+        if time.time() - p.get("posted_at", 0) > 14 * DAY:
+            continue
+        for pl, x in (p.get("per_platform") or {}).items():
+            acc = account_of(p, pl, profs, tz)
+            if acc and pl in (profs.get(acc) or {}).get("platforms", []):
+                hours[acc][datetime.fromtimestamp(p["posted_at"], tz).hour].append((x or {}).get("views") or 0)
+    out = {}
+    for name, acct in profs.items():
+        if acct.get("kind", "clips") != "clips" or not acct.get("times"):
+            continue
+        h = {hr: v for hr, v in hours.get(name, {}).items() if len(v) >= 2}
+        if sum(len(v) for v in h.values()) < 8:
+            continue
+        avg = {hr: statistics_mean(v) for hr, v in h.items()}
+        cur = sorted(acct["times"])
+        k = len(cur)
+        ranked = sorted(avg, key=lambda hr: -avg[hr])
+        keep = []
+        for hr in ranked:                       # best measured hours, 2 h apart
+            if len(keep) >= max(1, k - 1):
+                break
+            if all(min(abs(hr - x), 24 - abs(hr - x)) >= 2 for x in keep):
+                keep.append(hr)
+        night = any(int(t[:2]) < 4 for t in cur)    # US-time accounts may use 00-03
+        pool = [hr for hr in ALLOWED_HOURS if hr >= 13 or night]
+        untested = [hr for hr in pool if hr not in avg and
+                    all(min(abs(hr - x), 24 - abs(hr - x)) >= 2 for x in keep)]
+        rnd = random.Random(f"{name}{time.strftime('%Y%W')}")
+        while len(keep) < k and untested:       # explore one new hour each time
+            keep.append(untested.pop(rnd.randrange(len(untested))))
+        sugg = sorted(f"{hr:02d}:07" for hr in keep)
+        out[name] = {"current": cur, "suggested": sugg,
+                     "avg_by_hour": {f"{hr:02d}:00": round(v) for hr, v in sorted(avg.items())}}
+    return out
+
+
+def statistics_mean(v):
+    return sum(v) / len(v) if v else 0
+
+
+def hook_ab():
+    stats = {p["name"]: p for p in load("state/stats.json", {"posts": []})["posts"]}
+    res = collections.defaultdict(list)
+    for p in load("state/posts.json", []):
+        style = p.get("hook_style")
+        st = stats.get(p.get("name"))
+        if style and st:
+            res[style].append(max([(x or {}).get("views") or 0 for x in
+                                   (st.get("per_platform") or {}).values()] or [0]))
+    return {k: {"posts": len(v), "avg": round(statistics_mean(v))} for k, v in res.items()}
+
+
+def apply_auto_times(cfg, sugg):
+    """Accounts with 'auto times' on in Clip Studio get the suggested schedule."""
+    studio_path = ROOT / "studio.json"
+    studio = load("studio.json", {})
+    changed = []
+    for name, s in sugg.items():
+        o = (studio.get("profiles") or {}).get(name) or {}
+        if o.get("auto_times") and s["suggested"] != s["current"]:
+            studio.setdefault("profiles", {}).setdefault(name, {})["times"] = s["suggested"]
+            changed.append(f"{name}: {', '.join(s['current'])} -> {', '.join(s['suggested'])}")
+    if changed:
+        studio_path.write_text(json.dumps(studio, indent=2, ensure_ascii=False) + "\n")
+    return changed
+
+
 PROMPT = """You are the growth analyst for a one-person short-video business (automated
 clip accounts on TikTok/Instagram/YouTube, a Serbian meme Instagram "yugoslovenko",
 a Serbian football tips Instagram "tipsterko"). Audience is mostly in North Macedonia /
@@ -94,13 +191,27 @@ Write a short report in English, in Markdown, max ~350 words, with these section
 ## What doesn't  (bullets with numbers)
 ## Do this next  (3-5 concrete changes: e.g. "move X to 4 posts/day", "pause streamer Y",
    "post at 19:00 instead of 13:00", "more hooks about money"; say which account)
-## Experiment for the coming days  (one small A/B idea)
+## Experiment for the coming days  (one small A/B idea; mention the hook A/B result
+   (A = statement hooks, B = question/curiosity hooks) and the suggested posting times)
 Only use the numbers given; don't invent data. Be direct."""
 
 
 def main():
+    from .common import switch
     cfg = load_config()
+    if not switch("reports"):
+        print("reports are switched off in Clip Studio")
+        return
     data = summary(cfg)
+    try:
+        data["best_times"] = best_times(cfg)
+        data["auto_times_applied"] = apply_auto_times(cfg, data["best_times"])
+        (ROOT / "state" / "suggested_times.json").write_text(json.dumps(
+            {"at": int(time.time()), "accounts": data["best_times"],
+             "applied": data["auto_times_applied"]}, indent=1))
+    except Exception as e:
+        log_error("analysis", f"best times: {e}")
+    data["hook_ab_test"] = hook_ab()
     try:
         text = complete(cfg, PROMPT.format(data=json.dumps(data, ensure_ascii=False)[:60000]), 6000)
     except Exception as e:

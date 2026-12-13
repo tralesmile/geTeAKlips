@@ -83,6 +83,8 @@ Return ONLY a JSON array, best clip first, each item:
   "peak": "H:MM:SS of the single funniest/loudest second inside the clip",
   "hook": "on-screen hook that makes people stay, names the streamer, max 7 words, \
 no emojis, e.g. 'Lacy did NOT expect this' or 'Clix finds the worst car in Vice City'",
+  "hook_b": "a second hook in a DIFFERENT style (if hook is a statement, make this a \
+question or a curiosity gap, e.g. 'Why did Lacy just do this?'), same rules",
   "title": "YouTube title, max 70 chars: name the moment, include the streamer name \
 (and 'GTA 6' if it is GTA content), no story spoilers",
   "comment": "a short, fun question to post as the first comment, max 12 words, \
@@ -156,6 +158,7 @@ def parse_clips(text, cfg, duration, window_start=0.0):
             peak = None
         clips.append({"start": start, "end": end, "peak": peak,
                       "hook": str(c.get("hook", ""))[:60],
+                      "hook_b": str(c.get("hook_b", "") or "")[:60],
                       "title": str(c.get("title", ""))[:90],
                       "comment": str(c.get("comment", ""))[:150],
                       "caption": str(c.get("caption", ""))[:220]})

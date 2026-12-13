@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0f14">
+<title>Streamer Radar</title>
+<link rel="stylesheet" href="app.css">
+<style>
+  main{max-width:1000px;margin:0 auto;padding:22px 16px 60px}
+  .score{font-size:20px;font-weight:800;min-width:56px;text-align:right}
+  .act-boost{background:#203a2e;color:var(--good)}.act-pause{background:#3a1820;color:var(--bad)}.act-add{background:#1b2a3a;color:var(--accent2)}
+  .stat{font-size:12px;color:var(--muted);margin-right:10px}
+  .stat b{color:var(--text)}
+</style>
+</head>
+<body>
+<main>
+  <div class="spread"><h1>📡 Streamer <span style="color:var(--accent)">Radar</span></h1><a href="app.html"><button class="small">Clip Studio →</button></a></div>
+  <div class="sub" id="sub">Loading…</div>
+  <div class="filters">
+    <select id="fGroup" onchange="draw()"><option value="">All</option><option value="ours">We clip them</option><option value="cand">Candidates</option></select>
+    <select id="fAct" onchange="draw()"><option value="">Any suggestion</option><option value="boost">Clip more</option><option value="pause">Pause</option><option value="add">Worth adding</option></select>
+    <select id="fPlat" onchange="draw()"><option value="">All platforms</option><option>kick</option><option>twitch</option><option>youtube</option></select>
+  </div>
+  <div id="applied"></div>
+  <div class="card list" id="list"></div>
+  <p class="muted" style="font-size:13px">Score = how well our clips of them do (last 7 days) + how active and watched they are. Updated daily.
+    “Clip more” and “Pause” can be applied automatically: Clip Studio → Control → Settings → “Radar may pause / boost streamers itself”.
+    Add candidates or change the list in <code>config.yaml → radar</code>.</p>
+</main>
+<script>
+const REPO = "tralesmile/geTeAKlips";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmt = n => n == null ? "—" : n >= 1000 ? (n / 1000).toFixed(1) + "K" : String(n);
+const ago = ts => { const m = (Date.now() / 1000 - ts) / 60; return m < 60 ? `${m | 0} min ago` : m < 1440 ? `${(m / 60) | 0} h ago` : `${(m / 1440) | 0} d ago`; };
+let R = null;
+const LABEL = { boost: "Clip more", pause: "Pause", add: "Worth adding" };
+function draw() {
+  const g = fGroup.value, a = fAct.value, p = fPlat.value;
+  let rows = R.rows;
+  if (g) rows = rows.filter(r => g === "ours" ? r.ours : !r.ours);
+  if (a) rows = rows.filter(r => r.action === a);
+  if (p) rows = rows.filter(r => r.platform === p);
+  list.innerHTML = rows.map((r, i) => `<div class="item"><div style="min-width:26px;color:var(--muted)">${i + 1}</div><div class="main">
+    <div class="row"><b>${esc(r.credit)}</b><span class="pill">${r.platform}</span>${r.ours ? `<span class="pill ${r.paused ? "off" : "on"}">${r.paused ? "paused" : "we clip"}</span>` : '<span class="pill">candidate</span>'}${r.action ? `<span class="pill act-${r.action}">${LABEL[r.action]}</span>` : ""}</div>
+    <div style="margin-top:4px">${r.perf ? `<span class="stat">our clips <b>${fmt(r.perf.avg)}</b> avg · best <b>${fmt(r.perf.best)}</b> · ${r.perf.posts} posts</span>` : ""}
+      <span class="stat">streams 7d <b>${r.vods_7d ?? "?"}</b></span><span class="stat">recent hours <b>${r.hours ?? "?"}</b></span><span class="stat">avg stream views <b>${fmt(r.avg_vod_views)}</b></span>
+      ${r.last ? `<span class="stat">last stream <b>${ago(r.last)}</b></span>` : ""}</div>
+    ${r.suggestion ? `<div class="muted" style="font-size:13px;margin-top:2px">${esc(r.suggestion)}</div>` : ""}
+    ${r.error ? `<div class="muted" style="font-size:12px;color:var(--bad)">couldn't check: ${esc(r.error.slice(0, 120))}</div>` : ""}
+    ${r.latest_title ? `<div class="muted" style="font-size:12px">latest: “${esc(r.latest_title)}”</div>` : ""}</div>
+    <div class="score">${r.score}</div></div>`).join("") || '<p class="muted">Nothing matches.</p>';
+}
+(async () => {
+  try {
+    const r = await fetch(`https://raw.githubusercontent.com/${REPO}/main/state/radar.json?t=${Date.now() / 60000 | 0}`);
+    if (!r.ok) throw new Error("no radar data yet");
+    R = await r.json();
+    sub.textContent = `Updated ${ago(R.updated)} · ${R.rows.length} streamers · typical clip: ${fmt(R.typical_avg)} views`;
+    if (R.applied?.length) applied.innerHTML = `<div class="banner">Applied automatically: ${R.applied.map(esc).join(", ")}</div>`;
+    draw();
+  } catch (e) { sub.textContent = "The first radar check runs daily at 10:41 (or start it from Clip Studio → Control)."; }
+})();
+</script>
+</body>
+</html>

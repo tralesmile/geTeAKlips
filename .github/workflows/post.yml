@@ -19,6 +19,10 @@ on:
         description: "Post this exact queued clip (file name), from Clip Studio"
         required: false
         default: ""
+      dry_run:
+        description: "1 = test run: show what would be posted, post nothing"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
@@ -51,6 +55,7 @@ jobs:
           FORCE_POST: ${{ inputs.force && '1' || '0' }}
           POST_PROFILE: ${{ inputs.profile }}
           POST_CLIP: ${{ inputs.clip }}
+          DRY_RUN: ${{ inputs.dry_run }}
         run: python -m clipper.post
       - name: Save whose turn it is
         if: always()

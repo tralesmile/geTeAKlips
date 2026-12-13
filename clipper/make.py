@@ -1,3 +1,4 @@
+import random
 """Find new VODs, cut the best moments into vertical clips, push them to the queue.
 
 Run by .github/workflows/make-clips.yml.
@@ -11,7 +12,7 @@ from pathlib import Path
 import requests
 
 from . import analyze, edit, popular
-from .common import (log_error, STATE_FILE, WORK, ensure_queue_release, load_config, load_state,
+from .common import (log_error, make_thumb, switch, STATE_FILE, WORK, ensure_queue_release, load_config, load_state,
                      queued_clip_count, run, save_state, ytdlp_base)
 
 
@@ -137,6 +138,10 @@ def process_window(streamer, vod, start, end, cfg):
 def render_clip(streamer, url, c, folder, base, cfg):
     """Download, caption, edit and queue one clip. Returns 1 on success."""
     credit = streamer.get("credit") or "@" + streamer["name"]
+    # hook A/B test: half the clips use the second hook style; the report compares them
+    c = dict(c, hook_style="A")
+    if c.get("hook_b") and random.random() < cfg.get("hook_ab_share", 0.5):
+        c.update(hook=c["hook_b"], hook_style="B")
     try:
         raw = download_section(url, c["start"], c["end"], folder / f"{base}_raw.mp4")
         words = clip_words(raw, cfg, streamer)
@@ -151,7 +156,9 @@ def render_clip(streamer, url, c, folder, base, cfg):
         if streamer.get("tags") is not None:   # own hashtags (e.g. Balkan account)
             meta["tags"] = streamer["tags"]
         (folder / f"{base}.json").write_text(json.dumps(meta, indent=2))
-        run(["gh", "release", "upload", "queue", out, folder / f"{base}.json", "--clobber"])
+        thumb = make_thumb(out, meta["cover_ms"])
+        run(["gh", "release", "upload", "queue", out, folder / f"{base}.json",
+             *([thumb] if thumb else []), "--clobber"])
         raw.unlink(missing_ok=True)
         return 1
     except Exception as e:  # one bad clip shouldn't kill the run
@@ -299,6 +306,9 @@ def main():
     target = cfg.get("clips_per_streamer", 8)
 
     base_cfg = cfg
+    if not switch("clip_making"):
+        print("clip making is switched off in Clip Studio")
+        return
     for streamer in base_cfg["streamers"]:
         cfg = lang_cfg(base_cfg, streamer)
         if streamer.get("paused"):

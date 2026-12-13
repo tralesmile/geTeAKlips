@@ -292,3 +292,27 @@ youtube_compilations:
 # tier first; Claude only if Gemini fails or has no key (GEMINI_API_KEY secret).
 llm:
   order: [gemini, claude]
+
+# Re-post winners (clipper/recycle.py, runs with make-clips): a clip with this many
+# views goes to the other accounts that post the same streamer.
+recycle:
+  min_views: 5000
+  after_hours: 36
+  max_per_day: 3
+
+# Hook A/B test: share of clips that use the second hook style (question/curiosity)
+hook_ab_share: 0.5
+
+# Trend radar (clipper/radar.py, daily -> radar.html). protect = never auto-paused.
+radar:
+  min_posts: 6
+  protect: [lacy, kaicenat, dom]
+  candidates:
+    - {platform: kick, slug: galaksy, name: "Galaksy", group: balkan}
+    - {platform: kick, slug: brica91, name: "Brica91", group: balkan}
+    - {platform: kick, slug: pedja94, name: "Pedja94", group: balkan}
+    - {platform: kick, slug: lovalova_rs, name: "Lovalova", group: balkan}
+    - {platform: kick, slug: adinross, name: "Adin Ross", group: us}
+    - {platform: twitch, slug: jynxzi, name: "Jynxzi", group: us}
+    - {platform: twitch, slug: caseoh_, name: "CaseOh", group: us}
+    - {platform: twitch, slug: jasontheween, name: "Jason The Ween", group: us}

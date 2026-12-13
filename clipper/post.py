@@ -11,7 +11,7 @@ import uuid
 
 import requests
 
-from .common import (log_error, ROOT, WORK, QUEUE_TAG, clip_streamer, load_config,
+from .common import (log_error, switch, ROOT, WORK, QUEUE_TAG, clip_streamer, load_config,
                      queue_assets, run)
 
 POSTING_STATE = ROOT / "state" / "posting.json"
@@ -36,7 +36,7 @@ def drop_already_posted(assets):
     except (OSError, ValueError):
         return assets
     gone = {a["name"] for a in assets if a["name"].endswith(".mp4") and a["name"] in posted}
-    gone |= {n[:-4] + ".json" for n in gone}
+    gone |= {n[:-4] + ext for n in gone for ext in (".json", ".jpg")}
     for a in assets:
         if a["name"] in gone:
             print(f"removing already-posted leftover {a['name']}")
@@ -51,7 +51,7 @@ def drop_stale(assets, cfg):
     for a in assets:
         lim = (cfg.get("pink") or {}).get("max_age_hours", 168) if \
             clip_streamer(a["name"]) == "pink" else limit   # your uploads keep a week
-        if a["name"].endswith((".mp4", ".json")) and clip_age_hours(a["name"]) > lim:
+        if a["name"].endswith((".mp4", ".json", ".jpg")) and clip_age_hours(a["name"]) > lim:
             run(["gh", "release", "delete-asset", QUEUE_TAG, a["name"], "-y"], check=False)
             print(f"dropped stale clip file {a['name']}")
         else:
@@ -73,6 +73,7 @@ def log_post(name, meta, resp, platforms, profile=None, user=None):
                 "streamer": meta.get("streamer"), "hook": meta.get("hook"),
                 "title": meta.get("title"), "layout": meta.get("layout"),
                 "source": meta.get("source"), "platforms": platforms,
+                "hook_style": meta.get("hook_style"), "recycled_from": meta.get("recycled_from"),
                 "profile": profile, "user": user,
                 "links": post_links(resp.text)})
     POSTS_LOG.write_text(json.dumps(log[-400:], indent=1))
@@ -279,7 +280,8 @@ def profiles(cfg):
                      # extra slots that post only to extra_platforms (no mirror)
                      "extra_times": p.get("extra_times", []),
                      "extra_platforms": p.get("extra_platforms", []),
-                     "priority": p.get("priority", [])}
+                     "priority": p.get("priority", []),
+                     "approval": p.get("approval", "auto")}
     if not out:  # old single-account config
         out[posting.get("upload_post_user", "default")] = {
             "platforms": posting.get("platforms", []), "times": posting.get("times", []),
@@ -360,7 +362,7 @@ POSTED_TAG = "posted"
 def keep_for_compilation(name, meta_name, meta, cfg):
     """Keep a copy of posted clips that feed a daily YouTube Top 3 (clipper/compile.py)."""
     wanted = {s for c in cfg.get("youtube_compilations", []) for s in c["streamers"]}
-    if meta.get("streamer") not in wanted:
+    if meta.get("streamer") not in wanted and not switch("recycle"):
         return
     if run(["gh", "release", "view", POSTED_TAG], check=False):
         run(["gh", "release", "create", POSTED_TAG, "--title", "Posted clips (for YouTube Top 3)",
@@ -370,9 +372,34 @@ def keep_for_compilation(name, meta_name, meta, cfg):
         check=False)
 
 
+def read_state(fname, default):
+    try:
+        return json.loads((ROOT / "state" / fname).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+_plan = []
+
+
+def test_plan(profile, acct, clip, what, meta=None):
+    """Test run (Clip Studio → Settings → Test): record what would happen, post nothing."""
+    _plan.append({"profile": profile, "clip": clip, "what": what,
+                  "hook": (meta or {}).get("hook"), "caption": (meta or {}).get("caption"),
+                  "platforms": acct.get("platforms")})
+    print(f"[{profile}] TEST: {what} {clip or ''}")
+
+
 def post_one(profile, acct, cfg, assets, turns):
     """Post this account's next clip. Returns True if something was posted."""
+    dry = os.environ.get("DRY_RUN") == "1"
     if acct.get("kind") in ("memes", "betting"):  # image accounts: make a fresh post
+        if not switch("memes" if acct["kind"] == "memes" else "tips"):
+            print(f"[{profile}] {acct['kind']} switched off in Clip Studio")
+            return False
+        if dry:
+            test_plan(profile, acct, None, f"would make and post a new {acct['kind']} image")
+            return False
         if acct["kind"] == "memes":
             from . import memes as maker
         else:
@@ -384,6 +411,11 @@ def post_one(profile, acct, cfg, assets, turns):
         return False  # nothing taken from the clip queue
     names = {a["name"] for a in assets}
     clips = [a["name"] for a in assets if a["name"].endswith(".mp4")]
+    recycled = read_state("recycled.json", {})
+    clips = [c for c in clips if profile not in (recycled.get(c) or {}).get("exclude", [])]
+    if acct.get("approval") == "manual":     # only clips you approved in Clip Studio
+        ok = set((cfg.get("studio") or {}).get("approved") or [])
+        clips = [c for c in clips if c in ok]
     name = pick_clip(clips, acct["streamers"], turns.get(profile, {}).get("last"),
                      acct.get("priority", []))
     wanted = os.environ.get("POST_CLIP", "").strip()   # "Post now" from Clip Studio
@@ -391,6 +423,11 @@ def post_one(profile, acct, cfg, assets, turns):
         name = wanted
     if not name:
         print(f"[{profile}] no clips waiting for {', '.join(acct['streamers'])}")
+        if dry:
+            test_plan(profile, acct, None, "no clip waiting" +
+                      (" (needs your approval)" if acct.get("approval") == "manual" else ""))
+        elif acct.get("approval") != "manual":
+            log_error(f"post/{profile}", "no clip waiting for this account's slot")
         return False
     meta_name = name[:-4] + ".json"
     WORK.mkdir(exist_ok=True)
@@ -402,6 +439,10 @@ def post_one(profile, acct, cfg, assets, turns):
 
     blocked = turns.get(profile, {}).get("blocked", {})
     platforms = [p for p in acct["platforms"] if blocked.get(p, 0) < time.time()]
+    if dry:
+        test_plan(profile, acct, name, f"would post to {', '.join(platforms) or 'nothing (blocked)'}",
+                  meta)
+        return False
     if not platforms:
         print(f"[{profile}] all platforms blocked for now; skipping")
         return False
@@ -448,7 +489,7 @@ def post_one(profile, acct, cfg, assets, turns):
     log_post(name, meta, resp, platforms, profile, acct.get("upload_user", profile))
     mirror(name, meta, cfg, acct.get("mirror"))
     keep_for_compilation(name, meta_name, meta, cfg)
-    for n in (name, meta_name):
+    for n in (name, meta_name, name[:-4] + ".jpg"):
         if n in names:
             if run(["gh", "release", "delete-asset", QUEUE_TAG, n, "-y"], check=False):
                 print(f"[{profile}] could not delete {n}; next run removes it")
@@ -458,7 +499,12 @@ def post_one(profile, acct, cfg, assets, turns):
 
 def main():
     cfg = load_config()
-    force = os.environ.get("FORCE_POST") == "1"
+    dry = os.environ.get("DRY_RUN") == "1"
+    if not switch("posting") and not dry:
+        print("posting is switched off in Clip Studio")
+        write_queue_index()
+        return
+    force = os.environ.get("FORCE_POST") == "1" or dry
     only = os.environ.get("POST_PROFILE", "").strip()
     turns = load_turns()
     assets = drop_stale(drop_already_posted(queue_assets()), cfg)
@@ -485,6 +531,11 @@ def main():
             log_error(f"post/{profile}", e)
             failed = True
     write_queue_index()
+    if dry:
+        (ROOT / "state" / "test.json").write_text(json.dumps(
+            {"at": int(time.time()), "plan": _plan, "posting_switch": switch("posting")},
+            indent=1, ensure_ascii=False))
+        return
     if failed:
         sys.exit(1)
 
@@ -498,7 +549,9 @@ def write_queue_index():
             check=False)
         repo = os.environ.get("GITHUB_REPOSITORY", "tralesmile/geTeAKlips")
         out = []
-        for a in queue_assets():
+        assets_now = queue_assets()
+        all_names = {(a["name"] if isinstance(a, dict) else a) for a in assets_now}
+        for a in assets_now:
             n = a["name"] if isinstance(a, dict) else a
             if not n.endswith(".mp4"):
                 continue
@@ -506,7 +559,11 @@ def write_queue_index():
                 meta = json.loads((tmp / (n[:-4] + ".json")).read_text())
             except (OSError, ValueError):
                 meta = {}
+            jpg = n[:-4] + ".jpg"
             out.append({"name": n, "streamer": clip_streamer(n),
+                        "thumb": f"https://github.com/{repo}/releases/download/queue/{jpg}"
+                        if jpg in all_names else None,
+                        "hook_style": meta.get("hook_style"),
                         "url": f"https://github.com/{repo}/releases/download/queue/{n}",
                         "made_at": meta.get("made_at"), "hook": meta.get("hook"),
                         "title": meta.get("title"), "caption": meta.get("caption"),
