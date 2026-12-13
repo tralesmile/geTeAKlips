@@ -1,5 +1,5 @@
 {
- "updated": 1797199920,
+ "updated": 1797203507,
  "clips": [
   {
    "name": "20261213130452_r_zile_01a2565d-2a60-7637-baba-a4a9813a9f81_26546.mp4",
@@ -77,19 +77,6 @@
    "title": "Chris Evans Asks Kai Cenat His Favorite Marvel Movie",
    "caption": "Chris Evans puts Kai Cenat on the spot to name his favorite Marvel movie after finishing the MCU marathon. What is your top pick?",
    "layout": "irl",
-   "duration": null
-  },
-  {
-   "name": "20261213203318_00_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213203318_00_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213203318_00_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
-   "made_at": 1797194049,
-   "hook": "Dom puts GTA 6 on the line",
-   "title": "Dom Offers GTA 6 For Singing Drake Karaoke",
-   "caption": "Dom really offered an Xbox with GTA 6 just to rap Drake lyrics perfectly. Could you do it?",
-   "layout": "split",
    "duration": null
   },
   {
@@ -284,6 +271,45 @@
    "hook": "Koliko Ljatif duguje Baki za kameru?",
    "title": "Ljatif otkrio koliko košta Bakina kamera",
    "caption": "Ljatif otkriva koliko zapravo košta kamera koju je uzeo od Bake Praseta. Da li je preterana cena za kameru?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261213221150_00_lacy_v2957078609_7256.mp4",
+   "streamer": "lacy",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213221150_00_lacy_v2957078609_7256.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213221150_00_lacy_v2957078609_7256.mp4",
+   "made_at": 1797199954,
+   "hook": "Lacy just won two thousand dollars",
+   "title": "Lacy Wins 2000 Dollars Out Of Nowhere",
+   "caption": "Lacy was not expecting to win $2,000 here! Would you put all 2k on black right now?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261213222100_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_7605.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213222100_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_7605.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213222100_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_7605.mp4",
+   "made_at": 1797200550,
+   "hook": "Mire poludeo jer traži svoj keš",
+   "title": "Mire traži svoj keš u GTA RP",
+   "caption": "Mire poludeo jer mu nisu dali keš na vreme u GTA RP! Šta biste vi uradili na njegovom mestu? Pišite dole!",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261213222100_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_7605.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213222100_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_7605.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213222100_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_7605.mp4",
+   "made_at": 1797200606,
+   "hook": "Zašto Mire misli da su mrtvi?",
+   "title": "Mire u totalnoj panici u GTA RP",
+   "caption": "Avion ima samo 50 helta i Mire u GTA RP shvata da neće preživeti let do aerodroma! Mislite li da su stigli?",
    "layout": "split",
    "duration": null
   }
