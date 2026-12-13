@@ -1174,5 +1174,17 @@
   "source": "pinkove-zvezde",
   "message": "command failed (1): yt-dlp\n",
   "run": "49145010157"
+ },
+ {
+  "at": 1797189003,
+  "source": "post/default",
+  "message": "no clip waiting for this account's slot",
+  "run": "49151383319"
+ },
+ {
+  "at": 1797189003,
+  "source": "post/pink",
+  "message": "invalid literal for int() with base 10: 'r'",
+  "run": "49151383319"
  }
 ]
