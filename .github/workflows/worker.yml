@@ -56,7 +56,7 @@ jobs:
           put() { [ -n "$2" ] && printf '%s' "$2" | wrangler secret put "$1" > /dev/null && echo "set $1" || echo "missing $1"; }
           put GITHUB_CLIENT_ID "$GITHUB_CLIENT_ID"; put GITHUB_CLIENT_SECRET "$GITHUB_CLIENT_SECRET"; put GH_PAT "$GH_PAT"
           put SESSION_SECRET "${CS_SECRET:+$CS_SECRET-session}"; put BOT_SECRET "$CS_SECRET"
-          put IG_APP_ID "$IG_APP_ID"; put IG_APP_SECRET "$IG_APP_SECRET"; put IG_CONFIG_ID "$IG_CONFIG_ID"
+          put IG_APP_SECRET "$IG_APP_SECRET"
           put GOOGLE_CLIENT_ID "$GOOGLE_CLIENT_ID"; put GOOGLE_CLIENT_SECRET "$GOOGLE_CLIENT_SECRET"
           put GEMINI_KEYS "$(echo $GEMINI_KEYS | xargs)"
       - name: Tell the website where the API is

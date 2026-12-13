@@ -16,3 +16,5 @@ id = "REPLACE_KV_ID"
 REPO = "tralesmile/geTeAKlips"
 APP_URL = "https://tralesmile.github.io/geTeAKlips/app.html"
 ALLOWED_USERS = "tralesmile"
+IG_APP_ID = "1472860917679608"          # Meta app (not secret)
+IG_CONFIG_ID = "1847370099860749"       # Unified login configuration (not secret)
