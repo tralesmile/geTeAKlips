@@ -3,25 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0d0f14">
+<meta name="theme-color" content="#1a2030">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Clip Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="app.css">
 <script src="js-yaml.min.js"></script>
 </head>
 <body>
 <div class="app">
-  <nav class="side">
-    <div class="brand">Clip <span>Studio</span></div>
-    <a class="tab" data-tab="overview" href="#overview"><span class="ic">📊</span>Overview</a>
-    <a class="tab" data-tab="queue" href="#queue"><span class="ic">🎬</span>Queue</a>
-    <a class="tab" data-tab="schedule" href="#schedule"><span class="ic">🗓️</span>Schedule</a>
-    <a class="tab" data-tab="posts" href="#posts"><span class="ic">📈</span>Posts</a>
-    <a class="tab" data-tab="insights" href="#insights"><span class="ic">🧠</span>Insights</a>
-    <a class="tab" data-tab="accounts" href="#accounts"><span class="ic">🔗</span>Accounts</a>
-    <a class="tab" data-tab="settings" href="#settings"><span class="ic">⚙️</span>Control</a>
+  <nav class="side" aria-label="Main">
+    <div class="brand"><span class="tally" aria-hidden="true"></span>Clip Studio</div>
+    <div class="group">
+      <a class="tab" data-tab="overview" href="#overview"><svg viewBox="0 0 24 24"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-4H4zM14 4v4h6V4z"/></svg><span>Overview</span></a>
+      <a class="tab" data-tab="queue" href="#queue"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H4zM8 20h8M10 8.5v4l3.5-2z"/></svg><span>Queue</span></a>
+      <a class="tab" data-tab="schedule" href="#schedule"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></svg><span>Schedule</span></a>
+      <a class="tab" data-tab="posts" href="#posts"><svg viewBox="0 0 24 24"><path d="M4 19l5-6 4 3 7-9M4 4v16h16"/></svg><span>Posts</span></a>
+    </div>
+    <div class="group">
+      <a class="tab" data-tab="insights" href="#insights"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-3.5 10.9V17h7v-3.1A6 6 0 0 0 12 3zM9.5 21h5"/></svg><span>Insights & AI</span></a>
+    </div>
+    <div class="group">
+      <a class="tab" data-tab="accounts" href="#accounts"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3 2.6 3 6"/></svg><span>Accounts</span></a>
+      <a class="tab" data-tab="setup" href="#setup"><svg viewBox="0 0 24 24"><path d="M9 7H5a2 2 0 0 0 0 4h4M15 13h4a2 2 0 0 1 0 4h-4M9 9h6M9 15h6M9 5v6M15 13v6"/></svg><span>Integrations</span></a>
+      <a class="tab" data-tab="settings" href="#settings"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span>Control</span></a>
+    </div>
+    <div class="me" id="me"></div>
   </nav>
+  <div class="mobilebar"><span class="tally" aria-hidden="true"></span><b id="mtitle">Clip Studio</b><span id="mme"></span></div>
   <main id="view"><p class="muted">Loading…</p></main>
+  <nav class="bottom" aria-label="Main">
+    <a class="tab" data-tab="overview" href="#overview"><svg viewBox="0 0 24 24"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-4H4zM14 4v4h6V4z"/></svg><span>Home</span></a>
+    <a class="tab" data-tab="queue" href="#queue"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H4zM8 20h8M10 8.5v4l3.5-2z"/></svg><span>Queue</span></a>
+    <a class="tab" data-tab="schedule" href="#schedule"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></svg><span>Schedule</span></a>
+    <a class="tab" data-tab="posts" href="#posts"><svg viewBox="0 0 24 24"><path d="M4 19l5-6 4 3 7-9M4 4v16h16"/></svg><span>Posts</span></a>
+    <button class="tab" id="morebtn" onclick="toggleMore()"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>More</span></button>
+  </nav>
+  <div class="sheet" id="sheet" onclick="if(event.target===this)toggleMore(false)"><div class="sheetbody">
+    <a href="#insights" onclick="toggleMore(false)">Insights & AI</a>
+    <a href="#accounts" onclick="toggleMore(false)">Accounts</a>
+    <a href="#setup" onclick="toggleMore(false)">Integrations & settings</a>
+    <a href="#settings" onclick="toggleMore(false)">Control</a>
+    <button onclick="logout()">Sign out</button>
+  </div></div>
 </div>
 <script src="app.js"></script>
 </body>

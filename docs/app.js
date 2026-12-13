@@ -3,7 +3,7 @@
    through the GitHub API with your own token (kept only in this browser). */
 const REPO = "tralesmile/geTeAKlips", BRANCH = "main", TZ = "Europe/Skopje";
 const PLAT = { tiktok: ["TT", "tt"], instagram: ["IG", "ig"], youtube: ["YT", "yt"] };
-const COLORS = ["#ffd60a", "#4cc9f0", "#ff7ad9", "#3ddc97", "#ffb347", "#a78bfa", "#ff6b6b", "#8ad1c2", "#c0c0c0"];
+const COLORS = ["#9aa8ff", "#43d19e", "#ff8fd6", "#ffbe5c", "#5cc8ff", "#c79bff", "#ff8a6b", "#8ad1c2", "#b8c0d4"];
 const S = { token: localStorage.getItem("cs_token") || "", session: localStorage.getItem("cs_session") || "", apiUrl: "", data: null, assets: null, studioSha: null };
 
 /* ---------- helpers ---------- */
@@ -52,20 +52,32 @@ async function load() {
     getJSON("state/posts.json", []), getJSON("state/queue.json", null), getJSON("state/posting.json", {}),
     getJSON("state/memes.json", []), getJSON("state/betting.json", { tips: [] }), getJSON("state/errors.json", []),
     getJSON("state/reports/index.json", []), getJSON("state/analyses/index.json", [])]);
-  const [suggested, test, radar] = await Promise.all([getJSON("state/suggested_times.json", null),
-    getJSON("state/test.json", null), getJSON("state/radar.json", null)]);
+  const [suggested, test, radar, integrations] = await Promise.all([getJSON("state/suggested_times.json", null),
+    getJSON("state/test.json", null), getJSON("state/radar.json", null), getJSON("state/integrations.json", {})]);
   const cfg = jsyaml.load(cfgText);
   S.studioOrig = JSON.parse(JSON.stringify(studio));
   applyStudio(cfg, studio);
   const statsBy = Object.fromEntries((stats.posts || []).map(p => [p.name + "|" + p.posted_at, p]));
   const allPosts = (Array.isArray(posts) ? posts : posts.posts || []).map(p => Object.assign({}, p, statsBy[p.name + "|" + p.posted_at] || {}));
-  S.data = { cfg, studio, stats, posts: allPosts, queue, posting, memes, betting, errors, reports, analyses, suggested, test, radar, profiles: profilesOf(cfg) };
+  S.data = { cfg, studio, stats, posts: allPosts, queue, posting, memes, betting, errors, reports, analyses, suggested, test, radar, integrations, profiles: profilesOf(cfg) };
 }
-function applyStudio(cfg, studio) {
+const STREAMER_KEYS = ["paused", "queue_target", "profile", "hashtags", "credit", "url", "youtube", "twitch", "kick", "focus", "language", "facecam", "tags", "tag", "notify", "whisper_model", "campaigns"];
+function deepMerge(base, patch) {
+  for (const [k, v] of Object.entries(patch || {})) {
+    if (v === null) delete base[k];
+    else if (v && typeof v === "object" && !Array.isArray(v) && base[k] && typeof base[k] === "object" && !Array.isArray(base[k])) deepMerge(base[k], v);
+    else base[k] = JSON.parse(JSON.stringify(v));
+  }
+  return base;
+}
+function applyStudio(cfg, studio) {          // same rules as clipper/common.py apply_studio
+  deepMerge(cfg, studio.config || {});
   const profs = cfg.posting.profiles;
   for (const [n, o] of Object.entries(studio.profiles || {}))
-    if (profs[n]) for (const k of ["times", "platforms", "paused", "approval", "auto_times"]) if (k in o) profs[n][k] = o[k];
-  for (const st of cfg.streamers) { const o = (studio.streamers || {})[st.name]; if (o && "paused" in o) st.paused = o.paused; }
+    if (profs[n]) for (const k of ["times", "platforms", "paused", "approval", "auto_times", "upload_user", "streamers"]) if (k in o) profs[n][k] = o[k];
+  const known = new Set(cfg.streamers.map(s => s.name));
+  for (const s of studio.streamers_new || []) if (s.name && !known.has(s.name)) cfg.streamers.push(Object.assign({}, s));
+  for (const st of cfg.streamers) { const o = (studio.streamers || {})[st.name] || {}; for (const k of STREAMER_KEYS) if (k in o) st[k] = o[k]; }
 }
 function profilesOf(cfg) {
   const out = {}, posting = cfg.posting;
@@ -122,6 +134,24 @@ function queueFor(prof) { return (S.data.queue?.clips || []).filter(c => prof.st
 
 /* ---------- views ---------- */
 const views = {};
+function upcoming(limit = 4) {             // next posting slots across all active accounts
+  const cur = localParts(now()).hm, toMin = t => +t.slice(0, 2) * 60 + +t.slice(3, 5), out = [];
+  for (const p of Object.values(S.data.profiles)) {
+    if (p.paused) continue;
+    for (const t of p.times) { let m = toMin(t) - toMin(cur); if (m <= 0) m += 1440; out.push({ p, t, m }); }
+  }
+  return out.sort((a, b) => a.m - b.m).slice(0, limit);
+}
+function onAir() {
+  const sw = S.data.studio.switches || {}, list = upcoming();
+  if (sw.posting === false) return `<div class="onair off"><span class="tally"></span><div><b>Posting is switched off</b><span>Nothing goes out until you switch it back on in Control.</span></div></div>`;
+  if (!list.length) return "";
+  const [n, ...rest] = list, mins = n.m < 60 ? `${n.m} min` : `${Math.floor(n.m / 60)} h ${n.m % 60} min`;
+  const q = n.p.kind === "clips" ? queueFor(n.p).length : null;
+  return `<div class="onair"><span class="tally"></span><div class="now"><span>Next on air in ${mins}</span><b>${esc(label(n.p.name))}</b>
+    <em>${n.t} · ${n.p.platforms.map(platPill).join(" ")}${q === 0 ? ' <span class="warnword">no clip waiting</span>' : q != null ? ` · ${q} clip${q === 1 ? "" : "s"} ready` : ""}</em></div>
+    <ol class="later">${rest.map(x => `<li><b>${x.t}</b> ${esc(label(x.p.name))}</li>`).join("")}</ol></div>`;
+}
 views.overview = () => {
   const r7 = rows(7), d = S.data, P = d.profiles;
   const total = r7.reduce((a, x) => a + x.views, 0), posts7 = new Set(r7.map(x => x.post.name + x.post.posted_at)).size;
@@ -134,7 +164,8 @@ views.overview = () => {
   const memes = d.memes.slice(-7).filter(m => m.views != null), memeAvg = memes.length ? Math.round(memes.reduce((a, m) => a + m.views, 0) / memes.length) : 0;
   const tips = d.betting.tips.filter(t => t.won === true || t.won === false).slice(-15), won = tips.filter(t => t.won).length;
   return `
-  <h1>Overview</h1><div class="sub">Last 7 days · data updated ${d.stats.updated ? ago(d.stats.updated) : "—"}</div>
+  <h1>Overview</h1><div class="sub">Last 7 days. Views updated ${d.stats.updated ? ago(d.stats.updated) : "—"}.</div>
+  ${onAir()}
   ${problemsBanner()}
   ${!S.token && !S.session ? `<div class="banner">Read-only mode. Add your GitHub token in <a href="#settings">Control</a> to change schedules, delete clips and start runs.</div>` : ""}
   <div class="grid kpis">
@@ -172,8 +203,8 @@ function stackChart(days, accs, byAcc) {
       const h = v / max * (H - pad - 14); y -= h;
       svg += `<rect x="${i * bw + 3}" y="${y}" width="${bw - 6}" height="${h}" fill="${COLORS[j % COLORS.length]}" rx="2"><title>${esc(accLabel(k))}: ${v}</title></rect>`;
     });
-    if (tot[i]) svg += `<text x="${i * bw + bw / 2}" y="${y - 3}" fill="#8a93a8" font-size="10" text-anchor="middle">${fmt(tot[i])}</text>`;
-    svg += `<text x="${i * bw + bw / 2}" y="${H - 6}" fill="#8a93a8" font-size="10" text-anchor="middle">${d.slice(8)}</text>`;
+    if (tot[i]) svg += `<text x="${i * bw + bw / 2}" y="${y - 3}" fill="#8f99b3" font-size="10" text-anchor="middle">${fmt(tot[i])}</text>`;
+    svg += `<text x="${i * bw + bw / 2}" y="${H - 6}" fill="#8f99b3" font-size="10" text-anchor="middle">${d.slice(8)}</text>`;
   });
   return svg + "</svg>";
 }
@@ -418,7 +449,7 @@ async function cs(path, opts = {}) {            // Clip Studio API (accounts)
   if (r.status === 401) { logout(); throw new Error("signed out"); }
   return r.json();
 }
-window.logout = () => { localStorage.removeItem("cs_session"); S.session = ""; S.me = null; render(); };
+window.logout = () => { localStorage.removeItem("cs_session"); S.session = ""; S.me = null; toggleMore(false); render(); };
 function loginScreen() {
   return `<div style="max-width:420px;margin:12vh auto;text-align:center"><h1 style="font-size:30px">Clip <span style="color:var(--accent)">Studio</span></h1>
     <p class="muted">Sign in to manage your accounts, posts and schedule.</p>
@@ -573,14 +604,15 @@ window.askAI = async () => {
   const q = $("#ask").value.trim(); if (!q) return;
   S.chat = [...(S.chat || []), { role: "user", text: q }]; render();
   const sys = "You are the assistant inside Clip Studio, a dashboard for an automated short-video business (clip accounts on TikTok/Instagram/YouTube, a Serbian meme Instagram, a football tips Instagram). Answer briefly and concretely using this live data:\n" + aiContext();
+  const models = (S.data.cfg.llm || {}).gemini_models;
   const contents = [{ role: "user", parts: [{ text: sys }] }, { role: "model", parts: [{ text: "Got it." }] },
     ...S.chat.map(m => ({ role: m.role === "user" ? "user" : "model", parts: [{ text: m.text }] }))];
   if (S.session) {
-    try { const d = await cs("/ai", { method: "POST", body: JSON.stringify({ contents }) });
+    try { const d = await cs("/ai", { method: "POST", body: JSON.stringify({ contents, models }) });
       S.chat.push({ role: "ai", text: d.text || ("Sorry: " + (d.error || "no answer")) }); render(); $("#chat").scrollTop = 1e9; return; }
     catch (e) { S.chat.push({ role: "ai", text: "Sorry: " + e.message }); render(); return; }
   }
-  for (const model of ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"]) {
+  for (const model of models || ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"]) {
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key }, body: JSON.stringify({ contents }) });
       if (!r.ok) continue;
@@ -592,12 +624,19 @@ window.askAI = async () => {
 };
 
 /* ---------- router ---------- */
+const TITLES = { overview: "Overview", queue: "Queue", schedule: "Schedule", posts: "Posts", insights: "Insights & AI", accounts: "Accounts", setup: "Integrations", settings: "Control" };
+window.toggleMore = open => { const sh = $("#sheet"); sh.classList.toggle("open", open ?? !sh.classList.contains("open")); };
 function render() {
-  if (S.apiUrl && !S.session) { $("#view").innerHTML = loginScreen(); document.querySelector("nav.side").style.display = "none"; return; }
+  if (S.apiUrl && !S.session) { document.body.classList.add("out"); $("#view").innerHTML = loginScreen(); return; }
+  document.body.classList.remove("out");
   const tab = (location.hash || "#overview").slice(1).split("&")[0];
-  document.querySelectorAll("a.tab").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
+  document.querySelectorAll(".tab[data-tab]").forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
+  $("#morebtn").classList.toggle("on", ["insights", "accounts", "setup", "settings"].includes(tab));
+  $("#mtitle").textContent = TITLES[tab] || "Clip Studio";
+  const me = S.me ? `<img src="${esc(S.me.avatar)}" alt=""><span>@${esc(S.me.user)}</span><button class="small ghost" onclick="logout()">Sign out</button>` : "";
+  $("#me").innerHTML = me; $("#mme").innerHTML = S.me ? `<img src="${esc(S.me.avatar)}" alt="@${esc(S.me.user)}">` : "";
   if (!S.data) return;
-  try { $("#view").innerHTML = (views[tab] || views.overview)(); }
+  try { $("#view").innerHTML = (views[tab] || views.overview)() + (S.dirty ? saveBar() : ""); }
   catch (e) { $("#view").innerHTML = `<p class="muted">Error: ${esc(e.message)}</p>`; console.error(e); }
   if (tab === "settings") { loadRuns(); loadKeyInfo(); }
 }
@@ -605,11 +644,165 @@ async function boot() {
   try { const a = await (await fetch("api.json", { cache: "no-store" })).json(); S.apiUrl = a.login ? (a.url || "").replace(/\/$/, "") : ""; } catch { S.apiUrl = ""; }
   const m = location.hash.match(/login=([^&]+)/);
   if (m) { S.session = m[1]; localStorage.setItem("cs_session", S.session); history.replaceState(null, "", location.pathname + "#overview"); }
-  if (S.apiUrl && !S.session) { document.querySelector("nav.side").style.display = "none"; $("#view").innerHTML = loginScreen(); return; }
-  document.querySelector("nav.side").style.display = "";
-  if (S.apiUrl) { try { S.me = await cs("/me"); } catch { return; } await migrateKeys(); await loadAccounts(); }
+  if (S.apiUrl && !S.session) { document.body.classList.add("out"); $("#view").innerHTML = loginScreen(); return; }
+  document.body.classList.remove("out");
+  if (S.apiUrl) { try { S.me = await cs("/me"); } catch { return; } await migrateKeys(); await Promise.all([loadAccounts(), loadStatus()]); }
   try { await load(); } catch (e) { $("#view").innerHTML = `<p>Couldn't load data: ${esc(e.message)}</p>`; return; }
   render();
 }
 window.addEventListener("hashchange", render);
 boot();
+
+/* ---------- integrations + settings (everything editable, nothing hidden) ---------- */
+const WF = "https://github.com/" + REPO + "/settings/secrets/actions";
+function integrations() {
+  const st = S.status || {}, sec = (S.data.integrations || {}).secrets || {}, accs = S.accounts || [];
+  const has = n => sec[n] === true, known = n => n in sec;
+  const secretRow = (n, what) => `<li><code>${n}</code> <span class="state ${known(n) ? (has(n) ? "ok" : "no") : "unk"}">${known(n) ? (has(n) ? "set" : "missing") : "not checked yet"}</span>${what ? ` <span class="muted">${what}</span>` : ""}</li>`;
+  const igAccs = accs.filter(a => a.platform === "instagram"), ytAccs = accs.filter(a => a.platform === "youtube");
+  const gemN = st.gemini_keys ?? ["GEMINI_API_KEY", "GEMINI_API_KEYS", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3"].filter(has).length;
+  return [
+    { id: "github", name: "GitHub", role: "Runs every job on a schedule, stores clips, settings and stats, and signs you in.",
+      ok: st.github_login !== false && st.github_token !== false, note: `Repository ${REPO}`,
+      keys: [secretRow("CS_GITHUB_CLIENT_ID", "sign-in app"), secretRow("CS_GITHUB_CLIENT_SECRET"), secretRow("CS_GH_PAT", "lets the API change settings and start jobs")],
+      used: "Every job", links: [["Secrets", WF], ["Jobs", `https://github.com/${REPO}/actions`], ["Sign-in app", "https://github.com/settings/developers"]],
+      extra: st.callbacks ? `<p class="muted small">Sign-in callback: <code>${esc(st.callbacks.github)}</code></p>` : "" },
+    { id: "api", name: "Clip Studio API", role: "Your private server on Cloudflare (free plan). Keeps account tokens and keys, signs you in and hands the bot fresh tokens.",
+      ok: !!S.apiUrl && !!st.session_secret, note: S.apiUrl ? S.apiUrl.replace("https://", "") : "not set up",
+      keys: [secretRow("CLOUDFLARE_API_TOKEN", "deploys it"), secretRow("CLOUDFLARE_ACCOUNT_ID"), secretRow("CS_SECRET", "shared secret between bot and API")],
+      used: "Sign-in, Accounts, Ask AI, direct posting", links: [["Cloudflare", "https://dash.cloudflare.com/"]],
+      action: `<button class="small" onclick='runWf("worker.yml",{})'>Redeploy API</button>` },
+    { id: "instagram", name: "Instagram (direct)", role: "Posts Reels, photos, carousels and Stories straight from your own Meta app, and reads their views.",
+      ok: !!st.instagram_app && igAccs.length > 0, note: `${igAccs.length} account${igAccs.length === 1 ? "" : "s"} connected · ${st.instagram_mode || ""}`,
+      keys: [secretRow("IG_APP_SECRET", "Meta app secret"), `<li>App ID <code>${esc(st.ig_app_id || "—")}</code>, login configuration <code>${esc(st.ig_config_id || "—")}</code> <span class="muted">(in worker/wrangler.toml, not secret)</span></li>`,
+        `<li>Account tokens <span class="state ok">kept on the API</span> <span class="muted">never expire (system-user tokens)</span></li>`],
+      used: "Posting slots set to “direct” in Accounts", links: [["Meta app", `https://developers.facebook.com/apps/${st.ig_app_id || ""}`], ["Business settings", "https://business.facebook.com/latest/settings"]],
+      action: `<a href="#accounts"><button class="small">Manage accounts</button></a>` },
+    { id: "youtube", name: "YouTube (direct)", role: "Uploads Shorts from your own Google project. Uploads stay private until Google audits the project.",
+      ok: !!st.google_app && ytAccs.length > 0, warn: !st.google_app, note: st.google_app ? `${ytAccs.length} channel${ytAccs.length === 1 ? "" : "s"} connected` : "not set up — YouTube goes through Upload-Post",
+      keys: [secretRow("GOOGLE_CLIENT_ID"), secretRow("GOOGLE_CLIENT_SECRET")], used: "Slots set to “direct” for YouTube",
+      links: [["Google Cloud", "https://console.cloud.google.com/apis/credentials"]],
+      extra: st.callbacks ? `<p class="muted small">Redirect URI for Google: <code>${esc(st.callbacks.youtube)}</code></p>` : "" },
+    { id: "uploadpost", name: "Upload-Post", role: "Posts to TikTok, and to Instagram or YouTube where a slot isn't set to direct. Also the backup if a direct post fails.",
+      ok: has("UPLOAD_POST_API_KEY") || !known("UPLOAD_POST_API_KEY"), note: "Paid service",
+      keys: [secretRow("UPLOAD_POST_API_KEY")], used: "Posting, memes, tips, Top 3, stats", links: [["Upload-Post", "https://app.upload-post.com/"]] },
+    { id: "gemini", name: "Gemini (AI)", role: "Free AI that picks moments, writes hooks, memes, tips, reports and answers Ask AI. Switches key when one runs out of quota.",
+      ok: gemN > 0, note: `${gemN} key${gemN === 1 ? "" : "s"} · models ${esc(((S.data.cfg.llm || {}).gemini_models || ["default list"]).join(", "))}`,
+      keys: [secretRow("GEMINI_API_KEY"), secretRow("GEMINI_API_KEYS", "several, comma separated"), secretRow("GEMINI_API_KEY_2"), secretRow("GEMINI_API_KEY_3"),
+        `<li>Keys saved in this app <span class="state ${st.gemini_saved_in_app ? "ok" : "unk"}">${st.gemini_saved_in_app || 0}</span> <span class="muted">used by Ask AI</span></li>`],
+      used: "Clip making, memes, tips, reports, radar, Ask AI", links: [["Get a free key", "https://aistudio.google.com/apikey"]],
+      action: `<button class="small" onclick='runWf("ai-check.yml",{})'>Test AI keys</button>` },
+    { id: "claude", name: "Claude (backup AI)", role: "Used only if every Gemini key fails.", ok: true, warn: !has("ANTHROPIC_API_KEY"), note: has("ANTHROPIC_API_KEY") ? "ready as backup" : "no key — fine while Gemini works",
+      keys: [secretRow("ANTHROPIC_API_KEY")], used: "Same jobs as Gemini, as backup", links: [["Console", "https://console.anthropic.com/"]] },
+    { id: "sources", name: "Stream sources", role: "Downloads streams from Kick, Twitch and YouTube. YouTube needs browser cookies and often blocks GitHub anyway.",
+      ok: true, warn: !has("YTDLP_COOKIES"), note: "Kick and Twitch need no key", keys: [secretRow("YTDLP_COOKIES", "only for YouTube streams")], used: "Clip making, radar" },
+    { id: "alerts", name: "Phone alerts", role: "Push notifications (ntfy) and email for reports and problems.", ok: has("NTFY_TOPIC") || !known("NTFY_TOPIC"),
+      note: "", keys: [secretRow("NTFY_TOPIC"), secretRow("ALERT_EMAIL")], used: "Health check, reports, stats" },
+  ];
+}
+views.setup = () => {
+  const list = integrations(), d = S.data, cfg = d.cfg, st = S.status || {};
+  const card = i => `<details class="integ ${i.ok ? (i.warn ? "warn" : "ok") : "bad"}" ${S.openInteg === i.id ? "open" : ""} ontoggle="if(this.open)S.openInteg='${i.id}'">
+    <summary><span class="lamp"></span><span class="iname">${esc(i.name)}</span><span class="inote">${i.note || ""}</span></summary>
+    <div class="ibody"><p>${i.role}</p><div class="ikeys"><div class="muted small">Keys and where they live</div><ul>${i.keys.join("")}</ul></div>
+      <p class="small"><span class="muted">Used by:</span> ${esc(i.used || "")}</p>${i.extra || ""}
+      <div class="row">${(i.links || []).map(([t, u]) => `<a class="btnlink" href="${u}" target="_blank" rel="noopener">${t} ↗</a>`).join("")}${i.action || ""}</div></div></details>`;
+  const P = d.profiles, studio = d.studio, streamers = cfg.streamers || [];
+  const slotOpts = cur => Object.values(P).filter(p => p.kind === "clips").map(p => `<option value="${p.name}" ${cur === p.name ? "selected" : ""}>${esc(label(p.name))}</option>`).join("");
+  const src = s => /kick\.com/.test(s.url || "") ? "Kick" : /twitch/.test(s.url || "") ? "Twitch" : /youtube/.test(s.url || "") ? "YouTube" : s.url ? "Link" : s.name === "pink" ? "Inbox" : "—";
+  const isNew = n => (studio.streamers_new || []).some(x => x.name === n);
+  const num = (path, lbl, step = 1, hint = "") => { const v = path.split(".").reduce((o, k) => (o || {})[k], cfg);
+    return `<label class="field"><span>${lbl}</span><input type="number" step="${step}" value="${v ?? ""}" onchange="setCfg('${path}', this.value === '' ? null : +this.value)">${hint ? `<em>${hint}</em>` : ""}</label>`; };
+  const llm = cfg.llm || {};
+  return `<header class="page"><h1>Integrations & settings</h1><p class="sub">Every connection the bot uses, where its keys live, and every setting you can change. Secret values are never shown, only whether they're set.</p></header>
+  <section><h2>Connections</h2><div class="integs">${list.map(card).join("")}</div>
+    <p class="muted small">Secrets are added in GitHub → Settings → Secrets → Actions. After changing an API secret, press “Redeploy API”. The secret check refreshes at the next posting run.</p></section>
+
+  <section><h2>Who can sign in</h2><div class="panel">
+    <div class="chips">${(st.users || []).map(u => `<span class="chip">@${esc(u)}${(st.users_fixed || []).map(x => x.toLowerCase()).includes(u) ? ' <span class="muted small">owner</span>' : `<button aria-label="Remove ${esc(u)}" onclick="setUsers((S.status.users||[]).filter(x=>x!=='${esc(u)}'))">×</button>`}</span>`).join("") || '<span class="muted">Sign-in is off.</span>'}</div>
+    ${S.apiUrl ? `<div class="row" style="margin-top:10px"><input id="newuser" placeholder="GitHub username" style="max-width:240px"><button onclick="setUsers([...(S.status.users||[]), $('#newuser').value])">Add person</button></div><p class="muted small">They sign in with their own GitHub account and get full control.</p>` : ""}</div></section>
+
+  <section><h2>Streamers</h2><div class="panel tablewrap"><table class="edit"><tr><th>Streamer</th><th>Source</th><th>Posts to</th><th>Name in captions</th><th>Hashtags</th><th>Keep ready</th><th>On</th></tr>
+    ${streamers.map(s => `<tr><td><b>${esc(s.name)}</b>${isNew(s.name) ? ' <span class="pill">added here</span>' : ""}<div class="muted small"><input class="inline" value="${esc(s.url || "")}" placeholder="channel link" onchange="setStreamer('${s.name}','url',this.value)"></div></td>
+      <td>${src(s)}</td>
+      <td><select onchange="setStreamer('${s.name}','profile',this.value)">${slotOpts(s.profile)}</select></td>
+      <td><input value="${esc(s.credit || "")}" onchange="setStreamer('${s.name}','credit',this.value)"></td>
+      <td><input value="${esc(s.tags ?? s.hashtags ?? "")}" onchange="setStreamer('${s.name}','${"tags" in s ? "tags" : "hashtags"}',this.value)"></td>
+      <td><input type="number" min="0" max="12" style="width:70px" value="${s.queue_target ?? ""}" placeholder="3" onchange="setStreamer('${s.name}','queue_target',this.value===''?null:+this.value)"></td>
+      <td><label class="switch"><input type="checkbox" ${s.paused ? "" : "checked"} onchange="setStreamer('${s.name}','paused',!this.checked)"><span></span></label></td></tr>`).join("")}</table>
+    <details class="add"><summary>Add a streamer</summary><div class="grid3">
+      <label class="field"><span>Short name</span><input id="ns_name" placeholder="e.g. galaksy"></label>
+      <label class="field"><span>Channel link</span><input id="ns_url" placeholder="https://kick.com/galaksy/videos"></label>
+      <label class="field"><span>Posts to</span><select id="ns_prof">${slotOpts("gta")}</select></label>
+      <label class="field"><span>Name in captions</span><input id="ns_credit" placeholder="Galaksy"></label>
+      <label class="field"><span>Language</span><select id="ns_lang"><option value="sr">Serbian / Balkan</option><option value="en">English</option></select></label>
+      <label class="field"><span>Hashtags</span><input id="ns_tags" placeholder="#balkan #kick"></label></div>
+      <button class="primary" onclick="addStreamer()">Add streamer</button> <span class="muted small">Then press Save. The next clip run starts clipping them.</span></details></div></section>
+
+  <section><h2>Posting slots</h2><div class="panel tablewrap"><table class="edit"><tr><th>Slot</th><th>Name shown here</th><th>Upload-Post profile</th><th>What it posts</th></tr>
+    ${Object.values(P).map(p => `<tr><td><code>${p.name}</code></td><td><input value="${esc(label(p.name))}" onchange="setLabel('${p.name}',this.value)"></td>
+      <td><input value="${esc(p.user)}" onchange="setProfile('${p.name}','upload_user',this.value)" style="max-width:140px"></td>
+      <td class="small">${p.kind === "clips" ? esc(p.streamers.join(", ")) || "—" : p.kind}</td></tr>`).join("")}</table>
+    <p class="muted small">Times, platforms, pause and approval are in <a href="#schedule">Schedule</a>; direct posting per platform in <a href="#accounts">Accounts</a>.</p></div></section>
+
+  <section><h2>AI</h2><div class="panel grid3">
+    <label class="field"><span>Order to try</span><select onchange="setCfg('llm.order', this.value.split(','))">${["gemini,claude", "gemini", "claude,gemini"].map(o => `<option ${String(llm.order || ["gemini", "claude"]) === o ? "selected" : ""} value="${o}">${o.replace(",", " → ")}</option>`).join("")}</select></label>
+    <label class="field" style="grid-column:span 2"><span>Gemini models, best first</span><input value="${esc((llm.gemini_models || ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]).join(", "))}" onchange="setCfg('llm.gemini_models', this.value.split(',').map(x=>x.trim()).filter(Boolean))"><em>Change these when Google releases new models.</em></label>
+  </div></section>
+
+  <section><h2>Clips</h2><div class="panel grid3">
+    ${num("clip_min_seconds", "Shortest clip (s)")}${num("clip_max_seconds", "Longest clip (s)", 1, "Shorter clips get watched to the end more.")}${num("clips_per_vod", "Clips per stream")}
+    ${num("max_clip_age_hours", "Drop clips older than (h)")}${num("hook_ab_share", "Share using hook B", 0.1, "0 = never, 1 = always")}${num("posting.window_minutes", "Posting window (min)", 5, "How late a run may still post a slot.")}
+    ${num("recycle.min_views", "Re-post winners from (views)", 500)}${num("recycle.after_hours", "Re-post after (h)")}${num("recycle.max_per_day", "Re-posts per day")}
+  </div></section>
+
+  <section><h2>Advanced</h2><div class="panel">
+    <p class="small">Everything above is saved in <code>studio.json</code> and wins over the base file <code>config.yaml</code>. You can also edit the base file directly.</p>
+    <div class="row"><button onclick="openYaml()">Edit config.yaml</button><a class="btnlink" href="https://github.com/${REPO}/blob/${BRANCH}/studio.json" target="_blank" rel="noopener">View studio.json ↗</a><a class="btnlink" href="https://github.com/${REPO}" target="_blank" rel="noopener">Code ↗</a></div>
+    <div id="yaml"></div></div></section>`;
+};
+const saveBar = () => `<div class="savebar"><span>You have unsaved changes.</span><button class="primary" onclick="saveStudio()">Save changes</button><button onclick="S.dirty=false;boot()">Discard</button></div>`;
+window.setCfg = (path, v) => {
+  const st = S.data.studio; st.config ||= {}; const ks = path.split("."); let o = st.config;
+  ks.slice(0, -1).forEach(k => { o = (o[k] ||= {}); }); o[ks.at(-1)] = v;
+  let c = S.data.cfg; ks.slice(0, -1).forEach(k => { c = (c[k] ||= {}); }); if (v === null) delete c[ks.at(-1)]; else c[ks.at(-1)] = v;
+  S.dirty = true; render();
+};
+window.setStreamer = (n, k, v) => {
+  const st = S.data.studio, nw = (st.streamers_new || []).find(x => x.name === n);
+  if (nw) { if (v === null) delete nw[k]; else nw[k] = v; }
+  else { st.streamers ||= {}; (st.streamers[n] ||= {})[k] = v; }
+  const s = S.data.cfg.streamers.find(x => x.name === n); if (s) s[k] = v;
+  S.data.profiles = profilesOf(S.data.cfg); S.dirty = true; render();
+};
+window.setProfile = (n, k, v) => { const st = S.data.studio; st.profiles ||= {}; (st.profiles[n] ||= {})[k] = v; S.data.cfg.posting.profiles[n][k] = v; S.data.profiles = profilesOf(S.data.cfg); S.dirty = true; render(); };
+window.setLabel = (n, v) => { const st = S.data.studio; st.labels ||= {}; st.labels[n] = v.trim() || n; S.dirty = true; render(); };
+window.addStreamer = () => {
+  const name = $("#ns_name").value.trim().toLowerCase().replace(/[^a-z0-9_]/g, ""), url = $("#ns_url").value.trim();
+  if (!name || !url) return toast("Add a short name and the channel link");
+  if (S.data.cfg.streamers.some(s => s.name === name)) return toast("That name is already used");
+  const lang = $("#ns_lang").value, s = { name, url, profile: $("#ns_prof").value, credit: $("#ns_credit").value.trim() || name,
+    queue_target: 3, notify: false, ...(lang === "sr" ? { language: "sr", whisper_model: "base", tag: "", tags: $("#ns_tags").value.trim(), focus: "(any game, IRL or just chatting)" } : { hashtags: $("#ns_tags").value.trim() }) };
+  const st = S.data.studio; (st.streamers_new ||= []).push(s); S.data.cfg.streamers.push(Object.assign({}, s));
+  S.data.profiles = profilesOf(S.data.cfg); S.dirty = true; toast("Added. Press Save changes."); render();
+};
+window.setUsers = async list => {
+  const r = await cs("/users", { method: "PUT", body: JSON.stringify({ users: list.filter(Boolean) }) });
+  if (r.error) return toast(r.error, 4000); S.status.users = r.users; toast("Saved"); render();
+};
+window.openYaml = async () => {
+  const el = $("#yaml"); el.innerHTML = '<p class="muted">Loading…</p>';
+  const cur = await api(`repos/${REPO}/contents/config.yaml?ref=${BRANCH}`);
+  S.yamlSha = cur.sha; const text = decodeURIComponent(escape(atob(cur.content.replace(/\n/g, ""))));
+  el.innerHTML = `<textarea id="yamltext" spellcheck="false">${esc(text)}</textarea><div class="row"><button class="primary" onclick="saveYaml()">Save config.yaml</button><span id="yamlmsg" class="muted small"></span></div>`;
+};
+window.saveYaml = async () => {
+  const text = $("#yamltext").value;
+  try { jsyaml.load(text); } catch (e) { $("#yamlmsg").textContent = "Not saved: " + e.message.split("\n")[0]; return; }
+  try {
+    await api(`repos/${REPO}/contents/config.yaml`, { method: "PUT", body: JSON.stringify({ message: "Clip Studio: edit config.yaml", branch: BRANCH, sha: S.yamlSha,
+      content: btoa(unescape(encodeURIComponent(text))) }) });
+    toast("config.yaml saved"); boot();
+  } catch (e) { $("#yamlmsg").textContent = "Not saved: " + e.message; }
+};
+async function loadStatus() { if (!S.apiUrl || !S.session) return; try { S.status = await cs("/status"); } catch { S.status = {}; } }

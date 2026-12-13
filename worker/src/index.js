@@ -64,6 +64,12 @@ async function listAccounts(env) {
 }
 async function saveAccount(env, a) { await env.TOKENS.put(`acct:${a.id}`, JSON.stringify(a)); }
 
+/* ---------- who may sign in: ALLOWED_USERS (wrangler.toml) + people added in the app ---------- */
+async function allowedUsers(env) {
+  const extra = (await env.TOKENS.get("cfg:users", "json")) || [];
+  return [...new Set([...String(env.ALLOWED_USERS || "").split(","), ...extra].map(s => s.trim().toLowerCase()).filter(Boolean))];
+}
+
 /* ---------- keys saved from the app (KV, never returned) ---------- */
 async function geminiKeys(env) {
   const saved = (await env.TOKENS.get("cfg:gemini", "json")) || [];
@@ -74,7 +80,9 @@ async function ghToken(env) { return env.GH_PAT || await env.TOKENS.get("cfg:git
 async function askGemini(env, body) {
   const keys = await geminiKeys(env);
   if (!keys.length) return json({ error: "No Gemini key saved yet" }, 400);
-  for (const model of ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"])
+  const models = (Array.isArray(body.models) && body.models.length) ? body.models : ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"];
+  delete body.models;
+  for (const model of models)
     for (const key of keys) {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
         { method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key }, body: JSON.stringify(body) });
@@ -128,7 +136,7 @@ async function handle(req, env) {
     const t = await (await fetch("https://github.com/login/oauth/access_token", { method: "POST", headers: { accept: "application/json", "content-type": "application/json" },
       body: JSON.stringify({ client_id: env.GITHUB_CLIENT_ID, client_secret: env.GITHUB_CLIENT_SECRET, code: url.searchParams.get("code") }) })).json();
     const u = await (await fetch("https://api.github.com/user", { headers: { Authorization: `Bearer ${t.access_token}`, "User-Agent": "clipstudio" } })).json();
-    const allowed = env.ALLOWED_USERS.split(",").map(s => s.trim().toLowerCase());
+    const allowed = await allowedUsers(env);
     if (!u.login || !allowed.includes(u.login.toLowerCase())) return new Response(`Sorry, ${u.login || "this account"} has no access to Clip Studio.`, { status: 403 });
     const s = await sign(env, { kind: "session", user: u.login, avatar: u.avatar_url, exp: Date.now() / 1000 + 30 * 86400 });
     return redirect(`${env.APP_URL}#login=${s}`);
@@ -220,6 +228,30 @@ async function handle(req, env) {
     if (b.clear_gemini) await env.TOKENS.delete("cfg:gemini");
     if (b.github) await env.TOKENS.put("cfg:github", String(b.github).trim());
     return json({ ok: true });
+  }
+  if (path === "/status") {                         // what the API has set up (never the values)
+    const saved = (await env.TOKENS.get("cfg:gemini", "json")) || [];
+    const has = k => !!env[k];
+    return json({
+      github_login: has("GITHUB_CLIENT_ID") && has("GITHUB_CLIENT_SECRET"), github_token: !!(await ghToken(env)),
+      github_token_from: env.GH_PAT ? "secret CS_GH_PAT" : (await env.TOKENS.get("cfg:github")) ? "saved in the app" : null,
+      session_secret: has("SESSION_SECRET"), bot_secret: has("BOT_SECRET"),
+      instagram_app: has("IG_APP_ID") && has("IG_APP_SECRET"), instagram_mode: env.IG_CONFIG_ID ? "Unified login (Facebook Login for Business)" : "Instagram login",
+      ig_app_id: env.IG_APP_ID || null, ig_config_id: env.IG_CONFIG_ID || null,
+      google_app: has("GOOGLE_CLIENT_ID") && has("GOOGLE_CLIENT_SECRET"),
+      gemini_keys: (await geminiKeys(env)).length, gemini_saved_in_app: saved.length, gemini_from_github: String(env.GEMINI_KEYS || "").split(/[\s,]+/).filter(Boolean).length,
+      users: await allowedUsers(env), users_fixed: String(env.ALLOWED_USERS || "").split(",").map(s => s.trim()).filter(Boolean),
+      repo: env.REPO, app_url: env.APP_URL, accounts: (await listAccounts(env)).length,
+      callbacks: { github: self + "/auth/callback", instagram: self + "/connect/instagram/callback", youtube: self + "/connect/youtube/callback" },
+    });
+  }
+  if (path === "/users" && req.method === "PUT") {   // add / remove people who may sign in
+    const b = await req.json();
+    const list = [...new Set((b.users || []).map(u => String(u).trim().toLowerCase()).filter(u => /^[a-z0-9-]+$/.test(u)))];
+    if (!list.includes(s.user.toLowerCase()) && !String(env.ALLOWED_USERS).toLowerCase().split(",").includes(s.user.toLowerCase()))
+      return json({ error: "You can't remove yourself" }, 400);
+    await env.TOKENS.put("cfg:users", JSON.stringify(list));
+    return json({ ok: true, users: await allowedUsers(env) });
   }
   if (path === "/ai" && req.method === "POST") return askGemini(env, await req.json());
   if (path.startsWith("/gh/")) {

@@ -272,7 +272,8 @@ def from_links(cfg, pcfg):
     made = 0
     for v in pcfg.get("videos") or []:
         url, n = (v, 14) if isinstance(v, str) else (v["url"], v.get("clips", 14))
-        if url in done:
+        fails = state.setdefault("links_failed", {})
+        if url in done or fails.get(url, 0) >= 3:      # YouTube keeps blocking it: stop retrying
             continue
         folder = WORK / "pink"
         folder.mkdir(parents=True, exist_ok=True)
@@ -286,7 +287,10 @@ def from_links(cfg, pcfg):
                             info.get("id", "link"), cfg, pcfg, n)
         except Exception as e:
             print(f"[pink] link {url} failed: {str(e)[-500:]}", file=sys.stderr)
-            log_error("pinkove-zvezde", e)
+            fails[url] = fails.get(url, 0) + 1
+            if fails[url] >= 3:
+                log_error("pinkove-zvezde", f"YouTube blocks downloading {url} from GitHub (tried 3 times, "
+                          "stopped). Upload the episode file to the pink-inbox release instead.")
             got = 0
         raw.unlink(missing_ok=True)
         if got:

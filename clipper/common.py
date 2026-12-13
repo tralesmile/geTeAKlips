@@ -18,22 +18,45 @@ def load_config():
     return apply_studio(cfg)
 
 
+STREAMER_KEYS = ("paused", "queue_target", "profile", "hashtags", "credit", "url", "youtube", "twitch",
+                 "kick", "focus", "language", "facecam", "tags", "tag", "notify", "whisper_model",
+                 "campaigns")
+PROFILE_KEYS = ("times", "platforms", "paused", "approval", "auto_times", "upload_user", "streamers")
+
+
+def deep_merge(base, patch):
+    """Dicts merge key by key; anything else (lists, numbers, text) is replaced. None deletes."""
+    for k, v in (patch or {}).items():
+        if v is None:
+            base.pop(k, None)
+        elif isinstance(v, dict) and isinstance(base.get(k), dict):
+            deep_merge(base[k], v)
+        else:
+            base[k] = v
+    return base
+
+
 def apply_studio(cfg):
     """Settings changed in the Clip Studio website (studio.json) win over config.yaml:
-    per-account posting times, platforms and pause; per-streamer pause."""
+    "config" (any setting), slots, streamers (changed or added)."""
     try:
         studio = json.loads((ROOT / "studio.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return cfg
-    profs = cfg.get("posting", {}).get("profiles", {})
+    deep_merge(cfg, studio.get("config") or {})
+    profs = cfg.setdefault("posting", {}).setdefault("profiles", {})
     for name, o in (studio.get("profiles") or {}).items():
         if name in profs:
-            for k in ("times", "platforms", "paused", "approval", "auto_times"):
+            for k in PROFILE_KEYS:
                 if k in o:
                     profs[name][k] = o[k]
+    known = {st["name"] for st in cfg.get("streamers", [])}
+    for st in studio.get("streamers_new") or []:      # streamers added in Clip Studio
+        if st.get("name") and st["name"] not in known:
+            cfg.setdefault("streamers", []).append(dict(st))
     for st in cfg.get("streamers", []):
         o = (studio.get("streamers") or {}).get(st["name"]) or {}
-        for k in ("paused", "queue_target"):
+        for k in STREAMER_KEYS:
             if k in o:
                 st[k] = o[k]
     cfg["studio"] = studio
