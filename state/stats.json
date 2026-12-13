@@ -1,142 +1,6 @@
 {
- "updated": 1797192747,
+ "updated": 1797196342,
  "posts": [
-  {
-   "name": "20261206181047_00_kaicenat_v2950148853_3954.mp4",
-   "request_id": "591096ffc764476a8c73438a12b07f7c",
-   "posted_at": 1796587956,
-   "streamer": "kaicenat",
-   "hook": "Kai Cenat loses it over this GTA 6 radio",
-   "title": "Kai Cenat Reacts to the GTA 6 Radio Out of Nowhere",
-   "layout": "split",
-   "source": "twitch-vod",
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 638,
-     "likes": 9,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 638,
-   "likes": 9,
-   "comments": 1,
-   "shares": 0
-  },
-  {
-   "name": "20261206121611_01_genije_01a245d8-8ef0-7d45-b852-0b9dcf406f5b_81905.mp4",
-   "request_id": "99090e1056c141c48577b4800af3ea80",
-   "posted_at": 1796588035,
-   "streamer": "genije",
-   "hook": "Genije \u010dita tekst i totalno puca",
-   "title": "Genije \u010dita tekst pesme u\u017eivo i ne mo\u017ee da se zaustavi",
-   "layout": "split",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 1436,
-     "likes": 17,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 1436,
-   "likes": 17,
-   "comments": 1,
-   "shares": 0
-  },
-  {
-   "name": "top3_default_20261206.mp4",
-   "request_id": "4df08a80f78f4b649dcd6daf8d7bdeb5",
-   "posted_at": 1796588180,
-   "streamer": "top3-default",
-   "hook": "Top 3 Lacy moments of the day \ud83d\ude02 06.12. #shorts",
-   "title": "Top 3 Lacy moments of the day \ud83d\ude02 06.12. #shorts",
-   "layout": "top3",
-   "source": null,
-   "platforms": [
-    "youtube"
-   ],
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=3RCCWVqQKCA"
-   },
-   "per_platform": {
-    "youtube": {
-     "views": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 2
-    }
-   },
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 2
-  },
-  {
-   "name": "top3_kai_20261206.mp4",
-   "request_id": "722c2c42029845c7bab1cf8f1bd3c431",
-   "posted_at": 1796588251,
-   "streamer": "top3-kai",
-   "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 06.12. #shorts",
-   "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 06.12. #shorts",
-   "layout": "top3",
-   "source": null,
-   "platforms": [
-    "youtube"
-   ],
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=kjuc-37w0Qc"
-   },
-   "per_platform": {
-    "youtube": {
-     "views": 1221,
-     "likes": 7,
-     "comments": 0,
-     "shares": 0
-    }
-   },
-   "views": 1221,
-   "likes": 7,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "name": "top3_dom_20261206.mp4",
-   "request_id": "8023cc58a43f486aa828075e9d469b23",
-   "posted_at": 1796588332,
-   "streamer": "top3-dom",
-   "hook": "Top 3 Clix & Dom moments of the day \ud83d\ude02 06.12. #shorts",
-   "title": "Top 3 Clix & Dom moments of the day \ud83d\ude02 06.12. #shorts",
-   "layout": "top3",
-   "source": null,
-   "platforms": [
-    "youtube"
-   ],
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=QbuFd5maIvE"
-   },
-   "per_platform": {
-    "youtube": {
-     "views": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0
-    }
-   },
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0
-  },
   {
    "name": "20261206201209_00_lacy_clip293620771_0.mp4",
    "request_id": "020c9d7291594d0884239ea391989704",
@@ -282,13 +146,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 3394,
+     "views": 3414,
      "likes": 35,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 3394,
+   "views": 3414,
    "likes": 35,
    "comments": 1,
    "shares": 2
@@ -808,14 +672,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 67727,
-     "likes": 1375,
+     "views": 67821,
+     "likes": 1376,
      "comments": 6,
      "shares": 49
     }
    },
-   "views": 67727,
-   "likes": 1375,
+   "views": 67821,
+   "likes": 1376,
    "comments": 6,
    "shares": 49
   },
@@ -964,14 +828,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 4849,
-     "likes": 54,
+     "views": 4869,
+     "likes": 55,
      "comments": 1,
      "shares": 6
     }
    },
-   "views": 4849,
-   "likes": 54,
+   "views": 4869,
+   "likes": 55,
    "comments": 1,
    "shares": 6
   },
@@ -1334,13 +1198,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 352,
+     "views": 355,
      "likes": 6,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 352,
+   "views": 355,
    "likes": 6,
    "comments": 1,
    "shares": 0
@@ -1646,13 +1510,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 146,
+     "views": 147,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 146,
+   "views": 147,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -1698,13 +1562,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 230,
+     "views": 233,
      "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 230,
+   "views": 233,
    "likes": 4,
    "comments": 1,
    "shares": 0
@@ -1962,13 +1826,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1028,
+     "views": 1029,
      "likes": 8,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1028,
+   "views": 1029,
    "likes": 8,
    "comments": 1,
    "shares": 0
@@ -2170,13 +2034,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 159,
+     "views": 160,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 159,
+   "views": 160,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -2252,13 +2116,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 5827,
+     "views": 5842,
      "likes": 77,
      "comments": 2,
      "shares": 3
     }
    },
-   "views": 5827,
+   "views": 5842,
    "likes": 77,
    "comments": 2,
    "shares": 3
@@ -2278,13 +2142,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1116,
+     "views": 1118,
      "likes": 13,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1116,
+   "views": 1118,
    "likes": 13,
    "comments": 1,
    "shares": 0
@@ -2330,13 +2194,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 722,
+     "views": 731,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 722,
+   "views": 731,
    "likes": 5,
    "comments": 1,
    "shares": 0
