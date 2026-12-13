@@ -778,5 +778,23 @@
   "source": "pinkove-zvezde",
   "message": "command failed (1): yt-dlp\n",
   "run": "49132237533"
+ },
+ {
+  "at": 1797181826,
+  "source": "post/kai",
+  "message": "no clip waiting for this account's slot",
+  "run": "49138622015"
+ },
+ {
+  "at": 1797181826,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49138622015"
+ },
+ {
+  "at": 1797181826,
+  "source": "post/tips",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49138622015"
  }
 ]
