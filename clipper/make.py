@@ -310,6 +310,13 @@ def main():
     if not switch("clip_making"):
         print("clip making is switched off in Clip Studio")
         return
+    try:                                         # AI check first: no point transcribing
+        from .llm import complete                # hours of stream if no AI can pick moments
+        complete(base_cfg, "Reply with OK.", 50)
+    except Exception as e:
+        print(f"AI not available, skipping this run: {e}")
+        log_error("clips", f"skipped: no AI available ({str(e)[:200]})")
+        return
     started = time.time()
     budget = float(os.environ.get("MAKE_BUDGET_MIN", "100")) * 60
     for streamer in base_cfg["streamers"]:
