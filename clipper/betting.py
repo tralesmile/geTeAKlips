@@ -175,12 +175,19 @@ def make_and_post(profile, acct, cfg):
             ("title", caption[:2200]),
             ("first_comment", "Koji je vaš tip za ovu utakmicu? 👇")]
     data += [("platform[]", p) for p in acct["platforms"]]
-    with open(img, "rb") as f:
-        r = requests.post("https://api.upload-post.com/api/upload_photos",
-                          headers={"Authorization": f"Apikey {os.environ['UPLOAD_POST_API_KEY']}",
-                                   "Idempotency-Key": str(uuid.uuid4())},
-                          data=data, files=[("photos[]", (os.path.basename(img), f, "image/jpeg"))],
-                          timeout=300)
+    from . import direct
+    rest, done = direct.try_instagram(cfg, profile, list(acct["platforms"]), photos=[img], caption=caption[:2200],
+                                      comment="Koji je vaš tip za ovu utakmicu? 👇")
+    data = [d for d in data if d[0] != "platform[]"] + [("platform[]", p) for p in rest]
+    if not rest:
+        r = direct.Resp({"instagram": done["instagram"].get("link") or ""})
+    else:
+        with open(img, "rb") as f:
+            r = requests.post("https://api.upload-post.com/api/upload_photos",
+                              headers={"Authorization": f"Apikey {os.environ['UPLOAD_POST_API_KEY']}",
+                                       "Idempotency-Key": str(uuid.uuid4())},
+                              data=data, files=[("photos[]", (os.path.basename(img), f, "image/jpeg"))],
+                              timeout=300)
     print(f"[{profile}] post:", r.status_code, r.text[:400])
     if r.status_code >= 300:
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
@@ -188,15 +195,17 @@ def make_and_post(profile, acct, cfg):
     if b.get("story", True):
         try:
             story = story_version(img, img + "_story.jpg")
-            with open(story, "rb") as f:
-                requests.post("https://api.upload-post.com/api/upload_photos",
-                              headers={"Authorization": f"Apikey {os.environ['UPLOAD_POST_API_KEY']}"},
-                              data=[("user", acct.get("upload_user", profile)), ("media_type", "STORIES"),
-                                    ("platform[]", "instagram")],
-                              files=[("photos[]", ("story.jpg", f, "image/jpeg"))], timeout=300)
+            rest_s, _ = direct.try_instagram(cfg, profile, ["instagram"], photos=[story], story=True)
+            if rest_s:
+                with open(story, "rb") as f:
+                    requests.post("https://api.upload-post.com/api/upload_photos",
+                                  headers={"Authorization": f"Apikey {os.environ['UPLOAD_POST_API_KEY']}"},
+                                  data=[("user", acct.get("upload_user", profile)), ("media_type", "STORIES"),
+                                        ("platform[]", "instagram")],
+                                  files=[("photos[]", ("story.jpg", f, "image/jpeg"))], timeout=300)
         except Exception as e:
             print(f"story failed: {e}")
-    state["tips"].append(dict(tip, id=str(int(time.time())), date=today))
+    state["tips"].append(dict(tip, id=str(int(time.time())), date=today, direct=done or None))
     state["tips"] = state["tips"][-300:]
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))

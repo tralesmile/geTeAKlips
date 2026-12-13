@@ -74,7 +74,7 @@ def log_post(name, meta, resp, platforms, profile=None, user=None, extra_links=N
                 "title": meta.get("title"), "layout": meta.get("layout"),
                 "source": meta.get("source"), "platforms": platforms,
                 "hook_style": meta.get("hook_style"), "recycled_from": meta.get("recycled_from"),
-                "profile": profile, "user": user,
+                "profile": profile, "user": user, "direct": dict(DIRECT_IDS) or None,
                 "links": dict(post_links(resp.text), **{
                     {"instagram": "Instagram", "youtube": "YouTube"}.get(k, k): v
                     for k, v in (extra_links or {}).items() if v})})
@@ -405,10 +405,14 @@ class FakeResp:
         return self._d
 
 
+DIRECT_IDS = {}          # {platform: {"acc", "id"}} of the post being made, for stats
+
+
 def post_direct(profile, acct, cfg, name, meta, platforms):
     """Post to accounts connected in Clip Studio. Returns ({Platform: link}, platforms)."""
     from . import direct
     links = {}
+    DIRECT_IDS.clear()
     fields = None
     for plat in platforms:
         acc = direct.target(cfg, profile, plat)
@@ -427,6 +431,7 @@ def post_direct(profile, acct, cfg, name, meta, platforms):
                     log_error(f"direct/{profile}", "YouTube kept the upload private: the Google API "
                               "project needs YouTube's audit before uploads can be public")
             links[plat] = r.get("link") or ""
+            DIRECT_IDS[plat] = {"acc": acc, "id": r.get("id")}
             print(f"[{profile}] {plat} direct: {r}")
         except Exception as e:
             print(f"[{profile}] {plat} direct failed, using Upload-Post: {e}", file=sys.stderr)

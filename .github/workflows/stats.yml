@@ -21,6 +21,7 @@ jobs:
       - name: Collect stats and send report
         env:
           UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+          CS_SECRET: ${{ secrets.CS_SECRET }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python -m clipper.stats
       - name: Save stats

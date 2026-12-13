@@ -446,7 +446,7 @@ views.accounts = () => {
     <p class="muted" style="font-size:12px">TikTok: posting through your own TikTok app needs TikTok's approval first — until then TikTok goes through Upload-Post or the “Post manually” button.</p></div>
   <h2>What goes where</h2>
   <div class="card" style="overflow-x:auto"><table><tr><th>Posting slot</th><th>TikTok</th><th>Instagram</th><th>YouTube</th></tr>
-    ${Object.values(P).filter(p => p.kind === "clips" || p.kind === "memes").map(p => `<tr><td><b>${esc(label(p.name))}</b><div class="muted" style="font-size:12px">${esc(p.streamers.join(", ") || p.kind)}</div></td>
+    ${Object.values(P).map(p => `<tr><td><b>${esc(label(p.name))}</b><div class="muted" style="font-size:12px">${esc(p.streamers.join(", ") || p.kind)}</div></td>
       <td>${p.platforms.includes("tiktok") ? '<span class="muted">Upload-Post</span>' : '<span class="muted">—</span>'}</td>
       <td>${p.platforms.includes("instagram") ? opt(p.name, "instagram") : '<span class="muted">—</span>'}</td>
       <td>${p.platforms.includes("youtube") ? opt(p.name, "youtube") : '<span class="muted">—</span>'}</td></tr>`).join("")}</table>

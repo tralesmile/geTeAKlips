@@ -443,7 +443,16 @@ def is_hot(news):
     return len(hits) >= 3
 
 
-def _upload(profile, platforms, photos, caption, comment=None, story=False):
+def _upload(profile, platforms, photos, caption, comment=None, story=False, cfg=None, slot=None):
+    from . import direct
+    done = {}
+    if cfg and slot:                      # Instagram connected in Clip Studio → post there directly
+        platforms, done = direct.try_instagram(cfg, slot, platforms, photos=photos, caption=caption,
+                                               comment=comment or "", story=story)
+        if not platforms:
+            r = direct.Resp({"instagram": done["instagram"].get("link") or ""})
+            r.direct = done
+            return r
     data = [("user", profile), ("instagram_title", caption[:2200]), ("title", caption[:2200])]
     if comment and not story:
         data.append(("first_comment", comment))
@@ -462,6 +471,7 @@ def _upload(profile, platforms, photos, caption, comment=None, story=False):
         for h in handles:
             h.close()
     print(f"[{profile}] {'story' if story else 'post'}:", r.status_code, r.text[:400])
+    r.direct = done
     return r
 
 
@@ -492,13 +502,13 @@ def make_and_post(profile, acct, cfg, mode=None, force_format=None):
     if m.get("reels", True):  # Reels reach non-followers far more than photo posts
         try:
             reel = make_reel(meme, cfg, str(WORK / f"reel_{int(time.time())}"))
-            r = upload_reel(user, acct["platforms"], reel, caption, comment)
+            r = upload_reel(user, acct["platforms"], reel, caption, comment, cfg, profile)
             meme["as_reel"] = r.status_code < 300
         except Exception as e:
             print(f"[{profile}] reel failed, posting the image instead: {e}")
             r = None
     if r is None or r.status_code >= 300:
-        r = _upload(user, acct["platforms"], photos, caption, comment)
+        r = _upload(user, acct["platforms"], photos, caption, comment, cfg=cfg, slot=profile)
     if r.status_code >= 300:
         return False
     try:
@@ -508,10 +518,11 @@ def make_and_post(profile, acct, cfg, mode=None, force_format=None):
     if m.get("story", True):  # same meme to the Story (never blocks the post)
         try:
             _upload(user, ["instagram"], [story_version(photos[0], photos[0] + "_story.jpg")],
-                    "", story=True)
+                    "", story=True, cfg=cfg, slot=profile)
         except Exception as e:
             print(f"[{profile}] story failed: {e}")
-    history.append(dict(meme, mode=mode, posted_at=int(time.time()), request_id=request_id))
+    history.append(dict(meme, mode=mode, posted_at=int(time.time()), request_id=request_id,
+                        direct=getattr(r, "direct", None) or None))
     HISTORY.parent.mkdir(parents=True, exist_ok=True)
     HISTORY.write_text(json.dumps(history[-200:], ensure_ascii=False, indent=1))
     return True
@@ -595,7 +606,16 @@ def make_reel(meme, cfg, base):
     return out
 
 
-def upload_reel(user, platforms, video, caption, comment):
+def upload_reel(user, platforms, video, caption, comment, cfg=None, slot=None):
+    from . import direct
+    done = {}
+    if cfg and slot:
+        platforms, done = direct.try_instagram(cfg, slot, platforms, video=video, caption=caption,
+                                               comment=comment or "", cover_ms=1500)
+        if not platforms:
+            r = direct.Resp({"instagram": done["instagram"].get("link") or ""})
+            r.direct = done
+            return r
     with open(video, "rb") as f:
         r = requests.post(
             "https://api.upload-post.com/api/upload",
@@ -607,6 +627,7 @@ def upload_reel(user, platforms, video, caption, comment):
                  [("platform[]", p) for p in platforms],
             files={"video": (os.path.basename(video), f, "video/mp4")}, timeout=600)
     print(f"[{user}] reel:", r.status_code, r.text[:400])
+    r.direct = done
     return r
 
 

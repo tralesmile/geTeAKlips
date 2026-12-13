@@ -85,6 +85,19 @@ def fetch(request_id):
     return per
 
 
+def fetch_direct(d):
+    """Stats of posts made straight through Clip Studio's connected accounts."""
+    from . import direct
+    per = {}
+    for plat, x in (d or {}).items():
+        if plat == "instagram" and x and x.get("id"):
+            try:
+                per["instagram"] = direct.insights(x["acc"], x["id"])
+            except Exception as e:
+                print(f"direct stats {x}: {e}")
+    return per
+
+
 def main():
     cfg = load_config()
     try:
@@ -94,10 +107,11 @@ def main():
     week_ago = time.time() - 7 * 86400
     rows = []
     for p in posts:
-        if not p.get("request_id") or p.get("posted_at", 0) < week_ago:
+        if not (p.get("request_id") or p.get("direct")) or p.get("posted_at", 0) < week_ago:
             continue
-        per = fetch(p["request_id"])
-        if per is None:
+        per = (fetch(p["request_id"]) if p.get("request_id") else {}) or {}
+        per.update(fetch_direct(p.get("direct")))
+        if not per:
             continue
         total = {m: sum(v.get(m, 0) for v in per.values()) for m in METRICS}
         rows.append(dict(p, per_platform=per, **total))
@@ -111,8 +125,9 @@ def main():
     except (OSError, ValueError):
         memes = []
     for mm in memes:
-        if mm.get("request_id") and mm.get("posted_at", 0) >= week_ago:
-            per = fetch(mm["request_id"])
+        if (mm.get("request_id") or mm.get("direct")) and mm.get("posted_at", 0) >= week_ago:
+            per = (fetch(mm["request_id"]) if mm.get("request_id") else {}) or {}
+            per.update(fetch_direct(mm.get("direct")))
             if per:
                 mm["likes"] = sum(v.get("likes", 0) for v in per.values())
                 mm["views"] = sum(v.get("views", 0) for v in per.values())
