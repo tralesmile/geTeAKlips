@@ -1,3 +1,4 @@
+import os
 import random
 """Find new VODs, cut the best moments into vertical clips, push them to the queue.
 
@@ -309,7 +310,12 @@ def main():
     if not switch("clip_making"):
         print("clip making is switched off in Clip Studio")
         return
+    started = time.time()
+    budget = float(os.environ.get("MAKE_BUDGET_MIN", "100")) * 60
     for streamer in base_cfg["streamers"]:
+        if time.time() - started > budget:     # save progress; the next run continues
+            print(f"time budget used ({budget / 60:.0f} min); the next run continues")
+            break
         cfg = lang_cfg(base_cfg, streamer)
         if streamer.get("paused"):
             continue

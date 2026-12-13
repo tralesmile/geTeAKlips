@@ -77,10 +77,16 @@ def save_state(state):
     STATE_FILE.write_text(json.dumps(state, indent=2))
 
 
-def run(cmd, capture=False, check=True):
+def run(cmd, capture=False, check=True, timeout=None):
     print("+", " ".join(str(c) for c in cmd)[:300], flush=True)
-    res = subprocess.run([str(c) for c in cmd], text=True,
-                         capture_output=capture, check=False)
+    # never let one download/encode hang the whole job (it used to block runs for hours)
+    if timeout is None:
+        timeout = 1500 if str(cmd[0]) in ("yt-dlp", "ffmpeg") else 2700
+    try:
+        res = subprocess.run([str(c) for c in cmd], text=True,
+                             capture_output=capture, check=False, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        raise RuntimeError(f"command timed out after {timeout // 60} min: {cmd[0]}")
     if check and res.returncode != 0:
         err = res.stderr[-2000:] if capture and res.stderr else ""
         raise RuntimeError(f"command failed ({res.returncode}): {cmd[0]}\n{err}")
@@ -89,7 +95,7 @@ def run(cmd, capture=False, check=True):
 
 def ytdlp_base():
     """yt-dlp command with optional cookies (needed for YouTube from CI)."""
-    cmd = ["yt-dlp", "--no-progress", "--no-warnings"]
+    cmd = ["yt-dlp", "--no-progress", "--no-warnings", "--socket-timeout", "30", "--retries", "3"]
     cookies = os.environ.get("YTDLP_COOKIES", "").strip()
     if cookies:
         path = WORK / "cookies.txt"
