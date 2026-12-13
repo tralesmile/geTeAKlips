@@ -1336,5 +1336,17 @@
   "source": "clips/ljatif",
   "message": "stream part: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
   "run": "49151385137"
+ },
+ {
+  "at": 1797192597,
+  "source": "post/kai",
+  "message": "no clip waiting for this account's slot",
+  "run": "49157768136"
+ },
+ {
+  "at": 1797192597,
+  "source": "post/dom",
+  "message": "no clip waiting for this account's slot",
+  "run": "49157768136"
  }
 ]
