@@ -1374,15 +1374,15 @@
   "run": "49282861887"
  },
  {
-  "at": 1797261351,
+  "at": 1797261559,
   "source": "ai",
-  "message": "all AI providers failed: gemini: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
-  "run": "49317960760"
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49317956015"
  },
  {
-  "at": 1797261351,
-  "source": "clips",
-  "message": "skipped: no AI available (all AI providers failed: gemini: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"inva)",
-  "run": "49317960760"
+  "at": 1797261559,
+  "source": "post/gtatips",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49317956015"
  }
 ]

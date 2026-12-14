@@ -1,5 +1,5 @@
 {
- "updated": 1797257776,
+ "updated": 1797261562,
  "clips": [
   {
    "name": "20261213130452_r_zile_01a2565d-2a60-7637-baba-a4a9813a9f81_26546.mp4",
@@ -197,19 +197,6 @@
    "duration": null
   },
   {
-   "name": "20261213212545_00_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213212545_00_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213212545_00_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.mp4",
-   "made_at": 1797197246,
-   "hook": "Zile uleteo u zasedu sa Lambom",
-   "title": "Zile uleteo u zasedu sa Lambom!",
-   "caption": "Zile uleteo pravo u zasedu sa Lambom i nastao je potpuni haos na RP serveru! Kako biste vi reagovali u ovoj situaciji?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261213212545_01_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213212545_01_zile_01a26b19-31d8-7dcc-bd08-baee12669b22_32270.jpg",
@@ -323,6 +310,19 @@
    "hook": "Would Lacy actually do this on plane?",
    "title": "Lacy And Silky Argue Over Plane Luggage",
    "caption": "Lacy and Silky debate first class flight rules and throwing luggage out of the overhead bin. Would you ever do this?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261214144005_00_kaicenat_clip3718540870_8.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214144005_00_kaicenat_clip3718540870_8.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214144005_00_kaicenat_clip3718540870_8.mp4",
+   "made_at": 1797259254,
+   "hook": "Kai Cenat found Captain America in GTA 6",
+   "title": "Kai Cenat reacts to Captain America in GTA 6",
+   "caption": "Kai Cenat goes crazy after spotting Captain America in GTA 6. Would you react like this? Let me know below!",
    "layout": "irl",
    "duration": null
   }
