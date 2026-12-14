@@ -185,6 +185,15 @@ def save_turns(turns):
     POSTING_STATE.write_text(json.dumps({"profiles": turns}, indent=1))
 
 
+def _layouts():
+    """layout of each waiting clip (from state/queue.json, written by the last run)."""
+    try:
+        q = json.loads((ROOT / "state" / "queue.json").read_text())
+        return {c["name"]: c.get("layout") for c in q.get("clips", [])}
+    except Exception:
+        return {}
+
+
 def pick_clip(clips, names, last=None, priority=()):
     """Take turns between this account's streamers; post each one's newest clip.
     Streamers in `priority` (e.g. Pinkove Zvezde) always go first when they have one."""
@@ -197,7 +206,9 @@ def pick_clip(clips, names, last=None, priority=()):
         who = names[(start + k) % len(names)]
         mine = [c for c in clips if clip_streamer(c) == who]
         if mine:
-            return sorted(mine, key=newest_first)[0]
+            # just-chatting (irl) clips get ~180 views vs ~500 for split/gameplay: post them last
+            lay = _layouts()
+            return sorted(sorted(mine, key=newest_first), key=lambda c: lay.get(c) == "irl")[0]
     return None
 
 

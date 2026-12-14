@@ -499,7 +499,8 @@ def make_and_post(profile, acct, cfg, mode=None, force_format=None):
     user = acct.get("upload_user", profile)
     comment = meme.get("comment", "Šta mislite? 👇")
     r = None
-    if m.get("reels", True):  # Reels reach non-followers far more than photo posts
+    # Reels reach non-followers far more; the daily vicevi stays a swipeable carousel (test)
+    if m.get("reels", True) and not (mode == "vicevi" and len(photos) > 1):
         try:
             reel = make_reel(meme, cfg, str(WORK / f"reel_{int(time.time())}"))
             r = upload_reel(user, acct["platforms"], reel, caption, comment, cfg, profile)
