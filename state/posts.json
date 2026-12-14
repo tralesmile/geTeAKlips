@@ -4605,5 +4605,26 @@
   "user": "tips",
   "direct": null,
   "links": {}
+ },
+ {
+  "name": "top3_kai_20261214.mp4",
+  "request_id": "415001e9a6eb4213a2d9f4a551412029",
+  "posted_at": 1797279194,
+  "streamer": "top3-kai",
+  "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 14.12. #shorts",
+  "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 14.12. #shorts",
+  "layout": "top3",
+  "source": null,
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "profile": null,
+  "user": null,
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=vmdnLZCiQbY"
+  }
  }
 ]
