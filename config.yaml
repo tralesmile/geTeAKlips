@@ -201,6 +201,9 @@ posting:
       mirror: {profile: default, platforms: [instagram]}   # also to carczarr IG
       # best, steadiest account (550-900 views/post): 4/day since 2 Dec
       times: ["13:07", "15:07", "18:07", "21:07"]
+      # Kai's YouTube Top 3 averages ~850 views (more than his TikToks), so the
+      # 15:07 clip also goes to MaloGaze YouTube as a Short (since 14 Dec)
+      time_platforms: {"15:07": [tiktok, youtube]}
     gta:                           # GTA 6 Top Moments (many streamers)
       platforms: [tiktok]
       # TikTok restricted this new account for posting too much (until Nov 30);

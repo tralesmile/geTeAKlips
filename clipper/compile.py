@@ -48,6 +48,19 @@ def assets():
     return json.loads(out).get("assets", [])
 
 
+def queued_assets(streamers):
+    """Clips still waiting in the queue for these streamers, newest first (to fill a Top 3)."""
+    repo = os.environ["GITHUB_REPOSITORY"]
+    try:
+        out = json.loads(run(["gh", "api", f"repos/{repo}/releases/tags/queue"], capture=True)).get("assets", [])
+    except Exception:
+        return []
+    names = {a["name"] for a in out}
+    got = [a for a in out if a["name"].endswith(".mp4") and len(a["name"].split("_")) > 2
+           and a["name"].split("_")[2] in streamers and a["name"][:-4] + ".json" in names]
+    return sorted(got, key=lambda a: a["name"], reverse=True)
+
+
 def tiktok_views():
     try:
         posts = json.loads(Path("state/stats.json").read_text())["posts"]
@@ -212,6 +225,7 @@ def main():
         print(f"[top3] {local:%H:%M}: Top 3 goes out between 21:00 and 23:59; not now")
         return
     names = {a["name"] for a in all_assets}
+    from_queue = set()
     for g in groups:
         key = g["upload_user"]
         if done.get(key) == today and os.environ.get("FORCE") != "1":
@@ -227,6 +241,13 @@ def main():
                 continue
             cands.append((views.get(n, 0), n))
         cands.sort(reverse=True)
+        if len(cands) < 3:                    # not enough posted today: fill with waiting clips
+            for a in queued_assets(g["streamers"]):
+                if len(cands) >= 3:
+                    break
+                if a["name"] not in {c[1] for c in cands}:
+                    cands.append((-1, a["name"]))
+                    from_queue.add(a["name"])
         if len(cands) < 3:
             print(f"[top3 {g['name']}] only {len(cands)} clips in the last day; skipping")
             continue
@@ -235,7 +256,8 @@ def main():
         picks = []
         for v, n in cands[:3]:
             for f in (n, n[:-4] + ".json"):
-                run(["gh", "release", "download", POSTED, "-p", f, "-D", folder, "--clobber"])
+                run(["gh", "release", "download", "queue" if n in from_queue else POSTED,
+                     "-p", f, "-D", folder, "--clobber"])
             picks.append((n, json.loads((folder / (n[:-4] + ".json")).read_text())))
             print(f"[top3 {g['name']}] {v} views: {n}")
         try:

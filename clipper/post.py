@@ -283,6 +283,8 @@ def profiles(cfg):
                      # extra slots that post only to extra_platforms (no mirror)
                      "extra_times": p.get("extra_times", []),
                      "extra_platforms": p.get("extra_platforms", []),
+                     # e.g. {"15:07": [tiktok, youtube]}: this slot also goes to more platforms
+                     "time_platforms": p.get("time_platforms", {}),
                      "priority": p.get("priority", []),
                      "approval": p.get("approval", "auto")}
     if not out:  # old single-account config
@@ -583,6 +585,10 @@ def main():
             else:
                 print(f"[{profile}] not this account's posting time; skipping")
                 continue
+        for t, plats in (acct.get("time_platforms") or {}).items():
+            if in_window([t], cfg) and not dry:
+                acct = dict(acct, platforms=list(plats))
+                print(f"[{profile}] {t} slot: {', '.join(plats)}")
         last_at = turns.get(profile, {}).get("at", 0)
         if not force and time.time() - last_at < MIN_GAP_MINUTES * 60:
             print(f"[{profile}] posted less than {MIN_GAP_MINUTES} min ago; skipping")
