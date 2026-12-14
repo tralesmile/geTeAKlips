@@ -1354,5 +1354,11 @@
   "source": "pinkove-zvezde",
   "message": "command failed (1): yt-dlp\n",
   "run": "49164204377"
+ },
+ {
+  "at": 1797206927,
+  "source": "pinkove-zvezde",
+  "message": "YouTube blocks downloading https://www.youtube.com/watch?v=oxIFf_Er2QQ from GitHub (tried 3 times, stopped). Upload the episode file to the pink-inbox release instead.",
+  "run": "49181737157"
  }
 ]
