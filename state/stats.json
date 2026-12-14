@@ -1,32 +1,6 @@
 {
- "updated": 1797253952,
+ "updated": 1797257563,
  "posts": [
-  {
-   "name": "20261207105548_00_lacy_clip2832153335_0.mp4",
-   "request_id": "9d7a89b4c0d4416685d98ee8d6bb01db",
-   "posted_at": 1796649215,
-   "streamer": "lacy",
-   "hook": "Lacy corrects chat on live stream",
-   "title": "Lacy Corrects Chat: Kills vs Eliminations | GTA 6 Stream",
-   "layout": "irl",
-   "source": "twitch-clip",
-   "platforms": [
-    "instagram"
-   ],
-   "links": {},
-   "per_platform": {
-    "instagram": {
-     "views": 166,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 166,
-   "likes": 0,
-   "comments": 1,
-   "shares": 0
-  },
   {
    "name": "20261207133510_00_delic_01a1e5f4-3fc0-741a-8561-ee66278a7fc7_4108.mp4",
    "request_id": "03661693405944ef978bc4a766d0e280",
@@ -568,16 +542,16 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 69004,
-     "likes": 1407,
+     "views": 69122,
+     "likes": 1411,
      "comments": 6,
-     "shares": 49
+     "shares": 50
     }
    },
-   "views": 69004,
-   "likes": 1407,
+   "views": 69122,
+   "likes": 1411,
    "comments": 6,
-   "shares": 49
+   "shares": 50
   },
   {
    "name": "20261208121059_00_lacy_v2952629697_625.mp4",
@@ -724,14 +698,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 5041,
-     "likes": 58,
+     "views": 5053,
+     "likes": 59,
      "comments": 1,
      "shares": 6
     }
    },
-   "views": 5041,
-   "likes": 58,
+   "views": 5053,
+   "likes": 59,
    "comments": 1,
    "shares": 6
   },
@@ -1458,13 +1432,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 242,
+     "views": 243,
      "likes": 6,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 242,
+   "views": 243,
    "likes": 6,
    "comments": 1,
    "shares": 0
@@ -1852,13 +1826,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 706,
+     "views": 707,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 706,
+   "views": 707,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -2012,13 +1986,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 6043,
+     "views": 6052,
      "likes": 77,
      "comments": 2,
      "shares": 4
     }
    },
-   "views": 6043,
+   "views": 6052,
    "likes": 77,
    "comments": 2,
    "shares": 4
@@ -2038,13 +2012,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1249,
+     "views": 1251,
      "likes": 15,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1249,
+   "views": 1251,
    "likes": 15,
    "comments": 1,
    "shares": 0
@@ -2090,13 +2064,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 735,
+     "views": 736,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 735,
+   "views": 736,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -2205,13 +2179,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 164,
+     "views": 175,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 164,
+   "views": 175,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -2236,13 +2210,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 133,
+     "views": 139,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 133,
+   "views": 139,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -2267,13 +2241,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 115,
+     "views": 116,
      "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 115,
+   "views": 116,
    "likes": 4,
    "comments": 1,
    "shares": 0
@@ -2298,14 +2272,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 79,
-     "likes": 2,
+     "views": 92,
+     "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 79,
-   "likes": 2,
+   "views": 92,
+   "likes": 5,
    "comments": 1,
    "shares": 0
   },
@@ -2329,14 +2303,45 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 62,
-     "likes": 3,
+     "views": 695,
+     "likes": 12,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 62,
-   "likes": 3,
+   "views": 695,
+   "likes": 12,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261213221150_00_lacy_v2957078609_7256.mp4",
+   "request_id": "1c6083ce7cd5448f893ff1feb9161fae",
+   "posted_at": 1797253897,
+   "streamer": "lacy",
+   "hook": "Lacy just won two thousand dollars",
+   "title": "Lacy Wins 2000 Dollars Out Of Nowhere",
+   "layout": "irl",
+   "source": "twitch-vod",
+   "platforms": [
+    "instagram"
+   ],
+   "hook_style": "A",
+   "recycled_from": null,
+   "profile": "default",
+   "user": "default",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "instagram": {
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 0,
+   "likes": 0,
    "comments": 1,
    "shares": 0
   }
