@@ -1,5 +1,5 @@
 {
- "updated": 1797253903,
+ "updated": 1797257776,
  "clips": [
   {
    "name": "20261213130452_r_zile_01a2565d-2a60-7637-baba-a4a9813a9f81_26546.mp4",
@@ -236,19 +236,6 @@
    "duration": null
   },
   {
-   "name": "20261213215216_01_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213215216_01_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213215216_01_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
-   "made_at": 1797198798,
-   "hook": "Koliko Ljatif duguje Baki za kameru?",
-   "title": "Ljatif otkrio koliko košta Bakina kamera",
-   "caption": "Ljatif otkriva koliko zapravo košta kamera koju je uzeo od Bake Praseta. Da li je preterana cena za kameru?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261213222100_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_7605.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213222100_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_7605.jpg",
@@ -324,6 +311,19 @@
    "title": "Genije tek sad shvatio šta su uradili!",
    "caption": "Genije i ekipa pola sata pokušavali da reše misiju pa tek na kraju skontali foru. Kako biste vi ovo rešili?",
    "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261214131352_00_lacy_v2958185384_1633.mp4",
+   "streamer": "lacy",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214131352_00_lacy_v2958185384_1633.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214131352_00_lacy_v2958185384_1633.mp4",
+   "made_at": 1797254094,
+   "hook": "Would Lacy actually do this on plane?",
+   "title": "Lacy And Silky Argue Over Plane Luggage",
+   "caption": "Lacy and Silky debate first class flight rules and throwing luggage out of the overhead bin. Would you ever do this?",
+   "layout": "irl",
    "duration": null
   }
  ]
