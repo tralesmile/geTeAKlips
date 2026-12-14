@@ -8,9 +8,14 @@
  *  /bot/token/<id>               fresh access token for the posting bot (X-Bot-Secret)
  *  /keys                         keys saved from the app (Gemini, GitHub) — kept on the server, never sent back
  *  /ai                           Ask AI through the saved Gemini keys (rotates on quota)
+ *  /status                       what is configured (booleans, ids, callback URLs, users) — never secret values
+ *  /users                        who may sign in (added to ALLOWED_USERS, kept in KV)
+ *
+ * Full documentation: ARCHITECTURE.md §8 in the repo.
  *
  * Secrets (wrangler secret put): GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, SESSION_SECRET, GH_PAT,
- *   BOT_SECRET, IG_APP_ID, IG_APP_SECRET, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET
+ *   BOT_SECRET, IG_APP_SECRET, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GEMINI_KEYS
+ * Vars (wrangler.toml): REPO, APP_URL, ALLOWED_USERS, IG_APP_ID, IG_CONFIG_ID
  */
 const IG_SCOPES = "instagram_business_basic,instagram_business_content_publish,instagram_business_manage_comments";
 const YT_SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube.force-ssl";

@@ -1,0 +1,30 @@
+# Rules for AI assistants working on this repo
+
+Read `ARCHITECTURE.md` first: it explains every part of the system. This file is the short list of rules.
+
+## The owner
+- GitHub `tralesmile`, North Macedonia, **Skopje time** (Europe/Skopje). Talk in plain, short language; he is not a
+  programmer by trade and mostly uses his phone. Explain what changed and what he needs to do, not the code.
+- Budget: free first. A domain per year is fine; ~$20/month only as an edge case. Upload-Post is the only paid service.
+
+## Never do without the owner asking
+- Delete queued clips, rewrite git history, force-push, or touch secrets.
+- Change streamers, accounts, posting times, platforms or caption style on your own (suggest, then do it when he agrees).
+- Make the repo private (Actions minutes are free only because it is public).
+- Put keys, tokens or secret values in code, commits, docs or chat. Keys go in GitHub secrets or the Clip Studio app.
+- Build TikTok browser automation or other ways around a platform's rules.
+- Repost Zadruga footage. (Pinkove Zvezde clips were explicitly requested.)
+
+## How to work here
+- Settings: `config.yaml` is the base, `studio.json` (written by the website) overrides it. If you add an overridable
+  key, update both `clipper/common.py` and `docs/app.js` (see ARCHITECTURE.md §6).
+- Every AI call goes through `clipper/llm.py → complete()` (Gemini first, Claude backup). Don't call AI APIs directly.
+- Errors the owner should see: `common.log_error(source, message)` → shows in Clip Studio "Problems".
+- New on/off behaviour: add a switch to `common.SWITCH_DEFAULTS` and the Control tab, check it with `switch(name)`.
+- Workflows that commit state must use the pull-rebase-push retry loop already used everywhere.
+- Long commands need timeouts (`common.run` has defaults); a stuck download must not block a run for hours.
+- Website is plain HTML/CSS/JS with no build step. Keep it working on phone (bottom bar layout under 860 px).
+- After changing `worker/`, deploy with Actions → "Deploy Clip Studio API" (`worker.yml`).
+- Test posting changes with a dry run (`post.yml`, `dry_run: 1`) before relying on them.
+- Write commit messages that say what changed for the owner ("Kai 15:07 clip also to YouTube"), and update
+  ARCHITECTURE.md when you change how something works.

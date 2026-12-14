@@ -1,0 +1,356 @@
+# geTeAKlips + Clip Studio: complete system documentation
+
+> Written 14 Dec 2026 for any person or AI assistant who picks up this project.
+> Read this file first, then `CLAUDE.md` (rules), then `config.yaml` (its comments explain each setting).
+> When you change how something works, update this file in the same commit.
+
+---
+
+## 1. What this is
+
+A fully automatic short-form video and content business run by one owner (GitHub user
+`tralesmile`, based in North Macedonia, Skopje time zone). Everything runs for free or nearly free:
+
+| Piece | Where it runs | Cost |
+|---|---|---|
+| The bot (clipping, memes, tips, posting, stats, AI reports) | GitHub Actions, public repo `tralesmile/geTeAKlips` | free (public repo = unlimited minutes) |
+| Clip Studio website (dashboard + control panel) | GitHub Pages: `https://tralesmile.github.io/geTeAKlips/app.html` | free |
+| Trend radar website | `https://tralesmile.github.io/geTeAKlips/radar.html` | free |
+| Clip Studio API (sign-in, account tokens, AI proxy) | Cloudflare Worker `https://clipstudio-api.clipstudio-07bfc9.workers.dev` | free plan |
+| AI | Google Gemini free tier (several keys, rotated); Claude API only as backup | free / backup paid |
+| Posting | Instagram: own Meta app (direct) or Upload-Post. TikTok + YouTube: Upload-Post (paid) | Upload-Post is the only paid service |
+
+What it produces every day:
+
+- **Streamer clips** (vertical 1080×1920, captions, hook, credit) from Kick / Twitch / YouTube streams,
+  posted to TikTok, Instagram Reels and YouTube Shorts.
+- **Balkan streamer clips in Serbian** (Ljatif, Zile, Delić, Mire, Genije, Lux27): the best performers.
+- **A daily YouTube "Top 3 of the day"** compilation (Kai Cenat on MaloGaze).
+- **Original Serbian memes** for the Instagram page *yugoslovenko*, including Reels, Stories and a daily joke carousel.
+- **Pinkove Zvezde clips** (reality-TV show) for yugoslovenko, from episodes the owner uploads.
+- **Football betting tips** in Serbian for the Instagram page *@tipsterko* (3 a day, with yesterday's record).
+- **Stats, twice-weekly AI reports, a trend radar, health reports** to the owner's phone (ntfy).
+
+---
+
+## 2. The accounts ("posting slots")
+
+A **slot** (also called *profile* in code) is one posting account/role. Defined in
+`config.yaml → posting.profiles`, can be overridden from the website (`studio.json`).
+`upload_user` = the Upload-Post profile that holds the connected social accounts.
+
+| Slot | Shown as | What it posts | Platforms | Upload-Post user | Times (Skopje) |
+|---|---|---|---|---|---|
+| `default` | carczarr IG + YouTube | best Balkan clips (Zile first) | Instagram; 17:07 also YouTube | `default` | 14:07 17:07 20:07 22:07 |
+| `balkan2` | carczarr TikTok | Balkan clips | TikTok | `default` | 15:07 17:07 21:07 |
+| `kai` | MaloGaze | Kai Cenat clips | TikTok; 15:07 also YouTube | `kai` | 13:07 15:07 18:07 21:07 |
+| `gta` | @marlog2 | Balkan clips (main Balkan account) | TikTok | `gta` | 13:07 16:07 19:07 22:07 |
+| `dom` | Biciklom | Dom clips (83 % US audience) | TikTok | `dom` | 21:07 01:07 |
+| `tips` | yugoslovenko memes | original memes (`kind: memes`) | Instagram | `tips` | 13:07 16:07 18:07 22:07 |
+| `pink` | yugoslovenko Reels | Pinkove Zvezde first, else Balkan clips | Instagram | `tips` | 20:07 |
+| `gtatips` | @tipsterko | football tips (`kind: betting`) | Instagram | `gta` | 13:07 16:07 19:07 |
+
+Plus the **YouTube Top 3** (`config.yaml → youtube_compilations`): Kai Cenat Top 3 on MaloGaze YouTube
+(upload_user `kai`), once a day 21:00–23:59. Balkan Top 3 and Dom/Clix Top 3 were stopped (≈0 views).
+
+Audience facts that drove decisions: carczarr's audience is ~94 % North Macedonia (so it gets Balkan
+content), Biciklom's is ~83 % US. TikTok restricted @marlog2 once for posting too much (until 30 Nov):
+don't raise its posts per day carelessly. TikTok allows max 15 API posts per account per day.
+
+### Streamers (`config.yaml → streamers`)
+
+| Name | Source | Slot (`profile`) | Notes |
+|---|---|---|---|
+| lacy | Twitch | default | **paused** 14 Dec (118 avg views on IG); has a Whop campaign link |
+| clix | Twitch | dom | **paused** |
+| kaicenat | YouTube @KaiCenatLive | kai | YouTube downloads need cookies and often fail |
+| dom | Kick (dasgasd3m) | dom | |
+| delic, mireoriginal, ljatif, zile, lux27, genije | Kick | gta (+ balkan2, default, pink via their `streamers:` lists) | `language: sr` → Serbian captions/hooks; zile `queue_target: 5` |
+| pink | uploaded episodes (pink-inbox release) | pink | special source, see §5.5 |
+
+A clip is posted **once**: whichever slot posts it first takes it out of the queue.
+Several slots share the Balkan streamers, so their supply matters (see `queue_target`).
+
+---
+
+## 3. Repository map
+
+```
+config.yaml            Base settings (heavily commented). Website overrides live in studio.json.
+studio.json            Settings changed from Clip Studio. WINS over config.yaml (see §6).
+requirements.txt       Python deps for the workflows.
+fonts/, models/        Caption fonts (Archivo Black...), face-detection model files.
+clipper/               The bot (Python package, run as `python -m clipper.<module>`).
+docs/                  Clip Studio website (GitHub Pages serves this folder) + privacy/terms pages.
+worker/                Clip Studio API (Cloudflare Worker).
+state/                 The bot's memory, committed by workflows (JSON). See §7.
+.github/workflows/     Every scheduled and manual job. See §4.
+ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
+```
+
+### `clipper/` modules
+
+| Module | What it does |
+|---|---|
+| `common.py` | Config loading (`load_config` = config.yaml + `apply_studio` overrides), switches (`switch(name)`), `run()` with timeouts, yt-dlp base args, release-queue helpers, `log_error()` → state/errors.json, `make_thumb()`, `deep_merge()`. |
+| `llm.py` | **Every AI call goes through `complete(cfg, prompt, max_tokens, search=0)`**. Order from `llm.order` (default gemini → claude). Gemini keys from `GEMINI_API_KEYS` (comma/space list) + `GEMINI_API_KEY` + `GEMINI_API_KEY_2..9`; rotates on 429, waits 35 s once for per-minute limits; `search>0` adds Google Search grounding. Models from `llm.gemini_models` (default gemini-3.8-flash, 3.6-flash, 3.5-flash-lite). Raises `LLMError` when all fail. |
+| `make.py` | Clip run: list new VODs per streamer (yt-dlp), skip paused streamers, transcribe (faster-whisper), ask AI for moments (`analyze.py`), cut with `edit.py`, upload mp4 + json + jpg thumbnail to the `queue` release. Starts with a quick AI check (aborts if AI is down), 100-minute budget, backfills older stream parts. Hook A/B test: with probability `hook_ab_share` uses the AI's second hook (`hook_b`). |
+| `analyze.py` | Transcript + loud-moment markers → AI prompt → list of clips with start/end, hook, hook_b, title, caption. Serbian prompt variant for `language: sr` streamers (money, robbery, fights, drama do best). |
+| `edit.py` | The video editor: layouts `split` (facecam top, gameplay bottom), `irl` (9:16 crop following people), `gameplay` (square on blurred background); cold-open teaser, dead-air cuts, punch-in zooms, word-highlight captions (ASS subtitles via ffmpeg). |
+| `popular.py` | Finds moments viewers liked (chat/replay heat) to guide the AI. |
+| `post.py` | Posting run: for each slot whose time is now (`in_window`, `posting.window_minutes`), pick a clip (`pick_clip`: take turns between the slot's streamers, newest first, `irl` layout last, `priority` streamers first), post it: **direct Instagram/YouTube first if the slot is connected in Clip Studio** (`post_direct`), the rest through Upload-Post. Handles approval mode, `time_platforms`, `extra_times`, dry runs (`DRY_RUN=1` → state/test.json), logs to state/posts.json, keeps posted copies in the `posted` release (for Top 3 + recycling), writes state/queue.json for the website. |
+| `direct.py` | Posting without Upload-Post through the Clip Studio API's connected accounts: Instagram Reels (resumable upload), photos, carousels, Stories (images are put on the public `media` release so Instagram can fetch them), YouTube uploads; `insights()` reads views/likes for direct posts; `try_instagram()` = try direct, fall back to Upload-Post and log `direct/<slot>` errors. |
+| `memes.py` | yugoslovenko memes: picks the slot's mode (`memes.slots`: relatable / breaking / vicevi / reality / bonus), AI writes the meme (Serbian latinica), renders images (PIL), turns most into Reels (`reels: true`); the 16:07 `vicevi` stays a swipeable carousel; also posts a Story. |
+| `betting.py` | @tipsterko: AI with Google Search finds today's real fixtures, writes 3 safe tips + short analysis, renders a card, posts photo + Story; tracks results (state/betting.json). |
+| `pink.py` | Pinkove Zvezde: clips from episodes uploaded to the `pink-inbox` release (and links in `pink.videos`, which YouTube usually blocks from GitHub; stops retrying a link after 3 failures). |
+| `compile.py` | Daily YouTube Top 3 per `youtube_compilations` group: the 3 most-viewed clips of the last ~30 h from the `posted` release (fills from the `queue` release if fewer than 3), title cards, posts to YouTube. Only 21:00–23:59 Skopje unless `FORCE=1`. |
+| `recycle.py` | Re-posts winners (≥ `recycle.min_views` views, after `after_hours`, max `max_per_day`) to other slots that post the same streamer. Recycled names look like `<stamp>_r_<rest>`. |
+| `stats.py` | Pulls views/likes/comments/shares per post (Upload-Post analytics by request_id, Instagram Graph insights for direct posts) → state/stats.json, phone report. |
+| `analysis.py` | Twice-weekly AI report (state/reports/), best posting times per slot (`apply_auto_times` writes studio.json when a slot has auto times on), hook A/B results. |
+| `radar.py` | Trend radar: recent activity of current + candidate streamers, our 7-day performance, suggestions (clip more / pause / add); with switch `radar_auto` it applies them to studio.json. Writes state/radar.json (shown on radar.html). |
+| `analyze_video.py` | "Analyze a video" feature: Gemini watches a YouTube/TikTok/IG link and answers a question → state/analyses/. |
+| `health.py` | Twice-daily health report to the phone (clips made, queue size, failures). |
+| `remake.py`, `preview.py` | Re-render queued clips with the current editor; render test clips to the `preview` release. |
+| `mergeposts.py` | Merges state/posts.json when two workflows push at once. |
+
+---
+
+## 4. Workflows (`.github/workflows/`)
+
+Cron times are UTC (Skopje = UTC+1 in winter). GitHub may delay scheduled runs; a backup
+scheduled task outside GitHub (Claude scheduled task, "CRON_TZ=Europe/Skopje 9 0-3,13-23 * * *")
+dispatches `post.yml` and `compile.yml` every hour as a safety net — the scripts' own time windows
+decide whether anything is actually due, so extra runs are harmless.
+
+| Workflow | Schedule | Runs |
+|---|---|---|
+| `make-clips.yml` | every 2 h (`23 */2 * * *`) | `clipper.make` + Pink + re-post winners. Commits state. |
+| `post.yml` | hourly at :07, 12–02 UTC | `clipper.post` (all slots: clips, memes, tips). Inputs: `force`, `profile`, `clip`, `dry_run`. Also writes state/integrations.json (which secrets exist, yes/no only). |
+| `compile.yml` | 20:17 UTC (+ backup) | YouTube Top 3. |
+| `stats.yml` | 20:41 UTC | `clipper.stats`. |
+| `analysis.yml` | Mon + Thu 07:13 UTC | AI report + suggested times. |
+| `radar.yml` | daily 09:41 UTC | Trend radar. |
+| `health-check.yml` | 10:47 + 22:47 UTC | Health report to phone. |
+| `meme-now.yml`, `tip-now.yml`, `pink-now.yml` | manual | Post a meme / tip / Pink clip right now. |
+| `analyze-video.yml` | manual (url, question) | Video breakdown. |
+| `ai-check.yml` | manual | Tests every Gemini key and model. |
+| `worker.yml` | manual | Deploys the Clip Studio API (see §8.4). |
+| `remake.yml`, `preview.yml`, `probe.yml` | manual | Maintenance / tests. |
+
+All state-committing steps use a retry loop (`git pull --rebase -X theirs && git push`, up to 4 tries)
+because several workflows push to `main` at the same time.
+
+### GitHub releases used as storage
+
+| Tag | Contents |
+|---|---|
+| `queue` | Clips waiting to be posted: `<stamp>_<nn>_<streamer>_<id>_<sec>.mp4` + `.json` (hook, caption, layout, timings...) + `.jpg` thumbnail. |
+| `posted` | Copies of posted clips, kept ~8 days (Top 3 + recycling). |
+| `pink-inbox` | Owner uploads Pinkove Zvezde episodes here (phone or PC); processed then deleted. |
+| `preview` | Test renders. |
+| `media` | Temporary public image links for direct Instagram photo/carousel/Story posts (auto-cleaned after 3 days). |
+
+---
+
+## 5. How the main flows work
+
+### 5.1 Clip making
+`make.py` → for each non-paused streamer below its `queue_target`: newest unprocessed VOD (state/processed.json)
+→ download audio/video (yt-dlp, timeouts 1500 s) → faster-whisper transcript (Serbian for `language: sr`)
+→ AI picks moments → `edit.py` renders each → upload to `queue`. AI failure = "retry later", never a crash loop.
+
+### 5.2 Posting
+`post.yml` hourly → `post.py` checks every slot: due now? paused? approval mode (`approval: manual` → only clips approved
+in the website)? Picks a clip and posts. Direct accounts (studio.json `direct`) first; Upload-Post for the rest and as
+backup. After posting: log to state/posts.json, copy to `posted`, delete from `queue`, ntfy push.
+Switches can stop everything (see §6.2).
+
+### 5.3 Memes and tips
+Same `post.yml` run; slots with `kind: memes` call `memes.make_and_post`, `kind: betting` call `betting`.
+
+### 5.4 Learning loop
+`stats.py` (daily views) → `analysis.py` (report, best times, A/B) → `radar.py` (who to clip) → `recycle.py`
+(re-post winners). The owner reviews in Clip Studio; `auto_times` / `radar_auto` let the bot apply changes itself.
+
+### 5.5 Pinkove Zvezde
+YouTube blocks downloads from GitHub servers (cookies get flagged in ~2 days), so `pink.youtube: false`.
+The owner uploads an episode file to the `pink-inbox` release; `pink.py` clips it (up to `inbox_clips_max`),
+slot `pink` posts them first (priority) at 20:07. Copyright risk: TV Pink footage — owner accepted it.
+
+---
+
+## 6. Settings: config.yaml vs studio.json
+
+`load_config()` (Python) and `applyStudio()` (website JS) apply the same rules, in this order:
+
+1. `studio.config` — deep-merged into the whole config (dicts merge per key; lists/numbers/text replace; `null` deletes).
+2. `studio.profiles.<slot>` — keys `times, platforms, paused, approval, auto_times, upload_user, streamers`.
+3. `studio.streamers_new[]` — streamers added in the website (appended if the name is new).
+4. `studio.streamers.<name>` — keys `paused, queue_target, profile, hashtags, credit, url, youtube, twitch, kick,
+   focus, language, facecam, tags, tag, notify, whisper_model, campaigns`.
+
+**If you add a new overridable key, add it in BOTH `clipper/common.py` (STREAMER_KEYS / PROFILE_KEYS) and
+`docs/app.js` (STREAMER_KEYS / applyStudio).**
+
+### 6.1 Other studio.json keys
+
+| Key | Meaning |
+|---|---|
+| `labels` | Display names of slots in the website. |
+| `switches` | On/off switches (below). |
+| `approved` | Clip names approved for slots in manual-approval mode. |
+| `direct` | `{slot: {instagram: "<account id>", youtube: "<account id>"}}` — post directly through Clip Studio's connected account instead of Upload-Post. Account ids look like `ig:<instagram id>`. |
+
+### 6.2 Switches (`common.SWITCH_DEFAULTS`)
+`posting, clip_making, memes, tips, top3, pinkove_zvezde, recycle, radar, reports` (default on) and
+`radar_auto` (default off). Toggle them in Clip Studio → Control. Code checks `switch("name")`.
+
+### 6.3 Notable config.yaml keys
+`clip_min_seconds / clip_max_seconds / clips_per_vod / max_clip_age_hours`, `whisper_model`, `hook_ab_share`,
+`posting.timezone / window_minutes / profiles`, `time_platforms` (per-time extra platforms, e.g.
+`{"15:07": [tiktok, youtube]}`), `extra_times + extra_platforms`, `priority`, `mirror` (copy a post to another
+slot; currently unused), `memes.slots / vicevi_days / reels / story`, `betting`, `pink`, `youtube_compilations`,
+`recycle`, `radar.candidates / protect / min_posts`, `llm.order / gemini_models`.
+
+---
+
+## 7. `state/` files (committed by the bot)
+
+| File | Content |
+|---|---|
+| `posts.json` | Every post: name, streamer, profile, user, platforms, links, hook, hook_style, recycled_from, direct ids. |
+| `stats.json` | Last ~7 days of posts with per-platform views/likes/comments/shares; `updated`. |
+| `queue.json` | Waiting clips with hook, caption, layout, thumbnail URL (for the website and `pick_clip`). |
+| `posting.json` | Whose turn it is per slot, last post time. |
+| `processed.json` | VODs already clipped. |
+| `errors.json` | Last 300 problems `{at, source, message, count, run}`; deduped per hour. Sources like `post/<slot>`, `clips/<streamer>`, `ai`, `direct/<slot>`, `pinkove-zvezde`. Shown in the website's Problems list. |
+| `memes.json`, `betting.json`, `pink.json`, `compilations.json`, `recycled.json`, `winners.json`, `facecams.json` | Memory of each feature (history, results, done links, last Top 3 day per channel, re-posts, detected facecam boxes). |
+| `radar.json`, `reports/`, `analyses/`, `suggested_times.json` | Radar, AI reports, video analyses, suggested posting times. |
+| `test.json` | Result of the last dry run ("Test run" button). |
+| `integrations.json` | Which GitHub secrets exist (true/false only). |
+
+---
+
+## 8. Clip Studio
+
+### 8.1 Website (`docs/`)
+Static single-page app, no build step: `app.html`, `app.css`, `app.js` (vanilla JS), `js-yaml.min.js` (vendored).
+Reads repo files from `raw.githubusercontent.com`; writes through the GitHub API — via the Clip Studio API proxy
+(`/gh/...`) when signed in. `docs/api.json` = `{"url": "<worker url>", "login": true}`; when `login` is true the
+site requires GitHub sign-in. Design: "control room" — graphite-blue, periwinkle actions, red only for on-air/problems;
+fonts Bricolage Grotesque (headings) + Manrope. Phone: top bar + bottom tabs + "More" sheet.
+
+Tabs:
+- **Overview** — "next on air" strip, problems banner, KPIs, views per day chart, account cards.
+- **Queue** — waiting clips with thumbnails; approve, post now, share/copy caption (manual TikTok), delete.
+- **Schedule** — per slot: times, platforms, pause, approval mode, auto times, suggested times.
+- **Posts** — filters by days/account/platform/streamer/views, sort, search.
+- **Insights & AI** — Ask AI (via API `/ai`), analyze a video, AI reports, hook A/B, radar link.
+- **Accounts** — connected Instagram/YouTube accounts, Connect buttons, "What goes where" (writes `studio.direct`).
+- **Integrations** — every integration with status, where its keys live, links; who can sign in; streamers editor
+  (+ add streamer); slot names and Upload-Post profiles; AI settings; clip settings; raw `config.yaml` editor.
+- **Control** — switches, pause all, test run, run jobs, recent runs, keys.
+
+Saving: `saveStudio()` re-reads the server copy of studio.json and merges, so bot changes aren't lost.
+Edits made in the website take effect at the next run of each job.
+
+### 8.2 API (`worker/src/index.js`, Cloudflare Worker `clipstudio-api`)
+
+| Route | Purpose |
+|---|---|
+| `/auth/login`, `/auth/callback` | GitHub OAuth sign-in; only allowed users; returns an HMAC-signed session (`#login=` in the URL). |
+| `/me` | Signed-in user. |
+| `/gh/<path>` | GitHub API proxy with the server's token (CS_GH_PAT or a token saved in the app). |
+| `/accounts`, `/accounts/:id` (DELETE) | Connected accounts (no tokens returned). |
+| `/connect/instagram`, `/connect/youtube` + callbacks | Official OAuth. Instagram uses **Unified login** (Facebook Login for Business, `IG_CONFIG_ID`): every Instagram account shared in the login is saved; tokens are system-user tokens that never expire; API host `graph.facebook.com/v23.0`. Old "Instagram login" path still exists for apps that have it. |
+| `/bot/accounts`, `/bot/token/:id` | For the bot (header `X-Bot-Secret` = `CS_SECRET`): fresh tokens (refreshes Google tokens). |
+| `/keys` (GET/PUT) | Gemini keys and a GitHub token saved from the app (stored in KV, never returned). |
+| `/ai` | Ask AI through all Gemini keys (KV + GitHub secrets), rotating on quota; models from the request. |
+| `/status` | What the API has configured (booleans, ids, callback URLs, users). |
+| `/users` (PUT) | Who may sign in (KV list added to `ALLOWED_USERS`). |
+
+KV namespace `TOKENS`: `acct:<id>` (connected accounts), `cfg:gemini`, `cfg:github`, `cfg:users`.
+Vars in `worker/wrangler.toml`: `REPO`, `APP_URL`, `ALLOWED_USERS`, `IG_APP_ID`, `IG_CONFIG_ID`.
+Daily cron refreshes old-style Instagram tokens.
+
+### 8.3 Meta app (Instagram direct)
+Meta app **Clip Studio** (App ID 1472860917679608), use case "Manage messaging & content on Instagram",
+API setup with **Unified login**, business portfolio "Clip Studio", configuration id 1847370099860749
+(system-user token, never expires). Redirect URI: `<worker>/connect/instagram/callback`.
+Connected: @carczarr, @tipsterko, @yugoslovenko. App is unpublished (fine: own accounts, no App Review needed).
+Instagram accounts must be Professional and in the business portfolio.
+
+### 8.4 Deploying the API
+Actions → "Deploy Clip Studio API" (`worker.yml`): creates/looks up the KV namespace, ensures a workers.dev
+subdomain, `wrangler deploy`, pushes secrets from GitHub secrets, writes `docs/api.json`.
+Run it after changing any API secret or `worker/`.
+
+---
+
+## 9. Secrets (GitHub → Settings → Secrets → Actions)
+
+Values are never shown anywhere; Clip Studio → Integrations shows set / missing.
+
+| Secret | Used for |
+|---|---|
+| `UPLOAD_POST_API_KEY` | Upload-Post posting + analytics |
+| `GEMINI_API_KEYS` (and/or `GEMINI_API_KEY`, `_2`, `_3`) | AI (free tier) |
+| `ANTHROPIC_API_KEY` | Backup AI |
+| `YTDLP_COOKIES` | YouTube downloads (Netscape cookies; YouTube blocks GitHub anyway) |
+| `NTFY_TOPIC`, `ALERT_EMAIL` | Phone push / email |
+| `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` | Deploying the API |
+| `CS_SECRET` | Shared secret bot ↔ API (also session signing base) |
+| `CS_GH_PAT` | GitHub token the API uses for `/gh` |
+| `CS_GITHUB_CLIENT_ID`, `CS_GITHUB_CLIENT_SECRET` | GitHub sign-in OAuth app "Clip Studio" (callback `<worker>/auth/callback`) |
+| `IG_APP_SECRET` | Meta app secret |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | YouTube direct (not set up yet) |
+
+---
+
+## 10. Platform limits and decisions (why things are the way they are)
+
+- **TikTok direct posting** needs TikTok's audit of an own app; unaudited apps can only post private. So TikTok stays on
+  Upload-Post. **Never build TikTok browser automation** (against TikTok's terms).
+- **YouTube Data API** uploads from unverified projects are private until Google's audit; ~100 uploads/day quota.
+  YouTube stays on Upload-Post until audited.
+- **Instagram**: Standard Access works for own accounts without App Review; 100 API posts / 24 h per account.
+- **Cloudflare free**: 100k requests/day, KV 100k reads / 1k writes per day — plenty.
+- **Repo must stay public** (free unlimited Actions minutes). Never commit secrets or tokens.
+- **AI**: Gemini free tier first (switched 11–13 Dec after Anthropic credits ran out and posting stopped). Each clip run
+  checks AI first so a dead key doesn't waste hours of transcription.
+- **Content rules**: no reposting of Zadruga footage (memes about it are original images); Pinkove Zvezde clips were
+  requested by the owner despite copyright risk. Only clip streamers who allow clipping.
+
+### Performance notes (14 Dec 2026, 7-day data)
+Balkan TikTok is the engine (Ljatif mean ~10K with a 69K hit, Zile median ~1.25K). Kai TikTok ~500, Kai YouTube Top 3
+~760–850. Instagram ~120–230 everywhere. Balkan Top 3 on carczarr YouTube ~1 view (stopped). Just-chatting (`irl`)
+clips ~180 median vs ~500 split/gameplay. Best hours 16–17 and 22; 23–01 weakest. Changes made that day: carczarr IG/YT
+switched to Balkan clips, Lacy paused, US mirrors to carczarr IG removed, Kai 15:07 + Balkan 17:07 also to YouTube,
+Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi` carousel at 16:07.
+
+---
+
+## 11. Common tasks
+
+| Task | How |
+|---|---|
+| Post something now | Website → Queue → "Post now", or Actions → Post clip → `force: 1`, `profile`, `clip`. |
+| Test without posting | Website → Control → Test run (or `post.yml` with `dry_run: 1`) → state/test.json. |
+| Pause a slot / everything | Website → Schedule (slot) or Control (switches). |
+| Add a streamer | Website → Integrations → Streamers → Add a streamer → Save. |
+| Re-clip a VOD | Remove it from state/processed.json. |
+| Remove a bad clip | Website → Queue → Delete (or delete its 3 files from the `queue` release). |
+| Pinkove Zvezde episode | Upload the video file to the `pink-inbox` release. |
+| Check AI keys | Actions → AI check. |
+| Connect an Instagram account | Website → Accounts → Connect Instagram → tick the accounts → then "What goes where" → Save. |
+| Something broke | Website → Overview problems banner → Control → recent runs; state/errors.json; Actions logs. |
+
+---
+
+## 12. History (short)
+
+- Nov 2026: started as a GTA 6 clipper (repo name geTeAKlips), Upload-Post + Claude.
+- Late Nov–early Dec: Balkan streamers, memes (yugoslovenko), football tips (@tipsterko), Top 3 compilations, health/stats.
+- 9–13 Dec: Pinkove Zvezde inbox, Gemini with key rotation, Clip Studio website, analytics reports, radar, recycling,
+  hook A/B, approval mode, switches, GitHub sign-in, Cloudflare API, direct Instagram (Unified login).
+- 14 Dec: Integrations & settings page (everything editable), redesign, analytics-driven slot changes, this document.
