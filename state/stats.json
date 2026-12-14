@@ -1,140 +1,6 @@
 {
- "updated": 1797279149,
+ "updated": 1797282737,
  "posts": [
-  {
-   "name": "20261207171448_00_kaicenat_clip467433889_0.mp4",
-   "request_id": "a06dc6c7aa964684a36766912a5da648",
-   "posted_at": 1796674380,
-   "streamer": "kaicenat",
-   "hook": "Kai Cenat sees this war machine",
-   "title": "Kai Cenat Cannot Believe This War Machine in GTA 6",
-   "layout": "split",
-   "source": "twitch-clip",
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 663,
-     "likes": 3,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 663,
-   "likes": 3,
-   "comments": 1,
-   "shares": 0
-  },
-  {
-   "name": "20261207124857_00_mireoriginal_01a246ab-2518-7c01-a2d1-0bcb21844972_1426.mp4",
-   "request_id": "d0b50b5be11542429e8ae7dafa2bec84",
-   "posted_at": 1796674465,
-   "streamer": "mireoriginal",
-   "hook": "Mire dobio pisma od dve \u017eene",
-   "title": "Mire dobio pisma od Slavke i Mirke, svi vri\u0161te | Stream highlight",
-   "layout": "split",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 1044,
-     "likes": 10,
-     "comments": 1,
-     "shares": 1
-    }
-   },
-   "views": 1044,
-   "likes": 10,
-   "comments": 1,
-   "shares": 1
-  },
-  {
-   "name": "20261207001913_00_dom_01a24a3c-eec8-7219-9272-09c7d941cef3_4427.mp4",
-   "request_id": "9a4bc10d660b489990c7e3938279d24a",
-   "posted_at": 1796674552,
-   "streamer": "dom",
-   "hook": "Dom just learned what a gurney is",
-   "title": "Dom Discovers the Word Gurney Mid-Mission | GTA 6",
-   "layout": "split",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 830,
-     "likes": 28,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 830,
-   "likes": 28,
-   "comments": 1,
-   "shares": 0
-  },
-  {
-   "name": "top3_default_20261207.mp4",
-   "request_id": "08b94342b6cf414c93146604be2554f7",
-   "posted_at": 1796674648,
-   "streamer": "top3-default",
-   "hook": "Top 3 Lacy moments of the day \ud83d\ude02 07.12. #shorts",
-   "title": "Top 3 Lacy moments of the day \ud83d\ude02 07.12. #shorts",
-   "layout": "top3",
-   "source": null,
-   "platforms": [
-    "youtube"
-   ],
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=DDTKx2mLS5k"
-   },
-   "per_platform": {
-    "youtube": {
-     "views": 3,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0
-    }
-   },
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0
-  },
-  {
-   "name": "top3_kai_20261207.mp4",
-   "request_id": "579d254b6bec4380a9ade7396c295d3d",
-   "posted_at": 1796674723,
-   "streamer": "top3-kai",
-   "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 07.12. #shorts",
-   "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 07.12. #shorts",
-   "layout": "top3",
-   "source": null,
-   "platforms": [
-    "youtube"
-   ],
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=TqpQhmEgzYU"
-   },
-   "per_platform": {
-    "youtube": {
-     "views": 1203,
-     "likes": 15,
-     "comments": 0,
-     "shares": 0
-    }
-   },
-   "views": 1203,
-   "likes": 15,
-   "comments": 0,
-   "shares": 0
-  },
   {
    "name": "20261207201047_00_lacy_clip3936169259_7.mp4",
    "request_id": "b4e132cf4efc4f0eb56fb3619f2ded3c",
@@ -308,14 +174,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 69851,
-     "likes": 1424,
+     "views": 70007,
+     "likes": 1429,
      "comments": 6,
      "shares": 50
     }
    },
-   "views": 69851,
-   "likes": 1424,
+   "views": 70007,
+   "likes": 1429,
    "comments": 6,
    "shares": 50
   },
@@ -464,13 +330,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 5111,
+     "views": 5118,
      "likes": 60,
      "comments": 1,
      "shares": 6
     }
    },
-   "views": 5111,
+   "views": 5118,
    "likes": 60,
    "comments": 1,
    "shares": 6
@@ -990,13 +856,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1166,
+     "views": 1167,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1166,
+   "views": 1167,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -1094,13 +960,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 840,
+     "views": 843,
      "likes": 7,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 840,
+   "views": 843,
    "likes": 7,
    "comments": 1,
    "shares": 0
@@ -1146,13 +1012,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 148,
+     "views": 149,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 148,
+   "views": 149,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -1566,13 +1432,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 684,
+     "views": 686,
      "likes": 8,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 684,
+   "views": 686,
    "likes": 8,
    "comments": 1,
    "shares": 0
@@ -1592,13 +1458,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 745,
+     "views": 746,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 745,
+   "views": 746,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -1752,13 +1618,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 6153,
+     "views": 6162,
      "likes": 79,
      "comments": 2,
      "shares": 4
     }
    },
-   "views": 6153,
+   "views": 6162,
    "likes": 79,
    "comments": 2,
    "shares": 4
@@ -1914,13 +1780,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 156,
+     "views": 170,
      "likes": 1,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 156,
+   "views": 170,
    "likes": 1,
    "comments": 0,
    "shares": 0
@@ -1976,13 +1842,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 200,
+     "views": 207,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 200,
+   "views": 207,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -2007,13 +1873,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 147,
+     "views": 151,
      "likes": 6,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 147,
+   "views": 151,
    "likes": 6,
    "comments": 1,
    "shares": 0
@@ -2069,16 +1935,16 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 20755,
-     "likes": 477,
+     "views": 22373,
+     "likes": 521,
      "comments": 2,
-     "shares": 16
+     "shares": 17
     }
    },
-   "views": 20755,
-   "likes": 477,
+   "views": 22373,
+   "likes": 521,
    "comments": 2,
-   "shares": 16
+   "shares": 17
   },
   {
    "name": "20261213221150_00_lacy_v2957078609_7256.mp4",
@@ -2100,13 +1966,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 6,
+     "views": 9,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 6,
+   "views": 9,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -2131,13 +1997,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 102,
+     "views": 141,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 102,
+   "views": 141,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -2162,13 +2028,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 212,
+     "views": 225,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 212,
+   "views": 225,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -2193,14 +2059,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 913,
-     "likes": 7,
+     "views": 1125,
+     "likes": 8,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 913,
-   "likes": 7,
+   "views": 1125,
+   "likes": 8,
    "comments": 1,
    "shares": 1
   },
@@ -2255,13 +2121,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 46,
+     "views": 55,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 46,
+   "views": 55,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -2286,13 +2152,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 44,
+     "views": 48,
      "likes": 1,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 44,
+   "views": 48,
    "likes": 1,
    "comments": 0,
    "shares": 0
@@ -2317,13 +2183,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 141,
+     "views": 190,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 141,
+   "views": 190,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -2348,14 +2214,140 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 137,
+     "views": 151,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 137,
+   "views": 151,
    "likes": 1,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261214192532_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_30557.mp4",
+   "request_id": "fba574b85f494b71922717bc38165a06",
+   "posted_at": 1797279104,
+   "streamer": "zile",
+   "hook": "Kako je Zile pre\u017eiveo ovu pucnjavu",
+   "title": "Zile re\u0161io celu ekipu u sekundi!",
+   "layout": "split",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "B",
+   "recycled_from": null,
+   "profile": "balkan2",
+   "user": "default",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 28,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 28,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261214171248_00_kaicenat_clip36693781_10.mp4",
+   "request_id": "90f26e5d4aeb44d8a8be2def2b8163c7",
+   "posted_at": 1797279192,
+   "streamer": "kaicenat",
+   "hook": "Why is Pedro's shirt completely destroyed?",
+   "title": "Kai Cenat reacts to Pedro wearing the Dr. Doom mask in GTA 6",
+   "layout": "irl",
+   "source": "twitch-clip",
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "B",
+   "recycled_from": null,
+   "profile": "kai",
+   "user": "kai",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 34,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 34,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "top3_kai_20261214.mp4",
+   "request_id": "415001e9a6eb4213a2d9f4a551412029",
+   "posted_at": 1797279194,
+   "streamer": "top3-kai",
+   "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 14.12. #shorts",
+   "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 14.12. #shorts",
+   "layout": "top3",
+   "source": null,
+   "platforms": [
+    "youtube"
+   ],
+   "hook_style": null,
+   "recycled_from": null,
+   "profile": null,
+   "user": null,
+   "direct": null,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=vmdnLZCiQbY"
+   },
+   "per_platform": {
+    "youtube": {
+     "views": 180,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0
+    }
+   },
+   "views": 180,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "name": "20261213203318_01_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
+   "request_id": "14472aaf4e4c4904939d7c88c3edd9d1",
+   "posted_at": 1797279248,
+   "streamer": "dom",
+   "hook": "Dom lost his mind over this",
+   "title": "Dom Crashes Out Over Beast Failing GTA 6 Challenge",
+   "layout": "irl",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "A",
+   "recycled_from": null,
+   "profile": "dom",
+   "user": "dom",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 105,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 105,
+   "likes": 0,
    "comments": 1,
    "shares": 0
   }
