@@ -1577,7 +1577,7 @@
   "request_id": "5e697a2da4df428784e81481cd35f699",
   "direct": null,
   "likes": 1,
-  "views": 93
+  "views": 145
  },
  {
   "format": "breaking",
@@ -1595,6 +1595,8 @@
   "mode": "relatable",
   "posted_at": 1797261453,
   "request_id": "9d2e9f292d6848ce8015e274b033d58d",
-  "direct": null
+  "direct": null,
+  "likes": 0,
+  "views": 49
  }
 ]
