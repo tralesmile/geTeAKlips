@@ -1,5 +1,5 @@
 {
- "updated": 1797268595,
+ "updated": 1797272058,
  "clips": [
   {
    "name": "20261213130452_r_zile_01a2565d-2a60-7637-baba-a4a9813a9f81_26546.mp4",
@@ -275,19 +275,6 @@
    "duration": null
   },
   {
-   "name": "20261214000616_00_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214000616_00_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214000616_00_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.mp4",
-   "made_at": 1797206847,
-   "hook": "Zašto Genije ovako urla na ekipu?",
-   "title": "Genije izgubio živce zbog Lare i balona!",
-   "caption": "Genije doživeo nervni slom na strimu kad je video šta mu ekipa radi sa balonom. Ko je ovde u pravu?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261214000616_01_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.mp4",
    "streamer": "genije",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214000616_01_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.jpg",
@@ -311,6 +298,32 @@
    "title": "Kai Cenat reacts to Pedro wearing the Dr. Doom mask in GTA 6",
    "caption": "Kai Cenat reacts to Pedro in GTA 6 and it gets wild instantly. Would you wear this mask? Drop a comment below!",
    "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261214173418_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214173418_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214173418_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.mp4",
+   "made_at": 1797269753,
+   "hook": "Koliko miliona vrede Ziletovi automobili?",
+   "title": "Zile broji milione: 3 Lamba i helikopter na stolu!",
+   "caption": "Zile računa ogroman profit nakon akcije gde su pali helikopter i tri lamba! Da li biste odmah sve prodali?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261214173418_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214173418_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214173418_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.mp4",
+   "made_at": 1797269827,
+   "hook": "Kako je Zile preživeo ovu zasedu?",
+   "title": "Zile za dlaku izbegao metak u pucnjavi!",
+   "caption": "Zile se našao na meti šutera i za dlaku izbegao sigurnu smrt na ulici! Jel ovo bila čista sreća ili skill?",
+   "layout": "split",
    "duration": null
   }
  ]
