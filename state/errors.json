@@ -1360,5 +1360,17 @@
   "source": "pinkove-zvezde",
   "message": "YouTube blocks downloading https://www.youtube.com/watch?v=oxIFf_Er2QQ from GitHub (tried 3 times, stopped). Upload the episode file to the pink-inbox release instead.",
   "run": "49181737157"
+ },
+ {
+  "at": 1797250563,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49282861887"
+ },
+ {
+  "at": 1797250563,
+  "source": "post/gtatips",
+  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49282861887"
  }
 ]

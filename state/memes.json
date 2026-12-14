@@ -1536,6 +1536,45 @@
   "posted_at": 1797196307,
   "request_id": "554cba766de84102a5d09bdf890b1d2a",
   "likes": 1,
-  "views": 228
+  "views": 219
+ },
+ {
+  "format": "chat",
+  "topic": "generalka pred dolazak gostiju",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Dolaze kumovi za sat vremena, zasto niko nista ne radi"
+   },
+   {
+    "from": "Ja",
+    "text": "Pa kuca je cista, sve sija"
+   },
+   {
+    "from": "Mama",
+    "text": "Nije cista, ima prasine na lusteru, sta ce zena da pomisli"
+   },
+   {
+    "from": "Ćale",
+    "text": "Ja sam u garazi ako zatrebam"
+   },
+   {
+    "from": "Mama",
+    "text": "Vracaj se gore i usisaj onu sobu u koju niko nece uci"
+   }
+  ],
+  "jokes": [],
+  "caption": "Soba za goste u koju gosti nikada ne kroče, ali mora da blista kao operaciona sala. 🧹😂 Je l' i kod vas ista vanredna situacija kad neko dolazi?",
+  "comment": "Ko u vašoj kući prvi beži u garažu ili podrum kad krene spremanje? 🚗👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797250457,
+  "request_id": "5e697a2da4df428784e81481cd35f699",
+  "direct": null
  }
 ]
