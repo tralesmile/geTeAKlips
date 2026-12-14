@@ -4529,5 +4529,24 @@
   "user": "default",
   "direct": null,
   "links": {}
+ },
+ {
+  "name": "20261214144005_00_kaicenat_clip3718540870_8.mp4",
+  "request_id": "3220f74e38684d5b939afad76a932e0d",
+  "posted_at": 1797268288,
+  "streamer": "kaicenat",
+  "hook": "Kai Cenat found Captain America in GTA 6",
+  "title": "Kai Cenat reacts to Captain America in GTA 6",
+  "layout": "irl",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {}
  }
 ]
