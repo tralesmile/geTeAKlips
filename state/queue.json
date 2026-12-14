@@ -1,5 +1,5 @@
 {
- "updated": 1797275533,
+ "updated": 1797279254,
  "clips": [
   {
    "name": "20261213130452_r_zile_01a2565d-2a60-7637-baba-a4a9813a9f81_26546.mp4",
@@ -63,19 +63,6 @@
    "hook": "Why did she just tell Kai Cenat that?",
    "title": "Kai Cenat Shocked By Letitia Wright in GTA 6 Stream",
    "caption": "Kai Cenat reacts to Letitia Wright opening up during their GTA 6 stream session. Did you notice this funny moment?",
-   "layout": "irl",
-   "duration": null
-  },
-  {
-   "name": "20261213203318_01_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213203318_01_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213203318_01_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
-   "made_at": 1797194114,
-   "hook": "Dom lost his mind over this",
-   "title": "Dom Crashes Out Over Beast Failing GTA 6 Challenge",
-   "caption": "Dom is losing his mind watching Beast fumble the GTA 6 challenge on stream. Would you give him another chance?",
    "layout": "irl",
    "duration": null
   },
@@ -288,19 +275,6 @@
    "duration": null
   },
   {
-   "name": "20261214171248_00_kaicenat_clip36693781_10.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214171248_00_kaicenat_clip36693781_10.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214171248_00_kaicenat_clip36693781_10.mp4",
-   "made_at": 1797268417,
-   "hook": "Why is Pedro's shirt completely destroyed?",
-   "title": "Kai Cenat reacts to Pedro wearing the Dr. Doom mask in GTA 6",
-   "caption": "Kai Cenat reacts to Pedro in GTA 6 and it gets wild instantly. Would you wear this mask? Drop a comment below!",
-   "layout": "irl",
-   "duration": null
-  },
-  {
    "name": "20261214173418_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214173418_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.jpg",
@@ -323,6 +297,19 @@
    "hook": "Kako je Zile preživeo ovu zasedu?",
    "title": "Zile za dlaku izbegao metak u pucnjavi!",
    "caption": "Zile se našao na meti šutera i za dlaku izbegao sigurnu smrt na ulici! Jel ovo bila čista sreća ili skill?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261214192532_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_30557.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214192532_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_30557.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214192532_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_30557.mp4",
+   "made_at": 1797276526,
+   "hook": "Zile našao sef pun para",
+   "title": "Zile našao sef pun para! Nerealna lova",
+   "caption": "Zile je uleteo na lokaciju i ostao u čistom šoku kad je video koliko ima para! Šta biste vi prvo kupili sa ovolikom lovom?",
    "layout": "split",
    "duration": null
   }
