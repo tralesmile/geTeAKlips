@@ -1597,6 +1597,41 @@
   "request_id": "9d2e9f292d6848ce8015e274b033d58d",
   "direct": null,
   "likes": 0,
-  "views": 305
+  "views": 283
+ },
+ {
+  "format": "chat",
+  "topic": "temperatura 37 sa 2",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Imam temperaturu 37.2"
+   },
+   {
+    "from": "Mama",
+    "text": "Lezi odmah i pokrij se preko glave, kuvam supu i caj"
+   },
+   {
+    "from": "Baba",
+    "text": "Isecite krompir na kolutove i natopite carape komovicom"
+   },
+   {
+    "from": "Ćale",
+    "text": "To ti je sve od onog telefona sto ne ispustas iz ruku"
+   }
+  ],
+  "jokes": [],
+  "caption": "Balkanski konzilijum lekara zaseda čim toplomer pređe 37. Koji je vaš omiljeni domaći lek? 🤒🍷",
+  "comment": "Šta prvo pomaže: komovica u čarapama ili supa iz kesice? 😂",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797282901,
+  "request_id": "98f58246bc154cde931c465ef8fa8f9c",
+  "direct": null
  }
 ]
