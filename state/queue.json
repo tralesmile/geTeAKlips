@@ -1,5 +1,5 @@
 {
- "updated": 1797203507,
+ "updated": 1797207012,
  "clips": [
   {
    "name": "20261213130452_r_zile_01a2565d-2a60-7637-baba-a4a9813a9f81_26546.mp4",
@@ -310,6 +310,58 @@
    "hook": "Zašto Mire misli da su mrtvi?",
    "title": "Mire u totalnoj panici u GTA RP",
    "caption": "Avion ima samo 50 helta i Mire u GTA RP shvata da neće preživeti let do aerodroma! Mislite li da su stigli?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261213231600_00_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_83190.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213231600_00_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_83190.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213231600_00_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_83190.mp4",
+   "made_at": 1797203819,
+   "hook": "Genije mora da plati 270 evra",
+   "title": "Genije mora da plati boga oca za strim",
+   "caption": "Genije saznao da mora da plati skoro 300 evra pa poludeo na lajvu! Da li je ovo prevara veka?",
+   "layout": "gameplay",
+   "duration": null
+  },
+  {
+   "name": "20261213231600_01_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_83190.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213231600_01_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_83190.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261213231600_01_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_83190.mp4",
+   "made_at": 1797203839,
+   "hook": "Kako je Genije uspeo ovo zaboraviti?",
+   "title": "Genije zaboravio šifru tek otvorenog naloga",
+   "caption": "Genije napravio potpuno novi nalog pa posle dve sekunde zaboravio šifru! Dešava li se i vama ovo?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261214000616_00_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214000616_00_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214000616_00_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.mp4",
+   "made_at": 1797206847,
+   "hook": "Zašto Genije ovako urla na ekipu?",
+   "title": "Genije izgubio živce zbog Lare i balona!",
+   "caption": "Genije doživeo nervni slom na strimu kad je video šta mu ekipa radi sa balonom. Ko je ovde u pravu?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261214000616_01_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214000616_01_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214000616_01_genije_01a267e3-9da0-72d3-8868-b9ded55c95c0_77790.mp4",
+   "made_at": 1797206923,
+   "hook": "Kako je Genije tek sad ovo skapirao?",
+   "title": "Genije tek sad shvatio šta su uradili!",
+   "caption": "Genije i ekipa pola sata pokušavali da reše misiju pa tek na kraju skontali foru. Kako biste vi ovo rešili?",
    "layout": "split",
    "duration": null
   }
