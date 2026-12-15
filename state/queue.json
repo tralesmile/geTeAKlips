@@ -1,5 +1,5 @@
 {
- "updated": 1797337068,
+ "updated": 1797340294,
  "clips": [
   {
    "name": "20261214173418_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.mp4",
@@ -232,6 +232,84 @@
    "hook": "Genije u neverici zbog broja krava",
    "title": "Genije poludeo kad je čuo cifru",
    "caption": "Genije nije mogao da veruje kad je čuo koliko stoke deda drži na planini. Da li biste vi mogli ovako da živite?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261215121810_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_0.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215121810_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215121810_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_0.mp4",
+   "made_at": 1797337255,
+   "hook": "Mire dao otkaz na poslu",
+   "title": "Mire pobesneo na šefa i dao otkaz uživo",
+   "caption": "Mire više nije mogao da trpi pritisak na poslu pa je odlučio da da otkaz uživo na strimu! Šta vi mislite o ovome?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261215123607_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215123607_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215123607_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.mp4",
+   "made_at": 1797338248,
+   "hook": "Zile izgubio živce zbog pljačke banke",
+   "title": "Zile doživeo nervni slom na pljački banke",
+   "caption": "Zile izgubio živce i ispsovao celu igricu dok pljačka banku. Kako biste vi reagovali u ovoj situaciji?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261215123607_01_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215123607_01_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215123607_01_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.mp4",
+   "made_at": 1797338347,
+   "hook": "Zile uleteo u haos sa Lambom",
+   "title": "Zile u bežaniji sa Lambom i plenom",
+   "caption": "Zile upao u totalni haos dok pokušava da sačuva Lambo i pobegne sa plenom iz banke. Šta biste vi uradili?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261215125315_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_68171.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215125315_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_68171.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215125315_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_68171.mp4",
+   "made_at": 1797339295,
+   "hook": "Genije ne veruje šta jeleni jedu",
+   "title": "Genije pao u šok kad je video šta jedu jeleni",
+   "caption": "Genije u neverici gleda dokumentarac u kom jeleni jedu smrznutu ribu. Njegova reakcija je hit! Da li biste vi probali ovo?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261215125315_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_68171.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215125315_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_68171.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215125315_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_68171.mp4",
+   "made_at": 1797339367,
+   "hook": "Da li bi Genije pojeo sveže meso",
+   "title": "Genije šokiran tradicionalnim obredom u Sibiru",
+   "caption": "Genije gleda tradicionalni sibirski obred i ne veruje šta ti ljudi jedu. Njegova reakcija vas ostavlja bez teksta! Šta vi mislite o ovome?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261215125729_00_kaicenat_clip2327190376_5.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215125729_00_kaicenat_clip2327190376_5.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215125729_00_kaicenat_clip2327190376_5.mp4",
+   "made_at": 1797339534,
+   "hook": "Anthony Mackie destroys Kai Cenat acting",
+   "title": "Anthony Mackie calls Kai Cenat a bad actor in GTA 6 stream",
+   "caption": "Anthony Mackie brutally calls Kai Cenat a bad actor live on stream while playing GTA 6. Would you have survived that roast?",
    "layout": "irl",
    "duration": null
   }
