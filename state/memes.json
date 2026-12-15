@@ -1634,6 +1634,45 @@
   "request_id": "98f58246bc154cde931c465ef8fa8f9c",
   "direct": null,
   "likes": 2,
-  "views": 334
+  "views": 316
+ },
+ {
+  "format": "chat",
+  "topic": "kruženje čokolade za goste",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Ko je pojeo onu veliku milku iz špajza?"
+   },
+   {
+    "from": "Mama",
+    "text": "JESI TI LUD TO JE STAJALO ZA GOSTE"
+   },
+   {
+    "from": "Baba",
+    "text": "Ja sam je jutros ponela komšinici kad sam išla na kafu"
+   },
+   {
+    "from": "Mama",
+    "text": "Pa to je ista ona što nam je komšinica donela prošlog meseca!"
+   },
+   {
+    "from": "Ćale",
+    "text": "Zato je i imala ukus na omekšivač..."
+   }
+  ],
+  "jokes": [],
+  "caption": "Kruženje čokolade u prirodi je zvanični balkanski ekološki projekat 🍫 Koliko meseci kod vas u kući opstaje hrana sa oznakom 'ZA GOSTE'?",
+  "comment": "Koliko je stara najstarija čokolada u vašem špajzu trenutno? 😂👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797336960,
+  "request_id": "5276468e59ae466282cddf630e04273b",
+  "direct": null
  }
 ]
