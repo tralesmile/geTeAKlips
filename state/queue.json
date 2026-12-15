@@ -1,5 +1,5 @@
 {
- "updated": 1797365668,
+ "updated": 1797369198,
  "clips": [
   {
    "name": "20261214173418_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.mp4",
@@ -37,19 +37,6 @@
    "hook": "Zile našao sef pun para",
    "title": "Zile našao sef pun para! Nerealna lova",
    "caption": "Zile je uleteo na lokaciju i ostao u čistom šoku kad je video koliko ima para! Šta biste vi prvo kupili sa ovolikom lovom?",
-   "layout": "split",
-   "duration": null
-  },
-  {
-   "name": "20261214202716_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_25157.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214202716_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_25157.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214202716_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_25157.mp4",
-   "made_at": 1797280204,
-   "hook": "Koliko je plena Zile upravo ukrao?",
-   "title": "Zile ukrao sav plen i 800 hiljada keša",
-   "caption": "Zile otvorio gepek rivala i izvukao brdo zlatnih ključeva i 800k čistog keša! Da li je ovo najveći plen do sad?",
    "layout": "split",
    "duration": null
   },
@@ -158,19 +145,6 @@
    "duration": null
   },
   {
-   "name": "20261215113520_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_2205.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215113520_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_2205.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215113520_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_2205.mp4",
-   "made_at": 1797334570,
-   "hook": "Da li je Mire upravo zaradio milione",
-   "title": "Mire zaradio 10 miliona na strimu i obezbedio decu",
-   "caption": "Mire pravi ludilo na strimu dok priča o 10 miliona i kako je obezbedio decu i unuke. Da li je ovo najveća lova ikada?",
-   "layout": "irl",
-   "duration": null
-  },
-  {
    "name": "20261215115437_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_73571.mp4",
    "streamer": "genije",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215115437_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_73571.jpg",
@@ -207,6 +181,32 @@
    "title": "Genije uništio auto zbog ogromne greške na RP",
    "caption": "Genije tek sad skapirao kakvu je glupost napravio sa bustovanjem auta na RP serveru. Da li se i vama ovo desilo nekad u GTA?",
    "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261215201507_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215201507_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215201507_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.mp4",
+   "made_at": 1797365777,
+   "hook": "Genije uleteo pravo u interventnu",
+   "title": "Genije beži od interventne policije",
+   "caption": "Genije uleteo u problem sa interventnom policijom pa počeo da se vadi na najjači način. Da li bi vama ovo prošlo kod pandura?",
+   "layout": "gameplay",
+   "duration": null
+  },
+  {
+   "name": "20261215201507_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215201507_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215201507_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.mp4",
+   "made_at": 1797365819,
+   "hook": "Zašto se Genije vadi na interventnu?",
+   "title": "Genije se pravda pred interventnom",
+   "caption": "Genije u šoku nakon što ga je zaustavila interventna policija i odmah kreće haos. Mislite li da se izvukao iz ove situacije?",
+   "layout": "gameplay",
    "duration": null
   }
  ]
