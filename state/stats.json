@@ -1,58 +1,6 @@
 {
- "updated": 1797336744,
+ "updated": 1797340341,
  "posts": [
-  {
-   "name": "20261208051656_00_kaicenat_clip3581651006_5.mp4",
-   "request_id": "4db2d80ad71245e9bde66a7d04250871",
-   "posted_at": 1796731920,
-   "streamer": "kaicenat",
-   "hook": "Kai Cenat reveals where we're watching",
-   "title": "Kai Cenat Makes the Big Marvel Announcement Live on Stream",
-   "layout": "split",
-   "source": "twitch-clip",
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 513,
-     "likes": 4,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 513,
-   "likes": 4,
-   "comments": 1,
-   "shares": 0
-  },
-  {
-   "name": "20261207135741_01_ljatif_01a247cc-1da8-7ceb-b17f-ca1bb34d8fb8_0.mp4",
-   "request_id": "8ac4d60f34b84b4293ff09002070b24d",
-   "posted_at": 1796732062,
-   "streamer": "ljatif",
-   "hook": "Ljatif razbio bakinu kameru",
-   "title": "Ljatif pao pa o\u0161tetio kameru, a kamera je bakina",
-   "layout": "split",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 70446,
-     "likes": 1439,
-     "comments": 6,
-     "shares": 50
-    }
-   },
-   "views": 70446,
-   "likes": 1439,
-   "comments": 6,
-   "shares": 50
-  },
   {
    "name": "20261208121059_00_lacy_v2952629697_625.mp4",
    "request_id": "efc9560b3e2b447dbfe09d7e06f87ad0",
@@ -68,13 +16,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 149,
+     "views": 150,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 149,
+   "views": 150,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -198,13 +146,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 5152,
+     "views": 5154,
      "likes": 60,
      "comments": 1,
      "shares": 6
     }
    },
-   "views": 5152,
+   "views": 5154,
    "likes": 60,
    "comments": 1,
    "shares": 6
@@ -490,13 +438,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 128,
+     "views": 129,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 128,
+   "views": 129,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -1196,13 +1144,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1039,
+     "views": 1041,
      "likes": 8,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1039,
+   "views": 1041,
    "likes": 8,
    "comments": 1,
    "shares": 0
@@ -1486,13 +1434,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 6225,
+     "views": 6226,
      "likes": 79,
      "comments": 2,
      "shares": 4
     }
    },
-   "views": 6225,
+   "views": 6226,
    "likes": 79,
    "comments": 2,
    "shares": 4
@@ -1803,14 +1751,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 27345,
-     "likes": 673,
+     "views": 27685,
+     "likes": 682,
      "comments": 2,
      "shares": 17
     }
    },
-   "views": 27345,
-   "likes": 673,
+   "views": 27685,
+   "likes": 682,
    "comments": 2,
    "shares": 17
   },
@@ -1834,13 +1782,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 24,
+     "views": 25,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 24,
+   "views": 25,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -1865,13 +1813,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 233,
+     "views": 237,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 233,
+   "views": 237,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -1927,16 +1875,16 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 2305,
+     "views": 2384,
      "likes": 17,
      "comments": 1,
-     "shares": 2
+     "shares": 3
     }
    },
-   "views": 2305,
+   "views": 2384,
    "likes": 17,
    "comments": 1,
-   "shares": 2
+   "shares": 3
   },
   {
    "name": "20261214131352_00_lacy_v2958185384_1633.mp4",
@@ -2020,13 +1968,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 142,
+     "views": 145,
      "likes": 1,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 142,
+   "views": 145,
    "likes": 1,
    "comments": 0,
    "shares": 0
@@ -2113,13 +2061,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 485,
+     "views": 540,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 485,
+   "views": 540,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -2177,13 +2125,13 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 334,
+     "views": 362,
      "likes": 3,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 334,
+   "views": 362,
    "likes": 3,
    "comments": 0,
    "shares": 0
@@ -2270,13 +2218,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 257,
+     "views": 288,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 257,
+   "views": 288,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -2308,6 +2256,68 @@
     }
    },
    "views": 92,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261215110425_02_kaicenat_clip3731829409_17.mp4",
+   "request_id": "9f80f3d783db4dad9adaa95752f3ee96",
+   "posted_at": 1797336690,
+   "streamer": "kaicenat",
+   "hook": "Why did Kai Cenat say that",
+   "title": "Kai Cenat Messes With GTA 6 NPC",
+   "layout": "irl",
+   "source": "twitch-clip",
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "B",
+   "recycled_from": null,
+   "profile": "kai",
+   "user": "kai",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 40,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 40,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261214202716_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_25157.mp4",
+   "request_id": "19df13abc44344d8b3e5797c3700012e",
+   "posted_at": 1797336809,
+   "streamer": "zile",
+   "hook": "Za\u0161to Zile snima vlog iz zatvora?",
+   "title": "Zile zavr\u0161io u zatvoru pa snimio room tour",
+   "layout": "split",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "B",
+   "recycled_from": null,
+   "profile": "gta",
+   "user": "gta",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 23,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 23,
    "likes": 0,
    "comments": 1,
    "shares": 0

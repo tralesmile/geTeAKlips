@@ -1,33 +1,27 @@
 [
  {
-  "hook": "Ljatif razbio bakinu kameru",
-  "title": "Ljatif pao pa o\u0161tetio kameru, a kamera je bakina",
-  "streamer": "ljatif",
-  "views": 70446
- },
- {
   "hook": "Ljatif objasnio dramu oko ba\u010denog telefona",
   "title": "Ljatif otkrio \u0161ta se stvarno desilo sa telefonom",
   "streamer": "ljatif",
-  "views": 27345
+  "views": 27685
  },
  {
   "hook": "Zile prodao Lambo, 20 miliona na stolu",
   "title": "Zile pri\u010da o 20 miliona od prodaje Lamba | GTA 6",
   "streamer": "zile",
-  "views": 6225
+  "views": 6226
  },
  {
   "hook": "Zile rejdan, lova ode u ku\u0107u",
   "title": "Zile u panici: cheateri rejdaju ku\u0107u u\u017eivo",
   "streamer": "zile",
-  "views": 5152
+  "views": 5154
  },
  {
   "hook": "Zile uleteo u zasedu sa Lambom",
   "title": "Zile uleteo u zasedu sa Lambom!",
   "streamer": "zile",
-  "views": 2305
+  "views": 2384
  },
  {
   "hook": "Genije ostao bez plena zbog buga",
@@ -46,5 +40,11 @@
   "title": "Zile i ekipa prebrojavaju lovu, 400 na stolu | GTA 6",
   "streamer": "zile",
   "views": 1251
+ },
+ {
+  "hook": "Mire se cenka oko love, 30 ili 50",
+  "title": "Mire se cenka oko cene na streamu: 30 ili 50?",
+  "streamer": "mireoriginal",
+  "views": 1173
  }
 ]
