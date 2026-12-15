@@ -4894,5 +4894,24 @@
   "user": "default",
   "direct": null,
   "links": {}
+ },
+ {
+  "name": "20261215125729_00_kaicenat_clip2327190376_5.mp4",
+  "request_id": "c48f5f25f8f442778ed7d8afbfeffd4a",
+  "posted_at": 1797354698,
+  "streamer": "kaicenat",
+  "hook": "Anthony Mackie destroys Kai Cenat acting",
+  "title": "Anthony Mackie calls Kai Cenat a bad actor in GTA 6 stream",
+  "layout": "irl",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {}
  }
 ]
