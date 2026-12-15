@@ -1,0 +1,560 @@
+{
+ "date": "2026-12-15",
+ "at": 1797305693,
+ "summary": {
+  "period": "last 7 days vs the 7 days before",
+  "totals": {
+   "views": 140687,
+   "posts": 84,
+   "views_prev": 0,
+   "posts_prev": 0
+  },
+  "by_streamer_platform": {
+   "ljatif/tiktok": {
+    "posts": 7,
+    "views": 99999,
+    "avg": 14286,
+    "likes": 2112
+   },
+   "zile/tiktok": {
+    "posts": 8,
+    "views": 16452,
+    "avg": 2056,
+    "likes": 183
+   },
+   "kaicenat/tiktok": {
+    "posts": 15,
+    "views": 6688,
+    "avg": 446,
+    "likes": 105
+   },
+   "mireoriginal/tiktok": {
+    "posts": 7,
+    "views": 4958,
+    "avg": 708,
+    "likes": 42
+   },
+   "genije/tiktok": {
+    "posts": 6,
+    "views": 4146,
+    "avg": 691,
+    "likes": 19
+   },
+   "top3-kai/youtube": {
+    "posts": 4,
+    "views": 2068,
+    "avg": 517,
+    "likes": 11
+   },
+   "lacy/instagram": {
+    "posts": 13,
+    "views": 1622,
+    "avg": 125,
+    "likes": 4
+   },
+   "dom/tiktok": {
+    "posts": 8,
+    "views": 1399,
+    "avg": 175,
+    "likes": 29
+   },
+   "delic/tiktok": {
+    "posts": 2,
+    "views": 1394,
+    "avg": 697,
+    "likes": 10
+   },
+   "ljatif/instagram": {
+    "posts": 3,
+    "views": 680,
+    "avg": 227,
+    "likes": 0
+   },
+   "clix/tiktok": {
+    "posts": 2,
+    "views": 573,
+    "avg": 286,
+    "likes": 11
+   },
+   "zile/instagram": {
+    "posts": 3,
+    "views": 553,
+    "avg": 184,
+    "likes": 1
+   },
+   "genije/instagram": {
+    "posts": 1,
+    "views": 149,
+    "avg": 149,
+    "likes": 1
+   },
+   "top3-default/youtube": {
+    "posts": 4,
+    "views": 4,
+    "avg": 1,
+    "likes": 0
+   },
+   "top3-dom/youtube": {
+    "posts": 1,
+    "views": 2,
+    "avg": 2,
+    "likes": 0
+   }
+  },
+  "by_streamer_platform_prev": {},
+  "by_hour_skopje": {
+   "13:00": {
+    "posts": 9,
+    "views": 100644,
+    "avg": 11183,
+    "likes": 2114
+   },
+   "22:00": {
+    "posts": 5,
+    "views": 8500,
+    "avg": 1700,
+    "likes": 96
+   },
+   "21:00": {
+    "posts": 18,
+    "views": 5975,
+    "avg": 332,
+    "likes": 57
+   },
+   "17:00": {
+    "posts": 4,
+    "views": 5561,
+    "avg": 1390,
+    "likes": 61
+   },
+   "16:00": {
+    "posts": 4,
+    "views": 4399,
+    "avg": 1100,
+    "likes": 30
+   },
+   "19:00": {
+    "posts": 6,
+    "views": 4215,
+    "avg": 702,
+    "likes": 36
+   },
+   "15:00": {
+    "posts": 9,
+    "views": 4169,
+    "avg": 463,
+    "likes": 48
+   },
+   "23:00": {
+    "posts": 8,
+    "views": 2826,
+    "avg": 353,
+    "likes": 28
+   },
+   "18:00": {
+    "posts": 4,
+    "views": 1801,
+    "avg": 450,
+    "likes": 36
+   },
+   "20:00": {
+    "posts": 8,
+    "views": 1229,
+    "avg": 154,
+    "likes": 2
+   },
+   "00:00": {
+    "posts": 3,
+    "views": 499,
+    "avg": 166,
+    "likes": 11
+   },
+   "01:00": {
+    "posts": 2,
+    "views": 445,
+    "avg": 222,
+    "likes": 6
+   },
+   "14:00": {
+    "posts": 4,
+    "views": 424,
+    "avg": 106,
+    "likes": 3
+   }
+  },
+  "top_posts": [
+   {
+    "hook": "Ljatif razbio bakinu kameru",
+    "streamer": "ljatif",
+    "platform": "tiktok",
+    "views": 70358
+   },
+   {
+    "hook": "Ljatif objasnio dramu oko bačenog telefona",
+    "streamer": "ljatif",
+    "platform": "tiktok",
+    "views": 26021
+   },
+   {
+    "hook": "Zile prodao Lambo, 20 miliona na stolu",
+    "streamer": "zile",
+    "platform": "tiktok",
+    "views": 6211
+   },
+   {
+    "hook": "Zile rejdan, lova ode u kuću",
+    "streamer": "zile",
+    "platform": "tiktok",
+    "views": 5141
+   },
+   {
+    "hook": "Zile uleteo u zasedu sa Lambom",
+    "streamer": "zile",
+    "platform": "tiktok",
+    "views": 1805
+   },
+   {
+    "hook": "Genije ostao bez plena zbog buga",
+    "streamer": "genije",
+    "platform": "tiktok",
+    "views": 1497
+   },
+   {
+    "hook": "Zile se tek preselio i već rejdovan",
+    "streamer": "zile",
+    "platform": "tiktok",
+    "views": 1299
+   },
+   {
+    "hook": "Zile broji lovu i ekipa se hvata za glavu",
+    "streamer": "zile",
+    "platform": "tiktok",
+    "views": 1251
+   },
+   {
+    "hook": "Mire se cenka oko love, 30 ili 50",
+    "streamer": "mireoriginal",
+    "platform": "tiktok",
+    "views": 1173
+   },
+   {
+    "hook": "Mire čuo cenu i ostao u šoku",
+    "streamer": "mireoriginal",
+    "platform": "tiktok",
+    "views": 1156
+   },
+   {
+    "hook": "Ljatif opet opljačkan usred strima",
+    "streamer": "ljatif",
+    "platform": "tiktok",
+    "views": 1108
+   },
+   {
+    "hook": "Mire cenjka 15 stolova, nema milosti",
+    "streamer": "mireoriginal",
+    "platform": "tiktok",
+    "views": 1037
+   }
+  ],
+  "worst_posts": [
+   {
+    "hook": "Top 3 Lacy moments of the day 😂 08.12. #shorts",
+    "streamer": "top3-default",
+    "platform": "youtube",
+    "views": 0
+   },
+   {
+    "hook": "Top 3 Balkan strimeri dana 😂 10.12. #shorts",
+    "streamer": "top3-default",
+    "platform": "youtube",
+    "views": 0
+   },
+   {
+    "hook": "Top 3 Balkan strimeri dana 😂 11.12. #shorts",
+    "streamer": "top3-default",
+    "platform": "youtube",
+    "views": 1
+   },
+   {
+    "hook": "Top 3 Clix & Dom moments of the day 😂 08.12. #shorts",
+    "streamer": "top3-dom",
+    "platform": "youtube",
+    "views": 2
+   },
+   {
+    "hook": "Top 3 Balkan strimeri dana 😂 09.12. #shorts",
+    "streamer": "top3-default",
+    "platform": "youtube",
+    "views": 3
+   },
+   {
+    "hook": "Lacy just won two thousand dollars",
+    "streamer": "lacy",
+    "platform": "instagram",
+    "views": 16
+   },
+   {
+    "hook": "Lacy crashes again and loses it",
+    "streamer": "lacy",
+    "platform": "instagram",
+    "views": 18
+   },
+   {
+    "hook": "Lacy crashes and can't stop apologizing",
+    "streamer": "lacy",
+    "platform": "instagram",
+    "views": 20
+   }
+  ],
+  "memes_by_format": {
+   "jokes": {
+    "n": 1,
+    "avg": 145
+   },
+   "chat": {
+    "n": 14,
+    "avg": 358
+   },
+   "carousel": {
+    "n": 3,
+    "avg": 164
+   },
+   "list": {
+    "n": 4,
+    "avg": 162
+   },
+   "tweet": {
+    "n": 1,
+    "avg": 249
+   },
+   "breaking": {
+    "n": 7,
+    "avg": 296
+   }
+  },
+  "tips_last_21": {
+   "won": 13,
+   "settled": 21,
+   "examples": [
+    "Hibernian-Rangers 2: won",
+    "Fiorentina-Cagliari 1X: won",
+    "Bajern Minhen-Slavia Prag 1 & 2+: lost",
+    "Viljareal-Sabah 1: won",
+    "Mančester junajted-RB Lajpcig GG: won",
+    "Liverpul-Porto 1X: lost",
+    "Borusija Dortmund-Inter GG: won",
+    "LASK-Fenerbahče GG: won"
+   ]
+  },
+  "errors_7d": [
+   [
+    "ai",
+    111
+   ],
+   [
+    "clips/lacy",
+    41
+   ],
+   [
+    "clips/kaicenat",
+    35
+   ],
+   [
+    "pinkove-zvezde",
+    8
+   ],
+   [
+    "clips/dom",
+    7
+   ],
+   [
+    "clips/mireoriginal",
+    7
+   ],
+   [
+    "clips/ljatif",
+    7
+   ],
+   [
+    "clips/zile",
+    6
+   ]
+  ],
+  "schedule": {
+   "default": {
+    "times": [
+     "14:07",
+     "17:07",
+     "20:07",
+     "22:07"
+    ],
+    "platforms": [
+     "instagram"
+    ],
+    "streamers": [
+     "zile",
+     "ljatif",
+     "delic",
+     "mireoriginal",
+     "genije",
+     "lux27"
+    ],
+    "paused": false
+   },
+   "balkan2": {
+    "times": [
+     "15:07",
+     "17:07",
+     "21:07"
+    ],
+    "platforms": [
+     "tiktok"
+    ],
+    "streamers": [
+     "delic",
+     "mireoriginal",
+     "ljatif",
+     "zile",
+     "lux27",
+     "genije"
+    ],
+    "paused": false
+   },
+   "kai": {
+    "times": [
+     "13:07",
+     "15:07",
+     "18:07",
+     "21:07"
+    ],
+    "platforms": [
+     "tiktok"
+    ],
+    "streamers": null,
+    "paused": false
+   },
+   "gta": {
+    "times": [
+     "13:07",
+     "16:07",
+     "19:07",
+     "22:07"
+    ],
+    "platforms": [
+     "tiktok"
+    ],
+    "streamers": null,
+    "paused": false
+   },
+   "tips": {
+    "times": [
+     "13:07",
+     "16:07",
+     "18:07",
+     "22:07"
+    ],
+    "platforms": [
+     "instagram"
+    ],
+    "streamers": null,
+    "paused": false
+   },
+   "gtatips": {
+    "times": [
+     "13:07",
+     "16:07",
+     "19:07"
+    ],
+    "platforms": [
+     "instagram"
+    ],
+    "streamers": null,
+    "paused": false
+   },
+   "pink": {
+    "times": [
+     "20:07"
+    ],
+    "platforms": [
+     "instagram"
+    ],
+    "streamers": [
+     "pink",
+     "delic",
+     "mireoriginal",
+     "ljatif",
+     "zile",
+     "lux27",
+     "genije"
+    ],
+    "paused": false
+   },
+   "dom": {
+    "times": [
+     "21:07",
+     "01:07"
+    ],
+    "platforms": [
+     "tiktok"
+    ],
+    "streamers": null,
+    "paused": false
+   }
+  },
+  "best_times": {
+   "kai": {
+    "current": [
+     "13:07",
+     "15:07",
+     "18:07",
+     "21:07"
+    ],
+    "suggested": [
+     "15:07",
+     "18:07",
+     "21:07",
+     "23:07"
+    ],
+    "avg_by_hour": {
+     "13:00": 393,
+     "15:00": 457,
+     "18:00": 450,
+     "21:00": 496
+    }
+   },
+   "gta": {
+    "current": [
+     "13:07",
+     "16:07",
+     "19:07",
+     "22:07"
+    ],
+    "suggested": [
+     "13:07",
+     "16:07",
+     "20:07",
+     "22:07"
+    ],
+    "avg_by_hour": {
+     "13:00": 19815,
+     "16:00": 1378,
+     "19:00": 702,
+     "22:00": 2072,
+     "23:00": 608
+    }
+   }
+  },
+  "auto_times_applied": [],
+  "hook_ab_test": {
+   "B": {
+    "posts": 12,
+    "avg": 219
+   },
+   "A": {
+    "posts": 9,
+    "avg": 3224
+   }
+  }
+ },
+ "text": "## Summary\nThe business generated 140,687 views across 84 posts this period (recorded as 0 in the previous period baseline). Performance is heavily concentrated in Balkan TikTok clip accounts, which delivered the bulk of traffic, while YouTube Shorts and Instagram clip syndication are significantly underperforming.\n\n## What works\n- **Top Streamers (TikTok):** `ljatif` generated 99,999 views across 7 posts (14,286 avg), driven by viral drama hooks (\"Ljatif razbio bakinu kameru\" hit 70,358 views). `zile` followed with 16,452 views across 8 posts (2,056 avg), specifically with money and raid hooks (6,211 and 5,141 views).\n- **Peak Hours:** 13:00 Skopje time dominated reach with 100,644 views across 9 posts (11,183 avg), followed by 22:00 (1,700 avg).\n- **Meme Formats (yugoslovenko):** \"Chat\" format led output and performance (14 posts, 358 avg), followed by \"breaking\" (7 posts, 296 avg).\n- **Betting Tips (tipsterko):** Solid strike rate with 13 won out of 21 settled.\n- **Hook Strategy:** Hook type A (direct statements) massively outperformed type B (3,224 avg vs. 219 avg).\n\n## What doesn't\n- **YouTube Shorts:** Compilation channels flatlined (`top3-default` had 4 views on 4 posts; `top3-dom` had 2 views on 1 post).\n- **Lacy on Instagram:** Produced only 125 avg views across 13 posts (with posts hitting as low as 16–20 views) and triggered 41 pipeline errors.\n- **Off-Peak Posting:** 21:00 is oversaturated with 18 posts yielding just 332 avg views; 14:00 averaged only 106 views.\n- **System Stability:** High failure rates with 111 AI errors and 35 Kai Cenat clip errors.\n\n## Do this next\n1. **Pause YouTube compilations (`top3-default` and `top3-dom`):** Reallocate automation resources away from dead YouTube Shorts syndication.\n2. **Cut `lacy/instagram` volume:** Reduce or pause Lacy clips on Instagram to fix the 41 errors and stop wasting output on 125-view averages.\n3. **Rebalance posting times for TikTok (`balkan2` & `kai`):** Shift slots away from 21:00 toward 13:00, 17:00, and 22:00; apply Kai’s suggested schedule (15:07, 18:07, 21:07, 23:07).\n4. **Prioritize \"chat\" memes on `yugoslovenko`:** Stop making lists (162 avg) and carousels (164 avg); focus purely on chat (358 avg) and breaking (296 avg).\n\n## Experiment for the coming days\nRoll out Hook Format A (direct statements like \"Ljatif razbio...\" or \"Zile prodao...\") across 100% of Balkan TikTok clips, eliminating Format B (questions/curiosity) after its poor 219 avg view showing. Combine this with adopting the suggested GTA schedule slots (13:07, 16:07, 20:07, 22:07) to test whether aligning with peak evening hours lifts the non-viral baseline."
+}
