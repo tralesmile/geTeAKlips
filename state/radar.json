@@ -1,12 +1,12 @@
 {
- "updated": 1797162111,
- "typical_avg": 740,
+ "updated": 1797318219,
+ "typical_avg": 616,
  "rows": [
   {
    "vods": 12,
    "vods_7d": 2,
    "hours": 49.1,
-   "avg_vod_views": 956,
+   "avg_vod_views": 993,
    "last": 1796948858,
    "latest_title": "PREHAJPOVAN SAM NE MOGU DA SPAVAM",
    "name": "ljatif",
@@ -16,21 +16,38 @@
    "paused": false,
    "perf": {
     "posts": 10,
-    "avg": 7272,
-    "best": 67149
+    "avg": 10106,
+    "best": 70382
    },
    "queue_target": 3,
-   "suggestion": "Strong: 7272 avg views vs 740 typical → clip more",
+   "suggestion": "Strong: 10106 avg views vs 616 typical → clip more",
    "action": "boost",
-   "score": 14603
+   "score": 20272
   },
   {
    "vods": 12,
    "vods_7d": null,
-   "hours": 71.9,
-   "avg_vod_views": 649200,
+   "hours": 47.3,
+   "avg_vod_views": 743785,
    "last": null,
-   "latest_title": "🔴HOME ALONE🔴EPICNESS🔴SNOW TRIP TMR W/ CORE🔴LETS GO🔴CHRISTMAS TIME🔴YAY🔴",
+   "latest_title": "🟨LOSING MY MIND🟨",
+   "name": "caseoh_",
+   "credit": "CaseOh",
+   "platform": "twitch",
+   "ours": false,
+   "group": "us",
+   "note": "",
+   "suggestion": "Candidate: active and watched → worth a test",
+   "action": "add",
+   "score": 14876
+  },
+  {
+   "vods": 12,
+   "vods_7d": null,
+   "hours": 74.9,
+   "avg_vod_views": 658234,
+   "last": null,
+   "latest_title": "🔴CORE SNOW TRIP🔴DAY 1🔴EPICNESS🔴JOIN UP🔴",
    "name": "jasontheween",
    "credit": "Jason The Ween",
    "platform": "twitch",
@@ -39,15 +56,15 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 12984
+   "score": 13165
   },
   {
    "vods": 12,
    "vods_7d": null,
-   "hours": 36.8,
-   "avg_vod_views": 393114,
+   "hours": 36.9,
+   "avg_vod_views": 423129,
    "last": null,
-   "latest_title": "Highlight: [711/730] 🔴 REACTS -> CHESS 700 ELO PUSH -> SOLO Q TO DIAMOND 🔴 LEVY ",
+   "latest_title": "Highlight: [713/730] 🔴 CHESS -> FANMAIL @ 4PM ET -> RAINBOW SIX SIEGE 🔴",
    "name": "jynxzi",
    "credit": "Jynxzi",
    "platform": "twitch",
@@ -56,15 +73,15 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 7862
+   "score": 8463
   },
   {
    "vods": 12,
-   "vods_7d": 3,
-   "hours": 21.3,
-   "avg_vod_views": 241423,
-   "last": 1797090960,
-   "latest_title": "come lock ufc parlays cookies",
+   "vods_7d": 5,
+   "hours": 18.1,
+   "avg_vod_views": 230685,
+   "last": 1797289393,
+   "latest_title": "cookies",
    "name": "adinross",
    "credit": "Adin Ross",
    "platform": "kick",
@@ -73,79 +90,79 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 4888
+   "score": 4714
   },
   {
    "vods": 12,
    "vods_7d": 8,
-   "hours": 115.2,
-   "avg_vod_views": 1087,
-   "last": 1797093143,
-   "latest_title": "🔥 | FRESH WIPE | BOZE POMOZI NIKAD GORI WIPE🙏|💥 |🔥 |",
+   "hours": 121.5,
+   "avg_vod_views": 1124,
+   "last": 1797259550,
+   "latest_title": "🔥 | SVE IMAMO STA DALJE??? | 🙏|💥 |🔥 |",
    "name": "zile",
    "credit": "Zile",
    "platform": "kick",
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 10,
-    "avg": 2039,
-    "best": 5492
+    "posts": 11,
+    "avg": 1563,
+    "best": 6218
    },
-   "queue_target": 3,
-   "suggestion": "Strong: 2039 avg views vs 740 typical → clip more",
+   "queue_target": 5,
+   "suggestion": "Strong: 1563 avg views vs 616 typical → clip more",
    "action": "boost",
-   "score": 4260
+   "score": 3308
   },
   {
    "vods": 12,
    "vods_7d": null,
-   "hours": 31.3,
-   "avg_vod_views": 179577,
+   "hours": 23.3,
+   "avg_vod_views": 133979,
    "last": null,
-   "latest_title": "Highlight: ♦️ WORLD SERIES OF POKER ♣️ CELEBRITY TOURNAMENT ♦️ $1,000,000 PRIZE ",
-   "name": "lacy",
-   "credit": "LACY",
-   "platform": "twitch",
-   "ours": true,
-   "paused": false,
-   "perf": {
-    "posts": 18,
-    "avg": 122,
-    "best": 239
-   },
-   "queue_target": null,
-   "suggestion": "",
-   "action": null,
-   "score": 3836
-  },
-  {
-   "vods": 12,
-   "vods_7d": null,
-   "hours": 31.5,
-   "avg_vod_views": 146990,
-   "last": null,
-   "latest_title": "Highlight: 🎅 CLIXMAS DAY 9 🎅 $10K BOXFIGHT TOURNAMENT 🎅 NEURO GUM DAY 🎅 GIVING A",
+   "latest_title": "last stream ever in dallas, trio drama drama drama",
    "name": "clix",
    "credit": "Clix",
    "platform": "twitch",
    "ours": true,
    "paused": true,
    "perf": {
-    "posts": 3,
-    "avg": 212,
-    "best": 338
+    "posts": 2,
+    "avg": 286,
+    "best": 360
    },
    "queue_target": null,
    "suggestion": "",
    "action": null,
-   "score": 3364
+   "score": 3252
+  },
+  {
+   "vods": 12,
+   "vods_7d": null,
+   "hours": 28.4,
+   "avg_vod_views": 114029,
+   "last": null,
+   "latest_title": "Highlight: ⛷️ CORE SNOW TRIP ⛷️ SKI MOUNTAIN ⛷️ COREMAS DAY 1 ⛷️ BUILDING A SNOW",
+   "name": "lacy",
+   "credit": "LACY",
+   "platform": "twitch",
+   "ours": true,
+   "paused": true,
+   "perf": {
+    "posts": 13,
+    "avg": 125,
+    "best": 239
+   },
+   "queue_target": null,
+   "suggestion": "",
+   "action": null,
+   "score": 2531
   },
   {
    "vods": 1,
    "vods_7d": 0,
    "hours": 4.1,
-   "avg_vod_views": 17392,
+   "avg_vod_views": 17604,
    "last": 1794859352,
    "latest_title": "JA IMAM BULING",
    "name": "delic",
@@ -154,20 +171,20 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 5,
-    "avg": 1100,
-    "best": 3308
+    "posts": 2,
+    "avg": 697,
+    "best": 991
    },
    "queue_target": 3,
    "suggestion": "no streams in the last 7 days",
    "action": null,
-   "score": 2548
+   "score": 1746
   },
   {
    "vods": 12,
    "vods_7d": 1,
    "hours": 53.5,
-   "avg_vod_views": 2042,
+   "avg_vod_views": 2091,
    "last": 1797009357,
    "latest_title": "Deda je ozdravio donekle,a vi !mire u chatu [ BalkanOriginal RP ]",
    "name": "mireoriginal",
@@ -176,58 +193,36 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 8,
-    "avg": 802,
-    "best": 1150
+    "posts": 7,
+    "avg": 723,
+    "best": 1173
    },
    "queue_target": 3,
    "suggestion": "",
    "action": null,
-   "score": 1665
+   "score": 1508
   },
   {
    "vods": 12,
    "vods_7d": 7,
-   "hours": 251.1,
-   "avg_vod_views": 2782,
-   "last": 1797160529,
-   "latest_title": "ZIMSKI GRIND❄️SUBATHON🏃GTA V🔫DAN 26🗓️24/7⏱️REVOLUCIJARP✊",
+   "hours": 252.0,
+   "avg_vod_views": 2190,
+   "last": 1797250903,
+   "latest_title": "ZIMSKI GRIND❄️SUBATHON🏃GTA V🔫DAN 27🗓️24/7⏱️REVOLUCIJARP✊",
    "name": "genije",
    "credit": "Genije",
    "platform": "kick",
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 8,
-    "avg": 677,
-    "best": 1475
+    "posts": 7,
+    "avg": 616,
+    "best": 1497
    },
    "queue_target": 3,
    "suggestion": "",
    "action": null,
-   "score": 1550
-  },
-  {
-   "vods": 12,
-   "vods_7d": 6,
-   "hours": 92.5,
-   "avg_vod_views": 28173,
-   "last": 1797134022,
-   "latest_title": "UFC ROBLOX ETC",
-   "name": "dom",
-   "credit": "Dom",
-   "platform": "kick",
-   "ours": true,
-   "paused": false,
-   "perf": {
-    "posts": 8,
-    "avg": 290,
-    "best": 829
-   },
-   "queue_target": null,
-   "suggestion": "",
-   "action": null,
-   "score": 1263
+   "score": 1416
   },
   {
    "error": "command failed (1): yt-dlp\nERROR: [youtube:tab] @kaicenat: This channel does not have a streams tab\n",
@@ -237,22 +232,44 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 19,
-    "avg": 602,
-    "best": 985
+    "posts": 15,
+    "avg": 447,
+    "best": 740
    },
    "queue_target": null,
    "suggestion": "",
    "action": null,
-   "score": 1204
+   "score": 894
   },
   {
-   "vods": 2,
-   "vods_7d": 0,
-   "hours": 1.6,
-   "avg_vod_views": 38306,
-   "last": 1796072856,
-   "latest_title": "IDE VLOGMAS STRIMOVANJE",
+   "vods": 12,
+   "vods_7d": 6,
+   "hours": 94.4,
+   "avg_vod_views": 20417,
+   "last": 1797311132,
+   "latest_title": "UFC ROBLOX ETC",
+   "name": "dom",
+   "credit": "Dom",
+   "platform": "kick",
+   "ours": true,
+   "paused": false,
+   "perf": {
+    "posts": 8,
+    "avg": 176,
+    "best": 275
+   },
+   "queue_target": null,
+   "suggestion": "",
+   "action": null,
+   "score": 880
+  },
+  {
+   "vods": 3,
+   "vods_7d": 1,
+   "hours": 2.6,
+   "avg_vod_views": 26544,
+   "last": 1797281867,
+   "latest_title": "VRATIO SE GLAVNI KOCKAR",
    "name": "lux27",
    "credit": "Lux27",
    "platform": "kick",
@@ -260,16 +277,16 @@
    "paused": false,
    "perf": null,
    "queue_target": 3,
-   "suggestion": "no streams in the last 7 days",
+   "suggestion": "",
    "action": null,
-   "score": 766
+   "score": 551
   },
   {
    "vods": 8,
    "vods_7d": 8,
-   "hours": 130.5,
-   "avg_vod_views": 90,
-   "last": 1797106468,
+   "hours": 152.5,
+   "avg_vod_views": 128,
+   "last": 1797281507,
    "latest_title": "NOVOGODIŠNJI HIT MARATON 24/7",
    "name": "lovalova_rs",
    "credit": "Lovalova",
@@ -279,15 +296,15 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 162
+   "score": 163
   },
   {
    "vods": 12,
    "vods_7d": 5,
-   "hours": 89.3,
-   "avg_vod_views": 126,
-   "last": 1796947386,
-   "latest_title": "🔴KASNI LAJV AL DOBRI SMO HEHE 🔴 <3 SRB/ENG #KICKPARTNER 🔴 <3 #BRICA91 🔴",
+   "hours": 90.9,
+   "avg_vod_views": 123,
+   "last": 1797273742,
+   "latest_title": "🔴VECERAS UZ POSTOVANJE I MISLI ZA STRADALE U BARICU <3 🔴 <3 SRB/ENG #KICKPARTNER",
    "name": "brica91",
    "credit": "Brica91",
    "platform": "kick",
@@ -296,14 +313,14 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 103
+   "score": 102
   },
   {
    "vods": 12,
    "vods_7d": 2,
-   "hours": 100.4,
-   "avg_vod_views": 1203,
-   "last": 1796760688,
+   "hours": 93.3,
+   "avg_vod_views": 1177,
+   "last": 1797276596,
    "latest_title": "🌴 GTA 𝐕𝐈 - DRUGI DAN🌴🍸🦩OVO JE PREDOBRO 🦩🍸 🏝️POLAKO ULAZIMO U PRICU 🏝️",
    "name": "galaksy",
    "credit": "Galaksy",
@@ -322,23 +339,6 @@
    "platform": "kick",
    "ours": false,
    "group": "balkan",
-   "note": "",
-   "suggestion": "",
-   "action": null,
-   "score": 0
-  },
-  {
-   "vods": 0,
-   "vods_7d": null,
-   "hours": 0.0,
-   "avg_vod_views": null,
-   "last": null,
-   "latest_title": "",
-   "name": "caseoh_",
-   "credit": "CaseOh",
-   "platform": "twitch",
-   "ours": false,
-   "group": "us",
    "note": "",
    "suggestion": "",
    "action": null,
