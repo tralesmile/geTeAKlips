@@ -1,32 +1,6 @@
 {
- "updated": 1797354763,
+ "updated": 1797358347,
  "posts": [
-  {
-   "name": "20261208151044_00_kaicenat_v2952485563_732.mp4",
-   "request_id": "b93417f9fa624104a6cdab26ebd8ec4c",
-   "posted_at": 1796749913,
-   "streamer": "kaicenat",
-   "hook": "Kai Cenat just signed up for 34 hours",
-   "title": "Kai Cenat Announces 34 Hours of Movies Live on Stream",
-   "layout": "irl",
-   "source": "twitch-vod",
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 707,
-     "likes": 15,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 707,
-   "likes": 15,
-   "comments": 1,
-   "shares": 0
-  },
   {
    "name": "20261207212335_00_genije_01a24b0f-dae0-7d87-8b36-00e0aa20aa1f_32637.mp4",
    "request_id": "c9d65986b6a54005ac1cfb04533d9e07",
@@ -334,13 +308,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 275,
+     "views": 276,
      "likes": 9,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 275,
+   "views": 276,
    "likes": 9,
    "comments": 1,
    "shares": 0
@@ -516,13 +490,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1173,
+     "views": 1174,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1173,
+   "views": 1174,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -620,13 +594,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 849,
+     "views": 850,
      "likes": 7,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 849,
+   "views": 850,
    "likes": 7,
    "comments": 1,
    "shares": 0
@@ -806,13 +780,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1302,
+     "views": 1303,
      "likes": 11,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1302,
+   "views": 1303,
    "likes": 11,
    "comments": 1,
    "shares": 0
@@ -1118,13 +1092,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 759,
+     "views": 760,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 759,
+   "views": 760,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -1278,13 +1252,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 6233,
+     "views": 6234,
      "likes": 79,
      "comments": 2,
      "shares": 4
     }
    },
-   "views": 6233,
+   "views": 6234,
    "likes": 79,
    "comments": 2,
    "shares": 4
@@ -1595,16 +1569,16 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 29424,
-     "likes": 731,
+     "views": 29734,
+     "likes": 742,
      "comments": 2,
-     "shares": 17
+     "shares": 19
     }
    },
-   "views": 29424,
-   "likes": 731,
+   "views": 29734,
+   "likes": 742,
    "comments": 2,
-   "shares": 17
+   "shares": 19
   },
   {
    "name": "20261213221150_00_lacy_v2957078609_7256.mp4",
@@ -1626,13 +1600,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 25,
+     "views": 27,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 25,
+   "views": 27,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -1657,14 +1631,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1140,
-     "likes": 11,
+     "views": 1219,
+     "likes": 12,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1140,
-   "likes": 11,
+   "views": 1219,
+   "likes": 12,
    "comments": 1,
    "shares": 0
   },
@@ -1719,14 +1693,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 2704,
-     "likes": 18,
+     "views": 2786,
+     "likes": 19,
      "comments": 1,
      "shares": 3
     }
    },
-   "views": 2704,
-   "likes": 18,
+   "views": 2786,
+   "likes": 19,
    "comments": 1,
    "shares": 3
   },
@@ -1812,13 +1786,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 183,
+     "views": 197,
      "likes": 3,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 183,
+   "views": 197,
    "likes": 3,
    "comments": 0,
    "shares": 0
@@ -1905,13 +1879,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 656,
+     "views": 659,
      "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 656,
+   "views": 659,
    "likes": 4,
    "comments": 1,
    "shares": 0
@@ -1969,14 +1943,14 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 495,
-     "likes": 2,
+     "views": 611,
+     "likes": 3,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 495,
-   "likes": 2,
+   "views": 611,
+   "likes": 3,
    "comments": 0,
    "shares": 0
   },
@@ -2000,14 +1974,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 141,
-     "likes": 3,
+     "views": 143,
+     "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 141,
-   "likes": 3,
+   "views": 143,
+   "likes": 4,
    "comments": 1,
    "shares": 0
   },
@@ -2062,13 +2036,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 301,
+     "views": 303,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 301,
+   "views": 303,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -2093,13 +2067,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 100,
+     "views": 104,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 100,
+   "views": 104,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -2124,13 +2098,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 221,
+     "views": 227,
      "likes": 6,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 221,
+   "views": 227,
    "likes": 6,
    "comments": 1,
    "shares": 0
@@ -2155,13 +2129,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 184,
+     "views": 203,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 184,
+   "views": 203,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -2217,13 +2191,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 88,
+     "views": 159,
      "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 88,
+   "views": 159,
    "likes": 4,
    "comments": 1,
    "shares": 0
@@ -2255,13 +2229,13 @@
      "shares": 0
     },
     "tiktok": {
-     "views": 57,
+     "views": 72,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 57,
+   "views": 72,
    "likes": 3,
    "comments": 2,
    "shares": 0
@@ -2286,16 +2260,16 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 190,
-     "likes": 3,
+     "views": 489,
+     "likes": 7,
      "comments": 1,
-     "shares": 0
+     "shares": 1
     }
    },
-   "views": 190,
-   "likes": 3,
+   "views": 489,
+   "likes": 7,
    "comments": 1,
-   "shares": 0
+   "shares": 1
   },
   {
    "name": "20261215115437_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_73571.mp4",
@@ -2324,13 +2298,13 @@
      "shares": 2
     },
     "instagram": {
-     "views": 128,
+     "views": 161,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 128,
+   "views": 161,
    "likes": 0,
    "comments": 2,
    "shares": 2
@@ -2355,13 +2329,44 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 37,
+     "views": 41,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 37,
+   "views": 41,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261215125729_00_kaicenat_clip2327190376_5.mp4",
+   "request_id": "c48f5f25f8f442778ed7d8afbfeffd4a",
+   "posted_at": 1797354698,
+   "streamer": "kaicenat",
+   "hook": "Anthony Mackie destroys Kai Cenat acting",
+   "title": "Anthony Mackie calls Kai Cenat a bad actor in GTA 6 stream",
+   "layout": "irl",
+   "source": "twitch-clip",
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "A",
+   "recycled_from": null,
+   "profile": "kai",
+   "user": "kai",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 43,
+     "likes": 1,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 43,
    "likes": 1,
    "comments": 1,
    "shares": 0
