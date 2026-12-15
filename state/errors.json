@@ -1498,5 +1498,11 @@
   "source": "post/gtatips",
   "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
   "run": "49611396014"
+ },
+ {
+  "at": 1797376310,
+  "source": "clips/lux27",
+  "message": "stream part: command failed (1): yt-dlp\n",
+  "run": "49670834832"
  }
 ]
