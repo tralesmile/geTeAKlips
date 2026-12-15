@@ -1,5 +1,5 @@
 {
- "updated": 1797355005,
+ "updated": 1797358510,
  "clips": [
   {
    "name": "20261214173418_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.mp4",
@@ -197,19 +197,6 @@
    "duration": null
   },
   {
-   "name": "20261215121810_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_0.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215121810_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215121810_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_0.mp4",
-   "made_at": 1797337255,
-   "hook": "Mire dao otkaz na poslu",
-   "title": "Mire pobesneo na šefa i dao otkaz uživo",
-   "caption": "Mire više nije mogao da trpi pritisak na poslu pa je odlučio da da otkaz uživo na strimu! Šta vi mislite o ovome?",
-   "layout": "irl",
-   "duration": null
-  },
-  {
    "name": "20261215123607_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215123607_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.jpg",
@@ -245,6 +232,19 @@
    "hook": "Why did Kai Cenat just lose it",
    "title": "Kai Cenat Panics When Guest Touches His Setup in GTA 6 Stream",
    "caption": "Kai Cenat lost his mind when his guest started clicking around his stream setup during the GTA 6 marathon. Did he overreact?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261215172008_01_kaicenat_clip2693682602_0.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215172008_01_kaicenat_clip2693682602_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215172008_01_kaicenat_clip2693682602_0.mp4",
+   "made_at": 1797355247,
+   "hook": "Kai Cenat did NOT expect this entrance",
+   "title": "Kai Cenat Shocked By Special Guest Entrance in GTA 6",
+   "caption": "Kai Cenat gets caught completely off guard during GTA 6 stream when unexpected guest arrives. Did you see that coming?",
    "layout": "irl",
    "duration": null
   }
