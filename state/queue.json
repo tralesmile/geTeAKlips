@@ -1,5 +1,5 @@
 {
- "updated": 1797358510,
+ "updated": 1797361940,
  "clips": [
   {
    "name": "20261214173418_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.mp4",
@@ -197,19 +197,6 @@
    "duration": null
   },
   {
-   "name": "20261215123607_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215123607_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215123607_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.mp4",
-   "made_at": 1797338248,
-   "hook": "Zile izgubio živce zbog pljačke banke",
-   "title": "Zile doživeo nervni slom na pljački banke",
-   "caption": "Zile izgubio živce i ispsovao celu igricu dok pljačka banku. Kako biste vi reagovali u ovoj situaciji?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261215123607_01_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215123607_01_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.jpg",
@@ -246,6 +233,19 @@
    "title": "Kai Cenat Shocked By Special Guest Entrance in GTA 6",
    "caption": "Kai Cenat gets caught completely off guard during GTA 6 stream when unexpected guest arrives. Did you see that coming?",
    "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261215183445_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_62771.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215183445_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_62771.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215183445_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_62771.mp4",
+   "made_at": 1797359835,
+   "hook": "Genije shvatio kakvu je grešku napravio",
+   "title": "Genije uništio auto zbog ogromne greške na RP",
+   "caption": "Genije tek sad skapirao kakvu je glupost napravio sa bustovanjem auta na RP serveru. Da li se i vama ovo desilo nekad u GTA?",
+   "layout": "split",
    "duration": null
   }
  ]
