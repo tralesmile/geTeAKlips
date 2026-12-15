@@ -1,32 +1,6 @@
 {
- "updated": 1797358347,
+ "updated": 1797361932,
  "posts": [
-  {
-   "name": "20261207212335_00_genije_01a24b0f-dae0-7d87-8b36-00e0aa20aa1f_32637.mp4",
-   "request_id": "c9d65986b6a54005ac1cfb04533d9e07",
-   "posted_at": 1796753497,
-   "streamer": "genije",
-   "hook": "Genije se posva\u0111ao oko podele plena",
-   "title": "Genije se sva\u0111a oko podele love posle plja\u010dke sefa",
-   "layout": "gameplay",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 705,
-     "likes": 1,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 705,
-   "likes": 1,
-   "comments": 1,
-   "shares": 0
-  },
   {
    "name": "20261208171045_00_lacy_clip773766260_0.mp4",
    "request_id": "acca99afe1514e4e8611390d927f4bfd",
@@ -1066,13 +1040,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 689,
+     "views": 690,
      "likes": 8,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 689,
+   "views": 690,
    "likes": 8,
    "comments": 1,
    "shares": 0
@@ -1569,14 +1543,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 29734,
-     "likes": 742,
+     "views": 30109,
+     "likes": 755,
      "comments": 2,
      "shares": 19
     }
    },
-   "views": 29734,
-   "likes": 742,
+   "views": 30109,
+   "likes": 755,
    "comments": 2,
    "shares": 19
   },
@@ -1631,16 +1605,16 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1219,
+     "views": 1421,
      "likes": 12,
      "comments": 1,
-     "shares": 0
+     "shares": 1
     }
    },
-   "views": 1219,
+   "views": 1421,
    "likes": 12,
    "comments": 1,
-   "shares": 0
+   "shares": 1
   },
   {
    "name": "20261214131656_00_kaicenat_clip1525975261_31.mp4",
@@ -1693,14 +1667,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 2786,
-     "likes": 19,
+     "views": 2844,
+     "likes": 20,
      "comments": 1,
      "shares": 3
     }
    },
-   "views": 2786,
-   "likes": 19,
+   "views": 2844,
+   "likes": 20,
    "comments": 1,
    "shares": 3
   },
@@ -1786,13 +1760,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 197,
+     "views": 237,
      "likes": 3,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 197,
+   "views": 237,
    "likes": 3,
    "comments": 0,
    "shares": 0
@@ -1848,13 +1822,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 163,
+     "views": 164,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 163,
+   "views": 164,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -1943,13 +1917,13 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 611,
+     "views": 639,
      "likes": 3,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 611,
+   "views": 639,
    "likes": 3,
    "comments": 0,
    "shares": 0
@@ -1974,13 +1948,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 143,
+     "views": 145,
      "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 143,
+   "views": 145,
    "likes": 4,
    "comments": 1,
    "shares": 0
@@ -2036,13 +2010,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 303,
+     "views": 304,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 303,
+   "views": 304,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -2067,13 +2041,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 104,
+     "views": 106,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 104,
+   "views": 106,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -2098,13 +2072,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 227,
+     "views": 228,
      "likes": 6,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 227,
+   "views": 228,
    "likes": 6,
    "comments": 1,
    "shares": 0
@@ -2129,14 +2103,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 203,
-     "likes": 2,
+     "views": 212,
+     "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 203,
-   "likes": 2,
+   "views": 212,
+   "likes": 3,
    "comments": 1,
    "shares": 0
   },
@@ -2191,13 +2165,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 159,
+     "views": 214,
      "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 159,
+   "views": 214,
    "likes": 4,
    "comments": 1,
    "shares": 0
@@ -2229,14 +2203,14 @@
      "shares": 0
     },
     "tiktok": {
-     "views": 72,
-     "likes": 3,
+     "views": 224,
+     "likes": 6,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 72,
-   "likes": 3,
+   "views": 224,
+   "likes": 6,
    "comments": 2,
    "shares": 0
   },
@@ -2260,16 +2234,16 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 489,
-     "likes": 7,
+     "views": 671,
+     "likes": 8,
      "comments": 1,
-     "shares": 1
+     "shares": 2
     }
    },
-   "views": 489,
-   "likes": 7,
+   "views": 671,
+   "likes": 8,
    "comments": 1,
-   "shares": 1
+   "shares": 2
   },
   {
    "name": "20261215115437_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_73571.mp4",
@@ -2298,13 +2272,13 @@
      "shares": 2
     },
     "instagram": {
-     "views": 161,
+     "views": 164,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 161,
+   "views": 164,
    "likes": 0,
    "comments": 2,
    "shares": 2
@@ -2360,14 +2334,45 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 43,
-     "likes": 1,
+     "views": 57,
+     "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 43,
-   "likes": 1,
+   "views": 57,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261215121810_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_0.mp4",
+   "request_id": "831863d7a204495fa5a958a4e8e9e524",
+   "posted_at": 1797358397,
+   "streamer": "mireoriginal",
+   "hook": "Mire dao otkaz na poslu",
+   "title": "Mire pobesneo na \u0161efa i dao otkaz u\u017eivo",
+   "layout": "irl",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "A",
+   "recycled_from": null,
+   "profile": "gta",
+   "user": "gta",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 2,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 2,
+   "likes": 0,
    "comments": 1,
    "shares": 0
   }
