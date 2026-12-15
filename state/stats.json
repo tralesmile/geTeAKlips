@@ -1,32 +1,6 @@
 {
- "updated": 1797293538,
+ "updated": 1797297170,
  "posts": [
-  {
-   "name": "20261207001913_01_dom_01a24a3c-eec8-7219-9272-09c7d941cef3_4427.mp4",
-   "request_id": "10a41b430585474ea18b279797f45f0b",
-   "posted_at": 1796688696,
-   "streamer": "dom",
-   "hook": "Dom cannot kill this immortal dog",
-   "title": "Dom vs the Immortal Dog in GTA 6",
-   "layout": "split",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 466,
-     "likes": 11,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 466,
-   "likes": 11,
-   "comments": 1,
-   "shares": 0
-  },
   {
    "name": "20261208051656_00_kaicenat_clip3581651006_5.mp4",
    "request_id": "4db2d80ad71245e9bde66a7d04250871",
@@ -68,13 +42,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 70281,
+     "views": 70329,
      "likes": 1436,
      "comments": 6,
      "shares": 50
     }
    },
-   "views": 70281,
+   "views": 70329,
    "likes": 1436,
    "comments": 6,
    "shares": 50
@@ -224,13 +198,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 5130,
+     "views": 5135,
      "likes": 60,
      "comments": 1,
      "shares": 6
     }
    },
-   "views": 5130,
+   "views": 5135,
    "likes": 60,
    "comments": 1,
    "shares": 6
@@ -380,13 +354,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1494,
+     "views": 1495,
      "likes": 9,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 1494,
+   "views": 1495,
    "likes": 9,
    "comments": 0,
    "shares": 0
@@ -490,13 +464,13 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "shares": 0
@@ -646,13 +620,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 988,
+     "views": 989,
      "likes": 8,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 988,
+   "views": 989,
    "likes": 8,
    "comments": 1,
    "shares": 1
@@ -750,13 +724,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1170,
+     "views": 1171,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1170,
+   "views": 1171,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -854,13 +828,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 845,
+     "views": 847,
      "likes": 7,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 845,
+   "views": 847,
    "likes": 7,
    "comments": 1,
    "shares": 0
@@ -1040,13 +1014,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1296,
+     "views": 1297,
      "likes": 11,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1296,
+   "views": 1297,
    "likes": 11,
    "comments": 1,
    "shares": 0
@@ -1170,13 +1144,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 929,
+     "views": 930,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 929,
+   "views": 930,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -1274,13 +1248,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1152,
+     "views": 1154,
      "likes": 14,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1152,
+   "views": 1154,
    "likes": 14,
    "comments": 1,
    "shares": 0
@@ -1352,13 +1326,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 755,
+     "views": 757,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 755,
+   "views": 757,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -1512,13 +1486,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 6199,
+     "views": 6205,
      "likes": 79,
      "comments": 2,
      "shares": 4
     }
    },
-   "views": 6199,
+   "views": 6205,
    "likes": 79,
    "comments": 2,
    "shares": 4
@@ -1590,13 +1564,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 764,
+     "views": 767,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 764,
+   "views": 767,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -1644,13 +1618,13 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 0,
+     "views": 1,
      "likes": 0,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "shares": 0
@@ -1674,14 +1648,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 532,
-     "likes": 3,
+     "views": 633,
+     "likes": 4,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 532,
-   "likes": 3,
+   "views": 633,
+   "likes": 4,
    "comments": 0,
    "shares": 0
   },
@@ -1736,14 +1710,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 226,
-     "likes": 1,
+     "views": 267,
+     "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 226,
-   "likes": 1,
+   "views": 267,
+   "likes": 2,
    "comments": 1,
    "shares": 0
   },
@@ -1829,14 +1803,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 25367,
-     "likes": 620,
+     "views": 25732,
+     "likes": 629,
      "comments": 2,
      "shares": 17
     }
    },
-   "views": 25367,
-   "likes": 620,
+   "views": 25732,
+   "likes": 629,
    "comments": 2,
    "shares": 17
   },
@@ -1891,13 +1865,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 208,
+     "views": 212,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 208,
+   "views": 212,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -1953,13 +1927,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1637,
+     "views": 1715,
      "likes": 13,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 1637,
+   "views": 1715,
    "likes": 13,
    "comments": 1,
    "shares": 1
@@ -2015,13 +1989,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 166,
+     "views": 185,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 166,
+   "views": 185,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -2046,13 +2020,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 87,
+     "views": 94,
      "likes": 1,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 87,
+   "views": 94,
    "likes": 1,
    "comments": 0,
    "shares": 0
@@ -2139,13 +2113,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 58,
+     "views": 75,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 58,
+   "views": 75,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -2170,14 +2144,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 69,
-     "likes": 5,
+     "views": 120,
+     "likes": 8,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 69,
-   "likes": 5,
+   "views": 120,
+   "likes": 8,
    "comments": 1,
    "shares": 0
   },
@@ -2203,13 +2177,13 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 234,
+     "views": 231,
      "likes": 2,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 234,
+   "views": 231,
    "likes": 2,
    "comments": 0,
    "shares": 0
@@ -2234,13 +2208,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 124,
+     "views": 125,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 124,
+   "views": 125,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -2296,14 +2270,45 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 64,
-     "likes": 1,
+     "views": 72,
+     "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 64,
-   "likes": 1,
+   "views": 72,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261213203318_02_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
+   "request_id": "8a6da0f1e6a94a1a96d3da2a77cebbbd",
+   "posted_at": 1797293455,
+   "streamer": "dom",
+   "hook": "Why did Dom violate his furniture?",
+   "title": "Dom Destroys A Viewer Over Their 20K Cabinet",
+   "layout": "irl",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "B",
+   "recycled_from": null,
+   "profile": "dom",
+   "user": "dom",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 82,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 82,
+   "likes": 0,
    "comments": 1,
    "shares": 0
   }
