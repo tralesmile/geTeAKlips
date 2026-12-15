@@ -1438,5 +1438,17 @@
   "source": "post/gtatips",
   "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
   "run": "49536648479"
+ },
+ {
+  "at": 1797347437,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: Gemini failed: gemini-3.5-flash-lite 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again lat | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "49572134189"
+ },
+ {
+  "at": 1797347437,
+  "source": "clips",
+  "message": "skipped: no AI available (all AI providers failed: gemini: Gemini failed: gemini-3.5-flash-lite 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usuall)",
+  "run": "49572134189"
  }
 ]
