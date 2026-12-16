@@ -1726,6 +1726,28 @@
   "request_id": "3777f152749d45369615d70567d479b1",
   "direct": null,
   "likes": 0,
-  "views": 210
+  "views": 200
+ },
+ {
+  "format": "jokes",
+  "topic": "kratki balkan vicevi za smeh",
+  "label": "VICEVI",
+  "title": "4 VICIA ZA DANAS (TRECI JE HIT)",
+  "text": "",
+  "items": [],
+  "slides": [],
+  "chat": [],
+  "jokes": [
+   "Pita doktor dedu:\n- Deda, kako pritisak?\n- Doktore, kad gledam rijaliti skoči na 200!\n- Pa što gledaš ako ti škodi?\n- Pa moram nekako da osetim da sam živ.",
+   "Pita učiteljica Pericu:\n- Perice, zašto nisi uradio domaći?\n- Učiteljice, pao mi sistem kod kuće.\n- Kako pao sistem?\n- Ćale promenio šifru za Wi-Fi čim je video moje ocene.",
+   "Zaustavlja policajac vozača:\n- Gospodine, pa vi vozite bez pojasa!\n- Druže plavi, pa zar ne vidiš da jedva držim i volan i kafu i telefon!",
+   "Pita svekrva snaju:\n- Snajo, je l' to spremaš ručak po receptu sa interneta?\n- Jesam svekrvo, što?\n- Pa da znam da li da odmah zovem hitnu ili da prvo probam."
+  ],
+  "caption": "Malo domaće terapije smehom za lepši dan! Prevucite i napišite u komentarima koji vic vas je najviše nasmejao. ⬇️ Zapratite @yugoslovenko za još humora!",
+  "comment": "Koji vic vam je pobednik danas? 1, 2, 3 ili 4? 👇",
+  "mode": "vicevi",
+  "posted_at": 1797434044,
+  "request_id": "69c3a326d6134d7b9bc06519d44d3b73",
+  "direct": null
  }
 ]

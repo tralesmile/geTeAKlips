@@ -1,5 +1,5 @@
 {
- "updated": 1797430438,
+ "updated": 1797434152,
  "clips": [
   {
    "name": "20261215111844_02_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
@@ -171,19 +171,6 @@
    "duration": null
   },
   {
-   "name": "20261216072305_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216072305_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216072305_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
-   "made_at": 1797405841,
-   "hook": "Zile uleteo u zasedu sa Lambom",
-   "title": "Zile uleteo pravo u zasedu na strimu",
-   "caption": "Zile nije ni slutio šta ga čeka iza ugla! Pogledajte kako se jedva izvukao iz zasede. Šta biste vi uradili?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261216072305_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216072305_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.jpg",
@@ -194,6 +181,58 @@
    "title": "Zile podelio plen od 2 miliona",
    "caption": "Zile je napravio potez večeri i uzeo ogromnih 2 miliona plena na strimu! Da li je ovo najbolji trenutak?",
    "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261216141303_00_kaicenat_v2959980078_583.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216141303_00_kaicenat_v2959980078_583.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216141303_00_kaicenat_v2959980078_583.mp4",
+   "made_at": 1797430471,
+   "hook": "Kai Cenat reveals huge Disney surprise",
+   "title": "Kai Cenat Got A Huge Surprise At Disney",
+   "caption": "Kai Cenat explains getting surprised by Disney during his GTA 6 stream. What would you do?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261216142808_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_54515.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216142808_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_54515.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216142808_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_54515.mp4",
+   "made_at": 1797431354,
+   "hook": "Zašto niko ne shvata Genija ozbiljno?",
+   "title": "Genije poludeo: Svi misle da se sprdam!",
+   "caption": "Genije objasnio zašto ga ljudi stalno gledaju kao trolera iako priča ozbiljno. Mislite li da je u pravu?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261216142808_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_54515.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216142808_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_54515.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216142808_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_54515.mp4",
+   "made_at": 1797431425,
+   "hook": "Genije otkrio brutalnu istinu o parama",
+   "title": "Genije otkrio brutalnu filozofiju o parama",
+   "caption": "Genije podelio životnu lekciju o trošenju novca koja je sve ostavila u šoku. Slažete li se sa ovom teorijom?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261216151347_00_kaicenat_v2959980078_16449.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216151347_00_kaicenat_v2959980078_16449.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216151347_00_kaicenat_v2959980078_16449.mp4",
+   "made_at": 1797434115,
+   "hook": "Ray surprised Kai Cenat with this gift",
+   "title": "Kai Cenat Reacts To Ray's Insane Birthday Gift",
+   "caption": "Kai Cenat gets shocked after Ray gives him an insane watch during stream! Type W in the comments!",
+   "layout": "irl",
    "duration": null
   }
  ]
