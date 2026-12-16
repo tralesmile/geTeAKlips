@@ -5162,5 +5162,44 @@
   "user": "default",
   "direct": null,
   "links": {}
+ },
+ {
+  "name": "20261215183445_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_62771.mp4",
+  "request_id": "6670210c0aca439a86d3eb91657839e6",
+  "posted_at": 1797430344,
+  "streamer": "genije",
+  "hook": "Genije shvatio kakvu je gre\u0161ku napravio",
+  "title": "Genije uni\u0161tio auto zbog ogromne gre\u0161ke na RP",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261215211518_01_kaicenat_clip1078068158_0.mp4",
+  "request_id": "926b03d30190430791a7d717dfff0ec4",
+  "posted_at": 1797430431,
+  "streamer": "kaicenat",
+  "hook": "Why did Kai Cenat say that",
+  "title": "Kai Cenat on dangerous potential in GTA 6",
+  "layout": "split",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {}
  }
 ]
