@@ -1,5 +1,5 @@
 {
- "updated": 1797455571,
+ "updated": 1797459027,
  "clips": [
   {
    "name": "20261215111844_02_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
@@ -272,6 +272,45 @@
    "title": "Genije pao u šok kad je video račun",
    "caption": "Genije reveals the crazy restaurant bill live on stream and breaks down the food prices. Is this too expensive?",
    "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261216211300_00_kaicenat_v2959980078_1097.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216211300_00_kaicenat_v2959980078_1097.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216211300_00_kaicenat_v2959980078_1097.mp4",
+   "made_at": 1797455651,
+   "hook": "Why did Kai Cenat panic at this stream?",
+   "title": "Kai Cenat Explains Trying To Talk To Chris Evans",
+   "caption": "Kai Cenat breaks down what happened when 30 celebrities showed up and he tried talking to Chris Evans and Pedro Pascal. Did Kai handle this right?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261216212648_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216212648_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216212648_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.mp4",
+   "made_at": 1797456503,
+   "hook": "Zašto Genije masovno banuje ljude sa strima?",
+   "title": "Genije poludeo na streamu zbog pitanja o Tvajsu",
+   "caption": "Genije poludeo usred lajva jer ga svi u četu ispituju zašto je Tvajs ugasio strim! Ko je ovde u pravu?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261216212648_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216212648_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216212648_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.mp4",
+   "made_at": 1797456580,
+   "hook": "Genije ucenio saigrača za oživljavanje",
+   "title": "Genije ucenio saigrača usred meča",
+   "caption": "Genije postavio nemoguć uslov saigraču da ga podigne na rampi, a reakcija je hit! Šta biste vi uradili?",
+   "layout": "irl",
    "duration": null
   }
  ]
