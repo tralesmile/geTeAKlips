@@ -1,32 +1,6 @@
 {
- "updated": 1797400323,
+ "updated": 1797423437,
  "clips": [
-  {
-   "name": "20261214192532_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_30557.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214192532_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_30557.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214192532_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_30557.mp4",
-   "made_at": 1797276526,
-   "hook": "Zile našao sef pun para",
-   "title": "Zile našao sef pun para! Nerealna lova",
-   "caption": "Zile je uleteo na lokaciju i ostao u čistom šoku kad je video koliko ima para! Šta biste vi prvo kupili sa ovolikom lovom?",
-   "layout": "split",
-   "duration": null
-  },
-  {
-   "name": "20261214211131_00_kaicenat_clip1869842330_0.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214211131_00_kaicenat_clip1869842330_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261214211131_00_kaicenat_clip1869842330_0.mp4",
-   "made_at": 1797282751,
-   "hook": "Why did Kai Cenat just snap?",
-   "title": "Kai Cenat Completely Loses It in GTA 6",
-   "caption": "Kai Cenat completely loses it during this chaotic GTA 6 moment in Vice City. What would you do in this situation?",
-   "layout": "irl",
-   "duration": null
-  },
   {
    "name": "20261215111844_02_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
    "streamer": "dom",
@@ -145,19 +119,6 @@
    "duration": null
   },
   {
-   "name": "20261215201507_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215201507_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215201507_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.mp4",
-   "made_at": 1797365777,
-   "hook": "Genije uleteo pravo u interventnu",
-   "title": "Genije beži od interventne policije",
-   "caption": "Genije uleteo u problem sa interventnom policijom pa počeo da se vadi na najjači način. Da li bi vama ovo prošlo kod pandura?",
-   "layout": "gameplay",
-   "duration": null
-  },
-  {
    "name": "20261215201507_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.mp4",
    "streamer": "genije",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215201507_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_57371.jpg",
@@ -245,6 +206,32 @@
    "hook": "Zile brutalno ponizio protivnički klan",
    "title": "Zile napravio haos i izvređao protivnike",
    "caption": "Zile nije ostao dužan rivalima nakon pobede pa ih je potpuno poništio u mikrofon. Kako vam se čini reakcija?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261216072305_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216072305_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216072305_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
+   "made_at": 1797405841,
+   "hook": "Zile uleteo u zasedu sa Lambom",
+   "title": "Zile uleteo pravo u zasedu na strimu",
+   "caption": "Zile nije ni slutio šta ga čeka iza ugla! Pogledajte kako se jedva izvukao iz zasede. Šta biste vi uradili?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261216072305_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216072305_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216072305_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
+   "made_at": 1797405921,
+   "hook": "Koliko je novca Zile upravo uzeo",
+   "title": "Zile podelio plen od 2 miliona",
+   "caption": "Zile je napravio potez večeri i uzeo ogromnih 2 miliona plena na strimu! Da li je ovo najbolji trenutak?",
    "layout": "split",
    "duration": null
   }

@@ -1690,6 +1690,40 @@
   "request_id": "b48c1a1b8e8e488287e6936009cd277f",
   "direct": null,
   "likes": 4,
-  "views": 438
+  "views": 428
+ },
+ {
+  "format": "chat",
+  "topic": "komšijin sin uspeo u životu",
+  "label": "PORODICA",
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Jel vidite da je komsijin sin Marko diplomirao i kupio stan u centru?"
+   },
+   {
+    "from": "Ja",
+    "text": "Mama, Marko ima 35 godina."
+   },
+   {
+    "from": "Mama",
+    "text": "Pa i ti ces ubrzo, a jos ne znas gde ti stoje carape."
+   },
+   {
+    "from": "Ćale",
+    "text": "Pitaj ga jel ima neki polovan akumulator na prodaju."
+   },
+   {
+    "from": "Baba",
+    "text": "Neka je ziv i zdrav, nego sine jesi li jeo ista danas?"
+   }
+  ],
+  "caption": "Klasična porodična Viber grupa nedeljom popodne... 😅 Da li i vaša mama redovno prati uspehe komšijske dece?",
+  "comment": "Čiji komentar u porodičnoj grupi vas najviše opiše? 👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797423330,
+  "request_id": "3777f152749d45369615d70567d479b1",
+  "direct": null
  }
 ]
