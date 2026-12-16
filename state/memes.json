@@ -1690,7 +1690,7 @@
   "request_id": "b48c1a1b8e8e488287e6936009cd277f",
   "direct": null,
   "likes": 4,
-  "views": 466
+  "views": 468
  },
  {
   "format": "chat",
@@ -1726,7 +1726,7 @@
   "request_id": "3777f152749d45369615d70567d479b1",
   "direct": null,
   "likes": 0,
-  "views": 218
+  "views": 219
  },
  {
   "format": "jokes",
@@ -1750,7 +1750,7 @@
   "request_id": "69c3a326d6134d7b9bc06519d44d3b73",
   "direct": null,
   "likes": 0,
-  "views": 72
+  "views": 74
  },
  {
   "format": "chat",
@@ -1795,49 +1795,6 @@
   "request_id": "ffbbce35e20e4a5ba3f1e84001e4a2de",
   "direct": null,
   "likes": 1,
-  "views": 218
- },
- {
-  "format": "chat",
-  "topic": "gašenje bojlera i skupa struja",
-  "label": "PORODICA",
-  "text": "",
-  "title": "",
-  "items": [],
-  "slides": [],
-  "chat": [
-   {
-    "from": "Mama",
-    "text": "Ko se kupa u pet popodne po skupoj struji?"
-   },
-   {
-    "from": "Ja",
-    "text": "Ja sam, samo da operem kosu na brzinu."
-   },
-   {
-    "from": "Ćale",
-    "text": "Jesi ugasio bojler pre nego što si ušao?"
-   },
-   {
-    "from": "Ja",
-    "text": "Nisam, zaboravio sam."
-   },
-   {
-    "from": "Ćale",
-    "text": "Oćeš da te ubije ko onog Peru devedeset treće, šta vas uče u toj školi?"
-   },
-   {
-    "from": "Mama",
-    "text": "I ugasi svetlo u hodniku, nismo Rokfeleri."
-   }
-  ],
-  "jokes": [],
-  "caption": "Dva zlatna pravila balkanskog preživljavanja: gasi bojler pre tuširanja i ne pali mašinu pre ponoći. Da li i dalje gasite bojler pred ulazak u kadu? 😂👇",
-  "comment": "Gasite li bojler pred kupanje? 🚿\n\nA) Obavezno, strah je jači od mene\nB) Ne gasim, volim da rizikujem",
-  "as_reel": true,
-  "mode": "relatable",
-  "posted_at": 1797455569,
-  "request_id": "f016db0558d448a39c6436550882a431",
-  "direct": null
+  "views": 224
  }
 ]
