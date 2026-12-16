@@ -1597,7 +1597,7 @@
   "request_id": "9d2e9f292d6848ce8015e274b033d58d",
   "direct": null,
   "likes": 0,
-  "views": 386
+  "views": 390
  },
  {
   "format": "chat",
@@ -1690,7 +1690,7 @@
   "request_id": "b48c1a1b8e8e488287e6936009cd277f",
   "direct": null,
   "likes": 4,
-  "views": 447
+  "views": 453
  },
  {
   "format": "chat",
@@ -1726,7 +1726,7 @@
   "request_id": "3777f152749d45369615d70567d479b1",
   "direct": null,
   "likes": 0,
-  "views": 200
+  "views": 212
  },
  {
   "format": "jokes",
@@ -1748,6 +1748,8 @@
   "mode": "vicevi",
   "posted_at": 1797434044,
   "request_id": "69c3a326d6134d7b9bc06519d44d3b73",
-  "direct": null
+  "direct": null,
+  "likes": 0,
+  "views": 37
  }
 ]
