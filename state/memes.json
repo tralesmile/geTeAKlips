@@ -1750,6 +1750,49 @@
   "request_id": "69c3a326d6134d7b9bc06519d44d3b73",
   "direct": null,
   "likes": 0,
-  "views": 49
+  "views": 37
+ },
+ {
+  "format": "chat",
+  "topic": "polazak na more u tri ujutru",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ćale",
+    "text": "Svi na spavanje, sutra se krece u pola cetiri ujutru"
+   },
+   {
+    "from": "Ja",
+    "text": "Zasto tako rano, smestaj mozemo da preuzmemo tek u dva popodne"
+   },
+   {
+    "from": "Ćale",
+    "text": "Da izbegnemo guzvu na naplatnoj rampi"
+   },
+   {
+    "from": "Mama",
+    "text": "Ja sam vec ustala, moram da ispohujem snicle i skuvam jaja za put"
+   },
+   {
+    "from": "Ćale",
+    "text": "Izlazite ispred zgrade, upalio sam auto da radi u leru"
+   },
+   {
+    "from": "Ja",
+    "text": "Cale tek je ponoc i dvadeset"
+   }
+  ],
+  "jokes": [],
+  "caption": "Svaki odlazak na more sa roditeljima u jednoj slici. U koliko sati vi krecete na put? 😂🚗",
+  "comment": "U koliko krećete na more: u 3 ujutru ⏰ ili kad se probudite 😴?",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797441436,
+  "request_id": "ffbbce35e20e4a5ba3f1e84001e4a2de",
+  "direct": null
  }
 ]

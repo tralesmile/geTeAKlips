@@ -1,5 +1,5 @@
 {
- "updated": 1797437593,
+ "updated": 1797441438,
  "clips": [
   {
    "name": "20261215111844_02_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
@@ -197,15 +197,41 @@
    "duration": null
   },
   {
-   "name": "20261216151347_00_kaicenat_v2959980078_16449.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216151347_00_kaicenat_v2959980078_16449.jpg",
+   "name": "20261216161817_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_0.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216161817_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216161817_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_0.mp4",
+   "made_at": 1797437977,
+   "hook": "Kako je Zile preživeo ovu pucnjavu?",
+   "title": "Zile sam rešio celu ekipu u sekundi",
+   "caption": "Zile u neverovatnoj pucnjavi pogađa sve do zadnjeg metka i ostaje živ! Ko bi ovde izvukao živu glavu?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261216161817_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_0.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216161817_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_0.jpg",
    "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216151347_00_kaicenat_v2959980078_16449.mp4",
-   "made_at": 1797434115,
-   "hook": "Ray surprised Kai Cenat with this gift",
-   "title": "Kai Cenat Reacts To Ray's Insane Birthday Gift",
-   "caption": "Kai Cenat gets shocked after Ray gives him an insane watch during stream! Type W in the comments!",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216161817_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_0.mp4",
+   "made_at": 1797438045,
+   "hook": "Zile uleteo u haos sa Lambom",
+   "title": "Zile izgubio živce zbog auta i haosa",
+   "caption": "Zile je skroz poludeo kad je video šta mu ekipa radi na krovu usred akcije! Kako bi ti reagovao na ovo?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261216171423_00_kaicenat_v2959980078_1184.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216171423_00_kaicenat_v2959980078_1184.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216171423_00_kaicenat_v2959980078_1184.mp4",
+   "made_at": 1797441338,
+   "hook": "Why did Kai Cenat say this live?",
+   "title": "Kai Cenat Explains The Viral Out of Context Clip",
+   "caption": "Kai Cenat reveals the truth behind his viral out of context clip on stream! Did you think it was real?",
    "layout": "irl",
    "duration": null
   }
