@@ -1329,6 +1329,26 @@
       ],
       "result": "ok:2",
       "at": "2026-12-16 22:30"
+    },
+    {
+      "id": "01a27fc4-4960-7d80-8cb3-66eceed37fb6",
+      "streamer": "mireoriginal",
+      "window": [
+        5349,
+        10749
+      ],
+      "result": "ok:2",
+      "at": "2026-12-16 23:21"
+    },
+    {
+      "id": "01a280df-8530-7ae6-b7d0-a05ce58e8c8b",
+      "streamer": "lux27",
+      "window": [
+        0,
+        4055
+      ],
+      "result": "error:audio decode failed: ported together with LTP\n    Last message repeated 3 times\n[aac @ 0x563484174580] Reserved bit set.",
+      "at": "2026-12-16 23:22"
     }
   ],
   "progress": {
@@ -1406,7 +1426,8 @@
     "01a27bb8-b018-7685-8b28-40ed89060629": 3868.0,
     "01a27bcb-26a8-795c-8b5d-bd0e87f61349": 12653.0,
     "01a27937-2d88-760a-87d0-cc13d9928279": 59915.0,
-    "01a27fc4-4960-7d80-8cb3-66eceed37fb6": 16149.0
+    "01a27fc4-4960-7d80-8cb3-66eceed37fb6": 16149.0,
+    "01a280df-8530-7ae6-b7d0-a05ce58e8c8b": 4055.0
   },
   "moments_done": [
     "tw:4107031754",

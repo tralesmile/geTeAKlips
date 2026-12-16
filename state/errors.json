@@ -1540,5 +1540,11 @@
   "source": "post/gtatips",
   "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
   "run": "49868200233"
+ },
+ {
+  "at": 1797463347,
+  "source": "clips/lux27",
+  "message": "stream part: audio decode failed: ported together with LTP\n    Last message repeated 3 times\n[aac @ 0x563484174580] Reserved bit set.\n[aac @ 0x563484174580] Number of bands (31) exceeds limit (12).\n[aist#0:1/aac @ 0x56348412f100] [dec:aac @ 0x5634841592c0] Error submitting packet to decoder: Invalid data found when processing input\n",
+  "run": "49928546043"
  }
 ]
