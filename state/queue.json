@@ -1,5 +1,5 @@
 {
- "updated": 1797434152,
+ "updated": 1797437593,
  "clips": [
   {
    "name": "20261215111844_02_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
@@ -132,19 +132,6 @@
    "duration": null
   },
   {
-   "name": "20261216011156_r_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
-   "streamer": "ljatif",
-   "thumb": null,
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216011156_r_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
-   "made_at": 1797383517,
-   "hook": "Ljatif objasnio dramu oko bačenog telefona",
-   "title": "Ljatif otkrio šta se stvarno desilo sa telefonom",
-   "caption": "Ljatif je konačno ispričao šta se desilo iza kamera kad je Baka bacio telefon. Kako biste vi reagovali na ovo?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261216022335_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216022335_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.jpg",
@@ -167,19 +154,6 @@
    "hook": "Zile brutalno ponizio protivnički klan",
    "title": "Zile napravio haos i izvređao protivnike",
    "caption": "Zile nije ostao dužan rivalima nakon pobede pa ih je potpuno poništio u mikrofon. Kako vam se čini reakcija?",
-   "layout": "split",
-   "duration": null
-  },
-  {
-   "name": "20261216072305_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216072305_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216072305_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
-   "made_at": 1797405921,
-   "hook": "Koliko je novca Zile upravo uzeo",
-   "title": "Zile podelio plen od 2 miliona",
-   "caption": "Zile je napravio potez večeri i uzeo ogromnih 2 miliona plena na strimu! Da li je ovo najbolji trenutak?",
    "layout": "split",
    "duration": null
   },
