@@ -1,5 +1,5 @@
 {
- "updated": 1797459027,
+ "updated": 1797462603,
  "clips": [
   {
    "name": "20261215111844_02_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
@@ -310,6 +310,32 @@
    "hook": "Genije ucenio saigrača za oživljavanje",
    "title": "Genije ucenio saigrača usred meča",
    "caption": "Genije postavio nemoguć uslov saigraču da ga podigne na rampi, a reakcija je hit! Šta biste vi uradili?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261216222833_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_10749.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216222833_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_10749.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216222833_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_10749.mp4",
+   "made_at": 1797460173,
+   "hook": "Zašto svi optužuju Mireta za snajp?",
+   "title": "Mire poludeo na streamu zbog optužbi za snajp",
+   "caption": "Mire izgubio živce na GTA streamu nakon optužbi za snajpovanje! Da li je u pravu ili preteruje?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261216222833_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_10749.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216222833_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_10749.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216222833_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_10749.mp4",
+   "made_at": 1797460237,
+   "hook": "Kako Mire izluđuje policiju u stanici?",
+   "title": "Mire izludeo policajca na ispitivanju u GTA RP",
+   "caption": "Mire pravi policiju budalom tokom ispitivanja u GTA RP i izluđuje inspektora! Kako biste vi reagovali?",
    "layout": "irl",
    "duration": null
   }
