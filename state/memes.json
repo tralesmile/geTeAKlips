@@ -1690,7 +1690,7 @@
   "request_id": "b48c1a1b8e8e488287e6936009cd277f",
   "direct": null,
   "likes": 4,
-  "views": 453
+  "views": 457
  },
  {
   "format": "chat",
@@ -1726,7 +1726,7 @@
   "request_id": "3777f152749d45369615d70567d479b1",
   "direct": null,
   "likes": 0,
-  "views": 212
+  "views": 217
  },
  {
   "format": "jokes",
@@ -1750,6 +1750,6 @@
   "request_id": "69c3a326d6134d7b9bc06519d44d3b73",
   "direct": null,
   "likes": 0,
-  "views": 37
+  "views": 49
  }
 ]
