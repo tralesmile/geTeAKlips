@@ -60,7 +60,11 @@ def _download(cmd, find, tries=3):
 
 
 def download_audio(url, start, end, folder):
-    cmd = ytdlp_base() + kick_fix(url) + ["-f", "bestaudio/worst",
+    # Kick VODs that jump between two CDNs mid-stream break when ffmpeg copies the
+    # audio into .mp4 ("Error parsing ADTS frame header"). The audio is only used
+    # for transcription, so save it as MPEG-TS, which takes the jump fine.
+    ts = ["--hls-use-mpegts"] if "kick.com" in url else []
+    cmd = ytdlp_base() + kick_fix(url) + ts + ["-f", "bestaudio/worst",
                         "--download-sections", f"*{start:.0f}-{end:.0f}",
                         "-o", str(folder / "audio.%(ext)s"), url]
     return _download(cmd, lambda: list(folder.glob("audio.*")))
