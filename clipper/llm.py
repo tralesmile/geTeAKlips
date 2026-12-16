@@ -30,14 +30,15 @@ def gemini_keys():
     return list(dict.fromkeys(k for k in keys if k))
 
 
-_dead_keys = set()     # keys that hit their quota during this run
+_dead_keys = set()     # (key, model) pairs that hit their daily quota this run
+                       # (free quotas are per model, so another model may still work)
 
 
 def gemini_request(body, model, timeout=300):
     """POST generateContent, rotating keys on quota errors. Returns the Response."""
-    keys = [k for k in gemini_keys() if k not in _dead_keys]
+    keys = [k for k in gemini_keys() if (k, model) not in _dead_keys]
     if not keys:
-        raise LLMError("no Gemini key (or all keys out of quota)")
+        raise LLMError(f"no Gemini key (or all keys out of quota for {model})")
     r = None
     for key in keys:
         for attempt in range(2):
@@ -48,7 +49,7 @@ def gemini_request(body, model, timeout=300):
             if r.status_code != 429:
                 return r
             if "PerDay" in r.text or "per day" in r.text.lower() or attempt:
-                _dead_keys.add(key)          # daily quota gone: next key
+                _dead_keys.add((key, model))  # daily quota gone: next key
                 break
             time.sleep(35)                   # per-minute limit: wait once
     return r
@@ -62,7 +63,11 @@ def _gemini(prompt, max_tokens, search, cfg):
         body["tools"] = [{"google_search": {}}]
     last = ""
     for model in models:
-        r = gemini_request(body, model)
+        try:
+            r = gemini_request(body, model)
+        except LLMError as e:
+            last = str(e)
+            continue                                        # this model's quota is used up
         if r.status_code >= 400:
             last = f"{model} {r.status_code}: {r.text[:200]}"
             continue                                        # try the next model
