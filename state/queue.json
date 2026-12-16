@@ -1,5 +1,5 @@
 {
- "updated": 1797454756,
+ "updated": 1797455571,
  "clips": [
   {
    "name": "20261215111844_02_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
@@ -132,19 +132,6 @@
    "duration": null
   },
   {
-   "name": "20261216022335_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216022335_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216022335_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.mp4",
-   "made_at": 1797387877,
-   "hook": "Zile sam rešio šestoricu u sekundi",
-   "title": "Zile sam poubijao ceo protivnički klan",
-   "caption": "Zile je sam poslagao šestoricu i napravio potpunu dominaciju na serveru. Da li je ovo trenutno najbolji moment?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261216022335_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216022335_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.jpg",
@@ -272,19 +259,6 @@
    "title": "Dom Reacts to Mariah Carey Lawsuit Backfire",
    "caption": "Dom explains how a 20 million dollar lawsuit completely backfired on stream. Did Mariah Carey win fair and square?",
    "layout": "irl",
-   "duration": null
-  },
-  {
-   "name": "20261216184244_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_49115.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216184244_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_49115.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216184244_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_49115.mp4",
-   "made_at": 1797446610,
-   "hook": "Genije pokazao samo 50 koraka danas",
-   "title": "Genije šokirao sve brojem koraka u mesec dana",
-   "caption": "Genije shows his health app step count live on stream and shocks everyone with his monthly steps. How many steps do you make?",
-   "layout": "split",
    "duration": null
   },
   {

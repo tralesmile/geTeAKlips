@@ -1796,5 +1796,48 @@
   "direct": null,
   "likes": 1,
   "views": 218
+ },
+ {
+  "format": "chat",
+  "topic": "gašenje bojlera i skupa struja",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Ko se kupa u pet popodne po skupoj struji?"
+   },
+   {
+    "from": "Ja",
+    "text": "Ja sam, samo da operem kosu na brzinu."
+   },
+   {
+    "from": "Ćale",
+    "text": "Jesi ugasio bojler pre nego što si ušao?"
+   },
+   {
+    "from": "Ja",
+    "text": "Nisam, zaboravio sam."
+   },
+   {
+    "from": "Ćale",
+    "text": "Oćeš da te ubije ko onog Peru devedeset treće, šta vas uče u toj školi?"
+   },
+   {
+    "from": "Mama",
+    "text": "I ugasi svetlo u hodniku, nismo Rokfeleri."
+   }
+  ],
+  "jokes": [],
+  "caption": "Dva zlatna pravila balkanskog preživljavanja: gasi bojler pre tuširanja i ne pali mašinu pre ponoći. Da li i dalje gasite bojler pred ulazak u kadu? 😂👇",
+  "comment": "Gasite li bojler pred kupanje? 🚿\n\nA) Obavezno, strah je jači od mene\nB) Ne gasim, volim da rizikujem",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797455569,
+  "request_id": "f016db0558d448a39c6436550882a431",
+  "direct": null
  }
 ]
