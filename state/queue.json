@@ -1,5 +1,5 @@
 {
- "updated": 1797383400,
+ "updated": 1797386999,
  "clips": [
   {
    "name": "20261214173418_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_41357.mp4",
@@ -232,6 +232,19 @@
    "hook": "Kako je Ziletov lik pao ovde?",
    "title": "Zile poludeo kad je lik pao sa zgrade",
    "caption": "Zile nije mogao da veruje šta se desilo kad je lik pao sa zgrade usred akcije! Da li je ovo najveći fejl?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261216011156_r_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
+   "streamer": "ljatif",
+   "thumb": null,
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216011156_r_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
+   "made_at": 1797383517,
+   "hook": "Ljatif objasnio dramu oko bačenog telefona",
+   "title": "Ljatif otkrio šta se stvarno desilo sa telefonom",
+   "caption": "Ljatif je konačno ispričao šta se desilo iza kamera kad je Baka bacio telefon. Kako biste vi reagovali na ovo?",
    "layout": "split",
    "duration": null
   }
