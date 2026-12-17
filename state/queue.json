@@ -1,19 +1,6 @@
 {
- "updated": 1797516816,
+ "updated": 1797520777,
  "clips": [
-  {
-   "name": "20261216022335_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216022335_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216022335_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.mp4",
-   "made_at": 1797387985,
-   "hook": "Zile brutalno ponizio protivnički klan",
-   "title": "Zile napravio haos i izvređao protivnike",
-   "caption": "Zile nije ostao dužan rivalima nakon pobede pa ih je potpuno poništio u mikrofon. Kako vam se čini reakcija?",
-   "layout": "split",
-   "duration": null
-  },
   {
    "name": "20261216141303_00_kaicenat_v2959980078_583.mp4",
    "streamer": "kaicenat",
@@ -171,19 +158,6 @@
    "duration": null
   },
   {
-   "name": "20261216231958_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_5349.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216231958_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_5349.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216231958_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_5349.mp4",
-   "made_at": 1797463262,
-   "hook": "Da li Mire stvarno botuje preglede?",
-   "title": "Mire progovorio o lažnim optužbama za botovanje",
-   "caption": "Mire je konačno otvorio dušu i otkrio ko mu zapravo smešta botove na kanalu! Šta vi mislite o ovome?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261216231958_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_5349.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216231958_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_5349.jpg",
@@ -258,6 +232,45 @@
    "hook": "Zile se surovo osvetio za pljacku",
    "title": "Zile se brutalno osvetio celom klanu",
    "caption": "Zile ulovio rivala koji ga je napao dok su spavali pa mu odrzao brutalnu lekciju na serveru! Ko je ovde u pravu?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217141705_00_kaicenat_clip2897244284_18.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217141705_00_kaicenat_clip2897244284_18.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217141705_00_kaicenat_clip2897244284_18.mp4",
+   "made_at": 1797517088,
+   "hook": "Kai Cenat was NOT expecting this",
+   "title": "Kai Cenat Loses His Mind Playing GTA 6",
+   "caption": "Kai Cenat has the craziest reaction to this hilarious GTA 6 discovery. What would you do here?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261217143008_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217143008_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217143008_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.mp4",
+   "made_at": 1797517922,
+   "hook": "Zašto Genije preti izbacivanjem novog videa?",
+   "title": "Genije pobesneo na strimu i postavio ultimatum!",
+   "caption": "Genije je dao jasan rok i zapretio novim videoma ako ga odmah ne unbanuju. Šta vi mislite o ovome?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217143008_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217143008_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217143008_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.mp4",
+   "made_at": 1797518022,
+   "hook": "Kako je Genije uspeo ovo da napravi?",
+   "title": "Genije napravio opšti haos sa automobilima!",
+   "caption": "Genije nije mogao da veruje šta se upravo dogodilo sa automobilima tokom strima. Da li ste ikada videli ovakav fail?",
    "layout": "split",
    "duration": null
   }

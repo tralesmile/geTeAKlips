@@ -1840,6 +1840,28 @@
   "request_id": "bb6a820b053345ec9d647c1f0912891e",
   "direct": null,
   "likes": 1,
-  "views": 187
+  "views": 185
+ },
+ {
+  "format": "jokes",
+  "topic": "balkanski kratki vicevi za smeh",
+  "label": "VICEVI",
+  "text": "",
+  "title": "4 kratka vica za danas, treci me sahranio",
+  "items": [],
+  "slides": [],
+  "chat": [],
+  "jokes": [
+   "Zaustavlja policajac vozača u 2 ujutru:\n- Gde ste krenuli u ovo doba?\nVozač:\n- Na predavanje o štetnosti alkohola i kasnog izlaska.\nPolicajac:\n- U 2 ujutru?! Ko drži to predavanje?\nVozač:\n- Moja žena, čim uđem u kuću.",
+   "Doktor kaže ćaletu:\n- Morate izbegavati sve što vam pravi stres i diže pritisak.\nĆale:\n- Doktore, je l' to znači da promenim ženu ili samo da ukinem wifi u kući?",
+   "Pita baba Pericu:\n- Perice, kako ide u školi?\nPerica:\n- Isto kao u Zadruzi, baba.\nBaba:\n- Kako to?\nPerica:\n- Svi sedimo u jednoj sobi, deremo se i niko ništa ne radi.",
+   "Ulazi lik u taksi i viče:\n- Do kuće, brzo!\nTaksista dā gas i pita:\n- Šta je bilo, je l' hitno?!\nLik:\n- Jeste, ako ne stignem pre žene, poješće mi poslednje parče pečenja iz frižidera!"
+  ],
+  "caption": "Dnevna doza balkanskog humora! Koji vic vam je omiljeni? Pošaljite kumu da se nasmeje 😂👇",
+  "comment": "Glasajte u komentarima: koji vas je najviše nasmejao, 1, 2, 3 ili 4? 💬👇",
+  "mode": "vicevi",
+  "posted_at": 1797520457,
+  "request_id": "4e57690b443c47929297f708270f71b1",
+  "direct": null
  }
 ]
