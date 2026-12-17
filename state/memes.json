@@ -1597,7 +1597,7 @@
   "request_id": "9d2e9f292d6848ce8015e274b033d58d",
   "direct": null,
   "likes": 0,
-  "views": 404
+  "views": 405
  },
  {
   "format": "chat",
@@ -1690,7 +1690,7 @@
   "request_id": "b48c1a1b8e8e488287e6936009cd277f",
   "direct": null,
   "likes": 4,
-  "views": 485
+  "views": 488
  },
  {
   "format": "chat",
@@ -1750,7 +1750,7 @@
   "request_id": "69c3a326d6134d7b9bc06519d44d3b73",
   "direct": null,
   "likes": 0,
-  "views": 87
+  "views": 89
  },
  {
   "format": "chat",
@@ -1840,7 +1840,7 @@
   "request_id": "bb6a820b053345ec9d647c1f0912891e",
   "direct": null,
   "likes": 1,
-  "views": 188
+  "views": 189
  },
  {
   "format": "jokes",
@@ -1864,45 +1864,6 @@
   "request_id": "4e57690b443c47929297f708270f71b1",
   "direct": null,
   "likes": 0,
-  "views": 24
- },
- {
-  "format": "chat",
-  "topic": "prazna ambalaža u frižideru",
-  "label": "PORODICA",
-  "text": "",
-  "title": "",
-  "items": [],
-  "slides": [],
-  "chat": [
-   {
-    "from": "Mama",
-    "text": "Ko je vratio prazan karton mleka u frizider?"
-   },
-   {
-    "from": "Brat",
-    "text": "Ostala je jedna kap pa sam ostavio da ima."
-   },
-   {
-    "from": "Mama",
-    "text": "A flasa soka sa dva gutljaja na dnu?"
-   },
-   {
-    "from": "Ćale",
-    "text": "To sam ja ostavio da frizider ne izgleda prazno kad se otvori."
-   },
-   {
-    "from": "Baba",
-    "text": "I nemojte bacati tu flasu treba mi na jesen za kuvani paradajz."
-   }
-  ],
-  "jokes": [],
-  "caption": "Balkanski frižider u kom nikad ništa nije skroz prazno ali nemaš šta da popiješ. Ko kod vas ostavlja 'jedan gutljaj da ima'? 😂",
-  "comment": "Ko je najveći krivac za ovo u vašoj kući? 🥛 ili 🧃",
-  "as_reel": true,
-  "mode": "relatable",
-  "posted_at": 1797527565,
-  "request_id": "9b494a5aa3824112849b998db7afbacc",
-  "direct": null
+  "views": 29
  }
 ]
