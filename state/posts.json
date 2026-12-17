@@ -5702,60 +5702,24 @@
   "links": {}
  },
  {
-  "name": "20261217194105_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_10463.mp4",
-  "request_id": "4adaf7b27c67439a946e902dbe22b7cc",
-  "posted_at": 1797538243,
-  "streamer": "zile",
-  "hook": "Zile pogodio nulu za 40 miliona",
-  "title": "Zile pogodio nulu i uzeo 40 miliona!",
-  "layout": "split",
+  "name": "top3_kai_20261217.mp4",
+  "request_id": "832dbb0d1a434f879b94b20334ada355",
+  "posted_at": 1797538448,
+  "streamer": "top3-kai",
+  "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 17.12. #shorts",
+  "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 17.12. #shorts",
+  "layout": "top3",
   "source": null,
   "platforms": [
-   "tiktok"
+   "youtube"
   ],
-  "hook_style": "A",
+  "hook_style": null,
   "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
+  "profile": null,
+  "user": null,
   "direct": null,
-  "links": {}
- },
- {
-  "name": "20261217171348_00_kaicenat_clip1045309923_6.mp4",
-  "request_id": "778a5efa2fc24ebca6f590a4305e3ab7",
-  "posted_at": 1797538331,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat reacts to Ray's insane gift",
-  "title": "Kai Cenat Shocked By Ray's Insane Gift on GTA 6 Stream",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "kai",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261216182531_06_dom_01a25922-1aa8-726a-9f23-872069ec5a20_0.mp4",
-  "request_id": "60ceef03542346ce814c23ad8a686a07",
-  "posted_at": 1797538392,
-  "streamer": "dom",
-  "hook": "Dom exposes Taylor Swift secret deal",
-  "title": "Dom Uncovers Bizarre Taylor Swift Rabbit Hole",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "dom",
-  "user": "dom",
-  "direct": null,
-  "links": {}
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=ndvA0F6gzx8"
+  }
  }
 ]
