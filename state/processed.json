@@ -1349,6 +1349,16 @@
       ],
       "result": "error:audio decode failed: ported together with LTP\n    Last message repeated 3 times\n[aac @ 0x563484174580] Reserved bit set.",
       "at": "2026-12-16 23:22"
+    },
+    {
+      "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
+      "streamer": "zile",
+      "window": [
+        26663,
+        32063
+      ],
+      "result": "ok:2",
+      "at": "2026-12-17 01:27"
     }
   ],
   "progress": {
@@ -1427,7 +1437,8 @@
     "01a27bcb-26a8-795c-8b5d-bd0e87f61349": 12653.0,
     "01a27937-2d88-760a-87d0-cc13d9928279": 59915.0,
     "01a27fc4-4960-7d80-8cb3-66eceed37fb6": 16149.0,
-    "01a280df-8530-7ae6-b7d0-a05ce58e8c8b": 4055.0
+    "01a280df-8530-7ae6-b7d0-a05ce58e8c8b": 4055.0,
+    "01a27f89-20d8-74f3-bbe2-53d81db6d5f4": 32063.0
   },
   "moments_done": [
     "tw:4107031754",
