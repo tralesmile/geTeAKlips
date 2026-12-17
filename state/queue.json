@@ -1,5 +1,5 @@
 {
- "updated": 1797469822,
+ "updated": 1797471939,
  "clips": [
   {
    "name": "20261215171541_00_kaicenat_clip2872586537_7.mp4",
@@ -272,6 +272,32 @@
    "title": "Kai Cenat Gets Totally Pranked in GTA 6",
    "caption": "Kai Cenat thought he had the right car in GTA 6 until this happened. Did you see that coming?",
    "layout": "gameplay",
+   "duration": null
+  },
+  {
+   "name": "20261217012338_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217012338_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217012338_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.mp4",
+   "made_at": 1797470703,
+   "hook": "Zile i Ljatif napravili haos na strimu",
+   "title": "Zile i Ljatif u žestokoj drami na strimu",
+   "caption": "Zile i Ljatif u zestokoj raspravi na strimu oko kamere i novog izgleda. Ko je u pravu?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217012338_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217012338_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217012338_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.mp4",
+   "made_at": 1797470839,
+   "hook": "Zile podivljao jer su mu uništili Lambo",
+   "title": "Zile ostao bez besnog auta u GTA 6",
+   "caption": "Zile i ekipa u GTA 6 akciji kada su mu unistili besni Lambo na strimu. Da li biste se iznervirali?",
+   "layout": "split",
    "duration": null
   }
  ]
