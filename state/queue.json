@@ -1,5 +1,5 @@
 {
- "updated": 1797466270,
+ "updated": 1797469822,
  "clips": [
   {
    "name": "20261215171541_00_kaicenat_clip2872586537_7.mp4",
@@ -259,6 +259,19 @@
    "title": "Mire odbija da vozi besnu mašinu u garažu",
    "caption": "Mire dobio ključeve od auta ali nastao je totalni haos u sekundi! Da li biste vi prihvatili ključeve?",
    "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217001348_00_kaicenat_v2959980078_12945.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217001348_00_kaicenat_v2959980078_12945.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217001348_00_kaicenat_v2959980078_12945.mp4",
+   "made_at": 1797466524,
+   "hook": "Kai Cenat gets pranked in GTA 6",
+   "title": "Kai Cenat Gets Totally Pranked in GTA 6",
+   "caption": "Kai Cenat thought he had the right car in GTA 6 until this happened. Did you see that coming?",
+   "layout": "gameplay",
    "duration": null
   }
  ]
