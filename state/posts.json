@@ -5527,5 +5527,44 @@
   "user": "default",
   "direct": null,
   "links": {}
+ },
+ {
+  "name": "20261216212648_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.mp4",
+  "request_id": "08b84ff4fc1b484ca049b6bdc767ba19",
+  "posted_at": 1797516721,
+  "streamer": "genije",
+  "hook": "Za\u0161to Genije masovno banuje ljude sa strima?",
+  "title": "Genije poludeo na streamu zbog pitanja o Tvajsu",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261217131322_00_kaicenat_clip4156862226_1.mp4",
+  "request_id": "6a9b7f391ea94dbd9963e5c6c15f4b5c",
+  "posted_at": 1797516809,
+  "streamer": "kaicenat",
+  "hook": "Did Kai Cenat really lose to AI?",
+  "title": "Kai Cenat Can't Believe This GTA 6 NPC",
+  "layout": "irl",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {}
  }
 ]
