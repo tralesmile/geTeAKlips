@@ -1,5 +1,5 @@
 {
- "updated": 1797542305,
+ "updated": 1797544685,
  "clips": [
   {
    "name": "20261216141303_00_kaicenat_v2959980078_583.mp4",
@@ -246,6 +246,58 @@
    "title": "Kai Cenat Can't Stop Watching The GTA 6 Trailer",
    "caption": "Kai Cenat is completely obsessed with GTA 6 and had to rewatch it back to back. How many times have you watched it?",
    "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261217211846_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_5063.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217211846_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_5063.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217211846_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_5063.mp4",
+   "made_at": 1797542422,
+   "hook": "Zile objasnio kako Balkanci jedu",
+   "title": "Zile objasnio kako Balkanci jedu u GTA 6",
+   "caption": "Zile objasnio strancima kako Balkanci jedu u GTA 6 i zašto spavamo sa paradajzom. Šta vi najviše jedete?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217211846_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_5063.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217211846_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_5063.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217211846_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_5063.mp4",
+   "made_at": 1797542507,
+   "hook": "Zile podelio 20 miliona svojoj ekipi",
+   "title": "Zile podelio 20 miliona ekipi u GTA 6",
+   "caption": "Zile u GTA 6 objasnio koliko je miliona dao svojoj ekipi dok ostali daju sitniš. Da li bi vi podelili pare sa ekipom?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217213134_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_27515.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217213134_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_27515.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217213134_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_27515.mp4",
+   "made_at": 1797543144,
+   "hook": "Koliko para duguju Geniju za platu",
+   "title": "Genije otkrio koliko mu para duguju za platu",
+   "caption": "Genije tek sad skontao da mu nisu isplatili platu još od februara i ostao u šoku. Koliko vama najviše duguju?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217213134_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_27515.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217213134_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_27515.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217213134_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_27515.mp4",
+   "made_at": 1797543195,
+   "hook": "Zašto Genije želi da kupi magarca",
+   "title": "Genije u šoku zbog cene magarećeg mleka",
+   "caption": "Genije saznao koliko zapravo košta magareće mleko i odmah smislio novi biznis plan. Da li biste probali ovo?",
+   "layout": "split",
    "duration": null
   }
  ]
