@@ -1,5 +1,5 @@
 {
- "updated": 1797534789,
+ "updated": 1797538399,
  "clips": [
   {
    "name": "20261216141303_00_kaicenat_v2959980078_583.mp4",
@@ -77,19 +77,6 @@
    "title": "Dom Reacts to Crazy Mother Prison Swap",
    "caption": "Dom reacts to a real life GTA 6 style prison escape where a mom swapped clothes with her daughter. Would you notice?",
    "layout": "irl",
-   "duration": null
-  },
-  {
-   "name": "20261216182531_06_dom_01a25922-1aa8-726a-9f23-872069ec5a20_0.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216182531_06_dom_01a25922-1aa8-726a-9f23-872069ec5a20_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216182531_06_dom_01a25922-1aa8-726a-9f23-872069ec5a20_0.mp4",
-   "made_at": 1797445813,
-   "hook": "Dom exposes Taylor Swift secret deal",
-   "title": "Dom Uncovers Bizarre Taylor Swift Rabbit Hole",
-   "caption": "Dom goes down a massive rabbit hole while taking a break from GTA 6. What do you think is going on behind the scenes?",
-   "layout": "split",
    "duration": null
   },
   {
@@ -223,16 +210,42 @@
    "duration": null
   },
   {
-   "name": "20261217171348_00_kaicenat_clip1045309923_6.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217171348_00_kaicenat_clip1045309923_6.jpg",
+   "name": "20261217194105_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_10463.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217194105_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_10463.jpg",
    "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217171348_00_kaicenat_clip1045309923_6.mp4",
-   "made_at": 1797527706,
-   "hook": "Kai Cenat reacts to Ray's insane gift",
-   "title": "Kai Cenat Shocked By Ray's Insane Gift on GTA 6 Stream",
-   "caption": "Kai Cenat has the ultimate reaction to Ray's wild gift during the GTA 6 stream session. Would you keep this?",
-   "layout": "irl",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217194105_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_10463.mp4",
+   "made_at": 1797536585,
+   "hook": "Zile opet uzeo milione na ruletu",
+   "title": "Zile opet uzeo milione za stolom!",
+   "caption": "Zile nastavlja da dominira i uzima milione opet za stolom! Da li je ovo čista sreća ili znanje?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217195401_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_32915.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217195401_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_32915.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217195401_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_32915.mp4",
+   "made_at": 1797537322,
+   "hook": "Zašto Genije preti likovanjem uživo?",
+   "title": "Genije preti likovanjem zbog donacije na strimu",
+   "caption": "Genije zapretio gledaocu da će likovati sve ako pošalje još jedan sab! Šta mislite šta krije?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217195401_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_32915.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217195401_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_32915.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217195401_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_32915.mp4",
+   "made_at": 1797537434,
+   "hook": "Genije očitao lekciju toxic četu",
+   "title": "Genije pobesneo na gledaoce zbog drame u četu",
+   "caption": "Genije je poludeo zbog ponašanja gledalaca u četu i očitao im lekciju uživo na strimu. Ko je u pravu?",
+   "layout": "split",
    "duration": null
   }
  ]
