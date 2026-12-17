@@ -1,32 +1,6 @@
 {
- "updated": 1797495574,
+ "updated": 1797509980,
  "clips": [
-  {
-   "name": "20261215213010_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_31136.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215213010_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_31136.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215213010_00_zile_01a27504-5d30-7710-aa19-275ab60b9105_31136.mp4",
-   "made_at": 1797370320,
-   "hook": "Koliko je Zile uzeo iz banke?",
-   "title": "Zile i ekipa napravili haos u banci za 300 miliona",
-   "caption": "Zile i ekipa upali u banku i napravili treći svetski rat za 300 miliona! Kako biste vi izvukli pare?",
-   "layout": "split",
-   "duration": null
-  },
-  {
-   "name": "20261215213010_01_zile_01a27504-5d30-7710-aa19-275ab60b9105_31136.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215213010_01_zile_01a27504-5d30-7710-aa19-275ab60b9105_31136.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261215213010_01_zile_01a27504-5d30-7710-aa19-275ab60b9105_31136.mp4",
-   "made_at": 1797370444,
-   "hook": "Kako je Ziletov lik pao ovde?",
-   "title": "Zile poludeo kad je lik pao sa zgrade",
-   "caption": "Zile nije mogao da veruje šta se desilo kad je lik pao sa zgrade usred akcije! Da li je ovo najveći fejl?",
-   "layout": "split",
-   "duration": null
-  },
   {
    "name": "20261216022335_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_7253.mp4",
    "streamer": "zile",
@@ -145,19 +119,6 @@
    "duration": null
   },
   {
-   "name": "20261216184244_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_49115.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216184244_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_49115.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216184244_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_49115.mp4",
-   "made_at": 1797446651,
-   "hook": "Genije šokiran cenom steka u restoranu",
-   "title": "Genije pao u šok kad je video račun",
-   "caption": "Genije reveals the crazy restaurant bill live on stream and breaks down the food prices. Is this too expensive?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261216211300_00_kaicenat_v2959980078_1097.mp4",
    "streamer": "kaicenat",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216211300_00_kaicenat_v2959980078_1097.jpg",
@@ -249,19 +210,6 @@
    "duration": null
   },
   {
-   "name": "20261217001348_00_kaicenat_v2959980078_12945.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217001348_00_kaicenat_v2959980078_12945.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217001348_00_kaicenat_v2959980078_12945.mp4",
-   "made_at": 1797466524,
-   "hook": "Kai Cenat gets pranked in GTA 6",
-   "title": "Kai Cenat Gets Totally Pranked in GTA 6",
-   "caption": "Kai Cenat thought he had the right car in GTA 6 until this happened. Did you see that coming?",
-   "layout": "gameplay",
-   "duration": null
-  },
-  {
    "name": "20261217012338_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217012338_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.jpg",
@@ -284,6 +232,32 @@
    "hook": "Zile podivljao jer su mu uništili Lambo",
    "title": "Zile ostao bez besnog auta u GTA 6",
    "caption": "Zile i ekipa u GTA 6 akciji kada su mu unistili besni Lambo na strimu. Da li biste se iznervirali?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217085349_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217085349_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217085349_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
+   "made_at": 1797497722,
+   "hook": "Gde je nestalo 50 miliona",
+   "title": "Zile ostao bez 50 miliona na stolu!",
+   "caption": "Zile i ekipa su saznali da je 50 miliona ostalo na stolu usred akcije. Da li biste vi poludeli?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217085349_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217085349_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217085349_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
+   "made_at": 1797497777,
+   "hook": "Zile podivljao usred gejma",
+   "title": "Zile DOŽIVEO SLOM usred gejminga!",
+   "caption": "Zile je potpuno izgubio živce tokom meča i napravio haos na strimu. Da li razumete njegovu reakciju?",
    "layout": "split",
    "duration": null
   }

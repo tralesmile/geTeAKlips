@@ -1795,6 +1795,49 @@
   "request_id": "ffbbce35e20e4a5ba3f1e84001e4a2de",
   "direct": null,
   "likes": 1,
-  "views": 249
+  "views": 235
+ },
+ {
+  "format": "chat",
+  "topic": "gasenje bojlera pred kupanje",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Usao sam u kupatilo"
+   },
+   {
+    "from": "Mama",
+    "text": "Jesi li ugasio bojler"
+   },
+   {
+    "from": "Ja",
+    "text": "Nisam"
+   },
+   {
+    "from": "Ćale",
+    "text": "Ne pipaj nista izlazi napolje odmah"
+   },
+   {
+    "from": "Baba",
+    "text": "Komsijinog malog je tako udarila struja iz fena"
+   },
+   {
+    "from": "Ja",
+    "text": "Ljudi samo sam usao da operem ruke"
+   }
+  ],
+  "jokes": [],
+  "caption": "Bojler na Balkanu ima status nuklearnog reaktora. Da li i kod vas gase bojler pre svakog ulaska u kupatilo? 😂🚿",
+  "comment": "Da li gasite bojler dok se tuširate? ⚡ Da ili ❌ Ne",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797509661,
+  "request_id": "bb6a820b053345ec9d647c1f0912891e",
+  "direct": null
  }
 ]

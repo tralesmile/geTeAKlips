@@ -1546,5 +1546,17 @@
   "source": "clips/lux27",
   "message": "stream part: audio decode failed: ported together with LTP\n    Last message repeated 3 times\n[aac @ 0x563484174580] Reserved bit set.\n[aac @ 0x563484174580] Number of bands (31) exceeds limit (12).\n[aist#0:1/aac @ 0x56348412f100] [dec:aac @ 0x5634841592c0] Error submitting packet to decoder: Invalid data found when processing input\n",
   "run": "49928546043"
+ },
+ {
+  "at": 1797509978,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: Gemini failed: gemini-3.5-flash-lite 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this erro | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "50049460972"
+ },
+ {
+  "at": 1797509978,
+  "source": "post/gtatips",
+  "message": "all AI providers failed: gemini: Gemini failed: gemini-3.5-flash-lite 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this erro | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "50049460972"
  }
 ]
