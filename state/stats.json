@@ -1,58 +1,6 @@
 {
- "updated": 1797516781,
+ "updated": 1797517087,
  "posts": [
-  {
-   "name": "20261209152055_00_mireoriginal_01a23c9a-1688-702d-9ccb-76c76ad4612a_0.mp4",
-   "request_id": "4414e2bd2ce244f3892743cd1bd7a2d8",
-   "posted_at": 1796911897,
-   "streamer": "mireoriginal",
-   "hook": "Mire cenjka 15 stolova, nema milosti",
-   "title": "Mire se cenjka oko 15 stolova i cena samo raste | Mire",
-   "layout": "split",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 1058,
-     "likes": 8,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 1058,
-   "likes": 8,
-   "comments": 1,
-   "shares": 0
-  },
-  {
-   "name": "20261209181049_00_kaicenat_clip355618626_0.mp4",
-   "request_id": "9f7434819423479fb670388ca4ec0f64",
-   "posted_at": 1796911983,
-   "streamer": "kaicenat",
-   "hook": "Kai Cenat announces a Marvel marathon",
-   "title": "Kai Cenat Announces the Marvel Movie Marathon Lineup",
-   "layout": "split",
-   "source": "twitch-clip",
-   "platforms": [
-    "tiktok"
-   ],
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 210,
-     "likes": 2,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 210,
-   "likes": 2,
-   "comments": 1,
-   "shares": 0
-  },
   {
    "name": "20261209152055_01_mireoriginal_01a23c9a-1688-702d-9ccb-76c76ad4612a_0.mp4",
    "request_id": "f3de60b6170a460d9bef27af20316699",
@@ -623,13 +571,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 33581,
+     "views": 33583,
      "likes": 860,
      "comments": 4,
      "shares": 27
     }
    },
-   "views": 33581,
+   "views": 33583,
    "likes": 860,
    "comments": 4,
    "shares": 27
@@ -685,13 +633,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 5975,
+     "views": 5977,
      "likes": 47,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 5975,
+   "views": 5977,
    "likes": 47,
    "comments": 1,
    "shares": 1
@@ -747,13 +695,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 3926,
+     "views": 3933,
      "likes": 33,
      "comments": 2,
      "shares": 3
     }
    },
-   "views": 3926,
+   "views": 3933,
    "likes": 33,
    "comments": 2,
    "shares": 3
@@ -1988,13 +1936,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 422,
+     "views": 423,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 422,
+   "views": 423,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -2050,13 +1998,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 208,
+     "views": 209,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 208,
+   "views": 209,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -2143,13 +2091,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 254,
+     "views": 255,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 254,
+   "views": 255,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -2238,13 +2186,13 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 817,
+     "views": 832,
      "likes": 10,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 817,
+   "views": 832,
    "likes": 10,
    "comments": 0,
    "shares": 0
@@ -2393,13 +2341,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 211,
+     "views": 248,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 211,
+   "views": 248,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -2424,15 +2372,84 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 111,
+     "views": 123,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 111,
+   "views": 123,
    "likes": 0,
    "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261216212648_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.mp4",
+   "request_id": "08b84ff4fc1b484ca049b6bdc767ba19",
+   "posted_at": 1797516721,
+   "streamer": "genije",
+   "hook": "Za\u0161to Genije masovno banuje ljude sa strima?",
+   "title": "Genije poludeo na streamu zbog pitanja o Tvajsu",
+   "layout": "irl",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "B",
+   "recycled_from": null,
+   "profile": "balkan2",
+   "user": "default",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 3,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 3,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261217131322_00_kaicenat_clip4156862226_1.mp4",
+   "request_id": "6a9b7f391ea94dbd9963e5c6c15f4b5c",
+   "posted_at": 1797516809,
+   "streamer": "kaicenat",
+   "hook": "Did Kai Cenat really lose to AI?",
+   "title": "Kai Cenat Can't Believe This GTA 6 NPC",
+   "layout": "irl",
+   "source": "twitch-clip",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "hook_style": "B",
+   "recycled_from": null,
+   "profile": "kai",
+   "user": "kai",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "youtube": {
+     "views": 10,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    },
+    "tiktok": {
+     "views": 18,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 28,
+   "likes": 0,
+   "comments": 2,
    "shares": 0
   }
  ]
