@@ -1,5 +1,5 @@
 {
- "updated": 1797524010,
+ "updated": 1797527567,
  "clips": [
   {
    "name": "20261216141303_00_kaicenat_v2959980078_583.mp4",
@@ -210,19 +210,6 @@
    "duration": null
   },
   {
-   "name": "20261217141705_00_kaicenat_clip2897244284_18.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217141705_00_kaicenat_clip2897244284_18.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217141705_00_kaicenat_clip2897244284_18.mp4",
-   "made_at": 1797517088,
-   "hook": "Kai Cenat was NOT expecting this",
-   "title": "Kai Cenat Loses His Mind Playing GTA 6",
-   "caption": "Kai Cenat has the craziest reaction to this hilarious GTA 6 discovery. What would you do here?",
-   "layout": "irl",
-   "duration": null
-  },
-  {
    "name": "20261217143008_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.mp4",
    "streamer": "genije",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217143008_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.jpg",
@@ -246,6 +233,32 @@
    "title": "Genije napravio opšti haos sa automobilima!",
    "caption": "Genije nije mogao da veruje šta se upravo dogodilo sa automobilima tokom strima. Da li ste ikada videli ovakav fail?",
    "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261217165801_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217165801_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217165801_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.mp4",
+   "made_at": 1797526730,
+   "hook": "Mire osvojio 50 spinova na slotu",
+   "title": "Mire uzeo 50 spinova na slotu, totalno ludilo",
+   "caption": "Mire poludeo na lajvu kad je ubo 50 spinova na slotu! Da li vi verujete u dobitak na aparatima?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261217165801_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217165801_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217165801_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.mp4",
+   "made_at": 1797526775,
+   "hook": "Mire raskrinkao lažne balkanske servere",
+   "title": "Mire objasnio najveću prevaru balkanskih servera",
+   "caption": "Mire bez dlake na jeziku objasnio kako balkanski serveri uzimaju pare igračima. Koji server pamtite?",
+   "layout": "irl",
    "duration": null
   }
  ]

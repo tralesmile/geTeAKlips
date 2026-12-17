@@ -1865,5 +1865,44 @@
   "direct": null,
   "likes": 0,
   "views": 24
+ },
+ {
+  "format": "chat",
+  "topic": "prazna ambalaža u frižideru",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Ko je vratio prazan karton mleka u frizider?"
+   },
+   {
+    "from": "Brat",
+    "text": "Ostala je jedna kap pa sam ostavio da ima."
+   },
+   {
+    "from": "Mama",
+    "text": "A flasa soka sa dva gutljaja na dnu?"
+   },
+   {
+    "from": "Ćale",
+    "text": "To sam ja ostavio da frizider ne izgleda prazno kad se otvori."
+   },
+   {
+    "from": "Baba",
+    "text": "I nemojte bacati tu flasu treba mi na jesen za kuvani paradajz."
+   }
+  ],
+  "jokes": [],
+  "caption": "Balkanski frižider u kom nikad ništa nije skroz prazno ali nemaš šta da popiješ. Ko kod vas ostavlja 'jedan gutljaj da ima'? 😂",
+  "comment": "Ko je najveći krivac za ovo u vašoj kući? 🥛 ili 🧃",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797527565,
+  "request_id": "9b494a5aa3824112849b998db7afbacc",
+  "direct": null
  }
 ]

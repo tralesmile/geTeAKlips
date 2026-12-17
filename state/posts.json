@@ -5624,5 +5624,24 @@
   "user": "default",
   "direct": null,
   "links": {}
+ },
+ {
+  "name": "20261217141705_00_kaicenat_clip2897244284_18.mp4",
+  "request_id": "5dcd98e66a66467dbbfbd0bf5f736588",
+  "posted_at": 1797527456,
+  "streamer": "kaicenat",
+  "hook": "Kai Cenat was NOT expecting this",
+  "title": "Kai Cenat Loses His Mind Playing GTA 6",
+  "layout": "irl",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {}
  }
 ]
