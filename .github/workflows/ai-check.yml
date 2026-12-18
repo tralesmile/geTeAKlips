@@ -28,6 +28,17 @@ jobs:
           for m in llm.GEMINI_MODELS:
               r = llm.gemini_request(body, m, timeout=60)
               print(m, r.status_code, (llm.reply_text(r.json()) if r.status_code < 300 else r.text)[:300].replace("\n", " "))
+          sbody = {"contents": [{"role": "user", "parts": [{"text": "Which football matches are played today in the Premier League? One line."}]}],
+                   "tools": [{"google_search": {}}], "generationConfig": {"maxOutputTokens": 4096}}
+          for k in llm.gemini_keys():
+              for m in llm.GEMINI_MODELS:
+                  import requests
+                  r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                                    headers={"x-goog-api-key": k}, json=sbody, timeout=90)
+                  print("SEARCH key", k[-4:], m, r.status_code, (llm.reply_text(r.json()) if r.status_code < 300 else r.text)[:400].replace("\n", " "))
+                  r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                                    headers={"x-goog-api-key": k}, json=body, timeout=90)
+                  print("PLAIN  key", k[-4:], m, r.status_code, (r.text if r.status_code >= 300 else "ok")[:300].replace("\n", " "))
           try:
               print("complete():", llm.complete(load_config(), "Say OK")[:100])
           except Exception as e:
