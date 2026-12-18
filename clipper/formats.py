@@ -271,7 +271,7 @@ def concat(parts, out):
     lst = Path(str(out) + ".txt")
     lst.write_text("".join(f"file '{Path(p).resolve()}'\n" for p in parts))
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
-         "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", str(out)],
+         "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", str(out)],
         timeout=900)
     return out
 
