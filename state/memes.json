@@ -1905,6 +1905,28 @@
   "request_id": "5a028d06b25f4e5aa99eecc5e6540e47",
   "direct": null,
   "likes": 4,
-  "views": 184
+  "views": 180
+ },
+ {
+  "format": "jokes",
+  "topic": "kratki balkanski vicevi",
+  "label": "BALKAN HUMOR",
+  "text": "",
+  "title": "4 kratka vica za danas, treci je objasnio sve",
+  "items": [],
+  "slides": [],
+  "chat": [],
+  "jokes": [
+   "Doktor: Deda, morate hitno da smanjite kafu, rakiju i masno.\nDeda: A doktore, jel mogu bar malo pecenja?\nDoktor: Moze, al nemasno i bez hleba.\nDeda: Pa sine, ja dosao da se lecim, a ne da se ubijem.",
+   "Zaustavlja saobracajac vozaca u ponoc:\n- Gospodine, jeste li pili nesto veceras?\n- Samo jednu casicu domace.\n- U redu, onda dunite u ovaj aparat.\n- Nemoj kume molim te, ubice me promaja, jedva stojim.",
+   "Pita uciteljica Pericu:\n- Perice, sta nam daje kokoska?\n- Jaja.\n- A sta nam daje krava?\n- Mleko.\n- A sta ti daje domaci zadatak?\n- Glavobolju celoj familiji do ponoci.",
+   "Ulazi covek u taksi:\n- Majstore, koliko je do stanice?\n- Hiljadu dinara.\n- A koliko naplacujes za kofere?\n- Za kofere nista, to je dzabe.\n- E odlicno, onda ti vozi kofere, a ja cu polako peske."
+  ],
+  "caption": "Malo smeha nikome nije škodilo, pogotovo usred naporne nedelje. 😂 Koji vic vam je najjači?",
+  "comment": "Koji je pobedio: 1, 2, 3 ili 4? Pišite u komentarima 👇",
+  "mode": "vicevi",
+  "posted_at": 1797606938,
+  "request_id": "d417723176874a2a8c0ce45ea0d53399",
+  "direct": null
  }
 ]

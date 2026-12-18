@@ -1,5 +1,5 @@
 {
- "updated": 1797603225,
+ "updated": 1797607257,
  "clips": [
   {
    "name": "20261217085349_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
@@ -236,19 +236,6 @@
    "duration": null
   },
   {
-   "name": "20261218091315_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218091315_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218091315_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.mp4",
-   "made_at": 1797585312,
-   "hook": "Zile ponovo brani svoj auto",
-   "title": "Zile pobesneo na strimu zbog auta",
-   "caption": "Zile je napravio potpunu dramu na strimu oko svog auta! Da li je u pravu?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261218091315_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218091315_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.jpg",
@@ -285,6 +272,19 @@
    "title": "Mire polomio sve u sobi od besa",
    "caption": "Mire skroz izgubio živce usred igranja i krenuo da viče na sav glas. Šta vas najviše iznervira u igrici?",
    "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261218151658_00_kaicenat_clip1152695277_14.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218151658_00_kaicenat_clip1152695277_14.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218151658_00_kaicenat_clip1152695277_14.mp4",
+   "made_at": 1797607056,
+   "hook": "Did a kid really just cook Kai Cenat",
+   "title": "Kai Cenat Gets Roasted Playing GTA 6",
+   "caption": "Kai Cenat gets completely roasted while playing GTA 6 on stream. Did he really just get cooked like that?",
+   "layout": "split",
    "duration": null
   }
  ]
