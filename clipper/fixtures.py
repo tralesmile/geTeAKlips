@@ -45,7 +45,7 @@ def matches(day, tz):
             comp = (ev.get("competitions") or [{}])[0]
             teams = {c.get("homeAway"): c for c in comp.get("competitors", [])}
             home, away = teams.get("home", {}), teams.get("away", {})
-            odds = (comp.get("odds") or [{}])[0]
+            odds = (comp.get("odds") or [{}])[0] or {}     # ESPN sends [null] for matches without odds
             st = (ev.get("status") or {}).get("type", {})
             out.append({
                 "id": ev.get("id"), "league": league, "kickoff": ko.strftime("%H:%M"), "ko": ko,
