@@ -62,12 +62,17 @@ def _gemini(prompt, max_tokens, search, cfg):
     if search:
         body["tools"] = [{"google_search": {}}]
     last = ""
+    timeout = 300
     for model in models:
         try:
-            r = gemini_request(body, model)
+            r = gemini_request(body, model, timeout=timeout)
         except LLMError as e:
             last = str(e)
             continue                                        # this model's quota is used up
+        except requests.RequestException as e:
+            last = f"{model}: {str(e)[:150]}"
+            timeout = 120                                   # no answer: next model, with a shorter
+            continue                                        # wait so the job stays in its time limit
         if r.status_code >= 400:
             last = f"{model} {r.status_code}: {r.text[:200]}"
             continue                                        # try the next model
