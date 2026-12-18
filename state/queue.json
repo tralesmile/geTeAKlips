@@ -1,5 +1,5 @@
 {
- "updated": 1797556205,
+ "updated": 1797557007,
  "clips": [
   {
    "name": "20261216141303_00_kaicenat_v2959980078_583.mp4",
@@ -284,6 +284,19 @@
    "hook": "Zašto Genije želi da kupi magarca",
    "title": "Genije u šoku zbog cene magarećeg mleka",
    "caption": "Genije saznao koliko zapravo košta magareće mleko i odmah smislio novi biznis plan. Da li biste probali ovo?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261218012149_00_dom_01a24e3d-9f18-716e-8c89-c676f483856f_17869.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218012149_00_dom_01a24e3d-9f18-716e-8c89-c676f483856f_17869.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218012149_00_dom_01a24e3d-9f18-716e-8c89-c676f483856f_17869.mp4",
+   "made_at": 1797556975,
+   "hook": "Dom found an alligator in GTA",
+   "title": "Dom Discovers Alligators in GTA 6",
+   "caption": "Dom discovers alligators during a wild GTA 6 interrogation mission. Did Rockstar take it too far?",
    "layout": "split",
    "duration": null
   }
