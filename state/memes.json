@@ -1864,6 +1864,45 @@
   "request_id": "4e57690b443c47929297f708270f71b1",
   "direct": null,
   "likes": 0,
-  "views": 53
+  "views": 45
+ },
+ {
+  "format": "chat",
+  "topic": "nevreme i grmljavina kod kuće",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Počelo je da grmi u gradu, čupajte sve iz utičnica odmah!"
+   },
+   {
+    "from": "Ja",
+    "text": "Mama na trećem spratu smo, zgrada ima gromobran"
+   },
+   {
+    "from": "Mama",
+    "text": "Ne filozofiraj nego gasi modem i televizor dok nije puklo!"
+   },
+   {
+    "from": "Ćale",
+    "text": "Zatvorite i prozore u spavaćoj da ne napravi promaju"
+   },
+   {
+    "from": "Baba",
+    "text": "Ja sam ugasila i zamrzivač iz struje za svaki slučaj"
+   }
+  ],
+  "jokes": [],
+  "caption": "Da li i kod vas mama zove iz grada čim padne tri kapi kiše da se čupa sve iz zida? ⚡😂 Kako kod vas izgleda vanredno stanje kad krene nevreme?",
+  "comment": "Šta se kod vas prvo gasi kad počne grmljavina: TV, Wi-Fi ili promaja? ⛈️👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797596189,
+  "request_id": "5a028d06b25f4e5aa99eecc5e6540e47",
+  "direct": null
  }
 ]

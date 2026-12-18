@@ -1,45 +1,6 @@
 {
- "updated": 1797580852,
+ "updated": 1797596509,
  "clips": [
-  {
-   "name": "20261216211300_00_kaicenat_v2959980078_1097.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216211300_00_kaicenat_v2959980078_1097.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216211300_00_kaicenat_v2959980078_1097.mp4",
-   "made_at": 1797455651,
-   "hook": "Why did Kai Cenat panic at this stream?",
-   "title": "Kai Cenat Explains Trying To Talk To Chris Evans",
-   "caption": "Kai Cenat breaks down what happened when 30 celebrities showed up and he tried talking to Chris Evans and Pedro Pascal. Did Kai handle this right?",
-   "layout": "irl",
-   "duration": null
-  },
-  {
-   "name": "20261216212648_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216212648_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216212648_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_43715.mp4",
-   "made_at": 1797456580,
-   "hook": "Genije ucenio saigrača za oživljavanje",
-   "title": "Genije ucenio saigrača usred meča",
-   "caption": "Genije postavio nemoguć uslov saigraču da ga podigne na rampi, a reakcija je hit! Šta biste vi uradili?",
-   "layout": "irl",
-   "duration": null
-  },
-  {
-   "name": "20261216222833_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_10749.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216222833_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_10749.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261216222833_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_10749.mp4",
-   "made_at": 1797460237,
-   "hook": "Kako Mire izluđuje policiju u stanici?",
-   "title": "Mire izludeo policajca na ispitivanju u GTA RP",
-   "caption": "Mire pravi policiju budalom tokom ispitivanja u GTA RP i izluđuje inspektora! Kako biste vi reagovali?",
-   "layout": "irl",
-   "duration": null
-  },
   {
    "name": "20261217012338_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.mp4",
    "streamer": "zile",
@@ -311,6 +272,58 @@
    "title": "Dom Panic Moments During GTA 6 Shootout",
    "caption": "Dom runs out of ammo and scrambles for his life during an intense shootout in GTA 6. Can he get away?",
    "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261218085628_01_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_5246.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218085628_01_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_5246.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218085628_01_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_5246.mp4",
+   "made_at": 1797584314,
+   "hook": "Da li je Mire stvarno varao",
+   "title": "Mire optužen za komande usred 1v1 pucanja u GTA",
+   "caption": "Mire u GTA 1v1 rešio protivnika pa ga ovaj optužio da pali komande usred borbe! Jel čist skill ili varanje?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261218091315_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218091315_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218091315_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.mp4",
+   "made_at": 1797585312,
+   "hook": "Zile ponovo brani svoj auto",
+   "title": "Zile pobesneo na strimu zbog auta",
+   "caption": "Zile je napravio potpunu dramu na strimu oko svog auta! Da li je u pravu?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261218091315_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218091315_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218091315_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.mp4",
+   "made_at": 1797585408,
+   "hook": "Zile uleteo u totalni haos",
+   "title": "Zile napravio havariju sa autom",
+   "caption": "Zile je uleteo u brutalnu havariju na mostu i ostao šokiran! Pogledajte reakciju.",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261218121554_00_kaicenat_clip211722446_11.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218121554_00_kaicenat_clip211722446_11.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218121554_00_kaicenat_clip211722446_11.mp4",
+   "made_at": 1797596215,
+   "hook": "Kai Cenat cannot believe this gift",
+   "title": "Kai Cenat Unboxes An Insane Birthday Gift",
+   "caption": "Kai Cenat is completely stunned opening this crazy watch on his birthday stream. Would you rock this watch?",
+   "layout": "irl",
    "duration": null
   }
  ]
