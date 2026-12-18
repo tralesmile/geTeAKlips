@@ -1469,6 +1469,16 @@
       ],
       "result": "ok:2",
       "at": "2026-12-18 09:16"
+    },
+    {
+      "id": "01a28445-ed68-78cf-9f35-f27e24cc02e0",
+      "streamer": "mireoriginal",
+      "window": [
+        0,
+        5246
+      ],
+      "result": "ok:2",
+      "at": "2026-12-18 13:41"
     }
   ],
   "progress": {
