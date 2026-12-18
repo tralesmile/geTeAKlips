@@ -1606,5 +1606,17 @@
   "source": "post/tips",
   "message": "all AI providers failed: gemini: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
   "run": "50158304041"
+ },
+ {
+  "at": 1797583068,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "50257516618"
+ },
+ {
+  "at": 1797583068,
+  "source": "clips/kaicenat",
+  "message": "moment: all AI providers failed: gemini: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "50257516618"
  }
 ]
