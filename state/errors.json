@@ -1642,5 +1642,17 @@
   "source": "post/gtatips",
   "message": "all AI providers failed: gemini: Gemini failed: gemini-3.5-flash-lite 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this erro | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
   "run": "50323216428"
+ },
+ {
+  "at": 1797617848,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: Gemini failed: gemini-3.5-flash-lite 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this erro | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "50357318188"
+ },
+ {
+  "at": 1797617848,
+  "source": "post/gtatips",
+  "message": "all AI providers failed: gemini: Gemini failed: gemini-3.5-flash-lite 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this erro | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "50357318188"
  }
 ]
