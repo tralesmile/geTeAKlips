@@ -2,9 +2,9 @@ name: Post clip
 
 on:
   schedule:
-    # every hour 13:07-00:07 Skopje; each account only posts at its own times
+    # every hour 12:07-00:07 Skopje; each account only posts at its own times
     # (see posting.profiles in config.yaml)
-    - cron: "7 0-2,12-23 * * *"   # 0-2 UTC = US-evening slots for Biciklom
+    - cron: "7 0-2,11-23 * * *"   # 0-2 UTC = US-evening slots for Biciklom
   workflow_dispatch:
     inputs:
       force:

@@ -136,7 +136,7 @@ decide whether anything is actually due, so extra runs are harmless.
 | Workflow | Schedule | Runs |
 |---|---|---|
 | `make-clips.yml` | every 2 h (`23 */2 * * *`) | `clipper.make` + Pink + re-post winners. Commits state. |
-| `post.yml` | hourly at :07, 12–02 UTC | `clipper.post` (all slots: clips, memes, tips). Inputs: `force`, `profile`, `clip`, `dry_run`. Also writes state/integrations.json (which secrets exist, yes/no only). |
+| `post.yml` | hourly at :07, 11–02 UTC | `clipper.post` (all slots: clips, memes, tips). Inputs: `force`, `profile`, `clip`, `dry_run`. Also writes state/integrations.json (which secrets exist, yes/no only). |
 | `compile.yml` | 20:17 UTC (+ backup) | YouTube Top 3. |
 | `stats.yml` | 20:41 UTC | `clipper.stats`. |
 | `analysis.yml` | Mon + Thu 07:13 UTC | AI report + suggested times. |
