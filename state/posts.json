@@ -6067,59 +6067,21 @@
   "links": {}
  },
  {
-  "name": "20261218153118_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.mp4",
-  "request_id": "d44dc74d670345f884cc94d44260a1d1",
-  "posted_at": 1797624765,
-  "streamer": "zile",
-  "hook": "Zile ostao bez teksta zbog bombe",
-  "title": "Zile do\u017eiveo nevi\u0111eni peh sa bombom na strimu",
-  "layout": "split",
+  "name": "top3_kai_20261218.mp4",
+  "request_id": "ec853e03cd504396a1ba955b01c22ad1",
+  "posted_at": 1797624955,
+  "streamer": "top3-kai",
+  "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 18.12. #shorts",
+  "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 18.12. #shorts",
+  "layout": "top3",
   "source": null,
   "platforms": [
-   "tiktok"
+   "youtube"
   ],
-  "hook_style": "A",
+  "hook_style": null,
   "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261218181300_00_kaicenat_clip2223975384_11.mp4",
-  "request_id": "91106917c4eb494480af6f6da844b6fa",
-  "posted_at": 1797624852,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat cannot believe these players",
-  "title": "Kai Cenat Can't Handle Toxic GTA 6 Players",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "kai",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261218012149_00_dom_01a24e3d-9f18-716e-8c89-c676f483856f_17869.mp4",
-  "request_id": "6b03ca38e83d48ceac85502f7233db8d",
-  "posted_at": 1797624937,
-  "streamer": "dom",
-  "hook": "Dom found an alligator in GTA",
-  "title": "Dom Discovers Alligators in GTA 6",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "dom",
-  "user": "dom",
+  "profile": null,
+  "user": null,
   "direct": null,
   "links": {}
  }
