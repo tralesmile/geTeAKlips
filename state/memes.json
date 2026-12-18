@@ -1929,6 +1929,45 @@
   "request_id": "d417723176874a2a8c0ce45ea0d53399",
   "direct": null,
   "likes": 0,
-  "views": 28
+  "views": 21
+ },
+ {
+  "format": "chat",
+  "topic": "promaja u kuci",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Ko je otvorio prozor u dnevnoj sobi?"
+   },
+   {
+    "from": "Ćale",
+    "text": "Ja sam malo, da uđe vazduh zagušljivo je."
+   },
+   {
+    "from": "Mama",
+    "text": "Zatvaraj odmah, ubiće nas promaja, vec me sece u krstima i ukocio mi se vrat."
+   },
+   {
+    "from": "Ja",
+    "text": "Mama, otvoren je prozor na kant pre dva minuta."
+   },
+   {
+    "from": "Mama",
+    "text": "Dosta je i minut. Zato ti i curi nos ceo dan, zatvaraj i obuj te papuce."
+   }
+  ],
+  "jokes": [],
+  "caption": "Najveći neprijatelj srpskog naroda nije inflacija nego prozor otvoren na kant dok su vrata od sobe odškrinuta. 😂 Da li i kod vas vlada panika od promaje?",
+  "comment": "Šta je opasnije po život na Balkanu: promaja 🚪 ili hodanje bos po pločicama 👣?",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797614002,
+  "request_id": "41470008461946658f4930e956dbe429",
+  "direct": null
  }
 ]

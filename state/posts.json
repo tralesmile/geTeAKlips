@@ -5989,5 +5989,24 @@
   "user": "default",
   "direct": null,
   "links": {}
+ },
+ {
+  "name": "20261218151658_00_kaicenat_clip1152695277_14.mp4",
+  "request_id": "6f4ca122915346e38f3178d344cf17ff",
+  "posted_at": 1797613891,
+  "streamer": "kaicenat",
+  "hook": "Did a kid really just cook Kai Cenat",
+  "title": "Kai Cenat Gets Roasted Playing GTA 6",
+  "layout": "split",
+  "source": "twitch-clip",
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {}
  }
 ]
