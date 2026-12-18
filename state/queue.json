@@ -1,58 +1,6 @@
 {
- "updated": 1797624944,
+ "updated": 1797628662,
  "clips": [
-  {
-   "name": "20261217085349_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217085349_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217085349_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
-   "made_at": 1797497722,
-   "hook": "Gde je nestalo 50 miliona",
-   "title": "Zile ostao bez 50 miliona na stolu!",
-   "caption": "Zile i ekipa su saznali da je 50 miliona ostalo na stolu usred akcije. Da li biste vi poludeli?",
-   "layout": "split",
-   "duration": null
-  },
-  {
-   "name": "20261217085349_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217085349_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217085349_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
-   "made_at": 1797497777,
-   "hook": "Zile podivljao usred gejma",
-   "title": "Zile DOŽIVEO SLOM usred gejminga!",
-   "caption": "Zile je potpuno izgubio živce tokom meča i napravio haos na strimu. Da li razumete njegovu reakciju?",
-   "layout": "split",
-   "duration": null
-  },
-  {
-   "name": "20261217165801_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217165801_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217165801_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.mp4",
-   "made_at": 1797526730,
-   "hook": "Mire osvojio 50 spinova na slotu",
-   "title": "Mire uzeo 50 spinova na slotu, totalno ludilo",
-   "caption": "Mire poludeo na lajvu kad je ubo 50 spinova na slotu! Da li vi verujete u dobitak na aparatima?",
-   "layout": "irl",
-   "duration": null
-  },
-  {
-   "name": "20261217165801_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217165801_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217165801_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.mp4",
-   "made_at": 1797526775,
-   "hook": "Mire raskrinkao lažne balkanske servere",
-   "title": "Mire objasnio najveću prevaru balkanskih servera",
-   "caption": "Mire bez dlake na jeziku objasnio kako balkanski serveri uzimaju pare igračima. Koji server pamtite?",
-   "layout": "irl",
-   "duration": null
-  },
   {
    "name": "20261217195401_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_32915.mp4",
    "streamer": "genije",
@@ -245,6 +193,32 @@
    "hook": "Kako je fejk kanal pokrao preglede?",
    "title": "Genije u šoku zbog lažnog Baka Praseta!",
    "caption": "Genije nije mogao da veruje kako lažni Baka Prase kanal uzima stotine hiljada pregleda na foru! Šta vi mislite o ovome?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261218202521_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_14130.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218202521_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_14130.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218202521_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_14130.mp4",
+   "made_at": 1797625575,
+   "hook": "Zile uzeo heli pun plena",
+   "title": "Zile opljačkao pun helikopter stvari!",
+   "caption": "Zile je oborio helikopter i zatekao ga krcatog stvarima do vrha. Koliko zapravo vredi sav ovaj plen?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261218202521_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_14130.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218202521_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_14130.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218202521_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_14130.mp4",
+   "made_at": 1797625614,
+   "hook": "Zile osvojio preko 250 hiljada",
+   "title": "Zile uzeo 250 hiljada na kocki!",
+   "caption": "Zile je stavio sve na sto i izvukao 252 hiljade u sekundi. Da li biste vi imali hrabrosti za ovo?",
    "layout": "irl",
    "duration": null
   }

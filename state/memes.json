@@ -1970,6 +1970,45 @@
   "request_id": "41470008461946658f4930e956dbe429",
   "direct": null,
   "likes": 0,
-  "views": 182
+  "views": 180
+ },
+ {
+  "format": "chat",
+  "topic": "tetka salje poruke na viber",
+  "label": "PORODIČNA GRUPA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Tetka",
+    "text": "Deco, jel znate ko je umro iz ulice od brace Simica sin malog-velikog Mileta"
+   },
+   {
+    "from": "Ja",
+    "text": "Ko, tetka?"
+   },
+   {
+    "from": "Tetka",
+    "text": "Ma onaj sto je radio u opstini pa se preselio u Nemacku devedesetih, javila mi kuma iz Nisa sad na kafu"
+   },
+   {
+    "from": "Mama",
+    "text": "Jao boze me sakoni, pa jel onaj sto je drzao trafiku?"
+   },
+   {
+    "from": "Tetka",
+    "text": "Ma jok, taj je ziv, ovaj nosio naocare"
+   }
+  ],
+  "jokes": [],
+  "caption": "Nema lepse budjenja nego kad otvoris oči u 7 ujutru i vidis 48 poruka u porodicnoj grupi od tetke. Koje je vaše najjače iskustvo sa rodbinom na Viberu? 📱👇",
+  "comment": "Označite tetku koja uvek prva sazna ko je umro u komšiluku! 💀",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797628660,
+  "request_id": "340c544653e24f0bb6c87ff0a7545959",
+  "direct": null
  }
 ]
