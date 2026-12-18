@@ -1,0 +1,58 @@
+name: Test a new format
+
+# Makes one quiz / story / would-you-rather video for a slot. With "post" off it only renders
+# it and puts the video on the `preview` release so you can watch it first.
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "carczarr_quiz, carczarr_story, biciklom_story or malogaze_wyr"
+        default: carczarr_quiz
+      post:
+        description: "1 = also post it now"
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -r requirements.txt
+      - name: Gameplay backgrounds (first time only)
+        if: contains(inputs.slot, 'story')
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m clipper.bg
+      - name: Make the video
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+          CS_SECRET: ${{ secrets.CS_SECRET }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ inputs.post }}" = "1" ]; then
+            python -m clipper.formats "${{ inputs.slot }}"
+          else
+            python -m clipper.formats "${{ inputs.slot }}" --render-only | tee out.txt
+            v=$(grep '^VIDEO ' out.txt | cut -d' ' -f2)
+            cp "$v" "test_${{ inputs.slot }}.mp4"
+            gh release view preview >/dev/null 2>&1 || gh release create preview --title preview --notes "Test renders"
+            gh release upload preview "test_${{ inputs.slot }}.mp4" --clobber
+          fi
+      - name: Save state
+        if: inputs.post == '1'
+        run: |
+          git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
+          git add state/ || true
+          git diff --cached --quiet || git commit -m "New format posted (${{ inputs.slot }})"
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep 5; done

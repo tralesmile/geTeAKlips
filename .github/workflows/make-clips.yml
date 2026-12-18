@@ -41,6 +41,12 @@ jobs:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
         run: python -m clipper.make
+      - name: Top up gameplay backgrounds (stories, quizzes)
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m clipper.bg
       - name: Re-post winners
         continue-on-error: true
         env:

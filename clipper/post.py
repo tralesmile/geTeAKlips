@@ -297,6 +297,7 @@ def profiles(cfg):
                      # e.g. {"15:07": [tiktok, youtube]}: this slot also goes to more platforms
                      "time_platforms": p.get("time_platforms", {}),
                      "priority": p.get("priority", []),
+                     "language": p.get("language", "sr"), "handle": p.get("handle", ""),
                      "approval": p.get("approval", "auto")}
     if not out:  # old single-account config
         out[posting.get("upload_post_user", "default")] = {
@@ -455,6 +456,15 @@ def post_direct(profile, acct, cfg, name, meta, platforms):
 def post_one(profile, acct, cfg, assets, turns):
     """Post this account's next clip. Returns True if something was posted."""
     dry = os.environ.get("DRY_RUN") == "1"
+    if acct.get("kind") in ("quiz", "wyr", "story"):   # original formats: make a fresh video
+        if dry:
+            test_plan(profile, acct, None, f"would make and post a new {acct['kind']} video")
+            return False
+        from . import formats
+        if formats.make_and_post(profile, acct, cfg):
+            turns[profile] = {"last": acct["kind"], "at": int(time.time())}
+            save_turns(turns)
+        return False
     if acct.get("kind") in ("memes", "betting"):  # image accounts: make a fresh post
         if not switch("memes" if acct["kind"] == "memes" else "tips"):
             print(f"[{profile}] {acct['kind']} switched off in Clip Studio")

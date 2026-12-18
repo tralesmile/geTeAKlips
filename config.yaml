@@ -222,6 +222,34 @@ posting:
       kind: betting
       platforms: [instagram]
       times: ["13:07", "16:07", "19:07"]
+    # ── New original formats (18 Dec 2026 test, next to the existing content; compare in ~1 week) ──
+    carczarr_quiz:                 # football quiz "Pogodi igrača" (Serbian) -> carczarr YouTube
+      upload_user: default
+      kind: quiz
+      language: sr
+      handle: "@carczarr"
+      platforms: [youtube]
+      times: ["12:07", "19:07"]
+    carczarr_story:                # narrated Balkan story over gameplay (Serbian) -> carczarr Instagram
+      upload_user: default
+      kind: story
+      language: sr
+      handle: "@carczarr"
+      platforms: [instagram]
+      times: ["13:07", "18:07"]
+    biciklom_story:                # narrated English story over gameplay -> Biciklom TikTok (US audience)
+      upload_user: dom
+      kind: story
+      language: en
+      platforms: [tiktok]
+      times: ["16:07", "23:07"]   # 10am + 5pm New York
+    malogaze_wyr:                  # "Would you rather" (English) -> MaloGaze TikTok
+      upload_user: kai
+      kind: wyr
+      language: en
+      handle: "@malogaze"
+      platforms: [tiktok]
+      times: ["23:07"]
     pink:                          # Pinkove Zvezde clips -> Yugoslovenko IG (Reels)
       upload_user: tips
       # Pinkove Zvezde (inbox) first; when there's none, Balkan Kick streamer clips
@@ -316,3 +344,11 @@ radar:
     - {platform: twitch, slug: jynxzi, name: "Jynxzi", group: us}
     - {platform: twitch, slug: caseoh_, name: "CaseOh", group: us}
     - {platform: twitch, slug: jasontheween, name: "Jason The Ween", group: us}
+
+# Original formats (clipper/formats.py): voices are free (edge-tts), backgrounds come from the
+# `bg` release, refilled from these Twitch VODs (muted, centre-cropped gameplay).
+formats:
+  bg_pool: 14
+  bg_sources:
+    - https://www.twitch.tv/clix/videos?filter=archives      # Fortnite
+    - https://www.twitch.tv/lacy/videos?filter=archives      # GTA
