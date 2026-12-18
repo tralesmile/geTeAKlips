@@ -1509,6 +1509,16 @@
       ],
       "result": "ok:2",
       "at": "2026-12-18 16:30"
+    },
+    {
+      "id": "01a28509-31b0-71c5-acfb-1bd8abcfb6dd",
+      "streamer": "zile",
+      "window": [
+        14130,
+        19530
+      ],
+      "result": "ok:2",
+      "at": "2026-12-18 20:26"
     }
   ],
   "progress": {
