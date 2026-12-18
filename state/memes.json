@@ -1864,7 +1864,7 @@
   "request_id": "4e57690b443c47929297f708270f71b1",
   "direct": null,
   "likes": 0,
-  "views": 45
+  "views": 53
  },
  {
   "format": "chat",
@@ -1903,6 +1903,8 @@
   "mode": "relatable",
   "posted_at": 1797596189,
   "request_id": "5a028d06b25f4e5aa99eecc5e6540e47",
-  "direct": null
+  "direct": null,
+  "likes": 4,
+  "views": 169
  }
 ]
