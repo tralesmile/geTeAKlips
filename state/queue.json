@@ -1,5 +1,5 @@
 {
- "updated": 1797607257,
+ "updated": 1797610392,
  "clips": [
   {
    "name": "20261217085349_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
@@ -249,19 +249,6 @@
    "duration": null
   },
   {
-   "name": "20261218133936_00_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218133936_00_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218133936_00_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.mp4",
-   "made_at": 1797601218,
-   "hook": "Da li je Mire dotakao dno?",
-   "title": "Mire izgubio sve pare na aparatima uživo",
-   "caption": "Mire opet gubi pare na aparatima i pravi neviđeni haos na strimu. Da li ste ikad videli ovakav rage?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261218133936_01_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218133936_01_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.jpg",
@@ -284,6 +271,32 @@
    "hook": "Did a kid really just cook Kai Cenat",
    "title": "Kai Cenat Gets Roasted Playing GTA 6",
    "caption": "Kai Cenat gets completely roasted while playing GTA 6 on stream. Did he really just get cooked like that?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261218153118_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218153118_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218153118_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.mp4",
+   "made_at": 1797607965,
+   "hook": "Zile sprema najluđi beg u istoriji",
+   "title": "Zile objasnio kako planira beg tokom opasne pljačke",
+   "caption": "Zile pravi haotičan plan za bežaniju tokom napete akcije na strimu. Da li bi preživeo ovaj skok?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261218153118_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218153118_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218153118_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.mp4",
+   "made_at": 1797608016,
+   "hook": "Zile ostao bez teksta zbog bombe",
+   "title": "Zile doživeo neviđeni peh sa bombom na strimu",
+   "caption": "Zile ne može da poveruje šta se upravo dogodilo sa bombom usred akcije. Šta mislite o njegovoj reakciji?",
    "layout": "split",
    "duration": null
   }
