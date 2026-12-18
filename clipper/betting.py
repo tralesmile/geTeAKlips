@@ -49,10 +49,8 @@ def load_state():
 TIP_PROMPT = """Danas je {today} ({weekday}), sada je {now} po srednjoevropskom vremenu.
 Ti si analitičar srpske Instagram stranice sa fudbalskim tipovima.
 
-Koristi web pretragu da nađeš STVARNE utakmice koje se igraju DANAS i počinju posle
-{earliest} (top lige: Engleska, Španija, Italija, Nemačka, Francuska, Liga šampiona,
-Liga Evrope, Superliga Srbije...). Ne izmišljaj utakmice, rezultate ni povrede:
-koristi samo ono što si našao. Već objavljeni tipovi danas (NE ponavljaj utakmicu):
+{fixture_rule}
+Već objavljeni tipovi danas (NE ponavljaj utakmicu):
 {used}
 
 Izaberi JEDNU utakmicu i JEDAN SIGURAN tip. Stranica živi od visokog procenta
@@ -71,6 +69,23 @@ Vrati SAMO JSON:
   "caption": "2-3 rečenice analize za opis objave + pitanje pratiocima (npr. 'Igrate li i vi ovaj tip?')",
   "sources": ["url", "url"]}}"""
 
+FIXTURE_RULE = """Koristi web pretragu da nađeš STVARNE utakmice koje se igraju DANAS i počinju posle
+{earliest} (top lige: Engleska, Španija, Italija, Nemačka, Francuska, Liga šampiona,
+Liga Evrope, Superliga Srbije...). Ne izmišljaj utakmice, rezultate ni povrede:
+koristi samo ono što si našao."""
+
+LIST_RULE = """Ovo su STVARNE utakmice koje se igraju danas posle {earliest} (zvanični raspored, sa formom
+timova - W pobeda, D nerešeno, L poraz, poslednja utakmica desno - učinkom i kvotama kad postoje):
+{fixtures}
+Biraj SAMO sa ove liste i prepiši imena timova i vreme tačno. Ne izmišljaj povrede ni
+izostanke: oslanjaj se na formu, učinak, kvote i ono što opšte znaš o timovima."""
+
+RESULT_PROMPT_LIST = """Ovo su konačni rezultati utakmica od {day}:
+{results}
+Za svaki tip reci da li je prošao. Ako utakmice nema na listi, stavi "unknown".
+{tips}
+Vrati SAMO JSON: {{"results": [{{"id": "...", "score": "2:1", "won": true|false|"unknown"}}]}}"""
+
 RESULT_PROMPT = """Pronađi KONAČNE rezultate ovih fudbalskih utakmica (igrane {day}) i za svaki
 tip reci da li je prošao. Koristi web pretragu. Ako ne nađeš rezultat, stavi "unknown".
 {tips}
@@ -85,7 +100,13 @@ def settle_yesterday(cfg, state, tz):
         listing = "\n".join(f'- id {t["id"]}: {t["home"]} - {t["away"]} ({t["league"]}), tip {t["tip"]}'
                             for t in open_tips)
         try:
-            res = _claude(cfg, RESULT_PROMPT.format(day=yday, tips=listing), searches=6)
+            from . import fixtures
+            done_ms = [m for m in fixtures.matches(datetime.now(tz).date() - timedelta(days=1), tz) if m["finished"]]
+            if done_ms:       # real final scores: no web search needed
+                res = _claude(cfg, RESULT_PROMPT_LIST.format(day=yday, results=fixtures.listing(done_ms),
+                                                             tips=listing), searches=0)
+            else:
+                res = _claude(cfg, RESULT_PROMPT.format(day=yday, tips=listing), searches=6)
             for r in res.get("results", []):
                 for t in open_tips:
                     if t["id"] == str(r.get("id")) and r.get("won") in (True, False):
@@ -153,11 +174,25 @@ def make_and_post(profile, acct, cfg):
     used = [t for t in state["tips"] if t["date"] == today]
     record = settle_yesterday(cfg, state, tz) if not used else None
     days = ["ponedeljak", "utorak", "sreda", "četvrtak", "petak", "subota", "nedelja"]
+    earliest = (now + timedelta(minutes=60)).strftime("%H:%M")
+    from . import fixtures
+    try:
+        todays = [m for m in fixtures.matches(now.date(), tz)
+                  if m["ko"] >= now + timedelta(minutes=60) and not m["finished"]
+                  and f"{m['home']} - {m['away']}" not in {f"{t['home']} - {t['away']}" for t in used}]
+    except Exception as e:
+        print(f"[{profile}] fixtures failed: {e}")
+        todays = None
+    if todays == []:
+        print(f"[{profile}] no matches left today in the tracked leagues; skipping")
+        return True
+    rule = (LIST_RULE.format(earliest=earliest, fixtures=fixtures.listing(todays[:40])) if todays
+            else FIXTURE_RULE.format(earliest=earliest))
     prompt = TIP_PROMPT.format(
-        today=today, weekday=days[now.weekday()], now=now.strftime("%H:%M"),
-        earliest=(now + timedelta(minutes=60)).strftime("%H:%M"),
+        today=today, weekday=days[now.weekday()], now=now.strftime("%H:%M"), earliest=earliest, fixture_rule=rule,
         used="\n".join(f"- {t['home']} - {t['away']}" for t in used) or "- (nema)")
-    tip = _claude(cfg, prompt)
+    print(f"[{profile}] {len(todays or [])} real matches from the schedule")
+    tip = _claude(cfg, prompt, searches=0 if todays else 8)
     print(f"[{profile}] tip: {json.dumps(tip, ensure_ascii=False)[:500]}")
     if tip.get("skip"):
         print(f"[{profile}] no safe enough tip right now; skipping this slot")

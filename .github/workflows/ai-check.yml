@@ -2,6 +2,10 @@ name: AI check
 
 on:
   workflow_dispatch:
+    inputs:
+      keys:
+        description: "Test every key and model (slow)"
+        default: "0"
 
 jobs:
   check:
@@ -18,6 +22,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          KEYS: ${{ inputs.keys }}
         run: |
           python - <<'PY'
           from clipper import llm
@@ -27,7 +32,8 @@ jobs:
                   "generationConfig": {"maxOutputTokens": 8192}}
           sbody = {"contents": [{"role": "user", "parts": [{"text": "Which football matches are played today in the Premier League? One line."}]}],
                    "tools": [{"google_search": {}}], "generationConfig": {"maxOutputTokens": 4096}}
-          for k in llm.gemini_keys():
+          import os
+          for k in (llm.gemini_keys() if os.environ.get('KEYS') == '1' else []):
               for m in llm.GEMINI_MODELS:
                   import requests
                   for tag, b in (("SEARCH", sbody), ("PLAIN ", body)):
@@ -42,3 +48,9 @@ jobs:
           except Exception as e:
               print("complete() failed:", e)
           PY
+      - name: Football schedule for the tips page (today and tomorrow)
+        if: always()
+        run: |
+          python -m clipper.fixtures 0 | head -15
+          python -m clipper.fixtures 1 | head -25
+          python -m clipper.fixtures -1 | head -12
