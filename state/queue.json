@@ -1,5 +1,5 @@
 {
- "updated": 1797621233,
+ "updated": 1797624944,
  "clips": [
   {
    "name": "20261217085349_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
@@ -132,19 +132,6 @@
    "duration": null
   },
   {
-   "name": "20261218012149_00_dom_01a24e3d-9f18-716e-8c89-c676f483856f_17869.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218012149_00_dom_01a24e3d-9f18-716e-8c89-c676f483856f_17869.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218012149_00_dom_01a24e3d-9f18-716e-8c89-c676f483856f_17869.mp4",
-   "made_at": 1797556975,
-   "hook": "Dom found an alligator in GTA",
-   "title": "Dom Discovers Alligators in GTA 6",
-   "caption": "Dom discovers alligators during a wild GTA 6 interrogation mission. Did Rockstar take it too far?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261218012149_01_dom_01a24e3d-9f18-716e-8c89-c676f483856f_17869.mp4",
    "streamer": "dom",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218012149_01_dom_01a24e3d-9f18-716e-8c89-c676f483856f_17869.jpg",
@@ -249,19 +236,6 @@
    "duration": null
   },
   {
-   "name": "20261218153118_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218153118_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218153118_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.mp4",
-   "made_at": 1797608016,
-   "hook": "Zile ostao bez teksta zbog bombe",
-   "title": "Zile doživeo neviđeni peh sa bombom na strimu",
-   "caption": "Zile ne može da poveruje šta se upravo dogodilo sa bombom usred akcije. Šta mislite o njegovoj reakciji?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261218162746_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
    "streamer": "genije",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218162746_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.jpg",
@@ -271,19 +245,6 @@
    "hook": "Kako je fejk kanal pokrao preglede?",
    "title": "Genije u šoku zbog lažnog Baka Praseta!",
    "caption": "Genije nije mogao da veruje kako lažni Baka Prase kanal uzima stotine hiljada pregleda na foru! Šta vi mislite o ovome?",
-   "layout": "irl",
-   "duration": null
-  },
-  {
-   "name": "20261218181300_00_kaicenat_clip2223975384_11.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218181300_00_kaicenat_clip2223975384_11.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218181300_00_kaicenat_clip2223975384_11.mp4",
-   "made_at": 1797617639,
-   "hook": "Kai Cenat cannot believe these players",
-   "title": "Kai Cenat Can't Handle Toxic GTA 6 Players",
-   "caption": "Kai Cenat calls out toxic players while roaming in GTA 6 Vice City! Why are they doing this to him?",
    "layout": "irl",
    "duration": null
   }
