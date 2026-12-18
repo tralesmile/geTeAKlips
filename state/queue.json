@@ -1,5 +1,5 @@
 {
- "updated": 1797628662,
+ "updated": 1797630697,
  "clips": [
   {
    "name": "20261217195401_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_32915.mp4",
@@ -220,6 +220,19 @@
    "title": "Zile uzeo 250 hiljada na kocki!",
    "caption": "Zile je stavio sve na sto i izvukao 252 hiljade u sekundi. Da li biste vi imali hrabrosti za ovo?",
    "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261218212118_00_kaicenat_v2962301983_280.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218212118_00_kaicenat_v2962301983_280.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218212118_00_kaicenat_v2962301983_280.mp4",
+   "made_at": 1797629188,
+   "hook": "Kai Cenat gives an unexpected shoutout",
+   "title": "Kai Cenat Gives A W Shoutout in GTA 6",
+   "caption": "Kai Cenat drops a W shoutout while taking a food break in GTA 6. Would you order this food combo?",
+   "layout": "gameplay",
    "duration": null
   }
  ]
