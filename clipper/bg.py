@@ -8,6 +8,7 @@ an abstract animated background with ffmpeg if the pool is empty.
 import json
 import os
 import random
+import re
 import time
 from pathlib import Path
 
@@ -54,7 +55,17 @@ def refill(cfg, want=None):
             if not vods:
                 continue
             v = random.choice(vods)
-            start = int(v["duration"] * random.uniform(0.2, 0.8))
+            # Twitch marks which game was played when (chapters): only take real gameplay
+            info = json.loads(run(ytdlp_base() + ["-J", v["url"]], capture=True, timeout=180) or "{}")
+            chapters = [c for c in info.get("chapters") or []
+                        if not re.search(r"just chatting|irl|special events|talk|music|asmr|food|travel",
+                                         c.get("title", ""), re.I)
+                        and (c.get("end_time", 0) - c.get("start_time", 0)) > 300]
+            if not chapters:
+                print(f"[bg] no gameplay chapter in {v.get('title', '')[:50]}; skipping")
+                continue
+            ch = random.choice(chapters)
+            start = int(random.uniform(ch["start_time"] + 30, ch["end_time"] - 120))
             raw = folder / f"raw_{int(time.time())}.mp4"
             run(ytdlp_base() + ["-f", "best[height<=720]/best", "--download-sections",
                                 f"*{start}-{start + 80}", "-o", str(raw), v["url"]], timeout=600)
@@ -65,7 +76,7 @@ def refill(cfg, want=None):
                  "-vf", "crop=ih*9/16:ih,scale=1080:1920,eq=brightness=-0.06:saturation=1.1,fps=30",
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", str(dst)], timeout=900)
             run(["gh", "release", "upload", TAG, str(dst), "--clobber"], timeout=600)
-            print(f"[bg] added {name} from {v.get('title', '')[:50]}")
+            print(f"[bg] added {name} ({ch.get('title')}) from {v.get('title', '')[:50]}")
             raw.unlink(missing_ok=True)
             dst.unlink(missing_ok=True)
         except Exception as e:
@@ -97,7 +108,11 @@ def pick(dst, seconds):
 
 
 def main():
+    import sys
     from .common import load_config
+    if "--reset" in sys.argv:              # throw the whole pool away and rebuild it
+        for name in _assets():
+            run(["gh", "release", "delete-asset", TAG, name, "-y"], check=False)
     refill(load_config())
 
 

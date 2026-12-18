@@ -11,6 +11,9 @@ on:
       post:
         description: "1 = also post it now"
         default: "0"
+      reset_bg:
+        description: "1 = rebuild the gameplay background pool first"
+        default: "0"
 
 permissions:
   contents: write
@@ -30,7 +33,7 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python -m clipper.bg
+        run: python -m clipper.bg ${{ inputs.reset_bg == '1' && '--reset' || '' }}
       - name: Make the video
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
