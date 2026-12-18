@@ -1,32 +1,6 @@
 {
- "updated": 1797599544,
+ "updated": 1797603225,
  "clips": [
-  {
-   "name": "20261217012338_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217012338_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217012338_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.mp4",
-   "made_at": 1797470703,
-   "hook": "Zile i Ljatif napravili haos na strimu",
-   "title": "Zile i Ljatif u žestokoj drami na strimu",
-   "caption": "Zile i Ljatif u zestokoj raspravi na strimu oko kamere i novog izgleda. Ko je u pravu?",
-   "layout": "split",
-   "duration": null
-  },
-  {
-   "name": "20261217012338_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217012338_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217012338_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_26663.mp4",
-   "made_at": 1797470839,
-   "hook": "Zile podivljao jer su mu uništili Lambo",
-   "title": "Zile ostao bez besnog auta u GTA 6",
-   "caption": "Zile i ekipa u GTA 6 akciji kada su mu unistili besni Lambo na strimu. Da li biste se iznervirali?",
-   "layout": "split",
-   "duration": null
-  },
   {
    "name": "20261217085349_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_21263.mp4",
    "streamer": "zile",
@@ -141,19 +115,6 @@
    "hook": "Zile podelio 20 miliona svojoj ekipi",
    "title": "Zile podelio 20 miliona ekipi u GTA 6",
    "caption": "Zile u GTA 6 objasnio koliko je miliona dao svojoj ekipi dok ostali daju sitniš. Da li bi vi podelili pare sa ekipom?",
-   "layout": "split",
-   "duration": null
-  },
-  {
-   "name": "20261217213134_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_27515.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217213134_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_27515.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261217213134_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_27515.mp4",
-   "made_at": 1797543144,
-   "hook": "Koliko para duguju Geniju za platu",
-   "title": "Genije otkrio koliko mu para duguju za platu",
-   "caption": "Genije tek sad skontao da mu nisu isplatili platu još od februara i ostao u šoku. Koliko vama najviše duguju?",
    "layout": "split",
    "duration": null
   },
@@ -301,15 +262,28 @@
    "duration": null
   },
   {
-   "name": "20261218121554_00_kaicenat_clip211722446_11.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218121554_00_kaicenat_clip211722446_11.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218121554_00_kaicenat_clip211722446_11.mp4",
-   "made_at": 1797596215,
-   "hook": "Kai Cenat cannot believe this gift",
-   "title": "Kai Cenat Unboxes An Insane Birthday Gift",
-   "caption": "Kai Cenat is completely stunned opening this crazy watch on his birthday stream. Would you rock this watch?",
+   "name": "20261218133936_00_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218133936_00_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218133936_00_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.mp4",
+   "made_at": 1797601218,
+   "hook": "Da li je Mire dotakao dno?",
+   "title": "Mire izgubio sve pare na aparatima uživo",
+   "caption": "Mire opet gubi pare na aparatima i pravi neviđeni haos na strimu. Da li ste ikad videli ovakav rage?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261218133936_01_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218133936_01_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218133936_01_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_0.mp4",
+   "made_at": 1797601270,
+   "hook": "Zašto je Mire ovoliko poludeo na strimu?",
+   "title": "Mire polomio sve u sobi od besa",
+   "caption": "Mire skroz izgubio živce usred igranja i krenuo da viče na sav glas. Šta vas najviše iznervira u igrici?",
    "layout": "irl",
    "duration": null
   }
