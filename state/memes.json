@@ -1905,7 +1905,7 @@
   "request_id": "5a028d06b25f4e5aa99eecc5e6540e47",
   "direct": null,
   "likes": 4,
-  "views": 180
+  "views": 185
  },
  {
   "format": "jokes",
@@ -1927,6 +1927,8 @@
   "mode": "vicevi",
   "posted_at": 1797606938,
   "request_id": "d417723176874a2a8c0ce45ea0d53399",
-  "direct": null
+  "direct": null,
+  "likes": 0,
+  "views": 20
  }
 ]
