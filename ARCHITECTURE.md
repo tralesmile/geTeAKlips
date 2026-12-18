@@ -49,6 +49,13 @@ A **slot** (also called *profile* in code) is one posting account/role. Defined 
 | `tips` | yugoslovenko memes | original memes (`kind: memes`) | Instagram | `tips` | 13:07 16:07 18:07 22:07 |
 | `pink` | yugoslovenko Reels | Pinkove Zvezde first, else Balkan clips | Instagram | `tips` | 20:07 |
 | `gtatips` | @tipsterko | football tips (`kind: betting`) | Instagram | `gta` | 13:07 16:07 19:07 |
+| `carczarr_quiz` | carczarr YouTube | **test (18 Dec)**: football quiz "Pogodi igrača" (`kind: quiz`, sr) | YouTube | `default` | 12:07 19:07 |
+| `carczarr_story` | carczarr IG | **test**: narrated Balkan story over gameplay (`kind: story`, sr) | Instagram | `default` | 13:07 18:07 |
+| `biciklom_story` | Biciklom | **test**: narrated English story over gameplay (`kind: story`, en) | TikTok | `dom` | 16:07 23:07 |
+| `malogaze_wyr` | MaloGaze | **test**: "Would you rather" (`kind: wyr`, en) | TikTok | `kai` | 23:07 |
+
+The four test slots run **next to** the existing content of those accounts (owner's choice) so both can be
+compared in the dashboard after about a week (posts.json `streamer` = `quiz` / `story` / `wyr`).
 
 Plus the **YouTube Top 3** (`config.yaml → youtube_compilations`): Kai Cenat Top 3 on MaloGaze YouTube
 (upload_user `kai`), once a day 21:00–23:59. Balkan Top 3 and Dom/Clix Top 3 were stopped (≈0 views).
@@ -103,6 +110,10 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 | `memes.py` | yugoslovenko memes: picks the slot's mode (`memes.slots`: relatable / breaking / vicevi / reality / bonus), AI writes the meme (Serbian latinica), renders images (PIL), turns most into Reels (`reels: true`); the 16:07 `vicevi` stays a swipeable carousel; also posts a Story. |
 | `betting.py` | @tipsterko: AI with Google Search finds today's real fixtures, writes 3 safe tips + short analysis, renders a card, posts photo + Story; tracks results (state/betting.json). |
 | `pink.py` | Pinkove Zvezde: clips from episodes uploaded to the `pink-inbox` release (and links in `pink.videos`, which YouTube usually blocks from GitHub; stops retrying a link after 3 failures). |
+| `formats.py` | Original videos made from scratch: `quiz` (3 clues → countdown → reveal, AI fact-check pass), `wyr` (3 rounds, comment your picks), `story` (AI-written original story, free neural voice, word captions over gameplay; caption says it's fiction). Posts via Upload-Post (or direct Instagram), logs to posts.json. Test: `python -m clipper.formats <slot> --render-only`. Switch `formats`. |
+| `voice.py` | Free TTS via `edge-tts` (Microsoft neural voices: sr-RS Nicholas/Sophie, en-US Andrew/Christopher/Ava) with word timings for captions. |
+| `bg.py` | Pool of ~14 muted 75 s vertical gameplay backgrounds on the `bg` release, cut from Twitch VODs in `formats.bg_sources`, **only from game chapters** (never Just Chatting/IRL). Refilled each clip run; `--reset` rebuilds it. |
+| `fixtures.py` | Real football schedule, form, odds and final scores from ESPN's free scoreboard (no key). Tips use it because Gemini's free tier blocks web search (Dec 2026). |
 | `compile.py` | Daily YouTube Top 3 per `youtube_compilations` group: the 3 most-viewed clips of the last ~30 h from the `posted` release (fills from the `queue` release if fewer than 3), title cards, posts to YouTube. Only 21:00–23:59 Skopje unless `FORCE=1`. |
 | `recycle.py` | Re-posts winners (≥ `recycle.min_views` views, after `after_hours`, max `max_per_day`) to other slots that post the same streamer. Recycled names look like `<stamp>_r_<rest>`. |
 | `stats.py` | Pulls views/likes/comments/shares per post (Upload-Post analytics by request_id, Instagram Graph insights for direct posts) → state/stats.json, phone report. |
@@ -133,7 +144,8 @@ decide whether anything is actually due, so extra runs are harmless.
 | `health-check.yml` | 10:47 + 22:47 UTC | Health report to phone. |
 | `meme-now.yml`, `tip-now.yml`, `pink-now.yml` | manual | Post a meme / tip / Pink clip right now. |
 | `analyze-video.yml` | manual (url, question) | Video breakdown. |
-| `ai-check.yml` | manual | Tests every Gemini key and model. |
+| `ai-check.yml` | manual | Tests Gemini (input `keys: 1` = every key and model, with web search) and prints the ESPN football schedule. |
+| `formats-test.yml` | manual (slot, post, reset_bg) | Renders a quiz/story/wyr video to the `preview` release (or posts it). |
 | `worker.yml` | manual | Deploys the Clip Studio API (see §8.4). |
 | `remake.yml`, `preview.yml`, `probe.yml` | manual | Maintenance / tests. |
 
@@ -148,6 +160,7 @@ because several workflows push to `main` at the same time.
 | `posted` | Copies of posted clips, kept ~8 days (Top 3 + recycling). |
 | `pink-inbox` | Owner uploads Pinkove Zvezde episodes here (phone or PC); processed then deleted. |
 | `preview` | Test renders. |
+| `bg` | Gameplay backgrounds for stories (gameplay chapters only). |
 | `media` | Temporary public image links for direct Instagram photo/carousel/Story posts (auto-cleaned after 3 days). |
 
 ---
@@ -202,7 +215,7 @@ slot `pink` posts them first (priority) at 20:07. Copyright risk: TV Pink footag
 | `direct` | `{slot: {instagram: "<account id>", youtube: "<account id>"}}` — post directly through Clip Studio's connected account instead of Upload-Post. Account ids look like `ig:<instagram id>`. |
 
 ### 6.2 Switches (`common.SWITCH_DEFAULTS`)
-`posting, clip_making, memes, tips, top3, pinkove_zvezde, recycle, radar, reports` (default on) and
+`posting, clip_making, memes, tips, top3, pinkove_zvezde, recycle, radar, reports, formats` (default on) and
 `radar_auto` (default off). Toggle them in Clip Studio → Control. Code checks `switch("name")`.
 
 ### 6.3 Notable config.yaml keys
@@ -353,4 +366,6 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - Late Nov–early Dec: Balkan streamers, memes (yugoslovenko), football tips (@tipsterko), Top 3 compilations, health/stats.
 - 9–13 Dec: Pinkove Zvezde inbox, Gemini with key rotation, Clip Studio website, analytics reports, radar, recycling,
   hook A/B, approval mode, switches, GitHub sign-in, Cloudflare API, direct Instagram (Unified login).
+- 18 Dec: tips switched to ESPN data (Gemini free tier lost web search); Kai 18:07 also to YouTube; four test
+  slots with original formats (quiz, stories, would-you-rather) added next to the existing content.
 - 14 Dec: Integrations & settings page (everything editable), redesign, analytics-driven slot changes, this document.
