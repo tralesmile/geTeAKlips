@@ -1521,16 +1521,6 @@
       "at": "2026-12-18 20:26"
     },
     {
-      "id": "01a28b2e-d158-7a29-aa83-7ad2f3177a1b",
-      "streamer": "lux27",
-      "window": [
-        0,
-        3783
-      ],
-      "result": "error:audio decode failed: 6da493580] SBR was found before the first channel element.\n[aac @ 0x55a6da493580] Reserved bit set.",
-      "at": "2026-12-18 23:15"
-    },
-    {
       "id": "01a28a0e-51e0-76ff-b796-d830c41011f3",
       "streamer": "mireoriginal",
       "window": [
@@ -1651,7 +1641,6 @@
     "01a27f89-20d8-74f3-bbe2-53d81db6d5f4": 32063.0,
     "01a28445-ed68-78cf-9f35-f27e24cc02e0": 10646.0,
     "01a28509-31b0-71c5-acfb-1bd8abcfb6dd": 30330.0,
-    "01a28b2e-d158-7a29-aa83-7ad2f3177a1b": 3783.0,
     "01a28a0e-51e0-76ff-b796-d830c41011f3": 29420.0
   },
   "moments_done": [
