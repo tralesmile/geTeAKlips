@@ -101,7 +101,7 @@ def picture(prompt, out, seed):
     try:
         api = json.loads((ROOT / "docs" / "api.json").read_text())["url"]
         r = requests.post(f"{api}/bot/image", headers={"X-Bot-Secret": os.environ.get("CS_SECRET", "")},
-                          json={"prompt": STYLE + prompt, "steps": 6, "seed": seed}, timeout=150)
+                          json={"prompt": STYLE + prompt, "steps": 6}, timeout=150)
         d = r.json()
         if d.get("image"):
             Path(out).write_bytes(base64.b64decode(d["image"]))
