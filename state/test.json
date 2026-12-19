@@ -1,14 +1,176 @@
 {
- "at": 1797713074,
+ "at": 1797721012,
  "plan": [
   {
-   "profile": "reality_yt",
-   "clip": "20261219203013_00_reality_7720541421941411105_60.mp4",
-   "what": "would post to youtube",
-   "hook": "Mateja dominira na samom početku igre",
-   "caption": "Mateja je od samog starta preuzeo vođstvo i pokazao sjajnu snalažljivost u novom izazovu. Da li je on po vama najveći favorit u igricama ove sezone?",
+   "profile": "default",
+   "clip": "20261218202521_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_14130.mp4",
+   "what": "would post to instagram",
+   "hook": "Zile osvojio preko 250 hiljada",
+   "caption": "Zile je stavio sve na sto i izvukao 252 hiljade u sekundi. Da li biste vi imali hrabrosti za ovo?",
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "balkan2",
+   "clip": "20261219212345_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_35771.mp4",
+   "what": "would post to tiktok",
+   "hook": "Zašto Genije ne prihvata pare uživo?",
+   "caption": "Genije odbio pare usred lajva i objasnio zašto ne želi donacije na silu! Šta biste vi uradili u ovoj situaciji?",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "kai",
+   "clip": "20261219211140_00_kaicenat_v2962301983_10310.mp4",
+   "what": "would post to tiktok",
+   "hook": "Kai Cenat caught staring at cashier",
+   "caption": "Kai Cenat gets completely distracted by the cashier during his GTA 6 stream. Was he actually trying to be smooth? Drop a comment below!",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "gta",
+   "clip": "20261219212345_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_35771.mp4",
+   "what": "would post to tiktok",
+   "hook": "Zašto Genije ne prihvata pare uživo?",
+   "caption": "Genije odbio pare usred lajva i objasnio zašto ne želi donacije na silu! Šta biste vi uradili u ovoj situaciji?",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "tips",
+   "clip": null,
+   "what": "would make and post a new memes image",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "gtatips",
+   "clip": null,
+   "what": "would make and post a new betting image",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "carczarr_quiz",
+   "clip": null,
+   "what": "would make and post a new quiz video",
+   "hook": null,
+   "caption": null,
    "platforms": [
     "youtube"
+   ]
+  },
+  {
+   "profile": "carczarr_story",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "carczarr_auto",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "youtube",
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "carczarr_stabi",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "youtube"
+   ]
+  },
+  {
+   "profile": "yugo_toons",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "biciklom_whatif",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "malogaze_aita",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "malogaze_wyr",
+   "clip": null,
+   "what": "would make and post a new wyr video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "yugo_reality",
+   "clip": "20261219221537_00_reality_7720541421941411105_60.mp4",
+   "what": "would post to instagram, youtube",
+   "hook": "Mateja dominira već na samom početku",
+   "caption": "Mateja je pokazao potpunu dominaciju čim je počela nova igra. Da li mislite da će pobediti u ovom izazovu?",
+   "platforms": [
+    "instagram",
+    "youtube"
+   ]
+  },
+  {
+   "profile": "pink",
+   "clip": "20261218202521_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_14130.mp4",
+   "what": "would post to instagram",
+   "hook": "Zile osvojio preko 250 hiljada",
+   "caption": "Zile je stavio sve na sto i izvukao 252 hiljade u sekundi. Da li biste vi imali hrabrosti za ovo?",
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "dom",
+   "clip": "20261219082845_01_dom_01a24e3d-9f18-716e-8c89-c676f483856f_7069.mp4",
+   "what": "would post to tiktok",
+   "hook": "How did Dom fall for this trap?",
+   "caption": "Dom thought this GTA 6 mission target was light until everything went wrong. Have you done this mission yet?",
+   "platforms": [
+    "tiktok"
    ]
   }
  ],
