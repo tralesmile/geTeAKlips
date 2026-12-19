@@ -18,25 +18,32 @@ def whisper_model(name):
     return _whisper[name]
 
 
+def _decode(path, rate):
+    """Decode audio to mono s16 PCM at `rate`, skipping broken pieces.
+    Kick downloads sometimes have corrupt AAC (at the end, or near the start: "SBR was found
+    before the first channel element"). 1st try: ignore bad packets. 2nd try: start 60 s in and
+    pad the start with silence so timestamps still match the video."""
+    base = ["ffmpeg", "-v", "error", "-err_detect", "ignore_err", "-fflags", "+discardcorrupt",
+            "-max_error_rate", "1.0"]
+    tail = ["-vn", "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"]
+    errors = ""
+    for skip in (0, 60, 300):
+        proc = subprocess.run(base + (["-ss", str(skip)] if skip else []) + ["-i", str(path)] + tail,
+                              capture_output=True)
+        if not proc.returncode or len(proc.stdout) >= rate * 2 * 30:
+            return b"\0" * (rate * 2 * skip) + proc.stdout
+        errors = proc.stderr.decode(errors="ignore")[-300:]
+    raise RuntimeError(f"audio decode failed: {errors}")
+
+
 def load_audio_16k(path):
     """Decode any media file to 16 kHz mono float32 with ffmpeg (avoids PyAV)."""
-    proc = subprocess.run(
-        ["ffmpeg", "-v", "error", "-err_detect", "ignore_err", "-i", str(path), "-vn",
-         "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True)
-    # Kick downloads sometimes end with a broken chunk: keep what decoded fine
-    if proc.returncode and len(proc.stdout) < 16000 * 2 * 30:
-        raise RuntimeError(f"audio decode failed: {proc.stderr.decode(errors='ignore')[-300:]}")
-    return np.frombuffer(proc.stdout, dtype=np.int16).astype(np.float32) / 32768.0
+    return np.frombuffer(_decode(path, 16000), dtype=np.int16).astype(np.float32) / 32768.0
 
 
 def loudness_per_second(audio_path):
     """RMS loudness (dB) for each second of audio."""
-    proc = subprocess.run(
-        ["ffmpeg", "-v", "error", "-err_detect", "ignore_err", "-i", str(audio_path),
-         "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True)
-    if proc.returncode and len(proc.stdout) < 8000 * 2 * 30:
-        raise RuntimeError(f"audio decode failed: {proc.stderr.decode(errors='ignore')[-300:]}")
-    pcm = np.frombuffer(proc.stdout, dtype=np.int16).astype(np.float32)
+    pcm = np.frombuffer(_decode(audio_path, 8000), dtype=np.int16).astype(np.float32)
     n = len(pcm) // 8000
     if n == 0:
         return np.array([])

@@ -26,8 +26,16 @@ def main():
     since = since_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
     runs = recent_runs(repo, since)
+    # manual test jobs: a failure only matters if the latest run of that job also failed
+    tests = {"Test a new format", "AI check", "Probe", "Preview clips"}
+    latest = {}
+    for r in sorted(runs, key=lambda r: r["created_at"]):
+        latest[r["name"]] = r
     by_name = {}
     for r in runs:
+        if r["name"] in tests and r["conclusion"] not in ("success", None) and \
+                latest[r["name"]].get("conclusion") == "success":
+            continue
         stats = by_name.setdefault(r["name"], {"ok": 0, "failed": [], "running": 0})
         if r["status"] != "completed":
             stats["running"] += 1
