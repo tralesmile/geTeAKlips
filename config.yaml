@@ -279,15 +279,10 @@ posting:
       platforms: [tiktok]
       times: ["23:07"]
     yugo_reality:                  # reality-show + Balkan viral clips (clipper/reality.py) -> yugoslovenko
-      upload_user: tips
+      upload_user: tips            # IG + the new reality YouTube channel (both on the "tips" profile)
       streamers: [reality]
-      platforms: [instagram]
+      platforms: [instagram, youtube]   # same clip on both (owner, 19 Dec)
       times: ["15:07", "17:07", "21:07"]
-    reality_yt:                    # same kind of clips -> the new reality YouTube channel
-      upload_user: tips            # owner connected the new YouTube channel to the "tips" profile (19 Dec)
-      streamers: [reality]
-      platforms: [youtube]
-      times: ["15:07", "18:07", "22:07"]
     pink:                          # Pinkove Zvezde clips -> Yugoslovenko IG (Reels)
       upload_user: tips
       # Pinkove Zvezde (inbox) first; when there's none, Balkan Kick streamer clips
@@ -395,8 +390,8 @@ formats:
 # Reality-show and Balkan viral clips (clipper/reality.py), owner's request 19 Dec 2026.
 # TikTok pages checked every clip run; the fastest-rising fresh videos are reframed with a hook + credit.
 reality:
-  queue_target: 8
-  per_run: 4
+  queue_target: 5
+  per_run: 3
   max_age_hours: 72
   min_views: 2000
   max_seconds: 60
