@@ -351,9 +351,8 @@ def make_story(cfg, acct, folder, state):
     used = state.get(f"story_used_{lang}", [])[-40:]
     s = ask(cfg, STORY_PROMPT[lang].format(used="; ".join(used) or "-"))
     text, title = s["story"].strip(), s.get("title", "").strip()
-    v = random.choice(voice.VOICES[lang])
     mp3 = folder / "story.mp3"
-    words = voice.speak(text, v, str(mp3), "+10%")
+    words = voice.speak_best(text, lang, str(mp3))
     dur = voice.duration(str(mp3)) + 0.8
     back = bg.pick(folder / "bg.mp4", dur)
     ass = folder / "story.ass"

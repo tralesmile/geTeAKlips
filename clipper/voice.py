@@ -7,6 +7,7 @@ en-US-AndrewNeural / en-US-ChristopherNeural / en-US-AvaNeural (English).
 """
 import asyncio
 import json
+import random
 import re
 import subprocess
 
@@ -39,6 +40,84 @@ async def _speak(text, voice, out, rate):
     return words
 
 
+GEMINI_TTS_MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+GEMINI_VOICES = {"male": ["Charon", "Orus", "Algenib", "Fenrir"], "female": ["Kore", "Aoede", "Leda"]}
+STYLE = {
+    "sr": "Pričaj ovo na srpskom kao momak sa Balkana koji drugaru u kafani priča šta mu se desilo: prirodno, "
+          "opušteno, sa emocijom, malo brže, sa pauzama na pravim mestima. Ne čitaj kao spiker.",
+    "en": "Tell this like a friend telling a crazy story: natural, casual, expressive, slightly fast.",
+}
+
+
+def gemini_speak(text, lang, out, voice_name=None):
+    """Natural speech from Gemini TTS (uses the same free keys). Writes mp3, returns its path."""
+    import base64
+    from .llm import gemini_request
+    voice_name = voice_name or random.choice(GEMINI_VOICES["male"])
+    body = {"contents": [{"parts": [{"text": f"{STYLE[lang]}\n\n{text}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice_name}}}}}
+    last = ""
+    for model in GEMINI_TTS_MODELS:
+        r = gemini_request(body, model, timeout=240)
+        if r.status_code >= 300:
+            last = f"{model}: {r.status_code} {r.text[:200]}"
+            continue
+        parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
+        data = next((p["inlineData"]["data"] for p in parts if "inlineData" in p), None)
+        if not data:
+            last = f"{model}: no audio"
+            continue
+        pcm = str(out) + ".pcm"
+        open(pcm, "wb").write(base64.b64decode(data))
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", pcm,
+                        "-b:a", "160k", str(out)], check=True, timeout=120)
+        return out
+    raise RuntimeError(f"gemini voice failed: {last}")
+
+
+def align(text, audio, lang):
+    """Word timings for known text: whisper finds when speech happens, our words are spread over it."""
+    from faster_whisper import WhisperModel
+    model = WhisperModel("base", device="cpu", compute_type="int8")
+    segs, _ = model.transcribe(str(audio), language=lang, word_timestamps=True, vad_filter=True)
+    heard = [(w.start, w.end, w.word) for s in segs for w in (s.words or [])]
+    ours = text.split()
+    if not heard:
+        d = duration(str(audio))
+        step = d / max(len(ours), 1)
+        return [(i * step, (i + 1) * step, w, bool(re.search(r"[.!?…]$", w))) for i, w in enumerate(ours)]
+    # map by position in the text (character share), robust to whisper mishearing words
+    total_ours = sum(len(w) + 1 for w in ours)
+    total_heard = sum(len(w.strip()) + 1 for _, _, w in heard)
+    out, pos = [], 0
+    marks, acc = [], 0
+    for s, e, w in heard:
+        n = len(w.strip()) + 1
+        marks.append((acc / total_heard, (acc + n) / total_heard, s, e))
+        acc += n
+    def at(frac):
+        for a, b, s, e in marks:
+            if frac <= b:
+                return s + (e - s) * ((frac - a) / max(b - a, 1e-6))
+        return marks[-1][3]
+    for w in ours:
+        n = len(w) + 1
+        out.append((at(pos / total_ours), at((pos + n - 1) / total_ours), w, bool(re.search(r"[.!?…]$", w))))
+        pos += n
+    return out
+
+
+def speak_best(text, lang, out):
+    """Gemini voice when it works (much more natural), else the Edge voice. Returns word timings."""
+    try:
+        gemini_speak(text, lang, out)
+        return align(text, out, lang)
+    except Exception as e:
+        print(f"[voice] gemini voice not available, using edge voice: {e}")
+        return speak(text, random.choice(VOICES[lang]), out, "+10%")
+
+
 def duration(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", path],
                          capture_output=True, text=True, timeout=60).stdout
@@ -56,3 +135,14 @@ def speak(text, voice, out, rate="+8%"):
             if attempt == 2:
                 raise RuntimeError(f"voice failed: {e}")
     return [(s, e, w, bool(re.search(r"[.!?…]$", w))) for s, e, w in words]
+
+
+if __name__ == "__main__":   # python -m clipper.voice sr "tekst" out.mp3 -> both engines for comparison
+    import sys
+    lang, text, out = sys.argv[1], sys.argv[2], sys.argv[3]
+    speak(text, VOICES[lang][0], out.replace(".mp3", "_edge.mp3"), "+10%")
+    for v in ("Charon", "Orus", "Kore"):
+        try:
+            gemini_speak(text, lang, out.replace(".mp3", f"_gemini_{v}.mp3"), v)
+        except Exception as e:
+            print(v, e)
