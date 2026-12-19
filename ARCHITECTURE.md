@@ -165,6 +165,31 @@ because several workflows push to `main` at the same time.
 
 ---
 
+## 4b. Claude scheduled tasks ("agents")
+
+Besides GitHub Actions, the owner's Claude account runs scheduled tasks: each run is a fresh Claude session
+with tools (it attaches this repo with `add_repo`, uses `gh`, and can commit). They are managed in Claude's
+scheduled tasks list (claude.ai / Claude app), not in this repo. Times are Skopje.
+
+| Task (id) | Schedule | What it does | Status |
+|---|---|---|---|
+| GTA clipper: backup post timer (`trig_01TUGpjjXuAb5CWaHBTBeLqB`) | hourly at :09, 00–03 and 13–23 | Dispatches `post.yml`, `make-clips.yml` and `compile.yml` in case GitHub skips or delays its own schedules. No code changes. Extra runs are harmless: the bot checks its own posting windows. | active |
+| GTA clipper health check + fixes (`trig_01WpycegntvFmXfu8qctKMou`) | 11:53 and 23:53 | Reads recent workflow runs, logs, queue and post results; fixes clear code bugs and pushes to `main`; reports to phone and email. | active — **instructions date from 22 Nov and are outdated** (GTA campaign era) |
+| GTA clipper health check + fixes (`trig_013CAh1nPEM23t9ByKTrCXVq`) | 11:53 and 23:53 | Older duplicate of the above (21 Nov; assumes Upload-Post free plan, Claude picking clips, 4 fixed post times). | active — **duplicate, outdated** |
+| Daily safe betting picks (`trig_01HeknwbDrJ4FYuTntcNM5eM`) | 07:35 | Researched accumulator (~2.00 odds) emailed to the owner. Not part of this repo. | switched off |
+| Nightfield: hourly build and push (`trig_0152tn25fAvi5SBJSTypyDMn`) | hourly | Builds the owner's other project (tralesmile/Nightfield). Not part of this repo. | switched off |
+
+Related, inside the repo (not Claude): `health-check.yml` sends the phone health report (10:47 and 22:47 UTC);
+`clipper/analysis.py` writes the twice-weekly AI report.
+
+**Rules for these tasks**
+- A scheduled task's prompt must tell it to read `ARCHITECTURE.md` and `CLAUDE.md` first and follow `CLAUDE.md`'s
+  "never do without asking" list. Prompts that describe the system themselves go stale when the system changes.
+- Only one task should be allowed to push fixes to `main` at a time; two tasks at the same minute can clash.
+- When you add, change or remove a scheduled task, update this table.
+
+---
+
 ## 5. How the main flows work
 
 ### 5.1 Clip making
