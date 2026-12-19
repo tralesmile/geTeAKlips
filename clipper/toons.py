@@ -115,7 +115,7 @@ def picture(prompt, out, seed, style=None):
     try:
         api = json.loads((ROOT / "docs" / "api.json").read_text())["url"]
         r = requests.post(f"{api}/bot/image", headers={"X-Bot-Secret": os.environ.get("CS_SECRET", "")},
-                          json={"prompt": STYLE + prompt, "steps": 6}, timeout=150)
+                          json={"prompt": STYLE + prompt, "steps": 4}, timeout=150)
         d = r.json()
         if d.get("image"):
             Path(out).write_bytes(base64.b64decode(d["image"]))
@@ -123,12 +123,20 @@ def picture(prompt, out, seed, style=None):
         print(f"[toon] cloudflare picture: {d.get('error')}")
     except Exception as e:
         print(f"[toon] cloudflare picture failed: {e}")
+    import time
     from urllib.parse import quote
-    r = requests.get(f"https://image.pollinations.ai/prompt/{quote(STYLE + prompt)}",
-                     params={"width": 1024, "height": 1024, "nologo": "true", "seed": seed}, timeout=180)
-    if r.ok and r.headers.get("content-type", "").startswith("image"):
-        Path(out).write_bytes(r.content)
-        return out
+    for attempt in range(4):              # free backup allows about one picture every 15 seconds
+        try:
+            r = requests.get(f"https://image.pollinations.ai/prompt/{quote(STYLE + prompt)}",
+                             params={"width": 1024, "height": 1024, "nologo": "true", "seed": seed + attempt,
+                                     "model": "flux"}, timeout=180)
+            if r.ok and r.headers.get("content-type", "").startswith("image"):
+                Path(out).write_bytes(r.content)
+                return out
+            print(f"[toon] backup picture {r.status_code}: {r.text[:120]}")
+        except Exception as e:
+            print(f"[toon] backup picture failed: {e}")
+        time.sleep(16 * (attempt + 1))
     raise RuntimeError(f"no picture for: {prompt[:80]}")
 
 
@@ -242,10 +250,24 @@ def make(cfg, acct, folder, state):
 
     accent = random.choice([(255, 214, 64), (154, 168, 255), (255, 143, 214), (67, 209, 158)])
     seed = random.randint(1, 10 ** 6)
-    parts = []
+    parts, stills = [], []
+    max_pics = int((cfg.get("formats") or {}).get("pictures_per_video", 4))
+    # pick which scenes get their own picture (spread out, always first and last); others reuse one
+    n = len(scenes)
+    own = sorted({0, n - 1} | {round(k * (n - 1) / max(max_pics - 1, 1)) for k in range(max_pics)})[:max_pics]
     for i, (sc, (a, b)) in enumerate(zip(scenes, times)):
-        pic = picture(sc["picture"], folder / f"pic{i}.jpg", seed + i, STYLES[SERIES_STYLE.get(series, "toon")])
-        still = frame(pic, folder / f"still{i}.jpg", accent)
+        still = None
+        if i in own:
+            try:
+                pic = picture(sc["picture"], folder / f"pic{i}.jpg", seed + i, STYLES[SERIES_STYLE.get(series, "toon")])
+                still = frame(pic, folder / f"still{i}.jpg", accent)
+            except Exception as e:
+                if not stills:
+                    raise
+                print(f"[toon] scene {i + 1}: {e}; reusing the previous picture")
+        if still is None:
+            still = stills[-1]
+        stills.append(still)
         parts.append(zoom_clip(still, b - a, folder / f"z{i}.mp4", "in" if i % 2 == 0 else "out"))
     lst = folder / "scenes.txt"
     lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))

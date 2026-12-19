@@ -376,6 +376,7 @@ radar:
 # Original formats (clipper/formats.py): voices are free (edge-tts), backgrounds come from the
 # `bg` release, refilled from these Twitch VODs (muted, centre-cropped gameplay).
 formats:
+  pictures_per_video: 4   # Cloudflare's free picture allowance is ~40-80 a day; extra scenes reuse a picture
   bg_pool: 14
   bg_sources:
     - https://www.twitch.tv/clix/videos?filter=archives      # Fortnite
