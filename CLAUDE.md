@@ -1,6 +1,6 @@
 # Rules for AI assistants working on this repo
 
-Read `ARCHITECTURE.md` first: it explains every part of the system. This file is the short list of rules.
+Read `ARCHITECTURE.md` first: it explains every part of the system. `GROWTH_PLAN.md` is the content strategy. This file is the short list of rules.
 
 ## The owner
 - GitHub `tralesmile`, North Macedonia, **Skopje time** (Europe/Skopje). Talk in plain, short language; he is not a

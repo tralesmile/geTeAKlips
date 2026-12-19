@@ -403,3 +403,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 18 Dec: tips switched to ESPN data (Gemini free tier lost web search); Kai 18:07 also to YouTube; four test
   slots with original formats (quiz, stories, would-you-rather) added next to the existing content.
 - 14 Dec: Integrations & settings page (everything editable), redesign, analytics-driven slot changes, this document.
+- 19 Dec: cartoon/photo story series, reality clips (yugoslovenko + reality YouTube), Orus voice. `GROWTH_PLAN.md`
+  written: research, one genre per account, tipsterko plan, roadmap (nothing switched until the owner agrees).
