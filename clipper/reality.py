@@ -48,7 +48,7 @@ def candidates(rc):
         except Exception as e:
             print(f"[reality] {src}: {str(e)[-200:]}")
             continue
-        handle = src.rstrip("/").split("/")[-1]
+        handle = src.rstrip("/").split("/")[-1].lstrip("@")
         for e in entries:
             age_h = (now - (e.get("timestamp") or 0)) / 3600
             dur = e.get("duration") or 0
