@@ -27,7 +27,7 @@ def main():
 
     runs = recent_runs(repo, since)
     # manual test jobs: a failure only matters if the latest run of that job also failed
-    tests = {"Test a new format", "AI check", "Probe", "Preview clips"}
+    tests = {"Test a new format", "AI check", "Probe sources", "Preview clips"}
     latest = {}
     for r in sorted(runs, key=lambda r: r["created_at"]):
         latest[r["name"]] = r
