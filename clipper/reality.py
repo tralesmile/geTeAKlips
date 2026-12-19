@@ -97,9 +97,8 @@ def make_clip(c, folder, rc, cfg):
     except Exception:
         txt = {}
     hook = (txt.get("hook") or c["title"].split("#")[0])[:60].strip()
-    credit = f"izvor: @{c['source']}"
     ass = folder / f"{c['id']}.ass"
-    edit.write_ass(ass, [], hook.upper(), credit, length, "irl", min(length, 4.5))
+    edit.write_ass(ass, [], hook.upper(), "", length, "irl", min(length, 4.5))   # no "izvor" on the video (owner)
     out = folder / f"{c['id']}.mp4"
     z = random.choice([1.04, 1.06, 1.08])
     area = video_area(raw, length)
