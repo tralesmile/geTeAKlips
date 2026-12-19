@@ -284,11 +284,10 @@ posting:
       platforms: [instagram]
       times: ["15:07", "17:07", "21:07"]
     reality_yt:                    # same kind of clips -> the new reality YouTube channel
-      upload_user: reality         # Upload-Post profile the owner creates for the new channel
+      upload_user: tips            # owner connected the new YouTube channel to the "tips" profile (19 Dec)
       streamers: [reality]
       platforms: [youtube]
       times: ["15:07", "18:07", "22:07"]
-      paused: true                 # until the new channel is connected in Upload-Post
     pink:                          # Pinkove Zvezde clips -> Yugoslovenko IG (Reels)
       upload_user: tips
       # Pinkove Zvezde (inbox) first; when there's none, Balkan Kick streamer clips
