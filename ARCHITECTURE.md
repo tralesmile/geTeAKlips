@@ -49,12 +49,17 @@ A **slot** (also called *profile* in code) is one posting account/role. Defined 
 | `tips` | yugoslovenko memes | original memes (`kind: memes`) | Instagram | `tips` | 13:07 16:07 18:07 22:07 |
 | `pink` | yugoslovenko Reels | Pinkove Zvezde first, else Balkan clips | Instagram | `tips` | 20:07 |
 | `gtatips` | @tipsterko | football tips (`kind: betting`) | Instagram | `gta` | 13:07 16:07 19:07 |
-| `carczarr_quiz` | carczarr YouTube | **test (18 Dec)**: football quiz "Pogodi igrača" (`kind: quiz`, sr) | YouTube | `default` | 12:07 19:07 |
-| `carczarr_story` | carczarr IG | **test**: narrated Balkan story over gameplay (`kind: story`, sr) | Instagram | `default` | 13:07 18:07 |
-| `biciklom_story` | Biciklom | **test**: narrated English story over gameplay (`kind: story`, en) | TikTok | `dom` | 16:07 23:07 |
-| `malogaze_wyr` | MaloGaze | **test**: "Would you rather" (`kind: wyr`, en) | TikTok | `kai` | 23:07 |
+| `carczarr_quiz` | carczarr YouTube | football quiz "Pogodi igrača" (`kind: quiz`, sr) | YouTube | `default` | 19:07 |
+| `carczarr_story` | carczarr IG | animated Balkan story (`kind: toon`, series `prica`) | Instagram | `default` | 13:07 18:07 |
+| `carczarr_auto` | carczarr | animated car videos in Serbian (`toon`/`auto`) | YouTube + TikTok; 23:07 also IG | `default` | 14:07 23:07 |
+| `carczarr_stabi` | carczarr YouTube | "Šta bi bilo kad bi…" (`toon`/`stabi`) | YouTube | `default` | 16:07 |
+| `yugo_toons` | yugoslovenko | animated vicevi + priče, recurring characters (`toon`/`vic`,`prica`) | Instagram | `tips` | 14:07 19:07 23:07 |
+| `biciklom_whatif` | Biciklom | "What if…?" (`toon`/`whatif`, en) | TikTok | `dom` | 16:07 23:07 |
+| `malogaze_aita` | MaloGaze | animated "Am I wrong?" stories (`toon`/`aita`, en) | TikTok | `kai` | 20:07 |
+| `malogaze_wyr` | MaloGaze | "Would you rather" (`kind: wyr`, en) | TikTok | `kai` | 23:07 |
 
-The four test slots run **next to** the existing content of those accounts (owner's choice) so both can be
+Posting runs only happen 13:07–03:07 Skopje (post.yml cron), so slot times must be in that range.
+These test slots (18–19 Dec) run **next to** the existing content of those accounts (owner's choice) so both can be
 compared in the dashboard after about a week (posts.json `streamer` = `quiz` / `story` / `wyr`).
 
 Plus the **YouTube Top 3** (`config.yaml → youtube_compilations`): Kai Cenat Top 3 on MaloGaze YouTube
@@ -111,7 +116,8 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 | `betting.py` | @tipsterko: AI with Google Search finds today's real fixtures, writes 3 safe tips + short analysis, renders a card, posts photo + Story; tracks results (state/betting.json). |
 | `pink.py` | Pinkove Zvezde: clips from episodes uploaded to the `pink-inbox` release (and links in `pink.videos`, which YouTube usually blocks from GitHub; stops retrying a link after 3 failures). |
 | `formats.py` | Original videos made from scratch: `quiz` (3 clues → countdown → reveal, AI fact-check pass), `wyr` (3 rounds, comment your picks), `story` (AI-written original story, free neural voice, word captions over gameplay; caption says it's fiction). Posts via Upload-Post (or direct Instagram), logs to posts.json. Test: `python -m clipper.formats <slot> --render-only`. Switch `formats`. |
-| `voice.py` | Free TTS via `edge-tts` (Microsoft neural voices: sr-RS Nicholas/Sophie, en-US Andrew/Christopher/Ava) with word timings for captions. |
+| `toons.py` | Animated cartoon videos: AI script in 4–7 scenes (series `vic`, `prica`, `stabi`, `auto` in Serbian; `whatif`, `aita` in English; recurring characters Mujo, Haso, Perica, deda Mile, baba Stana), one AI picture per scene (Clip Studio API `/bot/image` = Cloudflare Workers AI FLUX, free daily allowance; Pollinations as backup), Orus voice, slow zooms, captions under the picture. Factual series get an AI fact-check pass. |
+| `voice.py` | Narration. Main: Gemini TTS voice **Orus** (owner's pick; free keys; told to speak like a relaxed Balkan storyteller), captions aligned with faster-whisper. Fallback: `edge-tts` Microsoft voices (sound robotic in Serbian). |
 | `bg.py` | Pool of ~14 muted 75 s vertical gameplay backgrounds on the `bg` release, cut from Twitch VODs in `formats.bg_sources`, **only from game chapters** (never Just Chatting/IRL). Refilled each clip run; `--reset` rebuilds it. |
 | `fixtures.py` | Real football schedule, form, odds and final scores from ESPN's free scoreboard (no key). Tips use it because Gemini's free tier blocks web search (Dec 2026). |
 | `compile.py` | Daily YouTube Top 3 per `youtube_compilations` group: the 3 most-viewed clips of the last ~30 h from the `posted` release (fills from the `queue` release if fewer than 3), title cards, posts to YouTube. Only 21:00–23:59 Skopje unless `FORCE=1`. |
@@ -304,6 +310,7 @@ Edits made in the website take effect at the next run of each job.
 | `/bot/accounts`, `/bot/token/:id` | For the bot (header `X-Bot-Secret` = `CS_SECRET`): fresh tokens (refreshes Google tokens). |
 | `/keys` (GET/PUT) | Gemini keys and a GitHub token saved from the app (stored in KV, never returned). |
 | `/ai` | Ask AI through all Gemini keys (KV + GitHub secrets), rotating on quota; models from the request. |
+| `/bot/image` | Free AI picture (Workers AI FLUX schnell, 1024×1024) for animated videos (header `X-Bot-Secret`). |
 | `/status` | What the API has configured (booleans, ids, callback URLs, users). |
 | `/users` (PUT) | Who may sign in (KV list added to `ALLOWED_USERS`). |
 
