@@ -41,7 +41,7 @@ async def _speak(text, voice, out, rate):
 
 
 GEMINI_TTS_MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
-GEMINI_VOICES = {"male": ["Charon", "Orus", "Algenib", "Fenrir"], "female": ["Kore", "Aoede", "Leda"]}
+GEMINI_VOICES = {"male": ["Orus"], "female": ["Kore"]}   # owner picked Orus (19 Dec)
 STYLE = {
     "sr": "Pričaj ovo na srpskom kao momak sa Balkana koji drugaru u kafani priča šta mu se desilo: prirodno, "
           "opušteno, sa emocijom, malo brže, sa pauzama na pravim mestima. Ne čitaj kao spiker.",

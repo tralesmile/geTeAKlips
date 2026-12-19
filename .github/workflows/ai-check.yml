@@ -65,3 +65,45 @@ jobs:
           python -m clipper.voice sr "Brate, ovo nećeš verovati. Na slavi kod mog punca, taman kad smo seli za sto, komšija ulazi bez kucanja i kaže: Ovo je moja kuća. Svi smo se zaledili. A onda je punac izvadio papir iz fioke." /tmp/sample.mp3
           ls /tmp/sample*.mp3
           for f in /tmp/sample*.mp3; do gh release upload preview "$f" --clobber; done
+      - name: Image generation test
+        if: always()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, requests, sys
+          sys.path.insert(0, ".")
+          from clipper import llm
+          k = llm.gemini_keys()[0]
+          ms = requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": k}, timeout=60).json().get("models", [])
+          img = [m["name"].split("/")[-1] for m in ms if "image" in m["name"] or "imagen" in m["name"]]
+          print("IMAGE MODELS:", img)
+          prompt = "Cartoon illustration, bold outlines, vertical 9:16: a mustached Balkan grandpa in a flat cap angrily chasing a goat out of his vegetable garden, village house behind, funny."
+          for m in img:
+              try:
+                  if "imagen" in m:
+                      r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:predict", headers={"x-goog-api-key": k},
+                                        json={"instances": [{"prompt": prompt}], "parameters": {"sampleCount": 1, "aspectRatio": "9:16"}}, timeout=180)
+                      ok = r.status_code < 300 and r.json().get("predictions")
+                      data = ok and r.json()["predictions"][0].get("bytesBase64Encoded")
+                  else:
+                      r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", headers={"x-goog-api-key": k},
+                                        json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]}}, timeout=180)
+                      parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", []) if r.status_code < 300 else []
+                      data = next((p["inlineData"]["data"] for p in parts if "inlineData" in p), None)
+                  print("IMG", m, r.status_code, "OK" if data else r.text[:200].replace("\n", " "))
+                  if data:
+                      open(f"/tmp/img_{m}.png", "wb").write(base64.b64decode(data))
+              except Exception as e:
+                  print("IMG", m, "ERROR", e)
+          PY
+          for f in /tmp/img_*.png; do [ -f "$f" ] && gh release upload preview "$f" --clobber; done; true
+      - name: Free image service test (Pollinations)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -sL -m 120 -o /tmp/img_pollinations.jpg "https://image.pollinations.ai/prompt/cartoon%20illustration%20bold%20outlines%20mustached%20balkan%20grandpa%20flat%20cap%20chasing%20a%20goat%20out%20of%20garden%20village%20funny?width=768&height=1344&nologo=true&seed=7" -w "pollinations %{http_code} %{size_download}\n"
+          gh release upload preview /tmp/img_pollinations.jpg --clobber || true

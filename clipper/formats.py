@@ -278,7 +278,11 @@ def concat(parts, out):
 
 def say(text, lang, folder, name, rate="+6%"):
     mp3 = folder / f"{name}.mp3"
-    voice.speak(text, VOICE_OF.get(lang) or voice.VOICES[lang][0], str(mp3), rate)
+    try:
+        voice.gemini_speak(text, lang, str(mp3), "Orus")
+    except Exception as e:
+        print(f"[voice] gemini voice failed, using edge: {e}")
+        voice.speak(text, VOICE_OF.get(lang) or voice.VOICES[lang][0], str(mp3), rate)
     return mp3, voice.duration(str(mp3))
 
 
