@@ -26,8 +26,16 @@ from .common import ROOT, run
 
 W, H = 1080, 1920
 PIC_Y = 300                     # square picture sits here; captions go under it
-STYLE = ("3D cartoon animation film still, Pixar style, vibrant colors, expressive faces, cinematic lighting, "
-         "highly detailed, no text, no letters, no words, no logos. Scene: ")
+STYLES = {   # the look that fits each series best (not everything has to be a cartoon)
+    "toon": ("3D cartoon animation film still, Pixar style, vibrant colors, expressive faces, cinematic lighting, "
+             "highly detailed, no text, no letters, no words, no logos. Scene: "),
+    "photo": ("Cinematic photorealistic photograph, 35mm film look, natural light, shallow depth of field, ultra "
+              "detailed, realistic, no text, no letters, no logos, no watermark. Scene: "),
+    "epic": ("Epic cinematic photorealistic visualization, dramatic lighting, sense of scale, ultra detailed, "
+             "like a documentary CGI shot, no text, no letters, no logos. Scene: "),
+}
+SERIES_STYLE = {"vic": "toon", "prica": "toon", "stabi": "photo", "auto": "photo", "whatif": "epic", "aita": "photo"}
+STYLE = STYLES["toon"]
 
 CHARACTERS = {
     "Mujo": "Mujo, a tall skinny Bosnian man in his 40s with a thick black mustache, flat cap and brown leather jacket",
@@ -35,6 +43,11 @@ CHARACTERS = {
     "Perica": "Perica, a cheeky 9-year-old boy with messy blond hair, freckles and a red striped t-shirt",
     "deda Mile": "deda Mile, an old Balkan grandpa with a white bushy mustache, grey flat cap, brown vest and walking stick",
     "baba Stana": "baba Stana, an old Balkan grandma with a black headscarf, round glasses and a floral apron",
+    "Fata": "Fata, Mujo's wife, a plump Bosnian woman in her 40s with a colorful headscarf, rolling pin in hand",
+    "učiteljica": "the teacher, a strict woman in her 50s with a grey bun, glasses and a cardigan",
+    "doktor": "the doctor, a tired bald man in his 60s with a white coat, stethoscope and thick glasses",
+    "punica": "the mother-in-law, a stern big woman in her 60s with curly dyed red hair and a leopard blouse",
+    "mama": "Perica's mom, a tired woman in her 30s with a ponytail and an apron",
 }
 CAST = "\n".join(f"- {v}" for v in CHARACTERS.values())
 
@@ -96,8 +109,9 @@ Is every factual claim (dates, numbers, records, science) correct? Return ONLY J
 
 # ── pictures ───────────────────────────────────────────────────────────
 
-def picture(prompt, out, seed):
+def picture(prompt, out, seed, style=None):
     """AI picture for a scene: Cloudflare (Clip Studio API) first, Pollinations as backup."""
+    STYLE = style or STYLES["toon"]
     try:
         api = json.loads((ROOT / "docs" / "api.json").read_text())["url"]
         r = requests.post(f"{api}/bot/image", headers={"X-Bot-Secret": os.environ.get("CS_SECRET", "")},
@@ -145,16 +159,49 @@ def zoom_clip(still, seconds, out, mode):
 
 # ── the video ──────────────────────────────────────────────────────────
 
+BANK = ROOT / "data" / "vicevi.json"
+
+
+def next_joke(used):
+    """A real popular joke from data/vicevi.json that this page hasn't told yet."""
+    try:
+        bank = json.loads(BANK.read_text())
+    except (OSError, ValueError):
+        return None
+    fresh = [j for j in bank if j["id"] not in used]
+    return random.choice(fresh) if fresh else None
+
+
 def script(cfg, series, used):
     from .formats import ask
     lang, factual, brief = SERIES[series]
+    joke = next_joke(used) if series == "vic" else None
+    if joke:
+        cast = "\n".join(f"- {v}" for k, v in CHARACTERS.items() if k.split()[-1].lower() in joke["cast"].lower())
+        brief = f"""Ispričaj TAČNO ovaj poznati vic kao mini crtani film. Zadrži istu poentu (poslednja scena), možeš
+dodati par reči atmosfere, ali ne menjaj šalu:
+"{joke['joke']}"
+Likovi (opiši ih na slikama tačno ovako):
+{cast or CAST}
+3-5 scena, ukupno 60-100 reči. Poenta mora biti jasna i kratka, kao kad se priča u društvu."""
     base = COMMON_SR if lang == "sr" else COMMON_EN
+    if SERIES_STYLE.get(series) != "toon":
+        brief += ("\nSlike su REALISTIČNE fotografije (ne crtani): opiši ih kao fotograf, izmišljeni ljudi, bez "
+                  "poznatih ličnosti." if lang == "sr" else
+                  "\nPictures are REALISTIC cinematic photos (not cartoons): describe them like a photographer; "
+                  "fictional people only, no celebrities.")
+    if series == "auto":
+        brief += ("\nAI za slike ne zna imena modela: za svaki auto u 'picture' opiši izgled tačno (oblik karoserije, "
+                  "broj vrata, farovi, boja, epoha), npr. 'a small boxy white 1980s 3-door hatchback with square "
+                  "headlights' za Yugo.")
     for _ in range(3):
         s = ask(cfg, brief + "\n\n" + base.format(used="; ".join(used[-40:]) or "-"))
         scenes = [x for x in s.get("scenes", []) if x.get("text") and x.get("picture")]
         if len(scenes) < 3:
             continue
         s["scenes"] = scenes[:7]
+        if joke:
+            s["topic"] = joke["id"]
         if not factual:
             return s
         chk = ask(cfg, CHECK.format(script=json.dumps(s, ensure_ascii=False)))
@@ -197,7 +244,7 @@ def make(cfg, acct, folder, state):
     seed = random.randint(1, 10 ** 6)
     parts = []
     for i, (sc, (a, b)) in enumerate(zip(scenes, times)):
-        pic = picture(sc["picture"], folder / f"pic{i}.jpg", seed + i)
+        pic = picture(sc["picture"], folder / f"pic{i}.jpg", seed + i, STYLES[SERIES_STYLE.get(series, "toon")])
         still = frame(pic, folder / f"still{i}.jpg", accent)
         parts.append(zoom_clip(still, b - a, folder / f"z{i}.mp4", "in" if i % 2 == 0 else "out"))
     lst = folder / "scenes.txt"
