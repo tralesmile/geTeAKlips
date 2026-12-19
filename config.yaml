@@ -229,20 +229,48 @@ posting:
       language: sr
       handle: "@carczarr"
       platforms: [youtube]
-      times: ["12:07", "19:07"]
-    carczarr_story:                # narrated Balkan story over gameplay (Serbian) -> carczarr Instagram
+      times: ["19:07"]             # (12:07 never ran: posting runs start at 13:07)
+    carczarr_story:                # animated Balkan story (cartoon, Orus voice) -> carczarr Instagram
       upload_user: default
-      kind: story
-      language: sr
+      kind: toon
+      series: prica
       handle: "@carczarr"
       platforms: [instagram]
       times: ["13:07", "18:07"]
-    biciklom_story:                # narrated English story over gameplay -> Biciklom TikTok (US audience)
+    carczarr_auto:                 # cars in Serbian (Balkan legends, car facts, mechanic humour), animated
+      upload_user: default
+      kind: toon
+      series: auto
+      handle: "@carczarr"
+      platforms: [youtube, tiktok]
+      times: ["14:07", "23:07"]
+      time_platforms: {"23:07": [youtube, tiktok, instagram]}
+    carczarr_stabi:                # "Šta bi bilo kad bi…" animated (Serbian) -> carczarr YouTube
+      upload_user: default
+      kind: toon
+      series: stabi
+      handle: "@carczarr"
+      platforms: [youtube]
+      times: ["16:07"]
+    yugo_toons:                    # animated Balkan jokes + stories with recurring characters -> yugoslovenko
+      upload_user: tips
+      kind: toon
+      series: [vic, prica, vic]
+      handle: "@yugoslovenko"
+      platforms: [instagram]
+      times: ["14:07", "19:07", "23:07"]
+    biciklom_whatif:               # "What if…?" animated (English) -> Biciklom TikTok (US audience)
       upload_user: dom
-      kind: story
-      language: en
+      kind: toon
+      series: whatif
       platforms: [tiktok]
       times: ["16:07", "23:07"]   # 10am + 5pm New York
+    malogaze_aita:                 # animated "Am I wrong?" stories (English) -> MaloGaze TikTok
+      upload_user: kai
+      kind: toon
+      series: aita
+      platforms: [tiktok]
+      times: ["20:07"]
     malogaze_wyr:                  # "Would you rather" (English) -> MaloGaze TikTok
       upload_user: kai
       kind: wyr

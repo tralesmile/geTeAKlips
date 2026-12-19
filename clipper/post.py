@@ -298,6 +298,7 @@ def profiles(cfg):
                      "time_platforms": p.get("time_platforms", {}),
                      "priority": p.get("priority", []),
                      "language": p.get("language", "sr"), "handle": p.get("handle", ""),
+                     "series": p.get("series"),
                      "approval": p.get("approval", "auto")}
     if not out:  # old single-account config
         out[posting.get("upload_post_user", "default")] = {
@@ -456,7 +457,7 @@ def post_direct(profile, acct, cfg, name, meta, platforms):
 def post_one(profile, acct, cfg, assets, turns):
     """Post this account's next clip. Returns True if something was posted."""
     dry = os.environ.get("DRY_RUN") == "1"
-    if acct.get("kind") in ("quiz", "wyr", "story"):   # original formats: make a fresh video
+    if acct.get("kind") in ("quiz", "wyr", "story", "toon"):   # original formats: make a fresh video
         if dry:
             test_plan(profile, acct, None, f"would make and post a new {acct['kind']} video")
             return False

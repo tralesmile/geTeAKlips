@@ -376,7 +376,12 @@ def make_story(cfg, acct, folder, state):
                  "comment": "Šta biste vi uradili? 👇" if lang == "sr" else "What would you have done? 👇"}
 
 
-MAKERS = {"quiz": make_quiz, "wyr": make_wyr, "story": make_story}
+def make_toon(cfg, acct, folder, state):
+    from . import toons
+    return toons.make(cfg, acct, folder, state)
+
+
+MAKERS = {"quiz": make_quiz, "wyr": make_wyr, "story": make_story, "toon": make_toon}
 
 
 # ── posting ────────────────────────────────────────────────────────────
@@ -409,6 +414,7 @@ def make(profile, acct, cfg):
     folder = WORK / f"fmt_{profile}_{int(time.time())}"
     folder.mkdir(parents=True, exist_ok=True)
     state = load_state()
+    acct = dict(acct, slot=profile)
     video, meta = MAKERS[kind](cfg, acct, folder, state)
     return video, meta, state
 

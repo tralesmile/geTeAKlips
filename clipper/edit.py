@@ -301,6 +301,7 @@ TEXT_Y = {  # (captions, hook, credit) y positions per layout
     "split": (1185, CAM_H, 1855),
     "irl": (1330, 300, 1855),
     "gameplay": (1160, 210, 1855),
+    "toon": (1520, 175, 1860),        # animated videos: picture in the middle, captions under it
 }
 
 
