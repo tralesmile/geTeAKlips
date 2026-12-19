@@ -1,25 +1,41 @@
 name: Probe sources
 
+# Tests whether our servers can list and download videos from given pages (TikTok etc.).
 on:
   workflow_dispatch:
+    inputs:
+      urls:
+        description: "Space-separated page links to test"
+        default: "https://www.tiktok.com/@zadruga__klipovi"
+
+permissions:
+  contents: read
 
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
-      - uses: denoland/setup-deno@v2   # YouTube needs a JS runtime for yt-dlp
-        with:
-          deno-version: v2.x
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
       - run: pip install "yt-dlp[default]"
-      - name: Balkan streamers on Twitch vs Kick
+      - name: List and download one video per page
+        env:
+          URLS: ${{ inputs.urls }}
         run: |
-          for l in delic mireoriginal ljatif guh zile lux27 genije; do
-            for u in "https://www.twitch.tv/$l/videos?filter=archive" "https://kick.com/$l/videos" "https://kick.com/$l/clips"; do
-              n=$(timeout 60 yt-dlp --flat-playlist -J --playlist-end 5 "$u" 2>/dev/null | python -c "import json,sys;d=json.load(sys.stdin);e=d.get('entries') or [];print(len(e), (e[0].get('title') or '')[:50] if e else '')" 2>/dev/null)
-              echo "$l | $u | ${n:-error}"
-            done
+          for u in $URLS; do
+            echo "=== $u"
+            yt-dlp --flat-playlist -J --playlist-end 12 "$u" > list.json 2> err.txt || true
+            python3 - <<'PY'
+          import json
+          try:
+              d = json.load(open("list.json"))
+          except Exception:
+              print("LIST FAILED:", open("err.txt").read()[-300:].replace("\n", " ")); raise SystemExit
+          es = d.get("entries") or []
+          print("LIST OK", len(es), "videos")
+          for e in es[:5]:
+              print("  ", e.get("view_count"), e.get("duration"), e.get("timestamp"), (e.get("title") or "")[:70].replace("\n", " "), e.get("url"))
+          open("first.txt", "w").write((es[0].get("url") or es[0].get("webpage_url") or "") if es else "")
+          PY
+            f=$(cat first.txt 2>/dev/null)
+            [ -n "$f" ] && yt-dlp -q -o test.mp4 "$f" 2>&1 | tail -2 && ls -la test.mp4 2>/dev/null | awk '{print "DOWNLOAD OK", $5, "bytes"}' && ffprobe -v error -show_entries stream=width,height -of csv=p=0 test.mp4 2>/dev/null | head -1; rm -f test.mp4 first.txt list.json
           done
