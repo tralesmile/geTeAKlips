@@ -1660,5 +1660,11 @@
   "source": "clips/lux27",
   "message": "stream part: audio decode failed: 6da493580] SBR was found before the first channel element.\n[aac @ 0x55a6da493580] Reserved bit set.\n[aac @ 0x55a6da493580] Number of bands (15) exceeds limit (12).\n[aist#0:1/aac @ 0x55a6da44e100] [dec:aac @ 0x55a6da4782c0] Error submitting packet to decoder: Invalid data found when processing input\n",
   "run": "50407882682"
+ },
+ {
+  "at": 1797678281,
+  "source": "clips",
+  "message": "clip 20261219110342_00_lux27_01a28b2e-d158-7a29-aa83-7ad2f3177a1b_0: download came back empty after retries",
+  "run": "50478773027"
  }
 ]
