@@ -37,7 +37,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60   # the 23:07 slot makes up to 4 videos; 40 min cut it off (19 Dec)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -46,6 +46,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install pyyaml requests pillow numpy edge-tts faster-whisper
       - name: Post next clip
         env:
+          PYTHONUNBUFFERED: "1"   # show each step in the log right away
           GH_TOKEN: ${{ github.token }}
           UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
           CS_SECRET: ${{ secrets.CS_SECRET }}

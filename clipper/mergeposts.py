@@ -31,6 +31,10 @@ def main():
     if not missing:
         return
     merged = sorted(local + missing, key=lambda p: p.get("posted_at") or 0)[-400:]
+    # The log keeps only the newest 400 posts, so the "missing" ones can simply be the oldest,
+    # already trimmed. Nothing new then: an empty commit would fail and block the push (19 Dec).
+    if {key(p) for p in merged} == have:
+        return
     (ROOT / PATH).write_text(json.dumps(merged, indent=1))
     subprocess.run(["git", "add", PATH], cwd=ROOT, check=True)
     subprocess.run(["git", "commit", "-q", "-m", "Keep all posts in log"], cwd=ROOT, check=True)

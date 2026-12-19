@@ -130,7 +130,7 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 | `analyze_video.py` | "Analyze a video" feature: Gemini watches a YouTube/TikTok/IG link and answers a question → state/analyses/. |
 | `health.py` | Twice-daily health report to the phone (clips made, queue size, failures). |
 | `remake.py`, `preview.py` | Re-render queued clips with the current editor; render test clips to the `preview` release. |
-| `mergeposts.py` | Merges state/posts.json when two workflows push at once. |
+| `mergeposts.py` | Merges state/posts.json (newest 400 posts) when two workflows push at once. Must exit 0 when there is nothing new, or the save step never pushes. |
 
 ---
 
