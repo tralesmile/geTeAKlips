@@ -1180,6 +1180,28 @@
    ],
    "id": "1796915628",
    "date": "2026-12-10"
+  },
+  {
+   "league": "Čempionšip",
+   "home": "Middlesbrough",
+   "away": "Portsmouth",
+   "kickoff": "16:00",
+   "tip": "1",
+   "tip_name": "Pobeda domaćina",
+   "confidence": 4,
+   "reasons": [
+    "Middlesbrough ima odličan skor od 12 pobeda i samo 3 poraza u 21 odigranom kolu.",
+    "Portsmouth igra promenljivo i zabeležio je samo jednu pobedu u zadnja četiri meča.",
+    "Domaći teren i trka za sam vrh tabele donose maksimalan motiv ekipi Midlzbroa."
+   ],
+   "caption": "Middlesbrough ove sezone deluje izuzetno zrelo i sa samo tri poraza u 21 meču drži poziciju pri samom vrhu tabele. Portsmouth stiže u promenljivoj formi i teško će odoleti na Riversajdu. Da li i vi danas stavljate Midlzbro na tiket?",
+   "sources": [
+    "https://www.sofascore.com",
+    "https://www.flashscore.com"
+   ],
+   "id": "1797682500",
+   "date": "2026-12-19",
+   "direct": null
   }
  ]
 }
