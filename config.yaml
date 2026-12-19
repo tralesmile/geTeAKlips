@@ -278,6 +278,17 @@ posting:
       handle: "@malogaze"
       platforms: [tiktok]
       times: ["23:07"]
+    yugo_reality:                  # reality-show + Balkan viral clips (clipper/reality.py) -> yugoslovenko
+      upload_user: tips
+      streamers: [reality]
+      platforms: [instagram]
+      times: ["15:07", "17:07", "21:07"]
+    reality_yt:                    # same kind of clips -> the new reality YouTube channel
+      upload_user: reality         # Upload-Post profile the owner creates for the new channel
+      streamers: [reality]
+      platforms: [youtube]
+      times: ["15:07", "18:07", "22:07"]
+      paused: true                 # until the new channel is connected in Upload-Post
     pink:                          # Pinkove Zvezde clips -> Yugoslovenko IG (Reels)
       upload_user: tips
       # Pinkove Zvezde (inbox) first; when there's none, Balkan Kick streamer clips
@@ -381,3 +392,21 @@ formats:
   bg_sources:
     - https://www.twitch.tv/clix/videos?filter=archives      # Fortnite
     - https://www.twitch.tv/lacy/videos?filter=archives      # GTA
+
+# Reality-show and Balkan viral clips (clipper/reality.py), owner's request 19 Dec 2026.
+# TikTok pages checked every clip run; the fastest-rising fresh videos are reframed with a hook + credit.
+reality:
+  queue_target: 8
+  per_run: 4
+  max_age_hours: 72
+  min_views: 2000
+  max_seconds: 60
+  hashtags: "#zadruga #elita #pinkovezvezde #zvezdegranda #balkan #rijaliti"
+  sources:
+    - https://www.tiktok.com/@viktorhrsak1          # Elita / Zadruga + Balkan stars, daily
+    - https://www.tiktok.com/@zadrugafan3           # Elita 10, daily
+    - https://www.tiktok.com/@idjshowfunny          # IDJ show, many a day
+    - https://www.tiktok.com/@humor_sa_balkana      # Balkan humour
+    - https://www.tiktok.com/@pinkove.zvezde        # Pinkove Zvezde
+    - https://www.tiktok.com/@zvezdegrandaofficial  # Zvezde Granda (official)
+    - https://www.tiktok.com/@zvezdegrande1         # Zvezde Granda fan page

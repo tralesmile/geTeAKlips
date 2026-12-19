@@ -61,6 +61,15 @@ jobs:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
         run: python -m clipper.pink
+      - name: Reality-show and Balkan viral clips (TikTok pages)
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m clipper.reality
       - name: Save progress
         if: always()
         run: |

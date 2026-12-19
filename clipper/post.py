@@ -100,7 +100,7 @@ def build_fields(meta, cfg, platforms=None, profile=None):
               ("youtube_title", (title[:90] + " #shorts")[:100]),
               ("youtube_description", f"{meta['caption']}\n\nCredit: {credit}\n{tags}"),
               ("privacyStatus", "public"),
-              ("categoryId", "20")]  # 20 = Gaming
+              ("categoryId", str(meta.get("category") or "20"))]  # 20 = Gaming, 24 = Entertainment
     cover = int(meta.get("cover_ms") or 500)          # peak frame as the cover
     fields += [("cover_timestamp", str(cover)), ("thumb_offset", str(cover))]
     comment = meta.get("comment") or f"Best {credit or 'GTA 6'} moment so far? 👀"
