@@ -58,4 +58,4 @@ jobs:
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
           git add state/ || true
           git diff --cached --quiet || git commit -m "New format posted (${{ inputs.slot }})"
-          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep 5; done
+          for i in 1 2 3 4; do git pull --rebase -X theirs && python -m clipper.mergeposts && git push && break; sleep $((i*9)); done
