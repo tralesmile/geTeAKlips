@@ -1,5 +1,5 @@
 {
- "updated": 1797646238,
+ "updated": 1797666511,
  "clips": [
   {
    "name": "20261217195401_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_32915.mp4",
@@ -272,6 +272,32 @@
    "title": "Mire izgubio živce i napravio haos na lajvu! GTA 6",
    "caption": "Mire skroz pukao i izgubio živce usred lajva u GTA 6. Ko vas ovako izbudi iz takta?",
    "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261219022615_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_11315.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219022615_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_11315.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219022615_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_11315.mp4",
+   "made_at": 1797647272,
+   "hook": "Genije napravio haos u ženskoj igrici",
+   "title": "Genije zaigrao Dress to Impress i šokirao sve",
+   "caption": "Genije ušao u Dress to Impress pa zaboravio da promeni facu, a ocene kidaju! Kako biste vi ocenili ovaj autfit?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261219022615_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_11315.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219022615_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_11315.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219022615_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_11315.mp4",
+   "made_at": 1797647337,
+   "hook": "Genije priznao koga zapravo pobeđuje",
+   "title": "Genije ima 25 godina i igra protiv dece",
+   "caption": "Genije se iznervirao u Robloxu pa priznao kakav mu je pravi skor protiv klinaca od deset godina. Ko ovde ima jači skill?",
+   "layout": "irl",
    "duration": null
   }
  ]
