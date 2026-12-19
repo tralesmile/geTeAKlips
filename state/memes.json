@@ -1675,7 +1675,7 @@
   "request_id": "5276468e59ae466282cddf630e04273b",
   "direct": null,
   "likes": 0,
-  "views": 204
+  "views": 205
  },
  {
   "format": "breaking",
@@ -1795,7 +1795,7 @@
   "request_id": "ffbbce35e20e4a5ba3f1e84001e4a2de",
   "direct": null,
   "likes": 1,
-  "views": 272
+  "views": 273
  },
  {
   "format": "chat",
@@ -1840,7 +1840,7 @@
   "request_id": "bb6a820b053345ec9d647c1f0912891e",
   "direct": null,
   "likes": 1,
-  "views": 205
+  "views": 206
  },
  {
   "format": "jokes",
@@ -1864,7 +1864,7 @@
   "request_id": "4e57690b443c47929297f708270f71b1",
   "direct": null,
   "likes": 0,
-  "views": 63
+  "views": 64
  },
  {
   "format": "chat",
@@ -1905,7 +1905,7 @@
   "request_id": "5a028d06b25f4e5aa99eecc5e6540e47",
   "direct": null,
   "likes": 4,
-  "views": 209
+  "views": 213
  },
  {
   "format": "jokes",
@@ -1929,7 +1929,7 @@
   "request_id": "d417723176874a2a8c0ce45ea0d53399",
   "direct": null,
   "likes": 0,
-  "views": 58
+  "views": 60
  },
  {
   "format": "chat",
@@ -1970,7 +1970,7 @@
   "request_id": "41470008461946658f4930e956dbe429",
   "direct": null,
   "likes": 0,
-  "views": 192
+  "views": 193
  },
  {
   "format": "chat",
@@ -2031,6 +2031,6 @@
   "request_id": "082ca2e77049457cb770053b894c805d",
   "direct": null,
   "likes": 1,
-  "views": 197
+  "views": 203
  }
 ]
