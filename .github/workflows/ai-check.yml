@@ -107,3 +107,24 @@ jobs:
         run: |
           curl -sL -m 120 -o /tmp/img_pollinations.jpg "https://image.pollinations.ai/prompt/cartoon%20illustration%20bold%20outlines%20mustached%20balkan%20grandpa%20flat%20cap%20chasing%20a%20goat%20out%20of%20garden%20village%20funny?width=768&height=1344&nologo=true&seed=7" -w "pollinations %{http_code} %{size_download}\n"
           gh release upload preview /tmp/img_pollinations.jpg --clobber || true
+      - name: Cloudflare image test
+        if: always()
+        env:
+          CS_SECRET: ${{ secrets.CS_SECRET }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, json, os, requests
+          api = json.load(open("docs/api.json"))["url"]
+          prompts = {
+            "goat": "Colorful 3D cartoon, Pixar style: a mustached Balkan grandpa in a flat cap angrily chasing a goat out of his vegetable garden, village house behind, funny expression",
+            "slava": "Colorful 3D cartoon, Pixar style: a big Balkan family at a festive table with roast pig, rakija and a candle, an old neighbor bursting through the door shouting, everyone shocked",
+          }
+          for name, p in prompts.items():
+              r = requests.post(f"{api}/bot/image", headers={"X-Bot-Secret": os.environ["CS_SECRET"]}, json={"prompt": p, "steps": 8}, timeout=120)
+              d = r.json()
+              print("CFIMG", name, r.status_code, d.get("error", "ok"))
+              if d.get("image"):
+                  open(f"/tmp/cf_{name}.jpg", "wb").write(base64.b64decode(d["image"]))
+          PY
+          for f in /tmp/cf_*.jpg; do [ -f "$f" ] && gh release upload preview "$f" --clobber; done; true

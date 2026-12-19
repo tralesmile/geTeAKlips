@@ -8,6 +8,10 @@ compatibility_date = "2026-11-01"
 crons = ["17 3 * * *"]   # daily: refresh Instagram tokens before they expire
 
 # KV namespace for connected-account tokens; the deploy workflow creates it and fills the id
+# Workers AI (free daily allowance): pictures for the AI story videos
+[ai]
+binding = "AI"
+
 [[kv_namespaces]]
 binding = "TOKENS"
 id = "REPLACE_KV_ID"

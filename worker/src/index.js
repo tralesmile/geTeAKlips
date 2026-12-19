@@ -6,6 +6,7 @@
  *  /accounts                     connected Instagram / YouTube accounts (no tokens shown)
  *  /connect/instagram|youtube    connect an account (official OAuth); callbacks store tokens in KV
  *  /bot/token/<id>               fresh access token for the posting bot (X-Bot-Secret)
+ *  /bot/image                    free AI picture from Workers AI (FLUX schnell) for story videos (X-Bot-Secret)
  *  /keys                         keys saved from the app (Gemini, GitHub) — kept on the server, never sent back
  *  /ai                           Ask AI through the saved Gemini keys (rotates on quota)
  *  /status                       what is configured (booleans, ids, callback URLs, users) — never secret values
@@ -151,6 +152,16 @@ async function handle(req, env) {
   if (path.startsWith("/bot/")) {
     if (req.headers.get("X-Bot-Secret") !== env.BOT_SECRET) return json({ error: "forbidden" }, 403);
     if (path === "/bot/accounts") return json(await listAccounts(env));
+    if (path === "/bot/image" && req.method === "POST") {      // free AI pictures (Workers AI, FLUX)
+      const b = await req.json();
+      const model = b.model || "@cf/black-forest-labs/flux-1-schnell";
+      try {
+        const out = await env.AI.run(model, { prompt: String(b.prompt || "").slice(0, 2000), steps: Math.min(+b.steps || 6, 8),
+          ...(b.width ? { width: b.width, height: b.height } : {}), ...(b.seed ? { seed: b.seed } : {}) });
+        if (out && out.image) return json({ image: out.image, model });
+        return json({ error: "no image returned" }, 502);
+      } catch (e) { return json({ error: String(e.message || e) }, 502); }
+    }
     const m = path.match(/^\/bot\/token\/(.+)$/);
     if (m) return json(await freshToken(env, decodeURIComponent(m[1])) || { error: "unknown account" });
     return json({ error: "not found" }, 404);
