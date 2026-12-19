@@ -21,14 +21,17 @@ jobs:
         env:
           URLS: ${{ inputs.urls }}
         run: |
+          set +e
           for u in $URLS; do
             echo "=== $u"
             yt-dlp --flat-playlist -J --playlist-end 12 "$u" > list.json 2> err.txt || true
             python3 - <<'PY'
           import json
           try:
-              d = json.load(open("list.json"))
+              d = json.load(open("list.json")) or {}
           except Exception:
+              d = {}
+          if not d.get("entries"):
               print("LIST FAILED:", open("err.txt").read()[-300:].replace("\n", " ")); raise SystemExit
           es = d.get("entries") or []
           print("LIST OK", len(es), "videos")
