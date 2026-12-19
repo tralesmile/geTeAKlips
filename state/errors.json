@@ -1666,5 +1666,11 @@
   "source": "clips",
   "message": "clip 20261219110342_00_lux27_01a28b2e-d158-7a29-aa83-7ad2f3177a1b_0: download came back empty after retries",
   "run": "50478773027"
+ },
+ {
+  "at": 1797711697,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: no ANTHROPIC_API_KEY",
+  "run": null
  }
 ]

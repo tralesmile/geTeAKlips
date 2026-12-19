@@ -61,10 +61,36 @@ def candidates(rc):
     return sorted(out, key=lambda c: -c["score"])
 
 
+def video_area(path, dur):
+    """Rows where the picture actually moves. Many reposts put the TV clip in the middle with static
+    text bands above/below; we keep only the moving part so their text and branding are gone."""
+    import numpy as np
+    frames = []
+    for k in range(10):
+        t = dur * (0.08 + 0.84 * k / 9)
+        import subprocess
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(path), "-frames:v", "1",
+                              "-vf", "scale=270:480,format=gray", "-f", "rawvideo", "-"],
+                             capture_output=True, timeout=60).stdout
+        if len(raw) == 270 * 480:
+            frames.append(np.frombuffer(raw, np.uint8).reshape(480, 270).astype(np.float32))
+    if len(frames) < 4:
+        return None
+    motion = np.stack(frames).std(axis=0).mean(axis=1)          # per row: how much it changes over time
+    rows = np.where(motion > max(6.0, motion.max() * 0.25))[0]
+    if len(rows) < 60:
+        return None
+    top, bottom = rows.min(), rows.max()
+    if bottom - top > 440:                                       # already full screen: keep as is
+        return None
+    return int(top / 480 * 10000), int((bottom + 1) / 480 * 10000)  # in 1/10000 of the height
+
+
 def make_clip(c, folder, rc, cfg):
     from .formats import ask
     raw = folder / f"raw_{c['id']}.mp4"
-    run(ytdlp_base() + ["-f", "best[ext=mp4]/best", "-o", str(raw), c["url"]], timeout=600)
+    if not raw.exists():
+        run(ytdlp_base() + ["-f", "best[ext=mp4]/best", "-o", str(raw), c["url"]], timeout=600)
     length = min(c["dur"], rc.get("max_seconds", 60))
     try:
         txt = ask(cfg, HOOK_PROMPT.format(title=c["title"], source=c["source"]))
@@ -76,10 +102,18 @@ def make_clip(c, folder, rc, cfg):
     edit.write_ass(ass, [], hook.upper(), credit, length, "irl", min(length, 4.5))
     out = folder / f"{c['id']}.mp4"
     z = random.choice([1.04, 1.06, 1.08])
-    run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-t", f"{length:.2f}", "-filter_complex",
+    area = video_area(raw, length)
+    if area:              # cut the other page's text bands away first
+        a, b = area
+        pre = f"[0:v]crop=iw:ih*{(b - a) / 10000:.4f}:0:ih*{a / 10000:.4f}[src];[src]split[s1][s2];"
+        bgin, fgin = "[s1]", "[s2]"
+    else:
+        pre = "[0:v]split[s1][s2];"
+        bgin, fgin = "[s1]", "[s2]"
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-t", f"{length:.2f}", "-filter_complex", pre +
          # blurred fill + the video a bit zoomed in the middle (also crops edge watermarks)
-         f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2,eq=brightness=-0.08[bg];"
-         f"[0:v]scale=iw*{z}:ih*{z},crop=iw/{z}:ih/{z},scale=1080:1920:force_original_aspect_ratio=decrease[fg];"
+         f"{bgin}scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2,eq=brightness=-0.08[bg];"
+         f"{fgin}scale=iw*{z}:ih*{z},crop=iw/{z}:ih/{z},scale=1080:1920:force_original_aspect_ratio=decrease[fg];"
          f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,subtitles=filename='{ass.resolve()}':fontsdir='{edit.FONT_DIR}'[v];"
          "[0:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]",
          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",

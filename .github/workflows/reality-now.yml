@@ -3,6 +3,10 @@ name: Reality clips now
 # Makes reality-show / Balkan viral clips right away (normally part of every clip run).
 on:
   workflow_dispatch:
+    inputs:
+      redo:
+        description: "1 = replace the reality clips waiting in the queue (e.g. after a fix)"
+        default: "0"
 
 permissions:
   contents: write
@@ -23,7 +27,18 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python -m clipper.reality
+        run: |
+          if [ "${{ inputs.redo }}" = "1" ]; then
+            for n in $(gh release view queue --json assets -q '.assets[].name' | grep '_reality_'); do gh release delete-asset queue "$n" -y; done
+            python - <<'PY'
+          import json; p = "state/reality.json"
+          try:
+              s = json.load(open(p)); s["done"] = []; json.dump(s, open(p, "w"))
+          except Exception:
+              pass
+          PY
+          fi
+          python -m clipper.reality
       - name: Save state
         if: always()
         run: |
