@@ -61,7 +61,7 @@ jobs:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          pip install -q edge-tts
+          sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q edge-tts
           python -m clipper.voice sr "Brate, ovo nećeš verovati. Na slavi kod mog punca, taman kad smo seli za sto, komšija ulazi bez kucanja i kaže: Ovo je moja kuća. Svi smo se zaledili. A onda je punac izvadio papir iz fioke." /tmp/sample.mp3
           ls /tmp/sample*.mp3
           for f in /tmp/sample*.mp3; do gh release upload preview "$f" --clobber; done
