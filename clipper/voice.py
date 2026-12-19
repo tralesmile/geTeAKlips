@@ -80,7 +80,8 @@ def align(text, audio, lang):
     """Word timings for known text: whisper finds when speech happens, our words are spread over it."""
     from faster_whisper import WhisperModel
     model = WhisperModel("base", device="cpu", compute_type="int8")
-    segs, _ = model.transcribe(str(audio), language=lang, word_timestamps=True, vad_filter=True)
+    from .analyze import load_audio_16k      # decode with ffmpeg (PyAV in faster-whisper can break)
+    segs, _ = model.transcribe(load_audio_16k(audio), language=lang, word_timestamps=True, vad_filter=True)
     heard = [(w.start, w.end, w.word) for s in segs for w in (s.words or [])]
     ours = text.split()
     if not heard:
