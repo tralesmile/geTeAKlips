@@ -47,10 +47,17 @@
    "started_at": 1797800970,
    "finished_at": 1797800972,
    "summary": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr"
+  },
+  "designer": {
+   "runs": 0,
+   "state": "working",
+   "task": "Audit the first 3 seconds of text overlay on gta and balkan2 TikToks to match the winning 'Ljatif objasnio dramu' style.",
+   "job": "design",
+   "started_at": 1797800973
   }
  },
- "current": null,
- "updated": 1797800972,
+ "current": "designer",
+ "updated": 1797800973,
  "done_today": {
   "2026-12-20": [
    "analyst/analyze",
