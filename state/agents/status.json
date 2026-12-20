@@ -1,0 +1,13 @@
+{
+ "agents": {
+  "orchestrator": {
+   "runs": 0,
+   "state": "working",
+   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+   "job": "plan",
+   "started_at": 1797800612
+  }
+ },
+ "current": "orchestrator",
+ "updated": 1797800612
+}
