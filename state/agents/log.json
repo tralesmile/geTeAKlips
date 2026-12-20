@@ -124,5 +124,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "nothing new approved · 4 waiting for your OK"
+ },
+ {
+  "at": 1797800980,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]
