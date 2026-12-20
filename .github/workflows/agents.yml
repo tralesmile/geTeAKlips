@@ -1,0 +1,57 @@
+name: AI agents
+
+# The AI agent team (clipper/agents.py). Each run does every job that is due now, one after
+# another, so agents never overlap (one run at a time). Started by this schedule AND by the Clip
+# Studio API's timer (09-12 Skopje), because GitHub often skips its own schedules; extra starts
+# are harmless. "Run now" buttons in Clip Studio → Agents start one agent.
+on:
+  schedule:
+    - cron: "5,20,35,50 8-11 * * *"   # 09:05-12:50 Skopje (winter)
+  workflow_dispatch:
+    inputs:
+      agent:
+        description: "Agent to run now (orchestrator, ops, analyst, researcher, creator, designer, worker, all) — empty = what's due"
+        required: false
+        default: ""
+      job:
+        description: "Job (only for the orchestrator: plan or brief)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: agents
+  cancel-in-progress: false
+
+jobs:
+  agents:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml requests
+      - name: Run the team
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CS_SECRET: ${{ secrets.CS_SECRET }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AGENT: ${{ inputs.agent }}
+          JOB: ${{ inputs.job }}
+        run: |
+          git config user.name "clip-bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          if [ -n "$AGENT" ]; then python -m clipper.agents run "$AGENT" $JOB; else python -m clipper.agents due; fi
+      - name: Save state
+        if: always()
+        run: |
+          git add state/ studio.json
+          git diff --cached --quiet || (git commit -m "AI agents" && for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*7)); done)

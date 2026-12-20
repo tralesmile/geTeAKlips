@@ -27,6 +27,10 @@ def gemini_keys():
     for n in [""] + [f"_{i}" for i in range(2, 10)]:
         if os.environ.get(f"GEMINI_API_KEY{n}"):
             keys.append(os.environ[f"GEMINI_API_KEY{n}"].strip())
+    # keys saved in the Clip Studio app (loaded by the agents, see clipper/agents.py);
+    # with GEMINI_PREFER_STUDIO=1 they are tried first, so the agents spare the bot's keys
+    studio = (os.environ.get("GEMINI_STUDIO_KEYS") or "").replace(",", " ").split()
+    keys = studio + keys if os.environ.get("GEMINI_PREFER_STUDIO") == "1" else keys + studio
     return list(dict.fromkeys(k for k in keys if k))
 
 
@@ -55,9 +59,11 @@ def gemini_request(body, model, timeout=300):
     return r
 
 
-def _gemini(prompt, max_tokens, search, cfg):
+def _gemini(prompt, max_tokens, search, cfg, images=None):
+    import base64
     models = (cfg.get("llm") or {}).get("gemini_models") or GEMINI_MODELS
-    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+    parts = [{"inline_data": {"mime_type": m, "data": base64.b64encode(b).decode()}} for m, b in images or []]
+    body = {"contents": [{"role": "user", "parts": parts + [{"text": prompt}]}],
             "generationConfig": {"maxOutputTokens": max(max_tokens, 8192), "temperature": 0.9}}
     if search:
         body["tools"] = [{"google_search": {}}]
@@ -89,12 +95,15 @@ def reply_text(data):
                    for p in (c.get("content") or {}).get("parts", []) if not p.get("thought"))
 
 
-def _claude(prompt, max_tokens, search, cfg):
+def _claude(prompt, max_tokens, search, cfg, images=None):
+    import base64
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         raise LLMError("no ANTHROPIC_API_KEY")
+    content = [{"type": "image", "source": {"type": "base64", "media_type": m, "data": base64.b64encode(b).decode()}}
+               for m, b in images or []] + [{"type": "text", "text": prompt}]
     body = {"model": cfg.get("llm_model", "claude-sonnet-5-5"), "max_tokens": max_tokens,
-            "messages": [{"role": "user", "content": prompt}]}
+            "messages": [{"role": "user", "content": content}]}
     if search:
         body["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": search}]
     r = requests.post("https://api.anthropic.com/v1/messages",
@@ -109,13 +118,14 @@ def _claude(prompt, max_tokens, search, cfg):
 PROVIDERS = {"gemini": _gemini, "claude": _claude}
 
 
-def complete(cfg, prompt, max_tokens=12000, search=0):
-    """Text reply to `prompt`. `search` > 0 lets the model use live web search."""
+def complete(cfg, prompt, max_tokens=12000, search=0, images=None):
+    """Text reply to `prompt`. `search` > 0 lets the model use live web search.
+    `images` = [(mime type, bytes), ...] lets the model look at pictures."""
     order = (cfg.get("llm") or {}).get("order") or ["gemini", "claude"]
     errors = []
     for name in order:
         try:
-            text = PROVIDERS[name](prompt, max_tokens, search, cfg)
+            text = PROVIDERS[name](prompt, max_tokens, search, cfg, images)
             if errors:
                 print(f"[llm] used {name} after: {' | '.join(errors)}", file=sys.stderr)
             return text

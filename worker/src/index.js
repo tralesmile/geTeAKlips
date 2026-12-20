@@ -6,6 +6,7 @@
  *  /accounts                     connected Instagram / YouTube accounts (no tokens shown)
  *  /connect/instagram|youtube    connect an account (official OAuth); callbacks store tokens in KV
  *  /bot/token/<id>               fresh access token for the posting bot (X-Bot-Secret)
+ *  /bot/keys                     Gemini keys saved in the app, for the AI agents (X-Bot-Secret)
  *  /bot/image                    free AI picture from Workers AI (FLUX schnell) for story videos (X-Bot-Secret)
  *  /keys                         keys saved from the app (Gemini, GitHub) — kept on the server, never sent back
  *  /ai                           Ask AI through the saved Gemini keys (rotates on quota)
@@ -153,6 +154,7 @@ async function handle(req, env) {
   if (path.startsWith("/bot/")) {
     if (req.headers.get("X-Bot-Secret") !== env.BOT_SECRET) return json({ error: "forbidden" }, 403);
     if (path === "/bot/accounts") return json(await listAccounts(env));
+    if (path === "/bot/keys") return json({ gemini: (await env.TOKENS.get("cfg:gemini", "json")) || [] });   // AI agents use the keys saved in the app
     if (path === "/bot/image" && req.method === "POST") {      // free AI pictures (Workers AI, FLUX)
       const b = await req.json();
       const model = b.model || "@cf/black-forest-labs/flux-1-schnell";
@@ -289,6 +291,7 @@ async function handle(req, env) {
 const TIMER_CRON = "8 * * * *";           // must match wrangler.toml
 function jobsFor(date) {
   const h = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", hour: "2-digit", hourCycle: "h23" }).format(date));
+  if (h >= 9 && h <= 12 && date.getUTCMinutes() < 30) return [...(h === 12 ? ["post.yml"] : []), "agents.yml"];   // AI agent team (morning)
   if (h > 1 && h < 12) return [];                // nothing is posted 02:00-11:59
   return ["post.yml", ...(h % 2 ? ["make-clips.yml"] : []), ...(h >= 21 ? ["compile.yml"] : [])];
 }

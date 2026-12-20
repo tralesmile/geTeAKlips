@@ -55,11 +55,12 @@ async function load() {
   const [suggested, test, radar, integrations] = await Promise.all([getJSON("state/suggested_times.json", null),
     getJSON("state/test.json", null), getJSON("state/radar.json", null), getJSON("state/integrations.json", {})]);
   const cfg = jsyaml.load(cfgText);
+  const agents = typeof loadAgentData === "function" ? await loadAgentData() : null;   // docs/agents.js
   S.studioOrig = JSON.parse(JSON.stringify(studio));
   applyStudio(cfg, studio);
   const statsBy = Object.fromEntries((stats.posts || []).map(p => [p.name + "|" + p.posted_at, p]));
   const allPosts = (Array.isArray(posts) ? posts : posts.posts || []).map(p => Object.assign({}, p, statsBy[p.name + "|" + p.posted_at] || {}));
-  S.data = { cfg, studio, stats, posts: allPosts, queue, posting, memes, betting, errors, reports, analyses, suggested, test, radar, integrations, profiles: profilesOf(cfg) };
+  S.data = { cfg, studio, stats, posts: allPosts, queue, posting, memes, betting, errors, reports, analyses, suggested, test, radar, integrations, agents, profiles: profilesOf(cfg) };
 }
 const STREAMER_KEYS = ["paused", "queue_target", "profile", "hashtags", "credit", "url", "youtube", "twitch", "kick", "focus", "language", "facecam", "tags", "tag", "notify", "whisper_model", "campaigns"];
 function deepMerge(base, patch) {
@@ -165,6 +166,7 @@ views.overview = () => {
   const tips = d.betting.tips.filter(t => t.won === true || t.won === false).slice(-15), won = tips.filter(t => t.won).length;
   return `
   <h1>Overview</h1><div class="sub">Last 7 days. Views updated ${d.stats.updated ? ago(d.stats.updated) : "—"}.</div>
+  ${typeof agentStrip === "function" ? agentStrip() : ""}
   ${onAir()}
   ${problemsBanner()}
   ${!S.token && !S.session ? `<div class="banner">Read-only mode. Add your GitHub token in <a href="#settings">Control</a> to change schedules, delete clips and start runs.</div>` : ""}
@@ -359,7 +361,7 @@ views.posts = () => {
 const SWITCHES = [["posting", "Posting (all accounts)", "Master switch for every post"], ["clip_making", "Making new clips", "Downloads + AI picking of moments"],
   ["memes", "Yugoslovenko memes", ""], ["tips", "Tipsterko tips", ""], ["top3", "YouTube Top 3", ""], ["pinkove_zvezde", "Pinkove Zvezde clips", ""],
   ["recycle", "Re-post winners", "Clips with 5K+ views go to your other accounts"], ["reports", "AI reports (Mon + Thu)", ""],
-  ["radar", "Trend radar (daily)", ""], ["formats", "New formats (quiz, stories, would you rather)", "The test slots added 18 Dec"], ["reality", "Reality & Balkan viral clips", "Zadruga, Pinkove Zvezde, Zvezde Granda from TikTok pages"], ["radar_auto", "Radar may pause / boost streamers itself", "Off = only suggestions"]];
+  ["radar", "Trend radar (daily)", ""], ["formats", "New formats (quiz, stories, would you rather)", "The test slots added 18 Dec"], ["reality", "Reality & Balkan viral clips", "Zadruga, Pinkove Zvezde, Zvezde Granda from TikTok pages"], ["radar_auto", "Radar may pause / boost streamers itself", "Off = only suggestions"], ["agents", "AI agent team", "Gemini agents every morning 09:05–12:05 (see Agents)"]];
 const DEF_ON = { radar_auto: false };
 const sw = k => (S.data.studio.switches || {})[k] ?? (DEF_ON[k] ?? true);
 window.setSwitch = (k, v) => { S.data.studio.switches ||= {}; S.data.studio.switches[k] = v; S.dirty = true; render(); };
@@ -624,14 +626,14 @@ window.askAI = async () => {
 };
 
 /* ---------- router ---------- */
-const TITLES = { overview: "Overview", queue: "Queue", schedule: "Schedule", posts: "Posts", insights: "Insights & AI", accounts: "Accounts", setup: "Integrations", settings: "Control" };
+const TITLES = { agents: "AI team", overview: "Overview", queue: "Queue", schedule: "Schedule", posts: "Posts", insights: "Insights & AI", accounts: "Accounts", setup: "Integrations", settings: "Control" };
 window.toggleMore = open => { const sh = $("#sheet"); sh.classList.toggle("open", open ?? !sh.classList.contains("open")); };
 function render() {
   if (S.apiUrl && !S.session) { document.body.classList.add("out"); $("#view").innerHTML = loginScreen(); return; }
   document.body.classList.remove("out");
   const tab = (location.hash || "#overview").slice(1).split("&")[0];
   document.querySelectorAll(".tab[data-tab]").forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
-  $("#morebtn").classList.toggle("on", ["insights", "accounts", "setup", "settings"].includes(tab));
+  $("#morebtn").classList.toggle("on", ["insights", "accounts", "setup", "settings", "schedule"].includes(tab));
   $("#mtitle").textContent = TITLES[tab] || "Clip Studio";
   const me = S.me ? `<img src="${esc(S.me.avatar)}" alt=""><span>@${esc(S.me.user)}</span><button class="small ghost" onclick="logout()">Sign out</button>` : "";
   $("#me").innerHTML = me; $("#mme").innerHTML = S.me ? `<img src="${esc(S.me.avatar)}" alt="@${esc(S.me.user)}">` : "";

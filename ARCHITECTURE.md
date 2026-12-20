@@ -135,6 +135,8 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 | `analyze_video.py` | "Analyze a video" feature: Gemini watches a YouTube/TikTok/IG link and answers a question → state/analyses/. |
 | `health.py` | Twice-daily health report to the phone (clips made, queue size, failures). |
 | `remake.py`, `preview.py` | Re-render queued clips with the current editor; render test clips to the `preview` release. |
+| `digest.py` | Small exact summary of all numbers (accounts 7 d vs the 7 d before, hours, streamers, hook A/B, top posts, errors 24 h, queue per slot, tipsterko record, radar) → state/agents/digest.json, read by every agent. |
+| `agents.py` | The AI agent team (§4c): runs the due Gemini agents one after another, stores their work, proposals and the daily brief; CLI for the Claude agents (`report`, `propose`, `done`). |
 | `mergeposts.py` | Merges state/posts.json (newest 400 posts) when two workflows push at once. Must exit 0 when there is nothing new, or the save step never pushes. |
 
 ---
@@ -143,7 +145,7 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 
 Cron times are UTC (Skopje = UTC+1 in winter). GitHub often skips or delays its own schedules, so the Clip Studio
 API (Cloudflare) has an hourly **posting timer** at :08, 12:00–01:59 Skopje. It starts `post.yml` every hour,
-`make-clips.yml` in odd hours and `compile.yml` at 21, 22 and 23 (`jobsFor()` in `worker/src/index.js`). The scripts'
+`make-clips.yml` in odd hours, `compile.yml` at 21, 22 and 23, and `agents.yml` at 09–12 (`jobsFor()` in `worker/src/index.js`). The scripts'
 own time windows decide whether anything is actually due, so extra runs are harmless. The last start and its result
 are in KV `cfg:timer`, shown as `timer` in the API's `/status`.
 
@@ -160,6 +162,7 @@ are in KV `cfg:timer`, shown as `timer` in the API's `/status`.
 | `analyze-video.yml` | manual (url, question) | Video breakdown. |
 | `ai-check.yml` | manual | Tests Gemini (input `keys: 1` = every key and model, with web search) and prints the ESPN football schedule. |
 | `formats-test.yml` | manual (slot, post, reset_bg) | Renders a quiz/story/wyr video to the `preview` release (or posts it). |
+| `agents.yml` | 4× an hour 09:05–12:50 Skopje + Cloudflare timer 09–12 + manual (`agent`, `job`) | The AI agent team (§4c): runs whatever agent job is due; "Run now" in Clip Studio. One run at a time. |
 | `worker.yml` | manual | Deploys the Clip Studio API (see §8.4). |
 | `speech-test.yml` | manual (models, streamer, count) | Compares speech models on waiting clips (`clipper/speechtest.py`); prints only. |
 | `remake.yml`, `preview.yml`, `probe.yml` | manual | Maintenance / tests. |
@@ -188,7 +191,8 @@ scheduled tasks list (claude.ai / Claude app), not in this repo. Times are Skopj
 
 | Task (id) | Schedule | What it does | Status |
 |---|---|---|---|
-| Clipper: daily health check + fixes (`trig_01RRkJHrZHuaDKwRWjRyKkDj`) | 11:41 daily | Checks the last 24 h (runs, errors, missed posts, queue), fixes clear code bugs and pushes to `main`, sends the owner a summary. | active (20 Dec) |
+| Clipper: Claude Director (`trig_01RRkJHrZHuaDKwRWjRyKkDj`) | 11:41 daily | Follows `agents/CLAUDE_DIRECTOR.md`: health check, fixes clear bugs, builds one owner-approved proposal a day, reports into Clip Studio → AI team, phone summary. | active (was the daily health check until 20 Dec) |
+| Clipper: Claude Strategist (see Claude's list) | Mondays 08:23 | Follows `agents/CLAUDE_STRATEGIST.md`: web research, account review, up to 5 proposals, weekly section in GROWTH_PLAN.md. | active (20 Dec) |
 | Clipper: backup post timer (`trig_01FZy2m8toXxB9mmDRKzatUG`) | hourly at :09, 13–23 and 00–01 | Same job as the Cloudflare posting timer (§4); switch it on only if that one stops. | paused 20 Dec (Cloudflare timer took over at 14:08) |
 
 The tasks from the owner's earlier Claude account (backup timer, two health checks, betting picks, Nightfield) ended
@@ -202,6 +206,47 @@ Related, inside the repo (not Claude): `health-check.yml` sends the phone health
   "never do without asking" list. Prompts that describe the system themselves go stale when the system changes.
 - Only one task should be allowed to push fixes to `main` at a time; two tasks at the same minute can clash.
 - When you add, change or remove a scheduled task, update this table.
+
+---
+
+## 4c. The AI agent team (Clip Studio → AI team)
+
+An orchestrator plus specialists, built 20 Dec 2026 at the owner's request, so that "AI workers" check, analyse,
+research, create and report every day, visibly. Gemini agents run free in GitHub Actions; two Claude agents are
+Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedule, models). Switch: `agents`.
+
+| Time (Skopje) | Agent | Job |
+|---|---|---|
+| 09:05 | 🧭 Orchestrator | plan: sets today's focus, gives every agent a task (state/agents/plan.json) |
+| 09:20 | 🛠 Ops | failed jobs, errors, missed posts, empty queues; who fixes what (bot / Claude / owner) |
+| 09:35 | 📊 Analyst | what works per account / hour / streamer / hook; audience profile per account |
+| 09:50 | 🔎 Researcher | Google Trends RS/MK/HR/US (+ web search when Gemini allows it), formats |
+| 10:05 | ✍️ Creator | 6 content ideas with hook + script → idea bank (state/agents/ideas.json) |
+| 10:20 | 🎨 Designer | looks at the next 4 queue thumbnails (Gemini vision) + hooks/captions |
+| 10:35 | ⚙️ Worker | (code, no AI) applies approved settings proposals to studio.json; approved builds → Claude |
+| 11:41 | 🧠 Claude Director | Claude task: health check, fixes, builds one approved proposal |
+| 12:05 | 🧭 Orchestrator | brief: daily brief (state/agents/brief.json) + phone push (ntfy) |
+| Mon 08:23 | ♟️ Claude Strategist | Claude task: weekly web research + proposals |
+
+- **No overlap:** all Gemini jobs run inside `agents.yml`, which allows one run at a time and does due jobs in
+  order; they finish before posting starts (13:07). A late start still runs (up to `catch_up_hours`, 6).
+  Started by GitHub's schedule and by the Cloudflare timer (`jobsFor()`, hours 9–12), because GitHub skips schedules.
+- **Gemini keys:** the agents first use the keys saved in Clip Studio (API `/bot/keys`, header `X-Bot-Secret`;
+  masked in logs), then the GitHub secrets, so they spare the bot's quota (`agents.prefer_studio_keys`).
+- **Proposals:** agents suggest at most 3 each (`settings` = a safe studio.json patch: slot times/platforms/paused,
+  streamer paused/queue_target, switches except `posting`; `build` = code work for Claude; `idea`). The owner taps
+  Approve/Reject in Clip Studio (saved in `studio.json → agents.decisions`, then the Worker is started). Invalid
+  settings patches are turned into ideas. Pending ones expire after 10 days; at most 20 wait.
+- **Files** (state/agents/): `status.json` (state/task/summary per agent, `current`, `done_today`), `log.json`
+  (activity, last 300), `latest.json` (newest output per agent), `days/<date>.json` (kept 14 days), `plan.json`,
+  `brief.json`, `proposals.json`, `ideas.json`, `digest.json`.
+- **Website:** `docs/agents.js` (tab "AI team" / bottom bar "Team"): working-now strip, daily brief, plan,
+  proposals with Approve/Reject, team cards (status, task, last result, next run, See work, Run now), timeline,
+  activity, idea bank. Refreshes every minute. Overview shows a one-line team strip.
+- **Claude agents** report with `python -m clipper.agents report <id> --state working|done|failed --summary ..`,
+  propose with `propose`, close builds with `done <proposal id>`. Their instructions live in `agents/*.md`, so the
+  scheduled-task prompts stay short and never go stale.
+- Every AI call goes through `llm.complete()` (now also takes `images=[(mime, bytes)]`).
 
 ---
 
@@ -264,7 +309,7 @@ written inside the caption are removed for that slot. Copyright risk: TV Pink fo
 | `direct` | `{slot: {instagram: "<account id>", youtube: "<account id>"}}` — post directly through Clip Studio's connected account instead of Upload-Post. Account ids look like `ig:<instagram id>`. |
 
 ### 6.2 Switches (`common.SWITCH_DEFAULTS`)
-`posting, clip_making, memes, tips, top3, pinkove_zvezde, recycle, radar, reports, formats` (default on) and
+`posting, clip_making, memes, tips, top3, pinkove_zvezde, recycle, radar, reports, formats, reality, agents` (default on) and
 `radar_auto` (default off). Toggle them in Clip Studio → Control. Code checks `switch("name")`.
 
 ### 6.3 Notable config.yaml keys
@@ -288,6 +333,7 @@ slot; currently unused), `memes.slots / vicevi_days / reels / story`, `betting`,
 | `errors.json` | Last 300 problems `{at, source, message, count, run}`; deduped per hour. Sources like `post/<slot>`, `clips/<streamer>`, `ai`, `direct/<slot>`, `pinkove-zvezde`. Shown in the website's Problems list. |
 | `memes.json`, `betting.json`, `pink.json`, `compilations.json`, `recycled.json`, `winners.json`, `facecams.json` | Memory of each feature (history, results, done links, last Top 3 day per channel, re-posts, detected facecam boxes). |
 | `radar.json`, `reports/`, `analyses/`, `suggested_times.json` | Radar, AI reports, video analyses, suggested posting times. |
+| `agents/` | The AI team's state, see §4c. |
 | `test.json` | Result of the last dry run ("Test run" button). |
 | `integrations.json` | Which GitHub secrets exist (true/false only). |
 
@@ -433,3 +479,6 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   recommending pages that mostly repost (30-day window). So: Balkan clips, reality and Pinkove Zvezde off Instagram,
   carczarr YouTube paused, Baka Prase test on carczarr TikTok instead of car videos. @marlog2, `balkan2`, Kai YouTube
   and the memes were left exactly as they were. "What if" on MaloGaze is judged on 2 Jan.
+- 20 Dec: AI agent team (§4c): Gemini orchestrator + Ops, Analyst, Researcher, Creator, Designer, Worker every
+  morning (agents.yml), Claude Director (replaces the daily health check) and weekly Claude Strategist; new
+  Clip Studio tab "AI team" with proposals to approve; API route `/bot/keys`; timer also starts agents 09–12.

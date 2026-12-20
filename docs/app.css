@@ -197,3 +197,15 @@ details.add .grid3{margin-bottom:14px}
 }
 @media (max-width:420px){.grid3{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* AI team (docs/agents.js) */
+.agent .agemoji{font-size:26px;line-height:1}
+.agent.busy{border-color:var(--warn);box-shadow:0 0 0 1px var(--warn) inset}
+.agent.busy .dot.run{animation:agblink 1.2s ease-in-out infinite}
+@keyframes agblink{50%{opacity:.25}}
+.agout{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;display:flex;flex-direction:column;gap:6px;overflow-wrap:anywhere}
+.aglist{margin:4px 0 0;padding-left:18px}.aglist li{margin:3px 0}
+.brief .aglist{font-size:13px}
+.agstrip{display:flex;gap:10px;align-items:center;margin:0 0 16px;color:var(--text);text-decoration:none!important}
+.agstrip .main{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+details summary{cursor:pointer;margin:6px 0}

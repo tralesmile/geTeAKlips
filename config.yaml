@@ -431,3 +431,44 @@ reality:
     - https://www.tiktok.com/@pinkove.zvezde        # Pinkove Zvezde
     # @zvezdegrandaofficial blocks downloads (tested 19 Dec)
     - https://www.tiktok.com/@zvezdegrande1         # Zvezde Granda fan page
+
+# AI agent team (clipper/agents.py, workflow agents.yml), shown in Clip Studio → Agents.
+# Gemini agents run one after another in the morning, before posting starts at 13:07, so they never
+# overlap each other or the posting runs. Times are Skopje. A job that GitHub starts late still runs
+# (up to `catch_up_hours` late). Claude agents are Claude scheduled tasks; they report here too.
+# Agents only SUGGEST changes to accounts, times or streamers; nothing changes until you tap
+# Approve in Clip Studio, then the Worker applies it (settings) or Claude builds it (code).
+agents:
+  catch_up_hours: 6
+  models: [gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash-lite]   # best first; falls back
+  prefer_studio_keys: true      # use the Gemini keys saved in Clip Studio first, spare the bot's keys
+  team:
+    - {id: orchestrator, name: Orchestrator, emoji: "🧭", engine: gemini,
+       role: "Team lead: plans the day, gives every agent a task, writes your daily brief"}
+    - {id: ops, name: Ops, emoji: "🛠", engine: gemini,
+       role: "Checks jobs, errors, missed posts and empty queues; says what broke and who fixes it"}
+    - {id: analyst, name: Analyst, emoji: "📊", engine: gemini,
+       role: "Audience and performance: what works on which account, when, and why"}
+    - {id: researcher, name: Researcher, emoji: "🔎", engine: gemini,
+       role: "Trends in the Balkans and the US, new formats worth testing"}
+    - {id: creator, name: Creator, emoji: "✍️", engine: gemini,
+       role: "Writes new content ideas, hooks and short scripts for each account"}
+    - {id: designer, name: Designer, emoji: "🎨", engine: gemini,
+       role: "Looks at the next thumbnails, hooks and captions and makes them stronger"}
+    - {id: worker, name: Worker, emoji: "⚙️", engine: code,
+       role: "Applies what you approved; hands approved builds to Claude"}
+    - {id: claude_director, name: Claude Director, emoji: "🧠", engine: claude,
+       role: "Claude: daily health check, fixes bugs, builds one approved feature a day"}
+    - {id: claude_strategist, name: Claude Strategist, emoji: "♟️", engine: claude,
+       role: "Claude: weekly deep research and strategy (Mondays), proposes the big moves"}
+  schedule:                     # [agent, job, Skopje time, days (optional: mon..sun)]
+    - [orchestrator, plan, "09:05"]
+    - [ops, check, "09:20"]
+    - [analyst, analyze, "09:35"]
+    - [researcher, research, "09:50"]
+    - [creator, create, "10:05"]
+    - [designer, design, "10:20"]
+    - [worker, apply, "10:35"]
+    - [claude_director, daily, "11:41"]
+    - [orchestrator, brief, "12:05"]
+    - [claude_strategist, weekly, "08:23", [mon]]

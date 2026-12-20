@@ -1,0 +1,147 @@
+"""Small daily summary of everything the bot knows, for the AI agents (and Claude).
+
+The agents read this one file instead of the big raw state files, which keeps every AI
+call short (free Gemini quota) and the numbers exact (computed here, not by the AI).
+Writes state/agents/digest.json.  Run: python -m clipper.digest
+"""
+import json
+import os
+import statistics
+import time
+from collections import defaultdict
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+from .common import ROOT, load_config
+
+TZ = ZoneInfo("Europe/Skopje")
+OUT = ROOT / "state" / "agents" / "digest.json"
+
+
+def load(path, default):
+    try:
+        return json.loads((ROOT / path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def _views(p, platform):
+    return int(((p.get("per_platform") or {}).get(platform) or {}).get("views") or 0)
+
+
+def perf(posts, since, until):
+    """Per account (slot) + platform: posts, total, median, best, best hook."""
+    groups = defaultdict(list)
+    for p in posts:
+        if not (since <= p.get("posted_at", 0) < until):
+            continue
+        for pl in p.get("platforms") or []:
+            groups[f"{p.get('profile')}/{pl}"].append((_views(p, pl), p))
+    out = {}
+    for key, items in groups.items():
+        v = [x[0] for x in items]
+        best = max(items, key=lambda x: x[0])
+        out[key] = {"posts": len(v), "views": sum(v), "median": int(statistics.median(v)),
+                    "best": best[0], "best_hook": (best[1].get("hook") or "")[:90],
+                    "best_streamer": best[1].get("streamer")}
+    return dict(sorted(out.items(), key=lambda kv: -kv[1]["views"]))
+
+
+def by_key(posts, since, keyfn):
+    acc = defaultdict(lambda: [0, 0])
+    for p in posts:
+        if p.get("posted_at", 0) < since:
+            continue
+        for pl in p.get("platforms") or []:
+            k = keyfn(p, pl)
+            acc[k][0] += 1
+            acc[k][1] += _views(p, pl)
+    return {k: {"posts": n, "avg": int(v / n)} for k, (n, v) in
+            sorted(acc.items(), key=lambda kv: -kv[1][1] / max(kv[1][0], 1)) if n}
+
+
+def build():
+    cfg = load_config()
+    now = int(time.time())
+    day = 86400
+    stats = load("state/stats.json", {}).get("posts", [])
+    posts = load("state/posts.json", [])
+    posts = posts if isinstance(posts, list) else posts.get("posts", [])
+    errors = load("state/errors.json", [])
+    queue = (load("state/queue.json", {}) or {}).get("clips", [])
+    betting = load("state/betting.json", {}).get("tips", [])
+    radar = load("state/radar.json", {})
+    profs = (cfg.get("posting") or {}).get("profiles") or {}
+
+    # errors in the last 24 h, grouped
+    err = defaultdict(lambda: {"count": 0, "last": ""})
+    for e in errors:
+        if e.get("at", 0) >= now - day:
+            g = err[e.get("source", "?")]
+            g["count"] += e.get("count", 1)
+            g["last"] = str(e.get("message", ""))[:160]
+
+    # queue: clips waiting per streamer, and slots that have nothing to post
+    q = defaultdict(int)
+    for c in queue:
+        q[c.get("streamer")] += 1
+    members = {n: list(p.get("streamers") or []) for n, p in profs.items()}
+    first = next((n for n, p in profs.items() if p.get("kind", "clips") == "clips" and not p.get("streamers")), None)
+    for st in cfg.get("streamers") or []:          # same rule as the website's profilesOf()
+        if st.get("paused"):
+            continue
+        n = st.get("profile") if st.get("profile") in members else first
+        if n and st["name"] not in members[n]:
+            members[n].append(st["name"])
+    slots = {}
+    for name, p in profs.items():
+        kind = p.get("kind", "clips")
+        posted_24h = sum(1 for x in posts if x.get("profile") == name and x.get("posted_at", 0) >= now - day)
+        row = {"kind": kind, "times": p.get("times") or [], "platforms": p.get("platforms") or [],
+               "paused": bool(p.get("paused")), "posted_24h": posted_24h}
+        if kind == "clips":
+            row["streamers"] = members[name]
+            row["waiting_clips"] = sum(q[s] for s in members[name])
+        slots[name] = row
+
+    # tipsterko record
+    done = [t for t in betting if t.get("won") in (True, False)]
+    wins = sum(1 for t in done if t.get("won") is True)
+
+    out = {
+        "made_at": now,
+        "made_local": datetime.fromtimestamp(now, TZ).strftime("%Y-%m-%d %H:%M"),
+        "totals": {
+            "views_7d": sum(_views(p, pl) for p in stats if p.get("posted_at", 0) >= now - 7 * day
+                            for pl in p.get("platforms") or []),
+            "posts_7d": sum(1 for p in posts if p.get("posted_at", 0) >= now - 7 * day),
+            "posts_24h": sum(1 for p in posts if p.get("posted_at", 0) >= now - day),
+            "queue": len(queue),
+        },
+        "accounts_7d": perf(stats, now - 7 * day, now),
+        "accounts_prev_7d": perf(stats, now - 14 * day, now - 7 * day),
+        "streamers_7d": by_key(stats, now - 7 * day, lambda p, pl: f"{p.get('streamer')}/{pl}"),
+        "hours_7d": by_key(stats, now - 7 * day,
+                           lambda p, pl: datetime.fromtimestamp(p["posted_at"], TZ).strftime("%H:00")),
+        "hook_ab_7d": by_key([p for p in stats if p.get("hook_style")], now - 7 * day,
+                             lambda p, pl: f"hook {p.get('hook_style')}/{pl}"),
+        "top_posts_7d": [{"profile": p.get("profile"), "streamer": p.get("streamer"),
+                          "hook": (p.get("hook") or "")[:90], "views": p.get("views", 0)}
+                         for p in sorted((p for p in stats if p.get("posted_at", 0) >= now - 7 * day),
+                                         key=lambda p: -p.get("views", 0))[:8]],
+        "errors_24h": dict(sorted(err.items(), key=lambda kv: -kv[1]["count"])),
+        "queue_by_streamer": dict(q),
+        "slots": slots,
+        "tipsterko": {"settled": len(done), "wins": wins},
+        "radar": [{k: r.get(k) for k in ("name", "ours", "paused", "perf", "suggestion", "vods_7d")}
+                  for r in (radar.get("rows") or [])[:14]],
+        "audience_notes": cfg.get("audience_notes") or (cfg.get("agents") or {}).get("audience_notes") or [],
+    }
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
+    return out
+
+
+if __name__ == "__main__":
+    d = build()
+    print(f"digest: {d['totals']} · {len(d['errors_24h'])} error sources · {len(d['slots'])} slots")

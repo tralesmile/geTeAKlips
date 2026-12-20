@@ -1,0 +1,687 @@
+"""The AI agent team: an orchestrator plus specialists, all on free Gemini, shown in Clip Studio → Agents.
+
+Daily order (config.yaml → agents.schedule, Skopje time, before posting starts):
+  orchestrator/plan → ops → analyst → researcher → creator → designer → worker → (Claude Director)
+  → orchestrator/brief (daily brief to the phone).
+Jobs run one after another inside one workflow (agents.yml, one run at a time), so they never overlap.
+
+Agents only SUGGEST changes ("proposals"). The owner approves or rejects them in Clip Studio
+(studio.json → agents.decisions). The Worker then applies approved settings changes (only a safe
+list of keys) and hands approved code work to the Claude Director (a Claude scheduled task).
+
+Files (state/agents/): status.json (who is working on what), log.json (activity), latest.json
+(newest output per agent), days/<date>.json (all outputs of a day), plan.json, brief.json,
+proposals.json, ideas.json, digest.json (clipper/digest.py).
+
+  python -m clipper.agents due                 run every job that is due now (the workflow does this)
+  python -m clipper.agents run <agent> [job]   run one agent now
+  python -m clipper.agents report <agent> --state working|done|failed --task ".." --summary ".."
+                                               used by the Claude agents to show their work
+  python -m clipper.agents propose <agent> --kind settings|build|idea --title ".." --why ".." [--patch '{..}']
+  python -m clipper.agents done <proposal id> --summary ".."   Claude finished an approved build
+"""
+import argparse
+import copy
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+
+import requests
+
+from . import digest as digest_mod
+from .common import ROOT, SWITCH_DEFAULTS, load_config, log_error, switch
+from .llm import LLMError, complete
+
+TZ = ZoneInfo("Europe/Skopje")
+DIR = ROOT / "state" / "agents"
+DAYS_KEPT = 14
+APP = "https://tralesmile.github.io/geTeAKlips/app.html#agents"
+
+RULES = """Owner: tralesmile, Skopje (North Macedonia). Not a programmer, reads on his phone: write short, plain,
+concrete English (content ideas may be in Serbian latinica for Balkan accounts). Budget: free first.
+The system: GitHub Actions bot that clips streamers (Kick/Twitch/YouTube), makes memes, cartoons, quizzes,
+reality clips and football tips, and posts to TikTok, Instagram and YouTube; managed in the Clip Studio website.
+Hard rules (never suggest breaking them): no TikTok browser automation or tricks around platform rules;
+no reality-show footage outside yugoslovenko, the reality YouTube channel and MaliGangster (Pinkove Zvezde);
+never delete queued clips; no secrets in text; nothing that costs money without saying so.
+Changes to accounts, posting times, platforms, streamers or caption style are only PROPOSALS for the owner.
+Base every claim on the numbers given; say when data is thin. Never invent numbers."""
+
+
+# ---------------------------------------------------------------- files
+
+def jload(name, default):
+    try:
+        return json.loads((DIR / name).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def jsave(name, data):
+    p = DIR / name
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def local_now():
+    return datetime.now(TZ)
+
+
+def today():
+    return local_now().strftime("%Y-%m-%d")
+
+
+def team(cfg):
+    return {a["id"]: a for a in (cfg.get("agents") or {}).get("team") or []}
+
+
+def log(agent, kind, text):
+    items = jload("log.json", [])
+    items.append({"at": int(time.time()), "agent": agent, "kind": kind, "text": str(text)[:400]})
+    jsave("log.json", items[-300:])
+
+
+def set_status(agent, state, task="", summary=None, job=None):
+    st = jload("status.json", {"agents": {}})
+    a = st["agents"].setdefault(agent, {"runs": 0})
+    t = int(time.time())
+    a["state"] = state
+    if task:
+        a["task"] = task[:240]
+    if job:
+        a["job"] = job
+    if state == "working":
+        a["started_at"] = t
+        st["current"] = agent
+    else:
+        a["finished_at"] = t
+        if state == "done":
+            a["runs"] = a.get("runs", 0) + 1
+            a["last_ok"] = t
+        if st.get("current") == agent:
+            st["current"] = None
+    if summary is not None:
+        a["summary"] = summary[:600]
+    st["updated"] = t
+    jsave("status.json", st)
+
+
+def push(message):
+    """Commit state/agents (+ studio.json) and push, with the same retry loop as the workflows.
+    Only inside GitHub Actions or with AGENTS_PUSH=1, so local tests never push."""
+    if not (os.environ.get("GITHUB_ACTIONS") or os.environ.get("AGENTS_PUSH") == "1"):
+        return
+    git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, timeout=120)
+    git("add", "state/agents", "studio.json", "state/errors.json")
+    if git("diff", "--cached", "--quiet").returncode == 0:
+        return
+    git("commit", "-m", message)
+    for i in range(5):
+        if git("pull", "--rebase", "-X", "theirs").returncode == 0 and git("push").returncode == 0:
+            return
+        time.sleep(5 * (i + 1))
+    print("[agents] push failed", file=sys.stderr)
+
+
+# ---------------------------------------------------------------- AI
+
+def load_studio_keys(cfg):
+    """Gemini keys saved in the Clip Studio app (Cloudflare) → env for llm.py. Masked in logs."""
+    if os.environ.get("GEMINI_STUDIO_KEYS"):
+        return
+    try:
+        from .direct import api_url
+        api, secret = api_url(), os.environ.get("CS_SECRET", "")
+        if not (api and secret):
+            return
+        r = requests.get(f"{api}/bot/keys", headers={"X-Bot-Secret": secret}, timeout=20)
+        keys = (r.json() or {}).get("gemini") or [] if r.ok else []
+    except (requests.RequestException, ValueError):
+        keys = []
+    for k in keys:
+        print(f"::add-mask::{k}")
+    if keys:
+        os.environ["GEMINI_STUDIO_KEYS"] = " ".join(keys)
+        if (cfg.get("agents") or {}).get("prefer_studio_keys", True):
+            os.environ["GEMINI_PREFER_STUDIO"] = "1"
+    print(f"[agents] Clip Studio keys: {len(keys)}")
+
+
+def ai_cfg(cfg):
+    c = copy.deepcopy(cfg)
+    models = (cfg.get("agents") or {}).get("models")
+    if models:
+        c.setdefault("llm", {})["gemini_models"] = models
+    return c
+
+
+def parse_json(text):
+    t = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
+    for opener, closer in (("{", "}"), ("[", "]")):
+        a, b = t.find(opener), t.rfind(closer)
+        if a != -1 and b > a:
+            try:
+                return json.loads(t[a:b + 1])
+            except ValueError:
+                continue
+    raise ValueError("no JSON in reply")
+
+
+def ask(cfg, agent, task, context, schema, images=None, search=0):
+    me = team(cfg).get(agent, {})
+    prompt = (f"You are {me.get('name', agent)}, one agent in an AI team. Your role: {me.get('role', '')}\n"
+              f"{RULES}\n\nTODAY'S TASK FROM THE ORCHESTRATOR: {task}\n\nCONTEXT:\n{context}\n\n"
+              f"Reply with ONLY one JSON object, no markdown, in this shape:\n{schema}")
+    last = None
+    for attempt in range(2):
+        try:
+            return parse_json(complete(ai_cfg(cfg), prompt, max_tokens=6000, search=search, images=images))
+        except ValueError as e:
+            last = e
+            prompt += "\n\nYour last reply was not valid JSON. Reply with the JSON object only."
+        except LLMError as e:
+            if search:                       # free Gemini often blocks web search: try without it
+                search = 0
+                last = e
+                continue
+            raise
+    raise LLMError(f"{agent}: {last}")
+
+
+def J(x, limit=9000):
+    s = json.dumps(x, ensure_ascii=False)
+    return s if len(s) <= limit else s[:limit] + "…(cut)"
+
+
+PROPOSAL_SCHEMA = ('"proposals": [{"kind": "settings|build|idea", "title": "short", "why": "evidence in one '
+                   'sentence", "patch": {only for kind settings, see below}}]')
+PATCH_HELP = ("A settings patch may only use: {\"profiles\": {\"<slot>\": {\"times\": [\"HH:MM\", ...], "
+              "\"platforms\": [\"tiktok\"|\"instagram\"|\"youtube\"], \"paused\": true|false}}}, "
+              "{\"streamers\": {\"<name>\": {\"paused\": true|false, \"queue_target\": 1-10}}} or "
+              "{\"switches\": {\"<switch>\": true|false}}. Posting times must be HH:07 between 13:07 and 02:07. "
+              "Code or new features = kind build (Claude builds it). Anything else = kind idea. "
+              "Max 3 proposals, only with clear evidence; none is fine.")
+
+
+# ---------------------------------------------------------------- shared context
+
+def base_context(cfg, d, extra_keys=()):
+    keep = ("totals", "accounts_7d", "accounts_prev_7d", "slots", "errors_24h") + tuple(extra_keys)
+    plan = jload("plan.json", {})
+    others = {k: (v or {}).get("summary") for k, v in jload(f"days/{today()}.json", {}).items()}
+    growth = ""
+    try:
+        g = (ROOT / "GROWTH_PLAN.md").read_text(encoding="utf-8")
+        i = g.find("## 3.")
+        growth = g[i:i + 3500] if i != -1 else g[:3500]
+    except OSError:
+        pass
+    return (f"Now: {local_now():%A %d %b %Y %H:%M} Skopje.\nToday's focus: {plan.get('focus', '-')}\n"
+            f"What the other agents found today: {J(others, 2500)}\n"
+            f"Numbers (digest): {J({k: d.get(k) for k in keep}, 9000)}\n"
+            f"Account strategy (GROWTH_PLAN.md excerpt):\n{growth}")
+
+
+# ---------------------------------------------------------------- the agents
+
+def orchestrator_plan(cfg, d, task):
+    open_props = [p for p in jload("proposals.json", []) if p.get("status") in ("pending", "approved")]
+    yesterday = jload("brief.json", {})
+    roster = {k: v.get("role") for k, v in team(cfg).items() if v.get("engine") == "gemini" and k != "orchestrator"}
+    ctx = (base_context(cfg, d, ("hours_7d", "streamers_7d")) +
+           f"\nYesterday's brief: {J(yesterday, 2500)}\nOpen proposals: {J(open_props, 2000)}\nYour team: {J(roster)}")
+    out = ask(cfg, "orchestrator", task, ctx,
+              '{"focus": "one sentence: the most important goal today", "why": "one sentence", '
+              '"tasks": {"ops": "...", "analyst": "...", "researcher": "...", "creator": "...", "designer": "..."}, '
+              '"summary": "one line for the owner"}')
+    out["date"] = today()
+    jsave("plan.json", out)
+    for a, t in (out.get("tasks") or {}).items():
+        log("orchestrator", "handoff", f"→ {a}: {t}")
+    return out
+
+
+def failed_runs():
+    tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    repo = os.environ.get("GITHUB_REPOSITORY", "tralesmile/geTeAKlips")
+    if not tok:
+        return []
+    since = (datetime.utcnow() - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    try:
+        r = requests.get(f"https://api.github.com/repos/{repo}/actions/runs",
+                         params={"per_page": 100, "created": f">={since}"},
+                         headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+        runs = r.json().get("workflow_runs", [])
+    except (requests.RequestException, ValueError):
+        return []
+    out = {}
+    for w in runs:
+        if w.get("conclusion") in ("failure", "timed_out"):
+            o = out.setdefault(w["name"], {"failed": 0, "url": w["html_url"]})
+            o["failed"] += 1
+    total = {}
+    for w in runs:
+        total[w["name"]] = total.get(w["name"], 0) + 1
+    return [{"job": k, "failed": v["failed"], "of": total.get(k), "url": v["url"]} for k, v in out.items()]
+
+
+def ops(cfg, d, task):
+    fails = failed_runs()
+    empty = [n for n, s in d["slots"].items() if s.get("kind") == "clips" and not s.get("paused")
+             and s.get("waiting_clips", 1) == 0]
+    ctx = (base_context(cfg, d, ("queue_by_streamer",)) +
+           f"\nFailed GitHub jobs in 24 h: {J(fails)}\nClip slots with nothing waiting: {empty}")
+    out = ask(cfg, "ops", task, ctx,
+              '{"health": "good|warning|bad", "summary": "one line", "issues": [{"title": "...", '
+              '"cause": "likely cause", "fix": "what to do", "who": "bot|claude|owner"}], ' + PROPOSAL_SCHEMA + "}\n"
+              + PATCH_HELP + " Code bugs for Claude = kind build.")
+    out["failed_jobs"] = fails
+    return out
+
+
+def analyst(cfg, d, task):
+    ctx = base_context(cfg, d, ("hours_7d", "streamers_7d", "hook_ab_7d", "top_posts_7d", "tipsterko", "radar",
+                                "audience_notes"))
+    return ask(cfg, "analyst", task, ctx,
+               '{"summary": "one line", "wins": ["..."], "losses": ["..."], '
+               '"audience": [{"account": "slot or account", "who": "who watches (country, age, taste) as far as '
+               'the data shows", "they_like": "...", "avoid": "..."}], '
+               '"best_hours": ["HH:00 ... why"], "findings": [{"finding": "...", "evidence": "numbers", '
+               '"action": "..."}], ' + PROPOSAL_SCHEMA + "}\n" + PATCH_HELP)
+
+
+def trends():
+    out = {}
+    for geo in ("RS", "MK", "HR", "US"):
+        try:
+            r = requests.get(f"https://trends.google.com/trending/rss?geo={geo}", timeout=20,
+                             headers={"User-Agent": "Mozilla/5.0"})
+            root = ET.fromstring(r.content)
+            ns = {"ht": "https://trends.google.com/trending/rss"}
+            out[geo] = [f"{i.findtext('title')} ({i.findtext('ht:approx_traffic', '', ns)})"
+                        for i in root.iter("item")][:15]
+        except (requests.RequestException, ET.ParseError):
+            out[geo] = []
+    return out
+
+
+def researcher(cfg, d, task):
+    t = trends()
+    ctx = base_context(cfg, d, ("radar", "top_posts_7d")) + f"\nGoogle Trends today (search topics): {J(t, 3500)}"
+    out = ask(cfg, "researcher", task, ctx,
+              '{"summary": "one line", "trends": [{"trend": "...", "region": "RS|MK|HR|US", '
+              '"fits_account": "slot", "how": "how we could use it today"}], '
+              '"formats": [{"format": "...", "why_it_works": "...", "fits_account": "..."}], '
+              '"watch": ["streamers, pages or topics to watch"], "sources": ["urls if you used web search"], '
+              + PROPOSAL_SCHEMA + "}\n" + PATCH_HELP, search=2)
+    out["google_trends"] = t
+    return out
+
+
+def creator(cfg, d, task):
+    bank = jload("ideas.json", [])
+    ctx = (base_context(cfg, d, ("top_posts_7d",)) +
+           f"\nIdeas already in the bank (don't repeat): {J([i.get('title') for i in bank[-40:]], 2500)}")
+    out = ask(cfg, "creator", task, ctx,
+              '{"summary": "one line", "ideas": [{"account": "slot", "format": "meme|toon|chat|quiz|clip|story|...", '
+              '"title": "...", "hook": "first 2 seconds on screen", "script": "3-6 short lines", '
+              '"why": "why this audience will watch"}], ' + PROPOSAL_SCHEMA + "}\nGive 6 ideas. "
+              + PATCH_HELP)
+    stamp = int(time.time())
+    for i in out.get("ideas") or []:
+        bank.append(dict(i, at=stamp, by="creator"))
+    jsave("ideas.json", bank[-120:])
+    return out
+
+
+def designer(cfg, d, task):
+    clips = sorted(((jload("../queue.json", {}) or {}).get("clips") or []), key=lambda c: -c.get("made_at", 0))
+    seen, pick = set(), []
+    for c in clips:
+        if c.get("streamer") not in seen and c.get("thumb"):
+            seen.add(c["streamer"])
+            pick.append(c)
+        if len(pick) == 4:
+            break
+    images, shown = [], []
+    for c in pick:
+        try:
+            r = requests.get(c["thumb"], timeout=25)
+            if r.ok and len(r.content) < 4_000_000:
+                images.append(("image/jpeg", r.content))
+                shown.append({"n": len(shown) + 1, "clip": c["name"], "streamer": c.get("streamer"),
+                              "hook": c.get("hook"), "caption": (c.get("caption") or "")[:200]})
+        except requests.RequestException:
+            continue
+    ctx = (base_context(cfg, d, ("top_posts_7d",)) +
+           f"\nThe {len(shown)} pictures attached are the thumbnails of the next clips to post, in this order: "
+           f"{J(shown, 3000)}")
+    out = ask(cfg, "designer", task, ctx,
+              '{"summary": "one line", "reviews": [{"n": 1, "clip": "file name", "score": 1-10, '
+              '"thumb": "what to change in the picture", "better_hook": "a stronger hook in the same language"}], '
+              '"style_rules": ["rules for hooks, captions and thumbnails that the numbers support"], '
+              + PROPOSAL_SCHEMA + "}\n" + PATCH_HELP, images=images or None)
+    out["looked_at"] = shown
+    return out
+
+
+def orchestrator_brief(cfg, d, task):
+    outs = jload(f"days/{today()}.json", {})
+    st = jload("status.json", {}).get("agents", {})
+    claude = {k: {x: st.get(k, {}).get(x) for x in ("state", "task", "summary", "finished_at")}
+              for k in ("claude_director", "claude_strategist")}
+    props = jload("proposals.json", [])
+    pending = [p for p in props if p.get("status") == "pending"]
+    ctx = (f"Now: {local_now():%A %d %b %Y %H:%M} Skopje.\nPlan: {J(jload('plan.json', {}), 1500)}\n"
+           f"Today's agent outputs: {J(outs, 11000)}\nClaude agents: {J(claude, 1500)}\n"
+           f"Waiting for the owner's OK: {J([(p['id'], p['title']) for p in pending], 1500)}\n"
+           f"Totals: {J(d.get('totals'))}")
+    out = ask(cfg, "orchestrator", task, ctx,
+              '{"headline": "one sentence", "summary": "one line", "did": ["what the team did today and what it found"], '
+              '"why": "why this matters for growth", "where": ["which accounts / parts this is about"], '
+              '"improve": ["the 3 best ways to improve, most important first"], '
+              '"build_next": ["what to build next and why"], "needs_you": ["decisions or actions only the owner can '
+              'take, e.g. approve proposal p123"], "team": {"agent id": "one line on what they did"}}')
+    out["date"] = today()
+    out["pending"] = len(pending)
+    jsave("brief.json", out)
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if topic:
+        body = "\n".join([out.get("headline", "")] + [f"• {x}" for x in (out.get("improve") or [])[:3]]
+                         + ([f"👉 {x}" for x in (out.get("needs_you") or [])[:3]]))
+        try:
+            requests.post("https://ntfy.sh/", json={"topic": topic, "title": "🧭 Daily brief from your AI team",
+                          "message": body[:1500], "tags": ["robot"], "click": APP,
+                          "actions": [{"action": "view", "label": "Open Agents", "url": APP}]}, timeout=20)
+        except requests.RequestException:
+            pass
+    return out
+
+
+# ---------------------------------------------------------------- proposals + worker
+
+TIME_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
+PLATFORMS = {"tiktok", "instagram", "youtube"}
+
+
+def valid_patch(cfg, patch):
+    """True when a settings patch only touches the safe keys with sane values."""
+    if not isinstance(patch, dict) or not patch:
+        return False
+    profs = (cfg.get("posting") or {}).get("profiles") or {}
+    names = {s["name"] for s in cfg.get("streamers") or []}
+    for top, body in patch.items():
+        if not isinstance(body, dict) or not body:
+            return False
+        if top == "profiles":
+            for slot, o in body.items():
+                if slot not in profs or not isinstance(o, dict) or not set(o) <= {"times", "platforms", "paused"}:
+                    return False
+                for t in o.get("times", []):
+                    if not (isinstance(t, str) and TIME_RE.match(t)) or 3 <= int(t[:2]) <= 12:
+                        return False
+                if "times" in o and not isinstance(o["times"], list):
+                    return False
+                if "platforms" in o and not (isinstance(o["platforms"], list) and o["platforms"]
+                                             and set(o["platforms"]) <= PLATFORMS):
+                    return False
+                if "paused" in o and not isinstance(o["paused"], bool):
+                    return False
+        elif top == "streamers":
+            for n, o in body.items():
+                if n not in names or not isinstance(o, dict) or not set(o) <= {"paused", "queue_target"}:
+                    return False
+                if "paused" in o and not isinstance(o["paused"], bool):
+                    return False
+                if "queue_target" in o and not (isinstance(o["queue_target"], int) and 1 <= o["queue_target"] <= 10):
+                    return False
+        elif top == "switches":
+            if not all(k in SWITCH_DEFAULTS and k != "posting" and isinstance(v, bool) for k, v in body.items()):
+                return False
+        else:
+            return False
+    return True
+
+
+def norm(t):
+    return re.sub(r"[^a-z0-9]+", " ", str(t).lower()).strip()
+
+
+def add_proposals(cfg, agent, items):
+    props = jload("proposals.json", [])
+    known = {norm(p.get("title")) for p in props if p.get("status") in ("pending", "approved")
+             or p.get("at", 0) > time.time() - 7 * 86400}
+    added = 0
+    for i, p in enumerate((items or [])[:3]):
+        if not isinstance(p, dict) or not p.get("title") or norm(p["title"]) in known:
+            continue
+        kind = p.get("kind") if p.get("kind") in ("settings", "build", "idea") else "idea"
+        patch = p.get("patch") if kind == "settings" else None
+        if kind == "settings" and not valid_patch(cfg, patch):
+            kind, patch = "idea", None            # not a safe settings change: keep it as an idea
+        props.append({"id": f"{agent[:3]}{int(time.time()) % 10**6}{i}", "at": int(time.time()), "by": agent, "kind": kind,
+                      "title": str(p["title"])[:140], "why": str(p.get("why", ""))[:400], "patch": patch,
+                      "status": "pending"})
+        known.add(norm(p["title"]))
+        added += 1
+    pending = [p for p in props if p["status"] == "pending"]
+    for p in pending[:-20]:                        # keep at most 20 waiting
+        p["status"] = "expired"
+    jsave("proposals.json", props[-200:])
+    if added:
+        log(agent, "proposal", f"{added} new proposal(s) for your OK")
+    return added
+
+
+def apply_patch(studio, patch):
+    for slot, o in (patch.get("profiles") or {}).items():
+        studio.setdefault("profiles", {}).setdefault(slot, {}).update(o)
+    for n, o in (patch.get("streamers") or {}).items():
+        studio.setdefault("streamers", {}).setdefault(n, {}).update(o)
+    for k, v in (patch.get("switches") or {}).items():
+        studio.setdefault("switches", {})[k] = v
+
+
+def worker(cfg, d, task):
+    path = ROOT / "studio.json"
+    studio = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    decisions = (studio.get("agents") or {}).get("decisions") or {}
+    props = jload("proposals.json", [])
+    applied, handed, rejected, expired = [], [], [], 0
+    for p in props:
+        dec = decisions.get(p["id"])
+        if p["status"] == "pending" and dec == "rejected":
+            p["status"] = "rejected"
+            rejected.append(p["title"])
+        elif p["status"] == "pending" and dec == "approved":
+            if p["kind"] == "settings" and valid_patch(cfg, p.get("patch")):
+                apply_patch(studio, p["patch"])
+                p["status"], p["done_at"] = "applied", int(time.time())
+                applied.append(p["title"])
+            elif p["kind"] == "build":
+                p["status"] = "approved"              # the Claude Director builds it
+                handed.append(p["title"])
+            else:
+                p["status"], p["done_at"] = "noted", int(time.time())
+        elif p["status"] == "pending" and p.get("at", 0) < time.time() - 10 * 86400:
+            p["status"] = "expired"
+            expired += 1
+    if applied:
+        path.write_text(json.dumps(studio, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    jsave("proposals.json", props)
+    parts = []
+    if applied:
+        parts.append(f"applied {len(applied)}: " + "; ".join(applied))
+    if handed:
+        parts.append(f"handed to Claude {len(handed)}: " + "; ".join(handed))
+    if rejected:
+        parts.append(f"rejected {len(rejected)}")
+    if expired:
+        parts.append(f"expired {expired}")
+    waiting = sum(1 for p in props if p["status"] == "pending")
+    return {"summary": ("; ".join(parts) or "nothing new approved") + f" · {waiting} waiting for your OK",
+            "applied": applied, "handed_to_claude": handed, "rejected": rejected}
+
+
+JOBS = {("orchestrator", "plan"): orchestrator_plan, ("ops", "check"): ops, ("analyst", "analyze"): analyst,
+        ("researcher", "research"): researcher, ("creator", "create"): creator, ("designer", "design"): designer,
+        ("worker", "apply"): worker, ("orchestrator", "brief"): orchestrator_brief}
+DEFAULT_TASKS = {
+    "plan": "Read the numbers and set today's focus; give each agent one concrete task.",
+    "check": "Check the last 24 hours: failed jobs, errors, missed posts, empty queues. Say what broke and who fixes it.",
+    "analyze": "Find what works and what doesn't per account, hour, streamer and hook; describe each audience.",
+    "research": "Find today's trends and formats our accounts can use, Balkans first.",
+    "create": "Write 6 new content ideas for the accounts that need them most.",
+    "design": "Review the next thumbnails, hooks and captions; make them stronger.",
+    "apply": "Apply what the owner approved.",
+    "brief": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
+}
+
+
+# ---------------------------------------------------------------- running
+
+def schedule(cfg):
+    out = []
+    for row in (cfg.get("agents") or {}).get("schedule") or []:
+        agent, job, at = row[0], row[1], row[2]
+        days = [x.lower()[:3] for x in (row[3] if len(row) > 3 else [])]
+        out.append({"agent": agent, "job": job, "at": at, "days": days, "key": f"{agent}/{job}"})
+    return out
+
+
+def run_job(cfg, agent, job, d=None):
+    fn = JOBS.get((agent, job))
+    if not fn:
+        raise SystemExit(f"unknown job {agent}/{job} (Claude agents run as Claude scheduled tasks)")
+    task = (jload("plan.json", {}).get("tasks") or {}).get(agent) if jload("plan.json", {}).get("date") == today() \
+        and job not in ("plan", "brief", "apply") else None
+    task = task or DEFAULT_TASKS[job]
+    set_status(agent, "working", task, job=job)
+    log(agent, "start", f"{job}: {task}")
+    push(f"Agents: {agent} started {job}")
+    d = d or digest_mod.build()
+    try:
+        out = fn(cfg, d, task)
+        out = out if isinstance(out, dict) else {"summary": str(out)}
+        out.update({"agent": agent, "job": job, "at": int(time.time()), "task": task})
+        n = add_proposals(cfg, agent, out.pop("proposals", None)) if agent != "worker" else 0
+        out["new_proposals"] = n
+        day = jload(f"days/{today()}.json", {})
+        day[agent if job not in ("plan", "brief") else f"{agent}_{job}"] = out
+        jsave(f"days/{today()}.json", day)
+        latest = jload("latest.json", {})
+        latest[agent if job not in ("plan", "brief") else f"{agent}_{job}"] = out
+        jsave("latest.json", latest)
+        set_status(agent, "done", summary=out.get("summary") or out.get("headline") or "done")
+        log(agent, "done", out.get("summary") or out.get("headline") or "done")
+        ok = True
+    except Exception as e:                     # one agent failing must not stop the others
+        msg = f"{type(e).__name__}: {str(e)[:300]}"
+        set_status(agent, "failed", summary=msg)
+        log(agent, "fail", msg)
+        log_error(f"agents/{agent}", msg)
+        ok = False
+    st = jload("status.json", {"agents": {}})
+    st.setdefault("done_today", {})
+    st["done_today"] = {today(): sorted(set((st["done_today"].get(today()) or []) + [f"{agent}/{job}"]))}
+    jsave("status.json", st)
+    push(f"Agents: {agent} {'finished' if ok else 'failed'} {job}")
+    return ok
+
+
+def due_jobs(cfg, now=None):
+    now = now or local_now()
+    catch = float((cfg.get("agents") or {}).get("catch_up_hours", 6))
+    done = (jload("status.json", {}).get("done_today") or {}).get(now.strftime("%Y-%m-%d")) or []
+    dow = now.strftime("%a").lower()[:3]
+    out = []
+    for j in schedule(cfg):
+        if (agent_engine(cfg, j["agent"]) not in ("gemini", "code")) or j["key"] in done:
+            continue
+        if j["days"] and dow not in j["days"]:
+            continue
+        h, m = map(int, j["at"].split(":"))
+        at = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        if at <= now <= at + timedelta(hours=catch):
+            out.append(j)
+    return out
+
+
+def agent_engine(cfg, agent):
+    return team(cfg).get(agent, {}).get("engine", "gemini")
+
+
+def cleanup():
+    cutoff = (local_now() - timedelta(days=DAYS_KEPT)).strftime("%Y-%m-%d")
+    for p in (DIR / "days").glob("*.json"):
+        if p.stem < cutoff:
+            p.unlink()
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["due", "run", "report", "done", "propose", "list"])
+    ap.add_argument("agent", nargs="?")
+    ap.add_argument("job", nargs="?")
+    ap.add_argument("--state", default="done")
+    ap.add_argument("--task", default="")
+    ap.add_argument("--summary", default=None)
+    ap.add_argument("--kind", default="idea")
+    ap.add_argument("--title", default="")
+    ap.add_argument("--why", default="")
+    ap.add_argument("--patch", default="", help="JSON settings patch (kind settings)")
+    a = ap.parse_args()
+    cfg = load_config()
+
+    if a.cmd == "list":
+        for j in schedule(cfg):
+            print(j["at"], j["key"], ",".join(j["days"]) or "daily", agent_engine(cfg, j["agent"]))
+        print("due now:", [j["key"] for j in due_jobs(cfg)])
+        return
+    if a.cmd == "report":                     # Claude agents show what they're doing
+        set_status(a.agent, a.state, a.task, summary=a.summary)
+        log(a.agent, {"working": "start", "failed": "fail"}.get(a.state, "done"),
+            a.summary or a.task or a.state)
+        return
+    if a.cmd == "propose":                    # Claude agents suggest something for the owner's OK
+        patch = json.loads(a.patch) if a.patch else None
+        n = add_proposals(cfg, a.agent, [{"kind": a.kind, "title": a.title, "why": a.why, "patch": patch}])
+        print("added" if n else "not added (duplicate or invalid)")
+        return
+    if a.cmd == "done":                       # Claude finished an approved build
+        props = jload("proposals.json", [])
+        for p in props:
+            if p["id"] == a.agent:
+                p["status"], p["done_at"], p["result"] = "done", int(time.time()), (a.summary or "")[:400]
+        jsave("proposals.json", props)
+        log("claude_director", "done", f"built {a.agent}: {a.summary or ''}")
+        return
+    if not switch("agents"):
+        print("agents switched off in Clip Studio")
+        return
+    load_studio_keys(cfg)
+    if a.cmd == "run":
+        job = a.job or next((j["job"] for j in schedule(cfg) if j["agent"] == a.agent), None)
+        if a.agent == "all":
+            for j in schedule(cfg):
+                if agent_engine(cfg, j["agent"]) in ("gemini", "code") and not j["days"]:
+                    run_job(cfg, j["agent"], j["job"])
+        else:
+            run_job(cfg, a.agent, job)
+    else:
+        jobs = due_jobs(cfg)
+        print("due:", [j["key"] for j in jobs])
+        d = digest_mod.build() if jobs else None
+        for j in jobs:
+            run_job(cfg, j["agent"], j["job"], d)
+    cleanup()
+
+
+if __name__ == "__main__":
+    main()
