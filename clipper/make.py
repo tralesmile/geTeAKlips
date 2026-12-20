@@ -150,6 +150,7 @@ def lang_cfg(cfg, streamer):
     return dict(cfg, language=lang, whisper_model=streamer.get("whisper_model", "small"),
                 caption_model=streamer.get("caption_model", "small"),
                 chunk_hours=streamer.get("chunk_hours", 1.5),
+                look_back_vods=streamer.get("look_back_vods", cfg.get("look_back_vods", 2)),
                 clips_per_vod=streamer.get("clips_per_vod", 2))   # only the best moments
 
 
@@ -429,7 +430,16 @@ def main():
             window = next_window(vod, duration, progress, cfg) if duration else None
             # Balkan streamers (language set): also work back through older parts
             # of their last streams, otherwise there aren't enough clips for 8 slots
-            if not window and (manual or streamer.get("language")) and duration:
+            if streamer.get("skip_gambling") and duration:
+                from . import gambling                  # only the parts without a casino on screen
+                try:
+                    window = gambling.next_clean_window(vod, duration, state, cfg)
+                except Exception as e:
+                    print(f"{streamer['name']}: gambling check of {vod['id']} failed: {str(e)[:300]}", file=sys.stderr)
+                    log_error(f"clips/{streamer['name']}", f"gambling check: {e}")
+                    window = None
+                save_state(state)
+            elif not window and (manual or streamer.get("language")) and duration:
                 # hand-added VODs are finished streams: once the newest part is
                 # done, keep going backwards chunk by chunk (older parts)
                 window = earlier_window(vod, duration, state, cfg)

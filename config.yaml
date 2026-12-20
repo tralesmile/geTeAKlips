@@ -156,6 +156,7 @@ streamers:
     whisper_model: base
     queue_target: 3
     clips_per_vod: 5           # more picks, because casino moments are thrown away
+    look_back_vods: 5
     skip_gambling: true        # he also streams slots: those clips are never made (clipper/gambling.py)
     focus: "(ONLY just chatting, IRL, calls, stories, arguments, jokes and drama about people or money; NEVER
       slots, casino, betting, bonuses, spins, deposits or any talk about gambling)"
