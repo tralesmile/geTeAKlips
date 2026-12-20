@@ -157,6 +157,7 @@ are in KV `cfg:timer`, shown as `timer` in the API's `/status`.
 | `ai-check.yml` | manual | Tests Gemini (input `keys: 1` = every key and model, with web search) and prints the ESPN football schedule. |
 | `formats-test.yml` | manual (slot, post, reset_bg) | Renders a quiz/story/wyr video to the `preview` release (or posts it). |
 | `worker.yml` | manual | Deploys the Clip Studio API (see §8.4). |
+| `speech-test.yml` | manual (models, streamer, count) | Compares speech models on waiting clips (`clipper/speechtest.py`); prints only. |
 | `remake.yml`, `preview.yml`, `probe.yml` | manual | Maintenance / tests. |
 
 All state-committing steps use a retry loop (`git pull --rebase -X theirs && git push`, up to 4 tries)
@@ -227,7 +228,12 @@ Same `post.yml` run; slots with `kind: memes` call `memes.make_and_post`, `kind:
 ### 5.5 Pinkove Zvezde
 YouTube blocks downloads from GitHub servers (cookies get flagged in ~2 days), so `pink.youtube: false`.
 The owner uploads an episode file to the `pink-inbox` release; `pink.py` clips it (up to `inbox_clips_max`, 30; if the AI is down the file stays and the next run retries),
-slot `pink` posts them first (priority) at 20:07. Copyright risk: TV Pink footage — owner accepted it.
+slot `pink` posts them first (priority) at 20:07 and `maligangster` (TikTok) posts only these, 15:07 18:07 21:07. One
+clip goes to one slot, so together they use 4 a day. Upload at `/releases/edit/pink-inbox`, in the lower "Attach
+binaries" box (under 2 GB; the text box only takes 10 MB). `pink-now.yml` starts the job at once and shares the
+`make-clips` queue, so one upload is never processed twice. Subtitles use `large-v3-turbo`. The AI prompt prefers
+Desingerica, Karleuša and jury fights and skips children. A slot's own `hashtags` replace the clip's, and hashtags
+written inside the caption are removed for that slot. Copyright risk: TV Pink footage — owner accepted it.
 
 ---
 
@@ -412,3 +418,7 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 14 Dec: Integrations & settings page (everything editable), redesign, analytics-driven slot changes, this document.
 - 19 Dec: cartoon/photo story series, reality clips (yugoslovenko + reality YouTube), Orus voice. `GROWTH_PLAN.md`
   written: research, one genre per account, tipsterko plan, roadmap (nothing switched until the owner agrees).
+- 20 Dec: posting timer moved to Cloudflare (hourly at :08) after the owner's old Claude account expired; one daily
+  Claude health check. New TikTok MaliGangster (`maligangster`): Pinkove Zvezde from uploaded episodes, up to 30 clips
+  each, automatic. Uploads are kept when the AI is down. Pinkove Zvezde subtitles switched from `small` to
+  `large-v3-turbo`. Rule: every run that changes something updates the docs.

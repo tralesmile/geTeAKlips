@@ -28,5 +28,8 @@ Read `ARCHITECTURE.md` first: it explains every part of the system. `GROWTH_PLAN
 - Website is plain HTML/CSS/JS with no build step. Keep it working on phone (bottom bar layout under 860 px).
 - After changing `worker/`, deploy with Actions → "Deploy Clip Studio API" (`worker.yml`).
 - Test posting changes with a dry run (`post.yml`, `dry_run: 1`) before relying on them.
+- **Every session or scheduled run that changes anything updates the documentation before it ends** (owner's rule,
+  20 Dec 2026): the part of ARCHITECTURE.md that describes it, plus one dated line in its §12 History. Put it in the
+  same commit as the change. A run that changes nothing adds nothing.
 - Write commit messages that say what changed for the owner ("Kai 15:07 clip also to YouTube"), and update
   ARCHITECTURE.md when you change how something works.

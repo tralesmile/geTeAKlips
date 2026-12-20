@@ -32,7 +32,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: whisper-models-v3   # v3: + multilingual small (Serbian)
+          key: whisper-models-v4   # v4: + large-v3-turbo (Pinkove Zvezde subtitles)
       - name: Make clips
         env:
           GH_TOKEN: ${{ github.token }}
