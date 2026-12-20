@@ -1226,6 +1226,28 @@
    "id": "1797770817",
    "date": "2026-12-20",
    "direct": null
+  },
+  {
+   "league": "Belgijska liga",
+   "home": "KVC Westerlo",
+   "away": "KAA Gent",
+   "kickoff": "19:15",
+   "tip": "X2",
+   "tip_name": "Dupla šansa X2",
+   "confidence": 4,
+   "reasons": [
+    "Westerlo je u očajnoj formi sa čak pet uzastopnih poraza u prvenstvu.",
+    "Gent ima 9 pobeda u 14 kola i bori se za sam vrh tabele belgijske lige.",
+    "Razlika u klasi i formi ukazuje da gosti teško mogu da izgube ovaj meč."
+   ],
+   "caption": "Gent večeras gostuje ekipi Westerloa koja je u velikoj krizi i vezala je čak pet ligaških poraza. Smatramo da kvalitetniji gosti ne bi smeli da propuste priliku za bodove. Igrate li i vi ovaj tip večeras?",
+   "sources": [
+    "https://www.proleague.be",
+    "https://www.flashscore.com"
+   ],
+   "id": "1797779816",
+   "date": "2026-12-20",
+   "direct": null
   }
  ]
 }
