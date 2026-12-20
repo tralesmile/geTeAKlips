@@ -22,5 +22,10 @@
     "yugo_reality": "Reality YouTube"
   },
   "profiles": {},
-  "streamers": {}
+  "streamers": {},
+  "agents": {
+    "decisions": {
+      "ana8007190": "approved"
+    }
+  }
 }
