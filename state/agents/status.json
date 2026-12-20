@@ -1,13 +1,21 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 0,
-   "state": "working",
+   "runs": 1,
+   "state": "done",
    "task": "Read the numbers and set today's focus; give each agent one concrete task.",
    "job": "plan",
-   "started_at": 1797800612
+   "started_at": 1797800612,
+   "finished_at": 1797800622,
+   "last_ok": 1797800622,
+   "summary": "Balkan TikTok is flying on Ljatif drama (82k views); fixing Kai download timeouts and queuing more Ljatif clips."
   }
  },
- "current": "orchestrator",
- "updated": 1797800612
+ "current": null,
+ "updated": 1797800622,
+ "done_today": {
+  "2026-12-20": [
+   "orchestrator/plan"
+  ]
+ }
 }

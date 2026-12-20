@@ -1,0 +1,20 @@
+{
+ "orchestrator_plan": {
+  "focus": "Capitalise on Ljatif drama driving 98k+ views on Balkan TikTok while fixing failed downloads and empty slots.",
+  "why": "Ljatif leads all streamers with 13.8k average views on TikTok, but download timeouts and script errors are stalling secondary slots.",
+  "tasks": {
+   "ops": "Resolve the 25-minute yt-dlp timeout on Kai Cenat clips and fix the missing script error on biciklom_whatif.",
+   "analyst": "Analyse why Ljatif drama clips massively outperformed Genije and Zile this week to pinpoint winning clip traits.",
+   "researcher": "Find recent Baka Prase and Ljatif stream highlights, plus top-performing Reddit/text drama hooks for English accounts.",
+   "creator": "Write 5 punchy Serbian hooks focusing on Ljatif and Baka Prase, plus 2 English text-story outlines for Biciklom.",
+   "designer": "Audit the first 3 seconds of text overlay on gta and balkan2 TikToks to match the winning 'Ljatif objasnio dramu' style."
+  },
+  "summary": "Balkan TikTok is flying on Ljatif drama (82k views); fixing Kai download timeouts and queuing more Ljatif clips.",
+  "date": "2026-12-20",
+  "agent": "orchestrator",
+  "job": "plan",
+  "at": 1797800622,
+  "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+  "new_proposals": 0
+ }
+}
