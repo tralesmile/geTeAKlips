@@ -1672,5 +1672,17 @@
   "source": "ai",
   "message": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: no ANTHROPIC_API_KEY",
   "run": null
+ },
+ {
+  "at": 1797725849,
+  "source": "clips",
+  "message": "clip 20261220001528_00_lux27_01a29073-9680-7060-bbe0-a6db5e85c093_0: download came back empty after retries",
+  "run": "50557721687"
+ },
+ {
+  "at": 1797725896,
+  "source": "clips",
+  "message": "clip 20261220001528_01_lux27_01a29073-9680-7060-bbe0-a6db5e85c093_0: download came back empty after retries",
+  "run": "50557721687"
  }
 ]
