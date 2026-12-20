@@ -46,5 +46,51 @@
   "at": 1797800667,
   "task": "Resolve the 25-minute yt-dlp timeout on Kai Cenat clips and fix the missing script error on biciklom_whatif.",
   "new_proposals": 2
+ },
+ "analyst": {
+  "summary": "Ljatif averaged 13,843 views on TikTok vs Genije (1,751) and Zile (1,446) because real-life drama with concrete conflict and named creators beats generic gameplay and laughing reactions.",
+  "wins": [
+   "Ljatif drove account records on both gta/tiktok (34,515 views) and balkan2/tiktok (6,440 views).",
+   "Balkan TikTok drama generated over 98,000 views total across gta (82,320) and balkan2 (15,781)."
+  ],
+  "losses": [
+   "Zile and Genije gameplay and laughing clips averaged under 1,800 views on TikTok and under 180 on Instagram.",
+   "Balkan streamer clips completely flatlined on YouTube Shorts (Genije 3 avg, Ljatif 1 avg, Zile 0 avg)."
+  ],
+  "audience": [
+   {
+    "account": "gta/tiktok and balkan2/tiktok",
+    "who": "Balkan youth following streamer drama and internet gossip",
+    "they_like": "Real interpersonal beef, broken property, money debts, and mentions of Baka Prase",
+    "avoid": "Uncontextualised GTA roleplay stealth moments and random in-stream laughing fits"
+   }
+  ],
+  "best_hours": [
+   "16:00 (avg 2,660 views, 7 posts) - highest average view slot of the week",
+   "13:00 (avg 2,580 views, 16 posts) - strongest consistent afternoon traffic block",
+   "19:00 (avg 1,607 views, 8 posts) - primary evening peak before later drop-offs"
+  ],
+  "findings": [
+   {
+    "finding": "Named conflict and tangible stakes massively outperform in-game streamer clips.",
+    "evidence": "Ljatif averaged 13,843 views on TikTok across 3 posts (best 34,515 with phone drama; 6,440 with camera debt), while Zile averaged 1,446 (13 posts) and Genije 1,751 (13 posts). Note: Ljatif sample is small (3 posts).",
+    "action": "Focus streamer clipping filters on drama keywords: debt, broken gear, fights, and mentions of bigger creators like Baka Prase."
+   },
+   {
+    "finding": "Specific event hooks outperform generic emotional teasers.",
+    "evidence": "Ljatif hooks featuring concrete physical events ('bačen telefon', 'duguje Baki za kameru') exploded, whereas Genije's laughing hook ('Zašto Genije plače od smeha uživo?') only hit 265 views on Instagram.",
+    "action": "Structure Balkan hooks as: [Streamer] + [concrete disputed item or debt] + [conflict action]."
+   },
+   {
+    "finding": "Balkan streamer clips do not travel to YouTube Shorts without English adaptation.",
+    "evidence": "Genije (3 avg views), Ljatif (1 avg), and Zile (0 avg) failed on YouTube Shorts, while Kai Cenat averaged 1,215 views there.",
+    "action": "Keep Balkan streamer clips strictly on TikTok and Instagram; reserve YouTube Shorts for Kai and original formats."
+   }
+  ],
+  "agent": "analyst",
+  "job": "analyze",
+  "at": 1797800719,
+  "task": "Analyse why Ljatif drama clips massively outperformed Genije and Zile this week to pinpoint winning clip traits.",
+  "new_proposals": 2
  }
 }

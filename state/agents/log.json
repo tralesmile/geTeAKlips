@@ -64,5 +64,17 @@
   "agent": "analyst",
   "kind": "start",
   "text": "analyze: Analyse why Ljatif drama clips massively outperformed Genije and Zile this week to pinpoint winning clip traits."
+ },
+ {
+  "at": 1797800719,
+  "agent": "analyst",
+  "kind": "proposal",
+  "text": "2 new proposal(s) for your OK"
+ },
+ {
+  "at": 1797800719,
+  "agent": "analyst",
+  "kind": "done",
+  "text": "Ljatif averaged 13,843 views on TikTok vs Genije (1,751) and Zile (1,446) because real-life drama with concrete conflict and named creators beats generic gameplay and laughing reactions."
  }
 ]

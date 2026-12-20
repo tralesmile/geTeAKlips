@@ -21,17 +21,21 @@
    "summary": "Kai Cenat downloads timed out at 25 min, biciklom_whatif missed its script, and bakaprase queue is empty."
   },
   "analyst": {
-   "runs": 0,
-   "state": "working",
+   "runs": 1,
+   "state": "done",
    "task": "Analyse why Ljatif drama clips massively outperformed Genije and Zile this week to pinpoint winning clip traits.",
    "job": "analyze",
-   "started_at": 1797800669
+   "started_at": 1797800669,
+   "finished_at": 1797800719,
+   "last_ok": 1797800719,
+   "summary": "Ljatif averaged 13,843 views on TikTok vs Genije (1,751) and Zile (1,446) because real-life drama with concrete conflict and named creators beats generic gameplay and laughing reactions."
   }
  },
- "current": "analyst",
- "updated": 1797800669,
+ "current": null,
+ "updated": 1797800719,
  "done_today": {
   "2026-12-20": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan"
   ]

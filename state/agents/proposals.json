@@ -18,5 +18,31 @@
   "why": "1 biciklom_whatif post failed today because no script was passed to renderer.",
   "patch": null,
   "status": "pending"
+ },
+ {
+  "id": "ana8007190",
+  "at": 1797800719,
+  "by": "analyst",
+  "kind": "settings",
+  "title": "Raise Ljatif clipping target to 10",
+  "why": "Ljatif TikTok posts average 13,843 views, outperforming Genije by 7.9x and Zile by 9.5x.",
+  "patch": {
+   "streamers": {
+    "ljatif": {
+     "queue_target": 10
+    }
+   }
+  },
+  "status": "pending"
+ },
+ {
+  "id": "ana8007191",
+  "at": 1797800719,
+  "by": "analyst",
+  "kind": "idea",
+  "title": "Filter Balkan streams for dispute keywords",
+  "why": "Top clips this week explicitly hinged on tangible disputes ('telefon', 'duguje', 'kamera') yielding 34,515 and 6,440 views.",
+  "patch": null,
+  "status": "pending"
  }
 ]
