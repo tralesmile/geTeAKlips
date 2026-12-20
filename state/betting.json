@@ -1201,6 +1201,30 @@
    ],
    "id": "1797682500",
    "date": "2026-12-19",
+   "direct": null,
+   "won": true,
+   "score": "1:0"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "SC Freiburg",
+   "away": "VfB Stuttgart",
+   "kickoff": "15:30",
+   "tip": "1X",
+   "tip_name": "Dupla šansa 1X",
+   "confidence": 4,
+   "reasons": [
+    "Frajburg je u sjajnoj formi sa četiri pobede u poslednjih pet mečeva.",
+    "Štutgart igra promenljivo i zabeležio je tri poraza u zadnjih pet utakmica.",
+    "Frajburg je izuzetno jak na svom terenu sa ukupnim učinkom 8-3-2."
+   ],
+   "caption": "Frajburg ulazi u ovaj meč u sjajnom ritmu bez poraza u poslednjih pet kola, dok Štutgart teže dolazi do bodova na gostovanjima. Očekujemo stabilno izdanje domaćina i nastavak pozitivnog niza pred svojim navijačima. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.bundesliga.com",
+    "https://www.flashscore.com"
+   ],
+   "id": "1797770817",
+   "date": "2026-12-20",
    "direct": null
   }
  ]

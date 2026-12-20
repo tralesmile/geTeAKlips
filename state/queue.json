@@ -1,5 +1,5 @@
 {
- "updated": 1797764310,
+ "updated": 1797771324,
  "clips": [
   {
    "name": "20261219012456_00_mireoriginal_01a28a0e-51e0-76ff-b796-d830c41011f3_24020.mp4",
@@ -184,19 +184,6 @@
    "duration": null
   },
   {
-   "name": "20261219212345_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_35771.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219212345_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_35771.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219212345_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_35771.mp4",
-   "made_at": 1797715486,
-   "hook": "Zašto Genije ne prihvata pare uživo?",
-   "title": "Genije odbio pare za produženje strima!",
-   "caption": "Genije odbio pare usred lajva i objasnio zašto ne želi donacije na silu! Šta biste vi uradili u ovoj situaciji?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261219212345_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_35771.mp4",
    "streamer": "genije",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219212345_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_35771.jpg",
@@ -366,19 +353,6 @@
    "duration": null
   },
   {
-   "name": "20261220061425_02_kaicenat_v2963722820_1023.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220061425_02_kaicenat_v2963722820_1023.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220061425_02_kaicenat_v2963722820_1023.mp4",
-   "made_at": 1797747326,
-   "hook": "Kai Cenat loses it during GTA 6",
-   "title": "Kai Cenat's Insane Reaction in GTA 6",
-   "caption": "Kai Cenat completely loses it with a massive reaction while playing GTA 6! Would you have reacted like this too?",
-   "layout": "gameplay",
-   "duration": null
-  },
-  {
    "name": "20261220061541_r_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
    "streamer": "genije",
    "thumb": null,
@@ -389,6 +363,45 @@
    "title": "Genije pobesneo zbog privatnog života i para!",
    "caption": "Genije objasnio gledaocima situaciju oko privatnog života i poručio da slobodno refundiraju sve pare! Ko je u pravu?",
    "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261220111236_00_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220111236_00_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220111236_00_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
+   "made_at": 1797765226,
+   "hook": "Da li čituju protiv Mirea u igri?",
+   "title": "Mire izgubio živce zbog nemogućeg kill-a",
+   "caption": "Mire ispraznio ceo šaržer u protivnika i lik nije pao, neverovatna scena na strimu. Da li je ovo čit ili luda sreća?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261220111236_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220111236_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220111236_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
+   "made_at": 1797765290,
+   "hook": "Kako je Mire upravo ovako poginuo?",
+   "title": "Mire doživeo nervni slom usred meča",
+   "caption": "Mire nije mogao da veruje šta ga je pogodilo usred meča, reakcija je čisto zlato. Šta biste vi uradili na njegovom mestu?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261220124540_00_kaicenat_v2963591977_1600.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220124540_00_kaicenat_v2963591977_1600.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220124540_00_kaicenat_v2963591977_1600.mp4",
+   "made_at": 1797770813,
+   "hook": "Kai Cenat makes whole stream scream",
+   "title": "Kai Cenat's Unhinged Reaction On Stream | GTA 6",
+   "caption": "Kai Cenat goes completely insane during his GTA 6 stream session. Did anyone else get jump scared by this reaction?",
+   "layout": "irl",
    "duration": null
   }
  ]

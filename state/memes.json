@@ -2032,5 +2032,48 @@
   "direct": null,
   "likes": 1,
   "views": 229
+ },
+ {
+  "format": "chat",
+  "topic": "Ćale sam popravlja po kući",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Ne puštajte vodu u kupatilu, tata popravlja slavinu"
+   },
+   {
+    "from": "Ja",
+    "text": "Zar nismo dogovorili da zovemo majstora?"
+   },
+   {
+    "from": "Mama",
+    "text": "Rekao je da neće da daje 50 evra za dva šrafa"
+   },
+   {
+    "from": "Ćale",
+    "text": "KO JE POMERIO MOJ FRANCUSKI KLJUČ"
+   },
+   {
+    "from": "Mama",
+    "text": "Evo upravo je poplavio predsoblje i isključio glavnu vodu celoj zgradi"
+   },
+   {
+    "from": "Ćale",
+    "text": "Daj broj majstora al nemojte mu reći da sam ja čačkao"
+   }
+  ],
+  "jokes": [],
+  "caption": "Klasičan balkanski ćale: 'Šta ima tu majstor da dolazi, to je 5 minuta posla' 😂 Da li i vaš tata sve sam popravlja?",
+  "comment": "Koliko puta je i kod vas ispala havarija jer ćale 'sve zna sam'? 🛠️👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797770618,
+  "request_id": "93920fabc45c4c9085be2b724ec3ff84",
+  "direct": null
  }
 ]
