@@ -22,7 +22,11 @@
     "yugo_reality": "Reality YouTube"
   },
   "profiles": {},
-  "streamers": {},
+  "streamers": {
+    "ljatif": {
+      "queue_target": 10
+    }
+  },
   "agents": {
     "decisions": {
       "ana8007190": "approved",

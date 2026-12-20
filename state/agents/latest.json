@@ -94,13 +94,17 @@
   "new_proposals": 2
  },
  "worker": {
-  "summary": "nothing new approved · 4 waiting for your OK",
-  "applied": [],
-  "handed_to_claude": [],
+  "summary": "applied 1: Raise Ljatif clipping target to 10; handed to Claude 1: Fix whatif script generator pipeline · 2 waiting for your OK",
+  "applied": [
+   "Raise Ljatif clipping target to 10"
+  ],
+  "handed_to_claude": [
+   "Fix whatif script generator pipeline"
+  ],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1797800979,
+  "at": 1797801253,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  }

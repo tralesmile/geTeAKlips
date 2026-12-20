@@ -17,7 +17,7 @@
   "title": "Fix whatif script generator pipeline",
   "why": "1 biciklom_whatif post failed today because no script was passed to renderer.",
   "patch": null,
-  "status": "pending"
+  "status": "approved"
  },
  {
   "id": "ana8007190",
@@ -33,7 +33,8 @@
     }
    }
   },
-  "status": "pending"
+  "status": "applied",
+  "done_at": 1797801253
  },
  {
   "id": "ana8007191",
