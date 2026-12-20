@@ -138,7 +138,7 @@ def next_clean_window(vod, duration, state, cfg):
         return None
     a, b = maps[vod["id"]].pop(0)
     top = cfg.get("chunk_hours", 1.5) * 3600
-    if b - a > top:                      # long stretch: the rest waits for the next run
+    if b - a > top + 600:                    # long stretch: the rest waits for the next run
         maps[vod["id"]].insert(0, [int(a + top), b])
         b = a + top
     return a, b
