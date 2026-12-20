@@ -192,7 +192,7 @@ scheduled tasks list (claude.ai / Claude app), not in this repo. Times are Skopj
 | Task (id) | Schedule | What it does | Status |
 |---|---|---|---|
 | Clipper: Claude Director (`trig_01RRkJHrZHuaDKwRWjRyKkDj`) | 11:41 daily | Follows `agents/CLAUDE_DIRECTOR.md`: health check, fixes clear bugs, builds one owner-approved proposal a day, reports into Clip Studio → AI team, phone summary. | active (was the daily health check until 20 Dec) |
-| Clipper: Claude Strategist (see Claude's list) | Mondays 08:23 | Follows `agents/CLAUDE_STRATEGIST.md`: web research, account review, up to 5 proposals, weekly section in GROWTH_PLAN.md. | active (20 Dec) |
+| Clipper: Claude Strategist (`trig_01HWdJHkeJngt5mah5uNKsh9`) | Mondays 08:23 | Follows `agents/CLAUDE_STRATEGIST.md`: web research, account review, up to 5 proposals, weekly section in GROWTH_PLAN.md. | active (20 Dec) |
 | Clipper: backup post timer (`trig_01FZy2m8toXxB9mmDRKzatUG`) | hourly at :09, 13–23 and 00–01 | Same job as the Cloudflare posting timer (§4); switch it on only if that one stops. | paused 20 Dec (Cloudflare timer took over at 14:08) |
 
 The tasks from the owner's earlier Claude account (backup timer, two health checks, betting picks, Nightfield) ended
