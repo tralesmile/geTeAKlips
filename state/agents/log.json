@@ -147,6 +147,12 @@
   "at": 1797801271,
   "agent": "worker",
   "kind": "done",
-  "text": "handed to Claude 1: Add yt-dlp timeouts and duration limits · 1 waiting for your OK"
+  "text": "applied 1: Raise Ljatif clipping target to 10; handed to Claude 1: Fix whatif script generator pipeline · 2 waiting for your OK"
+ },
+ {
+  "at": 1797801291,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
