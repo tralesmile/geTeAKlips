@@ -252,7 +252,7 @@ def failed_runs():
     repo = os.environ.get("GITHUB_REPOSITORY", "tralesmile/geTeAKlips")
     if not tok:
         return []
-    since = (datetime.utcnow() - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    since = (datetime.now(ZoneInfo("UTC")) - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
     try:
         r = requests.get(f"https://api.github.com/repos/{repo}/actions/runs",
                          params={"per_page": 100, "created": f">={since}"},
@@ -583,13 +583,20 @@ def run_job(cfg, agent, job, d=None):
         ok = True
     except Exception as e:                     # one agent failing must not stop the others
         msg = f"{type(e).__name__}: {str(e)[:300]}"
+        if "quota" in msg or "429" in msg:
+            msg = "Gemini free quota used up for now; I'll try again in the next run. " + msg[:160]
         set_status(agent, "failed", summary=msg)
         log(agent, "fail", msg)
         log_error(f"agents/{agent}", msg)
         ok = False
     st = jload("status.json", {"agents": {}})
-    st.setdefault("done_today", {})
-    st["done_today"] = {today(): sorted(set((st["done_today"].get(today()) or []) + [f"{agent}/{job}"]))}
+    key = f"{agent}/{job}"
+    fails = (st.get("fails_today") or {}).get(today()) or {}
+    if not ok:
+        fails[key] = fails.get(key, 0) + 1
+    st["fails_today"] = {today(): fails}
+    if ok or fails[key] >= 3:                  # a failed job is retried by the next runs (max 3 tries a day)
+        st["done_today"] = {today(): sorted(set(((st.get("done_today") or {}).get(today()) or []) + [key]))}
     jsave("status.json", st)
     push(f"Agents: {agent} {'finished' if ok else 'failed'} {job}")
     return ok

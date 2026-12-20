@@ -229,7 +229,7 @@ Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedul
 | Mon 08:23 | ♟️ Claude Strategist | Claude task: weekly web research + proposals |
 
 - **No overlap:** all Gemini jobs run inside `agents.yml`, which allows one run at a time and does due jobs in
-  order; they finish before posting starts (13:07). A late start still runs (up to `catch_up_hours`, 6).
+  order; they finish before posting starts (13:07). A late start still runs (up to `catch_up_hours`, 6). A job that fails (for example Gemini quota used up) is tried again by the next runs, up to 3 times a day.
   Started by GitHub's schedule and by the Cloudflare timer (`jobsFor()`, hours 9–12), because GitHub skips schedules.
 - **Gemini keys:** the agents first use the keys saved in Clip Studio (API `/bot/keys`, header `X-Bot-Secret`;
   masked in logs), then the GitHub secrets, so they spare the bot's quota (`agents.prefer_studio_keys`).
