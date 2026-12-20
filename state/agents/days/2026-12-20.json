@@ -16,5 +16,35 @@
   "at": 1797800622,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
+ },
+ "ops": {
+  "health": "warning",
+  "summary": "Kai Cenat downloads timed out at 25 min, biciklom_whatif missed its script, and bakaprase queue is empty.",
+  "issues": [
+   {
+    "title": "Kai Cenat yt-dlp download timeout",
+    "cause": "yt-dlp hung for 25 minutes while fetching long streamer VODs",
+    "fix": "Add strict socket timeouts and download fragment limits to yt-dlp download commands",
+    "who": "claude"
+   },
+   {
+    "title": "biciklom_whatif missing script error",
+    "cause": "The toon video runner ran without receiving a generated whatif script",
+    "fix": "Fix script generation step to supply a script before rendering whatif videos",
+    "who": "claude"
+   },
+   {
+    "title": "carczarr_baka slot empty",
+    "cause": "bakaprase has 0 clips in queue",
+    "fix": "Fetch new clips for bakaprase to fill slot",
+    "who": "bot"
+   }
+  ],
+  "failed_jobs": [],
+  "agent": "ops",
+  "job": "check",
+  "at": 1797800667,
+  "task": "Resolve the 25-minute yt-dlp timeout on Kai Cenat clips and fix the missing script error on biciklom_whatif.",
+  "new_proposals": 2
  }
 }

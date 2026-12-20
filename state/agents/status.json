@@ -11,17 +11,21 @@
    "summary": "Balkan TikTok is flying on Ljatif drama (82k views); fixing Kai download timeouts and queuing more Ljatif clips."
   },
   "ops": {
-   "runs": 0,
-   "state": "working",
+   "runs": 1,
+   "state": "done",
    "task": "Resolve the 25-minute yt-dlp timeout on Kai Cenat clips and fix the missing script error on biciklom_whatif.",
    "job": "check",
-   "started_at": 1797800624
+   "started_at": 1797800624,
+   "finished_at": 1797800667,
+   "last_ok": 1797800667,
+   "summary": "Kai Cenat downloads timed out at 25 min, biciklom_whatif missed its script, and bakaprase queue is empty."
   }
  },
- "current": "ops",
- "updated": 1797800624,
+ "current": null,
+ "updated": 1797800667,
  "done_today": {
   "2026-12-20": [
+   "ops/check",
    "orchestrator/plan"
   ]
  }
