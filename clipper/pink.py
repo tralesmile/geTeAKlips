@@ -119,7 +119,9 @@ smešni momenti sa TV-a). Ovo je transkript iz emisije "Pinkove zvezde" \
 
 Izaberi do {n} najsmešnijih ili najdramatičnijih delova (svađa žirija, smešan \
 komentar, neočekivana reakcija, ludi nastup), svaki {min_s}-{max_s} sekundi, koji \
-se razumeju bez konteksta i ne preklapaju se. Ne biraj samo pevanje bez razgovora. \
+se razumeju bez konteksta i ne preklapaju se. Prednost: Desingerica, Karleuša i svađe ili \
+šale žirija (najgledanije). Ne biraj samo pevanje bez razgovora. Preskoči delove sa decom \
+(maloletnim takmičarima). \
 Ne ismevaj izgled ili telo takmičara; zezaj situaciju, žiri i reakcije. Bolje \
 manje dobrih nego više slabih.
 

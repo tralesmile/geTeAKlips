@@ -290,6 +290,13 @@ posting:
       priority: [pink]             # Pinkove Zvezde clips always first
       platforms: [instagram]
       times: ["20:07"]   # 1/day since 9 Dec; memes post at 13/16/18/22
+    maligangster:                  # Pinkove Zvezde clips only -> MaliGangster TikTok (owner, 20 Dec)
+      upload_user: tips            # its TikTok is connected to the "tips" Upload-Post profile
+      streamers: [pink]            # cut from episodes uploaded to pink-inbox, never other pages' videos
+      platforms: [tiktok]
+      times: ["15:07", "18:07", "21:07"]
+      approval: manual             # first clips wait for a tap in Clip Studio -> Queue; switch in Schedule
+      hashtags: "#pinkovezvezde #desingerica #karleusa #balkan #smesno"
     dom:                           # Biciklom: Dom + Clix (83% US viewers)
       # (Lacy removed 2 Dec: his clips got 2-5 views here; TikTok hid them)
       platforms: [tiktok]          # YouTube gets the daily Top 3 instead

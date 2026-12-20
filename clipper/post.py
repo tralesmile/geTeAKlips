@@ -299,7 +299,8 @@ def profiles(cfg):
                      "priority": p.get("priority", []),
                      "language": p.get("language", "sr"), "handle": p.get("handle", ""),
                      "series": p.get("series"),
-                     "approval": p.get("approval", "auto")}
+                     "approval": p.get("approval", "auto"),
+                     "hashtags": p.get("hashtags")}   # replaces the clip's own hashtags on this account
     if not out:  # old single-account config
         out[posting.get("upload_post_user", "default")] = {
             "platforms": posting.get("platforms", []), "times": posting.get("times", []),
@@ -509,6 +510,8 @@ def post_one(profile, acct, cfg, assets, turns):
     if meta_name in names:
         run(["gh", "release", "download", QUEUE_TAG, "-p", meta_name, "-D", WORK, "--clobber"])
         meta.update(json.loads((WORK / meta_name).read_text()))
+    if acct.get("hashtags"):
+        meta["tags"] = acct["hashtags"]
 
     blocked = turns.get(profile, {}).get("blocked", {})
     platforms = [p for p in acct["platforms"] if blocked.get(p, 0) < time.time()]

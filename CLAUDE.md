@@ -14,7 +14,8 @@ Read `ARCHITECTURE.md` first: it explains every part of the system. `GROWTH_PLAN
 - Put keys, tokens or secret values in code, commits, docs or chat. Keys go in GitHub secrets or the Clip Studio app.
 - Build TikTok browser automation or other ways around a platform's rules.
 - Add reality-show footage to any account other than yugoslovenko and the reality YouTube channel (the owner
-  asked for reality clips on 19 Dec 2026, knowing the copyright risk, and only there).
+  asked for reality clips on 19 Dec 2026, knowing the copyright risk, and only there). Exception (owner, 20 Dec):
+  MaliGangster TikTok gets Pinkove Zvezde clips, cut by us from episodes in `pink-inbox`.
 
 ## How to work here
 - Settings: `config.yaml` is the base, `studio.json` (written by the website) overrides it. If you add an overridable
