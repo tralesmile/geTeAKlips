@@ -20,6 +20,7 @@ from pathlib import Path
 import requests
 
 from . import analyze, edit
+from .llm import LLMError
 from .common import (log_error, make_thumb, switch, WORK, load_config, queued_clip_count, run, ytdlp_base)
 
 STATE = Path("state/pink.json")
@@ -139,7 +140,7 @@ Ako nema ničeg dovoljno dobrog, vrati {{"clips": []}}."""
 def ask_claude(cfg, prompt):
     for _ in range(3):
         from .llm import complete
-        text = complete(cfg, prompt, 12000)
+        text = complete(cfg, prompt, 32000)     # room for 30 clips + the model's thinking
         m = re.search(r"\{.*\}", text, re.S)
         if m:
             try:
@@ -259,6 +260,11 @@ def inbox(cfg, pcfg):
             made += clip_file(raw, Path(a["name"]).stem, "inbox:" + a["name"],
                               Path(a["name"]).stem, cfg, pcfg, n)
             raw.unlink(missing_ok=True)
+        except LLMError as e:          # AI down or out of quota: keep the upload, next run tries again
+            print(f"[pink] inbox {a['name']}: no AI now, keeping the file: {str(e)[:300]}", file=sys.stderr)
+            log_error("pinkove-zvezde", f"{a['name']}: no AI available, will try again next run")
+            (folder / a["name"]).unlink(missing_ok=True)
+            continue
         except Exception as e:
             print(f"[pink] inbox {a['name']} failed: {str(e)[:400]}", file=sys.stderr)
             log_error("pinkove-zvezde", e)

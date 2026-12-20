@@ -13,7 +13,7 @@ concurrency:
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300   # a full episode can give 30 clips
     steps:
       - uses: actions/checkout@v4
       - uses: denoland/setup-deno@v2   # YouTube needs a JS runtime for yt-dlp

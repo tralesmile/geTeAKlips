@@ -226,7 +226,7 @@ Same `post.yml` run; slots with `kind: memes` call `memes.make_and_post`, `kind:
 
 ### 5.5 Pinkove Zvezde
 YouTube blocks downloads from GitHub servers (cookies get flagged in ~2 days), so `pink.youtube: false`.
-The owner uploads an episode file to the `pink-inbox` release; `pink.py` clips it (up to `inbox_clips_max`),
+The owner uploads an episode file to the `pink-inbox` release; `pink.py` clips it (up to `inbox_clips_max`, 30; if the AI is down the file stays and the next run retries),
 slot `pink` posts them first (priority) at 20:07. Copyright risk: TV Pink footage — owner accepted it.
 
 ---
