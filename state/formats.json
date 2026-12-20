@@ -5,7 +5,10 @@
  "wyr_used": [
   "Free takeout delivery every day for life / 0 ping on every online game forever",
   "Sleep 4 hours and wake up fully rested / Eat whatever you want with zero weight gain",
-  "$5,000 passive income every single month / 1 million loyal YouTube subscribers"
+  "$5,000 passive income every single month / 1 million loyal YouTube subscribers",
+  "Free access to every video game forever / Instantly reach top rank in any game",
+  "Unlimited blazing fast Wi-Fi everywhere / All your device batteries never die",
+  "Teleport anywhere once a day / Rewind time by 5 minutes once a day"
  ],
  "story_used_sr": [
   "punac slava laž"
@@ -20,13 +23,15 @@
   "Baba i tehnologija",
   "dijaspora za božić"
  ],
- "toon_turn_carczarr_auto": 1,
+ "toon_turn_carczarr_auto": 2,
  "toon_used_auto": [
-  "Golf 2 legenda"
+  "Golf 2 legenda",
+  "Legenda Zastava 101"
  ],
- "toon_turn_yugo_toons": 2,
+ "toon_turn_yugo_toons": 3,
  "toon_used_vic": [
-  "punica-konac"
+  "punica-konac",
+  "amerika"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [

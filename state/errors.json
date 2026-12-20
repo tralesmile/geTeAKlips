@@ -1757,5 +1757,11 @@
   "source": "agents/orchestrator",
   "message": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr",
   "run": "50679595190"
+ },
+ {
+  "at": 1797804558,
+  "source": "post/carczarr_baka",
+  "message": "no clip waiting for this account's slot",
+  "run": "50686526067"
  }
 ]
