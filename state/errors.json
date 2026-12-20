@@ -1684,5 +1684,12 @@
   "source": "clips",
   "message": "clip 20261220001528_01_lux27_01a29073-9680-7060-bbe0-a6db5e85c093_0: download came back empty after retries",
   "run": "50557721687"
+ },
+ {
+  "at": 1797747252,
+  "source": "clips/kaicenat",
+  "message": "moment: command timed out after 25 min: yt-dlp",
+  "run": "50585610730",
+  "count": 2
  }
 ]
