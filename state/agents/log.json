@@ -40,5 +40,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "Balkan TikTok is flying on Ljatif drama (82k views); fixing Kai download timeouts and queuing more Ljatif clips."
+ },
+ {
+  "at": 1797800624,
+  "agent": "ops",
+  "kind": "start",
+  "text": "check: Resolve the 25-minute yt-dlp timeout on Kai Cenat clips and fix the missing script error on biciklom_whatif."
  }
 ]
