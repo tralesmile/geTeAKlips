@@ -1634,7 +1634,7 @@
   "request_id": "98f58246bc154cde931c465ef8fa8f9c",
   "direct": null,
   "likes": 2,
-  "views": 355
+  "views": 356
  },
  {
   "format": "chat",
@@ -1690,7 +1690,7 @@
   "request_id": "b48c1a1b8e8e488287e6936009cd277f",
   "direct": null,
   "likes": 4,
-  "views": 505
+  "views": 507
  },
  {
   "format": "chat",
@@ -1750,7 +1750,7 @@
   "request_id": "69c3a326d6134d7b9bc06519d44d3b73",
   "direct": null,
   "likes": 0,
-  "views": 104
+  "views": 107
  },
  {
   "format": "chat",
@@ -1795,7 +1795,7 @@
   "request_id": "ffbbce35e20e4a5ba3f1e84001e4a2de",
   "direct": null,
   "likes": 1,
-  "views": 274
+  "views": 275
  },
  {
   "format": "chat",
@@ -1864,7 +1864,7 @@
   "request_id": "4e57690b443c47929297f708270f71b1",
   "direct": null,
   "likes": 0,
-  "views": 66
+  "views": 72
  },
  {
   "format": "chat",
@@ -1905,7 +1905,7 @@
   "request_id": "5a028d06b25f4e5aa99eecc5e6540e47",
   "direct": null,
   "likes": 4,
-  "views": 213
+  "views": 219
  },
  {
   "format": "jokes",
@@ -1929,7 +1929,7 @@
   "request_id": "d417723176874a2a8c0ce45ea0d53399",
   "direct": null,
   "likes": 0,
-  "views": 60
+  "views": 67
  },
  {
   "format": "chat",
@@ -2011,7 +2011,7 @@
   "request_id": "340c544653e24f0bb6c87ff0a7545959",
   "direct": null,
   "likes": 0,
-  "views": 220
+  "views": 221
  },
  {
   "format": "breaking",
@@ -2031,7 +2031,7 @@
   "request_id": "082ca2e77049457cb770053b894c805d",
   "direct": null,
   "likes": 1,
-  "views": 229
+  "views": 258
  },
  {
   "format": "chat",
@@ -2074,28 +2074,8 @@
   "mode": "relatable",
   "posted_at": 1797770618,
   "request_id": "93920fabc45c4c9085be2b724ec3ff84",
-  "direct": null
- },
- {
-  "format": "jokes",
-  "topic": "kratki vicevi perica deda cale",
-  "label": "SMEHOTERAPIJA",
-  "text": "",
-  "title": "4 kratka vica za lepsi dan, treci me dokusurio",
-  "items": [],
-  "slides": [],
-  "chat": [],
-  "jokes": [
-   "Uciteljica pita Pericu:\n- Perice, kako se zove covek koji prica dok ga apsolutno niko ne slusa?\nPerica:\n- Nastavnik, uciteljice!",
-   "Zaustavlja saobracajac caleta:\n- Gospodine, vozili ste 80 tamo gde je ograniceno 50.\nCale:\n- Majstore, ako ovaj moj auto stvarno moze da razvije 80, evo poklanjam ti ga sa sve saobracajnom.",
-   "Doktor kaze dedi:\n- Morate pod hitno da izbacite so, masno i rakiju.\nDeda:\n- E moj doktore, lakse mi je da promenim lekara nego jelovnik.",
-   "Pita sin majku:\n- Mama, sta ima za rucak danas?\nMama:\n- Ono sto nadjes u frizideru.\nSin:\n- Tamo ima samo prazna tegla i sijalica!\nMama:\n- Onda ugasi to svetlo, ne trosi mi struju dzabe."
-  ],
-  "caption": "Prelistaj do kraja i javi koji je tvoj favorit. Deda je objasnio neka osnovna zivotna pravila. 😂 Koji te je najvise nasmejao?",
-  "comment": "Koji vic odnosi pobedu: 1, 2, 3 ili 4? Glasajte u komentarima 👇",
-  "mode": "vicevi",
-  "posted_at": 1797779644,
-  "request_id": "f92b26c6b3404123a2fc0bf3ba0649c5",
-  "direct": null
+  "direct": null,
+  "likes": 1,
+  "views": 193
  }
 ]
