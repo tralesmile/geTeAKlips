@@ -458,7 +458,7 @@ def post_direct(profile, acct, cfg, name, meta, platforms):
 def post_one(profile, acct, cfg, assets, turns):
     """Post this account's next clip. Returns True if something was posted."""
     dry = os.environ.get("DRY_RUN") == "1"
-    if acct.get("kind") in ("quiz", "wyr", "story", "toon"):   # original formats: make a fresh video
+    if acct.get("kind") in ("quiz", "wyr", "story", "toon", "chat"):   # original formats: make a fresh video
         if dry:
             test_plan(profile, acct, None, f"would make and post a new {acct['kind']} video")
             return False

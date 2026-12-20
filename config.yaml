@@ -200,14 +200,11 @@ posting:
       streamers: [delic, mireoriginal, ljatif, zile, lux27, genije]
       platforms: [tiktok]
       times: ["15:07", "17:07", "21:07"]   # 16-17h and 21-22h get the most views
-    kai:                           # Kai Cenat
-      platforms: [tiktok]          # YouTube gets the daily Top 3 instead
-      # best, steadiest account (550-900 views/post): 4/day since 2 Dec
-      times: ["13:07", "15:07", "18:07", "21:07"]
-      # Kai's YouTube Top 3 averages ~850 views (more than his TikToks), so the
-      # 15:07 clip also goes to MaloGaze YouTube as a Short (since 14 Dec)
-      # 18 Dec: Kai YouTube ~1,130 avg vs ~226 on TikTok, so 18:07 goes to YouTube too
-      time_platforms: {"15:07": [tiktok, youtube], "18:07": [tiktok, youtube]}
+    kai:                           # Kai Cenat -> MaloGaze YouTube only (+ the daily Top 3)
+      # 20 Dec (owner): Kai clips stopped on TikTok (median 227 views); there MaloGaze now makes
+      # original English videos: malogaze_whatif, malogaze_aita, malogaze_wyr = 4 a day
+      platforms: [youtube]         # ~1,310 median views
+      times: ["15:07", "18:07"]
     gta:                           # GTA 6 Top Moments (many streamers)
       platforms: [tiktok]
       # TikTok restricted this new account for posting too much (until Nov 30);
@@ -259,12 +256,12 @@ posting:
       handle: "@yugoslovenko"
       platforms: [instagram]
       times: ["14:07", "19:07", "23:07"]
-    biciklom_whatif:               # "What if…?" animated (English) -> Biciklom TikTok (US audience)
-      upload_user: dom
+    malogaze_whatif:               # "What if…?" animated (English) -> MaloGaze TikTok, its main genre
+      upload_user: kai             # (was biciklom_whatif on Biciklom until 20 Dec)
       kind: toon
       series: whatif
       platforms: [tiktok]
-      times: ["16:07", "23:07"]   # 10am + 5pm New York
+      times: ["18:07", "01:07"]   # noon + 7pm New York
     malogaze_aita:                 # animated "Am I wrong?" stories (English) -> MaloGaze TikTok
       upload_user: kai
       kind: toon

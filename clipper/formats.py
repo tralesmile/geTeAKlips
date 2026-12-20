@@ -381,7 +381,12 @@ def make_toon(cfg, acct, folder, state):
     return toons.make(cfg, acct, folder, state)
 
 
-MAKERS = {"quiz": make_quiz, "wyr": make_wyr, "story": make_story, "toon": make_toon}
+def make_chat(cfg, acct, folder, state):
+    from . import chats
+    return chats.make(cfg, acct, folder, state)
+
+
+MAKERS = {"quiz": make_quiz, "wyr": make_wyr, "story": make_story, "toon": make_toon, "chat": make_chat}
 
 
 # ── posting ────────────────────────────────────────────────────────────
@@ -452,7 +457,11 @@ def main():
     from .post import profiles
     cfg = load_config()
     slot = sys.argv[1]
-    acct = profiles(cfg)[slot]
+    if slot in ("chat_sr", "chat_en"):      # samples, not a posting slot
+        acct = {"kind": "chat", "language": slot[-2:]}
+        sys.argv.append("--render-only")
+    else:
+        acct = profiles(cfg)[slot]
     if "--render-only" in sys.argv:
         video, meta, _ = make(slot, acct, cfg)
         print(json.dumps(meta, ensure_ascii=False, indent=1))

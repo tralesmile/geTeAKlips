@@ -43,7 +43,7 @@ A **slot** (also called *profile* in code) is one posting account/role. Defined 
 |---|---|---|---|---|---|
 | `default` | carczarr IG + YouTube | best Balkan clips (Zile first) | Instagram; 17:07 also YouTube | `default` | 14:07 17:07 20:07 22:07 |
 | `balkan2` | carczarr TikTok | Balkan clips | TikTok | `default` | 15:07 17:07 21:07 |
-| `kai` | MaloGaze | Kai Cenat clips | TikTok; 15:07 + 18:07 also YouTube | `kai` | 13:07 15:07 18:07 21:07 |
+| `kai` | MaloGaze YouTube | Kai Cenat clips (TikTok stopped 20 Dec) + the daily Top 3 | YouTube | `kai` | 15:07 18:07 |
 | `gta` | @marlog2 | Balkan clips (main Balkan account) | TikTok | `gta` | 13:07 16:07 19:07 22:07 |
 | `dom` | Biciklom | Dom clips (83 % US audience) | TikTok | `dom` | 21:07 01:07 |
 | `tips` | yugoslovenko memes | original memes (`kind: memes`) | Instagram | `tips` | 13:07 16:07 18:07 22:07 |
@@ -55,7 +55,7 @@ A **slot** (also called *profile* in code) is one posting account/role. Defined 
 | `carczarr_auto` | carczarr | animated car videos in Serbian (`toon`/`auto`) | YouTube + TikTok; 23:07 also IG | `default` | 14:07 23:07 |
 | `carczarr_stabi` | carczarr YouTube | "Šta bi bilo kad bi…" (`toon`/`stabi`) | YouTube | `default` | 16:07 |
 | `yugo_toons` | yugoslovenko | animated vicevi + priče, recurring characters (`toon`/`vic`,`prica`) | Instagram | `tips` | 14:07 19:07 23:07 |
-| `biciklom_whatif` | Biciklom | "What if…?" (`toon`/`whatif`, en) | TikTok | `dom` | 16:07 23:07 |
+| `malogaze_whatif` | MaloGaze | "What if…?" (`toon`/`whatif`, en), main genre there | TikTok | `kai` | 18:07 01:07 |
 | `malogaze_aita` | MaloGaze | animated "Am I wrong?" stories (`toon`/`aita`, en) | TikTok | `kai` | 20:07 |
 | `malogaze_wyr` | MaloGaze | "Would you rather" (`kind: wyr`, en) | TikTok | `kai` | 23:07 |
 
@@ -118,6 +118,7 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 | `betting.py` | @tipsterko: AI with Google Search finds today's real fixtures, writes 3 safe tips + short analysis, renders a card, posts photo + Story; tracks results (state/betting.json). |
 | `pink.py` | Pinkove Zvezde: clips from episodes uploaded to the `pink-inbox` release (and links in `pink.videos`, which YouTube usually blocks from GitHub; stops retrying a link after 3 failures). |
 | `formats.py` | Original videos made from scratch: `quiz` (3 clues → countdown → reveal, AI fact-check pass), `wyr` (3 rounds, comment your picks), `story` (AI-written original story, free neural voice, word captions over gameplay; caption says it's fiction). Posts via Upload-Post (or direct Instagram), logs to posts.json. Test: `python -m clipper.formats <slot> --render-only`. Switch `formats`. |
+| `chats.py` | Chat stories (`kind: chat`, sr/en): AI writes an invented group chat and a second AI pass scores and corrects it (under 6/10 is not used), every person gets an own free edge-tts voice, our own phone design, pop sounds. No pictures. Samples: `formats-test.yml` with `chat_sr` / `chat_en`. No slot uses it yet. |
 | `toons.py` | Animated cartoon videos: AI script in 4–7 scenes (series `vic`, `prica`, `stabi`, `auto` in Serbian; `whatif`, `aita` in English; recurring characters Mujo, Haso, Perica, deda Mile, baba Stana), one AI picture per scene (Clip Studio API `/bot/image` = Cloudflare Workers AI FLUX, free daily allowance; Pollinations as backup), Orus voice, slow zooms, captions under the picture. Factual series get an AI fact-check pass. Look per series: cartoon (`vic`, `prica`), realistic photo (`stabi`, `auto`, `aita`), epic CGI (`whatif`). `vic` tells real jokes from `data/vicevi.json`. Max `formats.pictures_per_video` (4) new pictures per video: Cloudflare's free allowance is 10,000 "neurons"/day ≈ 40–80 pictures, then Pollinations (≈1 picture/15 s), then the previous picture is reused. |
 | `reality.py` | Reality-show & Balkan viral clips (owner's request 19 Dec): every clip run checks the TikTok pages in `reality.sources`, takes the fastest-rising fresh videos (views/hour, ≤72 h), cuts to ≤60 s, reframes with blur + slight zoom, adds an AI Serbian hook (no source text on the video, owner's choice), queues them as streamer `reality`. Slot `yugo_reality` posts each clip to yugoslovenko IG **and** the new reality YouTube channel (both on Upload-Post profile `tips`) at 15:07 17:07 21:07. TV footage: removals/strikes possible, kept off the other YouTube channels. Switch `reality`. Manual: `reality-now.yml`. |
 | `jokes.py` | Weekly (in `analysis.yml`): reads joke-of-the-day pages, AI keeps clean jokes, retells them in Serbian with the same punchline, adds them to `data/vicevi.json`. |
@@ -424,3 +425,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   each, automatic. Uploads are kept when the AI is down. Pinkove Zvezde subtitles switched from `small` to
   `large-v3-turbo`. Rule: every run that changes something updates the docs.
 - 20 Dec: the bot hides email addresses in job logs; the old posting logs that showed the owner's address were deleted.
+- 20 Dec: MaloGaze TikTok switched from Kai clips to original videos (2 "What if", 1 story, 1 would-you-rather a day); Kai
+  stays on YouTube. "What if" left Biciklom. Chat stories built (`chats.py`), waiting for the owner's OK to go live.

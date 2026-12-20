@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: "carczarr_quiz, carczarr_story, biciklom_story or malogaze_wyr"
+        description: "A slot (carczarr_quiz, malogaze_wyr...) or chat_sr / chat_en for a chat story sample"
         default: carczarr_quiz
       post:
         description: "1 = also post it now"
