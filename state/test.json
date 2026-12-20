@@ -1,42 +1,42 @@
 {
- "at": 1797788447,
+ "at": 1797795688,
  "plan": [
   {
    "profile": "default",
-   "clip": "20261220163342_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_75753.mp4",
+   "clip": "20261220111236_00_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
    "what": "would post to instagram",
-   "hook": "Koliko je Delić zaradio na lajvu?",
-   "caption": "Delić je zaradio milion dinara na maratonskom lajvu bez sekunde spavanja. Da li biste vi izdržali ovo?",
+   "hook": "Da li čituju protiv Mirea u igri?",
+   "caption": "Mire ispraznio ceo šaržer u protivnika i lik nije pao, neverovatna scena na strimu. Da li je ovo čit ili luda sreća?",
    "platforms": [
     "instagram"
    ]
   },
   {
    "profile": "balkan2",
-   "clip": "20261220164444_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_21275.mp4",
+   "clip": "20261220111236_00_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
    "what": "would post to tiktok",
-   "hook": "Da li je Mire ovo ozbiljno rekao?",
-   "caption": "Mire ostao bez teksta nakon ovoga! Šta se ovde zapravo desilo? 💀 #balkan #mire #smijeh",
+   "hook": "Da li čituju protiv Mirea u igri?",
+   "caption": "Mire ispraznio ceo šaržer u protivnika i lik nije pao, neverovatna scena na strimu. Da li je ovo čit ili luda sreća?",
    "platforms": [
     "tiktok"
    ]
   },
   {
    "profile": "kai",
-   "clip": "20261220161205_00_kaicenat_clip2750282683_36.mp4",
-   "what": "would post to tiktok",
-   "hook": "Kai Cenat went crazy on the mic",
-   "caption": "Kai Cenat completely loses his mind while playing GTA 6 on stream. Is this his best freestyle ever?",
+   "clip": "20261220181024_00_kaicenat_clip573193872_13.mp4",
+   "what": "would post to youtube",
+   "hook": "Kai Cenat panics during GTA 6",
+   "caption": "Kai Cenat scrambles for redemption after a close call in GTA 6. Would you have survived?",
    "platforms": [
-    "tiktok"
+    "youtube"
    ]
   },
   {
    "profile": "gta",
-   "clip": "20261220164444_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_21275.mp4",
+   "clip": "20261220013223_01_ljatif_01a2908c-0080-73db-b6e8-407996ae04a4_809.mp4",
    "what": "would post to tiktok",
-   "hook": "Da li je Mire ovo ozbiljno rekao?",
-   "caption": "Mire ostao bez teksta nakon ovoga! Šta se ovde zapravo desilo? 💀 #balkan #mire #smijeh",
+   "hook": "Ljatif odbrusio svima zbog loše statistike",
+   "caption": "Ljatif je podigao ton i objasnio saigračima kako stoje stvari sa statistikama u meču. Ko je ovde u pravu?",
    "platforms": [
     "tiktok"
    ]
@@ -113,7 +113,7 @@
    ]
   },
   {
-   "profile": "biciklom_whatif",
+   "profile": "malogaze_whatif",
    "clip": null,
    "what": "would make and post a new toon video",
    "hook": null,
@@ -155,10 +155,10 @@
   },
   {
    "profile": "pink",
-   "clip": "20261220152209_0_pink_videoplayback_685.mp4",
+   "clip": "20261220152314_1_pink_videoplayback_1097.mp4",
    "what": "would post to instagram",
-   "hook": "Kad pokušaš da objasniš žiriju da nije za 4 glasa",
-   "caption": "Ognjen sam protiv celog žirija! Da li je bio u pravu? 😅 #yugoslovenko #pinkovezvezde #smešno #balkanmemes",
+   "hook": "Kad Karleuša čita tekst narodnjaka u emisiji",
+   "caption": "Jelena Karleuša zatečena tekstom pesme! Šta vi kažete na ove stihove? 😳🎶 #yugoslovenko #karleusa #show",
    "platforms": [
     "instagram"
    ]
