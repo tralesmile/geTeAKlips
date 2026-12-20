@@ -1,5 +1,5 @@
 {
- "made_at": 1797800972,
+ "made_at": 1797800975,
  "made_local": "2026-12-20 22:09",
  "totals": {
   "views_7d": 124661,
@@ -439,6 +439,10 @@
   }
  ],
  "errors_24h": {
+  "ai": {
+   "count": 3,
+   "last": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\""
+  },
   "clips": {
    "count": 2,
    "last": "clip 20261220001528_01_lux27_01a29073-9680-7060-bbe0-a6db5e85c093_0: download came back empty after retries"
@@ -446,10 +450,6 @@
   "clips/kaicenat": {
    "count": 2,
    "last": "moment: command timed out after 25 min: yt-dlp"
-  },
-  "ai": {
-   "count": 2,
-   "last": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\""
   },
   "post/maligangster": {
    "count": 1,
@@ -460,6 +460,10 @@
    "last": "toon video: no whatif script passed"
   },
   "agents/researcher": {
+   "count": 1,
+   "last": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
+  },
+  "agents/creator": {
    "count": 1,
    "last": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
   }
