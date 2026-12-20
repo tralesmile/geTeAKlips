@@ -7,7 +7,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: pink-now
+  group: make-clips   # shared with make-clips.yml: both read pink-inbox, so never run at the same time
   cancel-in-progress: false
 
 jobs:
