@@ -94,17 +94,15 @@
   "new_proposals": 2
  },
  "worker": {
-  "summary": "applied 1: Raise Ljatif clipping target to 10; handed to Claude 1: Fix whatif script generator pipeline · 2 waiting for your OK",
-  "applied": [
-   "Raise Ljatif clipping target to 10"
-  ],
+  "summary": "handed to Claude 1: Add yt-dlp timeouts and duration limits · 1 waiting for your OK",
+  "applied": [],
   "handed_to_claude": [
-   "Fix whatif script generator pipeline"
+   "Add yt-dlp timeouts and duration limits"
   ],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1797801253,
+  "at": 1797801271,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  }

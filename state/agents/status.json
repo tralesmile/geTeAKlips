@@ -58,18 +58,18 @@
    "summary": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr"
   },
   "worker": {
-   "runs": 1,
-   "state": "working",
+   "runs": 2,
+   "state": "done",
    "task": "Apply what the owner approved.",
    "job": "apply",
    "started_at": 1797801269,
-   "finished_at": 1797800979,
-   "last_ok": 1797800979,
-   "summary": "nothing new approved · 4 waiting for your OK"
+   "finished_at": 1797801271,
+   "last_ok": 1797801271,
+   "summary": "handed to Claude 1: Add yt-dlp timeouts and duration limits · 1 waiting for your OK"
   }
  },
- "current": "worker",
- "updated": 1797801269,
+ "current": null,
+ "updated": 1797801271,
  "done_today": {
   "2026-12-20": [
    "analyst/analyze",

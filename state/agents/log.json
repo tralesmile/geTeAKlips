@@ -142,5 +142,11 @@
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
+ },
+ {
+  "at": 1797801271,
+  "agent": "worker",
+  "kind": "done",
+  "text": "handed to Claude 1: Add yt-dlp timeouts and duration limits · 1 waiting for your OK"
  }
 ]
