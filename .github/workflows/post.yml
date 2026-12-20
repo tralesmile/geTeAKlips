@@ -40,6 +40,8 @@ jobs:
     timeout-minutes: 90   # the 23:07 slot makes up to 4 videos of ~20 min each; 40 min cut it off (19 Dec)
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # a run that waited in line must see what the run before it posted
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
