@@ -1,5 +1,5 @@
 {
- "updated": 1797790722,
+ "updated": 1797794200,
  "clips": [
   {
    "name": "20261219081308_00_kaicenat_v2962301983_2033.mp4",
@@ -324,19 +324,6 @@
    "title": "Zile otkrio kako prilazi devojkama kad popije",
    "caption": "Zile je bez dlake na jeziku otkrio sta radi kad popije koju vise u gradu. Ko je gori od njega kad se napije?",
    "layout": "split",
-   "duration": null
-  },
-  {
-   "name": "20261220152209_0_pink_videoplayback_685.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152209_0_pink_videoplayback_685.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152209_0_pink_videoplayback_685.mp4",
-   "made_at": 1797780191,
-   "hook": "Kad pokušaš da objasniš žiriju da nije za 4 glasa",
-   "title": "Ognjen protiv žirija",
-   "caption": "Ognjen sam protiv celog žirija! Da li je bio u pravu? 😅 #yugoslovenko #pinkovezvezde #smešno #balkanmemes",
-   "layout": "irl",
    "duration": null
   },
   {
@@ -882,6 +869,19 @@
    "hook": "Kai Cenat panics during GTA 6",
    "title": "Kai Cenat Begs For Redemption in GTA 6",
    "caption": "Kai Cenat scrambles for redemption after a close call in GTA 6. Would you have survived?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261220182053_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_70353.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220182053_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_70353.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220182053_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_70353.mp4",
+   "made_at": 1797790936,
+   "hook": "Delić poludeo zbog nepravde na turniru",
+   "title": "Delić poludeo zbog timova na turniru",
+   "caption": "Delić u šoku kad je video ko mu je u timu dok rivali dobijaju pro igrače. Da li je ovo namešteno protiv njega?",
    "layout": "irl",
    "duration": null
   }
