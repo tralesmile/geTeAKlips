@@ -56,10 +56,17 @@
    "started_at": 1797800973,
    "finished_at": 1797800976,
    "summary": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr"
+  },
+  "worker": {
+   "runs": 0,
+   "state": "working",
+   "task": "Apply what the owner approved.",
+   "job": "apply",
+   "started_at": 1797800977
   }
  },
- "current": null,
- "updated": 1797800976,
+ "current": "worker",
+ "updated": 1797800977,
  "done_today": {
   "2026-12-20": [
    "analyst/analyze",
