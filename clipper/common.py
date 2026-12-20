@@ -176,6 +176,8 @@ def queued_clip_count(streamer=None, max_age_hours=None):
 
 def log_error(source, message, **extra):
     """Record a problem in state/errors.json (shown in Clip Studio). Never raises."""
+    from . import hide_emails
+    message = hide_emails(str(message))          # state/errors.json is public
     try:
         import time as _t
         path = ROOT / "state" / "errors.json"

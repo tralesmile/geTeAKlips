@@ -105,6 +105,7 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 
 | Module | What it does |
 |---|---|
+| `__init__.py` | Runs before every module: hides email addresses in everything the bot prints (`hide_emails`), because job logs of a public repo are public. `log_error` uses it too. |
 | `common.py` | Config loading (`load_config` = config.yaml + `apply_studio` overrides), switches (`switch(name)`), `run()` with timeouts, yt-dlp base args, release-queue helpers, `log_error()` → state/errors.json, `make_thumb()`, `deep_merge()`. |
 | `llm.py` | **Every AI call goes through `complete(cfg, prompt, max_tokens, search=0)`**. Order from `llm.order` (default gemini → claude). Gemini keys from `GEMINI_API_KEYS` (comma/space list) + `GEMINI_API_KEY` + `GEMINI_API_KEY_2..9`; rotates on 429, waits 35 s once for per-minute limits; a key out of daily quota is skipped only for that model (free quotas are per model), so the next model is still tried; a model that doesn't answer (5 min timeout, connection error) also moves on to the next model, with a 2 min limit; `search>0` adds Google Search grounding. Models from `llm.gemini_models` (default gemini-3.8-flash, 3.6-flash, 3.5-flash-lite). Raises `LLMError` when all fail. |
 | `make.py` | Clip run: list new VODs per streamer (yt-dlp), skip paused streamers, transcribe (faster-whisper), ask AI for moments (`analyze.py`), cut with `edit.py`, upload mp4 + json + jpg thumbnail to the `queue` release. Starts with a quick AI check (aborts if AI is down), 100-minute budget, backfills older stream parts. Hook A/B test: with probability `hook_ab_share` uses the AI's second hook (`hook_b`). |
@@ -422,3 +423,4 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   Claude health check. New TikTok MaliGangster (`maligangster`): Pinkove Zvezde from uploaded episodes, up to 30 clips
   each, automatic. Uploads are kept when the AI is down. Pinkove Zvezde subtitles switched from `small` to
   `large-v3-turbo`. Rule: every run that changes something updates the docs.
+- 20 Dec: the bot hides email addresses in job logs; the old posting logs that showed the owner's address were deleted.
