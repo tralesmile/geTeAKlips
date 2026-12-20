@@ -1,21 +1,5 @@
 [
  {
-  "name": "20261124231212_02_lacy_clip3363934047_16.mp4",
-  "request_id": "fc80082e5b194ab582cd9321f996e198",
-  "posted_at": 1795612360,
-  "streamer": "lacy",
-  "hook": "Lacy grinds 30 hours for this",
-  "title": "Lacy Unlocks the Luc\u00eda Shower After 30 Hours in GTA 6",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "links": {}
- },
- {
   "name": "20261125105912_01_kaicenat_v2939504732_17403.mp4",
   "request_id": "158646b0bd7f4970b42e77e0245cce4f",
   "posted_at": 1795615931,
@@ -6454,6 +6438,25 @@
   "recycled_from": null,
   "profile": null,
   "user": null,
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261220013223_01_ljatif_01a2908c-0080-73db-b6e8-407996ae04a4_809.mp4",
+  "request_id": "ebf8ed896dc64a66b52b700fa122b700",
+  "posted_at": 1797801092,
+  "streamer": "ljatif",
+  "hook": "Ljatif odbrusio svima zbog lo\u0161e statistike",
+  "title": "Ljatif brutalno odbrusio ekipi zbog statistike!",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "gta",
+  "user": "gta",
   "direct": null,
   "links": {}
  }
