@@ -1,19 +1,6 @@
 {
- "updated": 1797732622,
+ "updated": 1797753504,
  "clips": [
-  {
-   "name": "20261218162746_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218162746_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261218162746_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
-   "made_at": 1797611313,
-   "hook": "Kako je fejk kanal pokrao preglede?",
-   "title": "Genije u šoku zbog lažnog Baka Praseta!",
-   "caption": "Genije nije mogao da veruje kako lažni Baka Prase kanal uzima stotine hiljada pregleda na foru! Šta vi mislite o ovome?",
-   "layout": "irl",
-   "duration": null
-  },
   {
    "name": "20261218202521_01_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_14130.mp4",
    "streamer": "zile",
@@ -388,6 +375,45 @@
    "hook": "Ljatif odbrusio svima zbog loše statistike",
    "title": "Ljatif brutalno odbrusio ekipi zbog statistike!",
    "caption": "Ljatif je podigao ton i objasnio saigračima kako stoje stvari sa statistikama u meču. Ko je ovde u pravu?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261220021128_r_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_25157.mp4",
+   "streamer": "zile",
+   "thumb": null,
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220021128_r_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_25157.mp4",
+   "made_at": 1797732690,
+   "hook": "Koliko je plena Zile upravo ukrao?",
+   "title": "Zile ukrao sav plen i 800 hiljada keša",
+   "caption": "Zile otvorio gepek rivala i izvukao brdo zlatnih ključeva i 800k čistog keša! Da li je ovo najveći plen do sad?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261220061425_02_kaicenat_v2963722820_1023.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220061425_02_kaicenat_v2963722820_1023.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220061425_02_kaicenat_v2963722820_1023.mp4",
+   "made_at": 1797747326,
+   "hook": "Kai Cenat loses it during GTA 6",
+   "title": "Kai Cenat's Insane Reaction in GTA 6",
+   "caption": "Kai Cenat completely loses it with a massive reaction while playing GTA 6! Would you have reacted like this too?",
+   "layout": "gameplay",
+   "duration": null
+  },
+  {
+   "name": "20261220061541_r_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
+   "streamer": "genije",
+   "thumb": null,
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220061541_r_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
+   "made_at": 1797747343,
+   "hook": "Genije odbrusio svima koji traže pare",
+   "title": "Genije pobesneo zbog privatnog života i para!",
+   "caption": "Genije objasnio gledaocima situaciju oko privatnog života i poručio da slobodno refundiraju sve pare! Ko je u pravu?",
    "layout": "split",
    "duration": null
   }
