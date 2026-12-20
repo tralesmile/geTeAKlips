@@ -1,0 +1,36 @@
+name: Test subtitles
+
+# Compares speech models on waiting Serbian clips (words + time needed). Posts and changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: "Space-separated faster-whisper models"
+        default: "small medium large-v3-turbo"
+      streamer:
+        description: "Which clips to test (pink, zile, ...)"
+        default: "pink"
+      count:
+        description: "How many clips"
+        default: "3"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+      - name: Compare
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODELS: ${{ inputs.models }}
+          STREAMER: ${{ inputs.streamer }}
+          COUNT: ${{ inputs.count }}
+        run: python -m clipper.speechtest
