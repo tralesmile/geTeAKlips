@@ -295,7 +295,7 @@ posting:
       streamers: [pink]            # cut from episodes uploaded to pink-inbox, never other pages' videos
       platforms: [tiktok]
       times: ["15:07", "18:07", "21:07"]
-      approval: manual             # first clips wait for a tap in Clip Studio -> Queue; switch in Schedule
+      approval: auto               # fully automatic (owner, 20 Dec)
       hashtags: "#pinkovezvezde #desingerica #karleusa #balkan #smesno"
     dom:                           # Biciklom: Dom + Clix (83% US viewers)
       # (Lacy removed 2 Dec: his clips got 2-5 views here; TikTok hid them)

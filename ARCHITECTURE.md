@@ -48,7 +48,7 @@ A **slot** (also called *profile* in code) is one posting account/role. Defined 
 | `dom` | Biciklom | Dom clips (83 % US audience) | TikTok | `dom` | 21:07 01:07 |
 | `tips` | yugoslovenko memes | original memes (`kind: memes`) | Instagram | `tips` | 13:07 16:07 18:07 22:07 |
 | `pink` | yugoslovenko Reels | Pinkove Zvezde first, else Balkan clips | Instagram | `tips` | 20:07 |
-| `maligangster` | MaliGangster TikTok | Pinkove Zvezde only, cut from `pink-inbox` episodes (shares them with `pink`); manual approval at first; own `hashtags` | TikTok | `tips` | 15:07 18:07 21:07 |
+| `maligangster` | MaliGangster TikTok | Pinkove Zvezde only, cut from `pink-inbox` episodes (shares them with `pink`); fully automatic; own `hashtags` | TikTok | `tips` | 15:07 18:07 21:07 |
 | `gtatips` | @tipsterko | football tips (`kind: betting`) | Instagram | `gta` | 13:07 16:07 19:07 |
 | `carczarr_quiz` | carczarr YouTube | football quiz "Pogodi igrača" (`kind: quiz`, sr) | YouTube | `default` | 19:07 |
 | `carczarr_story` | carczarr IG | animated Balkan story (`kind: toon`, series `prica`) | Instagram | `default` | 13:07 18:07 |
