@@ -2077,5 +2077,44 @@
   "direct": null,
   "likes": 1,
   "views": 193
+ },
+ {
+  "format": "chat",
+  "topic": "poslednja sarma u serpi",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Ima u frizideru jos jedna sarma, ko ce da je pojede da ne stoji bezveze"
+   },
+   {
+    "from": "Ćale",
+    "text": "Ja sam sit od rucka, neka deca"
+   },
+   {
+    "from": "Brat",
+    "text": "Ja sam malopre jeo, ne mogu stvarno"
+   },
+   {
+    "from": "Ja",
+    "text": "Sto je niko nece, dobra je bila"
+   },
+   {
+    "from": "Mama",
+    "text": "Zato sto onaj ko pojede poslednju mora da opere serpu"
+   }
+  ],
+  "jokes": [],
+  "caption": "Ta jedna sarma stoji u frižideru tri dana i svi je zaobilaze kao minu. Ko kod vas u kući uvek izvuče deblji kraj i pere šerpu? 😂🧽",
+  "comment": "Da li biste radije ostavili sarmu da propadne ili oprali masnu šerpu? 1️⃣ ili 2️⃣",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797786738,
+  "request_id": "0d01f0b51e164f5492cefb01a45d976f",
+  "direct": null
  }
 ]
