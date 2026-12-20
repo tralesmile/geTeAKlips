@@ -19,10 +19,17 @@
    "finished_at": 1797800667,
    "last_ok": 1797800667,
    "summary": "Kai Cenat downloads timed out at 25 min, biciklom_whatif missed its script, and bakaprase queue is empty."
+  },
+  "analyst": {
+   "runs": 0,
+   "state": "working",
+   "task": "Analyse why Ljatif drama clips massively outperformed Genije and Zile this week to pinpoint winning clip traits.",
+   "job": "analyze",
+   "started_at": 1797800669
   }
  },
- "current": null,
- "updated": 1797800667,
+ "current": "analyst",
+ "updated": 1797800669,
  "done_today": {
   "2026-12-20": [
    "ops/check",
