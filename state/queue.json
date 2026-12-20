@@ -1,5 +1,5 @@
 {
- "updated": 1797771324,
+ "updated": 1797773086,
  "clips": [
   {
    "name": "20261219012456_00_mireoriginal_01a28a0e-51e0-76ff-b796-d830c41011f3_24020.mp4",
@@ -340,19 +340,6 @@
    "duration": null
   },
   {
-   "name": "20261220021128_r_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_25157.mp4",
-   "streamer": "zile",
-   "thumb": null,
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220021128_r_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_25157.mp4",
-   "made_at": 1797732690,
-   "hook": "Koliko je plena Zile upravo ukrao?",
-   "title": "Zile ukrao sav plen i 800 hiljada keša",
-   "caption": "Zile otvorio gepek rivala i izvukao brdo zlatnih ključeva i 800k čistog keša! Da li je ovo najveći plen do sad?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261220061541_r_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
    "streamer": "genije",
    "thumb": null,
@@ -402,6 +389,32 @@
    "title": "Kai Cenat's Unhinged Reaction On Stream | GTA 6",
    "caption": "Kai Cenat goes completely insane during his GTA 6 stream session. Did anyone else get jump scared by this reaction?",
    "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261220125822_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_30371.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220125822_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_30371.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220125822_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_30371.mp4",
+   "made_at": 1797771573,
+   "hook": "Ko je ovoliko iznervirao Genija?",
+   "title": "Genije POBESNEO na druga zbog poruka na Diskordu!",
+   "caption": "Genije loses his mind during an intense Discord argument live on stream. Who was actually right here?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261220125822_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_30371.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220125822_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_30371.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220125822_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_30371.mp4",
+   "made_at": 1797771655,
+   "hook": "Zašto Genije više ne može da izdrži?",
+   "title": "Genije PUKAO nakon 27 dana maratonskog strima!",
+   "caption": "Genije admits he is completely burned out after 27 days of non-stop streaming. Could you survive this marathon?",
+   "layout": "split",
    "duration": null
   }
  ]
