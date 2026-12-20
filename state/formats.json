@@ -17,18 +17,22 @@
  "toon_turn_carczarr_story": 2,
  "toon_used_prica": [
   "zima yugo slava",
-  "Baba i tehnologija"
+  "Baba i tehnologija",
+  "dijaspora za božić"
  ],
  "toon_turn_carczarr_auto": 1,
  "toon_used_auto": [
   "Golf 2 legenda"
  ],
- "toon_turn_yugo_toons": 1,
+ "toon_turn_yugo_toons": 2,
  "toon_used_vic": [
   "punica-konac"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
   "Zabrana rakije Balkan"
+ ],
+ "quiz_used": [
+  "Goran Pandev"
  ]
 }

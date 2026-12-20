@@ -1,5 +1,5 @@
 {
- "updated": 1797788447,
+ "updated": 1797790722,
  "clips": [
   {
    "name": "20261219081308_00_kaicenat_v2962301983_2033.mp4",
@@ -860,19 +860,6 @@
    "duration": null
   },
   {
-   "name": "20261220164444_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_21275.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220164444_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_21275.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220164444_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_21275.mp4",
-   "made_at": 1797785212,
-   "hook": "Da li je Mire ovo ozbiljno rekao?",
-   "title": "Mire ostao u šoku nakon ove izjave",
-   "caption": "Mire ostao bez teksta nakon ovoga! Šta se ovde zapravo desilo? 💀 #balkan #mire #smijeh",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261220164855_00_reality_7721383147140631841_60.mp4",
    "streamer": "reality",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220164855_00_reality_7721383147140631841_60.jpg",
@@ -884,6 +871,19 @@
    "caption": "Ovaj neočekivani trenutak iz IDJ Show-a iznenadio je sve u studiju. Šta vi mislite o ovom potezu?",
    "layout": "reality",
    "duration": 60
+  },
+  {
+   "name": "20261220181024_00_kaicenat_clip573193872_13.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220181024_00_kaicenat_clip573193872_13.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220181024_00_kaicenat_clip573193872_13.mp4",
+   "made_at": 1797790281,
+   "hook": "Kai Cenat panics during GTA 6",
+   "title": "Kai Cenat Begs For Redemption in GTA 6",
+   "caption": "Kai Cenat scrambles for redemption after a close call in GTA 6. Would you have survived?",
+   "layout": "irl",
+   "duration": null
   }
  ]
 }

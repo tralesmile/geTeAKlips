@@ -1248,6 +1248,28 @@
    "id": "1797779816",
    "date": "2026-12-20",
    "direct": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Deportivo",
+   "away": "Real Madrid",
+   "kickoff": "21:00",
+   "tip": "2",
+   "tip_name": "Pobeda gostiju",
+   "confidence": 4,
+   "reasons": [
+    "Real Madrid u odličnoj formi sa 4 pobede i 1 remijem.",
+    "Kvote jasno pokazuju kraljevski klub kao velikog favorita.",
+    "Real ima sjajan učinak od 13 pobeda ove sezone u ligi."
+   ],
+   "caption": "Real Madrid večeras gostuje Deportivu sa jasnim ciljem da nastavi šampionsku trku i potvrdi dominaciju. Kraljevići su u sjajnoj formi i sve osim pobede bilo bi veliko iznenađenje. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://www.laliga.com",
+    "https://www.realmadrid.com"
+   ],
+   "id": "1797790275",
+   "date": "2026-12-20",
+   "direct": null
   }
  ]
 }
