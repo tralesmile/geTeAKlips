@@ -1,22 +1,22 @@
 {
- "at": 1797795688,
+ "at": 1797797296,
  "plan": [
-  {
-   "profile": "default",
-   "clip": "20261220111236_00_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
-   "what": "would post to instagram",
-   "hook": "Da li čituju protiv Mirea u igri?",
-   "caption": "Mire ispraznio ceo šaržer u protivnika i lik nije pao, neverovatna scena na strimu. Da li je ovo čit ili luda sreća?",
-   "platforms": [
-    "instagram"
-   ]
-  },
   {
    "profile": "balkan2",
    "clip": "20261220111236_00_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
    "what": "would post to tiktok",
    "hook": "Da li čituju protiv Mirea u igri?",
    "caption": "Mire ispraznio ceo šaržer u protivnika i lik nije pao, neverovatna scena na strimu. Da li je ovo čit ili luda sreća?",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "carczarr_baka",
+   "clip": null,
+   "what": "no clip waiting",
+   "hook": null,
+   "caption": null,
    "platforms": [
     "tiktok"
    ]
@@ -62,16 +62,6 @@
    ]
   },
   {
-   "profile": "carczarr_quiz",
-   "clip": null,
-   "what": "would make and post a new quiz video",
-   "hook": null,
-   "caption": null,
-   "platforms": [
-    "youtube"
-   ]
-  },
-  {
    "profile": "carczarr_story",
    "clip": null,
    "what": "would make and post a new toon video",
@@ -88,18 +78,7 @@
    "hook": null,
    "caption": null,
    "platforms": [
-    "youtube",
-    "tiktok"
-   ]
-  },
-  {
-   "profile": "carczarr_stabi",
-   "clip": null,
-   "what": "would make and post a new toon video",
-   "hook": null,
-   "caption": null,
-   "platforms": [
-    "youtube"
+    "instagram"
    ]
   },
   {
@@ -145,22 +124,11 @@
   {
    "profile": "yugo_reality",
    "clip": "20261220164855_00_reality_7721383147140631841_60.mp4",
-   "what": "would post to instagram, youtube",
+   "what": "would post to youtube",
    "hook": "Niko nije očekivao ovaj potez",
    "caption": "Ovaj neočekivani trenutak iz IDJ Show-a iznenadio je sve u studiju. Šta vi mislite o ovom potezu?",
    "platforms": [
-    "instagram",
     "youtube"
-   ]
-  },
-  {
-   "profile": "pink",
-   "clip": "20261220152314_1_pink_videoplayback_1097.mp4",
-   "what": "would post to instagram",
-   "hook": "Kad Karleuša čita tekst narodnjaka u emisiji",
-   "caption": "Jelena Karleuša zatečena tekstom pesme! Šta vi kažete na ove stihove? 😳🎶 #yugoslovenko #karleusa #show",
-   "platforms": [
-    "instagram"
    ]
   },
   {
