@@ -44,20 +44,26 @@ def kick_fix(url):
     return ["--downloader-args", "ffmpeg_i:-extension_picky 0"] if "kick.com" in url else []
 
 
-def _download(cmd, find, tries=3):
+def _download(cmd, find, tries=3, timeout=None):
     """Run yt-dlp until it writes a non-empty file. Kick sometimes hands out a
     playlist that ffmpeg can't seek in ("Output file is empty, nothing was
     encoded") and a fresh request usually gets a working one."""
     for attempt in range(1, tries + 1):
         for f in find():
             f.unlink(missing_ok=True)
-        run(cmd)
+        run(cmd, timeout=timeout)
         files = [f for f in find() if f.stat().st_size > 20_000]
         if files:
             return files[0]
         print(f"download came back empty (try {attempt}/{tries})", file=sys.stderr)
         time.sleep(5 * attempt)
     raise RuntimeError("download came back empty after retries")
+
+
+def section_timeout(start, end):
+    """Short pieces finish in a minute or two. Twitch recordings that aren't closed yet
+    can make ffmpeg wait forever (20 Dec: 2 x 25 min lost), so give up sooner on those."""
+    return 480 if end - start <= 600 else None   # None = the normal limit in common.run
 
 
 def download_audio(url, start, end, folder):
@@ -68,7 +74,8 @@ def download_audio(url, start, end, folder):
     cmd = ytdlp_base() + kick_fix(url) + ts + ["-f", "bestaudio/worst",
                         "--download-sections", f"*{start:.0f}-{end:.0f}",
                         "-o", str(folder / "audio.%(ext)s"), url]
-    return _download(cmd, lambda: list(folder.glob("audio.*")))
+    return _download(cmd, lambda: list(folder.glob("audio.*")),
+                     timeout=section_timeout(start, end))
 
 
 def download_section(url, start, end, dst):
@@ -78,7 +85,8 @@ def download_section(url, start, end, dst):
         "--force-keyframes-at-cuts", "--merge-output-format", "mp4",
         "-o", str(dst), url]
     try:
-        return _download(cmd, lambda: [dst] if dst.exists() else [])
+        return _download(cmd, lambda: [dst] if dst.exists() else [],
+                         timeout=section_timeout(start, end))
     except RuntimeError as e:
         if "kick.com" not in url or "came back empty" not in str(e):
             raise
@@ -280,9 +288,12 @@ def clip_popular(streamer, need, state, cfg):
     fresh = [m for m in moments if m["key"] not in done and not overlaps(m, windows)]
     print(f"{streamer['name']}: {len(moments)} popular moments, {len(fresh)} new")
     made = 0
+    stuck = set()   # streams whose download hung in this run
     for i, m in enumerate(fresh[: cfg.get("moments_per_run", 5)]):
         if made >= need:
             break
+        if m["vod"] in stuck:     # not marked as done, so the next run tries it again
+            continue
         if overlaps(m, windows):  # same moment as one clipped earlier in this run
             continue
         print(f"== {streamer['name']} popular ({m['source']}, score {m['score']:.0f}): "
@@ -295,6 +306,8 @@ def clip_popular(streamer, need, state, cfg):
         except Exception as e:
             print(f"moment failed: {str(e)[:300]}", file=sys.stderr)
             log_error(f"clips/{streamer['name']}", f"moment: {e}")
+            if "timed out after" in str(e):
+                stuck.add(m["vod"])
             if api_failure(e):
                 continue  # try this moment again next run
         state["moments_done"] = (state["moments_done"] + [m["key"]])[-500:]
