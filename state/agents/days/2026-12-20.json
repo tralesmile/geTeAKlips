@@ -92,5 +92,16 @@
   "at": 1797800719,
   "task": "Analyse why Ljatif drama clips massively outperformed Genije and Zile this week to pinpoint winning clip traits.",
   "new_proposals": 2
+ },
+ "worker": {
+  "summary": "nothing new approved · 4 waiting for your OK",
+  "applied": [],
+  "handed_to_claude": [],
+  "rejected": [],
+  "agent": "worker",
+  "job": "apply",
+  "at": 1797800979,
+  "task": "Apply what the owner approved.",
+  "new_proposals": 0
  }
 }

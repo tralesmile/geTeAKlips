@@ -1,5 +1,5 @@
 {
- "made_at": 1797800975,
+ "made_at": 1797800979,
  "made_local": "2026-12-20 22:09",
  "totals": {
   "views_7d": 124661,
@@ -440,7 +440,7 @@
  ],
  "errors_24h": {
   "ai": {
-   "count": 3,
+   "count": 4,
    "last": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\""
   },
   "clips": {
@@ -464,6 +464,10 @@
    "last": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
   },
   "agents/creator": {
+   "count": 1,
+   "last": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
+  },
+  "agents/designer": {
    "count": 1,
    "last": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
   }
