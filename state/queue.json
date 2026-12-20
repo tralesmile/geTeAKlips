@@ -1,5 +1,5 @@
 {
- "updated": 1797721824,
+ "updated": 1797725479,
  "clips": [
   {
    "name": "20261218162746_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
@@ -116,19 +116,6 @@
    "title": "Kai Cenat almost gets scammed playing GTA 6",
    "caption": "Kai Cenat almost gets scammed in GTA 6 and realizes it immediately. Would you have caught that?",
    "layout": "irl",
-   "duration": null
-  },
-  {
-   "name": "20261219082845_01_dom_01a24e3d-9f18-716e-8c89-c676f483856f_7069.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219082845_01_dom_01a24e3d-9f18-716e-8c89-c676f483856f_7069.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219082845_01_dom_01a24e3d-9f18-716e-8c89-c676f483856f_7069.mp4",
-   "made_at": 1797669021,
-   "hook": "How did Dom fall for this trap?",
-   "title": "Dom gets ambushed during GTA 6 mission",
-   "caption": "Dom thought this GTA 6 mission target was light until everything went wrong. Have you done this mission yet?",
-   "layout": "split",
    "duration": null
   },
   {
@@ -325,6 +312,58 @@
    "caption": "Mateja je pokazao potpunu dominaciju čim je počela nova igra. Da li mislite da će pobediti u ovom izazovu?",
    "layout": "reality",
    "duration": 60
+  },
+  {
+   "name": "20261219232011_00_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219232011_00_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219232011_00_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.mp4",
+   "made_at": 1797722502,
+   "hook": "Zile doživeo nervni slom na strimu",
+   "title": "Zile poludeo kada su ga rejdovali",
+   "caption": "Zile nije mogao da veruje da su ga protivnici upravo rejdovali! Da li je njegova reakcija opravdana?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261219232011_01_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219232011_01_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219232011_01_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.mp4",
+   "made_at": 1797722601,
+   "hook": "Kako je Zile uopšte preživeo ovo?",
+   "title": "Zile mamuran ide sam na dvojicu",
+   "caption": "Zile rešio da ide sam protiv dvojice i to potpuno mamuran! Ko ovde izvlači deblji kraj?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261219233058_00_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219233058_00_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219233058_00_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.mp4",
+   "made_at": 1797723119,
+   "hook": "Zile podivljao jer su ga opljačkali",
+   "title": "Zile izgubio živce kad je saznao za pljačku",
+   "caption": "Zile doživeo nervni slom usred strima kad je shvatio šta se desilo sa bazom! Da li je reakcija opravdana?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261219233058_01_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219233058_01_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261219233058_01_zile_01a28eaf-5910-7300-8d39-2c7840116b91_23483.mp4",
+   "made_at": 1797723189,
+   "hook": "Zile mamuran krenuo na dvojicu",
+   "title": "Zile mamuran rešio da ide sam na dvojicu",
+   "caption": "Zile mamuran upao u okršaj i pozvao dvojicu na ferku usred partije! Kako biste vi prošli u ovoj situaciji?",
+   "layout": "split",
+   "duration": null
   }
  ]
 }
