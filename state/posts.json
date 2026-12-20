@@ -1,52 +1,5 @@
 [
  {
-  "name": "20261124111548_01_dom_01a1f7ca-9c08-754c-a1c8-8e0ae1d416ba_0.mp4",
-  "request_id": "3749887cc1874038a3f598baeadfd2df",
-  "posted_at": 1795554781,
-  "streamer": "dom",
-  "hook": "Dom did NOT mean to do that",
-  "title": "Dom Accidentally Shoots Pimple the Dog | GTA 6 Fail",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
-  "name": "20261124201128_00_lacy_clip1973319648_0.mp4",
-  "request_id": "4182ee080e9745b3a1dfc5763ba27f43",
-  "posted_at": 1795558396,
-  "streamer": "lacy",
-  "hook": "Lacy gets begged for meat in GTA 6",
-  "title": "Lacy Gets Hit Up By a Beggar for Meat in GTA 6",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube",
-   "x"
-  ],
-  "links": {}
- },
- {
-  "name": "20261125045738_00_clix_clip2025833403_19.mp4",
-  "request_id": "114b3fa28db942a5b64cb8e726033cb4",
-  "posted_at": 1795608770,
-  "streamer": "clix",
-  "hook": "Clix did NOT expect that in GTA 6",
-  "title": "Clix Gets a Wild Surprise in GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
   "name": "20261124231212_02_lacy_clip3363934047_16.mp4",
   "request_id": "fc80082e5b194ab582cd9321f996e198",
   "posted_at": 1795612360,
@@ -6425,6 +6378,63 @@
   "recycled_from": null,
   "profile": "pink",
   "user": "tips",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261220111236_00_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
+  "request_id": "1b984bdd211a4583a2b7b3def761df99",
+  "posted_at": 1797797475,
+  "streamer": "mireoriginal",
+  "hook": "Da li \u010dituju protiv Mirea u igri?",
+  "title": "Mire izgubio \u017eivce zbog nemogu\u0107eg kill-a",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261220153003_9_pink_videoplayback_2996.mp4",
+  "request_id": "ba6dbfcbcccd40ba8e466d06394e508a",
+  "posted_at": 1797797574,
+  "streamer": "pink",
+  "hook": "Kad ti Karleu\u0161a ka\u017ee da si vokalni Terminator",
+  "title": "Vokalni Terminator",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261219082845_02_dom_01a24e3d-9f18-716e-8c89-c676f483856f_7069.mp4",
+  "request_id": "0ff9540f50b84be396bd9f2d788a9a6d",
+  "posted_at": 1797797660,
+  "streamer": "dom",
+  "hook": "Can Dom survive GTA 6 without ammo?",
+  "title": "Dom gets attacked by dogs with no ammo in GTA 6",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "dom",
+  "user": "dom",
   "direct": null,
   "links": {}
  },
