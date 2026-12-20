@@ -9,6 +9,7 @@ import shutil
 import sys
 import time
 from pathlib import Path
+from urllib.parse import urljoin
 
 import requests
 
@@ -76,7 +77,61 @@ def download_section(url, start, end, dst):
         "--download-sections", f"*{start:.1f}-{end:.1f}",
         "--force-keyframes-at-cuts", "--merge-output-format", "mp4",
         "-o", str(dst), url]
-    return _download(cmd, lambda: [dst] if dst.exists() else [])
+    try:
+        return _download(cmd, lambda: [dst] if dst.exists() else [])
+    except RuntimeError as e:
+        if "kick.com" not in url or "came back empty" not in str(e):
+            raise
+        print("Kick stream starts with an inserted part; cutting from its playlist instead", file=sys.stderr)
+        return download_kick_section(url, start, end, dst)
+
+
+def trim_playlist(text, base, start, end, margin=12):
+    """Keep only the HLS segments around start..end. Returns (playlist, seconds skipped)."""
+    head, segs, tags, pos, part = [], [], [], 0.0, 0
+    for line in (x.strip() for x in text.splitlines()):
+        if not line or line == "#EXT-X-ENDLIST":
+            continue
+        if not line.startswith("#"):
+            dur = next(float(t[8:].split(",")[0]) for t in tags if t.startswith("#EXTINF:"))
+            segs.append((pos, pos + dur, part, tags + [urljoin(base, line)]))
+            pos, tags = pos + dur, []
+        elif line == "#EXT-X-DISCONTINUITY":
+            part += 1
+        elif line.startswith(("#EXTM3U", "#EXT-X-VERSION", "#EXT-X-TARGETDURATION", "#EXT-X-MEDIA-SEQUENCE",
+                              "#EXT-X-PLAYLIST-TYPE", "#EXT-X-INDEPENDENT")):
+            head.append(line)
+        else:
+            tags.append(line)
+    keep = [s for s in segs if s[1] > start - margin and s[0] < end + margin]
+    # never mix two parts: each has its own clock. Use the part the clip ends in.
+    last = [s for s in keep if s[0] < end]
+    if not last:
+        raise RuntimeError("clip is outside the Kick playlist")
+    keep = [s for s in keep if s[2] == last[-1][2]]
+    return "\n".join(head + [x for s in keep for x in s[3]] + ["#EXT-X-ENDLIST", ""]), keep[0][0]
+
+
+def download_kick_section(url, start, end, dst):
+    """Some Kick VODs start with a short inserted part whose clock differs from the stream's
+    (always the case for lux27, Dec 2026). ffmpeg then seeks to the wrong time and writes an
+    empty file. Cut from a playlist with only the needed segments, which has one clock."""
+    link = run(ytdlp_base() + ["-f", "b[height<=1080]/b", "-g", url], capture=True).strip().splitlines()[0]
+    r = requests.get(link, timeout=60)
+    r.raise_for_status()
+    text, skipped = trim_playlist(r.text, r.url, start, end)
+    m3u8 = dst.with_suffix(".m3u8")
+    m3u8.write_text(text)
+    try:
+        run(["ffmpeg", "-y", "-v", "error", "-protocol_whitelist", "file,crypto,data,http,https,tcp,tls",
+             "-allowed_extensions", "ALL", "-extension_picky", "0", "-ss", f"{max(start - skipped, 0):.2f}",
+             "-i", m3u8, "-t", f"{end - max(start, skipped):.2f}", "-c:v", "libx264", "-preset", "veryfast",
+             "-crf", "18", "-c:a", "aac", "-b:a", "160k", dst], timeout=600)
+    finally:
+        m3u8.unlink(missing_ok=True)
+    if not dst.exists() or dst.stat().st_size < 20_000:
+        raise RuntimeError("download came back empty after retries (playlist cut too)")
+    return dst
 
 
 def lang_cfg(cfg, streamer):

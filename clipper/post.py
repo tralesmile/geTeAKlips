@@ -592,6 +592,11 @@ def main():
         print("posting is switched off in Clip Studio")
         write_queue_index()
         return
+    # Posting times are judged by when the run STARTED: making one video can take 20 min, and
+    # the last accounts of a busy slot (23:07 has four) must not miss their window (19 Dec)
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    began = datetime.now(ZoneInfo(cfg["posting"].get("timezone", "UTC")))
     force = os.environ.get("FORCE_POST") == "1" or dry
     only = os.environ.get("POST_PROFILE", "").strip()
     turns = load_turns()
@@ -600,15 +605,15 @@ def main():
     for profile, acct in profiles(cfg).items():
         if only and profile != only:
             continue
-        if not force and not in_window(acct["times"], cfg):
-            if acct.get("extra_times") and in_window(acct["extra_times"], cfg):
+        if not force and not in_window(acct["times"], cfg, began):
+            if acct.get("extra_times") and in_window(acct["extra_times"], cfg, began):
                 acct = dict(acct, platforms=acct["extra_platforms"], mirror=None)
                 print(f"[{profile}] extra slot: {', '.join(acct['platforms'])} only")
             else:
                 print(f"[{profile}] not this account's posting time; skipping")
                 continue
         for t, plats in (acct.get("time_platforms") or {}).items():
-            if in_window([t], cfg) and not dry:
+            if in_window([t], cfg, began) and not dry:
                 acct = dict(acct, platforms=list(plats))
                 print(f"[{profile}] {t} slot: {', '.join(plats)}")
         last_at = turns.get(profile, {}).get("at", 0)

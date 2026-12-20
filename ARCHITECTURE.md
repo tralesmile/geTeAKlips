@@ -203,10 +203,12 @@ Related, inside the repo (not Claude): `health-check.yml` sends the phone health
 ### 5.1 Clip making
 `make.py` → for each non-paused streamer below its `queue_target`: newest unprocessed VOD (state/processed.json)
 → download audio/video (yt-dlp, timeouts 1500 s) → faster-whisper transcript (Serbian for `language: sr`)
-→ AI picks moments → `edit.py` renders each → upload to `queue`. AI failure = "retry later", never a crash loop.
+→ AI picks moments → `edit.py` renders each → upload to `queue`. Kick VODs that start with a short inserted part
+(own clock, e.g. every lux27 stream) make ffmpeg write an empty file; `download_kick_section` then cuts from a trimmed
+playlist. AI failure = "retry later", never a crash loop.
 
 ### 5.2 Posting
-`post.yml` hourly → `post.py` checks every slot: due now? paused? approval mode (`approval: manual` → only clips approved
+`post.yml` hourly → `post.py` checks every slot: due when this run started? paused? approval mode (`approval: manual` → only clips approved
 in the website)? Picks a clip and posts. Direct accounts (studio.json `direct`) first; Upload-Post for the rest and as
 backup. After posting: log to state/posts.json, copy to `posted`, delete from `queue`, ntfy push.
 Switches can stop everything (see §6.2).
