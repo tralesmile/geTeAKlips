@@ -1,12 +1,184 @@
 {
- "at": 1797780625,
+ "at": 1797788447,
  "plan": [
   {
-   "profile": "maligangster",
-   "clip": "20261220152911_8_pink_videoplayback_2859.mp4",
+   "profile": "default",
+   "clip": "20261220163342_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_75753.mp4",
+   "what": "would post to instagram",
+   "hook": "Koliko je Delić zaradio na lajvu?",
+   "caption": "Delić je zaradio milion dinara na maratonskom lajvu bez sekunde spavanja. Da li biste vi izdržali ovo?",
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "balkan2",
+   "clip": "20261220164444_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_21275.mp4",
    "what": "would post to tiktok",
-   "hook": "Kad iskoristiš TV termin da kupiš auto",
-   "caption": "Bosanac pozdravlja Mariju i traži auto u programu uživo! Kakav car! 🚗🎶",
+   "hook": "Da li je Mire ovo ozbiljno rekao?",
+   "caption": "Mire ostao bez teksta nakon ovoga! Šta se ovde zapravo desilo? 💀 #balkan #mire #smijeh",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "kai",
+   "clip": "20261220161205_00_kaicenat_clip2750282683_36.mp4",
+   "what": "would post to tiktok",
+   "hook": "Kai Cenat went crazy on the mic",
+   "caption": "Kai Cenat completely loses his mind while playing GTA 6 on stream. Is this his best freestyle ever?",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "gta",
+   "clip": "20261220164444_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_21275.mp4",
+   "what": "would post to tiktok",
+   "hook": "Da li je Mire ovo ozbiljno rekao?",
+   "caption": "Mire ostao bez teksta nakon ovoga! Šta se ovde zapravo desilo? 💀 #balkan #mire #smijeh",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "tips",
+   "clip": null,
+   "what": "would make and post a new memes image",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "gtatips",
+   "clip": null,
+   "what": "would make and post a new betting image",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "carczarr_quiz",
+   "clip": null,
+   "what": "would make and post a new quiz video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "youtube"
+   ]
+  },
+  {
+   "profile": "carczarr_story",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "carczarr_auto",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "youtube",
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "carczarr_stabi",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "youtube"
+   ]
+  },
+  {
+   "profile": "yugo_toons",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "biciklom_whatif",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "malogaze_aita",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "malogaze_wyr",
+   "clip": null,
+   "what": "would make and post a new wyr video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "yugo_reality",
+   "clip": "20261220164855_00_reality_7721383147140631841_60.mp4",
+   "what": "would post to instagram, youtube",
+   "hook": "Niko nije očekivao ovaj potez",
+   "caption": "Ovaj neočekivani trenutak iz IDJ Show-a iznenadio je sve u studiju. Šta vi mislite o ovom potezu?",
+   "platforms": [
+    "instagram",
+    "youtube"
+   ]
+  },
+  {
+   "profile": "pink",
+   "clip": "20261220152209_0_pink_videoplayback_685.mp4",
+   "what": "would post to instagram",
+   "hook": "Kad pokušaš da objasniš žiriju da nije za 4 glasa",
+   "caption": "Ognjen sam protiv celog žirija! Da li je bio u pravu? 😅 #yugoslovenko #pinkovezvezde #smešno #balkanmemes",
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "maligangster",
+   "clip": "20261220153003_9_pink_videoplayback_2996.mp4",
+   "what": "would post to tiktok",
+   "hook": "Kad ti Karleuša kaže da si vokalni Terminator",
+   "caption": "Karleuša objašnjava šta je Terminator sa emocijom! 🤖🎤",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "dom",
+   "clip": "20261219082845_02_dom_01a24e3d-9f18-716e-8c89-c676f483856f_7069.mp4",
+   "what": "would post to tiktok",
+   "hook": "Can Dom survive GTA 6 without ammo?",
+   "caption": "Dom found himself stuck on a GTA 6 island with zero ammo and guard dogs everywhere. What would you do?",
    "platforms": [
     "tiktok"
    ]
