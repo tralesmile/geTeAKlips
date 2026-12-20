@@ -1,8 +1,9 @@
 {
   "_note": "Changed by the Clip Studio website. Overrides config.yaml.",
   "labels": {
-    "default": "carczarr (Balkan IG + YouTube)",
+    "default": "carczarr (Balkan clips IG + YouTube, stopped)",
     "balkan2": "carczarr TikTok (Balkan #2)",
+    "carczarr_baka": "carczarr TikTok (Baka Prase test)",
     "kai": "MaloGaze YouTube (Kai Cenat)",
     "dom": "Biciklom (Dom)",
     "gta": "@marlog2 (Balkan TikTok)",
@@ -12,13 +13,13 @@
     "carczarr_quiz": "carczarr YouTube (football quiz)",
     "carczarr_story": "carczarr IG (animated Balkan stories)",
     "malogaze_wyr": "MaloGaze TikTok (would you rather)",
-    "carczarr_auto": "carczarr cars (YT + TikTok)",
+    "carczarr_auto": "carczarr IG (car videos)",
     "carczarr_stabi": "carczarr YouTube (Šta bi bilo)",
     "yugo_toons": "yugoslovenko (animated vicevi & priče)",
     "malogaze_whatif": "MaloGaze TikTok (What if…?)",
     "malogaze_aita": "MaloGaze TikTok (animated stories)",
     "maligangster": "MaliGangster TikTok (Pinkove Zvezde)",
-    "yugo_reality": "yugoslovenko + reality YouTube"
+    "yugo_reality": "Reality YouTube"
   },
   "profiles": {},
   "streamers": {}

@@ -148,6 +148,20 @@ streamers:
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
     notify: false
+  - name: bakaprase             # 20 Dec: most-watched Serbian streamer; 14-post test on carczarr TikTok only
+    profile: carczarr_baka
+    url: https://kick.com/bakaprase/videos
+    credit: "Baka Prase"
+    language: sr
+    whisper_model: base
+    queue_target: 3
+    clips_per_vod: 5           # more picks, because casino moments are thrown away
+    skip_gambling: true        # he also streams slots: those clips are never made (clipper/gambling.py)
+    focus: "(ONLY just chatting, IRL, calls, stories, arguments, jokes and drama about people or money; NEVER
+      slots, casino, betting, bonuses, spins, deposits or any talk about gambling)"
+    tag: ""
+    tags: "#bakaprase #balkan #srbija #kick #smesno"
+    notify: false
 
 # Only look at the newest N VODs of each channel.
 look_back_vods: 2
@@ -190,6 +204,9 @@ posting:
   profiles:
     default:                       # carczarr Instagram + YouTube: best Balkan clips (since 14 Dec; Lacy got 118 avg on IG)
       # TikTok dropped 6 Dec: carczarr's TikTok is 94% Macedonian -> Balkan account (balkan2)
+      # 20 Dec (owner): stopped. Instagram stops recommending pages that mostly repost clips (median 169
+      # views here), and the YouTube Shorts got 0-6 views. @marlog2 and carczarr TikTok keep these streamers.
+      paused: true
       streamers: [zile, ljatif, delic, mireoriginal, genije, lux27]
       platforms: [instagram]
       times: ["14:07", "17:07", "20:07", "22:07"]   # 23:07 got the weakest views
@@ -200,6 +217,10 @@ posting:
       streamers: [delic, mireoriginal, ljatif, zile, lux27, genije]
       platforms: [tiktok]
       times: ["15:07", "17:07", "21:07"]   # 16-17h and 21-22h get the most views
+    carczarr_baka:                 # Baka Prase test (20 Dec) -> carczarr TikTok, instead of the car videos there
+      upload_user: default
+      platforms: [tiktok]
+      times: ["19:07", "23:07"]
     kai:                           # Kai Cenat -> MaloGaze YouTube only (+ the daily Top 3)
       # 20 Dec (owner): Kai clips stopped on TikTok (median 227 views); there MaloGaze now makes
       # original English videos: malogaze_whatif, malogaze_aita, malogaze_wyr = 4 a day
@@ -225,6 +246,7 @@ posting:
       kind: quiz
       language: sr
       handle: "@carczarr"
+      paused: true                 # 20 Dec (owner): carczarr YouTube paused, 0-6 views per video
       platforms: [youtube]
       times: ["19:07"]             # (12:07 never ran: posting runs start at 13:07)
     carczarr_story:                # animated Balkan story (cartoon, Orus voice) -> carczarr Instagram
@@ -239,14 +261,14 @@ posting:
       kind: toon
       series: auto
       handle: "@carczarr"
-      platforms: [youtube, tiktok]
-      times: ["14:07", "23:07"]
-      time_platforms: {"23:07": [youtube, tiktok, instagram]}
+      platforms: [instagram]       # 20 Dec (owner): no longer on YouTube (2 views) and TikTok (65 views)
+      times: ["23:07"]
     carczarr_stabi:                # "Šta bi bilo kad bi…" animated (Serbian) -> carczarr YouTube
       upload_user: default
       kind: toon
       series: stabi
       handle: "@carczarr"
+      paused: true                 # 20 Dec (owner): carczarr YouTube paused
       platforms: [youtube]
       times: ["16:07"]
     yugo_toons:                    # animated Balkan jokes + stories with recurring characters -> yugoslovenko
@@ -278,9 +300,10 @@ posting:
     yugo_reality:                  # reality-show + Balkan viral clips (clipper/reality.py) -> yugoslovenko
       upload_user: tips            # IG + the new reality YouTube channel (both on the "tips" profile)
       streamers: [reality]
-      platforms: [instagram, youtube]   # same clip on both (owner, 19 Dec)
+      platforms: [youtube]         # 20 Dec (owner): off Instagram, reposts can cost the page its recommendations
       times: ["15:07", "17:07", "21:07"]
     pink:                          # Pinkove Zvezde clips -> Yugoslovenko IG (Reels)
+      paused: true                 # 20 Dec (owner): yugoslovenko only posts its own memes and animated jokes
       upload_user: tips
       # Pinkove Zvezde (inbox) first; when there's none, Balkan Kick streamer clips
       streamers: [pink, delic, mireoriginal, ljatif, zile, lux27, genije]

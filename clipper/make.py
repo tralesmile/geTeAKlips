@@ -213,6 +213,13 @@ def render_clip(streamer, url, c, folder, base, cfg):
     try:
         raw = download_section(url, c["start"], c["end"], folder / f"{base}_raw.mp4")
         words = clip_words(raw, cfg, streamer)
+        if streamer.get("skip_gambling"):
+            from . import gambling
+            said = gambling.words(c["hook"], c.get("title"), c.get("caption"), " ".join(w[2].strip() for w in words))
+            if said or gambling.on_screen(raw, c["end"] - c["start"], cfg):
+                print(f"clip {base} skipped: gambling ({said or 'on screen'})")
+                raw.unlink(missing_ok=True)
+                return 0
         peak = c["peak"] - c["start"] if c.get("peak") else None
         out, layout = edit.render(raw, folder / f"{base}.mp4", words, c["hook"], credit,
                                   peak=peak, facecam=streamer.get("facecam"),

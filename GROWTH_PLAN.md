@@ -2,6 +2,8 @@
 
 > Written 19 Dec 2026 from web research + our own 7-day stats. Owner: tralesmile.
 > Read with `ARCHITECTURE.md` (how the system works) and `CLAUDE.md` (rules).
+> **Update 20 Dec (owner):** chat stories rejected; section 3 is partly replaced by the 20 Dec entry in ARCHITECTURE.md §12.
+> Focus is now real Balkan clips on TikTok, original memes on Instagram. Baka Prase test: judge after 14 posts.
 > Review this plan on **2 Jan 2027** and **16 Jan 2027** with fresh numbers; update the tables.
 
 ---
