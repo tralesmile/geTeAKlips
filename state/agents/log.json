@@ -138,15 +138,9 @@
   "text": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr"
  },
  {
-  "at": 1797801252,
+  "at": 1797801269,
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
- },
- {
-  "at": 1797801253,
-  "agent": "worker",
-  "kind": "done",
-  "text": "applied 1: Raise Ljatif clipping target to 10; handed to Claude 1: Fix whatif script generator pipeline · 2 waiting for your OK"
  }
 ]
