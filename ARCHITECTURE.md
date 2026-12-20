@@ -183,7 +183,7 @@ scheduled tasks list (claude.ai / Claude app), not in this repo. Times are Skopj
 | Task (id) | Schedule | What it does | Status |
 |---|---|---|---|
 | Clipper: daily health check + fixes (`trig_01RRkJHrZHuaDKwRWjRyKkDj`) | 11:41 daily | Checks the last 24 h (runs, errors, missed posts, queue), fixes clear code bugs and pushes to `main`, sends the owner a summary. | active (20 Dec) |
-| Clipper: backup post timer (`trig_01FZy2m8toXxB9mmDRKzatUG`) | hourly at :09, 13–23 and 00–01 | Temporary bridge, same job as the Cloudflare posting timer (§4). | to be switched off once the Cloudflare timer has proven itself |
+| Clipper: backup post timer (`trig_01FZy2m8toXxB9mmDRKzatUG`) | hourly at :09, 13–23 and 00–01 | Same job as the Cloudflare posting timer (§4); switch it on only if that one stops. | paused 20 Dec (Cloudflare timer took over at 14:08) |
 
 The tasks from the owner's earlier Claude account (backup timer, two health checks, betting picks, Nightfield) ended
 when that account expired (20 Dec 2026); the two tasks above replace the clipper ones.
