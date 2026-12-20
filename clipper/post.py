@@ -512,6 +512,8 @@ def post_one(profile, acct, cfg, assets, turns):
         meta.update(json.loads((WORK / meta_name).read_text()))
     if acct.get("hashtags"):
         meta["tags"] = acct["hashtags"]
+        # the AI sometimes writes another page's hashtags (#yugoslovenko) into the caption itself
+        meta["caption"] = re.sub(r"\s*#\w+", "", meta.get("caption") or "").strip()
 
     blocked = turns.get(profile, {}).get("blocked", {})
     platforms = [p for p in acct["platforms"] if blocked.get(p, 0) < time.time()]
