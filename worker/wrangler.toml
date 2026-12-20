@@ -5,7 +5,10 @@ main = "src/index.js"
 compatibility_date = "2026-11-01"
 
 [triggers]
-crons = ["17 3 * * *"]   # daily: refresh Instagram tokens before they expire
+crons = [
+  "17 3 * * *",   # daily: refresh Instagram tokens before they expire
+  "8 * * * *",    # hourly: posting timer (TIMER_CRON in src/index.js)
+]
 
 # KV namespace for connected-account tokens; the deploy workflow creates it and fills the id
 # Workers AI (free daily allowance): pictures for the AI story videos

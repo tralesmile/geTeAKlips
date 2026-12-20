@@ -136,10 +136,11 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 
 ## 4. Workflows (`.github/workflows/`)
 
-Cron times are UTC (Skopje = UTC+1 in winter). GitHub may delay scheduled runs; a backup
-scheduled task outside GitHub (Claude scheduled task, "CRON_TZ=Europe/Skopje 9 0-3,13-23 * * *")
-dispatches `post.yml` and `compile.yml` every hour as a safety net — the scripts' own time windows
-decide whether anything is actually due, so extra runs are harmless.
+Cron times are UTC (Skopje = UTC+1 in winter). GitHub often skips or delays its own schedules, so the Clip Studio
+API (Cloudflare) has an hourly **posting timer** at :08, 12:00–01:59 Skopje. It starts `post.yml` every hour,
+`make-clips.yml` in odd hours and `compile.yml` at 21, 22 and 23 (`jobsFor()` in `worker/src/index.js`). The scripts'
+own time windows decide whether anything is actually due, so extra runs are harmless. The last start and its result
+are in KV `cfg:timer`, shown as `timer` in the API's `/status`.
 
 | Workflow | Schedule | Runs |
 |---|---|---|
@@ -181,11 +182,11 @@ scheduled tasks list (claude.ai / Claude app), not in this repo. Times are Skopj
 
 | Task (id) | Schedule | What it does | Status |
 |---|---|---|---|
-| GTA clipper: backup post timer (`trig_01TUGpjjXuAb5CWaHBTBeLqB`) | hourly at :09, 00–03 and 13–23 | Dispatches `post.yml`, `make-clips.yml` and `compile.yml` in case GitHub skips or delays its own schedules. No code changes. Extra runs are harmless: the bot checks its own posting windows. | active |
-| GTA clipper health check + fixes (`trig_01WpycegntvFmXfu8qctKMou`) | 11:53 and 23:53 | Reads recent workflow runs, logs, queue and post results; fixes clear code bugs and pushes to `main`; reports to phone and email. | active — **instructions date from 22 Nov and are outdated** (GTA campaign era) |
-| GTA clipper health check + fixes (`trig_013CAh1nPEM23t9ByKTrCXVq`) | 11:53 and 23:53 | Older duplicate of the above (21 Nov; assumes Upload-Post free plan, Claude picking clips, 4 fixed post times). | active — **duplicate, outdated** |
-| Daily safe betting picks (`trig_01HeknwbDrJ4FYuTntcNM5eM`) | 07:35 | Researched accumulator (~2.00 odds) emailed to the owner. Not part of this repo. | switched off |
-| Nightfield: hourly build and push (`trig_0152tn25fAvi5SBJSTypyDMn`) | hourly | Builds the owner's other project (tralesmile/Nightfield). Not part of this repo. | switched off |
+| Clipper: daily health check + fixes (`trig_01RRkJHrZHuaDKwRWjRyKkDj`) | 11:41 daily | Checks the last 24 h (runs, errors, missed posts, queue), fixes clear code bugs and pushes to `main`, sends the owner a summary. | active (20 Dec) |
+| Clipper: backup post timer (`trig_01FZy2m8toXxB9mmDRKzatUG`) | hourly at :09, 13–23 and 00–01 | Temporary bridge, same job as the Cloudflare posting timer (§4). | to be switched off once the Cloudflare timer has proven itself |
+
+The tasks from the owner's earlier Claude account (backup timer, two health checks, betting picks, Nightfield) ended
+when that account expired (20 Dec 2026); the two tasks above replace the clipper ones.
 
 Related, inside the repo (not Claude): `health-check.yml` sends the phone health report (10:47 and 22:47 UTC);
 `clipper/analysis.py` writes the twice-weekly AI report.
@@ -320,9 +321,10 @@ Edits made in the website take effect at the next run of each job.
 | `/status` | What the API has configured (booleans, ids, callback URLs, users). |
 | `/users` (PUT) | Who may sign in (KV list added to `ALLOWED_USERS`). |
 
-KV namespace `TOKENS`: `acct:<id>` (connected accounts), `cfg:gemini`, `cfg:github`, `cfg:users`.
+KV namespace `TOKENS`: `acct:<id>` (connected accounts), `cfg:gemini`, `cfg:github`, `cfg:users`, `cfg:timer` (last timer start).
 Vars in `worker/wrangler.toml`: `REPO`, `APP_URL`, `ALLOWED_USERS`, `IG_APP_ID`, `IG_CONFIG_ID`.
-Daily cron refreshes old-style Instagram tokens.
+Two crons (must match `worker/wrangler.toml`): daily 03:17 UTC refreshes old-style Instagram tokens; hourly at :08 is the
+posting timer (§4), which uses the same GitHub token as `/gh`.
 
 ### 8.3 Meta app (Instagram direct)
 Meta app **Clip Studio** (App ID 1472860917679608), use case "Manage messaging & content on Instagram",

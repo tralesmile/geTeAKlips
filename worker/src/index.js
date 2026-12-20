@@ -11,6 +11,7 @@
  *  /ai                           Ask AI through the saved Gemini keys (rotates on quota)
  *  /status                       what is configured (booleans, ids, callback URLs, users) — never secret values
  *  /users                        who may sign in (added to ALLOWED_USERS, kept in KV)
+ *  (cron, hourly at :08)         posting timer: starts post / make-clips / compile on GitHub
  *
  * Full documentation: ARCHITECTURE.md §8 in the repo.
  *
@@ -257,6 +258,7 @@ async function handle(req, env) {
       google_app: has("GOOGLE_CLIENT_ID") && has("GOOGLE_CLIENT_SECRET"),
       gemini_keys: (await geminiKeys(env)).length, gemini_saved_in_app: saved.length, gemini_from_github: String(env.GEMINI_KEYS || "").split(/[\s,]+/).filter(Boolean).length,
       users: await allowedUsers(env), users_fixed: String(env.ALLOWED_USERS || "").split(",").map(s => s.trim()).filter(Boolean),
+      timer: await env.TOKENS.get("cfg:timer", "json"),   // last hourly start: time + result per job
       repo: env.REPO, app_url: env.APP_URL, accounts: (await listAccounts(env)).length,
       callbacks: { github: self + "/auth/callback", instagram: self + "/connect/instagram/callback", youtube: self + "/connect/youtube/callback" },
     });
@@ -281,13 +283,47 @@ async function handle(req, env) {
   return json({ error: "not found" }, 404);
 }
 
+/* ---------- posting timer (GitHub often skips its own schedules) ----------
+ * Runs every hour at :08 and starts the jobs that may be due. The jobs check their own
+ * posting times, so an extra start is harmless. Hours are Skopje time (summer time included). */
+const TIMER_CRON = "8 * * * *";           // must match wrangler.toml
+function jobsFor(date) {
+  const h = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", hour: "2-digit", hourCycle: "h23" }).format(date));
+  if (h > 1 && h < 12) return [];                // nothing is posted 02:00-11:59
+  return ["post.yml", ...(h % 2 ? ["make-clips.yml"] : []), ...(h >= 21 ? ["compile.yml"] : [])];
+}
+async function startJob(env, token, file) {
+  let last = "";
+  for (let i = 0; i < 2; i++) {
+    try {
+      const r = await fetch(`https://api.github.com/repos/${env.REPO}/actions/workflows/${file}/dispatches`, { method: "POST",
+        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "User-Agent": "clipstudio", "content-type": "application/json" },
+        body: JSON.stringify({ ref: "main" }) });
+      if (r.ok) return "started";
+      last = `GitHub ${r.status}: ${(await r.text()).slice(0, 150)}`;
+      if (r.status < 500) break;                 // wrong token etc.: trying again won't help
+    } catch (e) { last = String(e.message || e); }
+  }
+  return last;
+}
+async function runTimer(env, date) {
+  const files = jobsFor(date);
+  if (!files.length) return;
+  const token = await ghToken(env), jobs = {};
+  for (const f of files) jobs[f] = token ? await startJob(env, token, f) : "no GitHub token";
+  await env.TOKENS.put("cfg:timer", JSON.stringify({ at: date.toISOString(), jobs }));
+  const bad = Object.entries(jobs).filter(([, v]) => v !== "started");
+  if (bad.length) throw new Error("timer: " + bad.map(([f, v]) => `${f}: ${v}`).join(" | "));   // shows as a failed cron in Cloudflare
+}
+
 export default {
   async fetch(req, env) {
     if (req.method === "OPTIONS") return cors(env, new Response(null, { status: 204 }));
     try { return cors(env, await handle(req, env)); }
     catch (e) { return cors(env, json({ error: String(e.message || e) }, 500)); }
   },
-  async scheduled(event, env) {          // keep Instagram tokens alive
-    for (const a of await listAccounts(env)) if (a.platform === "instagram") await freshToken(env, a.id);
+  async scheduled(event, env) {
+    if (event.cron === TIMER_CRON) return runTimer(env, new Date(event.scheduledTime));
+    for (const a of await listAccounts(env)) if (a.platform === "instagram") await freshToken(env, a.id);   // keep Instagram tokens alive
   },
 };
