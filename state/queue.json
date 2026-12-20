@@ -1,5 +1,5 @@
 {
- "updated": 1797729025,
+ "updated": 1797731504,
  "clips": [
   {
    "name": "20261218162746_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
@@ -362,6 +362,32 @@
    "hook": "Zile mamuran krenuo na dvojicu",
    "title": "Zile mamuran rešio da ide sam na dvojicu",
    "caption": "Zile mamuran upao u okršaj i pozvao dvojicu na ferku usred partije! Kako biste vi prošli u ovoj situaciji?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261220013223_00_ljatif_01a2908c-0080-73db-b6e8-407996ae04a4_809.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220013223_00_ljatif_01a2908c-0080-73db-b6e8-407996ae04a4_809.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220013223_00_ljatif_01a2908c-0080-73db-b6e8-407996ae04a4_809.mp4",
+   "made_at": 1797730396,
+   "hook": "Ljatif poludeo jer ga saigrači mutiraju",
+   "title": "Ljatif POBESNEO tokom meča i napravio haos!",
+   "caption": "Ljatif nije mogao da veruje šta ga je pogodilo u igri pa je nastao potpuni haos na strimu. Šta vi mislite?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261220013223_01_ljatif_01a2908c-0080-73db-b6e8-407996ae04a4_809.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220013223_01_ljatif_01a2908c-0080-73db-b6e8-407996ae04a4_809.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220013223_01_ljatif_01a2908c-0080-73db-b6e8-407996ae04a4_809.mp4",
+   "made_at": 1797730512,
+   "hook": "Ljatif odbrusio svima zbog loše statistike",
+   "title": "Ljatif brutalno odbrusio ekipi zbog statistike!",
+   "caption": "Ljatif je podigao ton i objasnio saigračima kako stoje stvari sa statistikama u meču. Ko je ovde u pravu?",
    "layout": "split",
    "duration": null
   }
