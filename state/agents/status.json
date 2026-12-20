@@ -29,10 +29,17 @@
    "finished_at": 1797800719,
    "last_ok": 1797800719,
    "summary": "Ljatif averaged 13,843 views on TikTok vs Genije (1,751) and Zile (1,446) because real-life drama with concrete conflict and named creators beats generic gameplay and laughing reactions."
+  },
+  "researcher": {
+   "runs": 0,
+   "state": "working",
+   "task": "Find recent Baka Prase and Ljatif stream highlights, plus top-performing Reddit/text drama hooks for English accounts.",
+   "job": "research",
+   "started_at": 1797800721
   }
  },
- "current": null,
- "updated": 1797800719,
+ "current": "researcher",
+ "updated": 1797800721,
  "done_today": {
   "2026-12-20": [
    "analyst/analyze",
