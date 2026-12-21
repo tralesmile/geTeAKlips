@@ -32,10 +32,10 @@
   },
   "researcher": {
    "runs": 0,
-   "state": "failed",
+   "state": "working",
    "task": "Find fresh Balkan streamer drama and dispute keywords for Ljatif and Baka Prase clips.",
    "job": "research",
-   "started_at": 1797844171,
+   "started_at": 1797847732,
    "finished_at": 1797844490,
    "summary": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
   },
@@ -77,8 +77,8 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   }
  },
- "current": null,
- "updated": 1797844493,
+ "current": "researcher",
+ "updated": 1797847732,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
