@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem("cs_theme");if(t==="light"){document.documentElement.dataset.theme="light";document.querySelector('meta[name="theme-color"]').content="#ffffff"}}catch(e){}</script>
 <link rel="stylesheet" href="app.css">
 <script src="js-yaml.min.js"></script>
 </head>
@@ -53,6 +54,7 @@
     <a href="#accounts" onclick="toggleMore(false)">Accounts</a>
     <a href="#setup" onclick="toggleMore(false)">Integrations & settings</a>
     <a href="#settings" onclick="toggleMore(false)">Control</a>
+    <a href="#" onclick="toggleTheme();return false">◐ Light / dark mode</a>
     <button onclick="logout()">Sign out</button>
   </div></div>
 </div>

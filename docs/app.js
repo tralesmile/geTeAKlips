@@ -157,11 +157,17 @@ views.overview = () => {
   const r7 = rows(7), d = S.data, P = d.profiles;
   const total = r7.reduce((a, x) => a + x.views, 0), posts7 = new Set(r7.map(x => x.post.name + x.post.posted_at)).size;
   const best = [...r7].sort((a, b) => b.views - a.views)[0];
+  const rT = r7.filter(x => localParts(x.post.posted_at).day === localParts(now()).day);
+  const postsT = new Set(rT.map(x => x.post.name + x.post.posted_at)).size;
   // per-day stacked by account (14 days)
   const r14 = rows(14), days = [], byAcc = {};
   for (let i = 13; i >= 0; i--) days.push(localParts(now() - i * 86400).day);
   for (const x of r14) { const k = localParts(x.post.posted_at).day; (byAcc[x.account] ||= {})[k] = ((byAcc[x.account] || {})[k] || 0) + x.views; }
-  const accs = Object.keys(byAcc).sort((a, b) => sum(byAcc[b]) - sum(byAcc[a]));
+  let accs = Object.keys(byAcc).sort((a, b) => sum(byAcc[b]) - sum(byAcc[a]));
+  if (accs.length > 7) {          // top 6 accounts + everything else as "Other", so colours don't repeat
+    const other = {}; for (const a of accs.slice(6)) for (const [k, v] of Object.entries(byAcc[a])) other[k] = (other[k] || 0) + v;
+    accs = [...accs.slice(0, 6), "_other"]; byAcc._other = other;
+  }
   const memes = d.memes.slice(-7).filter(m => m.views != null), memeAvg = memes.length ? Math.round(memes.reduce((a, m) => a + m.views, 0) / memes.length) : 0;
   const tips = d.betting.tips.filter(t => t.won === true || t.won === false).slice(-15), won = tips.filter(t => t.won).length;
   return `
@@ -171,27 +177,30 @@ views.overview = () => {
   ${problemsBanner()}
   ${!S.token && !S.session ? `<div class="banner">Read-only mode. Add your GitHub token in <a href="#settings">Control</a> to change schedules, delete clips and start runs.</div>` : ""}
   <div class="grid kpis">
-    ${kpi(fmt(total), "views (7 days)")}${kpi(posts7, "posts (7 days)")}${kpi(fmt(posts7 ? Math.round(total / posts7) : 0), "avg views / post")}
+    ${kpi(fmt(total), "views (7 days)", `<div class="today">today <b>${fmt(rT.reduce((a, x) => a + x.views, 0))}</b></div>`)}${kpi(posts7, "posts (7 days)", `<div class="today">today <b>${postsT}</b></div>`)}${kpi(fmt(posts7 ? Math.round(total / posts7) : 0), "avg views / post", `<div class="today">clips waiting <b>${(d.queue?.clips || []).length}</b></div>`)}
     ${kpi(best ? fmt(best.views) : "—", "best post", best ? `<div class="muted t" style="font-size:12px">${esc(best.post.hook || "")}</div>` : "")}
   </div>
   <h2>Views per day</h2>
-  <div class="card">${stackChart(days, accs, byAcc)}<div class="row" style="margin-top:8px">${accs.map((a, i) => `<span class="row" style="gap:4px;font-size:12px"><span class="dot" style="background:${COLORS[i % COLORS.length]}"></span>${esc(accLabel(a))}</span>`).join("")}</div></div>
+  <div class="card">${stackChart(days, accs, byAcc)}<div class="legend">${accs.map((a, i) => `<span><span class="dot" style="background:${a === "_other" ? "var(--muted)" : COLORS[i % COLORS.length]}"></span>${a === "_other" ? "All other accounts" : esc(accLabel(a))}</span>`).join("")}</div></div>
   <h2>Accounts</h2>
-  <div class="grid cards">
-    ${Object.values(P).map(p => {
-      const mine = r7.filter(x => x.account === p.name), v = mine.reduce((a, x) => a + x.views, 0);
-      return `<div class="card"><div class="spread"><b>${esc(label(p.name))}</b><span class="pill ${p.paused ? "off" : "on"}">${p.paused ? "paused" : "active"}</span></div>
-      <div class="row" style="margin:6px 0">${p.platforms.map(pl => platPill(pl)).join("")} <span class="muted" style="font-size:12px">${p.kind}</span></div>
-      <div class="spread"><div><div class="big">${fmt(mine.length ? Math.round(v / mine.length) : 0)}</div><div class="muted" style="font-size:12px">avg views · ${mine.length} posts</div></div>
-      <div class="right"><div><b>${nextSlot(p.times)}</b></div><div class="muted" style="font-size:12px">next post${p.kind === "clips" ? ` · ${queueFor(p).length} queued` : ""}</div></div></div></div>`;
-    }).join("")}
+  <div class="grid cards acccards">
+    ${Object.values(P).filter(p => !p.paused).map(accCard).join("")}
     <div class="card"><b>yugoslovenko memes</b><div class="big" style="margin-top:6px">${fmt(memeAvg)}</div><div class="muted" style="font-size:12px">avg views, last ${memes.length} memes</div></div>
     <div class="card"><b>tipsterko record</b><div class="big" style="margin-top:6px">${won}/${tips.length}</div><div class="muted" style="font-size:12px">last ${tips.length} settled tips · ${tips.map(t => t.won ? "✅" : "❌").join("")}</div></div>
   </div>
+  ${Object.values(P).some(p => p.paused) ? `<details class="fold"><summary>Paused accounts (${Object.values(P).filter(p => p.paused).length})</summary>
+    <div class="grid cards acccards" style="margin-top:8px">${Object.values(P).filter(p => p.paused).map(accCard).join("")}</div></details>` : ""}
   <h2>Top posts (7 days)</h2>
   <div class="card list">${[...r7].sort((a, b) => b.views - a.views).slice(0, 8).map(postItem).join("") || '<p class="muted">No posts yet.</p>'}</div>`;
 };
 const sum = o => Object.values(o).reduce((a, b) => a + b, 0);
+function accCard(p) {
+  const mine = rows(7).filter(x => x.account === p.name), v = mine.reduce((a, x) => a + x.views, 0);
+  return `<div class="card acc"><div class="spread" style="align-items:flex-start"><span class="nm">${esc(label(p.name))}</span><span class="pill ${p.paused ? "off" : "on"}">${p.paused ? "paused" : "active"}</span></div>
+    <div class="row" style="margin-top:6px">${p.platforms.map(pl => platPill(pl)).join("")} <span class="muted" style="font-size:12px">${p.kind}</span></div>
+    <div class="nums"><div><div class="big">${fmt(mine.length ? Math.round(v / mine.length) : 0)}</div><div class="muted" style="font-size:12px">avg views · ${mine.length} posts</div></div>
+    <div class="right"><div><b>${nextSlot(p.times)}</b></div><div class="muted" style="font-size:12px">next${p.kind === "clips" ? ` · ${queueFor(p).length} waiting` : ""}</div></div></div></div>`;
+}
 const kpi = (v, l, extra = "") => `<div class="card kpi"><div class="v">${v}</div><div class="l">${l}</div>${extra}</div>`;
 const platPill = pl => `<span class="pill ${(PLAT[pl] || [, ""])[1]}">${(PLAT[pl] || [pl])[0]}</span>`;
 function stackChart(days, accs, byAcc) {
@@ -203,10 +212,10 @@ function stackChart(days, accs, byAcc) {
     accs.forEach((k, j) => {
       const v = (byAcc[k] || {})[d] || 0; if (!v) return;
       const h = v / max * (H - pad - 14); y -= h;
-      svg += `<rect x="${i * bw + 3}" y="${y}" width="${bw - 6}" height="${h}" fill="${COLORS[j % COLORS.length]}" rx="2"><title>${esc(accLabel(k))}: ${v}</title></rect>`;
+      svg += `<rect x="${i * bw + 3}" y="${y}" width="${bw - 6}" height="${h}" fill="${k === "_other" ? "#8f99b3" : COLORS[j % COLORS.length]}" rx="2"><title>${k === "_other" ? "Other" : esc(accLabel(k))}: ${v}</title></rect>`;
     });
-    if (tot[i]) svg += `<text x="${i * bw + bw / 2}" y="${y - 3}" fill="#8f99b3" font-size="10" text-anchor="middle">${fmt(tot[i])}</text>`;
-    svg += `<text x="${i * bw + bw / 2}" y="${H - 6}" fill="#8f99b3" font-size="10" text-anchor="middle">${d.slice(8)}</text>`;
+    if (tot[i]) svg += `<text x="${i * bw + bw / 2}" y="${y - 3}" style="fill:var(--muted)" font-size="10" text-anchor="middle">${fmt(tot[i])}</text>`;
+    svg += `<text x="${i * bw + bw / 2}" y="${H - 6}" style="fill:var(--muted)" font-size="10" text-anchor="middle">${d.slice(8)}</text>`;
   });
   return svg + "</svg>";
 }
@@ -235,17 +244,17 @@ views.queue = () => {
     <select onchange="S.qf.acc=this.value;render()"><option value="">All accounts</option>${Object.values(P).filter(p => p.kind === "clips").map(p => `<option value="${p.name}" ${f.acc === p.name ? "selected" : ""}>${esc(label(p.name))}</option>`).join("")}</select>
     <select onchange="S.qf.st=this.value;render()"><option value="">All streamers</option>${streamers.map(s => `<option ${f.st === s ? "selected" : ""}>${s}</option>`).join("")}</select>
   </div>
-  <div class="grid cards">${clips.slice(0, S.qmore || 12).map(c => `
+  <div class="grid cards clips">${clips.slice(0, S.qmore || 12).map(c => `
     <div class="card clip"><video src="${esc(c.url)}" ${c.thumb ? `poster="${esc(c.thumb)}" preload="none"` : 'preload="metadata"'} controls playsinline></video>
-      <div class="row">${approvedSet().has(c.name) ? '<span class="pill on">✅ approved</span>' : ""}${c.hook_style ? `<span class="pill">hook ${c.hook_style}</span>` : ""}${c.name.split("_")[1] === "r" ? '<span class="pill tt">♻ re-post of a winner</span>' : ""}</div>
+      <div class="row pills">${approvedSet().has(c.name) ? '<span class="pill on">✅ approved</span>' : ""}${c.hook_style ? `<span class="pill">hook ${c.hook_style}</span>` : ""}${c.name.split("_")[1] === "r" ? '<span class="pill tt">♻ re-post of a winner</span>' : ""}</div>
       <div class="hook">${esc(c.hook || c.name)}</div>
-      <div class="muted" style="font-size:13px">${esc(c.caption || "")}</div>
+      <div class="cap">${esc(c.caption || "")}</div>
       <div class="muted" style="font-size:12px">${esc(c.streamer)} · made ${c.made_at ? ago(c.made_at) : "?"}</div>
-      <div class="row">${goes(c).map(p => `<button class="small" onclick="postClip('${esc(c.name)}','${p.name}')">▶ Post now → ${esc(label(p.name))}</button>`).join("")}</div>
+      <div class="posts">${goes(c).map(p => `<button class="small" title="Post now to ${esc(label(p.name))}" onclick="postClip('${esc(c.name)}','${p.name}')">▶ Post now → ${esc(label(p.name))}</button>`).join("")}</div>
       ${goes(c).some(p => p.approval === "manual") ? `<div class="row"><button class="small ${approvedSet().has(c.name) ? "" : "primary"}" onclick="toggleApprove('${esc(c.name)}')">${approvedSet().has(c.name) ? "↩ Un-approve" : "✅ Approve for posting"}</button></div>` : ""}
-      <div class="row"><button class="small" onclick="shareClip('${esc(c.name)}')">📲 Post manually (TikTok/IG app)</button>
-      <button class="small" onclick="copyCap('${esc(c.name)}')">📋 Copy caption</button>
-      <button class="small danger" onclick="delClip('${esc(c.name)}')">🗑 Delete</button></div>
+      <div class="tools"><button class="small" title="Post manually (TikTok/IG app)" onclick="shareClip('${esc(c.name)}')">📲<span class="lbl"> Manual</span></button>
+      <button class="small" title="Copy caption" onclick="copyCap('${esc(c.name)}')">📋<span class="lbl"> Caption</span></button>
+      <button class="small danger" title="Delete" onclick="delClip('${esc(c.name)}')">🗑<span class="lbl"> Delete</span></button></div>
     </div>`).join("")}</div>
   ${clips.length > (S.qmore || 12) ? `<p><button onclick="S.qmore=(S.qmore||12)+12;render()">Show more</button></p>` : ""}`;
 };
@@ -496,7 +505,11 @@ async function loadAccounts() { try { S.accounts = await cs("/accounts"); } catc
 function problemsBanner() {
   const e = (S.data.errors || []).filter(x => x.at > now() - 86400);
   if (!e.length) return "";
-  return `<div class="banner" style="background:#2c1218;border-color:#5a1d28;color:#ffb3bf">⚠️ ${e.length} problem${e.length > 1 ? "s" : ""} in the last 24 h — latest: ${esc(e[e.length - 1].source)}: ${esc(e[e.length - 1].message.slice(0, 120))} · <a href="#settings">see all</a></div>`;
+  const by = {}; for (const x of e) by[x.source] = (by[x.source] || 0) + 1;
+  const top = Object.entries(by).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, n]) => `${esc(k)} (${n})`).join(", ");
+  const last = e[e.length - 1];
+  return `<div class="banner bad"><b>⚠️ ${e.length} problem${e.length > 1 ? "s" : ""} in the last 24 h</b> · most from ${top}
+    <div class="muted small" style="margin-top:4px">Latest ${localParts(last.at).hm}: ${esc(last.message.slice(0, 110))}${last.message.length > 110 ? "…" : ""} · <a href="#settings">see all</a></div></div>`;
 }
 function problemsList(n) {
   const e = [...(S.data.errors || [])].reverse().slice(0, n);
@@ -627,6 +640,13 @@ window.askAI = async () => {
 
 /* ---------- router ---------- */
 const TITLES = { chat: "Chat", reports: "Reports", agents: "AI team", overview: "Overview", queue: "Queue", schedule: "Schedule", posts: "Posts", insights: "Insights & AI", accounts: "Accounts", setup: "Integrations", settings: "Control" };
+const themeBtn = () => `<button class="small ghost themebtn" onclick="toggleTheme()">${document.documentElement.dataset.theme === "light" ? "☾ Dark mode" : "☀ Light mode"}</button>`;
+window.toggleTheme = () => {
+  const t = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  document.documentElement.dataset.theme = t; try { localStorage.setItem("cs_theme", t); } catch { }
+  document.querySelector('meta[name="theme-color"]').content = t === "light" ? "#ffffff" : "#1a2030";
+  toggleMore(false); render();
+};
 window.toggleMore = open => { const sh = $("#sheet"); sh.classList.toggle("open", open ?? !sh.classList.contains("open")); };
 function render() {
   if (S.apiUrl && !S.session) { document.body.classList.add("out"); $("#view").innerHTML = loginScreen(); return; }
@@ -635,7 +655,7 @@ function render() {
   document.querySelectorAll(".tab[data-tab]").forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
   $("#morebtn").classList.toggle("on", ["insights", "accounts", "setup", "settings", "schedule", "reports", "posts"].includes(tab));
   $("#mtitle").textContent = TITLES[tab] || "Clip Studio";
-  const me = S.me ? `<img src="${esc(S.me.avatar)}" alt=""><span>@${esc(S.me.user)}</span><button class="small ghost" onclick="logout()">Sign out</button>` : "";
+  const me = (S.me ? `<img src="${esc(S.me.avatar)}" alt=""><span>@${esc(S.me.user)}</span><button class="small ghost" onclick="logout()">Sign out</button>` : "") + themeBtn();
   $("#me").innerHTML = me; $("#mme").innerHTML = S.me ? `<img src="${esc(S.me.avatar)}" alt="@${esc(S.me.user)}">` : "";
   if (!S.data) return;
   try { $("#view").innerHTML = (views[tab] || views.overview)() + (S.dirty ? saveBar() : ""); }

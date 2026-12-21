@@ -378,10 +378,14 @@ Reads repo files from `raw.githubusercontent.com`; writes through the GitHub API
 (`/gh/...`) when signed in. `docs/api.json` = `{"url": "<worker url>", "login": true}`; when `login` is true the
 site requires GitHub sign-in. Design: "control room" — graphite-blue, periwinkle actions, red only for on-air/problems;
 fonts Bricolage Grotesque (headings) + Manrope. Phone: top bar + bottom tabs + "More" sheet.
+Light mode: "☀ Light mode" under the menu (phone: More → Light / dark mode), saved in the browser (`cs_theme`); all
+colours are CSS variables in `:root` / `:root[data-theme=light]` in `app.css`, so new styles should use the variables.
+On/off checkboxes (`.toggle`) look like switches everywhere.
 
 Tabs:
-- **Overview** — "next on air" strip, problems banner, KPIs, views per day chart, account cards.
-- **Queue** — waiting clips with thumbnails; approve, post now, share/copy caption (manual TikTok), delete.
+- **Overview** — "next on air" strip, problems banner (count + which jobs, latest one), KPIs with today's numbers,
+  views per day chart (top 6 accounts + "all other"), active account cards (2 per row on phone), paused accounts folded.
+- **Queue** — waiting clips (2 per row on phone); approve, post now, share/copy caption (manual TikTok), delete.
 - **Schedule** — per slot: times, platforms, pause, approval mode, auto times, suggested times.
 - **Posts** — filters by days/account/platform/streamer/views, sort, search.
 - **Chat** (`docs/chat.js`, bottom bar "Chat"; Posts moved to "More") — ask about the data and give commands.
@@ -552,3 +556,6 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 21 Dec: Chat tab: an AI chat that answers from the live data and does things (jobs, switches, pause, times,
   suggestions, ask an agent) with per-action permissions, the owner's rules, model choice (free Gemini by default,
   Claude optional), daily limit and history in **⚙ Admin** (API `/chat`, `/chat/settings`, `/chat/log`).
+- 21 Dec: website redesign: light mode, switch-style toggles, Overview with today's numbers, a shorter problems
+  banner, a chart that no longer repeats colours, paused accounts folded, 2-per-row cards on phone, a clearer phone
+  bottom bar.
