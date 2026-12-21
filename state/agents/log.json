@@ -586,5 +586,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "Drama clips are our engine, but AI quota is out and Baka Prase has no clips. Ops is checking both today. Please OK the free 2nd Gemini key idea and the 6 items waiting for you."
+ },
+ {
+  "at": 1797860448,
+  "agent": "ops",
+  "kind": "start",
+  "text": "check: List the 17 failed AI jobs and mark which can safely retry after the quota resets. Find out why carczarr_baka has 0 clips and why tips and gtatips posted 0 in 24h. Check the maligangster 'no clip waiting' error, since it shows 27 waiting clips. Do not delete any queued clips, and do not unpause any slot. Report to the owner in 5 lines."
  }
 ]
