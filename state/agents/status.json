@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 2,
-   "state": "done",
-   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
-   "job": "plan",
-   "started_at": 1797840534,
+   "state": "working",
+   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
+   "job": "brief",
+   "started_at": 1797851675,
    "finished_at": 1797840541,
    "last_ok": 1797840541,
    "summary": "Focus on Ljatif drama and fix AI quota errors to fill empty posting slots."
@@ -86,8 +86,8 @@
    "summary": "Checked runs, errors, queue: posting works; AI out of quota (Gemini keys used up, Claude API credit empty). Built yt-dlp 15-min timeout; whatif script fix left for tomorrow."
   }
  },
- "current": null,
- "updated": 1797851674,
+ "current": "orchestrator",
+ "updated": 1797851675,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
