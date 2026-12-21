@@ -1,11 +1,11 @@
 {
- "made_at": 1797858303,
- "made_local": "2026-12-21 14:05",
+ "made_at": 1797859203,
+ "made_local": "2026-12-21 14:20",
  "totals": {
-  "views_7d": 90556,
+  "views_7d": 90528,
   "posts_7d": 139,
   "posts_24h": 32,
-  "queue": 53
+  "queue": 58
  },
  "accounts_7d": {
   "gta/tiktok": {
@@ -49,9 +49,9 @@
    "best_streamer": "top3-kai"
   },
   "default/instagram": {
-   "posts": 24,
-   "views": 3435,
-   "median": 168,
+   "posts": 23,
+   "views": 3407,
+   "median": 169,
    "best": 224,
    "best_hook": "Zile prošao neprijatelju ispred nosa",
    "best_streamer": "zile"
@@ -209,6 +209,14 @@
    "best": 232,
    "best_hook": "What is Kai Cenat favorite Marvel movie",
    "best_streamer": "kaicenat"
+  },
+  "default/instagram": {
+   "posts": 1,
+   "views": 28,
+   "median": 28,
+   "best": 28,
+   "best_hook": "Lacy just won two thousand dollars",
+   "best_streamer": "lacy"
   }
  },
  "streamers_7d": {
@@ -239,6 +247,10 @@
   "dom/tiktok": {
    "posts": 12,
    "avg": 251
+  },
+  "lacy/instagram": {
+   "posts": 1,
+   "avg": 213
   },
   "kaicenat/tiktok": {
    "posts": 23,
@@ -279,10 +291,6 @@
   "toon/tiktok": {
    "posts": 4,
    "avg": 124
-  },
-  "lacy/instagram": {
-   "posts": 2,
-   "avg": 120
   },
   "story/tiktok": {
    "posts": 1,
@@ -374,13 +382,13 @@
    "posts": 18,
    "avg": 146
   },
+  "14:00": {
+   "posts": 9,
+   "avg": 134
+  },
   "23:00": {
    "posts": 5,
    "avg": 125
-  },
-  "14:00": {
-   "posts": 10,
-   "avg": 124
   }
  },
  "hook_ab_7d": {
@@ -405,8 +413,8 @@
    "avg": 164
   },
   "hook A/instagram": {
-   "posts": 11,
-   "avg": 124
+   "posts": 10,
+   "avg": 134
   }
  },
  "top_posts_7d": [
@@ -501,8 +509,8 @@
   "pink": 27,
   "dom": 7,
   "delic": 3,
-  "reality": 1,
-  "ljatif": 1,
+  "reality": 4,
+  "ljatif": 3,
   "lux27": 0,
   "bakaprase": 0
  },
@@ -519,7 +527,7 @@
     "instagram"
    ],
    "paused": true,
-   "posted_24h": 3,
+   "posted_24h": 2,
    "streamers": [
     "zile",
     "ljatif",
@@ -528,7 +536,7 @@
     "genije",
     "lux27"
    ],
-   "waiting_clips": 15
+   "waiting_clips": 17
   },
   "balkan2": {
    "kind": "clips",
@@ -550,7 +558,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 15
+   "waiting_clips": 17
   },
   "carczarr_baka": {
    "kind": "clips",
@@ -605,7 +613,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 15
+   "waiting_clips": 17
   },
   "tips": {
    "kind": "memes",
@@ -690,7 +698,7 @@
     "instagram"
    ],
    "paused": false,
-   "posted_24h": 3
+   "posted_24h": 4
   },
   "malogaze_whatif": {
    "kind": "toon",
@@ -741,7 +749,7 @@
    "streamers": [
     "reality"
    ],
-   "waiting_clips": 1
+   "waiting_clips": 4
   },
   "pink": {
    "kind": "clips",
@@ -762,7 +770,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 42
+   "waiting_clips": 44
   },
   "maligangster": {
    "kind": "clips",
