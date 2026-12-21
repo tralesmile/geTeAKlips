@@ -1,20 +1,20 @@
 {
- "made_at": 1797851343,
- "made_local": "2026-12-21 12:09",
+ "made_at": 1797858042,
+ "made_local": "2026-12-21 14:00",
  "totals": {
-  "views_7d": 125328,
+  "views_7d": 90556,
   "posts_7d": 139,
-  "posts_24h": 33,
-  "queue": 58
+  "posts_24h": 32,
+  "queue": 53
  },
  "accounts_7d": {
   "gta/tiktok": {
-   "posts": 25,
-   "views": 82617,
-   "median": 905,
-   "best": 34540,
-   "best_hook": "Ljatif objasnio dramu oko bačenog telefona",
-   "best_streamer": "ljatif"
+   "posts": 24,
+   "views": 48077,
+   "median": 880,
+   "best": 10732,
+   "best_hook": "Da li Mire stvarno botuje preglede?",
+   "best_streamer": "mireoriginal"
   },
   "balkan2/tiktok": {
    "posts": 17,
@@ -33,8 +33,8 @@
    "best_streamer": "kaicenat"
   },
   "kai/tiktok": {
-   "posts": 24,
-   "views": 5043,
+   "posts": 23,
+   "views": 4811,
    "median": 225,
    "best": 470,
    "best_hook": "Kai Cenat cannot believe this gift",
@@ -193,11 +193,28 @@
    "best_streamer": "quiz"
   }
  },
- "accounts_prev_7d": {},
+ "accounts_prev_7d": {
+  "gta/tiktok": {
+   "posts": 1,
+   "views": 34540,
+   "median": 34540,
+   "best": 34540,
+   "best_hook": "Ljatif objasnio dramu oko bačenog telefona",
+   "best_streamer": "ljatif"
+  },
+  "kai/tiktok": {
+   "posts": 1,
+   "views": 232,
+   "median": 232,
+   "best": 232,
+   "best_hook": "What is Kai Cenat favorite Marvel movie",
+   "best_streamer": "kaicenat"
+  }
+ },
  "streamers_7d": {
   "ljatif/tiktok": {
-   "posts": 4,
-   "avg": 10421
+   "posts": 3,
+   "avg": 2382
   },
   "genije/tiktok": {
    "posts": 13,
@@ -224,8 +241,8 @@
    "avg": 251
   },
   "kaicenat/tiktok": {
-   "posts": 24,
-   "avg": 210
+   "posts": 23,
+   "avg": 209
   },
   "delic/instagram": {
    "posts": 1,
@@ -321,10 +338,6 @@
    "posts": 7,
    "avg": 2679
   },
-  "13:00": {
-   "posts": 16,
-   "avg": 2603
-  },
   "19:00": {
    "posts": 8,
    "avg": 1651
@@ -336,6 +349,10 @@
   "15:00": {
    "posts": 19,
    "avg": 935
+  },
+  "13:00": {
+   "posts": 14,
+   "avg": 492
   },
   "21:00": {
    "posts": 24,
@@ -367,13 +384,13 @@
   }
  },
  "hook_ab_7d": {
-  "hook A/tiktok": {
-   "posts": 41,
-   "avg": 1704
-  },
   "hook B/tiktok": {
-   "posts": 37,
-   "avg": 983
+   "posts": 36,
+   "avg": 1004
+  },
+  "hook A/tiktok": {
+   "posts": 40,
+   "avg": 883
   },
   "hook B/youtube": {
    "posts": 7,
@@ -393,12 +410,6 @@
   }
  },
  "top_posts_7d": [
-  {
-   "profile": "gta",
-   "streamer": "ljatif",
-   "hook": "Ljatif objasnio dramu oko bačenog telefona",
-   "views": 34540
-  },
   {
    "profile": "gta",
    "streamer": "mireoriginal",
@@ -440,22 +451,32 @@
    "streamer": "genije",
    "hook": "Zašto Genije preti likovanjem uživo?",
    "views": 2562
+  },
+  {
+   "profile": "gta",
+   "streamer": "zile",
+   "hook": "Zile sam rešio šestoricu u sekundi",
+   "views": 2379
   }
  ],
  "errors_24h": {
   "ai": {
-   "count": 12,
+   "count": 17,
    "last": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\""
   },
   "agents/researcher": {
-   "count": 3,
+   "count": 4,
    "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
   },
   "agents/creator": {
-   "count": 3,
+   "count": 4,
    "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
   },
   "agents/designer": {
+   "count": 3,
+   "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
+  },
+  "agents/orchestrator": {
    "count": 2,
    "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
   },
@@ -467,25 +488,21 @@
    "count": 1,
    "last": "toon video: no whatif script passed"
   },
-  "agents/orchestrator": {
-   "count": 1,
-   "last": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
-  },
   "post/carczarr_baka": {
    "count": 1,
    "last": "no clip waiting for this account's slot"
   }
  },
  "queue_by_streamer": {
-  "genije": 3,
-  "reality": 5,
-  "zile": 6,
+  "genije": 4,
   "mireoriginal": 4,
   "kaicenat": 3,
+  "zile": 3,
   "pink": 27,
   "dom": 7,
   "delic": 3,
-  "ljatif": 0,
+  "reality": 1,
+  "ljatif": 1,
   "lux27": 0,
   "bakaprase": 0
  },
@@ -511,7 +528,7 @@
     "genije",
     "lux27"
    ],
-   "waiting_clips": 16
+   "waiting_clips": 15
   },
   "balkan2": {
    "kind": "clips",
@@ -533,7 +550,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 16
+   "waiting_clips": 15
   },
   "carczarr_baka": {
    "kind": "clips",
@@ -561,7 +578,7 @@
     "youtube"
    ],
    "paused": false,
-   "posted_24h": 3,
+   "posted_24h": 2,
    "streamers": [
     "kaicenat"
    ],
@@ -588,7 +605,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 16
+   "waiting_clips": 15
   },
   "tips": {
    "kind": "memes",
@@ -724,7 +741,7 @@
    "streamers": [
     "reality"
    ],
-   "waiting_clips": 5
+   "waiting_clips": 1
   },
   "pink": {
    "kind": "clips",
@@ -745,7 +762,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 43
+   "waiting_clips": 42
   },
   "maligangster": {
    "kind": "clips",
@@ -782,8 +799,8 @@
   }
  },
  "tipsterko": {
-  "settled": 47,
-  "wins": 33
+  "settled": 50,
+  "wins": 35
  },
  "radar": [
   {

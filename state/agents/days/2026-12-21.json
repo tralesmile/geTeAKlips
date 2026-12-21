@@ -90,5 +90,18 @@
   "at": 1797848064,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
+ },
+ "reporter": {
+  "summary": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 53; 3 alert(s) sent",
+  "alerts": [
+   "📉 carczarr TikTok: median views fell from 1,046 to 241",
+   "📭 carczarr_baka: no clips waiting, its next posts will be skipped",
+   "🤖 Gemini quota used up today: AI captions, memes and the AI team are failing. Add a 2nd free Gemini key in Clip Studio → Control."
+  ],
+  "agent": "reporter",
+  "job": "snapshot",
+  "at": 1797858080,
+  "task": "Save today's numbers and send alerts.",
+  "new_proposals": 0
  }
 }

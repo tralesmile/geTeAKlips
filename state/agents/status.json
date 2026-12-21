@@ -86,21 +86,25 @@
    "summary": "Checked runs, errors, queue: posting works; AI out of quota (Gemini keys used up, Claude API credit empty). Built yt-dlp 15-min timeout; whatif script fix left for tomorrow."
   },
   "reporter": {
-   "runs": 0,
-   "state": "working",
+   "runs": 1,
+   "state": "done",
    "task": "Save today's numbers and send alerts.",
    "job": "snapshot",
-   "started_at": 1797858040
+   "started_at": 1797858040,
+   "finished_at": 1797858080,
+   "last_ok": 1797858080,
+   "summary": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 53; 3 alert(s) sent"
   }
  },
- "current": "reporter",
- "updated": 1797858040,
+ "current": null,
+ "updated": 1797858080,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
    "creator/create",
    "ops/check",
    "orchestrator/plan",
+   "reporter/snapshot",
    "researcher/research",
    "worker/apply"
   ]
