@@ -193,5 +193,48 @@
   "at": 1797862010,
   "task": "Review the captions and first-frame text for the next 3 gta and balkan2 posts and make each one clearer and punchier. Write any caption-style change as a PROPOSAL for the owner. Do not change live posts.",
   "new_proposals": 0
+ },
+ "orchestrator_brief": {
+  "headline": "AI quota exhaustion blocked 17 jobs and left the Baka Prase slot empty while GTA clips hit 48k views.",
+  "summary": "17 AI jobs failed due to empty API quotas, pausing carczarr_baka, but GTA drama clips (Mire, Ljatif) lead our 90k weekly views.",
+  "did": [
+   "Ops found 17 failed AI jobs caused by exhausted Gemini and Claude quotas, blocking carczarr_baka and maligangster.",
+   "Analyst noted GTA TikTok reached 48k views in 7 days, showing Mire drama outperforms Ljatif debt angles while data is thin.",
+   "Designer reviewed upcoming clip hooks and captions for gta and balkan2 to boost engagement."
+  ],
+  "why": "API limits directly starve our top-performing TikTok slots of fresh clips, halting our core growth engine.",
+  "where": [
+   "gta/tiktok",
+   "balkan2/tiktok",
+   "carczarr_baka"
+  ],
+  "improve": [
+   "Add a free 2nd Gemini key to stop afternoon AI quota blackouts.",
+   "Prioritize Mire drama clips on GTA TikTok based on higher median performance.",
+   "Investigate maligangster slot queue assignment to clear the 27 waiting clips."
+  ],
+  "build_next": [
+   "Free 2nd Gemini key integration to prevent daily AI generation stops.",
+   "Stream dispute keyword filter for Balkan streams to capture high-value arguments."
+  ],
+  "needs_you": [
+   "Approve proposal to add a 2nd free Gemini key to fix AI job failures.",
+   "Approve proposal to filter Balkan streams for dispute keywords."
+  ],
+  "team": {
+   "orchestrator": "Led daily planning and compiled team outputs.",
+   "ops": "Investigated 17 failed AI jobs and quota blockages.",
+   "analyst": "Compared Mire vs Ljatif performance on TikTok and reviewed keyword filtering.",
+   "worker": "Checked pending approvals and queue states.",
+   "reporter": "Tracked daily metrics (90,528 views over 7 days, 58 queue).",
+   "designer": "Enhanced hooks and captions for upcoming posts."
+  },
+  "date": "2026-12-21",
+  "pending": 8,
+  "agent": "orchestrator",
+  "job": "brief",
+  "at": 1797862016,
+  "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
+  "new_proposals": 0
  }
 }
