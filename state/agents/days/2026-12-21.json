@@ -99,19 +99,13 @@
   "new_proposals": 0
  },
  "worker": {
-  "summary": "handed to Claude 2: Fix biciklom_whatif script generator; Log an error when a slot skips, and add a retry list for failed AI jobs; rejected 2 · 6 waiting for your OK",
+  "summary": "nothing new approved · 6 waiting for your OK",
   "applied": [],
-  "handed_to_claude": [
-   "Fix biciklom_whatif script generator",
-   "Log an error when a slot skips, and add a retry list for failed AI jobs"
-  ],
-  "rejected": [
-   "Add 2nd Gemini key",
-   "Add a free 2nd Gemini key"
-  ],
+  "handed_to_claude": [],
+  "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1797865739,
+  "at": 1797865758,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },
