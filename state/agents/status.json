@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 3,
-   "state": "done",
+   "state": "working",
    "task": "Read the numbers and set today's focus; give each agent one concrete task.",
    "job": "plan",
-   "started_at": 1797859308,
+   "started_at": 1797860428,
    "finished_at": 1797859417,
    "last_ok": 1797859417,
    "summary": "Balkan drama is driving our views; we are clearing empty slots and replenishing clips while managing AI quota limits."
@@ -96,8 +96,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 58; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1797860427,
+ "current": "orchestrator",
+ "updated": 1797860428,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
