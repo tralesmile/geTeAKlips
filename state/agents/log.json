@@ -604,5 +604,11 @@
   "agent": "ops",
   "kind": "done",
   "text": "17 jobs failed due to AI quota exhaustion, blocking carczarr_baka and maligangster clip publishing."
+ },
+ {
+  "at": 1797860461,
+  "agent": "analyst",
+  "kind": "start",
+  "text": "analyze: Compare Mire vs Ljatif using the median and post count per streamer on gta and balkan2 TikTok, not just the best clip. Best clips so far: Mire 10,732, Ljatif 6,441, and Ljatif 34,540 last week. Say clearly that the data is thin. Then judge the pending idea 'filter Balkan streams for dispute keywords' (telefon, duguje, kamera) and give a yes/no recommendation."
  }
 ]
