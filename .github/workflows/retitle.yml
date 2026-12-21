@@ -1,0 +1,42 @@
+name: Fix GTA titles on YouTube
+
+# Gemini watches each of our YouTube Shorts whose title says GTA; if the video isn't GTA, the
+# title and description are replaced with an honest one (Upload-Post edit API). dry_run=1 only prints.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = only show what would change, 0 = edit the titles"
+        default: "1"
+      streamers:
+        description: "Streamers (space-separated)"
+        default: "kaicenat"
+
+permissions:
+  contents: write
+
+jobs:
+  retitle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pyyaml requests
+      - env:
+          UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          CS_SECRET: ${{ secrets.CS_SECRET }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          STREAMERS: ${{ inputs.streamers }}
+        run: python -m clipper.retitle
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "clip-bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || (git commit -m "YouTube titles fixed (GTA only where the video is GTA)" && for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*7)); done)
