@@ -177,14 +177,29 @@ def goal_progress(cfg, accs):
     return out
 
 
+def date_min():
+    return datetime(2026, 11, 1).date()
+
+
+def rep_end(rep):
+    return datetime.strptime(rep["end"], "%Y-%m-%d").date()
+
+
 def ai_comment(cfg, rep):
     try:
         from .llm import complete
         slim = {k: rep[k] for k in ("title", "totals", "accounts", "kinds", "top", "tips", "goals")}
+        daily = jload(DIR / "daily.json", [])
+        notes = (f"Post history starts {datetime.fromtimestamp(min((r['at'] for r in load_posts(date_min(), rep_end(rep))), default=0), TZ):%d %b %Y}; "
+                 f"follower history starts {daily[0]['date'] if daily else 'today'}. If the 'before' numbers are tiny or 0, "
+                 "the history is too short: do not call that growth. followers_change 0 or null = no follower history "
+                 "yet, not a loss. Only say an account grew or fell when its prev_views/prev_median are above 0. "
+                 "Goals: only mention goals listed under goals.")
         txt = complete(cfg, "You write the short comment on top of a social media report for the owner (not a "
                        "programmer, reads on his phone). Using ONLY these numbers, write 4-6 short bullet lines in "
-                       "plain English: what grew, what fell, the one best thing to do next, and any goal at risk. "
-                       "No intro.\n\n" + json.dumps(slim, ensure_ascii=False)[:9000], max_tokens=800)
+                       "plain English: what worked best (account, type, post), what is weak, the one best thing to do "
+                       "next, and any goal at risk. Name accounts. Never invent numbers. No intro.\n"
+                       f"Data notes: {notes}\n\n" + json.dumps(slim, ensure_ascii=False)[:9000], max_tokens=800)
         return txt.strip()
     except Exception as e:                      # the report works without it
         print(f"[periodic] no AI comment: {e}")
