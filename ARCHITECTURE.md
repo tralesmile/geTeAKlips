@@ -571,3 +571,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   Shorts whose title says GTA and, if the video isn't GTA, Upload-Post's edit API sets an honest title + description
   (names only the streamer). Checked videos are kept in `state/retitled.json`. First run: 19 Kai Shorts checked,
   14 renamed, 5 real GTA moments kept.
+- 21 Dec: `FUTURE_PLAN.md` (owner's plan: GROW accounts with lightly edited clips, ORIGINAL accounts, isolated RISK
+  reality accounts, stages G1→O, proposed account map) and the research behind it in `research/`.
