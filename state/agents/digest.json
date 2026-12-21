@@ -1,32 +1,32 @@
 {
- "made_at": 1797801292,
- "made_local": "2026-12-20 22:14",
+ "made_at": 1797837831,
+ "made_local": "2026-12-21 08:23",
  "totals": {
-  "views_7d": 124624,
-  "posts_7d": 137,
-  "posts_24h": 29,
-  "queue": 59
+  "views_7d": 125328,
+  "posts_7d": 139,
+  "posts_24h": 33,
+  "queue": 58
  },
  "accounts_7d": {
   "gta/tiktok": {
-   "posts": 24,
-   "views": 81757,
-   "median": 944,
-   "best": 34518,
+   "posts": 25,
+   "views": 82617,
+   "median": 905,
+   "best": 34540,
    "best_hook": "Ljatif objasnio dramu oko bačenog telefona",
    "best_streamer": "ljatif"
   },
   "balkan2/tiktok": {
-   "posts": 18,
-   "views": 15827,
-   "median": 625,
-   "best": 6440,
+   "posts": 17,
+   "views": 15599,
+   "median": 674,
+   "best": 6441,
    "best_hook": "Koliko Ljatif duguje Baki za kameru?",
    "best_streamer": "ljatif"
   },
   "kai/youtube": {
    "posts": 6,
-   "views": 7525,
+   "views": 7578,
    "median": 1253,
    "best": 2754,
    "best_hook": "Did Kai Cenat really lose to AI?",
@@ -49,32 +49,32 @@
    "best_streamer": "top3-kai"
   },
   "default/instagram": {
-   "posts": 25,
-   "views": 3604,
-   "median": 169,
+   "posts": 24,
+   "views": 3435,
+   "median": 168,
    "best": 224,
    "best_hook": "Zile prošao neprijatelju ispred nosa",
    "best_streamer": "zile"
   },
   "dom/tiktok": {
-   "posts": 13,
-   "views": 3160,
-   "median": 148,
-   "best": 771,
+   "posts": 12,
+   "views": 3018,
+   "median": 149,
+   "best": 772,
    "best_hook": "Did Dom really mean to do that?",
    "best_streamer": "dom"
   },
   "pink/instagram": {
    "posts": 6,
-   "views": 1038,
-   "median": 151,
-   "best": 265,
+   "views": 1051,
+   "median": 152,
+   "best": 266,
    "best_hook": "Zašto Genije plače od smeha uživo?",
    "best_streamer": "genije"
   },
   "yugo_toons/instagram": {
-   "posts": 3,
-   "views": 446,
+   "posts": 4,
+   "views": 581,
    "median": 142,
    "best": 163,
    "best_hook": "Mujo rešava podelu pice",
@@ -82,33 +82,33 @@
   },
   "carczarr_story/instagram": {
    "posts": 4,
-   "views": 395,
+   "views": 410,
    "median": 105,
-   "best": 149,
+   "best": 150,
    "best_hook": "Kad gastarbajter šlepa stari Yugo",
    "best_streamer": "toon"
   },
   "carczarr_auto/tiktok": {
    "posts": 1,
-   "views": 302,
-   "median": 302,
-   "best": 302,
+   "views": 305,
+   "median": 305,
+   "best": 305,
    "best_hook": "Zašto je Golf 2 večna legenda?",
    "best_streamer": "toon"
   },
   "malogaze_wyr/tiktok": {
-   "posts": 1,
-   "views": 229,
-   "median": 229,
+   "posts": 2,
+   "views": 274,
+   "median": 137,
    "best": 229,
    "best_hook": "The Hardest 'Would You Rather' Ever (Gen Z Edition)",
    "best_streamer": "wyr"
   },
   "yugo_reality/instagram": {
    "posts": 2,
-   "views": 215,
-   "median": 107,
-   "best": 168,
+   "views": 229,
+   "median": 114,
+   "best": 176,
    "best_hook": "Nije joj bilo nimalo svejedno",
    "best_streamer": "reality"
   },
@@ -122,25 +122,33 @@
   },
   "biciklom_story/tiktok": {
    "posts": 1,
-   "views": 116,
-   "median": 116,
-   "best": 116,
+   "views": 117,
+   "median": 117,
+   "best": 117,
    "best_hook": "He stole my car to impress her",
    "best_streamer": "story"
   },
+  "carczarr_auto/instagram": {
+   "posts": 1,
+   "views": 100,
+   "median": 100,
+   "best": 100,
+   "best_hook": "Balkanska ikona: nepoderivi Stojadin",
+   "best_streamer": "toon"
+  },
   "default/youtube": {
    "posts": 5,
-   "views": 10,
-   "median": 1,
+   "views": 12,
+   "median": 3,
    "best": 6,
    "best_hook": "Zašto Genije ne veruje ovom glumcu?",
    "best_streamer": "genije"
   },
   "yugo_reality/youtube": {
    "posts": 2,
-   "views": 4,
-   "median": 2,
-   "best": 2,
+   "views": 6,
+   "median": 3,
+   "best": 3,
    "best_hook": "Mateja dominira već na samom početku",
    "best_streamer": "reality"
   },
@@ -185,64 +193,55 @@
    "best_streamer": "quiz"
   }
  },
- "accounts_prev_7d": {
-  "gta/tiktok": {
-   "posts": 1,
-   "views": 740,
-   "median": 740,
-   "best": 740,
-   "best_hook": "Zašto Mire ovako rešava devojke?",
-   "best_streamer": "mireoriginal"
-  }
- },
+ "accounts_prev_7d": {},
  "streamers_7d": {
   "ljatif/tiktok": {
-   "posts": 3,
-   "avg": 13844
+   "posts": 4,
+   "avg": 10421
   },
   "genije/tiktok": {
    "posts": 13,
-   "avg": 1755
+   "avg": 1769
   },
   "zile/tiktok": {
    "posts": 13,
-   "avg": 1451
+   "avg": 1475
   },
   "mireoriginal/tiktok": {
-   "posts": 11,
-   "avg": 1280
+   "posts": 10,
+   "avg": 1399
   },
   "kaicenat/youtube": {
    "posts": 6,
-   "avg": 1254
+   "avg": 1263
   },
   "top3-kai/youtube": {
    "posts": 6,
    "avg": 793
   },
   "dom/tiktok": {
-   "posts": 13,
-   "avg": 243
-  },
-  "wyr/tiktok": {
-   "posts": 1,
-   "avg": 229
+   "posts": 12,
+   "avg": 251
   },
   "kaicenat/tiktok": {
    "posts": 24,
    "avg": 210
   },
+  "delic/instagram": {
+   "posts": 1,
+   "avg": 190
+  },
   "ljatif/instagram": {
    "posts": 3,
    "avg": 183
   },
-  "delic/instagram": {
-   "posts": 1,
-   "avg": 182
+  "delic/tiktok": {
+   "posts": 2,
+   "avg": 176
   },
   "zile/instagram": {
    "posts": 9,
-   "avg": 170
+   "avg": 171
   },
   "genije/instagram": {
    "posts": 8,
@@ -250,31 +249,31 @@
   },
   "pink/instagram": {
    "posts": 1,
-   "avg": 144
+   "avg": 151
   },
-  "lacy/instagram": {
-   "posts": 3,
-   "avg": 139
-  },
-  "delic/tiktok": {
+  "wyr/tiktok": {
    "posts": 2,
-   "avg": 138
+   "avg": 137
   },
   "toon/instagram": {
-   "posts": 6,
-   "avg": 129
+   "posts": 8,
+   "avg": 128
   },
   "toon/tiktok": {
    "posts": 4,
-   "avg": 123
+   "avg": 124
+  },
+  "lacy/instagram": {
+   "posts": 2,
+   "avg": 120
   },
   "story/tiktok": {
    "posts": 1,
-   "avg": 116
+   "avg": 117
   },
   "reality/instagram": {
    "posts": 2,
-   "avg": 107
+   "avg": 114
   },
   "mireoriginal/instagram": {
    "posts": 6,
@@ -294,14 +293,14 @@
   },
   "reality/youtube": {
    "posts": 2,
-   "avg": 2
-  },
-  "toon/youtube": {
-   "posts": 3,
-   "avg": 1
+   "avg": 3
   },
   "ljatif/youtube": {
    "posts": 1,
+   "avg": 3
+  },
+  "toon/youtube": {
+   "posts": 3,
    "avg": 1
   },
   "zile/youtube": {
@@ -320,81 +319,77 @@
  "hours_7d": {
   "16:00": {
    "posts": 7,
-   "avg": 2665
+   "avg": 2679
   },
   "13:00": {
    "posts": 16,
-   "avg": 2584
+   "avg": 2603
   },
   "19:00": {
    "posts": 8,
-   "avg": 1614
+   "avg": 1651
   },
   "22:00": {
-   "posts": 10,
-   "avg": 1109
+   "posts": 11,
+   "avg": 1023
   },
   "15:00": {
    "posts": 19,
-   "avg": 934
+   "avg": 935
   },
   "21:00": {
    "posts": 24,
-   "avg": 471
+   "avg": 475
   },
   "01:00": {
    "posts": 6,
-   "avg": 241
+   "avg": 242
   },
   "18:00": {
    "posts": 9,
-   "avg": 222
-  },
-  "23:00": {
-   "posts": 4,
-   "avg": 216
+   "avg": 228
   },
   "17:00": {
    "posts": 18,
-   "avg": 177
-  },
-  "00:00": {
-   "posts": 1,
-   "avg": 162
+   "avg": 180
   },
   "20:00": {
    "posts": 18,
-   "avg": 145
+   "avg": 146
+  },
+  "23:00": {
+   "posts": 5,
+   "avg": 125
   },
   "14:00": {
    "posts": 10,
-   "avg": 123
+   "avg": 124
   }
  },
  "hook_ab_7d": {
   "hook A/tiktok": {
-   "posts": 42,
-   "avg": 1660
+   "posts": 41,
+   "avg": 1704
   },
   "hook B/tiktok": {
    "posts": 37,
-   "avg": 974
-  },
-  "hook A/youtube": {
-   "posts": 4,
-   "avg": 685
+   "avg": 983
   },
   "hook B/youtube": {
    "posts": 7,
-   "avg": 684
+   "avg": 690
+  },
+  "hook A/youtube": {
+   "posts": 4,
+   "avg": 690
   },
   "hook B/instagram": {
    "posts": 18,
    "avg": 164
   },
   "hook A/instagram": {
-   "posts": 12,
-   "avg": 128
+   "posts": 11,
+   "avg": 124
   }
  },
  "top_posts_7d": [
@@ -402,37 +397,37 @@
    "profile": "gta",
    "streamer": "ljatif",
    "hook": "Ljatif objasnio dramu oko bačenog telefona",
-   "views": 34518
+   "views": 34540
   },
   {
    "profile": "gta",
    "streamer": "mireoriginal",
    "hook": "Da li Mire stvarno botuje preglede?",
-   "views": 10689
+   "views": 10732
   },
   {
    "profile": "gta",
    "streamer": "genije",
    "hook": "Genije odbrusio svima koji traže pare",
-   "views": 9734
+   "views": 9862
   },
   {
    "profile": "balkan2",
    "streamer": "ljatif",
    "hook": "Koliko Ljatif duguje Baki za kameru?",
-   "views": 6440
+   "views": 6441
   },
   {
    "profile": "gta",
    "streamer": "zile",
    "hook": "Koliko je plena Zile upravo ukrao?",
-   "views": 5078
+   "views": 5094
   },
   {
    "profile": "gta",
    "streamer": "zile",
    "hook": "Zile uleteo u zasedu sa Lambom",
-   "views": 4776
+   "views": 4777
   },
   {
    "profile": "kai",
@@ -444,21 +439,13 @@
    "profile": "gta",
    "streamer": "genije",
    "hook": "Zašto Genije preti likovanjem uživo?",
-   "views": 2549
+   "views": 2562
   }
  ],
  "errors_24h": {
   "ai": {
    "count": 5,
    "last": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\""
-  },
-  "clips": {
-   "count": 2,
-   "last": "clip 20261220001528_01_lux27_01a29073-9680-7060-bbe0-a6db5e85c093_0: download came back empty after retries"
-  },
-  "clips/kaicenat": {
-   "count": 2,
-   "last": "moment: command timed out after 25 min: yt-dlp"
   },
   "post/maligangster": {
    "count": 1,
@@ -483,6 +470,10 @@
   "agents/orchestrator": {
    "count": 1,
    "last": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
+  },
+  "post/carczarr_baka": {
+   "count": 1,
+   "last": "no clip waiting for this account's slot"
   }
  },
  "queue_by_streamer": {
@@ -492,7 +483,7 @@
   "mireoriginal": 4,
   "kaicenat": 3,
   "pink": 27,
-  "dom": 8,
+  "dom": 7,
   "delic": 3,
   "ljatif": 0,
   "lux27": 0,
@@ -658,7 +649,7 @@
     "instagram"
    ],
    "paused": false,
-   "posted_24h": 1
+   "posted_24h": 2
   },
   "carczarr_stabi": {
    "kind": "toon",
@@ -682,7 +673,7 @@
     "instagram"
    ],
    "paused": false,
-   "posted_24h": 2
+   "posted_24h": 3
   },
   "malogaze_whatif": {
    "kind": "toon",
@@ -694,7 +685,7 @@
     "tiktok"
    ],
    "paused": false,
-   "posted_24h": 0
+   "posted_24h": 1
   },
   "malogaze_aita": {
    "kind": "toon",
@@ -716,7 +707,7 @@
     "tiktok"
    ],
    "paused": false,
-   "posted_24h": 0
+   "posted_24h": 1
   },
   "yugo_reality": {
    "kind": "clips",
@@ -787,7 +778,7 @@
    "streamers": [
     "dom"
    ],
-   "waiting_clips": 8
+   "waiting_clips": 7
   }
  },
  "tipsterko": {

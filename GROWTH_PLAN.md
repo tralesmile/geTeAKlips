@@ -220,3 +220,50 @@ pictures (free allowance, ~40–80/day — watch it), our renderer, captions, po
 - [ ] Trial Reels flag in `direct.py` (when "What goes where" is saved for carczarr IG)
 - [ ] Dashboard: a "Formats" view comparing median views per format per account (14-day window)
 - [ ] Update `ARCHITECTURE.md` and this file after each step
+
+---
+
+## Weekly review — 21 Dec 2026 (Claude Strategist)
+
+**Numbers (7 days):** 139 posts, 125k views. Balkan TikTok = 79% of all views (gta 82.6k, balkan2 15.6k).
+
+**Findings**
+1. **AI runs out every afternoon.** On 6 of 7 days all AI jobs failed ~13:00–19:00 (Gemini keys out of daily
+   quota) and the Claude backup is refused ("credit balance too low"). This morning all 4 Gemini agents failed.
+   Clip picking needs AI, so empty slots (Baka Prase test, Ljatif queue 0) are partly an AI problem, not a
+   content problem. → proposals: 2nd free Gemini key; AI budget guard.
+2. **Drama with stakes wins.** Ljatif (phone, camera debt to Baka) averaged ~10k on TikTok vs ~1.5k for Zile/Genije
+   gameplay. Baka Prase is the centre of most Balkan streamer drama in the press (feuds with Luks, Choda etc.);
+   ([Kurir](https://www.kurir.rs/stars/10026982/sukob-jutjubera-luks-optuzuje-bakuu-za-koriscenje-droga),
+   [Telegraf](https://www.telegraf.rs/jetset/vesti-jetset/3716586-puklo-prijateljstvo-bake-praseta-i-chode)) — the
+   Baka test on carczarr TikTok is the right bet once it actually gets clips. Avoid drug/abuse accusations in hooks.
+3. **Hook A/B is misleading on averages.** TikTok A 1,704 vs B 983, but without the one 34.5k Ljatif clip A ≈ 904 →
+   B slightly ahead. Judge by median. → proposal.
+4. **Platforms punish reposts more and more.** Instagram treats an account as an "aggregator" if most posts in a
+   rolling 30 days are reposts and stops recommending it ([Social Media Today](https://www.socialmediatoday.com/news/instagram-expands-originality-reach-penalties/819016/),
+   [PetaPixel](https://petapixel.com/2026/04/30/new-instagram-policies-target-reposted-content/)). YouTube's
+   2026 clarification: templated / mass-produced / little-commentary content is not monetisable
+   ([Tubefilter](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/),
+   [vidIQ](https://vidiq.com/blog/post/youtube-reused-content-policy-guide/)). TikTok buries duplicate files from
+   new accounts ([TokPortal](https://www.tokportal.com/learn/tiktok-duplicate-content-reach-drop)) — relevant for
+   MaliGangster (0 views on its first 2 posts) and the reality YouTube (3 views avg).
+5. **Clip reward campaigns** pay ~$0.50–1.50 per 1k views (TikTok/Reels/Shorts/X), but cash-out is hard where Stripe
+   isn't supported ([Opus](https://www.opus.pro/blog/whop-content-rewards)). Our Kai YouTube (~7.5k views/week) would
+   earn a few dollars a week → not worth building now; revisit if a Balkan streamer runs a campaign.
+
+**Accounts (keep / change / stop)**
+
+| Account | 7d posts · median | Audience | Verdict |
+|---|---|---|---|
+| @marlog2 TikTok (`gta`) | 25 · 905 | Balkan teens/20s, streamer gossip, beef, money | keep — engine |
+| carczarr TikTok (`balkan2` + Baka test) | 17 · 674 | same, a bit smaller | keep; Baka test needs clips first |
+| MaloGaze YouTube (`kai` + Top 3) | 12 · ~1,000–1,250 | US Gen Z Kai fans | keep — only real YT channel |
+| MaloGaze TikTok (whatif/aita/wyr) | 5 · ~0–190 | US, cold start | too early → judge 2 Jan |
+| Biciklom TikTok (`dom`) | 12 · 149 | US Dom fans (saturated) | change at 2 Jan review |
+| MaliGangster TikTok (Pink) | 2 · 0 | Balkan reality fans | too early; if still ~0 after 7 posts, check for a block |
+| yugoslovenko IG (memes, toons, reality) | ~12 · 114–152 | Balkan humour, 20–40 | keep; stay mostly original |
+| carczarr IG (`default` paused, story/auto toons) | 5 · ~100 | – | weak; judge 2 Jan |
+| carczarr YouTube / reality YouTube | 9 · 0–3 | none yet | dead so far; judge 2 Jan |
+| @tipsterko IG | record 33 W / 14 L (70%) | Balkan bettors | keep; results card still to build |
+
+**Decisions for the owner:** approve the AI-key idea (free, 5 minutes) — it unblocks the rest. Then the two builds.

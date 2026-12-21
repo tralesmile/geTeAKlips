@@ -166,5 +166,35 @@
   "agent": "claude_strategist",
   "kind": "start",
   "text": "Weekly research and strategy"
+ },
+ {
+  "at": 1797837910,
+  "agent": "claude_strategist",
+  "kind": "proposal",
+  "text": "1 new proposal(s) for your OK"
+ },
+ {
+  "at": 1797837910,
+  "agent": "claude_strategist",
+  "kind": "proposal",
+  "text": "1 new proposal(s) for your OK"
+ },
+ {
+  "at": 1797837910,
+  "agent": "claude_strategist",
+  "kind": "proposal",
+  "text": "1 new proposal(s) for your OK"
+ },
+ {
+  "at": 1797837911,
+  "agent": "claude_strategist",
+  "kind": "proposal",
+  "text": "1 new proposal(s) for your OK"
+ },
+ {
+  "at": 1797837929,
+  "agent": "claude_strategist",
+  "kind": "done",
+  "text": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
  }
 ]
