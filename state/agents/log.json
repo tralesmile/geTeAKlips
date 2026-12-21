@@ -532,5 +532,11 @@
   "agent": "researcher",
   "kind": "start",
   "text": "research: Find 3 fresh dispute moments from recent Baka Prase and Ljatif VODs to replenish empty Balkan clip slots."
+ },
+ {
+  "at": 1797860394,
+  "agent": "reporter",
+  "kind": "start",
+  "text": "snapshot: Save today's numbers and send alerts."
  }
 ]
