@@ -21,14 +21,14 @@
    "summary": "17 jobs failed due to AI quota exhaustion, blocking carczarr_baka and maligangster clip publishing."
   },
   "analyst": {
-   "runs": 3,
-   "state": "working",
+   "runs": 4,
+   "state": "done",
    "task": "Compare Mire vs Ljatif using the median and post count per streamer on gta and balkan2 TikTok, not just the best clip. Best clips so far: Mire 10,732, Ljatif 6,441, and Ljatif 34,540 last week. Say clearly that the data is thin. Then judge ",
    "job": "analyze",
    "started_at": 1797860461,
-   "finished_at": 1797859736,
-   "last_ok": 1797859736,
-   "summary": "Mire botting drama heavily outperforms Ljatif debt drama on TikTok, while AI quota errors block 17 jobs."
+   "finished_at": 1797860469,
+   "last_ok": 1797860469,
+   "summary": "Mire outperforms Ljatif on GTA TikTok, data is thin, and stream dispute keyword filtering is a solid idea."
   },
   "researcher": {
    "runs": 0,
@@ -96,8 +96,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 58; 0 alert(s) sent"
   }
  },
- "current": "analyst",
- "updated": 1797860461,
+ "current": null,
+ "updated": 1797860469,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
