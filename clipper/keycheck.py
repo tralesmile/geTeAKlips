@@ -25,6 +25,13 @@ def main():
         result[state] += 1
         print(f"KEY {i:2}: {state}", flush=True)
     print("SUMMARY:", dict(result))
+    from .common import load_config
+    from .llm import LLMError, _claude
+    cfg = load_config()
+    try:
+        print("CLAUDE BACKUP:", "works" if "OK" in _claude("Reply with the word OK.", 20, 0, cfg).upper() else "odd answer")
+    except (LLMError, requests.RequestException) as e:
+        print("CLAUDE BACKUP: fails:", str(e)[:200])
 
 
 if __name__ == "__main__":
