@@ -254,7 +254,7 @@ Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedul
 
 ### 5.1 Clip making
 `make.py` → for each non-paused streamer below its `queue_target`: newest unprocessed VOD (state/processed.json)
-→ download audio/video (yt-dlp, timeouts 1500 s) → faster-whisper transcript (Serbian for `language: sr`)
+→ download audio/video (yt-dlp, timeouts 480 s for pieces up to 10 min, 900 s for longer, 1500 s otherwise) → faster-whisper transcript (Serbian for `language: sr`)
 → AI picks moments → `edit.py` renders each → upload to `queue`. Kick VODs that start with a short inserted part
 (own clock, e.g. every lux27 stream) make ffmpeg write an empty file; `download_kick_section` then cuts from a trimmed
 playlist. AI failure = "retry later", never a crash loop.
@@ -482,3 +482,4 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 20 Dec: AI agent team (§4c): Gemini orchestrator + Ops, Analyst, Researcher, Creator, Designer, Worker every
   morning (agents.yml), Claude Director (replaces the daily health check) and weekly Claude Strategist; new
   Clip Studio tab "AI team" with proposals to approve; API route `/bot/keys`; timer also starts agents 09–12.
+- 21 Dec: Claude Director: long clip downloads now give up after 15 min instead of 25 (approved build ops8006670).

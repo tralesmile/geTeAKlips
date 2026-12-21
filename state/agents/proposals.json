@@ -7,7 +7,9 @@
   "title": "Add yt-dlp timeouts and duration limits",
   "why": "2 Kai Cenat clip downloads failed today after hitting 25-minute timeouts.",
   "patch": null,
-  "status": "approved"
+  "status": "done",
+  "done_at": 1797849734,
+  "result": "Long section downloads time out after 15 min (was 25); short ones stay at 8 min."
  },
  {
   "id": "ops8006671",

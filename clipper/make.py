@@ -63,7 +63,8 @@ def _download(cmd, find, tries=3, timeout=None):
 def section_timeout(start, end):
     """Short pieces finish in a minute or two. Twitch recordings that aren't closed yet
     can make ffmpeg wait forever (20 Dec: 2 x 25 min lost), so give up sooner on those."""
-    return 480 if end - start <= 600 else None   # None = the normal limit in common.run
+    # longer pieces get 15 min (was the 25 min default, which cost 2 x 25 min on 20 Dec)
+    return 480 if end - start <= 600 else 900
 
 
 def download_audio(url, start, end, folder):
