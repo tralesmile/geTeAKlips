@@ -682,5 +682,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "nothing new approved · 6 waiting for your OK"
+ },
+ {
+  "at": 1797888500,
+  "agent": "claude_strategist",
+  "kind": "proposal",
+  "text": "1 new proposal(s) for your OK"
  }
 ]

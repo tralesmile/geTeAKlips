@@ -148,6 +148,16 @@ Each step: owner says yes → build → dry run → docs → done.
   G1–O).
 - 0.3 Untangle the map in section 6 (only the parts the owner approves).
 - 0.4 Free Upload-Post extras: first comment, cover frame, AI labels on AI videos, Instagram Trial Reels for tests.
+- 0.5 Free AI backups behind Gemini (researched 21 Dec 2026), so nothing stops when Gemini quota runs out:
+  - **Groq** (console.groq.com, no card): ~1,000 requests + 200,000 tokens/day per model, very fast, open models
+    (gpt-oss-120b, qwen). Owner creates a free key and saves it in Clip Studio; Claude adds it to `llm.py`.
+  - **Cloudflare Workers AI** (the Clip Studio Cloudflare account we already have): 10,000 neurons/day free
+    (~240,000 tokens), called through the Clip Studio API worker. No new account.
+  - Rule: Serbian text people read (captions, scripts, subtitle checks) stays on Gemini (open models are weaker in
+    Serbian); backups take English text and analysis (AI team, reports), and anything when Gemini is out.
+  - Not worth it: OpenRouter free (50 requests/day, changing models), GitHub Models (50–150/day), Mistral (no
+    free API since Nov 2026), Cerebras (now a paid trial).
+  - Done when: Reports → Health shows 0 "AI quota errors" for a week while all jobs keep running.
 
 **Phase 1: GROW better (weeks 1–4)**
 - 1.1 New hook rules in the AI prompt (person + stake, true to the clip, 6–10 words, no "funny moment").
@@ -184,3 +194,5 @@ Baka slot above 1,000 median; MaliGangster above 0 or paused.
 3. Context line on GROW clips: yes / test on one account first?
 4. Reality YouTube: pause on 2 Jan if still ~0?
 5. Thresholds in section 5 (2,000 / 10,000 followers) OK?
+6. Step 0.5 free AI backups (Groq + Cloudflare): yes? If yes, create a free Groq key at console.groq.com and save it
+   in Clip Studio. Also an "Approve" card in Clip Studio → Team.
