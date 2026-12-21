@@ -66,10 +66,16 @@
    "finished_at": 1797801292,
    "last_ok": 1797801292,
    "summary": "nothing new approved · 1 waiting for your OK"
+  },
+  "claude_strategist": {
+   "runs": 0,
+   "state": "working",
+   "task": "Weekly research and strategy",
+   "started_at": 1797837828
   }
  },
- "current": null,
- "updated": 1797801292,
+ "current": "claude_strategist",
+ "updated": 1797837828,
  "done_today": {
   "2026-12-20": [
    "analyst/analyze",

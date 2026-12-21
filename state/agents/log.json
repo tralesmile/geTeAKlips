@@ -160,5 +160,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "nothing new approved · 1 waiting for your OK"
+ },
+ {
+  "at": 1797837828,
+  "agent": "claude_strategist",
+  "kind": "start",
+  "text": "Weekly research and strategy"
  }
 ]
