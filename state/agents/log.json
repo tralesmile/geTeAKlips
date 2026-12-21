@@ -460,5 +460,41 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
+ },
+ {
+  "at": 1797859417,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ ops: Resolve the empty carczarr_baka queue and apply the approved fix for missing biciklom_whatif scripts."
+ },
+ {
+  "at": 1797859417,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ analyst: Compare viewer retention on Mire botting clips versus Ljatif debt drama to isolate our strongest controversy angle."
+ },
+ {
+  "at": 1797859417,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ researcher: Find 3 fresh dispute moments from recent Baka Prase and Ljatif VODs to replenish empty Balkan clip slots."
+ },
+ {
+  "at": 1797859417,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ creator: Draft 5 punchy Serbian drama hooks focused on money and equipment disputes for upcoming Ljatif and Mire clips."
+ },
+ {
+  "at": 1797859417,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ designer: Audit visual hook text and framing on the 6 pending approval clips before they enter the queue."
+ },
+ {
+  "at": 1797859417,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "Balkan drama is driving our views; we are clearing empty slots and replenishing clips while managing AI quota limits."
  }
 ]
