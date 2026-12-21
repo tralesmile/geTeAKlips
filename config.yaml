@@ -148,18 +148,17 @@ streamers:
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
     notify: false
-  - name: bakaprase             # 20 Dec: most-watched Serbian streamer; 14-post test on carczarr TikTok only
+  - name: bakaprase             # 20 Dec: most-watched Serbian streamer; 14-post test on carczarr TikTok only (casino allowed, 21 Dec)
     profile: carczarr_baka
     url: https://kick.com/bakaprase/videos
     credit: "Baka Prase"
     language: sr
     whisper_model: base
     queue_target: 3
-    clips_per_vod: 5           # more picks, because casino moments are thrown away
+    clips_per_vod: 3
     look_back_vods: 5
-    skip_gambling: true        # he also streams slots: those clips are never made (clipper/gambling.py)
-    focus: "(ONLY just chatting, IRL, calls, stories, arguments, jokes and drama about people or money; NEVER
-      slots, casino, betting, bonuses, spins, deposits or any talk about gambling)"
+    skip_gambling: false       # 21 Dec (owner): casino content is allowed. true = no casino clips (gambling.py)
+    focus: "(any part: just chatting, IRL, stories, arguments, and big casino wins, losses and reactions)"
     tag: ""
     tags: "#bakaprase #balkan #srbija #kick #smesno"
     notify: false

@@ -43,7 +43,7 @@ A **slot** (also called *profile* in code) is one posting account/role. Defined 
 |---|---|---|---|---|---|
 | `default` | carczarr IG + YouTube | best Balkan clips. **Paused 20 Dec** (reposts hurt Instagram reach; YouTube got 0–6 views) | Instagram; 17:07 also YouTube | `default` | – |
 | `balkan2` | carczarr TikTok | Balkan clips | TikTok | `default` | 15:07 17:07 21:07 |
-| `carczarr_baka` | carczarr TikTok | Baka Prase clips, test of 14 posts from 20 Dec; gambling is filtered out (`gambling.py`) | TikTok | `default` | 19:07 23:07 |
+| `carczarr_baka` | carczarr TikTok | Baka Prase clips, test of 14 posts from 20 Dec; casino content allowed (owner, 21 Dec) | TikTok | `default` | 19:07 23:07 |
 | `kai` | MaloGaze YouTube | Kai Cenat clips (TikTok stopped 20 Dec) + the daily Top 3 | YouTube | `kai` | 15:07 18:07 |
 | `gta` | @marlog2 | Balkan clips (main Balkan account) | TikTok | `gta` | 13:07 16:07 19:07 22:07 |
 | `dom` | Biciklom | Dom clips (83 % US audience) | TikTok | `dom` | 21:07 01:07 |
@@ -483,3 +483,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   morning (agents.yml), Claude Director (replaces the daily health check) and weekly Claude Strategist; new
   Clip Studio tab "AI team" with proposals to approve; API route `/bot/keys`; timer also starts agents 09–12.
 - 21 Dec: Claude Director: long clip downloads now give up after 15 min instead of 25 (approved build ops8006670).
+- 21 Dec: Baka Prase casino filter switched off at the owner's request (`skip_gambling: false`); every clip had a casino on screen.
+  `gambling.py` stays available for other streamers.
