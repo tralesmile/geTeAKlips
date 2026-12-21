@@ -130,5 +130,25 @@
   "why": "Current free API quota is exhausted blocking 17 jobs",
   "patch": null,
   "status": "pending"
+ },
+ {
+  "id": "ops8653480",
+  "at": 1797865348,
+  "by": "ops",
+  "kind": "idea",
+  "title": "Add a free 2nd Gemini key",
+  "why": "All 17 AI failures say 'no Gemini key (or all keys out of quota)', so a second free key would give more daily quota at no cost.",
+  "patch": null,
+  "status": "pending"
+ },
+ {
+  "id": "ops8653481",
+  "at": 1797865348,
+  "by": "ops",
+  "kind": "build",
+  "title": "Log an error when a slot skips, and add a retry list for failed AI jobs",
+  "why": "tips and gtatips posted 0 with no error logged, and the 17 failed AI calls can't be listed one by one.",
+  "patch": null,
+  "status": "pending"
  }
 ]

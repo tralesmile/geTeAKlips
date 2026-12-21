@@ -11,14 +11,14 @@
    "summary": "17 AI jobs failed due to empty API quotas, pausing carczarr_baka, but GTA drama clips (Mire, Ljatif) lead our 90k weekly views."
   },
   "ops": {
-   "runs": 4,
-   "state": "working",
+   "runs": 5,
+   "state": "done",
    "task": "List the 17 failed AI jobs and mark which can safely retry after the quota resets. Find out why carczarr_baka has 0 clips and why tips and gtatips posted 0 in 24h. Check the maligangster 'no clip waiting' error, since it shows 27 waiting cl",
    "job": "check",
    "started_at": 1797865307,
-   "finished_at": 1797860460,
-   "last_ok": 1797860460,
-   "summary": "17 jobs failed due to AI quota exhaustion, blocking carczarr_baka and maligangster clip publishing."
+   "finished_at": 1797865348,
+   "last_ok": 1797865348,
+   "summary": "Main clip slots are posting (31 posts in 24h), but AI is out of quota, carczarr_baka, tips and gtatips posted 0, and no queued clip or paused slot was touched."
   },
   "analyst": {
    "runs": 4,
@@ -97,8 +97,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 58; 0 alert(s) sent"
   }
  },
- "current": "ops",
- "updated": 1797865307,
+ "current": null,
+ "updated": 1797865348,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",

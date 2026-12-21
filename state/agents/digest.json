@@ -1,11 +1,11 @@
 {
- "made_at": 1797862000,
- "made_local": "2026-12-21 15:06",
+ "made_at": 1797865309,
+ "made_local": "2026-12-21 16:01",
  "totals": {
-  "views_7d": 90528,
-  "posts_7d": 139,
-  "posts_24h": 30,
-  "queue": 58
+  "views_7d": 83858,
+  "posts_7d": 141,
+  "posts_24h": 31,
+  "queue": 62
  },
  "accounts_7d": {
   "gta/tiktok": {
@@ -17,12 +17,12 @@
    "best_streamer": "mireoriginal"
   },
   "balkan2/tiktok": {
-   "posts": 17,
-   "views": 15599,
-   "median": 674,
-   "best": 6441,
-   "best_hook": "Koliko Ljatif duguje Baki za kameru?",
-   "best_streamer": "ljatif"
+   "posts": 16,
+   "views": 9158,
+   "median": 625,
+   "best": 1598,
+   "best_hook": "Zile uleteo u haos sa Lambom",
+   "best_streamer": "zile"
   },
   "kai/youtube": {
    "posts": 6,
@@ -32,14 +32,6 @@
    "best_hook": "Did Kai Cenat really lose to AI?",
    "best_streamer": "kaicenat"
   },
-  "kai/tiktok": {
-   "posts": 23,
-   "views": 4811,
-   "median": 225,
-   "best": 470,
-   "best_hook": "Kai Cenat cannot believe this gift",
-   "best_streamer": "kaicenat"
-  },
   "None/youtube": {
    "posts": 6,
    "views": 4758,
@@ -47,6 +39,14 @@
    "best": 1091,
    "best_hook": "Top 3 Kai Cenat moments of the day 😂 15.12. #shorts",
    "best_streamer": "top3-kai"
+  },
+  "kai/tiktok": {
+   "posts": 22,
+   "views": 4582,
+   "median": 224,
+   "best": 470,
+   "best_hook": "Kai Cenat cannot believe this gift",
+   "best_streamer": "kaicenat"
   },
   "default/instagram": {
    "posts": 23,
@@ -202,10 +202,18 @@
    "best_hook": "Ljatif objasnio dramu oko bačenog telefona",
    "best_streamer": "ljatif"
   },
-  "kai/tiktok": {
+  "balkan2/tiktok": {
    "posts": 1,
-   "views": 232,
-   "median": 232,
+   "views": 6441,
+   "median": 6441,
+   "best": 6441,
+   "best_hook": "Koliko Ljatif duguje Baki za kameru?",
+   "best_streamer": "ljatif"
+  },
+  "kai/tiktok": {
+   "posts": 2,
+   "views": 461,
+   "median": 230,
    "best": 232,
    "best_hook": "What is Kai Cenat favorite Marvel movie",
    "best_streamer": "kaicenat"
@@ -220,10 +228,6 @@
   }
  },
  "streamers_7d": {
-  "ljatif/tiktok": {
-   "posts": 3,
-   "avg": 2382
-  },
   "genije/tiktok": {
    "posts": 13,
    "avg": 1769
@@ -244,6 +248,10 @@
    "posts": 6,
    "avg": 793
   },
+  "ljatif/tiktok": {
+   "posts": 2,
+   "avg": 353
+  },
   "dom/tiktok": {
    "posts": 12,
    "avg": 251
@@ -253,8 +261,8 @@
    "avg": 213
   },
   "kaicenat/tiktok": {
-   "posts": 23,
-   "avg": 209
+   "posts": 22,
+   "avg": 208
   },
   "delic/instagram": {
    "posts": 1,
@@ -355,8 +363,8 @@
    "avg": 1023
   },
   "15:00": {
-   "posts": 19,
-   "avg": 935
+   "posts": 17,
+   "avg": 653
   },
   "13:00": {
    "posts": 14,
@@ -392,13 +400,13 @@
   }
  },
  "hook_ab_7d": {
-  "hook B/tiktok": {
-   "posts": 36,
-   "avg": 1004
-  },
   "hook A/tiktok": {
    "posts": 40,
    "avg": 883
+  },
+  "hook B/tiktok": {
+   "posts": 34,
+   "avg": 867
   },
   "hook B/youtube": {
    "posts": 7,
@@ -431,12 +439,6 @@
    "views": 9862
   },
   {
-   "profile": "balkan2",
-   "streamer": "ljatif",
-   "hook": "Koliko Ljatif duguje Baki za kameru?",
-   "views": 6441
-  },
-  {
    "profile": "gta",
    "streamer": "zile",
    "hook": "Koliko je plena Zile upravo ukrao?",
@@ -465,6 +467,12 @@
    "streamer": "zile",
    "hook": "Zile sam rešio šestoricu u sekundi",
    "views": 2379
+  },
+  {
+   "profile": "kai",
+   "streamer": "kaicenat",
+   "hook": "Kai Cenat cannot believe this gift",
+   "views": 1959
   }
  ],
  "errors_24h": {
@@ -488,10 +496,6 @@
    "count": 2,
    "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
   },
-  "post/maligangster": {
-   "count": 1,
-   "last": "no clip waiting for this account's slot"
-  },
   "post/biciklom_whatif": {
    "count": 1,
    "last": "toon video: no whatif script passed"
@@ -504,15 +508,15 @@
  "queue_by_streamer": {
   "genije": 4,
   "mireoriginal": 4,
-  "kaicenat": 3,
-  "zile": 3,
-  "pink": 27,
+  "kaicenat": 2,
+  "zile": 5,
+  "pink": 26,
   "dom": 7,
   "delic": 3,
   "reality": 4,
-  "ljatif": 3,
-  "lux27": 0,
-  "bakaprase": 0
+  "ljatif": 4,
+  "bakaprase": 3,
+  "lux27": 0
  },
  "slots": {
   "default": {
@@ -536,7 +540,7 @@
     "genije",
     "lux27"
    ],
-   "waiting_clips": 17
+   "waiting_clips": 20
   },
   "balkan2": {
    "kind": "clips",
@@ -558,7 +562,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 17
+   "waiting_clips": 20
   },
   "carczarr_baka": {
    "kind": "clips",
@@ -574,7 +578,7 @@
    "streamers": [
     "bakaprase"
    ],
-   "waiting_clips": 0
+   "waiting_clips": 3
   },
   "kai": {
    "kind": "clips",
@@ -590,7 +594,7 @@
    "streamers": [
     "kaicenat"
    ],
-   "waiting_clips": 3
+   "waiting_clips": 2
   },
   "gta": {
    "kind": "clips",
@@ -613,7 +617,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 17
+   "waiting_clips": 20
   },
   "tips": {
    "kind": "memes",
@@ -770,7 +774,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 44
+   "waiting_clips": 46
   },
   "maligangster": {
    "kind": "clips",
@@ -783,11 +787,11 @@
     "tiktok"
    ],
    "paused": false,
-   "posted_24h": 2,
+   "posted_24h": 3,
    "streamers": [
     "pink"
    ],
-   "waiting_clips": 27
+   "waiting_clips": 26
   },
   "dom": {
    "kind": "clips",

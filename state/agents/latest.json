@@ -18,40 +18,46 @@
   "new_proposals": 0
  },
  "ops": {
-  "health": "bad",
-  "summary": "17 jobs failed due to AI quota exhaustion, blocking carczarr_baka and maligangster clip publishing.",
+  "health": "warning",
+  "summary": "Main clip slots are posting (31 posts in 24h), but AI is out of quota, carczarr_baka, tips and gtatips posted 0, and no queued clip or paused slot was touched.",
   "issues": [
    {
-    "title": "17 failed AI jobs",
-    "cause": "Gemini and Claude free quotas exhausted",
-    "fix": "Wait for quota reset or OK free 2nd Gemini key",
-    "who": "owner"
-   },
-   {
-    "title": "carczarr_baka 0 clips",
-    "cause": "AI quota failure prevented clip generation",
-    "fix": "Restore AI quota",
-    "who": "owner"
-   },
-   {
-    "title": "tips and gtatips 0 posts",
-    "cause": "No scheduled content posted in 24h",
-    "fix": "Check generation pipeline after quota reset",
+    "title": "1) 17 AI failures: all are quota, none are GitHub job failures",
+    "cause": "Gemini has no key with quota left, and the Claude backup fails with a 400 error (the message is cut off in the data). The GitHub job failure list is empty, so these are AI calls, not crashed jobs. Only 13 are named: researcher 4, creator 4, designer 3, orchestrator 2. The other 4 are not named in the data, so I can't list them one by one.",
+    "fix": "SAFE to retry after the quota resets: researcher 4, creator 4, designer 3, orchestrator 2. They only write text and never post or touch the queue, and they already retry on the next run. The 4 unnamed ones: retry only after Claude checks what they were. NOT a quota issue: post/biciklom_whatif ('no whatif script passed'). Claude should check it before any retry.",
     "who": "bot"
    },
    {
-    "title": "maligangster no clip waiting",
-    "cause": "Slot error despite 27 clips in queue",
-    "fix": "Investigate slot assignment matching in Clip Studio",
+    "title": "2) carczarr_baka shows 0 posted, but it does have 3 clips waiting",
+    "cause": "The data says 3 waiting clips (streamer bakaprase), 0 posted in 24h, and one error: 'no clip waiting for this account's slot'. So the clips exist but the slot can't use them. Likely causes: they are not ready (e.g. missing AI caption or render) or they don't match the slot. I can't confirm which from the numbers.",
+    "fix": "Claude checks why the slot skips those 3 clips. Do not delete them and do not change the slot. It posts at 19:07 and 23:07, so check after tonight's 19:07 run.",
+    "who": "claude"
+   },
+   {
+    "title": "3) tips (memes) and gtatips (betting) posted 0 in 24h",
+    "cause": "Both are unpaused Instagram slots and both missed every slot in the last 24h. No error is logged for either, so they skip silently. Most likely they need fresh AI text and Gemini is out of quota, but that is not confirmed.",
+    "fix": "Claude checks why these slots skip and makes them log an error when they do. They should recover on their own once AI quota is back; if they are still at 0 after the next reset, escalate.",
+    "who": "claude"
+   },
+   {
+    "title": "4) maligangster 'no clip waiting' error: not found in the data",
+    "cause": "That error belongs to carczarr_baka, not maligangster. maligangster is fine: 26 clips waiting (not 27), 3 posted in 24h. Its 7-day stats look odd (2 posts, 0 views), so the view counts may be late or thin.",
+    "fix": "No action on the slot. Recheck its views in 2 days.",
     "who": "bot"
+   },
+   {
+    "title": "5) Claude backup is also failing (400 error)",
+    "cause": "When Gemini runs out there is no working second AI, which is why everything stops. The reason for the 400 is cut off in the data.",
+    "fix": "Owner checks the Claude key and billing, and says if any cost is OK. Nothing is unpaused: default and pink stay paused (66 clips waiting, none deleted).",
+    "who": "owner"
    }
   ],
   "failed_jobs": [],
   "agent": "ops",
   "job": "check",
-  "at": 1797860460,
+  "at": 1797865348,
   "task": "List the 17 failed AI jobs and mark which can safely retry after the quota resets. Find out why carczarr_baka has 0 clips and why tips and gtatips posted 0 in 24h. Check the maligangster 'no clip waiting' error, since it shows 27 waiting clips. Do not delete any queued clips, and do not unpause any slot. Report to the owner in 5 lines.",
-  "new_proposals": 1
+  "new_proposals": 2
  },
  "analyst": {
   "summary": "Mire outperforms Ljatif on GTA TikTok, data is thin, and stream dispute keyword filtering is a solid idea.",

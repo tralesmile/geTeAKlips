@@ -658,5 +658,17 @@
   "agent": "ops",
   "kind": "start",
   "text": "check: List the 17 failed AI jobs and mark which can safely retry after the quota resets. Find out why carczarr_baka has 0 clips and why tips and gtatips posted 0 in 24h. Check the maligangster 'no clip waiting' error, since it shows 27 waiting clips. Do not delete any queued clips, and do not unpause any slot. Report to the owner in 5 lines."
+ },
+ {
+  "at": 1797865348,
+  "agent": "ops",
+  "kind": "proposal",
+  "text": "2 new proposal(s) for your OK"
+ },
+ {
+  "at": 1797865348,
+  "agent": "ops",
+  "kind": "done",
+  "text": "Main clip slots are posting (31 posts in 24h), but AI is out of quota, carczarr_baka, tips and gtatips posted 0, and no queued clip or paused slot was touched."
  }
 ]
