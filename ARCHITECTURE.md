@@ -518,6 +518,8 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 21 Dec: Clip Studio "Gemini key" box checks a pasted key with Google instead of requiring it to start with
   "AIza" (Google's newer keys can look different).
 - 21 Dec: fix: the agents' in-between saves now include state/history (they were failing and a run hung ~25 min).
+- 21 Dec: AI team fails fast on Gemini quota (`GEMINI_NO_WAIT=1`, no 35 s waits per key) and the Researcher no
+  longer tries web search (blocked on free Gemini); failed jobs retry in the next run.
 - 21 Dec: Claude Director: long clip downloads now give up after 15 min instead of 25 (approved build ops8006670).
 - 21 Dec: Baka Prase casino filter switched off at the owner's request (`skip_gambling: false`); every clip had a casino on screen.
   `gambling.py` stays available for other streamers.

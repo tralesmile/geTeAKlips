@@ -55,6 +55,9 @@ def gemini_request(body, model, timeout=300):
             if "PerDay" in r.text or "per day" in r.text.lower() or attempt:
                 _dead_keys.add((key, model))  # daily quota gone: next key
                 break
+            if os.environ.get("GEMINI_NO_WAIT") == "1":   # AI team: fail fast, retry next run
+                _dead_keys.add((key, model))
+                break
             time.sleep(35)                   # per-minute limit: wait once
     return r
 

@@ -320,7 +320,7 @@ def researcher(cfg, d, task):
               '"fits_account": "slot", "how": "how we could use it today"}], '
               '"formats": [{"format": "...", "why_it_works": "...", "fits_account": "..."}], '
               '"watch": ["streamers, pages or topics to watch"], "sources": ["urls if you used web search"], '
-              + PROPOSAL_SCHEMA + "}\n" + PATCH_HELP, search=2)
+              + PROPOSAL_SCHEMA + "}\n" + PATCH_HELP, search=0)   # free Gemini blocks web search
     out["google_trends"] = t
     return out
 
@@ -700,6 +700,7 @@ def main():
         print("agents switched off in Clip Studio")
         return
     load_studio_keys(cfg)
+    os.environ.setdefault("GEMINI_NO_WAIT", "1")   # never sit in 35 s quota waits; a failed job retries next run
     if a.cmd == "run":
         job = a.job or next((j["job"] for j in schedule(cfg) if j["agent"] == a.agent), None)
         if a.agent == "all":
