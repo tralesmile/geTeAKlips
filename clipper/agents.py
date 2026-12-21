@@ -81,7 +81,26 @@ def team(cfg):
     return {a["id"]: a for a in (cfg.get("agents") or {}).get("team") or []}
 
 
+_live_off = False
+
+
+def live(agent, **fields):
+    """Tell the live board (Clip Studio API) what this agent is doing right now. Never blocks a job:
+    short timeout, errors ignored, and after one failure it stays quiet for the rest of the run."""
+    global _live_off
+    secret = os.environ.get("CS_SECRET", "")
+    if _live_off or not secret:
+        return
+    try:
+        from .direct import api_url
+        requests.post(f"{api_url()}/bot/live", headers={"X-Bot-Secret": secret}, timeout=4,
+                      json=dict(fields, agent=agent))
+    except Exception:
+        _live_off = True
+
+
 def log(agent, kind, text):
+    live(agent, line=str(text)[:300], kind=kind)
     items = jload("log.json", [])
     items.append({"at": int(time.time()), "agent": agent, "kind": kind, "text": str(text)[:400]})
     jsave("log.json", items[-300:])
@@ -110,6 +129,8 @@ def set_status(agent, state, task="", summary=None, job=None):
         a["summary"] = summary[:600]
     st["updated"] = t
     jsave("status.json", st)
+    live(agent, state=state, task=a.get("task", ""), job=a.get("job"), summary=a.get("summary", ""),
+         **({"step": "Getting ready", "pct": 5} if state == "working" else {}))
 
 
 def push(message):
@@ -181,6 +202,7 @@ def ask(cfg, agent, task, context, schema, images=None, search=0):
               f"Reply with ONLY one JSON object, no markdown, in this shape:\n{schema}")
     last = None
     for attempt in range(2):
+        live(agent, step="Thinking with AI" + (" (2nd try)" if attempt else ""), pct=45 if not attempt else 60)
         try:
             return parse_json(complete(ai_cfg(cfg), prompt, max_tokens=6000, search=search, images=images))
         except ValueError as e:
@@ -591,9 +613,13 @@ def run_job(cfg, agent, job, d=None):
     set_status(agent, "working", task, job=job)
     log(agent, "start", f"{job}: {task}")
     push(f"Agents: {agent} started {job}")
+    if not d:
+        live(agent, step="Reading today's numbers", pct=15)
     d = d or digest_mod.build()
     try:
+        live(agent, step="Working on the task", pct=30)
         out = fn(cfg, d, task)
+        live(agent, step="Saving the results", pct=90)
         out = out if isinstance(out, dict) else {"summary": str(out)}
         out.update({"agent": agent, "job": job, "at": int(time.time()), "task": task})
         n = add_proposals(cfg, agent, out.pop("proposals", None)) if agent not in ("worker", "reporter") else 0

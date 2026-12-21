@@ -405,6 +405,8 @@ Edits made in the website take effect at the next run of each job.
 | `/bot/accounts`, `/bot/token/:id` | For the bot (header `X-Bot-Secret` = `CS_SECRET`): fresh tokens (refreshes Google tokens). |
 | `/keys` (GET/PUT) | Gemini keys and a GitHub token saved from the app (stored in KV, never returned). |
 | `/ai` | Ask AI through all Gemini keys (KV + GitHub secrets), rotating on quota; models from the request. |
+| `/bot/live` | AI agents report what they're doing (POST, `X-Bot-Secret`); kept in the Durable Object `LiveBoard`. |
+| `/live` | The live board for the AI team page (signed in). |
 | `/bot/image` | Free AI picture (Workers AI FLUX schnell, 1024×1024) for animated videos (header `X-Bot-Secret`). |
 | `/status` | What the API has configured (booleans, ids, callback URLs, users). |
 | `/users` (PUT) | Who may sign in (KV list added to `ALLOWED_USERS`). |
@@ -526,3 +528,6 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 21 Dec: owner added 15 Gemini keys (3 accounts) to `GEMINI_API_KEYS`; new `key-check.yml` tests them. Logs show key numbers, not key endings.
 - 21 Dec (owner): Baka Prase clips kept as made (his stream's casino sponsor panel stays in the frame), up to 6 waiting, moments with Marko Jack first.
 - 21 Dec (owner): Delić clips also put moments with Marko Jack first (he has no Kick channel; TikTok @marko.jack is not reposted).
+- 21 Dec: AI team page is live: agents report every step (`agents.live()` → API `/bot/live`, a Durable Object
+  `LiveBoard`, no KV writes); the page asks `/live` every 4 s and repaints only the live parts (hero, cards with
+  progress, live feed, timeline). Restyled as a control room.

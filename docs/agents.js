@@ -50,16 +50,81 @@ const AG_STATE = { working: ["run", "Working"], done: ["ok", "Done"], failed: ["
 const PROP_KIND = { settings: "Settings change", build: "Build (Claude)", idea: "Idea" };
 const PROP_STATUS = { approved: "Approved · Claude builds it", applied: "Applied ✓", done: "Built ✓", rejected: "Rejected", noted: "Noted", expired: "Expired" };
 
-function agentCard(a, st) {
-  const s = st[a.id] || {}, [dot, word] = AG_STATE[s.state] || ["", "Idle"];
+/* ---------- live board (Clip Studio API /live, Durable Object) ----------
+   Agents report every step there; the page asks every 4 s, so you see who works on what right away. */
+const AG_LIVE_MS = 4000;
+const agLiveOn = () => !!(S.apiUrl && S.session);
+function agState(id) {             // freshest of: live board, status.json
+  const s = ((S.data.agents || {}).status?.agents || {})[id] || {}, l = (S.live?.agents || {})[id];
+  if (!l) return s;
+  const fileAt = Math.max(s.started_at || 0, s.finished_at || 0);
+  return l.seen >= fileAt ? Object.assign({}, s, l) : s;
+}
+const agTeamLive = () => agTeam().map(a => ({ a, s: agState(a.id) }));
+const agWorking = () => agTeamLive().filter(x => x.s.state === "working" && (!x.s.seen || now() - x.s.seen < 3600));
+const agClock = t => { const d = Math.max(0, now() - t | 0); return d < 3600 ? `${d / 60 | 0}:${String(d % 60).padStart(2, "0")}` : `${d / 3600 | 0}h ${(d % 3600) / 60 | 0}m`; };
+
+function agHero() {
+  const w = agWorking();
+  const conn = !agLiveOn() ? `<span class="cr-conn off">no live link</span>`
+    : S.liveErr ? `<span class="cr-conn off">live link lost, retrying</span>` : `<span class="cr-conn"><i></i>LIVE</span>`;
+  if (!w.length) {
+    const { hm } = skopje(), sched = agSched().filter(agToday).sort((a, b) => a.at.localeCompare(b.at)), nxt = sched.find(r => r.at > hm);
+    return `<div class="cr-hero idle"><div class="cr-top">${conn}<span class="muted">${S.live?.updated ? "last signal " + ago(S.live.updated) : ""}</span></div>
+      <div class="cr-idle"><div class="cr-orb"></div><div><b>Team is resting</b><span>${nxt ? `Next: ${agName(nxt.agent)} at ${nxt.at}` : sched[0] ? `Next: ${agName(sched[0].agent)} tomorrow at ${sched[0].at}` : ""}</span></div></div></div>`;
+  }
+  return `<div class="cr-hero"><div class="cr-top">${conn}<span class="muted">${w.length} working</span></div>${w.map(({ a, s }) => `
+    <div class="cr-now"><span class="cr-emoji">${a.emoji}</span><div class="cr-main"><span class="cr-label">WORKING NOW</span>
+      <b>${esc(a.name)}</b><em>${esc(s.task || "")}</em>
+      <div class="cr-step"><span>${esc(s.step || "Working")}</span><span class="cr-time" data-since="${s.started_at || now()}">${agClock(s.started_at || now())}</span></div>
+      <div class="cr-bar"><i style="width:${Math.max(4, Math.min(100, s.pct || 5))}%"></i></div></div></div>`).join("")}</div>`;
+}
+
+function agFeed() {
+  const lines = (S.live?.feed?.length ? S.live.feed : (S.data.agents?.log || []).slice(-40)).slice(-30).reverse(), seen = S.feedSeen || 0;
+  return lines.map(l => `<div class="cr-line ${l.at > seen && seen ? "new" : ""} k-${esc(l.kind)}"><span class="t">${new Date(l.at * 1000).toLocaleTimeString("en-GB", { timeZone: TZ, hour: "2-digit", minute: "2-digit", second: "2-digit" })}</span>
+    <span class="who">${agName(l.agent)}</span><span class="txt">${esc(l.text)}</span></div>`).join("") || '<p class="muted">Quiet. Lines appear here the moment an agent starts.</p>';
+}
+
+function agTimeline() {
+  const { hm } = skopje(), A = S.data.agents, done = ((A.status.done_today || {})[localParts(now()).day] || []);
+  return agSched().filter(agToday).sort((a, b) => a.at.localeCompare(b.at)).map(r => {
+    const s = agState(r.agent), key = `${r.agent}/${r.job}`, isDone = done.includes(key);
+    const working = s.state === "working" && (s.job === r.job || !s.job), fail = isDone && s.state === "failed" && s.job === r.job;
+    const claudeDone = r.agent.startsWith("claude") && s.finished_at && localParts(s.finished_at).day === localParts(now()).day;
+    const cls = working ? "run" : fail ? "fail" : (isDone || claudeDone) ? "ok" : r.at > hm ? "later" : "wait";
+    return `<div class="cr-tl ${cls}"><b>${r.at}</b><span>${agName(r.agent)} <em>${esc(r.job)}</em></span><i>${{ run: "working", fail: "failed", ok: "done", later: "later", wait: "waiting" }[cls]}</i></div>`;
+  }).join("");
+}
+
+function agCards() { return agTeam().map(a => agentCard(a)).join(""); }
+
+function agPaint() {                // repaint only the live parts (keeps scroll and open details)
+  if ((location.hash || "").slice(1).split("&")[0] !== "agents") return;
+  for (const [id, fn] of [["agHero", agHero], ["agCards", agCards], ["agFeed", agFeed], ["agTl", agTimeline]]) { const el = document.getElementById(id); if (el) el.innerHTML = fn(); }
+  S.feedSeen = Math.max(S.feedSeen || 0, ...(S.live?.feed || []).map(l => l.at));
+}
+
+async function agPoll() {
+  if (!agLiveOn() || document.hidden || (location.hash || "").slice(1).split("&")[0] !== "agents" || !S.data) return;
+  try { const b = await cs("/live"); S.liveErr = false; if (!S.live || b.updated !== S.live.updated) { S.live = b; agPaint(); } }
+  catch { if (!S.liveErr) { S.liveErr = true; agPaint(); } }
+}
+setInterval(agPoll, AG_LIVE_MS);
+setInterval(() => document.querySelectorAll(".cr-time[data-since]").forEach(e => { e.textContent = agClock(+e.dataset.since); }), 1000);
+window.addEventListener("hashchange", () => setTimeout(agPoll, 50));
+
+function agentCard(a) {
+  const s = agState(a.id), [dot, word] = AG_STATE[s.state] || ["", "Idle"];
   const out = S.data.agents.latest[a.id] || S.data.agents.latest[a.id + "_brief"] || S.data.agents.latest[a.id + "_plan"];
   const open = S.agOpen === a.id, eng = AG_ENGINE[a.engine] || AG_ENGINE.gemini;
   const canRun = a.engine === "gemini" || a.engine === "code";
-  return `<div class="card agent ${s.state === "working" ? "busy" : ""}">
+  return `<div class="card agent cr-card st-${s.state || "idle"}">
     <div class="spread"><div class="row"><span class="agemoji">${a.emoji}</span><div><b>${esc(a.name)}</b><div class="muted" style="font-size:12px">${esc(a.role)}</div></div></div>
       <span class="${eng[1]}">${eng[0]}</span></div>
     <div class="row" style="margin-top:10px;font-size:13px"><span class="dot ${dot}"></span><b>${word}</b>
-      <span class="muted">${s.state === "working" && s.started_at ? "since " + ago(s.started_at) : s.finished_at ? ago(s.finished_at) : "not run yet"} · next ${agNext(a.id)}</span></div>
+      <span class="muted">${s.state === "working" && s.started_at ? `<span class="cr-time" data-since="${s.started_at}">${agClock(s.started_at)}</span>` : s.finished_at ? ago(s.finished_at) : "not run yet"} · next ${agNext(a.id)}</span></div>
+    ${s.state === "working" ? `<div class="cr-step sm"><span>${esc(s.step || "Working")}</span><span>${s.pct || 5}%</span></div><div class="cr-bar"><i style="width:${Math.max(4, Math.min(100, s.pct || 5))}%"></i></div>` : ""}
     ${s.task ? `<div style="font-size:13px;margin-top:6px"><span class="muted">${s.state === "working" ? "Working on" : "Last task"}:</span> ${esc(s.task)}</div>` : ""}
     ${s.summary ? `<div style="font-size:13px;margin-top:6px">${esc(s.summary)}</div>` : ""}
     <div class="row" style="margin-top:10px">${out ? `<button class="small" onclick="agToggle('${a.id}')">${open ? "Hide work" : "See work"}</button>` : ""}
@@ -90,10 +155,9 @@ views.agents = () => {
   const pending = A.proposals.filter(p => p.status === "pending").reverse();
   const recent = A.proposals.filter(p => p.status !== "pending" && p.status !== "expired").slice(-8).reverse();
   const onSw = sw("agents");
-  return `<h1>AI team</h1><div class="sub">Who is working on what, right now. The agents only suggest: nothing about your accounts changes until you tap Approve. Updated ${A.status.updated ? ago(A.status.updated) : "—"}.</div>
+  return `<h1>AI team</h1><div class="sub">Live: who is working on what, updated every few seconds. The agents only suggest: nothing about your accounts changes until you tap Approve.</div>
   ${!onSw ? `<div class="card" style="border-color:var(--warn)">⏸ The AI team is switched off (Control → AI agent team).</div>` : ""}
-  ${cur ? `<div class="onair"><span class="tally"></span><div class="now"><span>WORKING NOW</span><b>${agName(cur)}</b><em>${esc(st[cur].task || "")}</em></div><div class="muted" style="font-size:13px">since ${ago(st[cur].started_at)}</div></div>`
-    : `<div class="onair off"><span class="tally"></span><div><b>Team is idle</b><span>${nxt ? `Next: ${agName(nxt.agent)} at ${nxt.at}` : `Next: ${agName(sched[0]?.agent)} tomorrow at ${sched[0]?.at || "—"}`}</span></div></div>`}
+  <div id="agHero">${agHero()}</div>
 
   ${b.headline ? `<h2>Daily brief <span class="muted" style="font-size:13px">${esc(b.date || "")}</span></h2>
   <div class="card brief"><div class="big" style="font-size:19px">${esc(b.headline)}</div>
@@ -109,18 +173,14 @@ views.agents = () => {
   <div class="card list">${pending.map(proposalItem).join("") || '<p class="muted">Nothing waiting. New suggestions appear here every morning.</p>'}</div>
   ${recent.length ? `<details style="margin-top:10px"><summary class="muted">Recent decisions (${recent.length})</summary><div class="card list">${recent.map(proposalItem).join("")}</div></details>` : ""}
 
+  <h2>Live feed</h2>
+  <div class="card cr-feed" id="agFeed">${agFeed()}</div>
+
   <h2>The team</h2>
-  <div class="grid cards">${team.map(a => agentCard(a, st)).join("")}</div>
+  <div class="grid cards" id="agCards">${agCards()}</div>
 
   <h2>Today's timeline</h2>
-  <div class="card list">${sched.map(r => { const key = `${r.agent}/${r.job}`, isDone = done.includes(key), s = st[r.agent] || {};
-    const fail = isDone && s.state === "failed" && s.job === r.job, working = s.state === "working" && (s.job === r.job || !s.job);
-    const claudeDone = (r.agent.startsWith("claude") && s.finished_at && localParts(s.finished_at).day === localParts(now()).day);
-    const mark = working ? '<span class="dot run"></span>' : fail ? '<span class="dot fail"></span>' : (isDone || claudeDone) ? '<span class="dot ok"></span>' : '<span class="dot"></span>';
-    return `<div class="item">${mark}<div style="min-width:50px"><b>${r.at}</b></div><div class="main">${agName(r.agent)} <span class="muted">· ${esc(r.job)}</span></div><span class="muted" style="font-size:12px">${working ? "working" : fail ? "failed" : (isDone || claudeDone) ? "done" : r.at > hm ? "later" : "waiting"}</span></div>`; }).join("")}</div>
-
-  <h2>Activity</h2>
-  <div class="card list">${A.log.slice(-40).reverse().map(l => `<div class="item"><span class="dot ${l.kind === "fail" ? "fail" : l.kind === "start" ? "run" : "ok"}"></span><div class="main" style="font-size:13px"><b>${agName(l.agent)}</b> <span class="muted">${l.kind}</span><div>${esc(l.text)}</div></div><span class="muted" style="font-size:12px;white-space:nowrap">${ago(l.at)}</span></div>`).join("") || '<p class="muted">No activity yet. The team starts at 09:05.</p>'}</div>
+  <div class="card cr-timeline" id="agTl">${agTimeline()}</div>
 
   ${A.ideas.length ? `<h2>Idea bank</h2><div class="card list">${A.ideas.slice(-12).reverse().map(i => `<div class="item"><div class="main"><b>${esc(i.title)}</b> <span class="pill">${esc(i.account || "")}</span> <span class="pill">${esc(i.format || "")}</span>
     ${i.hook ? `<div style="font-size:13px">🎣 ${esc(i.hook)}</div>` : ""}${i.why ? `<div class="muted" style="font-size:12px">${esc(i.why)}</div>` : ""}</div></div>`).join("")}</div>` : ""}
@@ -141,13 +201,13 @@ window.agDecide = async (id, dec) => {
 /* compact team strip for the Overview page */
 function agentStrip() {
   const A = S.data.agents; if (!A) return "";
-  const st = A.status.agents || {}, cur = Object.keys(st).find(k => st[k].state === "working");
+  const st = A.status.agents || {}, w = agWorking(), cur = w[0]?.a.id;
   const pending = A.proposals.filter(p => p.status === "pending").length;
-  const line = cur ? `${agName(cur)} is working: ${esc(st[cur].task || "")}` : A.brief.headline ? `🧭 ${esc(A.brief.headline)}` : "AI team: first run tomorrow morning";
+  const line = cur ? `${agName(cur)} is working: ${esc(w[0].s.step || w[0].s.task || "")}` : A.brief.headline ? `🧭 ${esc(A.brief.headline)}` : "AI team: first run tomorrow morning";
   return `<a class="card agstrip" href="#agents"><span class="dot ${cur ? "run" : "ok"}"></span><span class="main">${line}</span>${pending ? `<span class="pill off">${pending} to approve</span>` : ""}<span class="muted">AI team →</span></a>`;
 }
 
-/* refresh the Agents page every minute while it is open */
+/* full refresh every minute (brief, plan, proposals); live parts refresh every 4 s above */
 setInterval(async () => {
   if ((location.hash || "").slice(1).split("&")[0] !== "agents" || !S.data || document.hidden) return;
   try { S.data.agents = await loadAgentData(); if (!document.activeElement || document.activeElement === document.body) render(); } catch { }

@@ -15,6 +15,15 @@ crons = [
 [ai]
 binding = "AI"
 
+# Live board of the AI team page (Durable Object, free plan uses SQLite storage)
+[[durable_objects.bindings]]
+name = "LIVE"
+class_name = "LiveBoard"
+
+[[migrations]]
+tag = "v1-live"
+new_sqlite_classes = ["LiveBoard"]
+
 [[kv_namespaces]]
 binding = "TOKENS"
 id = "REPLACE_KV_ID"

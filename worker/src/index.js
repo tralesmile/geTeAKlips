@@ -7,6 +7,8 @@
  *  /connect/instagram|youtube    connect an account (official OAuth); callbacks store tokens in KV
  *  /bot/token/<id>               fresh access token for the posting bot (X-Bot-Secret)
  *  /bot/keys                     Gemini keys saved in the app, for the AI agents (X-Bot-Secret)
+ *  /bot/live                     AI agents report what they're doing right now (live board, Durable Object)
+ *  /live                         the live board for the AI team page (signed in; page asks every few seconds)
  *  /bot/image                    free AI picture from Workers AI (FLUX schnell) for story videos (X-Bot-Secret)
  *  /keys                         keys saved from the app (Gemini, GitHub) — kept on the server, never sent back
  *  /ai                           Ask AI through the saved Gemini keys (rotates on quota)
@@ -165,6 +167,7 @@ async function handle(req, env) {
         return json({ error: "no image returned" }, 502);
       } catch (e) { return json({ error: String(e.message || e) }, 502); }
     }
+    if (path === "/bot/live" && req.method === "POST") return liveBoard(env).fetch("https://live/", { method: "POST", body: await req.text() });
     const m = path.match(/^\/bot\/token\/(.+)$/);
     if (m) return json(await freshToken(env, decodeURIComponent(m[1])) || { error: "unknown account" });
     return json({ error: "not found" }, 404);
@@ -229,6 +232,7 @@ async function handle(req, env) {
   }
   if (!s) return json({ error: "not signed in" }, 401);
   if (path === "/me") return json({ user: s.user, avatar: s.avatar });
+  if (path === "/live") return liveBoard(env).fetch("https://live/");
   if (path === "/accounts" && req.method === "GET") return json(await listAccounts(env));
   const del = path.match(/^\/accounts\/(.+)$/);
   if (del && req.method === "DELETE") { await env.TOKENS.delete(`acct:${decodeURIComponent(del[1])}`); return json({ ok: true }); }
@@ -290,6 +294,32 @@ async function handle(req, env) {
     return new Response(r.body, { status: r.status, headers: { "content-type": r.headers.get("content-type") || "application/json" } });
   }
   return json({ error: "not found" }, 404);
+}
+
+/* ---------- live board for the AI team page ----------
+ * One Durable Object keeps what every agent is doing right now plus the last 80 feed lines.
+ * Unlike KV it is instant everywhere and has no 1,000-writes-a-day limit (free plan: SQLite storage). */
+const liveBoard = env => env.LIVE.get(env.LIVE.idFromName("agents"));
+const LIVE_KEYS = ["state", "task", "job", "step", "pct", "summary", "engine"];
+export class LiveBoard {
+  constructor(ctx) { this.ctx = ctx; }
+  async fetch(req) {
+    const board = (await this.ctx.storage.get("board")) || { agents: {}, feed: [], updated: 0 };
+    if (req.method !== "POST") return json(board);
+    let b;
+    try { b = await req.json(); } catch { return json({ error: "bad json" }, 400); }
+    const id = String(b.agent || "").slice(0, 40), t = Math.floor(Date.now() / 1000);
+    if (!/^[a-z0-9_]+$/.test(id)) return json({ error: "agent?" }, 400);
+    const a = board.agents[id] || {};
+    for (const k of LIVE_KEYS) if (b[k] !== undefined) a[k] = typeof b[k] === "string" ? b[k].slice(0, 300) : b[k];
+    if (b.state === "working" && a.state_was !== "working") { a.started_at = t; a.pct = b.pct ?? 0; }
+    if (b.state && b.state !== "working") { a.finished_at = t; a.step = ""; a.pct = b.state === "done" ? 100 : a.pct; }
+    a.state_was = a.state; a.seen = t; board.agents[id] = a;
+    if (b.line) board.feed = [...board.feed, { at: t, agent: id, kind: String(b.kind || "info").slice(0, 10), text: String(b.line).slice(0, 300) }].slice(-80);
+    board.updated = t;
+    await this.ctx.storage.put("board", board);
+    return json({ ok: true });
+  }
 }
 
 /* ---------- posting timer (GitHub often skips its own schedules) ----------
