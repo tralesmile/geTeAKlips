@@ -35,7 +35,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 from . import digest as digest_mod
-from .common import ROOT, SWITCH_DEFAULTS, load_config, log_error, switch
+from .common import ROOT, SWITCH_DEFAULTS, alert, load_config, log_error, switch
 from .llm import LLMError, complete
 
 TZ = ZoneInfo("Europe/Skopje")
@@ -250,6 +250,7 @@ def base_context(cfg, d, extra_keys=()):
     except OSError:
         pass
     return (f"Now: {local_now():%A %d %b %Y %H:%M} Skopje.\nToday's focus: {plan.get('focus', '-')}\n"
+            f"Already built or changed lately (don't suggest these again): {J(recent_changes(), 3000)}\n"
             f"What the other agents found today: {J(others, 2500)}\n"
             f"Numbers (digest): {J({k: d.get(k) for k in keep}, 9000)}\n"
             f"Account strategy (GROWTH_PLAN.md excerpt):\n{growth}")
@@ -482,17 +483,19 @@ def norm(t):
 
 def add_proposals(cfg, agent, items):
     props = jload("proposals.json", [])
-    known = {norm(p.get("title")) for p in props if p.get("status") in ("pending", "approved")
-             or p.get("at", 0) > time.time() - 7 * 86400}
+    recent = [p for p in props if p.get("status") in ("pending", "approved") or p.get("at", 0) > time.time() - 14 * 86400]
+    known = {norm(p.get("title")) for p in recent}
     added = 0
     for i, p in enumerate((items or [])[:3]):
         if not isinstance(p, dict) or not p.get("title") or norm(p["title"]) in known:
+            continue
+        if any(similar(p["title"], q.get("title", "")) for q in recent):   # same idea in other words
             continue
         kind = p.get("kind") if p.get("kind") in ("settings", "build", "idea") else "idea"
         patch = p.get("patch") if kind == "settings" else None
         if kind == "settings" and not valid_patch(cfg, patch):
             kind, patch = "idea", None            # not a safe settings change: keep it as an idea
-        props.append({"id": f"{agent[:3]}{int(time.time()) % 10**6}{i}", "at": int(time.time()), "by": agent, "kind": kind,
+        props.append({"id": f"{agent[:3]}{int(time.time() * 1000) % 10**9}{i}", "at": int(time.time()), "by": agent, "kind": kind,
                       "title": str(p["title"])[:140], "why": str(p.get("why", ""))[:400], "patch": patch,
                       "status": "pending"})
         known.add(norm(p["title"]))
@@ -503,7 +506,70 @@ def add_proposals(cfg, agent, items):
     jsave("proposals.json", props[-200:])
     if added:
         log(agent, "proposal", f"{added} new proposal(s) for your OK")
+        waiting = sum(1 for p in props if p["status"] == "pending")
+        alert("proposals", f"🧭 {waiting} suggestion(s) waiting for your OK",
+              "Your AI team has new suggestions. Approve or reject them in Clip Studio → AI team.", priority=3)
     return added
+
+
+STOP = set("a an the and or for to of in on with is are be add new our make fix".split())
+
+
+def similar(a, b):
+    """Two titles that share most of their words are the same suggestion."""
+    x, y = set(norm(a).split()) - STOP, set(norm(b).split()) - STOP
+    return bool(x and y) and len(x & y) / min(len(x), len(y)) >= 0.6
+
+
+def recent_changes(days=5):
+    """What was built or changed lately (commit titles, without the bot's own saves)."""
+    try:
+        out = subprocess.run(["git", "log", f"--since={days} days ago", "--format=%ad %s", "--date=format:%d %b %H:%M"],
+                             cwd=ROOT, capture_output=True, text=True, timeout=30).stdout
+    except Exception:
+        return []
+    skip = ("Update posting turn", "Update processed", "AI agents", "Agents:", "Stats", "Update stats",
+            "Clip Studio: schedule/settings change", "Update queue", "Save ", "Radar", "Re-post")
+    return [l for l in out.splitlines() if not any(k in l for k in skip)][:60]
+
+
+def tidy_proposals(cfg):
+    """Close waiting suggestions that are duplicates or already done, so the owner only sees real ones."""
+    props = jload("proposals.json", [])
+    pending = [p for p in props if p["status"] == "pending"]
+    closed = []
+    for i, p in enumerate(pending):                     # duplicates: keep the oldest
+        if any(similar(p["title"], q["title"]) for q in pending[:i] if q["status"] == "pending"):
+            p.update(status="outdated", done_at=int(time.time()), result="same as an earlier suggestion")
+            closed.append(p["title"])
+    pending = [p for p in pending if p["status"] == "pending"]
+    if pending:
+        studio = {}
+        try:
+            studio = json.loads((ROOT / "studio.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            pass
+        prompt = (f"{RULES}\n\nThese suggestions wait for the owner's OK:\n"
+                  f"{J([{'id': p['id'], 'title': p['title'], 'why': p['why'], 'patch': p.get('patch')} for p in pending], 6000)}\n\n"
+                  f"Recent changes to the system (newest first):\n{J(recent_changes(), 5000)}\n\n"
+                  f"Current settings overrides (studio.json): {J({k: studio.get(k) for k in ('profiles', 'streamers', 'switches')}, 4000)}\n\n"
+                  "Which suggestions are ALREADY DONE (the change above already did it, or the settings already "
+                  "say so)? Only list clear cases. Reply ONLY JSON: {\"done\": [{\"id\": \"..\", \"why\": \"short\"}]}")
+        try:
+            out = parse_json(complete(ai_cfg(cfg), prompt, max_tokens=3000))
+            ids = {p["id"]: p for p in pending}
+            for x in (out.get("done") or []):
+                p = ids.get(str(x.get("id")))
+                if p and p["status"] == "pending":
+                    p.update(status="outdated", done_at=int(time.time()),
+                             result=("already done: " + str(x.get("why", "")))[:200])
+                    closed.append(p["title"])
+        except Exception as e:                           # no AI now: only the duplicates are closed
+            print(f"[agents] tidy check skipped: {str(e)[:150]}")
+    if closed:
+        jsave("proposals.json", props)
+        log("worker", "done", f"closed {len(closed)} old or duplicate suggestion(s)")
+    return closed
 
 
 def apply_patch(studio, patch):
@@ -516,6 +582,7 @@ def apply_patch(studio, patch):
 
 
 def worker(cfg, d, task):
+    tidied = tidy_proposals(cfg)
     path = ROOT / "studio.json"
     studio = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     decisions = (studio.get("agents") or {}).get("decisions") or {}
@@ -551,9 +618,37 @@ def worker(cfg, d, task):
         parts.append(f"rejected {len(rejected)}")
     if expired:
         parts.append(f"expired {expired}")
+    if tidied:
+        parts.append(f"closed {len(tidied)} old or duplicate")
     waiting = sum(1 for p in props if p["status"] == "pending")
     return {"summary": ("; ".join(parts) or "nothing new approved") + f" · {waiting} waiting for your OK",
             "applied": applied, "handed_to_claude": handed, "rejected": rejected}
+
+
+def answer_requests(cfg, d, task, agent):
+    """Questions the owner typed for this agent in Clip Studio (studio.json agents.requests)."""
+    try:
+        studio = json.loads((ROOT / "studio.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        studio = {}
+    answers = jload("answers.json", [])
+    done = {a["id"] for a in answers}
+    todo = [q for q in (studio.get("agents") or {}).get("requests") or []
+            if q.get("agent") == agent and q.get("id") not in done][:3]
+    if not todo:
+        return {"summary": "no open questions for me"}
+    for q in todo:
+        set_status(agent, "working", "Your question: " + str(q.get("text", ""))[:200], job="ask")
+        out = ask(cfg, agent, "The owner asked you directly: " + str(q.get("text", ""))[:1000],
+                  base_context(cfg, d, ("streamers", "queue", "formats")),
+                  '{"answer": "plain answer for the owner, max 8 short sentences", "next_steps": ["..."], '
+                  '"proposals": [{"kind": "settings|build|idea", "title": "..", "why": ".."}]}')
+        answers.append({"id": q["id"], "agent": agent, "q": str(q.get("text", ""))[:500], "at": int(time.time()),
+                        "answer": str(out.get("answer", ""))[:2000], "next_steps": out.get("next_steps") or []})
+        if out.get("proposals"):
+            add_proposals(cfg, agent, out["proposals"])
+    jsave("answers.json", answers[-60:])
+    return {"summary": f"answered {len(todo)} question(s) from you", "answers": [a["answer"] for a in answers[-len(todo):]]}
 
 
 def reporter_snapshot(cfg, d, task):
@@ -609,11 +704,13 @@ def schedule(cfg):
 
 def run_job(cfg, agent, job, d=None):
     fn = JOBS.get((agent, job))
+    if job == "ask" and agent_engine(cfg, agent) == "gemini":
+        fn = lambda c, dd, t: answer_requests(c, dd, t, agent)
     if not fn:
         raise SystemExit(f"unknown job {agent}/{job} (Claude agents run as Claude scheduled tasks)")
     task = (jload("plan.json", {}).get("tasks") or {}).get(agent) if jload("plan.json", {}).get("date") == today() \
         and job not in ("plan", "brief", "apply", "snapshot", "weekly", "monthly") else None
-    task = task or DEFAULT_TASKS[job]
+    task = task or DEFAULT_TASKS.get(job, "Answer the owner's question")
     set_status(agent, "working", task, job=job)
     log(agent, "start", f"{job}: {task}")
     push(f"Agents: {agent} started {job}")
@@ -652,6 +749,8 @@ def run_job(cfg, agent, job, d=None):
     if not ok:
         fails[key] = fails.get(key, 0) + 1
     st["fails_today"] = {today(): fails}
+    if not ok and fails[key] >= 3:
+        alert(f"agentfail/{key}", f"AI team: {agent} failed 3 times today", f"{job}: {msg[:300]}")
     if ok or fails[key] >= 3:                  # a failed job is retried by the next runs (max 3 tries a day)
         st["done_today"] = {today(): sorted(set(((st.get("done_today") or {}).get(today()) or []) + [key]))}
     jsave("status.json", st)

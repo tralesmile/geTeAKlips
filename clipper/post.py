@@ -502,6 +502,9 @@ def post_one(profile, acct, cfg, assets, turns):
                       (" (needs your approval)" if acct.get("approval") == "manual" else ""))
         elif acct.get("approval") != "manual":
             log_error(f"post/{profile}", "no clip waiting for this account's slot")
+            from .common import alert
+            alert(f"missed/{profile}", f"Missed post: {profile}", "No clip was waiting for this slot, so nothing went out. "
+                  "Clip Studio → Queue shows what's left.", link="https://tralesmile.github.io/geTeAKlips/app.html#queue")
         return False
     meta_name = name[:-4] + ".json"
     WORK.mkdir(exist_ok=True)
@@ -631,6 +634,8 @@ def main():
         except Exception as e:  # one account's problem shouldn't block the others
             print(f"[{profile}] error: {e}", file=sys.stderr)
             log_error(f"post/{profile}", e)
+            from .common import alert
+            alert(f"postfail/{profile}", f"Post failed: {profile}", str(e)[:300])
             failed = True
     write_queue_index()
     if dry:

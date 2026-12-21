@@ -7,7 +7,8 @@ async function loadAgentData() {
     getJSON("state/agents/status.json", { agents: {} }), getJSON("state/agents/log.json", []),
     getJSON("state/agents/latest.json", {}), getJSON("state/agents/plan.json", {}), getJSON("state/agents/brief.json", {}),
     getJSON("state/agents/proposals.json", []), getJSON("state/agents/ideas.json", [])]);
-  return { status, log, latest, plan, brief, proposals, ideas, loaded: now() };
+  const answers = await getJSON("state/agents/answers.json", []);
+  return { status, log, latest, plan, brief, proposals, ideas, answers, loaded: now() };
 }
 
 const AG_ENGINE = { gemini: ["Gemini", "pill"], claude: ["Claude", "pill on"], code: ["Code", "pill"] };
@@ -48,7 +49,7 @@ function patchText(patch) {
 
 const AG_STATE = { working: ["run", "Working"], done: ["ok", "Done"], failed: ["fail", "Failed"] };
 const PROP_KIND = { settings: "Settings change", build: "Build (Claude)", idea: "Idea" };
-const PROP_STATUS = { approved: "Approved · Claude builds it", applied: "Applied ✓", done: "Built ✓", rejected: "Rejected", noted: "Noted", expired: "Expired" };
+const PROP_STATUS = { approved: "Approved · waiting for the builder (Claude, daily 11:41)", applied: "Applied ✓", done: "Built ✓", rejected: "Rejected", noted: "Noted", expired: "Expired", outdated: "Closed: already done or duplicate" };
 
 /* ---------- live board (Clip Studio API /live, Durable Object) ----------
    Agents report every step there; the page asks every 4 s, so you see who works on what right away. */
@@ -101,7 +102,7 @@ function agCards() { return agTeam().map(a => agentCard(a)).join(""); }
 
 function agPaint() {                // repaint only the live parts (keeps scroll and open details)
   if ((location.hash || "").slice(1).split("&")[0] !== "agents") return;
-  for (const [id, fn] of [["agHero", agHero], ["agCards", agCards], ["agFeed", agFeed], ["agTl", agTimeline]]) { const el = document.getElementById(id); if (el) el.innerHTML = fn(); }
+  for (const [id, fn] of [["agHero", agHero], ["agHealth", agHealth], ["agBoard", agBoardHtml], ["agCards", agCards], ["agFeed", agFeed], ["agTl", agTimeline]]) { const el = document.getElementById(id); if (el) el.innerHTML = fn(); }
   S.feedSeen = Math.max(S.feedSeen || 0, ...(S.live?.feed || []).map(l => l.at));
 }
 
@@ -113,6 +114,92 @@ async function agPoll() {
 setInterval(agPoll, AG_LIVE_MS);
 setInterval(() => document.querySelectorAll(".cr-time[data-since]").forEach(e => { e.textContent = agClock(+e.dataset.since); }), 1000);
 window.addEventListener("hashchange", () => setTimeout(agPoll, 50));
+
+
+/* ---------- health strip: is everything working? ---------- */
+function agHealth() {
+  const d = S.data, t = now(), errs = d.errors || [], st = S.status || {};
+  const recent = (h, f) => errs.filter(e => e.at > t - h * 3600 && f(e)).reduce((a, e) => a + (e.count || 1), 0);
+  const board = agBoard(), missed = board.filter(x => x.state === "missed").length, posted = board.filter(x => x.state === "posted").length;
+  const out = [];
+  out.push(!sw("posting") ? ["bad", "Posting", "switched off"] : missed ? ["warn", "Posting", `${posted} out, ${missed} missed today`] : ["ok", "Posting", `${posted} out today`]);
+  const q = d.queue?.clips || [], qAge = d.queue?.updated ? (t - d.queue.updated) / 3600 : 99;
+  out.push(!sw("clip_making") ? ["bad", "Clip making", "switched off"] : qAge > 6 ? ["warn", "Clip making", `last ${ago(d.queue.updated)}`] : ["ok", "Clip making", `${q.length} clips waiting`]);
+  const aiErr = recent(3, e => /gemini|AI providers/i.test(e.message || ""));
+  out.push(aiErr > 10 ? ["bad", "AI keys", `${aiErr} AI errors in 3 h`] : aiErr ? ["warn", "AI keys", `${st.gemini_keys ?? "?"} keys · ${aiErr} errors`] : ["ok", "AI keys", `${st.gemini_keys ?? "?"} keys, no errors`]);
+  const credit = recent(3, e => /credit balance/i.test(e.message || ""));
+  out.push(credit ? ["bad", "Claude backup", "no credit"] : ["ok", "Claude backup", "ready"]);
+  const tm = st.timer, tAge = tm?.at ? (t - Date.parse(tm.at) / 1000) / 3600 : 99, tBad = tm && Object.values(tm.jobs || {}).some(v => v !== "started");
+  const hr = +localParts(t).hm.slice(0, 2), shouldRun = hr >= 12 || hr <= 1;
+  out.push(!tm ? ["warn", "Post timer", "no data"] : tBad ? ["bad", "Post timer", "GitHub refused a start"] : shouldRun && tAge > 1.6 ? ["bad", "Post timer", `last start ${ago(Date.parse(tm.at) / 1000)}`] : ["ok", "Post timer", `last ${ago(Date.parse(tm.at) / 1000)}`]);
+  const pink = q.filter(c => c.streamer === "pink").length, days = pink / 3;
+  out.push(pink === 0 ? ["bad", "Pinkove Zvezde", "no clips: upload an episode"] : days < 2 ? ["warn", "Pinkove Zvezde", `${pink} clips ≈ ${days.toFixed(1)} days`] : ["ok", "Pinkove Zvezde", `${pink} clips ≈ ${Math.floor(days)} days`]);
+  return out.map(([c, k, v]) => `<div class="hp ${c}"><i></i><b>${k}</b><span>${esc(v)}</span></div>`).join("");
+}
+
+/* ---------- today's posts board: every slot, posted / missed / next ---------- */
+function agBoard() {
+  const d = S.data, t = now(), today = localParts(t).day, cur = localParts(t).hm, list = [];
+  const toTs = hm => { const off = t - (+cur.slice(0, 2) * 3600 + +cur.slice(3) * 60 + new Date().getSeconds()); return off + +hm.slice(0, 2) * 3600 + +hm.slice(3) * 60; };
+  for (const p of Object.values(d.profiles)) {
+    if (p.paused) continue;
+    const src = p.kind === "memes" ? (d.memes || []).map(m => m.posted_at) : p.kind === "betting" ? (d.betting?.tips || []).map(x => +x.id)
+      : d.posts.filter(x => x.profile === p.name).map(x => x.posted_at);
+    for (const hm of p.times) {
+      if (+hm.slice(0, 2) < 6) continue;                 // after-midnight slots belong to tomorrow's night
+      const at = toTs(hm), hit = src.find(x => x >= at - 600 && x <= at + 6600);
+      const err = (d.errors || []).filter(e => e.source === `post/${p.name}` && e.at >= at - 600 && e.at <= at + 6600).pop();
+      const state = hit ? "posted" : at > t ? "next" : t - at < 5400 ? "due" : "missed";
+      list.push({ p, hm, state, at: hit, why: state === "missed" ? (err?.message || "no post found (late run or skipped)") : "" });
+    }
+  }
+  return list.sort((a, b) => a.hm.localeCompare(b.hm));
+}
+function agBoardHtml() {
+  const b = agBoard(), row = x => `<div class="pb ${x.state}"><b>${x.hm}</b><span class="acc">${esc(label(x.p.name))}</span>
+    <span class="st">${{ posted: "✓ posted", missed: "✗ missed", next: "⏳ later", due: "… posting now" }[x.state]}</span>
+    ${x.why ? `<span class="why">${esc(x.why.slice(0, 140))}</span>` : ""}</div>`;
+  const later = b.filter(x => x.state === "next"), shown = [...b.filter(x => x.state !== "next"), ...later.slice(0, 4)];
+  return (shown.map(row).join("") || '<p class="muted">No slots today.</p>') + (later.length > 4
+    ? `<details ${S.boardOpen ? "open" : ""} ontoggle="S.boardOpen=this.open"><summary class="muted" style="padding:6px 0">${later.length - 4} more later today</summary>${later.slice(4).map(row).join("")}</details>` : "");
+}
+
+/* ---------- did an approved change help? median views 7 days before vs after ---------- */
+function agEffect(p) {
+  if (p.status !== "applied" || !p.done_at || !p.patch) return "";
+  const slots = Object.keys(p.patch.profiles || {}), streamers = Object.keys(p.patch.streamers || {});
+  if (!slots.length && !streamers.length) return "";
+  const mine = x => slots.includes(x.profile) || streamers.includes(x.streamer);
+  const views = x => Object.values(x.per_platform || {}).reduce((a, v) => a + (v.views || 0), 0);
+  const med = a => { if (!a.length) return null; const s = [...a].sort((x, y) => x - y); return s[s.length >> 1]; };
+  const before = S.data.posts.filter(x => mine(x) && x.posted_at < p.done_at && x.posted_at > p.done_at - 7 * 86400).map(views);
+  const after = S.data.posts.filter(x => mine(x) && x.posted_at >= p.done_at && x.posted_at < p.done_at + 7 * 86400 && now() - x.posted_at > 86400).map(views);
+  const daysLeft = Math.ceil(7 - (now() - p.done_at) / 86400);
+  if (after.length < 3) return `<div class="eff wait">Measuring the effect… ${daysLeft > 0 ? `${daysLeft} day(s) left` : "too few posts yet"}</div>`;
+  const b = med(before), a = med(after);
+  if (b == null) return `<div class="eff">After: median ${fmt(a)} views per post (${after.length} posts)</div>`;
+  const ch = b ? Math.round((a - b) / b * 100) : 0;
+  return `<div class="eff ${ch >= 10 ? "up" : ch <= -10 ? "down" : ""}">Median views per post: ${fmt(b)} before → ${fmt(a)} after (${ch > 0 ? "+" : ""}${ch}%)</div>`;
+}
+
+/* ---------- ask an agent ---------- */
+const AG_ASKABLE = () => agTeam().filter(a => a.engine === "gemini");
+function agAskHtml() {
+  const A = S.data.agents, mine = ((S.data.studio.agents || {}).requests || []).slice(-6).reverse();
+  const ans = Object.fromEntries((A.answers || []).map(a => [a.id, a]));
+  return `<div class="row ask"><select id="askWho">${AG_ASKABLE().map(a => `<option value="${a.id}">${a.emoji} ${esc(a.name)}</option>`).join("")}</select>
+    <input id="askText" maxlength="600" placeholder="e.g. Compare Baka Prase with Ljatif this week"><button class="primary" onclick="agAsk()">Ask</button></div>
+    <div class="list" style="margin-top:8px">${mine.map(q => { const a = ans[q.id]; return `<div class="item"><div class="main"><div class="muted" style="font-size:12px">${agName(q.agent)} · ${ago(q.at)}</div>
+      <b>${esc(q.text)}</b>${a ? `<div style="margin-top:6px">${esc(a.answer)}</div>${(a.next_steps || []).length ? agVal(a.next_steps) : ""}` : `<div class="muted" style="margin-top:4px">⏳ Working on it… (answer in a few minutes)</div>`}</div></div>`; }).join("")}</div>`;
+}
+window.agAsk = async () => {
+  const text = ($("#askText").value || "").trim(), agent = $("#askWho").value;
+  if (!text || !needToken()) return;
+  const st = S.data.studio; st.agents ||= {}; st.agents.requests = [...(st.agents.requests || []), { id: "q" + Date.now(), agent, text, at: now() | 0 }].slice(-30);
+  await saveStudio();
+  runWf("agents.yml", { agent, job: "ask" });
+  render();
+};
 
 function agentCard(a) {
   const s = agState(a.id), [dot, word] = AG_STATE[s.state] || ["", "Idle"];
@@ -140,7 +227,7 @@ function proposalItem(p) {
     <div class="row"><span class="pill ${p.kind === "settings" ? "on" : ""}">${PROP_KIND[p.kind] || p.kind}</span><b>${esc(p.title)}</b></div>
     <div class="muted" style="font-size:13px;margin-top:4px">${esc(p.why)}</div>
     ${p.patch ? `<div style="font-size:13px;margin-top:4px">${patchText(p.patch)}</div>` : ""}
-    <div class="muted" style="font-size:12px;margin-top:4px">by ${agName(p.by)} · ${ago(p.at)} · ${esc(p.id)}${p.result ? " · " + esc(p.result) : ""}</div></div>
+    <div class="muted" style="font-size:12px;margin-top:4px">by ${agName(p.by)} · ${ago(p.at)} · ${esc(p.id)}${p.result ? " · " + esc(p.result) : ""}</div>${agEffect(p)}</div>
     <div class="row">${pending ? `<button class="small primary" onclick="agDecide('${p.id}','approved')">Approve</button><button class="small ghost" onclick="agDecide('${p.id}','rejected')">Reject</button>`
       : `<span class="muted" style="font-size:12px">${dec && p.status === "pending" ? (dec === "approved" ? "Approved · Worker applies it" : "Rejected") : PROP_STATUS[p.status] || p.status}</span>`}</div></div>`;
 }
@@ -153,11 +240,18 @@ views.agents = () => {
   const nxt = sched.find(r => r.at > hm);
   const b = A.brief || {}, plan = A.plan || {};
   const pending = A.proposals.filter(p => p.status === "pending").reverse();
-  const recent = A.proposals.filter(p => p.status !== "pending" && p.status !== "expired").slice(-8).reverse();
+  const recent = A.proposals.filter(p => p.status !== "pending" && p.status !== "expired").slice(-12).reverse();
   const onSw = sw("agents");
   return `<h1>AI team</h1><div class="sub">Live: who is working on what, updated every few seconds. The agents only suggest: nothing about your accounts changes until you tap Approve.</div>
   ${!onSw ? `<div class="card" style="border-color:var(--warn)">⏸ The AI team is switched off (Control → AI agent team).</div>` : ""}
   <div id="agHero">${agHero()}</div>
+  <div class="hstrip" id="agHealth">${agHealth()}</div>
+
+  <h2>Today's posts</h2>
+  <div class="card pboard" id="agBoard">${agBoardHtml()}</div>
+
+  <h2>Ask the team</h2>
+  <div class="card">${agAskHtml()}</div>
 
   ${b.headline ? `<h2>Daily brief <span class="muted" style="font-size:13px">${esc(b.date || "")}</span></h2>
   <div class="card brief"><div class="big" style="font-size:19px">${esc(b.headline)}</div>

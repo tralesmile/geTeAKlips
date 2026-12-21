@@ -66,7 +66,7 @@ def apply_studio(cfg):
 SWITCH_DEFAULTS = {"posting": True, "clip_making": True, "memes": True, "tips": True,
                    "top3": True, "pinkove_zvezde": True, "recycle": True, "radar": True,
                    "reports": True, "formats": True, "reality": True, "radar_auto": False,
-                   "agents": True}
+                   "agents": True, "alerts": True}
 
 
 def switch(name):
@@ -173,6 +173,37 @@ def queued_clip_count(streamer=None, max_age_hours=None):
     return sum(1 for a in queue_assets() if a["name"].endswith(".mp4")
                and (streamer is None or clip_streamer(a["name"]) == streamer)
                and (max_age_hours is None or clip_age_hours(a["name"]) <= max_age_hours))
+
+
+def alert(key, title, message, priority=4, link=None):
+    """Phone alert (ntfy) for things the owner must know: a missed post, a job that keeps failing,
+    suggestions waiting. At most once per key per day (state/alerts.json). Switch "alerts". Never raises."""
+    import time as _t
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic or not switch("alerts"):
+        return False
+    path = ROOT / "state" / "alerts.json"
+    day = _t.strftime("%Y-%m-%d", _t.gmtime(_t.time() + 3600))
+    try:
+        sent = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        sent = {}
+    sent = {k: v for k, v in sent.items() if v == day}
+    if key in sent:
+        return False
+    try:
+        import requests
+        from . import hide_emails
+        msg = {"topic": topic, "title": title[:120], "message": hide_emails(str(message))[:600],
+               "tags": ["rotating_light"], "priority": priority,
+               "click": link or "https://tralesmile.github.io/geTeAKlips/app.html#agents"}
+        requests.post("https://ntfy.sh/", json=msg, timeout=15).raise_for_status()
+    except Exception:
+        return False
+    sent[key] = day
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps(sent, indent=1), encoding="utf-8")
+    return True
 
 
 def log_error(source, message, **extra):

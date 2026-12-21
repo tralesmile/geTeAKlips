@@ -531,3 +531,11 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 21 Dec: AI team page is live: agents report every step (`agents.live()` → API `/bot/live`, a Durable Object
   `LiveBoard`, no KV writes); the page asks `/live` every 4 s and repaints only the live parts (hero, cards with
   progress, live feed, timeline). Restyled as a control room.
+- 21 Dec: AI team page got a health strip (posting, clip making, AI keys, Claude backup, post timer, Pinkove Zvezde
+  stock), "Today's posts" (every slot: posted / missed + why / later), "Ask the team" (studio.json `agents.requests`
+  → job `ask` → `state/agents/answers.json`), and before/after median views on applied settings changes. The Worker
+  closes duplicate and already-done suggestions (`tidy_proposals`, uses recent commit titles); agents also see recent
+  changes so they stop re-suggesting them. Proposal IDs are now unique (three shared one before). Phone alerts
+  (`common.alert`, switch `alerts`, max once per key per day, `state/alerts.json`): missed or failed post, an AI job
+  failing 3×, new suggestions waiting. Approved builds are built by the daily Claude task "Clipper: daily health
+  check + fixes" (one a day).

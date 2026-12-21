@@ -283,3 +283,18 @@ h2 .rpnav{display:inline-flex;padding:0;margin:0 0 0 8px;vertical-align:middle}
 @keyframes crin{from{background:rgba(124,242,194,.22);transform:translateX(-6px)}to{background:transparent;transform:none}}
 @media (max-width:860px){.cr-hero{padding:16px}.cr-main b{font-size:22px}.cr-emoji{font-size:32px}.cr-line{grid-template-columns:auto 1fr}.cr-line .txt{grid-column:1/-1}}
 @media (prefers-reduced-motion:reduce){.cr-conn i,.cr-emoji,.cr-bar i,.cr-orb,.cr-card.st-working .agemoji,.cr-line.new,.cr-tl.run::before{animation:none}}
+
+/* AI team: health strip, today's posts, effect, ask */
+.hstrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:-6px 0 10px}
+.hp{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:9px 12px;display:grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center}
+.hp i{width:9px;height:9px;border-radius:50%;grid-row:span 2}.hp b{font-size:13px}.hp span{font-size:12px;color:var(--muted);grid-column:2}
+.hp.ok i{background:var(--good);box-shadow:0 0 8px var(--good)}.hp.warn i{background:var(--warn);box-shadow:0 0 8px var(--warn)}
+.hp.bad{border-color:rgba(255,79,94,.55)}.hp.bad i{background:var(--bad);box-shadow:0 0 8px var(--bad);animation:agblink 1.2s infinite}
+.pboard{display:grid;gap:2px;padding:8px 12px}
+.pb{display:grid;grid-template-columns:48px 1fr auto;gap:4px 12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
+.pb:last-child{border-bottom:0}.pb .st{font-size:12px;font-weight:700}.pb .why{grid-column:2/-1;font-size:12px;color:#ff8a96}
+.pb.posted .st{color:var(--good)}.pb.missed .st{color:var(--bad)}.pb.next{opacity:.6}.pb.next .st,.pb.due .st{color:var(--muted)}.pb.due .st{color:var(--warn)}
+.eff{margin-top:6px;font-size:12px;padding:5px 9px;border-radius:8px;background:var(--panel2);display:inline-block}
+.eff.up{color:var(--good)}.eff.down{color:#ff8a96}.eff.wait{color:var(--muted)}
+.ask{flex-wrap:nowrap}.ask select{max-width:170px}.ask input{flex:1}
+@media (max-width:860px){.ask{flex-wrap:wrap}.ask select{max-width:none}}

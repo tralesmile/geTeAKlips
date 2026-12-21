@@ -361,7 +361,8 @@ views.posts = () => {
 const SWITCHES = [["posting", "Posting (all accounts)", "Master switch for every post"], ["clip_making", "Making new clips", "Downloads + AI picking of moments"],
   ["memes", "Yugoslovenko memes", ""], ["tips", "Tipsterko tips", ""], ["top3", "YouTube Top 3", ""], ["pinkove_zvezde", "Pinkove Zvezde clips", ""],
   ["recycle", "Re-post winners", "Clips with 5K+ views go to your other accounts"], ["reports", "AI reports (Mon + Thu)", ""],
-  ["radar", "Trend radar (daily)", ""], ["formats", "New formats (quiz, stories, would you rather)", "The test slots added 18 Dec"], ["reality", "Reality & Balkan viral clips", "Zadruga, Pinkove Zvezde, Zvezde Granda from TikTok pages"], ["radar_auto", "Radar may pause / boost streamers itself", "Off = only suggestions"], ["agents", "AI agent team", "Gemini agents every morning 09:05–12:05 (see Agents)"]];
+  ["radar", "Trend radar (daily)", ""], ["formats", "New formats (quiz, stories, would you rather)", "The test slots added 18 Dec"], ["reality", "Reality & Balkan viral clips", "Zadruga, Pinkove Zvezde, Zvezde Granda from TikTok pages"], ["radar_auto", "Radar may pause / boost streamers itself", "Off = only suggestions"], ["agents", "AI agent team", "Gemini agents every morning 09:05–12:05 (see Agents)"],
+  ["alerts", "Phone alerts for problems", "Missed post, failed post, AI job failing 3×, suggestions waiting (max once a day each)"]];
 const DEF_ON = { radar_auto: false };
 const sw = k => (S.data.studio.switches || {})[k] ?? (DEF_ON[k] ?? true);
 window.setSwitch = (k, v) => { S.data.studio.switches ||= {}; S.data.studio.switches[k] = v; S.dirty = true; render(); };
