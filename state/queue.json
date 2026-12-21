@@ -1,5 +1,5 @@
 {
- "updated": 1797891539,
+ "updated": 1797894567,
  "clips": [
   {
    "name": "20261220111236_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
@@ -1139,6 +1139,57 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221223813_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221223813_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221223813_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.mp4",
+   "made_at": 1797892762,
+   "hook": "Zašto se Zile toliko iznervirao?",
+   "title": "Zile poludeo zbog para",
+   "caption": "Zile totalno izgubio živce kad je video koliko love je otišlo! Ko je ovde lud? Zapišite u komentare! #zile #balkan #smijesno",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221223813_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221223813_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221223813_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.mp4",
+   "made_at": 1797892852,
+   "hook": "Koliko je Zile upravo zaradio?",
+   "title": "Zile ostao u šoku od cifre",
+   "caption": "Zile se šokirao kad je čuo kolika je cifra u pitanju! Da li biste vi ovo prihvatili? #zile #zilebalkan #sok",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "zagrnemu. → zagrnem.",
+     "Moraz. → Moraš.",
+     "zlat. → zlatom.",
+     "Podakle → Odakle",
+     "nama → nam",
+     "pusidola, → pussydestroyer,"
+    ],
     "rejected": null
    }
   }
