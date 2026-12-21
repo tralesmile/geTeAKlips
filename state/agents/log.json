@@ -442,5 +442,11 @@
   "agent": "reporter",
   "kind": "done",
   "text": "Week 51 (14 Dec – 20 Dec 2026) report: 154 posts, 129,323 views (before: 1,682)"
+ },
+ {
+  "at": 1797859201,
+  "agent": "reporter",
+  "kind": "start",
+  "text": "snapshot: Save today's numbers and send alerts."
  }
 ]

@@ -87,17 +87,17 @@
   },
   "reporter": {
    "runs": 3,
-   "state": "done",
-   "task": "Write last week's report.",
-   "job": "weekly",
-   "started_at": 1797858301,
+   "state": "working",
+   "task": "Save today's numbers and send alerts.",
+   "job": "snapshot",
+   "started_at": 1797859201,
    "finished_at": 1797858311,
    "last_ok": 1797858311,
    "summary": "Week 51 (14 Dec – 20 Dec 2026) report: 154 posts, 129,323 views (before: 1,682)"
   }
  },
- "current": null,
- "updated": 1797858311,
+ "current": "reporter",
+ "updated": 1797859201,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
