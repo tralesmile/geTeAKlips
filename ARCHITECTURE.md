@@ -167,7 +167,7 @@ are in KV `cfg:timer`, shown as `timer` in the API's `/status`.
 | `agents.yml` | 4× an hour 09:05–12:50 Skopje + Cloudflare timer 09–12 + manual (`agent`, `job`) | The AI agent team (§4c): runs whatever agent job is due; "Run now" in Clip Studio. One run at a time. |
 | `worker.yml` | manual | Deploys the Clip Studio API (see §8.4). |
 | `speech-test.yml` | manual (models, streamer, count) | Compares speech models on waiting clips (`clipper/speechtest.py`); prints only. |
-| `key-check.yml` | manual | Tests every Gemini key once and the Claude backup (`clipper/keycheck.py`); prints key numbers only. |
+| `key-check.yml` | manual | Tests every Gemini key (GitHub secret + keys saved in Clip Studio) once and the Claude backup (`clipper/keycheck.py`); prints key numbers only. |
 | `remake.yml`, `preview.yml`, `probe.yml` | manual | Maintenance / tests. |
 
 All state-committing steps use a retry loop (`git pull --rebase -X theirs && git push`, up to 4 tries)

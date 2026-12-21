@@ -8,11 +8,24 @@ from .llm import gemini_keys
 MODEL = "gemini-3.5-flash-lite"
 
 
+def studio_keys():
+    """Keys saved in the Clip Studio app (Cloudflare), used by the AI agents."""
+    import json
+    import os
+    try:
+        api = json.load(open("docs/api.json"))["url"]
+        r = requests.get(f"{api}/bot/keys", headers={"X-Bot-Secret": os.environ.get("CS_SECRET", "")}, timeout=20)
+        return [k for k in (r.json() or {}).get("gemini") or [] if k] if r.ok else []
+    except (OSError, ValueError, KeyError, requests.RequestException):
+        return []
+
+
 def main():
-    keys = gemini_keys()
-    print(f"KEYS FOUND: {len(keys)}  (duplicates already removed)")
+    github = gemini_keys()
+    app = [k for k in studio_keys() if k not in github]
+    print(f"KEYS FOUND: {len(github)} in GitHub secret, {len(app)} more saved in Clip Studio")
     result = collections.Counter()
-    for i, k in enumerate(keys, 1):
+    for i, k in enumerate(github + app, 1):
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
                               headers={"x-goog-api-key": k},
@@ -23,7 +36,7 @@ def main():
         except requests.RequestException as e:
             state = f"no answer ({type(e).__name__})"
         result[state] += 1
-        print(f"KEY {i:2}: {state}", flush=True)
+        print(f"KEY {i:2} ({'GitHub' if i <= len(github) else 'Clip Studio'}): {state}", flush=True)
     print("SUMMARY:", dict(result))
     from .common import load_config
     from .llm import LLMError, _claude
