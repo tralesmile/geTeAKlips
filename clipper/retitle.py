@@ -24,8 +24,8 @@ MODELS = ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
 PROMPT = """Watch this YouTube Short by {credit}. Is Grand Theft Auto (GTA) gameplay shown on screen,
 or is GTA clearly talked about? Then write an honest YouTube title for what really happens.
 Return ONLY JSON: {{"gta": true or false, "what": "one sentence: what happens",
-"title": "max 70 characters, names {credit}, describes the moment, mentions a game only if it is
-shown, no emojis"}}"""
+"title": "max 70 characters, names {credit}, describes the moment in plain words. Name ONLY {credit}:
+no other people, no games, films, shows, brands or places (a wrong guess would mislead). No emojis"}}"""
 
 
 def headers():
