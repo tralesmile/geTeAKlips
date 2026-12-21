@@ -246,7 +246,7 @@ views.queue = () => {
   </div>
   <div class="grid cards clips">${clips.slice(0, S.qmore || 12).map(c => `
     <div class="card clip"><video src="${esc(c.url)}" ${c.thumb ? `poster="${esc(c.thumb)}" preload="none"` : 'preload="metadata"'} controls playsinline></video>
-      <div class="row pills">${approvedSet().has(c.name) ? '<span class="pill on">✅ approved</span>' : ""}${c.hook_style ? `<span class="pill">hook ${c.hook_style}</span>` : ""}${c.name.split("_")[1] === "r" ? '<span class="pill tt">♻ re-post of a winner</span>' : ""}</div>
+      <div class="row pills">${approvedSet().has(c.name) ? '<span class="pill on">✅ approved</span>' : ""}${c.hook_style ? `<span class="pill">hook ${c.hook_style}</span>` : ""}${c.check ? `<span class="pill ${c.check.ai ? "on" : ""}" title="${esc((c.check.examples || []).join(" · "))}">${c.check.ai ? `✓ text checked${c.check.fixed || (c.check.texts_fixed || []).length ? ` · ${c.check.fixed || 0} fixes` : ""}` : "text: rules only"}</span>` : ""}${c.name.split("_")[1] === "r" ? '<span class="pill tt">♻ re-post of a winner</span>' : ""}</div>
       <div class="hook">${esc(c.hook || c.name)}</div>
       <div class="cap">${esc(c.caption || "")}</div>
       <div class="muted" style="font-size:12px">${esc(c.streamer)} · made ${c.made_at ? ago(c.made_at) : "?"}</div>
@@ -371,7 +371,7 @@ const SWITCHES = [["posting", "Posting (all accounts)", "Master switch for every
   ["memes", "Yugoslovenko memes", ""], ["tips", "Tipsterko tips", ""], ["top3", "YouTube Top 3", ""], ["pinkove_zvezde", "Pinkove Zvezde clips", ""],
   ["recycle", "Re-post winners", "Clips with 5K+ views go to your other accounts"], ["reports", "AI reports (Mon + Thu)", ""],
   ["radar", "Trend radar (daily)", ""], ["formats", "New formats (quiz, stories, would you rather)", "The test slots added 18 Dec"], ["reality", "Reality & Balkan viral clips", "Zadruga, Pinkove Zvezde, Zvezde Granda from TikTok pages"], ["radar_auto", "Radar may pause / boost streamers itself", "Off = only suggestions"], ["agents", "AI agent team", "Gemini agents every morning 09:05–12:05 (see Agents)"],
-  ["alerts", "Phone alerts for problems", "Missed post, failed post, AI job failing 3×, suggestions waiting (max once a day each)"]];
+  ["alerts", "Phone alerts for problems", "Missed post, failed post, AI job failing 3×, suggestions waiting (max once a day each)"], ["caption_check", "Check subtitles & captions (AI proofreading)", "Before every video: Serbian latinica, č/ć/š/ž/đ, misheard words, grammar"]];
 const DEF_ON = { radar_auto: false };
 const sw = k => (S.data.studio.switches || {})[k] ?? (DEF_ON[k] ?? true);
 window.setSwitch = (k, v) => { S.data.studio.switches ||= {}; S.data.studio.switches[k] = v; S.dirty = true; render(); };

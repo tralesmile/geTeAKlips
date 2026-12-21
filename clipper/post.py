@@ -692,7 +692,10 @@ def write_queue_index():
                         "url": f"https://github.com/{repo}/releases/download/queue/{n}",
                         "made_at": meta.get("made_at"), "hook": meta.get("hook"),
                         "title": meta.get("title"), "caption": meta.get("caption"),
-                        "layout": meta.get("layout"), "duration": meta.get("duration")})
+                        "layout": meta.get("layout"), "duration": meta.get("duration"),
+                        "check": {k: (meta.get("caption_check") or {}).get(k) for k in
+                                  ("ai", "fixed", "dropped", "texts_fixed", "examples", "rejected")}
+                        if meta.get("caption_check") else None})
         (ROOT / "state" / "queue.json").write_text(json.dumps(
             {"updated": int(time.time()), "clips": out}, indent=1, ensure_ascii=False))
     except Exception as e:

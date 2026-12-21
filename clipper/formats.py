@@ -46,16 +46,21 @@ def save_state(st):
     STATE.write_text(json.dumps(st, indent=1, ensure_ascii=False))
 
 
-def ask(cfg, prompt, tries=3):
+def ask(cfg, prompt, tries=3, proofread=True):
     from .llm import complete
     for attempt in range(tries):
         text = complete(cfg, prompt, 8000)
         m = re.search(r"\{.*\}", text, re.S)
         if m:
             try:
-                return json.loads(m.group(0))
+                data = json.loads(m.group(0))
             except ValueError:
-                pass
+                data = None
+            if data is not None:
+                if proofread:                    # owner's rule: every text checked before it is used
+                    from .captions import proofread_json
+                    data = proofread_json(data, cfg)
+                return data
         print(f"AI reply not usable (attempt {attempt + 1}): {text[:300]}")
     raise RuntimeError("AI did not return usable JSON")
 

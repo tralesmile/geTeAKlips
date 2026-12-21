@@ -209,7 +209,7 @@ clips_per_streamer: 3
 # Speech-to-text model (faster-whisper): tiny, base, small. Bigger = slower, better.
 whisper_model: base
 # More accurate model used only for the on-screen captions of each short clip.
-caption_model: small.en
+caption_model: large-v3-turbo   # subtitles (21 Dec: owner wants fewer wrong words; was small.en)
 # Language of the streams, or null to auto-detect.
 language: en
 
@@ -521,3 +521,7 @@ reports:
        slots: [carczarr_story, carczarr_auto], start: "2026-12-15", judge_on: "2027-01-02", note: "Toons, 2 Jan review"}
     - {name: "yugoslovenko IG: animated vicevi & priče", account: tips/instagram, slots: [yugo_toons],
        start: "2026-12-15", judge_on: "2027-01-02", note: "Replace the weakest of toons/Pink on 2 Jan"}
+
+# Subtitle and caption check (clipper/captions.py, switch caption_check). Cheap model first: one call per video.
+captions:
+  models: [gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.8-flash]

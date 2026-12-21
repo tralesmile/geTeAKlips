@@ -22,6 +22,8 @@ and only switch on its steps when he agrees. This file is the short list of rule
 - Settings: `config.yaml` is the base, `studio.json` (written by the website) overrides it. If you add an overridable
   key, update both `clipper/common.py` and `docs/app.js` (see ARCHITECTURE.md §6).
 - Every AI call goes through `clipper/llm.py → complete()` (Gemini first, Claude backup). Don't call AI APIs directly.
+- Every subtitle, on-screen text and post caption goes through `clipper/captions.py` (owner's rule, 21 Dec 2026:
+  be extra careful with English and above all Serbian text; Serbian is always latinica with č ć š ž đ).
 - Errors the owner should see: `common.log_error(source, message)` → shows in Clip Studio "Problems".
 - New on/off behaviour: add a switch to `common.SWITCH_DEFAULTS` and the Control tab, check it with `switch(name)`.
 - Workflows that commit state must use the pull-rebase-push retry loop already used everywhere.

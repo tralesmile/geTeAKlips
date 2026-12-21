@@ -149,7 +149,7 @@ def lang_cfg(cfg, streamer):
     if not lang:
         return cfg
     return dict(cfg, language=lang, whisper_model=streamer.get("whisper_model", "small"),
-                caption_model=streamer.get("caption_model", "small"),
+                caption_model=streamer.get("caption_model", "large-v3-turbo"),   # subtitles: accurate model
                 chunk_hours=streamer.get("chunk_hours", 1.5),
                 look_back_vods=streamer.get("look_back_vods", cfg.get("look_back_vods", 2)),
                 clips_per_vod=streamer.get("clips_per_vod", 2))   # only the best moments
@@ -172,7 +172,7 @@ def clip_words(path, cfg, streamer=None):
         initial_prompt=prompt)
     # drop words whisper is unsure about (often game audio / music, not the streamer)
     return [(w.start, w.end, w.word) for s in segments for w in (s.words or [])
-            if getattr(w, "probability", 1.0) >= (0.2 if cfg.get("language") else 0.4)]
+            if getattr(w, "probability", 1.0) >= (0.25 if cfg.get("language") else 0.4)]
 
 
 def media_duration(path):
@@ -222,6 +222,15 @@ def render_clip(streamer, url, c, folder, base, cfg):
                 print(f"clip {base} skipped: gambling ({said or 'on screen'})")
                 raw.unlink(missing_ok=True)
                 return 0
+        # owner's rule: check subtitles + texts before they go on the video
+        from . import captions
+        ctx = (f"{credit} livestream clip. {streamer.get('focus', '')} Tag: {streamer.get('tag', '')}. "
+               f"Names that may appear: {', '.join(x.get('credit', x['name']) for x in cfg['streamers'])}")
+        words, texts, check = captions.proofread(
+            words, cfg.get("language") or "en", cfg, ctx,
+            {k: c.get(k) for k in ("hook", "title", "caption", "comment")})
+        c.update(texts)
+        c["caption_check"] = check
         peak = c["peak"] - c["start"] if c.get("peak") else None
         out, layout = edit.render(raw, folder / f"{base}.mp4", words, c["hook"], credit,
                                   peak=peak, facecam=streamer.get("facecam"),

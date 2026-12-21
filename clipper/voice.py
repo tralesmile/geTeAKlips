@@ -77,17 +77,53 @@ def gemini_speak(text, lang, out, voice_name=None):
 
 
 def align(text, audio, lang):
-    """Word timings for known text: whisper finds when speech happens, our words are spread over it."""
+    """Word timings for known text. Whisper hears the voice; our script words are matched to the heard words
+    (same word = exact time), and words between two matches share the time between them. Falls back to
+    spreading by text length when too few words match. Captions therefore show the SCRIPT (correct text)
+    at the moment it is spoken."""
+    from difflib import SequenceMatcher
     from faster_whisper import WhisperModel
-    model = WhisperModel("base", device="cpu", compute_type="int8")
     from .analyze import load_audio_16k      # decode with ffmpeg (PyAV in faster-whisper can break)
+    from .captions import to_latin
+    model = WhisperModel("small", device="cpu", compute_type="int8")
     segs, _ = model.transcribe(load_audio_16k(audio), language=lang, word_timestamps=True, vad_filter=True)
     heard = [(w.start, w.end, w.word) for s in segs for w in (s.words or [])]
     ours = text.split()
+    end_mark = lambda w: bool(re.search(r"[.!?…]$", w))   # noqa: E731
     if not heard:
         d = duration(str(audio))
         step = d / max(len(ours), 1)
-        return [(i * step, (i + 1) * step, w, bool(re.search(r"[.!?…]$", w))) for i, w in enumerate(ours)]
+        return [(i * step, (i + 1) * step, w, end_mark(w)) for i, w in enumerate(ours)]
+    key = lambda w: re.sub(r"[^\w]", "", to_latin(w).lower())   # noqa: E731
+    anchors = {}
+    sm = SequenceMatcher(None, [key(w) for w in ours], [key(w) for _, _, w in heard], autojunk=False)
+    for a, b, n in sm.get_matching_blocks():
+        for k in range(n):
+            anchors[a + k] = heard[b + k][:2]
+    if len(anchors) >= max(3, 0.3 * len(ours)):
+        first, last = heard[0][0], heard[-1][1]
+        times = [None] * len(ours)
+        for i, t in anchors.items():
+            times[i] = t
+        i = 0
+        while i < len(ours):                  # fill gaps between matched words by character share
+            if times[i]:
+                i += 1
+                continue
+            j = i
+            while j < len(ours) and not times[j]:
+                j += 1
+            t0 = times[i - 1][1] if i > 0 else first
+            t1 = times[j][0] if j < len(ours) else last
+            span = [len(w) + 1 for w in ours[i:j]]
+            tot, acc = sum(span), 0
+            for k, n in zip(range(i, j), span):
+                s0 = t0 + (t1 - t0) * acc / tot
+                acc += n
+                times[k] = (s0, t0 + (t1 - t0) * acc / tot)
+            i = j
+        print(f"[voice] captions aligned: {len(anchors)}/{len(ours)} words matched exactly")
+        return [(s0, max(e0, s0 + 0.08), w, end_mark(w)) for (s0, e0), w in zip(times, ours)]
     # map by position in the text (character share), robust to whisper mishearing words
     total_ours = sum(len(w) + 1 for w in ours)
     total_heard = sum(len(w.strip()) + 1 for _, _, w in heard)
@@ -104,7 +140,7 @@ def align(text, audio, lang):
         return marks[-1][3]
     for w in ours:
         n = len(w) + 1
-        out.append((at(pos / total_ours), at((pos + n - 1) / total_ours), w, bool(re.search(r"[.!?…]$", w))))
+        out.append((at(pos / total_ours), at((pos + n - 1) / total_ours), w, end_mark(w)))
         pos += n
     return out
 

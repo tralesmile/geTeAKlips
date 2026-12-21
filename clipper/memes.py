@@ -152,9 +152,12 @@ def write_meme(cfg, news, history, mode="reality", force_format=None):
         match = re.search(r"\{.*\}", text, re.S)
         if match:
             try:
-                return json.loads(match.group(0))
+                data = json.loads(match.group(0))
             except ValueError:
-                pass
+                data = None
+            if data is not None:
+                from .captions import proofread_json
+                return proofread_json(data, cfg, "sr")
         print(f"meme reply not usable (attempt {attempt + 1}): {text[:800]}")
     raise RuntimeError("Claude did not return a usable meme")
 

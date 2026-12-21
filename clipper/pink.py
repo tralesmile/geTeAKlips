@@ -195,6 +195,11 @@ def clip_file(raw, title, source, key, cfg, pcfg, n):
                  "-t", f"{b - a:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
                  "-c:a", "aac", str(cut)])
             words = transcribe(cut, model, words=True)
+            from . import captions          # owner's rule: subtitles + texts checked before use
+            words, texts, check = captions.proofread(
+                words, "sr", cfg, "Pinkove Zvezde (Serbian TV talent show): žiri, Karleuša, Desingerica, Viki, "
+                                  "Brunclik, takmičari", {k: pick.get(k) for k in ("hook", "title", "caption", "comment")})
+            pick = dict(pick, **texts)
             peak = float(pick.get("peak", a)) - a
             out, layout = edit.render(cut, folder / f"{base}.mp4", words, pick["hook"],
                                       "Pinkove Zvezde",
@@ -205,7 +210,7 @@ def clip_file(raw, title, source, key, cfg, pcfg, n):
                     "comment": pick.get("comment", ""), "tags": pcfg.get("hashtags", ""),
                     "notify": False, "media_type": "REELS", "vod": source, "layout": layout,
                     "cover_ms": getattr(edit.render, "cover_ms", 500),
-                    "made_at": int(time.time())}
+                    "made_at": int(time.time()), "caption_check": check}
             (folder / f"{base}.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
             thumb = make_thumb(out, meta["cover_ms"])
             run(["gh", "release", "upload", "queue", out, folder / f"{base}.json",
