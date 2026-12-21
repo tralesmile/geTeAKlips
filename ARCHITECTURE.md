@@ -80,6 +80,7 @@ don't raise its posts per day carelessly. TikTok allows max 15 API posts per acc
 | kaicenat | YouTube @KaiCenatLive | kai | YouTube downloads need cookies and often fail |
 | dom | Kick (dasgasd3m) | dom | |
 | delic, mireoriginal, ljatif, zile, lux27, genije | Kick | gta (+ balkan2, default, pink via their `streamers:` lists) | `language: sr` → Serbian captions/hooks; zile `queue_target: 5` |
+| tutz (kick.com/tutz_live), stale (kick.com/straletkd) | Kick | gta only (@marlog2) | added 21 Dec by the owner; Tutz = GTA VI/Roblox (3–5 h recordings), Stale = IRL/just chatting (short recordings) |
 | pink | uploaded episodes (pink-inbox release) | pink | special source, see §5.5 |
 
 A clip is posted **once**: whichever slot posts it first takes it out of the queue.
@@ -559,3 +560,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 21 Dec: website redesign: light mode, switch-style toggles, Overview with today's numbers, a shorter problems
   banner, a chart that no longer repeats colours, paused accounts folded, 2-per-row cards on phone, a clearer phone
   bottom bar.
+- 21 Dec: Tutz and Stale (two of the most-watched Serbian Kick streamers) added to @marlog2; "Probe sources" now
+  downloads only 30 seconds per page (with ffmpeg), so long stream recordings can't hang it.

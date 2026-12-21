@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - run: pip install "yt-dlp[default]"
+      - run: sudo apt-get -qq install -y ffmpeg > /dev/null; pip install "yt-dlp[default]"
       - name: List and download one video per page
         env:
           URLS: ${{ inputs.urls }}

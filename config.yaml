@@ -148,6 +148,28 @@ streamers:
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
     notify: false
+  - name: tutz                  # 21 Dec (owner): Tutz, GTA VI / Roblox / casino, ~840 viewers, 3-5 h recordings
+    profile: gta
+    url: https://kick.com/tutz_live/videos
+    credit: "Tutz"
+    language: sr
+    whisper_model: base        # fast transcript of the stream; captions use small
+    queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
+    focus: "(GTA VI, Roblox, just chatting: funny fails, rage, arguments with chat, big wins or losses)"
+    tag: ""
+    tags: "#tutz #balkan #srbija #kick #gta6 #smesno"
+    notify: false
+  - name: stale                 # 21 Dec (owner): Stale (straletkd), #2 most watched Serbian streamer, IRL / just chatting
+    profile: gta
+    url: https://kick.com/straletkd/videos
+    credit: "Stale"
+    language: sr
+    whisper_model: base        # fast transcript of the stream; captions use small
+    queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
+    focus: "(IRL, just chatting, challenges and bets like padel for money: stories, arguments, pranks, reactions)"
+    tag: ""
+    tags: "#stale #balkan #srbija #kick #irl #smesno"
+    notify: false
   - name: bakaprase             # 20 Dec: most-watched Serbian streamer; 14-post test on carczarr TikTok only (casino allowed, 21 Dec)
     profile: carczarr_baka
     url: https://kick.com/bakaprase/videos
