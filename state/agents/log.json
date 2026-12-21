@@ -652,5 +652,11 @@
   "agent": "researcher",
   "kind": "fail",
   "text": "Gemini quota ran out before my turn today; I run again tomorrow at 09:50."
+ },
+ {
+  "at": 1797865307,
+  "agent": "ops",
+  "kind": "start",
+  "text": "check: List the 17 failed AI jobs and mark which can safely retry after the quota resets. Find out why carczarr_baka has 0 clips and why tips and gtatips posted 0 in 24h. Check the maligangster 'no clip waiting' error, since it shows 27 waiting clips. Do not delete any queued clips, and do not unpause any slot. Report to the owner in 5 lines."
  }
 ]
