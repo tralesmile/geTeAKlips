@@ -1,5 +1,5 @@
 {
- "updated": 1797858702,
+ "updated": 1797862487,
  "clips": [
   {
    "name": "20261220061541_r_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
@@ -142,19 +142,6 @@
    "title": "Mama sašila odelo",
    "caption": "Mama sašila odelo i svi ostali bez teksta! Stajling godine! 👔✨ #yugoslovenko #stajling #moda #porodica",
    "layout": "irl",
-   "duration": null
-  },
-  {
-   "name": "20261220152730_6_pink_videoplayback_2046.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152730_6_pink_videoplayback_2046.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152730_6_pink_videoplayback_2046.mp4",
-   "made_at": 1797780491,
-   "hook": "Kad Bosanac odluči da ukrade Zoricu Brunclik",
-   "title": "Bosanac krade Zoricu",
-   "caption": "Bosanac i njegove čuvene upadice! Zorica ne zna šta ju je snašlo 🤣 #yugoslovenko #bosanac #zoricabrunclik",
-   "layout": "split",
    "duration": null
   },
   {
@@ -587,19 +574,6 @@
    "duration": 60
   },
   {
-   "name": "20261220181024_00_kaicenat_clip573193872_13.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220181024_00_kaicenat_clip573193872_13.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220181024_00_kaicenat_clip573193872_13.mp4",
-   "made_at": 1797790281,
-   "hook": "Kai Cenat panics during GTA 6",
-   "title": "Kai Cenat Begs For Redemption in GTA 6",
-   "caption": "Kai Cenat scrambles for redemption after a close call in GTA 6. Would you have survived?",
-   "layout": "irl",
-   "duration": null
-  },
-  {
    "name": "20261220182053_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_70353.mp4",
    "streamer": "delic",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220182053_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_70353.jpg",
@@ -754,6 +728,84 @@
    "caption": "Aleksandra nije znala šta ju je snašlo u ovom trenutku. Kako biste vi reagovali na njenom mestu?",
    "layout": "reality",
    "duration": 60
+  },
+  {
+   "name": "20261221132131_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221132131_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221132131_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
+   "made_at": 1797859449,
+   "hook": "Zašto se Ljatif ovako iznervirao na lajvu?",
+   "title": "Ljatif izgubio živce i napravio haos na lajvu",
+   "caption": "Ljatif načisto popizdeo usred prenosa i napravio haos! Ko ga je ovako iznervirao? Pišite u komentare! #ljatif #drama #sok #balkan",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261221133916_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221133916_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221133916_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.mp4",
+   "made_at": 1797860421,
+   "hook": "Zile ostao bez teksta zbog love",
+   "title": "Zile izgubio živce kad je vidio koliko je pukao",
+   "caption": "Zile totalno poludeo kad je vido kolko para je otišlo! Ko je ovdje lud? 😂 #zile #balkan #smijesno #uzivo",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261221133916_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221133916_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221133916_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.mp4",
+   "made_at": 1797860548,
+   "hook": "Da li je Zile ovo stvarno uradio?",
+   "title": "Zile totalno poludeo nakon haosa na streamu",
+   "caption": "Zile popizdio nasred streama i napravio totalni haos! Ko je ovo očekivao? 💀 #zile #balkan #smijesno #krimii",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261221135950_00_bakaprase_01a29542-1268-784b-9c30-ab706d26fc55_7656.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221135950_00_bakaprase_01a29542-1268-784b-9c30-ab706d26fc55_7656.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221135950_00_bakaprase_01a29542-1268-784b-9c30-ab706d26fc55_7656.mp4",
+   "made_at": 1797861696,
+   "hook": "Zašto se Baka Prase toliko uplašio?",
+   "title": "Baka Prase Priznao Istinu Kad Su Se Ugasile Kamere",
+   "caption": "Baka Prase je uživo na streamu priznao šta se zapravo desilo kad su ugasili kamere. Šta vi mislite o ovome?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261221135950_01_bakaprase_01a29542-1268-784b-9c30-ab706d26fc55_7656.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221135950_01_bakaprase_01a29542-1268-784b-9c30-ab706d26fc55_7656.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221135950_01_bakaprase_01a29542-1268-784b-9c30-ab706d26fc55_7656.mp4",
+   "made_at": 1797861762,
+   "hook": "Baka Prase u brutalnom okršaju",
+   "title": "Baka Prase Pobesneo Na Streamu U Uživo Sukobu",
+   "caption": "Baka Prase nije mogao da zadrži bes na streamu pa je izbio haos uživo. Ko je izvojevao pobedu u ovoj raspravi?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261221135950_02_bakaprase_01a29542-1268-784b-9c30-ab706d26fc55_7656.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221135950_02_bakaprase_01a29542-1268-784b-9c30-ab706d26fc55_7656.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221135950_02_bakaprase_01a29542-1268-784b-9c30-ab706d26fc55_7656.mp4",
+   "made_at": 1797861864,
+   "hook": "Da li Baka Prase ide u Makedoniju?",
+   "title": "Baka Prase Vrišti Zbog Dogovora Za Boks Meč",
+   "caption": "Baka Prase je potpuno podivljao tokom pregovora oko boks meča u Makedoniji. Pogledajte ovu reakciju na streamu!",
+   "layout": "irl",
+   "duration": null
   }
  ]
 }

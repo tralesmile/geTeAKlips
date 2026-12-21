@@ -1,67 +1,5 @@
 [
  {
-  "name": "20261126112155_01_lacy_v2940760392_0.mp4",
-  "request_id": "de94632e71d84266815dd5a19435687d",
-  "posted_at": 1795702383,
-  "streamer": "lacy",
-  "hook": "Lacy: make it strawberry, motherfucker",
-  "title": "Lacy Roasts the Steelers Coach: 'Make It Strawberry'",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "links": {}
- },
- {
-  "name": "20261126105844_00_kaicenat_clip645272416_1.mp4",
-  "request_id": "6f120fd3cc344492b8035f48f6fa9c45",
-  "posted_at": 1795702466,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat thinks he just dropped the bag",
-  "title": "Kai Cenat Thinks It's Over After This Move | Kai vs Speed GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
-  "name": "20261126131129_00_clix_clip2686353722_14.mp4",
-  "request_id": "f9c57dfcd49a43bfb15c276362f9a44e",
-  "posted_at": 1795706000,
-  "streamer": "clix",
-  "hook": "Clix meets someone richer than him",
-  "title": "Clix Can't Believe This Guy's Monthly Pay in GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
-  "name": "20261126112155_02_lacy_v2940760392_0.mp4",
-  "request_id": "9fca17924155435785824b8dd78344bf",
-  "posted_at": 1795709554,
-  "streamer": "lacy",
-  "hook": "Lacy blames the airline for the tsunami",
-  "title": "Lacy Gets Stuck in a Miami Storm Before Thanksgiving",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "links": {}
- },
- {
   "name": "20261126151112_01_kaicenat_clip2513109174_0.mp4",
   "request_id": "e69072ecf4a04de3a81b171467fd9581",
   "posted_at": 1795713093,
@@ -6487,6 +6425,86 @@
   "hook_style": null,
   "recycled_from": null,
   "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261221132131_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
+  "request_id": "6c1304d03b484e7cbb258504839d0fca",
+  "posted_at": 1797862282,
+  "streamer": "ljatif",
+  "hook": "Koliko je Ljatif upravo ovdje uzeo?",
+  "title": "Ljatif ostao bez teksta zbog ogromne love",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261220181024_00_kaicenat_clip573193872_13.mp4",
+  "request_id": "0b210430ab5f45a7aa551ff022c88ac4",
+  "posted_at": 1797862330,
+  "streamer": "kaicenat",
+  "hook": "Kai Cenat panics during GTA 6",
+  "title": "Kai Cenat Begs For Redemption in GTA 6",
+  "layout": "irl",
+  "source": "twitch-clip",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=RAcoNc6cWzw"
+  }
+ },
+ {
+  "name": "20261221140507_00_reality_7721634329155112231_11.mp4",
+  "request_id": "c55c3e587bfc40fe9e2fb3d8bc018bb1",
+  "posted_at": 1797862388,
+  "streamer": "reality",
+  "hook": "Rudolf Mija\u010devi\u0107 pobednik Supertalenta 2026",
+  "title": "Rudolf Mija\u010devi\u0107 pobednik Supertalenta 2026!",
+  "layout": "reality",
+  "source": "viktorhrsak1",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "profile": "yugo_reality",
+  "user": "tips",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=h9UwOXg4oeY"
+  }
+ },
+ {
+  "name": "20261220152730_6_pink_videoplayback_2046.mp4",
+  "request_id": "524123ccd5244eeea4599b33e75ed891",
+  "posted_at": 1797862476,
+  "streamer": "pink",
+  "hook": "Kad Bosanac odlu\u010di da ukrade Zoricu Brunclik",
+  "title": "Bosanac krade Zoricu",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "profile": "maligangster",
   "user": "tips",
   "direct": null,
   "links": {}
