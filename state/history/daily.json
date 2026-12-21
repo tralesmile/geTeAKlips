@@ -1,7 +1,7 @@
 [
  {
   "date": "2026-12-21",
-  "updated": 1797859230,
+  "updated": 1797860423,
   "accounts": {
    "default/youtube": {
     "followers": 85,
@@ -17,8 +17,8 @@
    },
    "default/instagram": {
     "followers": 702,
-    "views": 32648,
-    "reach": 23046,
+    "views": 32654,
+    "reach": 23054,
     "profile_views": 132,
     "likes": 120,
     "comments": 240,
@@ -27,7 +27,7 @@
    },
    "default/tiktok": {
     "followers": 9,
-    "views": 10567,
+    "views": 10573,
     "reach": 6885,
     "profile_views": 198,
     "likes": 1497,
@@ -67,7 +67,7 @@
    },
    "gta/tiktok": {
     "followers": 38,
-    "views": 37960,
+    "views": 37996,
     "reach": 18179,
     "profile_views": 2310,
     "likes": 4119,
@@ -85,11 +85,11 @@
    },
    "tips/instagram": {
     "followers": 1628,
-    "views": 36566,
-    "reach": 20292,
+    "views": 36582,
+    "reach": 20301,
     "profile_views": 201,
     "likes": 169,
-    "comments": 127,
+    "comments": 128,
     "shares": 114,
     "saves": 18
    },
@@ -107,10 +107,10 @@
    },
    "dom/tiktok": {
     "followers": 29,
-    "views": 4285,
+    "views": 4289,
     "reach": 3052,
     "profile_views": 77,
-    "likes": 1172,
+    "likes": 1173,
     "comments": 21,
     "shares": 0
    }
@@ -137,21 +137,31 @@
    "pages build and deployment": {
     "ok": 70,
     "failed": 0,
-    "other": 57,
+    "other": 59,
     "last": {
-     "at": "2026-12-21T13:20:04Z",
+     "at": "2026-12-21T13:39:57Z",
      "result": "in_progress",
-     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50809704915"
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50813293831"
     }
    },
    "AI agents": {
     "ok": 11,
     "failed": 0,
-    "other": 1,
+    "other": 2,
     "last": {
-     "at": "2026-12-21T13:19:49Z",
+     "at": "2026-12-21T13:39:38Z",
      "result": "in_progress",
-     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50809660087"
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50813241594"
+    }
+   },
+   "Check Gemini keys": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T13:38:33Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50813055413"
     }
    },
    "Deploy Clip Studio API": {
@@ -215,7 +225,7 @@
     }
    },
    "Probe sources": {
-    "ok": 1,
+    "ok": 0,
     "failed": 0,
     "other": 1,
     "last": {

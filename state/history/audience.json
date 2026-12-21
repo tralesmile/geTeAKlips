@@ -125,7 +125,7 @@
     }
    ]
   },
-  "updated": 1797859230
+  "updated": 1797860423
  },
  "default/instagram": {
   "followers": {
@@ -458,11 +458,11 @@
     },
     {
      "date": "2026-12-21",
-     "value": 36.0
+     "value": 44.0
     }
    ]
   },
-  "updated": 1797859230
+  "updated": 1797860423
  },
  "default/tiktok": {
   "timeseries": {
@@ -878,7 +878,7 @@
    "start_date": "2026-11-21",
    "end_date": "2026-12-20"
   },
-  "updated": 1797859230
+  "updated": 1797860423
  },
  "kai/tiktok": {
   "timeseries": {
@@ -1294,7 +1294,7 @@
    "start_date": "2026-11-21",
    "end_date": "2026-12-20"
   },
-  "updated": 1797859230
+  "updated": 1797860423
  },
  "kai/youtube": {
   "timeseries": {
@@ -1422,7 +1422,7 @@
     }
    ]
   },
-  "updated": 1797859230
+  "updated": 1797860423
  },
  "gta/instagram": {
   "timeseries": {
@@ -1546,7 +1546,7 @@
     }
    ]
   },
-  "updated": 1797859230
+  "updated": 1797860423
  },
  "gta/tiktok": {
   "timeseries": {
@@ -1962,7 +1962,7 @@
    "start_date": "2026-11-21",
    "end_date": "2026-12-20"
   },
-  "updated": 1797859230
+  "updated": 1797860423
  },
  "tips/tiktok": {
   "timeseries": {
@@ -2281,7 +2281,7 @@
    "start_date": "2026-11-21",
    "end_date": "2026-12-20"
   },
-  "updated": 1797859230
+  "updated": 1797860423
  },
  "tips/instagram": {
   "followers": {
@@ -2590,11 +2590,11 @@
     },
     {
      "date": "2026-12-21",
-     "value": 159.0
+     "value": 168.0
     }
    ]
   },
-  "updated": 1797859230
+  "updated": 1797860423
  },
  "tips/youtube": {
   "timeseries": {
@@ -2722,7 +2722,7 @@
     }
    ]
   },
-  "updated": 1797859230
+  "updated": 1797860423
  },
  "dom/tiktok": {
   "timeseries": {
@@ -3138,6 +3138,6 @@
    "start_date": "2026-11-21",
    "end_date": "2026-12-20"
   },
-  "updated": 1797859230
+  "updated": 1797860423
  }
 }
