@@ -40,5 +40,7 @@ jobs:
           open("first.txt", "w").write((es[0].get("url") or es[0].get("webpage_url") or "") if es else "")
           PY
             f=$(cat first.txt 2>/dev/null)
-            [ -n "$f" ] && yt-dlp -q -o test.mp4 "$f" 2>&1 | tail -2 && ls -la test.mp4 2>/dev/null | awk '{print "DOWNLOAD OK", $5, "bytes"}' && ffprobe -v error -show_entries stream=width,height -of csv=p=0 test.mp4 2>/dev/null | head -1; rm -f test.mp4 first.txt list.json
+            # only 30 seconds (a whole stream recording can be 12 hours and would hang the job)
+            k=(); case "$f$u" in *kick.com*) k=(--hls-use-mpegts --downloader-args "ffmpeg_i:-extension_picky 0");; esac
+            [ -n "$f" ] && timeout 300 yt-dlp -q "${k[@]}" --download-sections "*60-90" -o test.mp4 "$f" 2>&1 | tail -2 && ls -la test.mp4 2>/dev/null | awk '{print "DOWNLOAD OK", $5, "bytes"}' && ffprobe -v error -show_entries stream=width,height -of csv=p=0 test.mp4 2>/dev/null | head -1; rm -f test.mp4 first.txt list.json
           done
