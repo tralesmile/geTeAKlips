@@ -514,6 +514,8 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   Clip Studio tab "AI team" with proposals to approve; API route `/bot/keys`; timer also starts agents 09–12.
 - 21 Dec: Reports tab (§4d): long-term history (posts archive, daily followers/views per account, audience),
   12 dashboard pages with CSV download, weekly + monthly reports, phone alerts, goals; new 📑 Reporter agent.
+- 21 Dec: Clip Studio "Gemini key" box checks a pasted key with Google instead of requiring it to start with
+  "AIza" (Google's newer keys can look different).
 - 21 Dec: Claude Director: long clip downloads now give up after 15 min instead of 25 (approved build ops8006670).
 - 21 Dec: Baka Prase casino filter switched off at the owner's request (`skip_gambling: false`); every clip had a casino on screen.
   `gambling.py` stays available for other streamers.

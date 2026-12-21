@@ -413,7 +413,7 @@ views.settings = () => `
   </div></div>
   <h2>Gemini key (for “Ask AI”)</h2>
   <div class="card"><p class="muted" style="margin-top:0;font-size:13px">Free key from <a href="https://aistudio.google.com/apikey" target="_blank">aistudio.google.com</a>. ${S.session ? `Saved on the Clip Studio server, so it works on every device you sign in on. <span id="keyinfo"></span>` : "Stays only in this browser (sign in to keep it on the server)."}</p>
-    <div class="row"><input id="gkey" type="password" placeholder="AIza… (you can paste several, comma separated)" style="flex:1;min-width:200px">
+    <div class="row"><input id="gkey" type="password" placeholder="Paste the key (several: comma separated)" style="flex:1;min-width:200px">
     <button class="primary" onclick="saveGkey()">Save</button></div></div>`;
 const runBtn = (wf, text, inputs) => `<button class="card" style="text-align:left" onclick='runWf("${wf}",${JSON.stringify(inputs)})'>${text}</button>`;
 window.runWf = async (wf, inputs) => {

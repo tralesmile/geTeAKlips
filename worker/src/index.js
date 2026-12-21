@@ -240,8 +240,15 @@ async function handle(req, env) {
     const b = await req.json();
     if (b.gemini) {
       const saved = (await env.TOKENS.get("cfg:gemini", "json")) || [];
-      const add = String(b.gemini).split(/[\s,]+/).filter(k => k.startsWith("AIza"));
-      if (!add.length) return json({ error: "That doesn't look like a Gemini key (starts with AIza)" }, 400);
+      // Google's key formats change, so ask Google instead of checking how the key looks
+      const cand = String(b.gemini).split(/[\s,;]+/).map(k => k.replace(/^["'`]+|["'`]+$/g, "").trim()).filter(k => k.length >= 20);
+      const add = [], why = [];
+      for (const k of cand) {
+        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?pageSize=1&key=${encodeURIComponent(k)}`);
+        if (r.ok || r.status === 429) add.push(k);          // 429 = valid key, just busy right now
+        else why.push(((await r.json().catch(() => ({}))).error || {}).message || `HTTP ${r.status}`);
+      }
+      if (!add.length) return json({ error: cand.length ? `Google did not accept this key: ${String(why[0]).slice(0, 140)}` : "Paste the whole key from aistudio.google.com/apikey" }, 400);
       await env.TOKENS.put("cfg:gemini", JSON.stringify([...new Set([...saved, ...add])]));
     }
     if (b.clear_gemini) await env.TOKENS.delete("cfg:gemini");
