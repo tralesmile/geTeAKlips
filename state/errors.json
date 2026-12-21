@@ -1763,5 +1763,23 @@
   "source": "post/carczarr_baka",
   "message": "no clip waiting for this account's slot",
   "run": "50686526067"
+ },
+ {
+  "at": 1797844490,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: Gemini failed: gemini-3.5-flash-lite 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this erro | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "50766721538"
+ },
+ {
+  "at": 1797844490,
+  "source": "ai",
+  "message": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
+  "run": "50766721538"
+ },
+ {
+  "at": 1797844490,
+  "source": "agents/researcher",
+  "message": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro",
+  "run": "50766721538"
  }
 ]
