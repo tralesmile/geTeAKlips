@@ -1,0 +1,157 @@
+[
+ {
+  "date": "2026-12-21",
+  "updated": 1797857996,
+  "accounts": {},
+  "made": {},
+  "totals": {
+   "posts": 4,
+   "queue": 53,
+   "followers": 0,
+   "errors": 33,
+   "ai_quota_errors": 30
+  },
+  "errors": {
+   "post/maligangster": 1,
+   "post/biciklom_whatif": 1,
+   "ai": 17,
+   "agents/researcher": 4,
+   "agents/creator": 4,
+   "agents/designer": 3,
+   "agents/orchestrator": 2,
+   "post/carczarr_baka": 1
+  },
+  "jobs": {
+   "pages build and deployment": {
+    "ok": 66,
+    "failed": 0,
+    "other": 49,
+    "last": {
+     "at": "2026-12-21T12:57:25Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50805621822"
+    }
+   },
+   "Make clips": {
+    "ok": 12,
+    "failed": 0,
+    "other": 1,
+    "last": {
+     "at": "2026-12-21T12:50:18Z",
+     "result": "in_progress",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50804420173"
+    }
+   },
+   "Post clip": {
+    "ok": 24,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T12:08:40Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50797252680"
+    }
+   },
+   "AI agents": {
+    "ok": 8,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T11:08:41Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50787221229"
+    }
+   },
+   "Health check": {
+    "ok": 2,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T01:36:20Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50708576646"
+    }
+   },
+   "Daily stats": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-20T23:49:21Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50696897909"
+    }
+   },
+   "YouTube Top 3": {
+    "ok": 4,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-20T23:37:09Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50695711805"
+    }
+   },
+   "Deploy Clip Studio API": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-20T20:12:57Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50674317966"
+    }
+   },
+   "Probe sources": {
+    "ok": 1,
+    "failed": 0,
+    "other": 1,
+    "last": {
+     "at": "2026-12-20T19:45:43Z",
+     "result": "cancelled",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50671472863"
+    }
+   },
+   "Test a new format": {
+    "ok": 2,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-20T19:28:37Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50669703489"
+    }
+   },
+   "Test subtitles": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-20T15:32:41Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50644406034"
+    }
+   },
+   "Trend radar": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-20T15:25:34Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50643633628"
+    }
+   },
+   "Pinkove Zvezde now": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-20T14:54:29Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50640250182"
+    }
+   }
+  }
+ }
+]

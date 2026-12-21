@@ -529,9 +529,31 @@ def worker(cfg, d, task):
             "applied": applied, "handed_to_claude": handed, "rejected": rejected}
 
 
+def reporter_snapshot(cfg, d, task):
+    from . import history
+    row = history.snapshot(cfg)
+    sent = history.alerts(cfg, row)
+    t = row.get("totals") or {}
+    return {"summary": f"saved today's numbers: {len(row.get('accounts') or {})} accounts, "
+                       f"{t.get('followers', 0):,} followers in total, queue {t.get('queue', 0)}; "
+                       f"{len(sent)} alert(s) sent", "alerts": [x[1] for x in sent]}
+
+
+def reporter_report(kind):
+    def run(cfg, d, task):
+        from . import periodic
+        rep = periodic.build(kind, local_now().date())
+        t = rep["totals"]
+        return {"summary": f"{rep['title']} report: {t['posts']} posts, {t['views']:,} views "
+                           f"(before: {t['prev_views']:,})", "report": rep["id"]}
+    return run
+
+
 JOBS = {("orchestrator", "plan"): orchestrator_plan, ("ops", "check"): ops, ("analyst", "analyze"): analyst,
         ("researcher", "research"): researcher, ("creator", "create"): creator, ("designer", "design"): designer,
-        ("worker", "apply"): worker, ("orchestrator", "brief"): orchestrator_brief}
+        ("worker", "apply"): worker, ("orchestrator", "brief"): orchestrator_brief,
+        ("reporter", "snapshot"): reporter_snapshot, ("reporter", "weekly"): reporter_report("week"),
+        ("reporter", "monthly"): reporter_report("month")}
 DEFAULT_TASKS = {
     "plan": "Read the numbers and set today's focus; give each agent one concrete task.",
     "check": "Check the last 24 hours: failed jobs, errors, missed posts, empty queues. Say what broke and who fixes it.",
@@ -540,6 +562,9 @@ DEFAULT_TASKS = {
     "create": "Write 6 new content ideas for the accounts that need them most.",
     "design": "Review the next thumbnails, hooks and captions; make them stronger.",
     "apply": "Apply what the owner approved.",
+    "snapshot": "Save today's numbers and send alerts.",
+    "weekly": "Write last week's report.",
+    "monthly": "Write last month's report.",
     "brief": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
 }
 
@@ -550,7 +575,7 @@ def schedule(cfg):
     out = []
     for row in (cfg.get("agents") or {}).get("schedule") or []:
         agent, job, at = row[0], row[1], row[2]
-        days = [x.lower()[:3] for x in (row[3] if len(row) > 3 else [])]
+        days = [str(x).lower()[:3] for x in (row[3] if len(row) > 3 else [])]
         out.append({"agent": agent, "job": job, "at": at, "days": days, "key": f"{agent}/{job}"})
     return out
 
@@ -560,7 +585,7 @@ def run_job(cfg, agent, job, d=None):
     if not fn:
         raise SystemExit(f"unknown job {agent}/{job} (Claude agents run as Claude scheduled tasks)")
     task = (jload("plan.json", {}).get("tasks") or {}).get(agent) if jload("plan.json", {}).get("date") == today() \
-        and job not in ("plan", "brief", "apply") else None
+        and job not in ("plan", "brief", "apply", "snapshot", "weekly", "monthly") else None
     task = task or DEFAULT_TASKS[job]
     set_status(agent, "working", task, job=job)
     log(agent, "start", f"{job}: {task}")
@@ -570,13 +595,14 @@ def run_job(cfg, agent, job, d=None):
         out = fn(cfg, d, task)
         out = out if isinstance(out, dict) else {"summary": str(out)}
         out.update({"agent": agent, "job": job, "at": int(time.time()), "task": task})
-        n = add_proposals(cfg, agent, out.pop("proposals", None)) if agent != "worker" else 0
+        n = add_proposals(cfg, agent, out.pop("proposals", None)) if agent not in ("worker", "reporter") else 0
         out["new_proposals"] = n
         day = jload(f"days/{today()}.json", {})
-        day[agent if job not in ("plan", "brief") else f"{agent}_{job}"] = out
+        slot = agent if job not in ("plan", "brief", "weekly", "monthly") else f"{agent}_{job}"
+        day[slot] = out
         jsave(f"days/{today()}.json", day)
         latest = jload("latest.json", {})
-        latest[agent if job not in ("plan", "brief") else f"{agent}_{job}"] = out
+        latest[slot] = out
         jsave("latest.json", latest)
         set_status(agent, "done", summary=out.get("summary") or out.get("headline") or "done")
         log(agent, "done", out.get("summary") or out.get("headline") or "done")
@@ -611,7 +637,7 @@ def due_jobs(cfg, now=None):
     for j in schedule(cfg):
         if (agent_engine(cfg, j["agent"]) not in ("gemini", "code")) or j["key"] in done:
             continue
-        if j["days"] and dow not in j["days"]:
+        if j["days"] and dow not in j["days"] and f"d{now.day}" not in j["days"]:
             continue
         h, m = map(int, j["at"].split(":"))
         at = now.replace(hour=h, minute=m, second=0, microsecond=0)

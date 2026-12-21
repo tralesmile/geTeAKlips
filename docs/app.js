@@ -626,14 +626,14 @@ window.askAI = async () => {
 };
 
 /* ---------- router ---------- */
-const TITLES = { agents: "AI team", overview: "Overview", queue: "Queue", schedule: "Schedule", posts: "Posts", insights: "Insights & AI", accounts: "Accounts", setup: "Integrations", settings: "Control" };
+const TITLES = { reports: "Reports", agents: "AI team", overview: "Overview", queue: "Queue", schedule: "Schedule", posts: "Posts", insights: "Insights & AI", accounts: "Accounts", setup: "Integrations", settings: "Control" };
 window.toggleMore = open => { const sh = $("#sheet"); sh.classList.toggle("open", open ?? !sh.classList.contains("open")); };
 function render() {
   if (S.apiUrl && !S.session) { document.body.classList.add("out"); $("#view").innerHTML = loginScreen(); return; }
   document.body.classList.remove("out");
   const tab = (location.hash || "#overview").slice(1).split("&")[0];
   document.querySelectorAll(".tab[data-tab]").forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
-  $("#morebtn").classList.toggle("on", ["insights", "accounts", "setup", "settings", "schedule"].includes(tab));
+  $("#morebtn").classList.toggle("on", ["insights", "accounts", "setup", "settings", "schedule", "reports"].includes(tab));
   $("#mtitle").textContent = TITLES[tab] || "Clip Studio";
   const me = S.me ? `<img src="${esc(S.me.avatar)}" alt=""><span>@${esc(S.me.user)}</span><button class="small ghost" onclick="logout()">Sign out</button>` : "";
   $("#me").innerHTML = me; $("#mme").innerHTML = S.me ? `<img src="${esc(S.me.avatar)}" alt="@${esc(S.me.user)}">` : "";

@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   stats:
@@ -24,6 +25,13 @@ jobs:
           CS_SECRET: ${{ secrets.CS_SECRET }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python -m clipper.stats
+      - name: Save history, followers and audience (Reports tab) + alerts
+        if: always()
+        env:
+          UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m clipper.history || true
       - name: Save stats
         if: always()
         run: |

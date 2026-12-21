@@ -12,16 +12,17 @@ async function loadAgentData() {
 
 const AG_ENGINE = { gemini: ["Gemini", "pill"], claude: ["Claude", "pill on"], code: ["Code", "pill"] };
 const agTeam = () => (S.data.cfg.agents || {}).team || [];
-const agSched = () => ((S.data.cfg.agents || {}).schedule || []).map(r => ({ agent: r[0], job: r[1], at: r[2], days: (r[3] || []).map(d => d.slice(0, 3).toLowerCase()) }));
+const agSched = () => ((S.data.cfg.agents || {}).schedule || []).map(r => ({ agent: r[0], job: r[1], at: r[2], days: (r[3] || []).map(d => String(d).slice(0, 3).toLowerCase()) }));
+const agToday = r => { const { dow } = skopje(), dom = "d" + Number(localParts(now()).day.slice(8)); return !r.days.length || r.days.includes(dow) || r.days.includes(dom); };
 const agName = id => { const a = agTeam().find(x => x.id === id); return a ? `${a.emoji} ${a.name}` : id; };
 const skopje = () => { const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: TZ, weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(new Date()).map(x => [x.type, x.value])); return { dow: p.weekday.toLowerCase(), hm: `${p.hour === "24" ? "00" : p.hour}:${p.minute}` }; };
 
 function agNext(id) {             // next scheduled job of this agent (today or later), as text
   const { dow, hm } = skopje(), rows = agSched().filter(r => r.agent === id);
-  const today = rows.filter(r => (!r.days.length || r.days.includes(dow)) && r.at > hm).sort((a, b) => a.at.localeCompare(b.at))[0];
+  const today = rows.filter(r => agToday(r) && r.at > hm).sort((a, b) => a.at.localeCompare(b.at))[0];
   if (today) return `today ${today.at}`;
   const r = rows.sort((a, b) => a.at.localeCompare(b.at))[0];
-  return r ? (r.days.length ? `${r.days.join(", ")} ${r.at}` : `tomorrow ${r.at}`) : "—";
+  return r ? (r.days.length ? `${r.days.map(d => d === "d1" ? "1st of month" : d).join(", ")} ${r.at}` : `tomorrow ${r.at}`) : "—";
 }
 
 function agVal(v, depth = 0) {     // render any agent output readably
@@ -83,7 +84,7 @@ views.agents = () => {
   const A = S.data.agents || { status: { agents: {} }, log: [], latest: {}, plan: {}, brief: {}, proposals: [], ideas: [] };
   const st = A.status.agents || {}, team = agTeam(), cur = A.status.current && st[A.status.current]?.state === "working" ? A.status.current : Object.keys(st).find(k => st[k].state === "working");
   const { dow, hm } = skopje(), done = ((A.status.done_today || {})[localParts(now()).day] || []);
-  const sched = agSched().filter(r => !r.days.length || r.days.includes(dow)).sort((a, b) => a.at.localeCompare(b.at));
+  const sched = agSched().filter(agToday).sort((a, b) => a.at.localeCompare(b.at));
   const nxt = sched.find(r => r.at > hm);
   const b = A.brief || {}, plan = A.plan || {};
   const pending = A.proposals.filter(p => p.status === "pending").reverse();

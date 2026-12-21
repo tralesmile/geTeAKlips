@@ -6,15 +6,15 @@ name: AI agents
 # are harmless. "Run now" buttons in Clip Studio → Agents start one agent.
 on:
   schedule:
-    - cron: "5,20,35,50 8-11 * * *"   # 09:05-12:50 Skopje (winter)
+    - cron: "0,5,20,35,50 8-11 * * *"   # 09:00-12:50 Skopje (winter)
   workflow_dispatch:
     inputs:
       agent:
-        description: "Agent to run now (orchestrator, ops, analyst, researcher, creator, designer, worker, all) — empty = what's due"
+        description: "Agent to run now (orchestrator, ops, analyst, researcher, creator, designer, worker, reporter, all) — empty = what's due"
         required: false
         default: ""
       job:
-        description: "Job (only for the orchestrator: plan or brief)"
+        description: "Job (orchestrator: plan|brief; reporter: snapshot|weekly|monthly)"
         required: false
         default: ""
 
@@ -43,6 +43,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CS_SECRET: ${{ secrets.CS_SECRET }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           AGENT: ${{ inputs.agent }}
           JOB: ${{ inputs.job }}

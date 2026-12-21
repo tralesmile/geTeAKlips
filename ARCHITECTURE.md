@@ -136,6 +136,8 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 | `health.py` | Twice-daily health report to the phone (clips made, queue size, failures). |
 | `remake.py`, `preview.py` | Re-render queued clips with the current editor; render test clips to the `preview` release. |
 | `digest.py` | Small exact summary of all numbers (accounts 7 d vs the 7 d before, hours, streamers, hook A/B, top posts, errors 24 h, queue per slot, tipsterko record, radar) → state/agents/digest.json, read by every agent. |
+| `history.py` | Long-term history for the Reports tab (§4d): archives every post's numbers by month, one daily row (followers/views/reach per account from Upload-Post analytics, posts, queue, errors, job results, AI quota), TikTok/Instagram audience, and phone alerts. |
+| `periodic.py` | Weekly (Mon) and monthly (1st) reports from the history, with a short AI comment, saved for Reports → Reports and pushed to the phone. |
 | `agents.py` | The AI agent team (§4c): runs the due Gemini agents one after another, stores their work, proposals and the daily brief; CLI for the Claude agents (`report`, `propose`, `done`). |
 | `mergeposts.py` | Merges state/posts.json (newest 400 posts) when two workflows push at once. Must exit 0 when there is nothing new, or the save step never pushes. |
 
@@ -154,7 +156,7 @@ are in KV `cfg:timer`, shown as `timer` in the API's `/status`.
 | `make-clips.yml` | every 2 h (`23 */2 * * *`) | `clipper.make` + Pink + re-post winners. Commits state. |
 | `post.yml` | hourly at :07, 11–02 UTC | `clipper.post` (all slots: clips, memes, tips). Inputs: `force`, `profile`, `clip`, `dry_run`. Also writes state/integrations.json (which secrets exist, yes/no only). |
 | `compile.yml` | 20:17 UTC (+ backup) | YouTube Top 3. |
-| `stats.yml` | 20:41 UTC | `clipper.stats`. |
+| `stats.yml` | 20:41 UTC | `clipper.stats`, then `clipper.history` (Reports history, followers, audience, alerts). |
 | `analysis.yml` | Mon + Thu 07:13 UTC | AI report + suggested times. |
 | `radar.yml` | daily 09:41 UTC | Trend radar. |
 | `health-check.yml` | 10:47 + 22:47 UTC | Health report to phone. |
@@ -223,6 +225,7 @@ Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedul
 | 09:50 | 🔎 Researcher | Google Trends RS/MK/HR/US (+ web search when Gemini allows it), formats |
 | 10:05 | ✍️ Creator | 6 content ideas with hook + script → idea bank (state/agents/ideas.json) |
 | 10:20 | 🎨 Designer | looks at the next 4 queue thumbnails (Gemini vision) + hooks/captions |
+| 09:00 | 📑 Reporter | (code) saves the day's numbers (history.py) and sends alerts; Mon 11:50 weekly report, 1st 11:55 monthly report |
 | 10:35 | ⚙️ Worker | (code, no AI) applies approved settings proposals to studio.json; approved builds → Claude |
 | 11:41 | 🧠 Claude Director | Claude task: health check, fixes, builds one approved proposal |
 | 12:05 | 🧭 Orchestrator | brief: daily brief (state/agents/brief.json) + phone push (ntfy) |
@@ -247,6 +250,32 @@ Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedul
   propose with `propose`, close builds with `done <proposal id>`. Their instructions live in `agents/*.md`, so the
   scheduled-task prompts stay short and never go stale.
 - Every AI call goes through `llm.complete()` (now also takes `images=[(mime, bytes)]`).
+
+---
+
+## 4d. Reports tab (dashboards, reports, alerts, goals)
+
+Built 21 Dec 2026. `stats.json` only keeps 7 days, so `clipper/history.py` keeps everything long-term in
+`state/history/`. It runs after the evening stats (`stats.yml`) and as the Reporter's morning snapshot (`agents.yml`).
+
+- **Account** = Upload-Post profile + platform (e.g. `gta/tiktok` = @marlog2 TikTok). Names come from the slot labels
+  unless set in `config.yaml → reports.accounts`. List: `state/history/accounts.json`.
+- **Files:** `posts-YYYY-MM.json` (every tracked post, newest numbers; views never go down), `daily.json` (one row per
+  day: `accounts` {followers, views, reach, profile_views, likes, watch_min, avg_view_s}, `made`, `totals`, `errors`,
+  `jobs`), `audience.json` (TikTok: countries/ages/genders/cities/online hours/followers gained-lost via Upload-Post
+  `/uploadposts/audience`; Instagram: follower + engaged demographics, 100+ followers needed; from
+  `/analytics/{profile}`), `alerts.json`, `reports/<week-…|month-…>.json` + `reports/index.json`.
+- **Alerts** (phone, each once a day, `reports.alerts`): an account's median views of the last 3 days fell below half
+  of the 3 days before; a clip slot has nothing waiting; a job failed 3× in 24 h; 5+ AI quota errors; an account lost
+  followers since yesterday.
+- **Website** (`docs/reports.js`, side menu "Reports", phone: More → Reports), all numbers computed in the browser:
+  Growth (followers + views over time), Accounts (scorecards vs the period before: growing/flat/falling), Content (by
+  type, streamer, hook A/B, layout, source, new vs reposted; top/bottom 10), Timing (weekday × hour heatmap, best
+  hours, TikTok followers online), Production (clips waiting, days left per slot, posts/day, queue), Health (jobs,
+  problems, AI quota, alerts), Audience (+ the owner's notes, `studio.json → audience_notes`), AI team (agent
+  success, suggestions approved), Tests (`reports.experiments`: judge dates / 14-post rule), Tips (tipsterko record),
+  Goals (`studio.json → goals`: account, metric followers|views_week|median_views|posts_week, target, date),
+  Reports (weekly/monthly archive, "make now"). Every table has "Download CSV".
 
 ---
 
@@ -334,6 +363,7 @@ slot; currently unused), `memes.slots / vicevi_days / reels / story`, `betting`,
 | `memes.json`, `betting.json`, `pink.json`, `compilations.json`, `recycled.json`, `winners.json`, `facecams.json` | Memory of each feature (history, results, done links, last Top 3 day per channel, re-posts, detected facecam boxes). |
 | `radar.json`, `reports/`, `analyses/`, `suggested_times.json` | Radar, AI reports, video analyses, suggested posting times. |
 | `agents/` | The AI team's state, see §4c. |
+| `history/` | Long-term history for the Reports tab, see §4d. |
 | `test.json` | Result of the last dry run ("Test run" button). |
 | `integrations.json` | Which GitHub secrets exist (true/false only). |
 
@@ -482,6 +512,8 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 20 Dec: AI agent team (§4c): Gemini orchestrator + Ops, Analyst, Researcher, Creator, Designer, Worker every
   morning (agents.yml), Claude Director (replaces the daily health check) and weekly Claude Strategist; new
   Clip Studio tab "AI team" with proposals to approve; API route `/bot/keys`; timer also starts agents 09–12.
+- 21 Dec: Reports tab (§4d): long-term history (posts archive, daily followers/views per account, audience),
+  12 dashboard pages with CSV download, weekly + monthly reports, phone alerts, goals; new 📑 Reporter agent.
 - 21 Dec: Claude Director: long clip downloads now give up after 15 min instead of 25 (approved build ops8006670).
 - 21 Dec: Baka Prase casino filter switched off at the owner's request (`skip_gambling: false`); every clip had a casino on screen.
   `gambling.py` stays available for other streamers.

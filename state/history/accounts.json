@@ -1,0 +1,130 @@
+{
+ "updated": 1797857996,
+ "accounts": {
+  "default/instagram": {
+   "user": "default",
+   "platform": "instagram",
+   "slots": [
+    "default",
+    "carczarr_story",
+    "carczarr_auto"
+   ],
+   "paused_slots": [
+    "default"
+   ],
+   "name": "carczarr IG",
+   "active": true
+  },
+  "default/tiktok": {
+   "user": "default",
+   "platform": "tiktok",
+   "slots": [
+    "balkan2",
+    "carczarr_baka"
+   ],
+   "paused_slots": [],
+   "name": "carczarr TikTok",
+   "active": true
+  },
+  "kai/youtube": {
+   "user": "kai",
+   "platform": "youtube",
+   "slots": [
+    "kai"
+   ],
+   "paused_slots": [],
+   "name": "MaloGaze YouTube",
+   "active": true
+  },
+  "gta/tiktok": {
+   "user": "gta",
+   "platform": "tiktok",
+   "slots": [
+    "gta"
+   ],
+   "paused_slots": [],
+   "name": "@marlog2 TikTok",
+   "active": true
+  },
+  "tips/instagram": {
+   "user": "tips",
+   "platform": "instagram",
+   "slots": [
+    "tips",
+    "yugo_toons",
+    "pink"
+   ],
+   "paused_slots": [
+    "pink"
+   ],
+   "name": "yugoslovenko IG",
+   "active": true
+  },
+  "gta/instagram": {
+   "user": "gta",
+   "platform": "instagram",
+   "slots": [
+    "gtatips"
+   ],
+   "paused_slots": [],
+   "name": "@tipsterko IG",
+   "active": true
+  },
+  "default/youtube": {
+   "user": "default",
+   "platform": "youtube",
+   "slots": [
+    "carczarr_quiz",
+    "carczarr_stabi"
+   ],
+   "paused_slots": [
+    "carczarr_quiz",
+    "carczarr_stabi"
+   ],
+   "name": "carczarr YouTube",
+   "active": false
+  },
+  "kai/tiktok": {
+   "user": "kai",
+   "platform": "tiktok",
+   "slots": [
+    "malogaze_whatif",
+    "malogaze_aita",
+    "malogaze_wyr"
+   ],
+   "paused_slots": [],
+   "name": "MaloGaze TikTok",
+   "active": true
+  },
+  "tips/youtube": {
+   "user": "tips",
+   "platform": "youtube",
+   "slots": [
+    "yugo_reality"
+   ],
+   "paused_slots": [],
+   "name": "Reality YouTube",
+   "active": true
+  },
+  "tips/tiktok": {
+   "user": "tips",
+   "platform": "tiktok",
+   "slots": [
+    "maligangster"
+   ],
+   "paused_slots": [],
+   "name": "MaliGangster TikTok",
+   "active": true
+  },
+  "dom/tiktok": {
+   "user": "dom",
+   "platform": "tiktok",
+   "slots": [
+    "dom"
+   ],
+   "paused_slots": [],
+   "name": "Biciklom TikTok",
+   "active": true
+  }
+ }
+}

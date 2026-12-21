@@ -457,11 +457,14 @@ agents:
        role: "Looks at the next thumbnails, hooks and captions and makes them stronger"}
     - {id: worker, name: Worker, emoji: "⚙️", engine: code,
        role: "Applies what you approved; hands approved builds to Claude"}
+    - {id: reporter, name: Reporter, emoji: "📑", engine: code,
+       role: "Saves the day's numbers (followers, views, jobs), sends alerts, writes the weekly and monthly reports"}
     - {id: claude_director, name: Claude Director, emoji: "🧠", engine: claude,
        role: "Claude: daily health check, fixes bugs, builds one approved feature a day"}
     - {id: claude_strategist, name: Claude Strategist, emoji: "♟️", engine: claude,
        role: "Claude: weekly deep research and strategy (Mondays), proposes the big moves"}
-  schedule:                     # [agent, job, Skopje time, days (optional: mon..sun)]
+  schedule:                     # [agent, job, Skopje time, days (optional: mon..sun, d1 = 1st of the month)]
+    - [reporter, snapshot, "09:00"]
     - [orchestrator, plan, "09:05"]
     - [ops, check, "09:20"]
     - [analyst, analyze, "09:35"]
@@ -471,4 +474,26 @@ agents:
     - [worker, apply, "10:35"]
     - [claude_director, daily, "11:41"]
     - [orchestrator, brief, "12:05"]
+    - [reporter, weekly, "11:50", [mon]]
+    - [reporter, monthly, "11:55", [d1]]
     - [claude_strategist, weekly, "08:23", [mon]]
+
+# Reports tab (clipper/history.py, clipper/periodic.py, docs/reports.js). Account = Upload-Post profile +
+# platform; names are made from the slot labels unless set here, e.g. "gta/tiktok": "@marlog2 TikTok".
+reports:
+  accounts: {}
+  alerts:                       # phone alerts (each at most once a day)
+    drop_ratio: 0.5             # median views of the last 3 days below half of the 3 days before
+    job_failures: 3             # a job failed this many times in 24 h
+    quota_errors: 5             # AI quota errors in 24 h
+  experiments:                  # shown in Reports → Tests; judge_on = when to decide
+    - {name: "MaloGaze TikTok: What if…? videos", account: kai/tiktok, slots: [malogaze_whatif],
+       start: "2026-12-20", judge_on: "2027-01-02", note: "Original AI videos instead of Kai clips (GROWTH_PLAN 2 Jan review)"}
+    - {name: "MaloGaze TikTok: would you rather", account: kai/tiktok, slots: [malogaze_wyr],
+       start: "2026-12-20", judge_on: "2027-01-02", note: "New format, 2 Jan review"}
+    - {name: "carczarr TikTok: Baka Prase clips", account: default/tiktok, slots: [carczarr_baka],
+       start: "2026-12-20", note: "Judge after 14 posts (GROWTH_PLAN); no casino footage"}
+    - {name: "carczarr IG: animated Balkan stories + car videos", account: default/instagram,
+       slots: [carczarr_story, carczarr_auto], start: "2026-12-15", judge_on: "2027-01-02", note: "Toons, 2 Jan review"}
+    - {name: "yugoslovenko IG: animated vicevi & priče", account: tips/instagram, slots: [yugo_toons],
+       start: "2026-12-15", judge_on: "2027-01-02", note: "Replace the weakest of toons/Pink on 2 Jan"}
