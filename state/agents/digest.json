@@ -1,10 +1,10 @@
 {
- "made_at": 1797859383,
- "made_local": "2026-12-21 14:23",
+ "made_at": 1797859567,
+ "made_local": "2026-12-21 14:26",
  "totals": {
   "views_7d": 90528,
   "posts_7d": 139,
-  "posts_24h": 31,
+  "posts_24h": 30,
   "queue": 58
  },
  "accounts_7d": {
@@ -698,7 +698,7 @@
     "instagram"
    ],
    "paused": false,
-   "posted_24h": 4
+   "posted_24h": 3
   },
   "malogaze_whatif": {
    "kind": "toon",

@@ -18,28 +18,34 @@
   "new_proposals": 0
  },
  "ops": {
-  "health": "bad",
-  "summary": "AI quota exhausted and carczarr_baka slot empty",
+  "health": "warning",
+  "summary": "AI quota exhausted blocking 17 jobs; carczarr_baka queue empty.",
   "issues": [
    {
-    "title": "AI Quota Failure",
-    "cause": "Gemini API keys out of quota and Claude fallback failed, causing 5 AI errors across agents and core system",
-    "fix": "Add a second free Gemini key in Clip Studio settings",
+    "title": "AI quota exhausted",
+    "cause": "Gemini free quota used up for today",
+    "fix": "Wait for quota reset or upgrade tier",
     "who": "owner"
    },
    {
-    "title": "Empty carczarr_baka slot",
-    "cause": "No clips waiting in queue for the Bakaprase slot (0 clips left)",
-    "fix": "Add clips for bakaprase to refill the queue",
+    "title": "Empty carczarr_baka queue",
+    "cause": "No clips waiting for bakaprase streamer slot",
+    "fix": "Add bakaprase clips to queue",
     "who": "bot"
+   },
+   {
+    "title": "Missing biciklom_whatif script",
+    "cause": "toon video script parameter missing",
+    "fix": "Apply approved fix for script generation",
+    "who": "claude"
    }
   ],
   "failed_jobs": [],
   "agent": "ops",
   "job": "check",
-  "at": 1797844163,
-  "task": "Fix the AI quota failure by adding a second free Gemini key and resolve the empty carczarr_baka slot.",
-  "new_proposals": 0
+  "at": 1797859576,
+  "task": "Resolve the empty carczarr_baka queue and apply the approved fix for missing biciklom_whatif scripts.",
+  "new_proposals": 1
  },
  "analyst": {
   "summary": "Ljatif drama drives strong TikTok views while Kai TikTok views sit at a 225 median due to platform fatigue.",
