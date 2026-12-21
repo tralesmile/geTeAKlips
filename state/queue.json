@@ -1,5 +1,5 @@
 {
- "updated": 1797862487,
+ "updated": 1797866009,
  "clips": [
   {
    "name": "20261220061541_r_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
@@ -639,19 +639,6 @@
    "duration": null
   },
   {
-   "name": "20261221064935_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221064935_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221064935_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.mp4",
-   "made_at": 1797835869,
-   "hook": "Genije kupio Ladu pa se pokajao",
-   "title": "Genije pukao pare na Ladu u GTA",
-   "caption": "Genije je kupio Ladu u GTA pa odjednom saznao da stiže pet novih klasa vozila. Da li ste i vi nekad ovako pukli pare?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261221064935_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.mp4",
    "streamer": "genije",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221064935_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.jpg",
@@ -806,6 +793,45 @@
    "caption": "Baka Prase je potpuno podivljao tokom pregovora oko boks meča u Makedoniji. Pogledajte ovu reakciju na streamu!",
    "layout": "irl",
    "duration": null
+  },
+  {
+   "name": "20261221142002_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_4162.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221142002_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_4162.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221142002_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_4162.mp4",
+   "made_at": 1797862877,
+   "hook": "Ljatif ostao u šoku zbog cene plena",
+   "title": "Ljatif šokiran cenom kargoa: pola miliona za jedan komad",
+   "caption": "Ljatif ne može da veruje koliko vredi ukradeni kargo, pola miliona po komadu! Šta biste vi uradili sa tolikom lovom?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261221142002_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_4162.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221142002_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_4162.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221142002_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_4162.mp4",
+   "made_at": 1797862932,
+   "hook": "Ko je Ljatifu bacio 25K usred strima?",
+   "title": "Ljatif ne veruje: gledalac mu poslao 25K usred strima",
+   "caption": "Ljatif ostao bez teksta kad mu je brat bacio 25K usred strima. Ovo se ne viđa često! Da li bi i vi ovako reagovali?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261221142938_00_reality_7721524006305713441_55.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221142938_00_reality_7721524006305713441_55.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221142938_00_reality_7721524006305713441_55.mp4",
+   "made_at": 1797863378,
+   "hook": "Rudolf Mijačević najavljuje pobedu na Supertalentu",
+   "title": "Rudolf Mijačević: Pobednik Supertalenta 2026?",
+   "caption": "Rudolf Mijačević je siguran u svoju pobedu na Supertalentu. Da li mislite da ima šanse za prolaz dalje?",
+   "layout": "reality",
+   "duration": 55
   }
  ]
 }

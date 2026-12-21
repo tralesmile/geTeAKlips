@@ -1298,6 +1298,28 @@
    "id": "1797855398",
    "date": "2026-12-21",
    "direct": null
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "FC Famalicao",
+   "away": "FC Porto",
+   "kickoff": "21:45",
+   "tip": "X2",
+   "tip_name": "Dupla šansa X2",
+   "confidence": 5,
+   "reasons": [
+    "Porto bez poraza u sezoni sa učinkom 13-1-0.",
+    "Gosti u sjajnoj formi sa 4 pobede iz 5 mečeva.",
+    "Famalicao ima promenljive rezultate i slabiji učinak."
+   ],
+   "caption": "Porto dominira ove sezone u ligi i drži sjajnu formu, dok Famalicao traži konstantnost. Dupla šansa na goste je idealan izbor za stabilan tiket. Da li i vi jurite Porto na tiketu večeras?",
+   "sources": [
+    "https://www.ligaportugal.pt",
+    "https://www.fcporto.pt"
+   ],
+   "id": "1797866004",
+   "date": "2026-12-21",
+   "direct": null
   }
  ]
 }

@@ -1,20 +1,5 @@
 [
  {
-  "name": "20261126151112_01_kaicenat_clip2513109174_0.mp4",
-  "request_id": "e69072ecf4a04de3a81b171467fd9581",
-  "posted_at": 1795713093,
-  "streamer": "kaicenat",
-  "hook": "Kai denies being scared in GTA 6",
-  "title": "Kai Cenat and IShowSpeed argue over who's scared in GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
   "name": "20261126112155_03_lacy_v2940760392_0.mp4",
   "request_id": "889fa2c1067a4ab9b549cbc7372180cc",
   "posted_at": 1795716697,
@@ -6506,6 +6491,25 @@
   "recycled_from": null,
   "profile": "maligangster",
   "user": "tips",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261221064935_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.mp4",
+  "request_id": "f5c42d97b78b441c8bddc5ffa75125ed",
+  "posted_at": 1797865883,
+  "streamer": "genije",
+  "hook": "Genije kupio Ladu pa se pokajao",
+  "title": "Genije pukao pare na Ladu u GTA",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "gta",
+  "user": "gta",
   "direct": null,
   "links": {}
  }
