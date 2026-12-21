@@ -41,11 +41,11 @@
   },
   "creator": {
    "runs": 0,
-   "state": "working",
+   "state": "failed",
    "task": "Write high-performing dispute hooks in Serbian latinica focusing on Ljatif and Baka Prase drama.",
    "job": "create",
    "started_at": 1797848055,
-   "finished_at": 1797844493,
+   "finished_at": 1797848056,
    "summary": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
   },
   "designer": {
@@ -77,8 +77,8 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   }
  },
- "current": "creator",
- "updated": 1797848055,
+ "current": null,
+ "updated": 1797848056,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
@@ -89,7 +89,7 @@
  "fails_today": {
   "2026-12-21": {
    "researcher/research": 2,
-   "creator/create": 1
+   "creator/create": 2
   }
  }
 }
