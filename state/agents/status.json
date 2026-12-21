@@ -21,14 +21,14 @@
    "summary": "AI quota exhausted and carczarr_baka slot empty"
   },
   "analyst": {
-   "runs": 1,
-   "state": "working",
+   "runs": 2,
+   "state": "done",
    "task": "Review the performance of Ljatif dispute hooks and check why Kai TikTok views dropped to a median of 225.",
    "job": "analyze",
    "started_at": 1797844165,
-   "finished_at": 1797800719,
-   "last_ok": 1797800719,
-   "summary": "Ljatif averaged 13,843 views on TikTok vs Genije (1,751) and Zile (1,446) because real-life drama with concrete conflict and named creators beats generic gameplay and laughing reactions."
+   "finished_at": 1797844169,
+   "last_ok": 1797844169,
+   "summary": "Ljatif drama drives strong TikTok views while Kai TikTok views sit at a 225 median due to platform fatigue."
   },
   "researcher": {
    "runs": 0,
@@ -77,10 +77,11 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   }
  },
- "current": "analyst",
- "updated": 1797844165,
+ "current": null,
+ "updated": 1797844169,
  "done_today": {
   "2026-12-21": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan"
   ]

@@ -85,5 +85,28 @@
   "why": "Instagram now checks each account over a rolling 30 days; if most posts are reposts it is treated as an aggregator and not recommended to new people (socialmediatoday.com, Apr 2026). Our own numbers agree: reposted clips on IG get ~150-170 views. Rule: at least 2 of every 3 posts on yugoslovenko IG should be our own memes/toons; reality reposts stay a minority.",
   "patch": null,
   "status": "pending"
+ },
+ {
+  "id": "ana8441690",
+  "at": 1797844169,
+  "by": "analyst",
+  "kind": "settings",
+  "title": "Pause Kai TikTok slot",
+  "why": "kai/tiktok median is only 225 views compared to 1,253 on YouTube",
+  "patch": {
+   "profiles": {
+    "kai": {
+     "times": [
+      "15:07",
+      "18:07"
+     ],
+     "platforms": [
+      "youtube"
+     ],
+     "paused": false
+    }
+   }
+  },
+  "status": "pending"
  }
 ]
