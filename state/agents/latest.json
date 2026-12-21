@@ -18,34 +18,28 @@
   "new_proposals": 0
  },
  "ops": {
-  "health": "warning",
-  "summary": "Kai Cenat downloads timed out at 25 min, biciklom_whatif missed its script, and bakaprase queue is empty.",
+  "health": "bad",
+  "summary": "AI quota exhausted and carczarr_baka slot empty",
   "issues": [
    {
-    "title": "Kai Cenat yt-dlp download timeout",
-    "cause": "yt-dlp hung for 25 minutes while fetching long streamer VODs",
-    "fix": "Add strict socket timeouts and download fragment limits to yt-dlp download commands",
-    "who": "claude"
+    "title": "AI Quota Failure",
+    "cause": "Gemini API keys out of quota and Claude fallback failed, causing 5 AI errors across agents and core system",
+    "fix": "Add a second free Gemini key in Clip Studio settings",
+    "who": "owner"
    },
    {
-    "title": "biciklom_whatif missing script error",
-    "cause": "The toon video runner ran without receiving a generated whatif script",
-    "fix": "Fix script generation step to supply a script before rendering whatif videos",
-    "who": "claude"
-   },
-   {
-    "title": "carczarr_baka slot empty",
-    "cause": "bakaprase has 0 clips in queue",
-    "fix": "Fetch new clips for bakaprase to fill slot",
+    "title": "Empty carczarr_baka slot",
+    "cause": "No clips waiting in queue for the Bakaprase slot (0 clips left)",
+    "fix": "Add clips for bakaprase to refill the queue",
     "who": "bot"
    }
   ],
   "failed_jobs": [],
   "agent": "ops",
   "job": "check",
-  "at": 1797800667,
-  "task": "Resolve the 25-minute yt-dlp timeout on Kai Cenat clips and fix the missing script error on biciklom_whatif.",
-  "new_proposals": 2
+  "at": 1797844163,
+  "task": "Fix the AI quota failure by adding a second free Gemini key and resolve the empty carczarr_baka slot.",
+  "new_proposals": 0
  },
  "analyst": {
   "summary": "Ljatif averaged 13,843 views on TikTok vs Genije (1,751) and Zile (1,446) because real-life drama with concrete conflict and named creators beats generic gameplay and laughing reactions.",

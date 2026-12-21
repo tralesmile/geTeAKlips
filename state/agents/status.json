@@ -11,14 +11,14 @@
    "summary": "Focus on Ljatif drama and fix AI quota errors to fill empty posting slots."
   },
   "ops": {
-   "runs": 1,
-   "state": "working",
+   "runs": 2,
+   "state": "done",
    "task": "Fix the AI quota failure by adding a second free Gemini key and resolve the empty carczarr_baka slot.",
    "job": "check",
    "started_at": 1797844150,
-   "finished_at": 1797800667,
-   "last_ok": 1797800667,
-   "summary": "Kai Cenat downloads timed out at 25 min, biciklom_whatif missed its script, and bakaprase queue is empty."
+   "finished_at": 1797844163,
+   "last_ok": 1797844163,
+   "summary": "AI quota exhausted and carczarr_baka slot empty"
   },
   "analyst": {
    "runs": 1,
@@ -77,10 +77,11 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   }
  },
- "current": "ops",
- "updated": 1797844150,
+ "current": null,
+ "updated": 1797844163,
  "done_today": {
   "2026-12-21": [
+   "ops/check",
    "orchestrator/plan"
   ]
  },

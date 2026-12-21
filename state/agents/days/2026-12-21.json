@@ -16,5 +16,29 @@
   "at": 1797840541,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
+ },
+ "ops": {
+  "health": "bad",
+  "summary": "AI quota exhausted and carczarr_baka slot empty",
+  "issues": [
+   {
+    "title": "AI Quota Failure",
+    "cause": "Gemini API keys out of quota and Claude fallback failed, causing 5 AI errors across agents and core system",
+    "fix": "Add a second free Gemini key in Clip Studio settings",
+    "who": "owner"
+   },
+   {
+    "title": "Empty carczarr_baka slot",
+    "cause": "No clips waiting in queue for the Bakaprase slot (0 clips left)",
+    "fix": "Add clips for bakaprase to refill the queue",
+    "who": "bot"
+   }
+  ],
+  "failed_jobs": [],
+  "agent": "ops",
+  "job": "check",
+  "at": 1797844163,
+  "task": "Fix the AI quota failure by adding a second free Gemini key and resolve the empty carczarr_baka slot.",
+  "new_proposals": 0
  }
 }
