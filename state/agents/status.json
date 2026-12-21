@@ -75,10 +75,16 @@
    "finished_at": 1797837929,
    "last_ok": 1797837929,
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
+  },
+  "claude_director": {
+   "runs": 0,
+   "state": "working",
+   "task": "Daily check, fixes and approved builds",
+   "started_at": 1797849713
   }
  },
- "current": null,
- "updated": 1797848064,
+ "current": "claude_director",
+ "updated": 1797849713,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",

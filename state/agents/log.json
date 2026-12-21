@@ -340,5 +340,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "nothing new approved · 6 waiting for your OK"
+ },
+ {
+  "at": 1797849713,
+  "agent": "claude_director",
+  "kind": "start",
+  "text": "Daily check, fixes and approved builds"
  }
 ]
