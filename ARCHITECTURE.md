@@ -567,3 +567,7 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   chatting" (Dom keeps a GTA 6 focus for his campaign); the general `#gta6 #gtavi` tags go only on GTA clips
   (`post.is_gta_clip`). Clips already queued get corrected titles/captions from `state/text_fixes.json` at posting
   (queue files can't be edited from Claude sessions).
+- 21 Dec: new job "Fix GTA titles on YouTube" (`retitle.yml`, `clipper/retitle.py`): Gemini watches each of our YouTube
+  Shorts whose title says GTA and, if the video isn't GTA, Upload-Post's edit API sets an honest title + description
+  (names only the streamer). Checked videos are kept in `state/retitled.json`. First run: 19 Kai Shorts checked,
+  14 renamed, 5 real GTA moments kept.
