@@ -30,10 +30,11 @@
   "Golf 2 legenda",
   "Legenda Zastava 101"
  ],
- "toon_turn_yugo_toons": 3,
+ "toon_turn_yugo_toons": 4,
  "toon_used_vic": [
   "punica-konac",
-  "amerika"
+  "amerika",
+  "yugo-grejac"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
