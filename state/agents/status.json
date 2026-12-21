@@ -12,10 +12,10 @@
   },
   "ops": {
    "runs": 1,
-   "state": "done",
-   "task": "Resolve the 25-minute yt-dlp timeout on Kai Cenat clips and fix the missing script error on biciklom_whatif.",
+   "state": "working",
+   "task": "Fix the AI quota failure by adding a second free Gemini key and resolve the empty carczarr_baka slot.",
    "job": "check",
-   "started_at": 1797800624,
+   "started_at": 1797844150,
    "finished_at": 1797800667,
    "last_ok": 1797800667,
    "summary": "Kai Cenat downloads timed out at 25 min, biciklom_whatif missed its script, and bakaprase queue is empty."
@@ -77,8 +77,8 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   }
  },
- "current": null,
- "updated": 1797840541,
+ "current": "ops",
+ "updated": 1797844150,
  "done_today": {
   "2026-12-21": [
    "orchestrator/plan"
