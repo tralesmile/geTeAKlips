@@ -32,10 +32,10 @@
   },
   "researcher": {
    "runs": 0,
-   "state": "failed",
-   "task": "Find recent Baka Prase and Ljatif stream highlights, plus top-performing Reddit/text drama hooks for English accounts.",
+   "state": "working",
+   "task": "Find fresh Balkan streamer drama and dispute keywords for Ljatif and Baka Prase clips.",
    "job": "research",
-   "started_at": 1797800721,
+   "started_at": 1797844171,
    "finished_at": 1797800969,
    "summary": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr"
   },
@@ -77,8 +77,8 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   }
  },
- "current": null,
- "updated": 1797844169,
+ "current": "researcher",
+ "updated": 1797844171,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
