@@ -60,10 +60,10 @@
   },
   "worker": {
    "runs": 4,
-   "state": "done",
+   "state": "working",
    "task": "Apply what the owner approved.",
    "job": "apply",
-   "started_at": 1797848063,
+   "started_at": 1797865736,
    "finished_at": 1797848064,
    "last_ok": 1797848064,
    "summary": "nothing new approved · 6 waiting for your OK"
@@ -97,8 +97,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 58; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1797865348,
+ "current": "worker",
+ "updated": 1797865736,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
