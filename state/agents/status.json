@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 1,
-   "state": "failed",
-   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
-   "job": "brief",
-   "started_at": 1797800980,
+   "state": "working",
+   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+   "job": "plan",
+   "started_at": 1797840534,
    "finished_at": 1797800981,
    "last_ok": 1797800622,
    "summary": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr"
@@ -77,8 +77,8 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   }
  },
- "current": null,
- "updated": 1797837929,
+ "current": "orchestrator",
+ "updated": 1797840534,
  "done_today": {
   "2026-12-20": [
    "analyst/analyze",

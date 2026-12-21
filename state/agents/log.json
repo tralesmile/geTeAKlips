@@ -196,5 +196,11 @@
   "agent": "claude_strategist",
   "kind": "done",
   "text": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
+ },
+ {
+  "at": 1797840534,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
  }
 ]
