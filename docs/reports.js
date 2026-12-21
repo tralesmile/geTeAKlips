@@ -353,7 +353,7 @@ function reportView(r) {
   return `<button class="small ghost" onclick="RP.rep=null;render()">‹ All reports</button><h2>${esc(r.title)}</h2>
   <div class="grid kpis">${kpi(fmt(t.views), "views", `<div class="muted" style="font-size:12px">${pct(t.views, t.prev_views)} vs before</div>`)}${kpi(t.posts, "posts", `<div class="muted" style="font-size:12px">${t.prev_posts} before</div>`)}
     ${kpi((t.followers_change >= 0 ? "+" : "") + fmt(t.followers_change), "followers")}${kpi(r.tips.settled ? `${r.tips.won}/${r.tips.settled}` : "—", "tips won")}</div>
-  ${r.comment ? `<div class="card brief" style="white-space:pre-line;font-size:14px">${esc(r.comment)}</div>` : ""}
+  ${r.comment ? `<div class="card brief" style="white-space:pre-line;font-size:14px">${esc(r.comment.replace(/\*\*|`/g, ""))}</div>` : ""}
   <h2>Accounts</h2><div class="card">${table("rep_acc", [["name", "Account"], ["posts", "Posts"], ["views", "Views", fmt], ["prev_views", "Before", fmt], ["median", "Median", fmt], ["engagement", "Eng. %"], ["followers", "Followers", v => v ? `${fmt(v.end)} (${v.change >= 0 ? "+" : ""}${v.change})` : "—"], ["trend", "Trend"]], accs)}</div>
   <h2>By type</h2><div class="card">${bars(Object.entries(r.kinds || {}).map(([k, v]) => ({ label: esc(k), value: v.median, sub: `${v.posts} posts` })))}</div>
   <h2>Top posts</h2><div class="card">${table("rep_top", [["hook", "Post"], ["slot", "Slot", v => esc(label(v || ""))], ["kind", "Type"], ["views", "Views", fmt]], r.top || [])}</div>

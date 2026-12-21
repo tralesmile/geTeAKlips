@@ -200,7 +200,7 @@ def ai_comment(cfg, rep):
                        "plain English: what worked best (account, type, post), what is weak, the one best thing to do "
                        "next, and any goal at risk. Name accounts. Never invent numbers. No intro.\n"
                        f"Data notes: {notes}\n\n" + json.dumps(slim, ensure_ascii=False)[:9000], max_tokens=800)
-        return txt.strip()
+        return txt.replace("**", "").replace("`", "").strip()
     except Exception as e:                      # the report works without it
         print(f"[periodic] no AI comment: {e}")
         return ""
