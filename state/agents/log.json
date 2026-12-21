@@ -400,5 +400,11 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
+ },
+ {
+  "at": 1797851676,
+  "agent": "orchestrator",
+  "kind": "fail",
+  "text": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
  }
 ]

@@ -2,13 +2,13 @@
  "agents": {
   "orchestrator": {
    "runs": 2,
-   "state": "working",
+   "state": "failed",
    "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
    "job": "brief",
    "started_at": 1797851675,
-   "finished_at": 1797840541,
+   "finished_at": 1797851676,
    "last_ok": 1797840541,
-   "summary": "Focus on Ljatif drama and fix AI quota errors to fill empty posting slots."
+   "summary": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
   },
   "ops": {
    "runs": 2,
@@ -86,8 +86,8 @@
    "summary": "Checked runs, errors, queue: posting works; AI out of quota (Gemini keys used up, Claude API credit empty). Built yt-dlp 15-min timeout; whatif script fix left for tomorrow."
   }
  },
- "current": "orchestrator",
- "updated": 1797851675,
+ "current": null,
+ "updated": 1797851676,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
@@ -102,7 +102,8 @@
   "2026-12-21": {
    "researcher/research": 3,
    "creator/create": 3,
-   "designer/design": 2
+   "designer/design": 2,
+   "orchestrator/brief": 1
   }
  }
 }
