@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 3,
-   "state": "working",
+   "runs": 4,
+   "state": "done",
    "task": "Read the numbers and set today's focus; give each agent one concrete task.",
    "job": "plan",
    "started_at": 1797860428,
-   "finished_at": 1797859417,
-   "last_ok": 1797859417,
-   "summary": "Balkan drama is driving our views; we are clearing empty slots and replenishing clips while managing AI quota limits."
+   "finished_at": 1797860447,
+   "last_ok": 1797860447,
+   "summary": "Drama clips are our engine, but AI quota is out and Baka Prase has no clips. Ops is checking both today. Please OK the free 2nd Gemini key idea and the 6 items waiting for you."
   },
   "ops": {
    "runs": 3,
@@ -96,8 +96,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 58; 0 alert(s) sent"
   }
  },
- "current": "orchestrator",
- "updated": 1797860428,
+ "current": null,
+ "updated": 1797860447,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",

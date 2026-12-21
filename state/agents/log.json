@@ -550,5 +550,41 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
+ },
+ {
+  "at": 1797860447,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ ops: List the 17 failed AI jobs and mark which can safely retry after the quota resets. Find out why carczarr_baka has 0 clips and why tips and gtatips posted 0 in 24h. Check the maligangster 'no clip waiting' error, since it shows 27 waiting clips. Do not delete any queued clips, and do not unpause any slot. Report to the owner in 5 lines."
+ },
+ {
+  "at": 1797860447,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ analyst: Compare Mire vs Ljatif using the median and post count per streamer on gta and balkan2 TikTok, not just the best clip. Best clips so far: Mire 10,732, Ljatif 6,441, and Ljatif 34,540 last week. Say clearly that the data is thin. Then judge the pending idea 'filter Balkan streams for dispute keywords' (telefon, duguje, kamera) and give a yes/no recommendation."
+ },
+ {
+  "at": 1797860447,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ researcher: Run after the Gemini quota resets, not in the afternoon. Find 5 current Balkan streamer disputes (not reality-show footage) that fit our 'tangible argument' pattern. Also find 2 Baka Prase angles, since that account has no clips. Give a source for each and mark anything you could not verify."
+ },
+ {
+  "at": 1797860447,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ creator: Write 6 hooks in Serbian latinica for the next Mire and Ljatif clips, each built on a concrete dispute (object, money or accusation). Follow the style of 'Da li Mire stvarno botuje preglede?' and 'Koliko Ljatif duguje Baki za kameru?'. Add 3 short hook ideas for carczarr_baka. Keep them short and plain."
+ },
+ {
+  "at": 1797860447,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ designer: Review the captions and first-frame text for the next 3 gta and balkan2 posts and make each one clearer and punchier. Write any caption-style change as a PROPOSAL for the owner. Do not change live posts."
+ },
+ {
+  "at": 1797860447,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "Drama clips are our engine, but AI quota is out and Baka Prase has no clips. Ops is checking both today. Please OK the free 2nd Gemini key idea and the 6 items waiting for you."
  }
 ]
