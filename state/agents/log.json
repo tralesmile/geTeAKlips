@@ -328,5 +328,11 @@
   "agent": "designer",
   "kind": "fail",
   "text": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
+ },
+ {
+  "at": 1797848063,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]

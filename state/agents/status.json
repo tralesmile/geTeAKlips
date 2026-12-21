@@ -59,10 +59,10 @@
   },
   "worker": {
    "runs": 3,
-   "state": "done",
+   "state": "working",
    "task": "Apply what the owner approved.",
    "job": "apply",
-   "started_at": 1797801291,
+   "started_at": 1797848063,
    "finished_at": 1797801292,
    "last_ok": 1797801292,
    "summary": "nothing new approved · 1 waiting for your OK"
@@ -77,8 +77,8 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   }
  },
- "current": null,
- "updated": 1797848061,
+ "current": "worker",
+ "updated": 1797848063,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
