@@ -89,7 +89,7 @@ streamers:
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
     queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
-    focus: "(any game, IRL or just chatting)"
+    focus: "(any game, IRL or just chatting). STRONGLY prefer moments with Marko Jack in the room or talking (owner, 21 Dec)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
     notify: false

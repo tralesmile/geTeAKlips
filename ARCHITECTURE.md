@@ -525,3 +525,4 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   `gambling.py` stays available for other streamers.
 - 21 Dec: owner added 15 Gemini keys (3 accounts) to `GEMINI_API_KEYS`; new `key-check.yml` tests them. Logs show key numbers, not key endings.
 - 21 Dec (owner): Baka Prase clips kept as made (his stream's casino sponsor panel stays in the frame), up to 6 waiting, moments with Marko Jack first.
+- 21 Dec (owner): Delić clips also put moments with Marko Jack first (he has no Kick channel; TikTok @marko.jack is not reposted).
