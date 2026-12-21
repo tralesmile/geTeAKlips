@@ -17,6 +17,8 @@ and only switch on its steps when he agrees. This file is the short list of rule
 - Add reality-show footage to any account other than yugoslovenko and the reality YouTube channel (the owner
   asked for reality clips on 19 Dec 2026, knowing the copyright risk, and only there). Exception (owner, 20 Dec):
   MaliGangster TikTok gets Pinkove Zvezde clips, cut by us from episodes in `pink-inbox`.
+- Put film or series footage on any account except the planned new film-recap RISK account (owner chose real films
+  and series for that new account only, 21 Dec 2026; FUTURE_PLAN.md step 3.5; not built yet).
 
 ## How to work here
 - Settings: `config.yaml` is the base, `studio.json` (written by the website) overrides it. If you add an overridable

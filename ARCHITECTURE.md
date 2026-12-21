@@ -536,6 +536,8 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 21 Dec: Clip Studio "Gemini key" box checks a pasted key with Google instead of requiring it to start with
   "AIza" (Google's newer keys can look different).
 - 21 Dec: fix: the agents' in-between saves now include state/history (they were failing and a run hung ~25 min).
+- 21 Dec: FUTURE_PLAN step 3.5 recorded: new RISK account with automatic film/series recaps (studied @djmovie269);
+  owner chose real films and series on a new account only; not built yet.
 - 21 Dec: FUTURE_PLAN step 0.5 recorded (free AI backups: Groq + Cloudflare Workers AI) and offered as a build
   proposal in Clip Studio → Team; nothing built yet.
 - 21 Dec: subtitles and captions checked before every video (`captions.py`, owner: "extra careful, English and

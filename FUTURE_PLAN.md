@@ -76,9 +76,10 @@ Volume and timing: 3–5 posts a day per account, within hours of the stream whe
 Our own scripts, voices and visuals; AI content always labelled as AI. Series with numbered parts and a "glasajte u
 komentarima" ending. Mix formats so videos don't look like one template.
 
-### 4.3 RISK accounts (reality)
-Only on MaliGangster TikTok and the Reality YouTube channel. Move from raw cuts to "Ko je u pravu?", feud timelines and
-short commentary. Never put Pink footage on any other account. Expect that these accounts may be lost.
+### 4.3 RISK accounts (reality, film recaps)
+Only on MaliGangster TikTok, the Reality YouTube channel and the new film-recap account (owner, 21 Dec 2026, §7 step
+3.5). Move from raw cuts to "Ko je u pravu?", feud timelines and short commentary. Never put Pink footage or film/series
+footage on any other account. Expect that these accounts may be lost.
 
 ---
 
@@ -131,6 +132,7 @@ don't match the account names; slot names (`gta`, `tips`, `gtatips`) are left ov
 | @tipsterko Instagram | ORIGINAL | tips + result cards (tip → ✅/❌ next day) |
 | MaliGangster TikTok | RISK | Pinkove Zvezde, moving to commentary formats |
 | Reality YouTube | RISK | reality; pause if still ~0 by 2 Jan |
+| **new** film-recap TikTok (+ later YouTube Shorts) | RISK | film & series recaps with AI narrator (owner chose real films/series, 21 Dec) |
 
 Also proposed: rename the slots so names say account + content (e.g. `marlog2_streamers`, `carczarr_baka`,
 `maloGaze_kai`, `yugo_memes`...), and a **"Where things go" page** in Clip Studio that shows this table live (account,
@@ -180,6 +182,29 @@ Each step: owner says yes → build → dry run → docs → done.
 - 3.4 YouTube Partner Program path for the strongest channel (from Feb 2027 new channels need 20M Shorts views / 90
   days).
 
+**Film & series recap account (RISK, owner's choice 21 Dec 2026: real films and series, a NEW account)**
+- 3.5 Fully automatic movie/series recaps, like @djmovie269 (TikTok). Studied 21 Dec: ~1.5–3 min videos, hashtags
+  #movies #usa, last 5 videos 1.3M / 65k / 3.3k / 1.4k / 187 views (hit or miss). The 1.3M one is a *Doctor Who*
+  recap ("the woman who stays 73 yards away"), the 65k one *Orphan Black*. Format: cold open on the strangest moment,
+  deep AI narrator telling the plot, film cut every 2–4 s, 9:16 with the film in the middle and a blurred copy above
+  and below, big white word-by-word captions, quiet suspense music, no watermark, long stories in parts.
+  - **What the owner does:** creates the new TikTok account (English, US audience) and connects it in Upload-Post;
+    drops film/episode files into an inbox (like `pink-inbox`) or names titles.
+  - **What Claude builds** (`clipper/recap.py`, ~1 session, reusing `pink.py` inbox + `toons.py` narrator):
+    1. Transcribe the dialogue (faster-whisper, fast model for long files).
+    2. Gemini reads the transcript (text, not video: cheap on free quota) and picks 15–25 story beats with exact
+       times + a recap script that opens on the twist; script goes through `captions.py`.
+    3. Narration with the Orus voice (English), timings from `voice.align`.
+    4. Cut each beat to its sentence (speed-matched), 9:16 blurred-background frame, word-by-word captions, film
+       sound lowered under the voice, free suspense music, small changes per clip (zoom, colour) as the reality
+       clips do.
+    5. Long stories → "Part 1/2/3" with "Follow for part 2" on screen; each part a separate post.
+    6. Queue + post like everything else; own slot, own times, Reports and AI team see it like any account.
+  - **Rules:** only on this new account, never on GROW or ORIGINAL accounts; expect takedowns or losing the account
+    (BBC/Netflix-type footage is copyrighted; Gemini rated it high risk). Judge after 30 posts: median views and
+    whether posts get muted or removed.
+  - Open choices before building: account name; English only or also a Serbian version later; 1 or 2 posts a day.
+
 ---
 
 ## 8. How we know it works
@@ -196,3 +221,5 @@ Baka slot above 1,000 median; MaliGangster above 0 or paused.
 5. Thresholds in section 5 (2,000 / 10,000 followers) OK?
 6. Step 0.5 free AI backups (Groq + Cloudflare): yes? If yes, create a free Groq key at console.groq.com and save it
    in Clip Studio. Also an "Approve" card in Clip Studio → Team.
+7. Film recap account (step 3.5): account name, posts per day, English only? (the owner already chose real films
+   and series on a new RISK account, 21 Dec)
