@@ -1,0 +1,3143 @@
+{
+ "default/youtube": {
+  "timeseries": {
+   "metric": "views",
+   "points": [
+    {
+     "date": "2026-11-22",
+     "value": 5
+    },
+    {
+     "date": "2026-11-23",
+     "value": 41
+    },
+    {
+     "date": "2026-11-24",
+     "value": 40
+    },
+    {
+     "date": "2026-11-25",
+     "value": 30
+    },
+    {
+     "date": "2026-11-26",
+     "value": 16
+    },
+    {
+     "date": "2026-11-27",
+     "value": 6
+    },
+    {
+     "date": "2026-11-28",
+     "value": 9
+    },
+    {
+     "date": "2026-11-29",
+     "value": 12
+    },
+    {
+     "date": "2026-11-30",
+     "value": 11
+    },
+    {
+     "date": "2026-12-01",
+     "value": 10
+    },
+    {
+     "date": "2026-12-02",
+     "value": 1
+    },
+    {
+     "date": "2026-12-03",
+     "value": 6
+    },
+    {
+     "date": "2026-12-04",
+     "value": 0
+    },
+    {
+     "date": "2026-12-05",
+     "value": 2
+    },
+    {
+     "date": "2026-12-06",
+     "value": 0
+    },
+    {
+     "date": "2026-12-07",
+     "value": 1
+    },
+    {
+     "date": "2026-12-08",
+     "value": 2
+    },
+    {
+     "date": "2026-12-09",
+     "value": 1
+    },
+    {
+     "date": "2026-12-10",
+     "value": 3
+    },
+    {
+     "date": "2026-12-11",
+     "value": 1
+    },
+    {
+     "date": "2026-12-12",
+     "value": 0
+    },
+    {
+     "date": "2026-12-13",
+     "value": 0
+    },
+    {
+     "date": "2026-12-14",
+     "value": 0
+    },
+    {
+     "date": "2026-12-15",
+     "value": 3
+    },
+    {
+     "date": "2026-12-16",
+     "value": 0
+    },
+    {
+     "date": "2026-12-17",
+     "value": 6
+    },
+    {
+     "date": "2026-12-18",
+     "value": 2
+    },
+    {
+     "date": "2026-12-19",
+     "value": 0
+    },
+    {
+     "date": "2026-12-20",
+     "value": 0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 0
+    }
+   ]
+  },
+  "updated": 1797858077
+ },
+ "default/instagram": {
+  "followers": {
+   "age": {
+    "13-17": 30,
+    "18-24": 234,
+    "25-34": 238,
+    "35-44": 104,
+    "45-54": 68,
+    "55-64": 20,
+    "65+": 5
+   },
+   "gender": {
+    "F": 65,
+    "M": 447,
+    "U": 187
+   },
+   "country": {
+    "NO": 5,
+    "DE": 18,
+    "RS": 56,
+    "RU": 3,
+    "BE": 7,
+    "BG": 4,
+    "HR": 6,
+    "NZ": 5,
+    "FR": 12,
+    "HU": 8,
+    "SA": 4,
+    "BR": 37,
+    "SE": 3,
+    "MA": 6,
+    "DZ": 3,
+    "SI": 5,
+    "ME": 4,
+    "KE": 8,
+    "GB": 24,
+    "MK": 5,
+    "CA": 17,
+    "US": 209,
+    "EG": 6,
+    "CH": 4,
+    "UZ": 4,
+    "IN": 33,
+    "ZA": 23,
+    "IQ": 3,
+    "IR": 3,
+    "MX": 7,
+    "GR": 8,
+    "IT": 12,
+    "MY": 3,
+    "ES": 4,
+    "AT": 3,
+    "AU": 6,
+    "LB": 4,
+    "CZ": 3,
+    "NG": 7,
+    "PK": 3,
+    "PL": 13,
+    "RO": 8,
+    "TR": 5,
+    "NL": 6,
+    "BA": 19
+   },
+   "city": {
+    "London, England": 2,
+    "Philadelphia, Pennsylvania": 2,
+    "São Paulo, São Paulo (state)": 3,
+    "Rio de Janeiro, Rio de Janeiro (state)": 2,
+    "Oslo, Oslo": 2,
+    "Tulsa, Oklahoma": 3,
+    "Lagos, Lagos State": 3,
+    "Budapest, Budapest": 2,
+    "Sétif, Sétif Province": 2,
+    "Sarajevo, Federation of Bosnia and Herzegovina": 5,
+    "Indore, Madhya Pradesh": 2,
+    "Petrovac, Central Serbia": 2,
+    "Ocala, Florida": 2,
+    "Lahore, Punjab": 2,
+    "Cacak, Central Serbia": 3,
+    "Kruševac, Central Serbia": 2,
+    "Agios Dimitrios, Attica (region)": 2,
+    "Durban, KwaZulu-Natal": 2,
+    "Edmonton, Alberta": 2,
+    "Banja Luka, Republika Srpska": 5,
+    "Belgrade, Central Serbia": 21,
+    "Rome, Lazio": 2,
+    "Chennai, Tamil Nadu": 2,
+    "Toronto, Ontario": 3,
+    "Houston, Texas": 2,
+    "Enterprise, Nevada": 2,
+    "Bucharest, Bucharest": 3,
+    "Montclair, California": 2,
+    "Cape Town, Western Cape": 3,
+    "Zajecar, Central Serbia": 2,
+    "New York, New York": 5,
+    "Chouf, Mount Lebanon Governorate": 2,
+    "Cairo, Cairo Governorate": 2,
+    "Port Elizabeth, Eastern Cape": 2,
+    "Krugersdorp, Gauteng": 2,
+    "Mumbai, Maharashtra": 3,
+    "Bengaluru, Karnataka": 2,
+    "Sremska Kamenica, Vojvodina": 2,
+    "Nairobi, Nairobi": 4,
+    "Provo, Utah": 2,
+    "Lexington, Kentucky": 2,
+    "Sofia, Sofia City Province": 2,
+    "Tashkent, Tashkent Region": 2,
+    "Miami, Florida": 3,
+    "San Diego, California": 2
+   }
+  },
+  "engaged": {
+   "age": {
+    "13-17": 1,
+    "18-24": 76,
+    "25-34": 44,
+    "35-44": 3,
+    "45-54": 2,
+    "55-64": 2,
+    "65+": 1
+   },
+   "gender": {
+    "F": 7,
+    "M": 100,
+    "U": 22
+   },
+   "country": {
+    "DE": 2,
+    "RS": 4,
+    "NP": 1,
+    "BD": 1,
+    "LV": 0,
+    "HR": 4,
+    "NZ": 1,
+    "SA": 1,
+    "MA": 1,
+    "DZ": 1,
+    "ID": 1,
+    "GB": 9,
+    "GE": 0,
+    "MK": 2,
+    "CA": 3,
+    "US": 68,
+    "GH": 0,
+    "SV": 1,
+    "CH": 1,
+    "IN": 6,
+    "ZA": 2,
+    "IR": 0,
+    "AL": 0,
+    "IT": 0,
+    "GR": 1,
+    "MY": 1,
+    "ES": 5,
+    "CR": 1,
+    "AT": 1,
+    "AU": 1,
+    "PE": 1,
+    "CZ": 2,
+    "PL": 3,
+    "RO": 1,
+    "TR": 0,
+    "NL": 1,
+    "LK": 1,
+    "BA": 1
+   },
+   "city": {
+    "Spring, Texas": 1,
+    "Belvidere, Illinois": 1,
+    "Marysville, Michigan": 1,
+    "Enderamulla, Western Province": 1,
+    "Sidi Bel Abbès, Sidi Bel Abbès Province": 1,
+    "San Salvador, San Salvador Department": 1,
+    "Cypress, California": 1,
+    "Woodland, California": 1,
+    "Chester, Maryland": 1,
+    "Jagodina, Central Serbia": 1,
+    "Chittagong, Chittagong Division": 1,
+    "Massapequa Park, New York": 1,
+    "Sycamore, Illinois": 1,
+    "Melbourne, Victoria": 1,
+    "Delhi, Delhi": 1,
+    "Indianapolis, Indiana": 1,
+    "Vrbovec, Zagreb County": 1,
+    "Leeds, England": 1,
+    "Totton, England": 1,
+    "Belgrade, Central Serbia": 2,
+    "Dallas, Texas": 2,
+    "Denver, Colorado": 2,
+    "Schaffhausen, Schaffhausen": 1,
+    "Toronto, Ontario": 2,
+    "Nokeng tsa Taemane, Gauteng": 1,
+    "Columbus, Ohio": 1,
+    "Chottanikkara, Kerala": 1,
+    "Arcadia, California": 1,
+    "Mansión, Guanacaste Province": 1,
+    "Thatcher, Arizona": 1,
+    "Auckland, Auckland Region": 1,
+    "Iona, Idaho": 1,
+    "Yakima, Washington": 1,
+    "Hoosick Falls, New York": 1,
+    "Michigan City, Indiana": 1,
+    "New York, New York": 1,
+    "Nampa, Idaho": 1,
+    "Bethany, Oklahoma": 1,
+    "Osijek, Osijek-Baranja County": 2,
+    "Calera, Alabama": 1,
+    "Gradsko, Gradsko Municipality": 1,
+    "Sacramento, California": 1,
+    "Beverwijk, Noord-Holland": 1,
+    "Canterbury, England": 1,
+    "Hartland, Michigan": 1
+   }
+  },
+  "timeseries": {
+   "metric": "reach",
+   "points": [
+    {
+     "date": "2026-11-23",
+     "value": 996.0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1096.0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 798.0
+    },
+    {
+     "date": "2026-11-26",
+     "value": 524.0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 945.0
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1330.0
+    },
+    {
+     "date": "2026-11-29",
+     "value": 1520.0
+    },
+    {
+     "date": "2026-11-30",
+     "value": 1303.0
+    },
+    {
+     "date": "2026-12-01",
+     "value": 852.0
+    },
+    {
+     "date": "2026-12-02",
+     "value": 1330.0
+    },
+    {
+     "date": "2026-12-03",
+     "value": 1147.0
+    },
+    {
+     "date": "2026-12-04",
+     "value": 1194.0
+    },
+    {
+     "date": "2026-12-05",
+     "value": 1018.0
+    },
+    {
+     "date": "2026-12-06",
+     "value": 1069.0
+    },
+    {
+     "date": "2026-12-07",
+     "value": 1026.0
+    },
+    {
+     "date": "2026-12-08",
+     "value": 1234.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 789.0
+    },
+    {
+     "date": "2026-12-10",
+     "value": 791.0
+    },
+    {
+     "date": "2026-12-11",
+     "value": 123.0
+    },
+    {
+     "date": "2026-12-12",
+     "value": 52.0
+    },
+    {
+     "date": "2026-12-13",
+     "value": 254.0
+    },
+    {
+     "date": "2026-12-14",
+     "value": 579.0
+    },
+    {
+     "date": "2026-12-15",
+     "value": 288.0
+    },
+    {
+     "date": "2026-12-16",
+     "value": 397.0
+    },
+    {
+     "date": "2026-12-17",
+     "value": 440.0
+    },
+    {
+     "date": "2026-12-18",
+     "value": 419.0
+    },
+    {
+     "date": "2026-12-19",
+     "value": 779.0
+    },
+    {
+     "date": "2026-12-20",
+     "value": 717.0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 20.0
+    }
+   ]
+  },
+  "updated": 1797858077
+ },
+ "default/tiktok": {
+  "timeseries": {
+   "metric": "views",
+   "points": [
+    {
+     "date": "2026-11-22",
+     "value": 2070
+    },
+    {
+     "date": "2026-11-23",
+     "value": 1128
+    },
+    {
+     "date": "2026-11-24",
+     "value": 3642
+    },
+    {
+     "date": "2026-11-25",
+     "value": 3591
+    },
+    {
+     "date": "2026-11-26",
+     "value": 3190
+    },
+    {
+     "date": "2026-11-27",
+     "value": 2925
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1002
+    },
+    {
+     "date": "2026-11-29",
+     "value": 2155
+    },
+    {
+     "date": "2026-11-30",
+     "value": 800
+    },
+    {
+     "date": "2026-12-01",
+     "value": 2217
+    },
+    {
+     "date": "2026-12-02",
+     "value": 2256
+    },
+    {
+     "date": "2026-12-03",
+     "value": 1462
+    },
+    {
+     "date": "2026-12-04",
+     "value": 1266
+    },
+    {
+     "date": "2026-12-05",
+     "value": 1306
+    },
+    {
+     "date": "2026-12-06",
+     "value": 834
+    },
+    {
+     "date": "2026-12-07",
+     "value": 2628
+    },
+    {
+     "date": "2026-12-08",
+     "value": 3364
+    },
+    {
+     "date": "2026-12-09",
+     "value": 1596
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2340
+    },
+    {
+     "date": "2026-12-11",
+     "value": 2329
+    },
+    {
+     "date": "2026-12-12",
+     "value": 173
+    },
+    {
+     "date": "2026-12-13",
+     "value": 914
+    },
+    {
+     "date": "2026-12-14",
+     "value": 801
+    },
+    {
+     "date": "2026-12-15",
+     "value": 5521
+    },
+    {
+     "date": "2026-12-16",
+     "value": 5524
+    },
+    {
+     "date": "2026-12-17",
+     "value": 3538
+    },
+    {
+     "date": "2026-12-18",
+     "value": 1976
+    },
+    {
+     "date": "2026-12-19",
+     "value": 1798
+    },
+    {
+     "date": "2026-12-20",
+     "value": 0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 0
+    }
+   ]
+  },
+  "countries": [],
+  "ages": [],
+  "genders": [],
+  "cities": [],
+  "online_hours": [
+   {
+    "hour": "0",
+    "followers_online": 35
+   },
+   {
+    "hour": "1",
+    "followers_online": 19
+   },
+   {
+    "hour": "2",
+    "followers_online": 9
+   },
+   {
+    "hour": "3",
+    "followers_online": 6
+   },
+   {
+    "hour": "4",
+    "followers_online": 3
+   },
+   {
+    "hour": "5",
+    "followers_online": 5
+   },
+   {
+    "hour": "6",
+    "followers_online": 10
+   },
+   {
+    "hour": "7",
+    "followers_online": 8
+   },
+   {
+    "hour": "8",
+    "followers_online": 15
+   },
+   {
+    "hour": "9",
+    "followers_online": 23
+   },
+   {
+    "hour": "10",
+    "followers_online": 32
+   },
+   {
+    "hour": "11",
+    "followers_online": 41
+   },
+   {
+    "hour": "12",
+    "followers_online": 25
+   },
+   {
+    "hour": "13",
+    "followers_online": 22
+   },
+   {
+    "hour": "14",
+    "followers_online": 19
+   },
+   {
+    "hour": "15",
+    "followers_online": 17
+   },
+   {
+    "hour": "16",
+    "followers_online": 32
+   },
+   {
+    "hour": "17",
+    "followers_online": 31
+   },
+   {
+    "hour": "18",
+    "followers_online": 34
+   },
+   {
+    "hour": "19",
+    "followers_online": 34
+   },
+   {
+    "hour": "20",
+    "followers_online": 35
+   },
+   {
+    "hour": "21",
+    "followers_online": 46
+   },
+   {
+    "hour": "22",
+    "followers_online": 48
+   },
+   {
+    "hour": "23",
+    "followers_online": 42
+   }
+  ],
+  "followers_daily": [
+   {
+    "date": "2026-11-21",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-22",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-23",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-24",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-25",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-26",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-27",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-28",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-29",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-30",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-01",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-02",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-03",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-04",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-05",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-06",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-07",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-08",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-09",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-10",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-11",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-12",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-13",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-14",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-15",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-16",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-17",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-18",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-19",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-20",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   }
+  ],
+  "range": {
+   "start_date": "2026-11-21",
+   "end_date": "2026-12-20"
+  },
+  "updated": 1797858077
+ },
+ "kai/tiktok": {
+  "timeseries": {
+   "metric": "views",
+   "points": [
+    {
+     "date": "2026-11-22",
+     "value": 1
+    },
+    {
+     "date": "2026-11-23",
+     "value": 77
+    },
+    {
+     "date": "2026-11-24",
+     "value": 2469
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1968
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1629
+    },
+    {
+     "date": "2026-11-27",
+     "value": 2342
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1994
+    },
+    {
+     "date": "2026-11-29",
+     "value": 2310
+    },
+    {
+     "date": "2026-11-30",
+     "value": 2754
+    },
+    {
+     "date": "2026-12-01",
+     "value": 2421
+    },
+    {
+     "date": "2026-12-02",
+     "value": 2486
+    },
+    {
+     "date": "2026-12-03",
+     "value": 1979
+    },
+    {
+     "date": "2026-12-04",
+     "value": 3201
+    },
+    {
+     "date": "2026-12-05",
+     "value": 2368
+    },
+    {
+     "date": "2026-12-06",
+     "value": 2960
+    },
+    {
+     "date": "2026-12-07",
+     "value": 3391
+    },
+    {
+     "date": "2026-12-08",
+     "value": 2819
+    },
+    {
+     "date": "2026-12-09",
+     "value": 2367
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2137
+    },
+    {
+     "date": "2026-12-11",
+     "value": 156
+    },
+    {
+     "date": "2026-12-12",
+     "value": 120
+    },
+    {
+     "date": "2026-12-13",
+     "value": 68
+    },
+    {
+     "date": "2026-12-14",
+     "value": 845
+    },
+    {
+     "date": "2026-12-15",
+     "value": 1178
+    },
+    {
+     "date": "2026-12-16",
+     "value": 1068
+    },
+    {
+     "date": "2026-12-17",
+     "value": 1067
+    },
+    {
+     "date": "2026-12-18",
+     "value": 1400
+    },
+    {
+     "date": "2026-12-19",
+     "value": 1321
+    },
+    {
+     "date": "2026-12-20",
+     "value": 0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 0
+    }
+   ]
+  },
+  "countries": [],
+  "ages": [],
+  "genders": [],
+  "cities": [],
+  "online_hours": [
+   {
+    "hour": "0",
+    "followers_online": 28
+   },
+   {
+    "hour": "1",
+    "followers_online": 8
+   },
+   {
+    "hour": "2",
+    "followers_online": 2
+   },
+   {
+    "hour": "3",
+    "followers_online": 2
+   },
+   {
+    "hour": "4",
+    "followers_online": 2
+   },
+   {
+    "hour": "5",
+    "followers_online": 1
+   },
+   {
+    "hour": "6",
+    "followers_online": 13
+   },
+   {
+    "hour": "7",
+    "followers_online": 21
+   },
+   {
+    "hour": "8",
+    "followers_online": 38
+   },
+   {
+    "hour": "9",
+    "followers_online": 49
+   },
+   {
+    "hour": "10",
+    "followers_online": 51
+   },
+   {
+    "hour": "11",
+    "followers_online": 49
+   },
+   {
+    "hour": "12",
+    "followers_online": 34
+   },
+   {
+    "hour": "13",
+    "followers_online": 39
+   },
+   {
+    "hour": "14",
+    "followers_online": 48
+   },
+   {
+    "hour": "15",
+    "followers_online": 46
+   },
+   {
+    "hour": "16",
+    "followers_online": 56
+   },
+   {
+    "hour": "17",
+    "followers_online": 49
+   },
+   {
+    "hour": "18",
+    "followers_online": 51
+   },
+   {
+    "hour": "19",
+    "followers_online": 59
+   },
+   {
+    "hour": "20",
+    "followers_online": 57
+   },
+   {
+    "hour": "21",
+    "followers_online": 48
+   },
+   {
+    "hour": "22",
+    "followers_online": 34
+   },
+   {
+    "hour": "23",
+    "followers_online": 33
+   }
+  ],
+  "followers_daily": [
+   {
+    "date": "2026-11-21",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-22",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-23",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-24",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-25",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-26",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-27",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-28",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-29",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-30",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-01",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-02",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-03",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-04",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-05",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-06",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-07",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-08",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-09",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-10",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-11",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-12",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-13",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-14",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-15",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-16",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-17",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-18",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-19",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-20",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   }
+  ],
+  "range": {
+   "start_date": "2026-11-21",
+   "end_date": "2026-12-20"
+  },
+  "updated": 1797858077
+ },
+ "kai/youtube": {
+  "timeseries": {
+   "metric": "views",
+   "points": [
+    {
+     "date": "2026-11-22",
+     "value": 0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 0
+    },
+    {
+     "date": "2026-11-26",
+     "value": 0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 0
+    },
+    {
+     "date": "2026-11-28",
+     "value": 0
+    },
+    {
+     "date": "2026-11-29",
+     "value": 0
+    },
+    {
+     "date": "2026-11-30",
+     "value": 0
+    },
+    {
+     "date": "2026-12-01",
+     "value": 13
+    },
+    {
+     "date": "2026-12-02",
+     "value": 10
+    },
+    {
+     "date": "2026-12-03",
+     "value": 0
+    },
+    {
+     "date": "2026-12-04",
+     "value": 0
+    },
+    {
+     "date": "2026-12-05",
+     "value": 0
+    },
+    {
+     "date": "2026-12-06",
+     "value": 1206
+    },
+    {
+     "date": "2026-12-07",
+     "value": 917
+    },
+    {
+     "date": "2026-12-08",
+     "value": 470
+    },
+    {
+     "date": "2026-12-09",
+     "value": 903
+    },
+    {
+     "date": "2026-12-10",
+     "value": 510
+    },
+    {
+     "date": "2026-12-11",
+     "value": 277
+    },
+    {
+     "date": "2026-12-12",
+     "value": 213
+    },
+    {
+     "date": "2026-12-13",
+     "value": 1
+    },
+    {
+     "date": "2026-12-14",
+     "value": 304
+    },
+    {
+     "date": "2026-12-15",
+     "value": 1022
+    },
+    {
+     "date": "2026-12-16",
+     "value": 2062
+    },
+    {
+     "date": "2026-12-17",
+     "value": 3035
+    },
+    {
+     "date": "2026-12-18",
+     "value": 2460
+    },
+    {
+     "date": "2026-12-19",
+     "value": 0
+    },
+    {
+     "date": "2026-12-20",
+     "value": 0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 0
+    }
+   ]
+  },
+  "updated": 1797858077
+ },
+ "gta/instagram": {
+  "timeseries": {
+   "metric": "reach",
+   "points": [
+    {
+     "date": "2026-11-23",
+     "value": 0.0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 6.0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 6.0
+    },
+    {
+     "date": "2026-11-26",
+     "value": 5.0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 7.0
+    },
+    {
+     "date": "2026-11-28",
+     "value": 9.0
+    },
+    {
+     "date": "2026-11-29",
+     "value": 7.0
+    },
+    {
+     "date": "2026-11-30",
+     "value": 5.0
+    },
+    {
+     "date": "2026-12-01",
+     "value": 5.0
+    },
+    {
+     "date": "2026-12-02",
+     "value": 9.0
+    },
+    {
+     "date": "2026-12-03",
+     "value": 5.0
+    },
+    {
+     "date": "2026-12-04",
+     "value": 5.0
+    },
+    {
+     "date": "2026-12-05",
+     "value": 4.0
+    },
+    {
+     "date": "2026-12-06",
+     "value": 7.0
+    },
+    {
+     "date": "2026-12-07",
+     "value": 6.0
+    },
+    {
+     "date": "2026-12-08",
+     "value": 6.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 6.0
+    },
+    {
+     "date": "2026-12-10",
+     "value": 6.0
+    },
+    {
+     "date": "2026-12-11",
+     "value": 1.0
+    },
+    {
+     "date": "2026-12-12",
+     "value": 2.0
+    },
+    {
+     "date": "2026-12-13",
+     "value": 1.0
+    },
+    {
+     "date": "2026-12-14",
+     "value": 1.0
+    },
+    {
+     "date": "2026-12-15",
+     "value": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "value": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "value": 0.0
+    },
+    {
+     "date": "2026-12-18",
+     "value": 0.0
+    },
+    {
+     "date": "2026-12-19",
+     "value": 6.0
+    },
+    {
+     "date": "2026-12-20",
+     "value": 3.0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 1.0
+    }
+   ]
+  },
+  "updated": 1797858077
+ },
+ "gta/tiktok": {
+  "timeseries": {
+   "metric": "views",
+   "points": [
+    {
+     "date": "2026-11-22",
+     "value": 0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 3
+    },
+    {
+     "date": "2026-11-24",
+     "value": 0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1
+    },
+    {
+     "date": "2026-11-26",
+     "value": 0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 0
+    },
+    {
+     "date": "2026-11-28",
+     "value": 0
+    },
+    {
+     "date": "2026-11-29",
+     "value": 1
+    },
+    {
+     "date": "2026-11-30",
+     "value": 0
+    },
+    {
+     "date": "2026-12-01",
+     "value": 929
+    },
+    {
+     "date": "2026-12-02",
+     "value": 430
+    },
+    {
+     "date": "2026-12-03",
+     "value": 2999
+    },
+    {
+     "date": "2026-12-04",
+     "value": 5988
+    },
+    {
+     "date": "2026-12-05",
+     "value": 10322
+    },
+    {
+     "date": "2026-12-06",
+     "value": 4394
+    },
+    {
+     "date": "2026-12-07",
+     "value": 6892
+    },
+    {
+     "date": "2026-12-08",
+     "value": 37519
+    },
+    {
+     "date": "2026-12-09",
+     "value": 34353
+    },
+    {
+     "date": "2026-12-10",
+     "value": 17390
+    },
+    {
+     "date": "2026-12-11",
+     "value": 23513
+    },
+    {
+     "date": "2026-12-12",
+     "value": 11449
+    },
+    {
+     "date": "2026-12-13",
+     "value": 6203
+    },
+    {
+     "date": "2026-12-14",
+     "value": 35835
+    },
+    {
+     "date": "2026-12-15",
+     "value": 13257
+    },
+    {
+     "date": "2026-12-16",
+     "value": 8526
+    },
+    {
+     "date": "2026-12-17",
+     "value": 11548
+    },
+    {
+     "date": "2026-12-18",
+     "value": 17447
+    },
+    {
+     "date": "2026-12-19",
+     "value": 16401
+    },
+    {
+     "date": "2026-12-20",
+     "value": 0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 0
+    }
+   ]
+  },
+  "countries": [],
+  "ages": [],
+  "genders": [],
+  "cities": [],
+  "online_hours": [
+   {
+    "hour": "0",
+    "followers_online": 79
+   },
+   {
+    "hour": "1",
+    "followers_online": 41
+   },
+   {
+    "hour": "2",
+    "followers_online": 27
+   },
+   {
+    "hour": "3",
+    "followers_online": 16
+   },
+   {
+    "hour": "4",
+    "followers_online": 21
+   },
+   {
+    "hour": "5",
+    "followers_online": 34
+   },
+   {
+    "hour": "6",
+    "followers_online": 70
+   },
+   {
+    "hour": "7",
+    "followers_online": 78
+   },
+   {
+    "hour": "8",
+    "followers_online": 83
+   },
+   {
+    "hour": "9",
+    "followers_online": 96
+   },
+   {
+    "hour": "10",
+    "followers_online": 111
+   },
+   {
+    "hour": "11",
+    "followers_online": 155
+   },
+   {
+    "hour": "12",
+    "followers_online": 153
+   },
+   {
+    "hour": "13",
+    "followers_online": 172
+   },
+   {
+    "hour": "14",
+    "followers_online": 173
+   },
+   {
+    "hour": "15",
+    "followers_online": 150
+   },
+   {
+    "hour": "16",
+    "followers_online": 152
+   },
+   {
+    "hour": "17",
+    "followers_online": 157
+   },
+   {
+    "hour": "18",
+    "followers_online": 158
+   },
+   {
+    "hour": "19",
+    "followers_online": 171
+   },
+   {
+    "hour": "20",
+    "followers_online": 179
+   },
+   {
+    "hour": "21",
+    "followers_online": 171
+   },
+   {
+    "hour": "22",
+    "followers_online": 149
+   },
+   {
+    "hour": "23",
+    "followers_online": 108
+   }
+  ],
+  "followers_daily": [
+   {
+    "date": "2026-11-21",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-22",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-23",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-24",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-25",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-26",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-27",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-28",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-29",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-30",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-01",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-02",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-03",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-04",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-05",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-06",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-07",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-08",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-09",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-10",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-11",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-12",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-13",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-14",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-15",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-16",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-17",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-18",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-19",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-20",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   }
+  ],
+  "range": {
+   "start_date": "2026-11-21",
+   "end_date": "2026-12-20"
+  },
+  "updated": 1797858077
+ },
+ "tips/tiktok": {
+  "timeseries": {
+   "metric": "views",
+   "points": [
+    {
+     "date": "2026-11-22",
+     "value": 0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 0
+    },
+    {
+     "date": "2026-11-26",
+     "value": 0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 0
+    },
+    {
+     "date": "2026-11-28",
+     "value": 0
+    },
+    {
+     "date": "2026-11-29",
+     "value": 0
+    },
+    {
+     "date": "2026-11-30",
+     "value": 0
+    },
+    {
+     "date": "2026-12-01",
+     "value": 0
+    },
+    {
+     "date": "2026-12-02",
+     "value": 0
+    },
+    {
+     "date": "2026-12-03",
+     "value": 0
+    },
+    {
+     "date": "2026-12-04",
+     "value": 0
+    },
+    {
+     "date": "2026-12-05",
+     "value": 0
+    },
+    {
+     "date": "2026-12-06",
+     "value": 0
+    },
+    {
+     "date": "2026-12-07",
+     "value": 0
+    },
+    {
+     "date": "2026-12-08",
+     "value": 0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 0
+    },
+    {
+     "date": "2026-12-10",
+     "value": 0
+    },
+    {
+     "date": "2026-12-11",
+     "value": 0
+    },
+    {
+     "date": "2026-12-12",
+     "value": 0
+    },
+    {
+     "date": "2026-12-13",
+     "value": 0
+    },
+    {
+     "date": "2026-12-14",
+     "value": 0
+    },
+    {
+     "date": "2026-12-15",
+     "value": 0
+    },
+    {
+     "date": "2026-12-16",
+     "value": 0
+    },
+    {
+     "date": "2026-12-17",
+     "value": 0
+    },
+    {
+     "date": "2026-12-18",
+     "value": 0
+    },
+    {
+     "date": "2026-12-19",
+     "value": 0
+    },
+    {
+     "date": "2026-12-20",
+     "value": 0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 0
+    }
+   ]
+  },
+  "countries": [],
+  "ages": [],
+  "genders": [],
+  "cities": [],
+  "online_hours": [],
+  "followers_daily": [
+   {
+    "date": "2026-11-21",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-22",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-23",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-24",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-25",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-26",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-27",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-28",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-29",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-30",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-01",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-02",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-03",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-04",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-05",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-06",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-07",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-08",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-09",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-10",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-11",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-12",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-13",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-14",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-15",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-16",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-17",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-18",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-19",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-20",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   }
+  ],
+  "range": {
+   "start_date": "2026-11-21",
+   "end_date": "2026-12-20"
+  },
+  "updated": 1797858077
+ },
+ "tips/instagram": {
+  "followers": {
+   "age": {
+    "13-17": 19,
+    "18-24": 75,
+    "25-34": 295,
+    "35-44": 450,
+    "45-54": 401,
+    "55-64": 238,
+    "65+": 151
+   },
+   "gender": {
+    "F": 458,
+    "M": 981,
+    "U": 190
+   },
+   "country": {
+    "NO": 1,
+    "DE": 128,
+    "RS": 637,
+    "RU": 1,
+    "BE": 3,
+    "PT": 1,
+    "BG": 7,
+    "DK": 3,
+    "LU": 1,
+    "HR": 194,
+    "FR": 15,
+    "SE": 20,
+    "SI": 70,
+    "SK": 2,
+    "ME": 130,
+    "GB": 1,
+    "IE": 3,
+    "GE": 1,
+    "CA": 7,
+    "US": 27,
+    "MK": 100,
+    "AE": 1,
+    "CH": 27,
+    "MT": 2,
+    "ZA": 2,
+    "CL": 1,
+    "CM": 1,
+    "GR": 1,
+    "MX": 1,
+    "IT": 5,
+    "ES": 4,
+    "XK": 21,
+    "AT": 51,
+    "AU": 8,
+    "CY": 1,
+    "CZ": 3,
+    "PL": 1,
+    "RO": 1,
+    "TR": 4,
+    "NL": 8,
+    "BA": 134
+   },
+   "city": {
+    "Igalo, Herceg Novi Municipality": 5,
+    "Subotica, Vojvodina": 8,
+    "Valjevo, Central Serbia": 7,
+    "Šabac, Central Serbia": 9,
+    "Smederevo, Central Serbia": 6,
+    "Prokuplje, Central Serbia": 8,
+    "Berlin, Berlin": 6,
+    "Zagreb, Zagreb": 45,
+    "Niš, Central Serbia": 17,
+    "Budva, Budva Municipality": 6,
+    "Novi Pazar, Central Serbia": 11,
+    "Bor, Central Serbia": 7,
+    "Split, Split-Dalmatia County": 7,
+    "Pirot, Central Serbia": 8,
+    "Pristina, Kosovo": 5,
+    "Maribor, Drava Statistical Region": 11,
+    "Skopje, Municipality of Centar (Skopje)": 32,
+    "Medvedja, Central Serbia": 6,
+    "Jagodina, Central Serbia": 5,
+    "Sarajevo, Federation of Bosnia and Herzegovina": 19,
+    "Rijeka, Primorje-Gorski Kotar County": 24,
+    "Vlasotince, Central Serbia": 7,
+    "Ivanjica, Central Serbia": 7,
+    "Podgorica, Podgorica Capital City": 88,
+    "Nikšić, Nikšić Municipality": 11,
+    "Kragujevac, Central Serbia": 23,
+    "Wien, Vienna": 23,
+    "Cacak, Central Serbia": 11,
+    "Kraljevo, Central Serbia": 12,
+    "Kruševac, Central Serbia": 13,
+    "Banja Luka, Republika Srpska": 12,
+    "Belgrade, Central Serbia": 173,
+    "Gevgelija, Gevgelija Municipality": 6,
+    "Pančevo, Vojvodina": 12,
+    "Novi Sad, Vojvodina": 24,
+    "Vranje, Central Serbia": 12,
+    "Zrenjanin, Vojvodina": 10,
+    "Ljubljana, Central Slovenia Statistical Region": 13,
+    "Vrcin, Central Serbia": 6,
+    "Obrenovac, Central Serbia": 9,
+    "Ovca, Central Serbia": 7,
+    "Slavonski Brod, Brod-Posavina County": 6,
+    "Stip, Municipality of Štip": 5,
+    "Ohrid, Ohrid Municipality": 8,
+    "Osijek, Osijek-Baranja County": 7
+   }
+  },
+  "engaged": {
+   "age": {
+    "13-17": 5,
+    "18-24": 54,
+    "25-34": 61,
+    "35-44": 18,
+    "45-54": 12,
+    "55-64": 4,
+    "65+": 2
+   },
+   "gender": {
+    "F": 68,
+    "M": 59,
+    "U": 29
+   },
+   "country": {
+    "DE": 8,
+    "RS": 67,
+    "AE": 0,
+    "BG": 0,
+    "CH": 1,
+    "HR": 19,
+    "QA": 0,
+    "SE": 0,
+    "XK": 1,
+    "AT": 2,
+    "SI": 2,
+    "ME": 11,
+    "NL": 0,
+    "CA": 0,
+    "TR": 1,
+    "US": 1,
+    "MK": 7,
+    "BA": 36
+   },
+   "city": {
+    "Subotica, Vojvodina": 1,
+    "Tuzla, Federation of Bosnia and Herzegovina": 2,
+    "Valjevo, Central Serbia": 1,
+    "Mitrovica, Vojvodina": 1,
+    "Velika Mlaka, Zagreb County": 1,
+    "Vršac, Vojvodina": 3,
+    "Leskovac, Central Serbia": 2,
+    "Zagreb, Zagreb": 6,
+    "Niš, Central Serbia": 2,
+    "Novi Pazar, Central Serbia": 2,
+    "Heilbronn, Baden-Württemberg": 1,
+    "Lindau Bodensee, Bayern": 1,
+    "Thomasberg, Vojvodina": 1,
+    "Split, Split-Dalmatia County": 2,
+    "Prilep, Prilep Municipality": 1,
+    "Ub, Central Serbia": 1,
+    "Omoljica, Vojvodina": 1,
+    "Skopje, Municipality of Centar (Skopje)": 1,
+    "Jagodina, Central Serbia": 3,
+    "Sarajevo, Federation of Bosnia and Herzegovina": 8,
+    "Petrovac, Central Serbia": 1,
+    "Kocani, Municipality of Kočani": 1,
+    "Podgorica, Podgorica Capital City": 10,
+    "Wien, Vienna": 2,
+    "Kraljevo, Central Serbia": 2,
+    "Grocka, Central Serbia": 1,
+    "Banja Luka, Republika Srpska": 6,
+    "Belgrade, Central Serbia": 13,
+    "Bijeljina, Republika Srpska": 1,
+    "Novi Sad, Vojvodina": 5,
+    "Zrenjanin, Vojvodina": 2,
+    "Veles, Veles Municipality": 1,
+    "Vrcin, Central Serbia": 3,
+    "Zajecar, Central Serbia": 1,
+    "Lukavac, Federation of Bosnia and Herzegovina": 1,
+    "Smederevska Palanka, Central Serbia": 1,
+    "New York, New York": 1,
+    "Tesanj, Federation of Bosnia and Herzegovina": 2,
+    "Marija Gorica, Zagreb County": 1,
+    "Bosanska Gradiska, Republika Srpska": 2,
+    "Marija Bistrica, Krapina-Zagorje County": 1,
+    "Cucer-Sandevo, Municipality of Čučer-Sandevo": 1,
+    "Posusje, Federation of Bosnia and Herzegovina": 1,
+    "Partes, Kosovo": 1,
+    "Pozega, Central Serbia": 1
+   }
+  },
+  "timeseries": {
+   "metric": "reach",
+   "points": [
+    {
+     "date": "2026-11-23",
+     "value": 198.0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 368.0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 527.0
+    },
+    {
+     "date": "2026-11-26",
+     "value": 540.0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 579.0
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1191.0
+    },
+    {
+     "date": "2026-11-29",
+     "value": 720.0
+    },
+    {
+     "date": "2026-11-30",
+     "value": 569.0
+    },
+    {
+     "date": "2026-12-01",
+     "value": 556.0
+    },
+    {
+     "date": "2026-12-02",
+     "value": 1857.0
+    },
+    {
+     "date": "2026-12-03",
+     "value": 1218.0
+    },
+    {
+     "date": "2026-12-04",
+     "value": 847.0
+    },
+    {
+     "date": "2026-12-05",
+     "value": 1024.0
+    },
+    {
+     "date": "2026-12-06",
+     "value": 926.0
+    },
+    {
+     "date": "2026-12-07",
+     "value": 789.0
+    },
+    {
+     "date": "2026-12-08",
+     "value": 804.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 879.0
+    },
+    {
+     "date": "2026-12-10",
+     "value": 531.0
+    },
+    {
+     "date": "2026-12-11",
+     "value": 122.0
+    },
+    {
+     "date": "2026-12-12",
+     "value": 95.0
+    },
+    {
+     "date": "2026-12-13",
+     "value": 323.0
+    },
+    {
+     "date": "2026-12-14",
+     "value": 797.0
+    },
+    {
+     "date": "2026-12-15",
+     "value": 502.0
+    },
+    {
+     "date": "2026-12-16",
+     "value": 736.0
+    },
+    {
+     "date": "2026-12-17",
+     "value": 486.0
+    },
+    {
+     "date": "2026-12-18",
+     "value": 639.0
+    },
+    {
+     "date": "2026-12-19",
+     "value": 1083.0
+    },
+    {
+     "date": "2026-12-20",
+     "value": 1227.0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 142.0
+    }
+   ]
+  },
+  "updated": 1797858077
+ },
+ "tips/youtube": {
+  "timeseries": {
+   "metric": "views",
+   "points": [
+    {
+     "date": "2026-11-22",
+     "value": 0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1
+    },
+    {
+     "date": "2026-11-26",
+     "value": 0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 1
+    },
+    {
+     "date": "2026-11-28",
+     "value": 2
+    },
+    {
+     "date": "2026-11-29",
+     "value": 0
+    },
+    {
+     "date": "2026-11-30",
+     "value": 0
+    },
+    {
+     "date": "2026-12-01",
+     "value": 0
+    },
+    {
+     "date": "2026-12-02",
+     "value": 0
+    },
+    {
+     "date": "2026-12-03",
+     "value": 0
+    },
+    {
+     "date": "2026-12-04",
+     "value": 0
+    },
+    {
+     "date": "2026-12-05",
+     "value": 0
+    },
+    {
+     "date": "2026-12-06",
+     "value": 2
+    },
+    {
+     "date": "2026-12-07",
+     "value": 0
+    },
+    {
+     "date": "2026-12-08",
+     "value": 0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 1
+    },
+    {
+     "date": "2026-12-10",
+     "value": 0
+    },
+    {
+     "date": "2026-12-11",
+     "value": 0
+    },
+    {
+     "date": "2026-12-12",
+     "value": 0
+    },
+    {
+     "date": "2026-12-13",
+     "value": 0
+    },
+    {
+     "date": "2026-12-14",
+     "value": 0
+    },
+    {
+     "date": "2026-12-15",
+     "value": 0
+    },
+    {
+     "date": "2026-12-16",
+     "value": 0
+    },
+    {
+     "date": "2026-12-17",
+     "value": 0
+    },
+    {
+     "date": "2026-12-18",
+     "value": 0
+    },
+    {
+     "date": "2026-12-19",
+     "value": 0
+    },
+    {
+     "date": "2026-12-20",
+     "value": 0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 0
+    }
+   ]
+  },
+  "updated": 1797858077
+ },
+ "dom/tiktok": {
+  "timeseries": {
+   "metric": "views",
+   "points": [
+    {
+     "date": "2026-11-22",
+     "value": 6
+    },
+    {
+     "date": "2026-11-23",
+     "value": 970
+    },
+    {
+     "date": "2026-11-24",
+     "value": 1384
+    },
+    {
+     "date": "2026-11-25",
+     "value": 1277
+    },
+    {
+     "date": "2026-11-26",
+     "value": 1058
+    },
+    {
+     "date": "2026-11-27",
+     "value": 972
+    },
+    {
+     "date": "2026-11-28",
+     "value": 1059
+    },
+    {
+     "date": "2026-11-29",
+     "value": 1062
+    },
+    {
+     "date": "2026-11-30",
+     "value": 918
+    },
+    {
+     "date": "2026-12-01",
+     "value": 1107
+    },
+    {
+     "date": "2026-12-02",
+     "value": 1018
+    },
+    {
+     "date": "2026-12-03",
+     "value": 992
+    },
+    {
+     "date": "2026-12-04",
+     "value": 1362
+    },
+    {
+     "date": "2026-12-05",
+     "value": 1146
+    },
+    {
+     "date": "2026-12-06",
+     "value": 1021
+    },
+    {
+     "date": "2026-12-07",
+     "value": 918
+    },
+    {
+     "date": "2026-12-08",
+     "value": 1040
+    },
+    {
+     "date": "2026-12-09",
+     "value": 969
+    },
+    {
+     "date": "2026-12-10",
+     "value": 557
+    },
+    {
+     "date": "2026-12-11",
+     "value": 123
+    },
+    {
+     "date": "2026-12-12",
+     "value": 144
+    },
+    {
+     "date": "2026-12-13",
+     "value": 208
+    },
+    {
+     "date": "2026-12-14",
+     "value": 336
+    },
+    {
+     "date": "2026-12-15",
+     "value": 329
+    },
+    {
+     "date": "2026-12-16",
+     "value": 682
+    },
+    {
+     "date": "2026-12-17",
+     "value": 549
+    },
+    {
+     "date": "2026-12-18",
+     "value": 513
+    },
+    {
+     "date": "2026-12-19",
+     "value": 922
+    },
+    {
+     "date": "2026-12-20",
+     "value": 0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 0
+    }
+   ]
+  },
+  "countries": [],
+  "ages": [],
+  "genders": [],
+  "cities": [],
+  "online_hours": [
+   {
+    "hour": "0",
+    "followers_online": 132
+   },
+   {
+    "hour": "1",
+    "followers_online": 117
+   },
+   {
+    "hour": "2",
+    "followers_online": 95
+   },
+   {
+    "hour": "3",
+    "followers_online": 95
+   },
+   {
+    "hour": "4",
+    "followers_online": 80
+   },
+   {
+    "hour": "5",
+    "followers_online": 69
+   },
+   {
+    "hour": "6",
+    "followers_online": 58
+   },
+   {
+    "hour": "7",
+    "followers_online": 51
+   },
+   {
+    "hour": "8",
+    "followers_online": 44
+   },
+   {
+    "hour": "9",
+    "followers_online": 39
+   },
+   {
+    "hour": "10",
+    "followers_online": 44
+   },
+   {
+    "hour": "11",
+    "followers_online": 60
+   },
+   {
+    "hour": "12",
+    "followers_online": 77
+   },
+   {
+    "hour": "13",
+    "followers_online": 89
+   },
+   {
+    "hour": "14",
+    "followers_online": 82
+   },
+   {
+    "hour": "15",
+    "followers_online": 94
+   },
+   {
+    "hour": "16",
+    "followers_online": 113
+   },
+   {
+    "hour": "17",
+    "followers_online": 120
+   },
+   {
+    "hour": "18",
+    "followers_online": 123
+   },
+   {
+    "hour": "19",
+    "followers_online": 124
+   },
+   {
+    "hour": "20",
+    "followers_online": 131
+   },
+   {
+    "hour": "21",
+    "followers_online": 132
+   },
+   {
+    "hour": "22",
+    "followers_online": 139
+   },
+   {
+    "hour": "23",
+    "followers_online": 155
+   }
+  ],
+  "followers_daily": [
+   {
+    "date": "2026-11-21",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-22",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-23",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-24",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-25",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-26",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-27",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-28",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-29",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-11-30",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-01",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-02",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-03",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-04",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-05",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-06",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-07",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-08",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-09",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-10",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-11",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-12",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-13",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-14",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-15",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-16",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-17",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-18",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-19",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   },
+   {
+    "date": "2026-12-20",
+    "total": 0,
+    "new": 0,
+    "lost": 0
+   }
+  ],
+  "range": {
+   "start_date": "2026-11-21",
+   "end_date": "2026-12-20"
+  },
+  "updated": 1797858077
+ }
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-21",
+  "at": 1797858080,
+  "key": "drop:default/tiktok",
+  "text": "📉 carczarr TikTok: median views fell from 1,046 to 241"
+ },
+ {
+  "date": "2026-12-21",
+  "at": 1797858080,
+  "key": "empty:carczarr_baka",
+  "text": "📭 carczarr_baka: no clips waiting, its next posts will be skipped"
+ },
+ {
+  "date": "2026-12-21",
+  "at": 1797858080,
+  "key": "quota",
+  "text": "🤖 Gemini quota used up today: AI captions, memes and the AI team are failing. Add a 2nd free Gemini key in Clip Studio → Control."
+ }
+]
