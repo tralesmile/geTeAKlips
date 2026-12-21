@@ -22,10 +22,10 @@
   },
   "analyst": {
    "runs": 1,
-   "state": "done",
-   "task": "Analyse why Ljatif drama clips massively outperformed Genije and Zile this week to pinpoint winning clip traits.",
+   "state": "working",
+   "task": "Review the performance of Ljatif dispute hooks and check why Kai TikTok views dropped to a median of 225.",
    "job": "analyze",
-   "started_at": 1797800669,
+   "started_at": 1797844165,
    "finished_at": 1797800719,
    "last_ok": 1797800719,
    "summary": "Ljatif averaged 13,843 views on TikTok vs Genije (1,751) and Zile (1,446) because real-life drama with concrete conflict and named creators beats generic gameplay and laughing reactions."
@@ -77,8 +77,8 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   }
  },
- "current": null,
- "updated": 1797844163,
+ "current": "analyst",
+ "updated": 1797844165,
  "done_today": {
   "2026-12-21": [
    "ops/check",
