@@ -58,14 +58,14 @@
    "summary": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
   },
   "worker": {
-   "runs": 3,
-   "state": "working",
+   "runs": 4,
+   "state": "done",
    "task": "Apply what the owner approved.",
    "job": "apply",
    "started_at": 1797848063,
-   "finished_at": 1797801292,
-   "last_ok": 1797801292,
-   "summary": "nothing new approved · 1 waiting for your OK"
+   "finished_at": 1797848064,
+   "last_ok": 1797848064,
+   "summary": "nothing new approved · 6 waiting for your OK"
   },
   "claude_strategist": {
    "runs": 1,
@@ -77,13 +77,14 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   }
  },
- "current": "worker",
- "updated": 1797848063,
+ "current": null,
+ "updated": 1797848064,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
    "ops/check",
-   "orchestrator/plan"
+   "orchestrator/plan",
+   "worker/apply"
   ]
  },
  "fails_today": {
