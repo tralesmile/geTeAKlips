@@ -119,7 +119,7 @@
   "title": "Fix biciklom_whatif script generator",
   "why": "post/biciklom_whatif failed due to missing whatif script.",
   "patch": null,
-  "status": "pending"
+  "status": "approved"
  },
  {
   "id": "ops8604600",
@@ -129,7 +129,7 @@
   "title": "Add 2nd Gemini key",
   "why": "Current free API quota is exhausted blocking 17 jobs",
   "patch": null,
-  "status": "pending"
+  "status": "rejected"
  },
  {
   "id": "ops8653480",
@@ -139,7 +139,7 @@
   "title": "Add a free 2nd Gemini key",
   "why": "All 17 AI failures say 'no Gemini key (or all keys out of quota)', so a second free key would give more daily quota at no cost.",
   "patch": null,
-  "status": "pending"
+  "status": "rejected"
  },
  {
   "id": "ops8653481",
@@ -149,6 +149,6 @@
   "title": "Log an error when a slot skips, and add a retry list for failed AI jobs",
   "why": "tips and gtatips posted 0 with no error logged, and the 17 failed AI calls can't be listed one by one.",
   "patch": null,
-  "status": "pending"
+  "status": "approved"
  }
 ]
