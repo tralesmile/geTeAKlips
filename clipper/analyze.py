@@ -71,7 +71,7 @@ def build_transcript(audio_path, cfg, offset=0.0):
     return "\n".join(lines)
 
 
-PROMPT = """You are an expert short-form video editor making viral GTA 6 clips \
+PROMPT = """You are an expert short-form video editor making viral clips \
 for TikTok, Instagram Reels and YouTube Shorts from a stream by {credit}.
 
 Below is the timestamped transcript of the stream. [LOUD] marks screaming, \
@@ -85,6 +85,12 @@ is better when the moment allows), start the instant the action or line begins \
 (no greetings, no setup, no dead air) and end right after the payoff, ideally \
 on a beat that makes people rewatch. Clips must not overlap.
 
+HONEST TEXT (platform rule, owner 21 Dec): hook, title, comment and caption must describe what \
+really happens IN THIS CLIP. Name a game (e.g. GTA 6) only if the clip itself shows it being \
+played or talks about it; a stream being "a GTA 6 stream" is NOT a reason to write GTA 6 when the \
+moment is just chatting, IRL, music or another topic. Misleading titles and tags get accounts \
+flagged on YouTube and TikTok.
+
 Return ONLY a JSON array, best clip first, each item:
 {{"start": "H:MM:SS", "end": "H:MM:SS",
   "peak": "H:MM:SS of the single funniest/loudest second inside the clip",
@@ -93,12 +99,14 @@ no emojis, e.g. 'Lacy did NOT expect this' or 'Clix finds the worst car in Vice 
   "hook_b": "a second hook in a DIFFERENT style (if hook is a statement, make this a \
 question or a curiosity gap, e.g. 'Why did Lacy just do this?'), same rules",
   "title": "YouTube title, max 70 chars: name the moment, include the streamer name \
-(and 'GTA 6' if it is GTA content), no story spoilers",
+(and 'GTA 6' only if the clip shows GTA 6 gameplay), no story spoilers",
+  "game": "the game played IN THIS CLIP, e.g. 'GTA 6', or '' if none (just chatting, IRL)",
   "comment": "a short, fun question to post as the first comment, max 12 words, \
 e.g. 'Who's watching the whole marathon?'",
   "caption": "80-150 characters, natural English for TikTok/Instagram search: \
-include the streamer name, 'GTA 6' and what happens (e.g. police chase, mission fail, \
-Vice City). End with a short question to get comments."}}
+include the streamer name and what happens (e.g. police chase, mission fail, a fan \
+encounter, a freestyle; name the game only if it is in the clip). End with a short question \
+to get comments."}}
 
 TRANSCRIPT:
 {transcript}"""
@@ -188,7 +196,7 @@ def winners_note():
 
 
 def pick_clips(transcript, cfg, credit, duration, window_start=0.0, n=None, hint="",
-               focus="while they are playing GTA 6"):
+               focus="(any game, IRL or just chatting)"):
     n = n or cfg["clips_per_vod"]
     hint = (f"\nIMPORTANT: this part of the stream is popular: {hint}. Find exactly "
             "that moment and cut it so it works on its own.") if hint else ""
@@ -197,8 +205,8 @@ def pick_clips(transcript, cfg, credit, duration, window_start=0.0, n=None, hint
                            max_s=cfg["clip_max_seconds"], transcript=transcript)
     if cfg.get("language") == "sr":
         prompt += ("\n\nIMPORTANT: this stream is in Serbian/Croatian/Bosnian and the clips are "
-                   "for a Balkan audience. It may be any game or just chatting, so ignore the "
-                   "'GTA 6' rules unless they really play GTA. Write hook, title, comment and "
+                   "for a Balkan audience. It may be any game or just chatting; name a "
+                   "game only if it is in the clip. Write hook, title, comment and "
                    "caption in Serbian latinica (no Cyrillic), natural Balkan slang, the way a "
                    "Balkan meme page would. Hook max 7 words and names the streamer, e.g. "
                    "'Delić nije očekivao ovo' or 'Ljatif izgubio živce'. What goes viral with this "

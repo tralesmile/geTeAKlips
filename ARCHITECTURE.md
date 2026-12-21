@@ -562,3 +562,8 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   bottom bar.
 - 21 Dec: Tutz and Stale (two of the most-watched Serbian Kick streamers) added to @marlog2; "Probe sources" now
   downloads only 30 seconds per page (with ffmpeg), so long stream recordings can't hang it.
+- 21 Dec: honest clip texts (owner: a Kai clip said "GTA 6" but wasn't GTA). The AI prompt (`analyze.py`) now names a
+  game only if the clip itself shows it and returns a `game` field; the default focus is "any game, IRL or just
+  chatting" (Dom keeps a GTA 6 focus for his campaign); the general `#gta6 #gtavi` tags go only on GTA clips
+  (`post.is_gta_clip`). Clips already queued get corrected titles/captions from `state/text_fixes.json` at posting
+  (queue files can't be edited from Claude sessions).

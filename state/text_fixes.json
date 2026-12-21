@@ -1,0 +1,55 @@
+{
+ "_about": "Corrected texts for clips already in the queue (posting applies them; queue files can't be edited from Claude sessions). Owner 21 Dec: no GTA 6 in titles when the clip isn't GTA.",
+ "clips": {
+  "20261220161947_02_dom_01a24e3d-9f18-716e-8c89-c676f483856f_0.mp4": {
+   "title": "Dom Mind Blown Learning Manga Secrets On Stream",
+   "caption": "Dom finds out the anime only covers 10 percent of the story while talking to chat. Did you know this already?",
+   "game": ""
+  },
+  "20261220161205_00_kaicenat_clip2750282683_36.mp4": {
+   "title": "Kai Cenat Goes Crazy On The Mic",
+   "caption": "Kai Cenat completely loses his mind on the mic live on stream. Is this his best freestyle ever?",
+   "game": ""
+  },
+  "20261221155412_00_kaicenat_v2964358650_6980.mp4": {
+   "title": "Kai Cenat Talks To A Fan's Mom Live",
+   "caption": "Kai Cenat runs into a dedicated fan and actually talks to his mom live on stream. What would you do in this situation?",
+   "game": ""
+  },
+  "20261220161947_05_dom_01a24e3d-9f18-716e-8c89-c676f483856f_0.mp4": {
+   "title": "Dom Addresses His Stream Haters",
+   "caption": "Dom gets real about online haters criticizing his grind. Have you ever dealt with this?",
+   "game": ""
+  },
+  "20261220124540_00_kaicenat_v2963591977_1600.mp4": {
+   "title": "Kai Cenat's Unhinged Reaction On Stream",
+   "caption": "Kai Cenat lets out a scream that shakes the whole stream. Did anyone else get jump scared by this reaction?",
+   "game": ""
+  },
+  "20261220161947_03_dom_01a24e3d-9f18-716e-8c89-c676f483856f_0.mp4": {
+   "title": "Dom Calls Out Chat's Wild Logic",
+   "caption": "Dom roasts a viewer for mixing religion and dark magic live on stream. Who was right here?",
+   "game": ""
+  },
+  "20261220161947_07_dom_01a24e3d-9f18-716e-8c89-c676f483856f_0.mp4": {
+   "title": "Dom Realizes Massive Anime Plot Mistake",
+   "caption": "Dom realizes he completely misunderstood the entire anime plot line while talking to chat. Did this confuse you too?",
+   "game": ""
+  },
+  "20261220161947_06_dom_01a24e3d-9f18-716e-8c89-c676f483856f_0.mp4": {
+   "title": "Dom Cancels His Custom Car Wrap Live",
+   "caption": "Dom gives his unfiltered review of an anime ending and cancels his car wrap. What car wrap would you pick?",
+   "game": ""
+  },
+  "20261220161947_04_dom_01a24e3d-9f18-716e-8c89-c676f483856f_0.mp4": {
+   "title": "Dom Discovers Heartbreaking Anime News",
+   "caption": "Dom reacts live on stream to discovering tragic anime news. What was your favorite arc?",
+   "game": ""
+  },
+  "20261220161947_01_dom_01a24e3d-9f18-716e-8c89-c676f483856f_0.mp4": {
+   "title": "Dom Checks His GTA 6 Game Progress Live",
+   "caption": "Dom checks his GTA 6 stream progress and gets completely stunned by chat updates. Are you hyped for the new release?",
+   "game": "GTA 6"
+  }
+ }
+}

@@ -81,16 +81,32 @@ def log_post(name, meta, resp, platforms, profile=None, user=None, extra_links=N
     POSTS_LOG.write_text(json.dumps(log[-400:], indent=1))
 
 
+def text_fix(name):
+    """Corrected title/caption for a queued clip (state/text_fixes.json), else {}."""
+    try:
+        return json.loads((ROOT / "state" / "text_fixes.json").read_text())["clips"].get(name, {})
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
+def is_gta_clip(meta):
+    """True when the clip itself is GTA: the AI's "game" field (new clips), else its own texts."""
+    if meta.get("game") is not None:
+        return "gta" in str(meta["game"]).lower()
+    return "gta" in " ".join(str(meta.get(k) or "") for k in ("title", "caption", "hook")).lower()
+
+
 def build_fields(meta, cfg, platforms=None, profile=None):
     streamer = next((x for x in cfg["streamers"] if x["name"] == meta.get("streamer")), {})
-    tags = " ".join(t for t in (streamer.get("hashtags", ""), cfg.get("hashtags", "")) if t)
+    # the general #gta6 tags only go on clips that really show GTA (misleading tags get accounts flagged)
+    tags = " ".join(t for t in (streamer.get("hashtags", ""), cfg.get("hashtags", "") if is_gta_clip(meta) else "") if t)
     if meta.get("tags") is not None:   # e.g. Pinkove Zvezde clips: their own hashtags
         tags = meta["tags"]
     credit = meta.get("credit", "")
     paid = bool(streamer.get("paid_partnership"))
     disclosure = "Paid partnership. " if paid else ""
     caption = f"{disclosure}{meta['caption']} 🎥 {credit}\n{tags}".strip()
-    title = meta["title"] or meta["hook"] or "GTA 6 moment"
+    title = meta["title"] or meta["hook"] or f"{credit} stream moment".strip()
     posting = cfg["posting"]
     fields = [("user", profile or streamer.get("profile") or posting.get("upload_post_user", "default")),
               # generic title = the X (Twitter) post text, max 280 characters
@@ -513,6 +529,7 @@ def post_one(profile, acct, cfg, assets, turns):
     if meta_name in names:
         run(["gh", "release", "download", QUEUE_TAG, "-p", meta_name, "-D", WORK, "--clobber"])
         meta.update(json.loads((WORK / meta_name).read_text()))
+    meta.update(text_fix(name))
     if acct.get("hashtags"):
         meta["tags"] = acct["hashtags"]
         # the AI sometimes writes another page's hashtags (#yugoslovenko) into the caption itself
@@ -666,6 +683,7 @@ def write_queue_index():
                 meta = json.loads((tmp / (n[:-4] + ".json")).read_text())
             except (OSError, ValueError):
                 meta = {}
+            meta.update(text_fix(n))
             jpg = n[:-4] + ".jpg"
             out.append({"name": n, "streamer": clip_streamer(n),
                         "thumb": f"https://github.com/{repo}/releases/download/queue/{jpg}"

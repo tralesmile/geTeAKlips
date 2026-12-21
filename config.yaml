@@ -15,7 +15,7 @@
 #            Leave null: the bot finds the facecam itself (face detection).
 #   credit:  shown on every clip and in captions.
 #   campaign / campaigns: Whop campaign page(s); the phone alert gets a button per campaign.
-#   focus:   what kind of moments to pick (default: "while they are playing GTA 6").
+#   focus:   what kind of moments to pick (default: "(any game, IRL or just chatting)").
 #   hashtags: extra hashtags for this streamer (campaign requirements).
 streamers:
   # GTA 6 launch marathons with Reach / Content Rewards pool campaigns on Whop.
@@ -76,6 +76,7 @@ streamers:
       - https://kick.com/dasgasd3m/videos/01a25922-1aa8-726a-9f23-872069ec5a20
     facecam: null
     credit: "Dom"
+    focus: "while he plays GTA 6 (GTA gameplay on screen; the campaign is about his GTA 6 streams)"
     hashtags: "#dasgasdom3"
     paid_partnership: true
   # ---- Balkan streamer moments TikTok (@marlog2, profile gta) ----
@@ -157,7 +158,7 @@ streamers:
     queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
     focus: "(GTA VI, Roblox, just chatting: funny fails, rage, arguments with chat, big wins or losses)"
     tag: ""
-    tags: "#tutz #balkan #srbija #kick #gta6 #smesno"
+    tags: "#tutz #balkan #srbija #kick #strim #smesno"
     notify: false
   - name: stale                 # 21 Dec (owner): Stale (straletkd), #2 most watched Serbian streamer, IRL / just chatting
     profile: gta
@@ -216,7 +217,7 @@ language: en
 llm_model: claude-sonnet-5-5
 
 
-hashtags: "#gta6 #gtavi"
+hashtags: "#gta6 #gtavi"        # added only to clips that really show GTA (post.py is_gta_clip)
 
 posting:
   # One Upload-Post profile per account set. Each streamer above says which
