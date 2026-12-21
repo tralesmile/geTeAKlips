@@ -1,5 +1,5 @@
 {
- "updated": 1797878016,
+ "updated": 1797880471,
  "clips": [
   {
    "name": "20261220111236_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
@@ -947,6 +947,71 @@
    "hook": "Zasto Tutz urla usred ove partije?",
    "title": "Tutz puko od besa zbog ubistva u igri",
    "caption": "Tutz se iznervirao usred strima jer ga protivnik odmah eliminise pre svih ostalih! Da li je ovo namesteno?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261221183322_00_stale_01a290b3-c430-7982-bea7-5e4b24198396_0.mp4",
+   "streamer": "stale",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221183322_00_stale_01a290b3-c430-7982-bea7-5e4b24198396_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221183322_00_stale_01a290b3-c430-7982-bea7-5e4b24198396_0.mp4",
+   "made_at": 1797878106,
+   "hook": "Strale preživio dramatičnu pljačku u garaži",
+   "title": "Strale otkrio detalje strašne pljačke i napada u garaži",
+   "caption": "Strale prepričava jezivu pljačku i napad u garaži usred noći. Da li ste vi imali slična iskustva u gradu?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261221183322_01_stale_01a290b3-c430-7982-bea7-5e4b24198396_0.mp4",
+   "streamer": "stale",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221183322_01_stale_01a290b3-c430-7982-bea7-5e4b24198396_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221183322_01_stale_01a290b3-c430-7982-bea7-5e4b24198396_0.mp4",
+   "made_at": 1797878217,
+   "hook": "Strale poludio zbog lika u spa centru",
+   "title": "Strale žestoko popizdio zbog skandala u spa centru",
+   "caption": "Strale totalno izgubio živce i poludio zbog skandala i likova u spa centru. Bolesno šta se dešava!",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261221184431_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221184431_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221184431_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
+   "made_at": 1797878759,
+   "hook": "Zašto Baka Prase toliko mrzi Tviter?",
+   "title": "Baka Prase izvređao ljude sa Tvitera",
+   "caption": "Baka Prase bez dlake na jeziku objasnio profil prosečnog korisnika Tvitera. Da li je u pravu?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261221184431_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221184431_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221184431_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
+   "made_at": 1797878846,
+   "hook": "Baka Prase napao sopstveni čet uživo",
+   "title": "Baka Prase poludeo zbog komentara u četu",
+   "caption": "Baka Prase izgoreo na lajvu jer se svi prave pametni u komentarima. Kako biste vi reagovali na ovo?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261221184431_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221184431_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221184431_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
+   "made_at": 1797878933,
+   "hook": "Da li je Baka Prase opet slagao?",
+   "title": "Baka Prase o prevari i lažnim pričama",
+   "caption": "Baka Prase objasnio zašto ljudi odbijaju da priznaju istinu i glume da sve znaju. Ko je u pravu?",
    "layout": "split",
    "duration": null
   }
