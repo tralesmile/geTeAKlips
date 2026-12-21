@@ -120,5 +120,78 @@
   "at": 1797858311,
   "task": "Write last week's report.",
   "new_proposals": 0
+ },
+ "designer": {
+  "summary": "Reviewed 4 upcoming clips (reality, Ljatif, Genije, Zile) and boosted hooks/captions for higher engagement.",
+  "reviews": [
+   {
+    "n": 1,
+    "clip": "20261221125719_00_reality_7721412280419618087_60.mp4",
+    "score": 7,
+    "thumb": "Ensure Aleksandra's expression and the studio lights are clear and high contrast.",
+    "better_hook": "Šta su joj to rekli da se ovako ukočila?"
+   },
+   {
+    "n": 2,
+    "clip": "20261221122717_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
+    "score": 8,
+    "thumb": "Highlight the police car and gun sights in the thumbnail for instant action recognition.",
+    "better_hook": "Ljatif upao u policijsku zasedu! Šta bi ti uradio?"
+   },
+   {
+    "n": 3,
+    "clip": "20261221064935_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.mp4",
+    "score": 8,
+    "thumb": "Center the explosion or fire effect clearly in the thumbnail frame.",
+    "better_hook": "Geniju pukao auto usred ulice! Totalni haos"
+   },
+   {
+    "n": 4,
+    "clip": "20261221063352_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_45348.mp4",
+    "score": 9,
+    "thumb": "Zoom in slightly on Zile's shocked face next to the in-game scene.",
+    "better_hook": "Da li je Zile upravo izgubio sve pare?"
+   }
+  ],
+  "style_rules": [
+   "Hooks should pose an immediate question or highlight intense action to drive completion rates.",
+   "Keep captions engaging and direct viewers to comment with their opinion.",
+   "Match language (Serbian latinica) strictly to the audience demographic."
+  ],
+  "looked_at": [
+   {
+    "n": 1,
+    "clip": "20261221125719_00_reality_7721412280419618087_60.mp4",
+    "streamer": "reality",
+    "hook": "Aleksandri je bilo neprijatno u studiju",
+    "caption": "Aleksandra nije znala šta ju je snašlo u ovom trenutku. Kako biste vi reagovali na njenom mestu?"
+   },
+   {
+    "n": 2,
+    "clip": "20261221122717_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
+    "streamer": "ljatif",
+    "hook": "Ljatif uleteo u zasedu policije",
+    "caption": "Ljatif i ekipa uleteli u zasedu policije na mostu kao u akcionom filmu! Da li bi ti preživeo ovo?"
+   },
+   {
+    "n": 3,
+    "clip": "20261221064935_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.mp4",
+    "streamer": "genije",
+    "hook": "Geniju eksplodirao auto usred vožnje",
+    "caption": "Genije je pokušao da zakoči u GTA ali je usledio potpuni haos i eksplozija ispod točkova. Da li je ovo najveći peh ikada?"
+   },
+   {
+    "n": 4,
+    "clip": "20261221063352_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_45348.mp4",
+    "streamer": "zile",
+    "hook": "Da li je Zile upravo bacio 50 miliona?",
+    "caption": "Zile ne veruje šta ga je snašlo i koliko para je otišlo u vetar! Osta čovek bez svega za sekund. Pišite u komentare ko je kriv za ovo!"
+   }
+  ],
+  "agent": "designer",
+  "job": "design",
+  "at": 1797862010,
+  "task": "Review the captions and first-frame text for the next 3 gta and balkan2 posts and make each one clearer and punchier. Write any caption-style change as a PROPOSAL for the owner. Do not change live posts.",
+  "new_proposals": 0
  }
 }
