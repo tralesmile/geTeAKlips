@@ -1,20 +1,5 @@
 [
  {
-  "name": "20261126112155_03_lacy_v2940760392_0.mp4",
-  "request_id": "889fa2c1067a4ab9b549cbc7372180cc",
-  "posted_at": 1795716697,
-  "streamer": "lacy",
-  "hook": "Lacy asks how a coach gets CTE",
-  "title": "Lacy Asks How a Coach Gets CTE Without Ever Getting Hit",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
   "name": "20261126161106_00_clix_clip3171933161_34.mp4",
   "request_id": "dc8b4c7d217245be86dfd06262355ba6",
   "posted_at": 1795716832,
@@ -6510,6 +6495,25 @@
   "recycled_from": null,
   "profile": "gta",
   "user": "gta",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261221133916_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.mp4",
+  "request_id": "6fac31c1d9f746faa82b067d7e00f196",
+  "posted_at": 1797869466,
+  "streamer": "zile",
+  "hook": "Zile ostao bez teksta zbog love",
+  "title": "Zile izgubio \u017eivce kad je vidio koliko je pukao",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "balkan2",
+  "user": "default",
   "direct": null,
   "links": {}
  }

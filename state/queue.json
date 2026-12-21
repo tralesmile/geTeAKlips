@@ -1,5 +1,5 @@
 {
- "updated": 1797866009,
+ "updated": 1797869548,
  "clips": [
   {
    "name": "20261220061541_r_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
@@ -730,19 +730,6 @@
    "duration": null
   },
   {
-   "name": "20261221133916_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221133916_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221133916_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.mp4",
-   "made_at": 1797860421,
-   "hook": "Zile ostao bez teksta zbog love",
-   "title": "Zile izgubio živce kad je vidio koliko je pukao",
-   "caption": "Zile totalno poludeo kad je vido kolko para je otišlo! Ko je ovdje lud? 😂 #zile #balkan #smijesno #uzivo",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261221133916_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221133916_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_39948.jpg",
@@ -832,6 +819,45 @@
    "caption": "Rudolf Mijačević je siguran u svoju pobedu na Supertalentu. Da li mislite da ima šanse za prolaz dalje?",
    "layout": "reality",
    "duration": 55
+  },
+  {
+   "name": "20261221155412_00_kaicenat_v2964358650_6980.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221155412_00_kaicenat_v2964358650_6980.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221155412_00_kaicenat_v2964358650_6980.mp4",
+   "made_at": 1797868585,
+   "hook": "How did Kai Cenat end up here?",
+   "title": "Kai Cenat talks to a fan's mom in GTA 6 stream",
+   "caption": "Kai Cenat runs into a dedicated fan and actually talks to his mom live on stream. What would you do in this situation?",
+   "layout": "irl",
+   "duration": null
+  },
+  {
+   "name": "20261221160538_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221160538_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221160538_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_0.mp4",
+   "made_at": 1797869209,
+   "hook": "Ljatif opljačkao celu banku, pa ovo",
+   "title": "Ljatif i pljačka cele banke: ovo niko nije očekivao",
+   "caption": "Ljatif nakon pljačke cele banke eksplodira od emocija u live-u. Ko je kriv za ovo? Napiši u komentar!",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261221160538_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221160538_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221160538_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_0.mp4",
+   "made_at": 1797869372,
+   "hook": "Zašto Ljatif viče na engleskom na sve?",
+   "title": "Ljatif preklinje igrače na engleskom usred akcije",
+   "caption": "Ljatif u panici moli strance na engleskom da ga puste na miru, totalni haos na live-u. Šta bi ti uradio?",
+   "layout": "split",
+   "duration": null
   }
  ]
 }
