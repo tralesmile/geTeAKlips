@@ -22,10 +22,10 @@
   },
   "analyst": {
    "runs": 2,
-   "state": "done",
-   "task": "Review the performance of Ljatif dispute hooks and check why Kai TikTok views dropped to a median of 225.",
+   "state": "working",
+   "task": "Compare viewer retention on Mire botting clips versus Ljatif debt drama to isolate our strongest controversy angle.",
    "job": "analyze",
-   "started_at": 1797844165,
+   "started_at": 1797859651,
    "finished_at": 1797844169,
    "last_ok": 1797844169,
    "summary": "Ljatif drama drives strong TikTok views while Kai TikTok views sit at a 225 median due to platform fatigue."
@@ -96,8 +96,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 58; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1797859576,
+ "current": "analyst",
+ "updated": 1797859651,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
