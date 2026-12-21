@@ -118,15 +118,16 @@ def push(message):
     if not (os.environ.get("GITHUB_ACTIONS") or os.environ.get("AGENTS_PUSH") == "1"):
         return
     git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, timeout=120)
-    git("add", "state/agents", "studio.json", "state/errors.json")
+    git("add", "state/agents", "state/history", "studio.json", "state/errors.json")
     if git("diff", "--cached", "--quiet").returncode == 0:
         return
     git("commit", "-m", message)
     for i in range(5):
-        if git("pull", "--rebase", "-X", "theirs").returncode == 0 and git("push").returncode == 0:
+        if git("pull", "--rebase", "--autostash", "-X", "theirs").returncode == 0 and git("push").returncode == 0:
             return
+        git("rebase", "--abort")
         time.sleep(5 * (i + 1))
-    print("[agents] push failed", file=sys.stderr)
+    print("[agents] push failed (the workflow's last step saves everything anyway)", file=sys.stderr)
 
 
 # ---------------------------------------------------------------- AI

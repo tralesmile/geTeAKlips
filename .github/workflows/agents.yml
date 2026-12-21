@@ -55,4 +55,4 @@ jobs:
         if: always()
         run: |
           git add state/ studio.json
-          git diff --cached --quiet || (git commit -m "AI agents" && for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*7)); done)
+          git diff --cached --quiet || (git commit -m "AI agents" && for i in 1 2 3 4; do git pull --rebase --autostash -X theirs && git push && break; sleep $((i*7)); done)
