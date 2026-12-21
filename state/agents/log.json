@@ -616,5 +616,11 @@
   "agent": "analyst",
   "kind": "done",
   "text": "Mire outperforms Ljatif on GTA TikTok, data is thin, and stream dispute keyword filtering is a solid idea."
+ },
+ {
+  "at": 1797860470,
+  "agent": "researcher",
+  "kind": "start",
+  "text": "research: Run after the Gemini quota resets, not in the afternoon. Find 5 current Balkan streamer disputes (not reality-show footage) that fit our 'tangible argument' pattern. Also find 2 Baka Prase angles, since that account has no clips. Give a source for each and mark anything you could not verify."
  }
 ]
