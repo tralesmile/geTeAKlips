@@ -384,7 +384,15 @@ Tabs:
 - **Queue** — waiting clips with thumbnails; approve, post now, share/copy caption (manual TikTok), delete.
 - **Schedule** — per slot: times, platforms, pause, approval mode, auto times, suggested times.
 - **Posts** — filters by days/account/platform/streamer/views, sort, search.
-- **Insights & AI** — Ask AI (via API `/ai`), analyze a video, AI reports, hook A/B, radar link.
+- **Chat** (`docs/chat.js`, bottom bar "Chat"; Posts moved to "More") — ask about the data and give commands.
+  The AI (model picked in **⚙ Admin**) calls tools: *look* tools read what the page loaded (overview, posts, queue,
+  problems, AI team, job runs, settings); *action* tools: post now, start a job (make clips, Pink, meme, tip,
+  reality, stats, key check, radar, dry-run post, run an agent), switches, pause/resume a slot, posting times,
+  approve/reject suggestions, ask an agent. Each action has a permission in Admin: "Do it", "Ask me first" (a
+  Do it / Cancel card) or "Never". No tool can delete clips or touch keys, secrets or connected accounts. Admin
+  also holds the owner's rules (added to every request), a daily message limit and the actions history.
+  Settings changes go through `saveStudio()` like any other edit. The conversation is kept in the browser.
+- **Insights & AI** — analyze a video, AI reports, hook A/B, radar link (the old Ask AI box now points to Chat).
 - **Accounts** — connected Instagram/YouTube accounts, Connect buttons, "What goes where" (writes `studio.direct`).
 - **Integrations** — every integration with status, where its keys live, links; who can sign in; streamers editor
   (+ add streamer); slot names and Upload-Post profiles; AI settings; clip settings; raw `config.yaml` editor.
@@ -405,13 +413,15 @@ Edits made in the website take effect at the next run of each job.
 | `/bot/accounts`, `/bot/token/:id` | For the bot (header `X-Bot-Secret` = `CS_SECRET`): fresh tokens (refreshes Google tokens). |
 | `/keys` (GET/PUT) | Gemini keys and a GitHub token saved from the app (stored in KV, never returned). |
 | `/ai` | Ask AI through all Gemini keys (KV + GitHub secrets), rotating on quota; models from the request. |
+| `/chat` | Chat tab: one model call with the page's tools; adds the owner's rules; picks the model from Chat admin (Gemini keys rotate; with "backup" on: the other Gemini models, Claude last / Gemini after Claude); counts the daily limit. |
+| `/chat/settings` (GET/PUT), `/chat/log` (GET/POST) | Chat admin: model, backup, rules, daily limit (max 700, KV write limit), permissions; actions history (last 150). |
 | `/bot/live` | AI agents report what they're doing (POST, `X-Bot-Secret`); kept in the Durable Object `LiveBoard`. |
 | `/live` | The live board for the AI team page (signed in). |
 | `/bot/image` | Free AI picture (Workers AI FLUX schnell, 1024×1024) for animated videos (header `X-Bot-Secret`). |
 | `/status` | What the API has configured (booleans, ids, callback URLs, users). |
 | `/users` (PUT) | Who may sign in (KV list added to `ALLOWED_USERS`). |
 
-KV namespace `TOKENS`: `acct:<id>` (connected accounts), `cfg:gemini`, `cfg:github`, `cfg:users`, `cfg:timer` (last timer start).
+KV namespace `TOKENS`: `acct:<id>` (connected accounts), `cfg:gemini`, `cfg:github`, `cfg:users`, `cfg:timer` (last timer start), `cfg:chat` (Chat admin), `cfg:chatlog` (chat actions), `chat:n:<day>` (chat messages used).
 Vars in `worker/wrangler.toml`: `REPO`, `APP_URL`, `ALLOWED_USERS`, `IG_APP_ID`, `IG_CONFIG_ID`.
 Two crons (must match `worker/wrangler.toml`): daily 03:17 UTC refreshes old-style Instagram tokens; hourly at :08 is the
 posting timer (§4), which uses the same GitHub token as `/gh`.
@@ -438,7 +448,7 @@ Values are never shown anywhere; Clip Studio → Integrations shows set / missin
 |---|---|
 | `UPLOAD_POST_API_KEY` | Upload-Post posting + analytics |
 | `GEMINI_API_KEYS` (and/or `GEMINI_API_KEY`, `_2`, `_3`) | AI (free tier) |
-| `ANTHROPIC_API_KEY` | Backup AI |
+| `ANTHROPIC_API_KEY` | Backup AI; also given to the API by `worker.yml` for Claude in the Chat tab |
 | `YTDLP_COOKIES` | YouTube downloads (Netscape cookies; YouTube blocks GitHub anyway) |
 | `NTFY_TOPIC`, `ALERT_EMAIL` | Phone push / email |
 | `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` | Deploying the API |
@@ -539,3 +549,6 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   (`common.alert`, switch `alerts`, max once per key per day, `state/alerts.json`): missed or failed post, an AI job
   failing 3×, new suggestions waiting. Approved builds are built by the daily Claude task "Clipper: daily health
   check + fixes" (one a day).
+- 21 Dec: Chat tab: an AI chat that answers from the live data and does things (jobs, switches, pause, times,
+  suggestions, ask an agent) with per-action permissions, the owner's rules, model choice (free Gemini by default,
+  Claude optional), daily limit and history in **⚙ Admin** (API `/chat`, `/chat/settings`, `/chat/log`).

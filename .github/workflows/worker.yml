@@ -51,6 +51,7 @@ jobs:
           IG_CONFIG_ID: ${{ secrets.IG_CONFIG_ID }}
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_KEYS: ${{ secrets.GEMINI_API_KEYS }} ${{ secrets.GEMINI_API_KEY }} ${{ secrets.GEMINI_API_KEY_2 }} ${{ secrets.GEMINI_API_KEY_3 }}
         run: |
           put() { [ -n "$2" ] && printf '%s' "$2" | wrangler secret put "$1" > /dev/null && echo "set $1" || echo "missing $1"; }
@@ -59,6 +60,7 @@ jobs:
           put IG_APP_SECRET "$IG_APP_SECRET"
           put GOOGLE_CLIENT_ID "$GOOGLE_CLIENT_ID"; put GOOGLE_CLIENT_SECRET "$GOOGLE_CLIENT_SECRET"
           put GEMINI_KEYS "$(echo $GEMINI_KEYS | xargs)"
+          put ANTHROPIC_API_KEY "$ANTHROPIC_API_KEY"      # Claude for the Chat tab (only if you pick it, or as backup)
       - name: Tell the website where the API is
         run: |
           url=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' worker/deploy.log | head -1)

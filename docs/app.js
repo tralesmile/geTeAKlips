@@ -543,8 +543,7 @@ views.insights = () => {
   const reps = [...(S.data.reports || [])].reverse(), an = [...(S.data.analyses || [])].reverse();
   return `<h1>Insights</h1><div class="sub">AI reports every Monday and Thursday, video breakdowns and questions.</div>
   <h2>Ask AI about your accounts</h2>
-  <div class="card"><div id="chat" class="list" style="max-height:420px;overflow:auto">${(S.chat || []).map(m => `<div class="item" style="display:block"><b>${m.role === "user" ? "You" : "AI"}</b><div style="font-size:14px">${m.role === "user" ? esc(m.text) : md(m.text)}</div></div>`).join("")}</div>
-    <div class="row" style="margin-top:8px"><input id="ask" placeholder="e.g. Which streamer should I post more of?" style="flex:1;min-width:200px" onkeydown="if(event.key==='Enter')askAI()"><button class="primary" onclick="askAI()">Ask</button></div></div>
+  <div class="card"><b>The chat moved to its own tab</b><div class="muted" style="font-size:13px;margin:6px 0">It can now look at all your data and also do things (start jobs, pause slots, approve suggestions) after you confirm.</div><a href="#chat"><button class="small primary">Open Chat →</button></a></div>
   <h2>Analyze a video</h2>
   <div class="card"><div class="grid" style="gap:8px"><input id="vurl" placeholder="YouTube / TikTok / Instagram link"><input id="vq" placeholder="Question (optional): why did this go viral?">
     <div><button class="primary" onclick="analyzeVideo()">Analyze</button> <span class="muted" style="font-size:13px">Takes 1–3 minutes; result appears below.</span></div></div>
@@ -627,14 +626,14 @@ window.askAI = async () => {
 };
 
 /* ---------- router ---------- */
-const TITLES = { reports: "Reports", agents: "AI team", overview: "Overview", queue: "Queue", schedule: "Schedule", posts: "Posts", insights: "Insights & AI", accounts: "Accounts", setup: "Integrations", settings: "Control" };
+const TITLES = { chat: "Chat", reports: "Reports", agents: "AI team", overview: "Overview", queue: "Queue", schedule: "Schedule", posts: "Posts", insights: "Insights & AI", accounts: "Accounts", setup: "Integrations", settings: "Control" };
 window.toggleMore = open => { const sh = $("#sheet"); sh.classList.toggle("open", open ?? !sh.classList.contains("open")); };
 function render() {
   if (S.apiUrl && !S.session) { document.body.classList.add("out"); $("#view").innerHTML = loginScreen(); return; }
   document.body.classList.remove("out");
   const tab = (location.hash || "#overview").slice(1).split("&")[0];
   document.querySelectorAll(".tab[data-tab]").forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
-  $("#morebtn").classList.toggle("on", ["insights", "accounts", "setup", "settings", "schedule", "reports"].includes(tab));
+  $("#morebtn").classList.toggle("on", ["insights", "accounts", "setup", "settings", "schedule", "reports", "posts"].includes(tab));
   $("#mtitle").textContent = TITLES[tab] || "Clip Studio";
   const me = S.me ? `<img src="${esc(S.me.avatar)}" alt=""><span>@${esc(S.me.user)}</span><button class="small ghost" onclick="logout()">Sign out</button>` : "";
   $("#me").innerHTML = me; $("#mme").innerHTML = S.me ? `<img src="${esc(S.me.avatar)}" alt="@${esc(S.me.user)}">` : "";

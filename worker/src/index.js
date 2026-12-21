@@ -105,6 +105,80 @@ async function askGemini(env, body) {
   return json({ error: "All Gemini keys are out of quota or invalid" }, 502);
 }
 
+/* ---------- Chat (docs/chat.js): AI that answers about the data and proposes actions ----------
+ * The browser runs the tools (it already has the data and does the GitHub saves); this part only
+ * calls the model the owner picked in Chat admin, adds his rules, and keeps a daily limit.
+ * Settings live in KV cfg:chat (private, instant); the action history in KV cfg:chatlog. */
+const CHAT_DEFAULTS = { model: "gemini-3.8-flash", backup: true, rules: "", daily_limit: 300, perms: {} };
+const CHAT_MODELS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "claude-haiku-5-5", "claude-sonnet-5-5", "claude-opus-5-5"];
+async function chatSettings(env) { return Object.assign({}, CHAT_DEFAULTS, (await env.TOKENS.get("cfg:chat", "json")) || {}); }
+const skopjeDay = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Skopje" }).format(new Date());
+async function chatGemini(env, model, body) {
+  let last = "no Gemini key";
+  for (const key of await geminiKeys(env)) {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+      { method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key }, body: JSON.stringify(body) });
+    if (r.ok) {
+      const d = await r.json(), parts = (d.candidates?.[0]?.content?.parts || []).filter(p => !p.thought);
+      if (parts.length) return { parts };
+      last = "empty answer (" + (d.candidates?.[0]?.finishReason || d.promptFeedback?.blockReason || "?") + ")"; break;
+    }
+    last = `Gemini ${r.status}: ${(await r.text()).slice(0, 200)}`;
+    if (r.status === 429 || r.status === 403 || (r.status === 400 && /api.key/i.test(last))) continue;   // quota / bad key: next key
+    break;                                                                                                 // real problem: next model
+  }
+  return { error: last };
+}
+async function chatClaude(env, model, sys, contents, decls) {
+  if (!env.ANTHROPIC_API_KEY) return { error: "no Claude key on the server" };
+  const messages = [];
+  for (const c of contents) {
+    const role = c.role === "model" ? "assistant" : "user", content = [];
+    for (const p of c.parts || []) {
+      if (p.text) content.push({ type: "text", text: p.text });
+      if (p.functionCall) content.push({ type: "tool_use", id: p.functionCall.id, name: p.functionCall.name, input: p.functionCall.args || {} });
+      if (p.functionResponse) content.push({ type: "tool_result", tool_use_id: p.functionResponse.id, content: JSON.stringify(p.functionResponse.response).slice(0, 60000) });
+    }
+    if (!content.length) continue;
+    if (messages.length && messages.at(-1).role === role) messages.at(-1).content.push(...content); else messages.push({ role, content });
+  }
+  const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
+    headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+    body: JSON.stringify({ model, max_tokens: 4000, system: sys, messages,
+      tools: decls.map(d => ({ name: d.name, description: d.description, input_schema: d.parameters || { type: "object", properties: {} } })) }) });
+  if (!r.ok) return { error: `Claude ${r.status}: ${(await r.text()).slice(0, 200)}` };
+  const d = await r.json(), parts = [];
+  for (const b of d.content || []) {
+    if (b.type === "text" && b.text) parts.push({ text: b.text });
+    if (b.type === "tool_use") parts.push({ functionCall: { id: b.id, name: b.name, args: b.input || {} } });
+  }
+  return parts.length ? { parts } : { error: "empty Claude answer" };
+}
+async function chat(env, b) {
+  const cfg = await chatSettings(env), day = skopjeDay(), ck = `chat:n:${day}`;
+  const used = Number(await env.TOKENS.get(ck) || 0);
+  if (used >= cfg.daily_limit) return json({ error: `Daily chat limit reached (${cfg.daily_limit}). Raise it in Chat admin.` }, 429);
+  await env.TOKENS.put(ck, String(used + 1), { expirationTtl: 172800 });
+  const decls = Array.isArray(b.tools) ? b.tools : [], contents = Array.isArray(b.contents) ? b.contents.slice(-60) : [];
+  const sys = String(b.system || "") + (cfg.rules.trim() ? "\n\nTHE OWNER'S RULES (always follow them):\n" + cfg.rules.trim() : "");
+  const isClaude = m => m.startsWith("claude");
+  let order = [cfg.model];
+  if (cfg.backup) order = isClaude(cfg.model) ? [cfg.model, "gemini-3.8-flash", "gemini-3.6-flash"]
+    : [...new Set([cfg.model, ...CHAT_MODELS.filter(m => !isClaude(m))]), "claude-sonnet-5-5"];
+  const errors = [];
+  for (const model of order) {
+    // a tool call written by Claude (backup) has no Gemini signature: Gemini accepts this placeholder
+    const gContents = contents.map(c => c.role !== "model" ? c : { ...c, parts: (c.parts || []).map(p =>
+      p.functionCall && !p.thoughtSignature ? { ...p, thoughtSignature: "skip_thought_signature_validator" } : p) });
+    const r = isClaude(model) ? await chatClaude(env, model, sys, contents, decls)
+      : await chatGemini(env, model, { systemInstruction: { parts: [{ text: sys }] }, contents: gContents,
+          ...(decls.length ? { tools: [{ functionDeclarations: decls }] } : {}) });
+    if (r.parts) return json({ parts: r.parts, model, used: used + 1, limit: cfg.daily_limit });
+    errors.push(`${model}: ${r.error}`);
+  }
+  return json({ error: "No AI answered. " + errors.join(" | ").slice(0, 600) }, 502);
+}
+
 async function freshToken(env, id) {
   const a = await env.TOKENS.get(`acct:${id}`, "json");
   if (!a) return null;
@@ -285,6 +359,28 @@ async function handle(req, env) {
     return json({ ok: true, users: await allowedUsers(env) });
   }
   if (path === "/ai" && req.method === "POST") return askGemini(env, await req.json());
+  if (path === "/chat" && req.method === "POST") return chat(env, await req.json());
+  if (path === "/chat/settings" && req.method === "GET")
+    return json({ ...(await chatSettings(env)), models: CHAT_MODELS, claude: !!env.ANTHROPIC_API_KEY, used: Number(await env.TOKENS.get(`chat:n:${skopjeDay()}`) || 0) });
+  if (path === "/chat/settings" && req.method === "PUT") {
+    const b = await req.json(), cur = await chatSettings(env);
+    if (b.model !== undefined && CHAT_MODELS.includes(b.model)) cur.model = b.model;
+    if (b.backup !== undefined) cur.backup = !!b.backup;
+    if (b.rules !== undefined) cur.rules = String(b.rules).slice(0, 4000);
+    if (b.daily_limit !== undefined) cur.daily_limit = Math.max(10, Math.min(700, Number(b.daily_limit) || 300));
+    if (b.perms && typeof b.perms === "object")
+      for (const [k, v] of Object.entries(b.perms)) if (/^[a-z_]+$/.test(k) && ["auto", "confirm", "off"].includes(v)) cur.perms[k] = v;
+    await env.TOKENS.put("cfg:chat", JSON.stringify(cur));
+    return json({ ok: true, ...cur });
+  }
+  if (path === "/chat/log" && req.method === "GET") return json((await env.TOKENS.get("cfg:chatlog", "json")) || []);
+  if (path === "/chat/log" && req.method === "POST") {      // one line per action the chat ran (or you cancelled)
+    const b = await req.json(), list = (await env.TOKENS.get("cfg:chatlog", "json")) || [];
+    list.push({ at: Math.floor(Date.now() / 1000), user: s.user, action: String(b.action || "").slice(0, 40),
+      what: String(b.what || "").slice(0, 300), result: String(b.result || "").slice(0, 300) });
+    await env.TOKENS.put("cfg:chatlog", JSON.stringify(list.slice(-150)));
+    return json({ ok: true });
+  }
   if (path.startsWith("/gh/")) {
     const ghPath = path.slice(4) + url.search;
     if (!ghPath.startsWith(`repos/${env.REPO}/`)) return json({ error: "only this repo" }, 403);
