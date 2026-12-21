@@ -8,7 +8,10 @@
   "$5,000 passive income every single month / 1 million loyal YouTube subscribers",
   "Free access to every video game forever / Instantly reach top rank in any game",
   "Unlimited blazing fast Wi-Fi everywhere / All your device batteries never die",
-  "Teleport anywhere once a day / Rewind time by 5 minutes once a day"
+  "Teleport anywhere once a day / Rewind time by 5 minutes once a day",
+  "Pass every exam and interview effortlessly / Never experience burnout or fatigue again",
+  "Unlimited in-game currency in every game / Front-row VIP tickets to any live event",
+  "Spawn your favorite fresh meal on demand / Never clean, do laundry, or dishes again"
  ],
  "story_used_sr": [
   "punac slava laž"
@@ -28,16 +31,18 @@
   "balkanski humor auto",
   "balkanska nova godina"
  ],
- "toon_turn_carczarr_auto": 2,
+ "toon_turn_carczarr_auto": 3,
  "toon_used_auto": [
   "Golf 2 legenda",
-  "Legenda Zastava 101"
+  "Legenda Zastava 101",
+  "Legenda Mercedes W124"
  ],
- "toon_turn_yugo_toons": 5,
+ "toon_turn_yugo_toons": 6,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
-  "yugo-grejac"
+  "yugo-grejac",
+  "vatrogasci"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
