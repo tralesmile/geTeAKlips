@@ -93,9 +93,13 @@ def live(agent, **fields):
         return
     try:
         from .direct import api_url
-        requests.post(f"{api_url()}/bot/live", headers={"X-Bot-Secret": secret}, timeout=4,
-                      json=dict(fields, agent=agent))
-    except Exception:
+        r = requests.post(f"{api_url()}/bot/live", headers={"X-Bot-Secret": secret}, timeout=4,
+                          json=dict(fields, agent=agent))
+        if not getattr(live, "said", False):          # one line in the run log: is the live board reachable?
+            live.said = True
+            print(f"[agents] live board: {r.status_code} {r.text[:60]}")
+    except Exception as e:
+        print(f"[agents] live board unreachable, page shows saved status only: {type(e).__name__}")
         _live_off = True
 
 
