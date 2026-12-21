@@ -634,5 +634,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "Reviewed 4 upcoming clips (reality, Ljatif, Genije, Zile) and boosted hooks/captions for higher engagement."
+ },
+ {
+  "at": 1797862011,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]
