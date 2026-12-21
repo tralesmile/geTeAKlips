@@ -242,7 +242,7 @@ Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedul
   settings patches are turned into ideas. Pending ones expire after 10 days; at most 20 wait.
 - **Files** (state/agents/): `status.json` (state/task/summary per agent, `current`, `done_today`), `log.json`
   (activity, last 300), `latest.json` (newest output per agent), `days/<date>.json` (kept 14 days), `plan.json`,
-  `brief.json`, `proposals.json`, `ideas.json`, `digest.json`.
+  `brief.json`, `proposals.json`, `ideas.json`, `digest.json` (also followers and a short audience summary per account from §4d, so the Analyst describes the real audience).
 - **Website:** `docs/agents.js` (tab "AI team" / bottom bar "Team"): working-now strip, daily brief, plan,
   proposals with Approve/Reject, team cards (status, task, last result, next run, See work, Run now), timeline,
   activity, idea bank. Refreshes every minute. Overview shows a one-line team strip.

@@ -1,6 +1,6 @@
 {
- "made_at": 1797858042,
- "made_local": "2026-12-21 14:00",
+ "made_at": 1797858219,
+ "made_local": "2026-12-21 14:03",
  "totals": {
   "views_7d": 90556,
   "posts_7d": 139,
@@ -944,5 +944,130 @@
    "vods_7d": 6
   }
  ],
- "audience_notes": []
+ "audience_notes": [],
+ "followers": {
+  "carczarr YouTube": {
+   "followers": 85,
+   "views_30d": 208,
+   "change_7d": null
+  },
+  "carczarr IG": {
+   "followers": 702,
+   "views_30d": 32633,
+   "change_7d": null
+  },
+  "carczarr TikTok": {
+   "followers": 9,
+   "views_30d": 10562,
+   "change_7d": null
+  },
+  "MaloGaze TikTok": {
+   "followers": 5,
+   "views_30d": 3130,
+   "change_7d": null
+  },
+  "MaloGaze YouTube": {
+   "followers": 4,
+   "views_30d": 13403,
+   "change_7d": null
+  },
+  "@tipsterko IG": {
+   "followers": 52,
+   "views_30d": 379,
+   "change_7d": null
+  },
+  "@marlog2 TikTok": {
+   "followers": 38,
+   "views_30d": 37929,
+   "change_7d": null
+  },
+  "MaliGangster TikTok": {
+   "followers": 0,
+   "views_30d": 0,
+   "change_7d": null
+  },
+  "yugoslovenko IG": {
+   "followers": 1628,
+   "views_30d": 36535,
+   "change_7d": null
+  },
+  "Reality YouTube": {
+   "followers": 39,
+   "views_30d": 8,
+   "change_7d": null
+  },
+  "Biciklom TikTok": {
+   "followers": 29,
+   "views_30d": 4284,
+   "change_7d": null
+  }
+ },
+ "audience": {
+  "carczarr IG": {
+   "countries": [
+    "US 33%",
+    "RS 9%",
+    "BR 6%"
+   ],
+   "ages": [
+    "25-34 34%",
+    "18-24 33%",
+    "35-44 15%"
+   ],
+   "gender": [
+    "M 64%",
+    "U 27%",
+    "F 9%"
+   ]
+  },
+  "carczarr TikTok": {
+   "online_peak": [
+    "22:00",
+    "21:00",
+    "23:00",
+    "11:00"
+   ]
+  },
+  "MaloGaze TikTok": {
+   "online_peak": [
+    "19:00",
+    "20:00",
+    "16:00",
+    "10:00"
+   ]
+  },
+  "@marlog2 TikTok": {
+   "online_peak": [
+    "20:00",
+    "14:00",
+    "13:00",
+    "19:00"
+   ]
+  },
+  "yugoslovenko IG": {
+   "countries": [
+    "RS 39%",
+    "HR 12%",
+    "BA 8%"
+   ],
+   "ages": [
+    "35-44 28%",
+    "45-54 25%",
+    "25-34 18%"
+   ],
+   "gender": [
+    "M 60%",
+    "F 28%",
+    "U 12%"
+   ]
+  },
+  "Biciklom TikTok": {
+   "online_peak": [
+    "23:00",
+    "22:00",
+    "00:00",
+    "21:00"
+   ]
+  }
+ }
 }

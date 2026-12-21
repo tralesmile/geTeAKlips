@@ -89,6 +89,16 @@ window.rpReload = async () => { RP.data = null; await rpEnsure(); };
 /* ---------- pages ---------- */
 const RPV = {};
 
+function platformSeries() {          // 30 days of daily views/reach per account, straight from the platforms
+  const A = RP.data.audience, keys = accKeys().filter(k => (A[k]?.timeseries?.points || []).some(p => +p.value));
+  if (!keys.length) return "";
+  const dates = [...new Set(keys.flatMap(k => A[k].timeseries.points.map(p => p.date)))].sort();
+  const val = (k, d) => { const p = A[k].timeseries.points.find(x => x.date === d); return p ? +p.value : null; };
+  const totals = keys.map(k => ({ k, t: tot(A[k].timeseries.points.map(p => +p.value)) })).sort((a, b) => b.t - a.t);
+  return `<h2>Daily views / reach per account (30 days, from the platforms)</h2><div class="card">${lineChart(totals.slice(0, 8).map(x => ({ name: accName(x.k) + (A[x.k].timeseries.metric === "reach" ? " (reach)" : ""), values: dates.map(d => val(x.k, d)) })), dates)}
+    <details><summary class="muted">30-day totals</summary>${bars(totals.map(x => ({ label: esc(accName(x.k)), value: x.t, sub: A[x.k].timeseries.metric })))}</details></div>`;
+}
+
 RPV.growth = () => {
   const D = RP.data, days = D.daily.slice(-90), labels = days.map(d => d.date);
   const last = days[days.length - 1] || {}, wk = days[days.length - 8], mo = days[days.length - 31];
@@ -106,6 +116,7 @@ RPV.growth = () => {
   </div>
   <h2>Views per day ${periodPicker()}</h2><div class="card">${lineChart([{ name: "views", values: vDays.map(d => byDay[d]) }], vDays)}
     <div class="muted" style="font-size:12px;margin-top:6px">Views that posts made on each day have got so far.</div></div>
+  ${platformSeries()}
   <h2>Followers per account</h2><div class="card">${lineChart(keys.map(k => ({ name: accName(k), values: days.map(d => (d.accounts || {})[k]?.followers ?? null) })), labels)}</div>
   <h2>Followers table</h2><div class="card">${table("followers", [["name", "Account"], ["now", "Followers", fmt], ["d1", "1 day", v => v == null ? "—" : (v >= 0 ? "+" : "") + v], ["d7", "7 days", v => v == null ? "—" : (v >= 0 ? "+" : "") + v], ["d30", "30 days", v => v == null ? "—" : (v >= 0 ? "+" : "") + v], ["views", "Profile views (30 d)", fmt]],
     accKeys().map(k => { const f = d => d ? (d.accounts || {})[k]?.followers : null, n = f(last); const diff = d => n != null && f(d) != null ? n - f(d) : null;
@@ -233,12 +244,14 @@ RPV.audience = () => {
   return `<div class="muted" style="font-size:13px;margin-bottom:8px">Who watches each account. TikTok comes from Upload-Post's audience data, Instagram from follower demographics (needs 100+ followers), YouTube adds watch time. Updated every evening and morning.</div>
   <div class="grid cards">${keys.map(k => { const a = A[k] || {}, f = a.followers || {}, m = (RP.data.daily[RP.data.daily.length - 1]?.accounts || {})[k] || {};
     const fd = (a.followers_daily || []).filter(x => x.new != null || x.lost != null).slice(-14);
-    const has = (a.countries || []).length || Object.values(f).some(v => Object.keys(v || {}).length) || m.watch_min != null;
+    const g = f.gender ? Object.fromEntries(Object.entries(f.gender).map(([k, v]) => [{ F: "Female", M: "Male", U: "Unknown" }[k] || k, v])) : null;
+    const has = (a.countries || []).length || Object.values(f).some(v => Object.keys(v || {}).length) || (a.online_hours || []).some(h => +h.followers_online);
     return `<div class="card"><div class="spread"><b>${esc(accName(k))}</b>${a.updated ? `<span class="muted" style="font-size:12px">${ago(a.updated)}</span>` : ""}</div>
     ${m.watch_min != null ? `<div style="font-size:13px;margin:6px 0">⏱ ${fmt(m.watch_min)} min watched · avg ${m.avg_view_s ?? "—"} s per view</div>` : ""}
     ${has ? `<div class="grid" style="gap:10px;margin-top:8px">${demo("Countries", a.countries, "country")}${demo("Age", a.ages, "age")}${demo("Gender", a.genders, "gender")}
-      ${demo("Countries", f.country)}${demo("Age", f.age)}${demo("Gender", f.gender)}${demo("Cities", (a.cities || []).length ? a.cities : f.city, "city")}</div>` : '<p class="muted" style="font-size:13px">No audience data yet.</p>'}
-    ${fd.length ? `<div style="font-size:13px;margin-top:8px"><b>Followers gained / lost (14 days)</b><div class="muted">${fd.map(x => `${x.date.slice(5)}: +${x.new ?? 0}/−${x.lost ?? 0}`).join(" · ")}</div></div>` : ""}
+      ${demo("Countries", f.country)}${demo("Age", f.age)}${demo("Gender", g)}${demo("Cities", (a.cities || []).length ? a.cities : f.city, "city")}</div>` : '<p class="muted" style="font-size:13px">No audience data yet.</p>'}
+    ${(a.online_hours || []).some(h => +h.followers_online) ? `<div style="margin-top:8px"><b style="font-size:13px">When followers are online (hour)</b>${bars([...a.online_hours].sort((x, y) => y.followers_online - x.followers_online).slice(0, 6).map(h => ({ label: String(h.hour).padStart(2, "0") + ":00", value: +h.followers_online })), { color: 4 })}</div>` : ""}
+    ${fd.some(x => x.new || x.lost) ? `<div style="font-size:13px;margin-top:8px"><b>Followers gained / lost (14 days)</b><div class="muted">${fd.map(x => `${x.date.slice(5)}: +${x.new ?? 0}/−${x.lost ?? 0}`).join(" · ")}</div></div>` : ""}
     <textarea placeholder="Your notes about this audience (what you see in the app, comments …)" style="margin-top:8px;width:100%" rows="2" onchange="rpNote('${k}',this.value)">${esc(notes[k] || "")}</textarea></div>`; }).join("")}</div>`;
 };
 window.rpNote = async (k, v) => { if (!needToken()) return; const st = S.data.studio; st.audience_notes = Object.assign({}, st.audience_notes || {}, { [k]: v }); await saveStudio(); };

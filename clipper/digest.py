@@ -60,6 +60,37 @@ def by_key(posts, since, keyfn):
             sorted(acc.items(), key=lambda kv: -kv[1][1] / max(kv[1][0], 1)) if n}
 
 
+def audience_summary():
+    """Followers now and a short who-watches per account (from state/history, see clipper/history.py)."""
+    daily = load("state/history/daily.json", [])
+    names = {k: v.get("name", k) for k, v in load("state/history/accounts.json", {}).get("accounts", {}).items()}
+    last, week = (daily[-1] if daily else {}), (daily[-8] if len(daily) >= 8 else {})
+    fol = {}
+    for k, v in (last.get("accounts") or {}).items():
+        if isinstance(v, dict) and v.get("followers") is not None:
+            before = ((week.get("accounts") or {}).get(k) or {}).get("followers")
+            fol[names.get(k, k)] = {"followers": v["followers"], "views_30d": v.get("views"),
+                                    "change_7d": v["followers"] - before if before is not None else None}
+    top = lambda d, n=3: [f"{k} {round(100 * c / max(1, sum(d.values())))}%" for k, c in   # noqa: E731
+                          sorted(d.items(), key=lambda x: -x[1])[:n]] if isinstance(d, dict) else []
+    pct = lambda xs, key: [f"{x[key]} {round(100 * float(x.get('percentage') or 0))}%" for x in xs[:3]]  # noqa: E731
+    aud = {}
+    for k, a in load("state/history/audience.json", {}).items():
+        row = {}
+        f = a.get("followers") or {}
+        if any(f.values()):
+            row.update(countries=top(f.get("country")), ages=top(f.get("age")), gender=top(f.get("gender")))
+        if a.get("countries"):
+            row.update(countries=pct(a["countries"], "country"), ages=pct(a.get("ages") or [], "age"),
+                       gender=pct(a.get("genders") or [], "gender"))
+        hrs = [h for h in a.get("online_hours") or [] if h.get("followers_online")]
+        if hrs:
+            row["online_peak"] = [f"{int(h['hour']):02d}:00" for h in sorted(hrs, key=lambda h: -h["followers_online"])[:4]]
+        if row:
+            aud[names.get(k, k)] = row
+    return fol, aud
+
+
 def build():
     cfg = load_config()
     now = int(time.time())
@@ -137,6 +168,7 @@ def build():
                   for r in (radar.get("rows") or [])[:14]],
         "audience_notes": cfg.get("audience_notes") or (cfg.get("agents") or {}).get("audience_notes") or [],
     }
+    out["followers"], out["audience"] = audience_summary()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     return out

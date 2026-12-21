@@ -212,7 +212,7 @@ PATCH_HELP = ("A settings patch may only use: {\"profiles\": {\"<slot>\": {\"tim
 # ---------------------------------------------------------------- shared context
 
 def base_context(cfg, d, extra_keys=()):
-    keep = ("totals", "accounts_7d", "accounts_prev_7d", "slots", "errors_24h") + tuple(extra_keys)
+    keep = ("totals", "accounts_7d", "accounts_prev_7d", "slots", "errors_24h", "followers") + tuple(extra_keys)
     plan = jload("plan.json", {})
     others = {k: (v or {}).get("summary") for k, v in jload(f"days/{today()}.json", {}).items()}
     growth = ""
@@ -287,7 +287,7 @@ def ops(cfg, d, task):
 
 def analyst(cfg, d, task):
     ctx = base_context(cfg, d, ("hours_7d", "streamers_7d", "hook_ab_7d", "top_posts_7d", "tipsterko", "radar",
-                                "audience_notes"))
+                                "audience_notes", "followers", "audience"))
     return ask(cfg, "analyst", task, ctx,
                '{"summary": "one line", "wins": ["..."], "losses": ["..."], '
                '"audience": [{"account": "slot or account", "who": "who watches (country, age, taste) as far as '
