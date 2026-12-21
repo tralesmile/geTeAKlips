@@ -154,11 +154,12 @@ streamers:
     credit: "Baka Prase"
     language: sr
     whisper_model: base
-    queue_target: 3
+    queue_target: 6            # 21 Dec (owner): more Baka clips
     clips_per_vod: 3
     look_back_vods: 5
     skip_gambling: false       # 21 Dec (owner): casino content is allowed. true = no casino clips (gambling.py)
-    focus: "(any part: just chatting, IRL, stories, arguments, and big casino wins, losses and reactions)"
+    focus: "(any part: just chatting, IRL, stories, arguments, casino wins, losses and reactions. STRONGLY
+      prefer moments with Marko Jack in the room or talking, the owner's favourite)"
     tag: ""
     tags: "#bakaprase #balkan #srbija #kick #smesno"
     notify: false

@@ -524,3 +524,4 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 21 Dec: Baka Prase casino filter switched off at the owner's request (`skip_gambling: false`); every clip had a casino on screen.
   `gambling.py` stays available for other streamers.
 - 21 Dec: owner added 15 Gemini keys (3 accounts) to `GEMINI_API_KEYS`; new `key-check.yml` tests them. Logs show key numbers, not key endings.
+- 21 Dec (owner): Baka Prase clips kept as made (his stream's casino sponsor panel stays in the frame), up to 6 waiting, moments with Marko Jack first.
