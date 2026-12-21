@@ -418,5 +418,11 @@
   "agent": "reporter",
   "kind": "done",
   "text": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 53; 3 alert(s) sent"
+ },
+ {
+  "at": 1797858238,
+  "agent": "reporter",
+  "kind": "start",
+  "text": "weekly: Write last week's report."
  }
 ]
