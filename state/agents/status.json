@@ -21,14 +21,14 @@
    "summary": "AI quota exhausted blocking 17 jobs; carczarr_baka queue empty."
   },
   "analyst": {
-   "runs": 2,
-   "state": "working",
+   "runs": 3,
+   "state": "done",
    "task": "Compare viewer retention on Mire botting clips versus Ljatif debt drama to isolate our strongest controversy angle.",
    "job": "analyze",
    "started_at": 1797859651,
-   "finished_at": 1797844169,
-   "last_ok": 1797844169,
-   "summary": "Ljatif drama drives strong TikTok views while Kai TikTok views sit at a 225 median due to platform fatigue."
+   "finished_at": 1797859736,
+   "last_ok": 1797859736,
+   "summary": "Mire botting drama heavily outperforms Ljatif debt drama on TikTok, while AI quota errors block 17 jobs."
   },
   "researcher": {
    "runs": 0,
@@ -96,8 +96,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 58; 0 alert(s) sent"
   }
  },
- "current": "analyst",
- "updated": 1797859651,
+ "current": null,
+ "updated": 1797859736,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",

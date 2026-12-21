@@ -48,43 +48,38 @@
   "new_proposals": 1
  },
  "analyst": {
-  "summary": "Ljatif drama drives strong TikTok views while Kai TikTok views sit at a 225 median due to platform fatigue.",
+  "summary": "Mire botting drama heavily outperforms Ljatif debt drama on TikTok, while AI quota errors block 17 jobs.",
   "wins": [
-   "Ljatif clips on gta/tiktok hit 34,540 best view with the 'thrown phone' hook",
-   "kai/youtube performed well with 1,253 median views compared to TikTok's 225 median"
+   "gta/tiktok (Mire hook) generated 48,077 views with a 880 median and 10,732 best view",
+   "balkan2/tiktok (Ljatif hook) generated 15,599 views with a 674 median and 6,441 best view"
   ],
   "losses": [
-   "kai/tiktok median views dropped to 225 across 24 posts",
-   "AI quota errors (5 in 24h) and empty carczarr_baka slot halting output"
+   "AI quota exhausted blocking 17 jobs and stopping multiple slots",
+   "kai/tiktok views sit at a low 225 median due to platform fatigue"
   ],
   "audience": [
    {
     "account": "gta/tiktok",
-    "who": "Balkan youth and drama followers",
-    "they_like": "Ljatif conflict and streamer drama",
-    "avoid": "Generic or unexciting clips"
+    "who": "Balkan TikTok users interested in streamer controversies",
+    "they_like": "Direct accusations like 'Da li Mire stvarno botuje preglede?'",
+    "avoid": "Generic clips without strong conflict hooks"
    }
   ],
   "best_hours": [
-   "13:00 ... highest avg views (2,603) across posts"
+   "13:07 ... peak engagement window for Balkan TikTok content"
   ],
   "findings": [
    {
-    "finding": "Ljatif dispute hooks drive exceptionally high Balkan engagement",
-    "evidence": "gta/tiktok best hook 'Ljatif objasnio dramu oko bačenog telefona' reached 34,540 views",
-    "action": "Prioritize Ljatif dispute and drama clips in the queue for Balkan TikTok accounts"
-   },
-   {
-    "finding": "Kai TikTok views are underperforming compared to YouTube Shorts",
-    "evidence": "kai/tiktok median is 225 across 24 posts, whereas kai/youtube median is 1,253",
-    "action": "Pause Kai TikTok posting slot or shift focus entirely to YouTube where engagement is higher"
+    "finding": "Mire botting controversy clips drive significantly higher engagement than Ljatif debt drama clips.",
+    "evidence": "gta/tiktok (Mire) 7d views 48,077 (median 880) vs balkan2/tiktok (Ljatif) 7d views 15,599 (median 674)",
+    "action": "Prioritize Mire-related controversy clips over Ljatif debt drama for upcoming queue fills."
    }
   ],
   "agent": "analyst",
   "job": "analyze",
-  "at": 1797844169,
-  "task": "Review the performance of Ljatif dispute hooks and check why Kai TikTok views dropped to a median of 225.",
-  "new_proposals": 1
+  "at": 1797859736,
+  "task": "Compare viewer retention on Mire botting clips versus Ljatif debt drama to isolate our strongest controversy angle.",
+  "new_proposals": 0
  },
  "worker": {
   "summary": "nothing new approved · 6 waiting for your OK",
