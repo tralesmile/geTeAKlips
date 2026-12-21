@@ -1,6 +1,6 @@
 {
- "made_at": 1797847732,
- "made_local": "2026-12-21 11:08",
+ "made_at": 1797851343,
+ "made_local": "2026-12-21 12:09",
  "totals": {
   "views_7d": 125328,
   "posts_7d": 139,
@@ -444,14 +444,18 @@
  ],
  "errors_24h": {
   "ai": {
-   "count": 8,
+   "count": 12,
    "last": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\""
   },
   "agents/researcher": {
-   "count": 2,
+   "count": 3,
    "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
   },
   "agents/creator": {
+   "count": 3,
+   "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
+  },
+  "agents/designer": {
    "count": 2,
    "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
   },
@@ -462,10 +466,6 @@
   "post/biciklom_whatif": {
    "count": 1,
    "last": "toon video: no whatif script passed"
-  },
-  "agents/designer": {
-   "count": 1,
-   "last": "LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
   },
   "agents/orchestrator": {
    "count": 1,

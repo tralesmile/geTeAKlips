@@ -358,5 +358,11 @@
   "agent": "claude_director",
   "kind": "done",
   "text": "Checked runs, errors, queue: posting works; AI out of quota (Gemini keys used up, Claude API credit empty). Built yt-dlp 15-min timeout; whatif script fix left for tomorrow."
+ },
+ {
+  "at": 1797851343,
+  "agent": "researcher",
+  "kind": "start",
+  "text": "research: Find fresh Balkan streamer drama and dispute keywords for Ljatif and Baka Prase clips."
  }
 ]
