@@ -1320,6 +1320,28 @@
    "id": "1797866004",
    "date": "2026-12-21",
    "direct": null
+  },
+  {
+   "league": "La Liga",
+   "home": "Athletic Club",
+   "away": "Real Betis",
+   "kickoff": "21:00",
+   "tip": "1X",
+   "tip_name": "Dupla šansa 1X",
+   "confidence": 4,
+   "reasons": [
+    "Athletic Club je bez poraza u poslednjih pet mečeva u svim takmičenjima.",
+    "Baskijci tradicionalno igraju izuzetno čvrsto i retko gube bodove na San Mamesu.",
+    "Oba tima igraju takmičarski tvrd fudbal, pa je San Mames velika prednost za Bilbao."
+   ],
+   "caption": "Athletic Club dočekuje Real Betis na San Mamesu u odličnom ritmu i bez poraza u poslednjih pet susreta. Očekujemo tvrd meč u kom domaćin uz podršku svojih navijača ostaje neporažen. Igrate li i vi 1X večeras?",
+   "sources": [
+    "https://www.laliga.com",
+    "https://www.flashscore.com"
+   ],
+   "id": "1797877617",
+   "date": "2026-12-21",
+   "direct": null
   }
  ]
 }

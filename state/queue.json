@@ -1,19 +1,6 @@
 {
- "updated": 1797873803,
+ "updated": 1797878016,
  "clips": [
-  {
-   "name": "20261220061541_r_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
-   "streamer": "genije",
-   "thumb": null,
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220061541_r_genije_01a27937-2d88-760a-87d0-cc13d9928279_16715.mp4",
-   "made_at": 1797747343,
-   "hook": "Genije odbrusio svima koji traže pare",
-   "title": "Genije pobesneo zbog privatnog života i para!",
-   "caption": "Genije objasnio gledaocima situaciju oko privatnog života i poručio da slobodno refundiraju sve pare! Ko je u pravu?",
-   "layout": "split",
-   "duration": null
-  },
   {
    "name": "20261220111236_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
    "streamer": "mireoriginal",
@@ -873,19 +860,6 @@
    "duration": null
   },
   {
-   "name": "20261221163327_00_bakaprase_01a28b2f-0808-787e-a61a-11475c8bd29a_17251.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221163327_00_bakaprase_01a28b2f-0808-787e-a61a-11475c8bd29a_17251.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221163327_00_bakaprase_01a28b2f-0808-787e-a61a-11475c8bd29a_17251.mp4",
-   "made_at": 1797870870,
-   "hook": "Šta je Baku toliko razbesnelo?",
-   "title": "Baka Prase potpuno izgubio živce usred strima",
-   "caption": "Baka Prase potpuno izgubio živce na strimu i krenuo da psuje sve redom. Ovo se nije očekivalo. Je li on u pravu?",
-   "layout": "split",
-   "duration": null
-  },
-  {
    "name": "20261221163327_01_bakaprase_01a28b2f-0808-787e-a61a-11475c8bd29a_17251.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221163327_01_bakaprase_01a28b2f-0808-787e-a61a-11475c8bd29a_17251.jpg",
@@ -960,6 +934,19 @@
    "hook": "Zile zaradio čak 28 miliona odjednom",
    "title": "Zile uzeo 28 miliona i ostao u šoku",
    "caption": "Zile nije mogao da veruje kad je video da je uzeo skoro 28 miliona! Koji je vaš rekord?",
+   "layout": "split",
+   "duration": null
+  },
+  {
+   "name": "20261221181819_01_tutz_01a2987e-af68-7a98-9cdb-f59faa4d6414_6235.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221181819_01_tutz_01a2987e-af68-7a98-9cdb-f59faa4d6414_6235.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221181819_01_tutz_01a2987e-af68-7a98-9cdb-f59faa4d6414_6235.mp4",
+   "made_at": 1797877297,
+   "hook": "Zasto Tutz urla usred ove partije?",
+   "title": "Tutz puko od besa zbog ubistva u igri",
+   "caption": "Tutz se iznervirao usred strima jer ga protivnik odmah eliminise pre svih ostalih! Da li je ovo namesteno?",
    "layout": "split",
    "duration": null
   }
