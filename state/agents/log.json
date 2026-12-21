@@ -672,15 +672,9 @@
   "text": "Main clip slots are posting (31 posts in 24h), but AI is out of quota, carczarr_baka, tips and gtatips posted 0, and no queued clip or paused slot was touched."
  },
  {
-  "at": 1797865737,
+  "at": 1797865756,
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
- },
- {
-  "at": 1797865739,
-  "agent": "worker",
-  "kind": "done",
-  "text": "handed to Claude 2: Fix biciklom_whatif script generator; Log an error when a slot skips, and add a retry list for failed AI jobs; rejected 2 · 6 waiting for your OK"
  }
 ]
