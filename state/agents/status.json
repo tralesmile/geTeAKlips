@@ -50,11 +50,11 @@
   },
   "designer": {
    "runs": 0,
-   "state": "working",
+   "state": "failed",
    "task": "Optimize thumbnails and captions for the top-performing TikTok accounts to drive higher engagement.",
    "job": "design",
    "started_at": 1797851667,
-   "finished_at": 1797848061,
+   "finished_at": 1797851674,
    "summary": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
   },
   "worker": {
@@ -86,8 +86,8 @@
    "summary": "Checked runs, errors, queue: posting works; AI out of quota (Gemini keys used up, Claude API credit empty). Built yt-dlp 15-min timeout; whatif script fix left for tomorrow."
   }
  },
- "current": "designer",
- "updated": 1797851667,
+ "current": null,
+ "updated": 1797851674,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",
@@ -102,7 +102,7 @@
   "2026-12-21": {
    "researcher/research": 3,
    "creator/create": 3,
-   "designer/design": 1
+   "designer/design": 2
   }
  }
 }
