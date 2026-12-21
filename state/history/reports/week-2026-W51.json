@@ -1,0 +1,448 @@
+{
+ "id": "week-2026-W51",
+ "kind": "week",
+ "title": "Week 51 (14 Dec – 20 Dec 2026)",
+ "start": "2026-12-14",
+ "end": "2026-12-21",
+ "made_at": 1797858240,
+ "totals": {
+  "posts": 154,
+  "views": 129323,
+  "prev_posts": 6,
+  "prev_views": 1682,
+  "followers_change": 0
+ },
+ "accounts": {
+  "default/instagram": {
+   "name": "carczarr IG",
+   "posts": 29,
+   "views": 3945,
+   "median": 160,
+   "engagement": 1.52,
+   "best": {
+    "hook": "Zile prošao neprijatelju ispred nosa",
+    "views": 224,
+    "slot": "default"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": null,
+   "trend": "new"
+  },
+  "default/tiktok": {
+   "name": "carczarr TikTok",
+   "posts": 18,
+   "views": 15904,
+   "median": 625,
+   "engagement": 1.02,
+   "best": {
+    "hook": "Koliko Ljatif duguje Baki za kameru?",
+    "views": 6441,
+    "slot": "balkan2"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": null,
+   "trend": "new"
+  },
+  "kai/youtube": {
+   "name": "MaloGaze YouTube",
+   "posts": 6,
+   "views": 7578,
+   "median": 1253,
+   "engagement": 1.19,
+   "best": {
+    "hook": "Did Kai Cenat really lose to AI?",
+    "views": 2754,
+    "slot": "kai"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": null,
+   "trend": "new"
+  },
+  "gta/tiktok": {
+   "name": "@marlog2 TikTok",
+   "posts": 25,
+   "views": 82617,
+   "median": 905,
+   "engagement": 2.04,
+   "best": {
+    "hook": "Ljatif objasnio dramu oko bačenog telefona",
+    "views": 34540,
+    "slot": "gta"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": null,
+   "trend": "new"
+  },
+  "tips/instagram": {
+   "name": "yugoslovenko IG",
+   "posts": 29,
+   "views": 5856,
+   "median": 178,
+   "engagement": 0.7,
+   "best": {
+    "hook": "nestanak struje i slava",
+    "views": 507,
+    "slot": "tips"
+   },
+   "prev_views": 1682,
+   "prev_median": 258,
+   "followers": null,
+   "trend": "down"
+  },
+  "default/youtube": {
+   "name": "carczarr YouTube",
+   "posts": 9,
+   "views": 16,
+   "median": 1,
+   "engagement": 218.75,
+   "best": {
+    "hook": "Zašto Genije ne veruje ovom glumcu?",
+    "views": 6,
+    "slot": "default"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": null,
+   "trend": "new"
+  },
+  "kai/tiktok": {
+   "name": "MaloGaze TikTok",
+   "posts": 28,
+   "views": 5318,
+   "median": 224,
+   "engagement": 3.91,
+   "best": {
+    "hook": "Kai Cenat cannot believe this gift",
+    "views": 470,
+    "slot": "kai"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": null,
+   "trend": "new"
+  },
+  "tips/youtube": {
+   "name": "Reality YouTube",
+   "posts": 2,
+   "views": 6,
+   "median": 3,
+   "engagement": 83.33,
+   "best": {
+    "hook": "Mateja dominira već na samom početku",
+    "views": 3,
+    "slot": "yugo_reality"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": null,
+   "trend": "new"
+  },
+  "tips/tiktok": {
+   "name": "MaliGangster TikTok",
+   "posts": 2,
+   "views": 0,
+   "median": 0,
+   "engagement": 200.0,
+   "best": {
+    "hook": "Kad Karleuša hvali pravu radnu pevačicu",
+    "views": 0,
+    "slot": "maligangster"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": null,
+   "trend": "new"
+  },
+  "dom/tiktok": {
+   "name": "Biciklom TikTok",
+   "posts": 14,
+   "views": 3325,
+   "median": 149,
+   "engagement": 4.15,
+   "best": {
+    "hook": "Did Dom really mean to do that?",
+    "views": 772,
+    "slot": "dom"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": null,
+   "trend": "new"
+  }
+ },
+ "kinds": {
+  "meme:breaking": {
+   "posts": 3,
+   "views": 1183,
+   "median": 408,
+   "engagement": 0.42,
+   "best": {
+    "hook": "nestanak struje i slava",
+    "views": 507
+   }
+  },
+  "clip": {
+   "posts": 120,
+   "views": 123653,
+   "median": 224,
+   "engagement": 1.85,
+   "best": {
+    "hook": "Ljatif objasnio dramu oko bačenog telefona",
+    "views": 34540
+   }
+  },
+  "meme:chat": {
+   "posts": 11,
+   "views": 2557,
+   "median": 219,
+   "engagement": 0.51,
+   "best": {
+    "hook": "temperatura 37 sa 2",
+    "views": 356
+   }
+  },
+  "wyr": {
+   "posts": 2,
+   "views": 274,
+   "median": 137,
+   "engagement": 2.92,
+   "best": {
+    "hook": "The Hardest 'Would You Rather' Ever (Gen Z Edition)",
+    "views": 229
+   }
+  },
+  "toon": {
+   "posts": 14,
+   "views": 1401,
+   "median": 117,
+   "engagement": 2.21,
+   "best": {
+    "hook": "Zašto je Golf 2 večna legenda?",
+    "views": 308
+   }
+  },
+  "meme:jokes": {
+   "posts": 3,
+   "views": 255,
+   "median": 78,
+   "engagement": 0.0,
+   "best": {
+    "hook": "kratki balkan vicevi za smeh",
+    "views": 108
+   }
+  },
+  "quiz": {
+   "posts": 1,
+   "views": 0,
+   "median": 0,
+   "engagement": 0.0,
+   "best": {
+    "hook": "Pogodi igrača: Legenda Serije A i heroj nacije! ⚽",
+    "views": 0
+   }
+  }
+ },
+ "streamers": {
+  "top3-kai": {
+   "posts": 6,
+   "views": 4758,
+   "median": 919,
+   "engagement": 0.82,
+   "best": {
+    "hook": "Top 3 Kai Cenat moments of the day 😂 15.12. #shorts",
+    "views": 1091
+   }
+  },
+  "zile": {
+   "posts": 22,
+   "views": 20715,
+   "median": 405,
+   "engagement": 1.06,
+   "best": {
+    "hook": "Koliko je plena Zile upravo ukrao?",
+    "views": 5094
+   }
+  },
+  "genije": {
+   "posts": 21,
+   "views": 24349,
+   "median": 336,
+   "engagement": 1.62,
+   "best": {
+    "hook": "Genije odbrusio svima koji traže pare",
+    "views": 9862
+   }
+  },
+  "kaicenat": {
+   "posts": 24,
+   "views": 12621,
+   "median": 230,
+   "engagement": 1.57,
+   "best": {
+    "hook": "Did Kai Cenat really lose to AI?",
+    "views": 2978
+   }
+  },
+  "ljatif": {
+   "posts": 7,
+   "views": 42240,
+   "median": 224,
+   "engagement": 2.31,
+   "best": {
+    "hook": "Ljatif objasnio dramu oko bačenog telefona",
+    "views": 34540
+   }
+  },
+  "delic": {
+   "posts": 3,
+   "views": 543,
+   "median": 190,
+   "engagement": 1.29,
+   "best": {
+    "hook": "Delić pukao zbog telefona",
+    "views": 201
+   }
+  },
+  "dom": {
+   "posts": 12,
+   "views": 3018,
+   "median": 149,
+   "engagement": 4.17,
+   "best": {
+    "hook": "Did Dom really mean to do that?",
+    "views": 772
+   }
+  },
+  "mireoriginal": {
+   "posts": 16,
+   "views": 14475,
+   "median": 137,
+   "engagement": 2.06,
+   "best": {
+    "hook": "Da li Mire stvarno botuje preglede?",
+    "views": 10732
+   }
+  },
+  "wyr": {
+   "posts": 2,
+   "views": 274,
+   "median": 137,
+   "engagement": 2.92,
+   "best": {
+    "hook": "The Hardest 'Would You Rather' Ever (Gen Z Edition)",
+    "views": 229
+   }
+  },
+  "toon": {
+   "posts": 14,
+   "views": 1528,
+   "median": 137,
+   "engagement": 2.49,
+   "best": {
+    "hook": "Zašto je Golf 2 večna legenda?",
+    "views": 308
+   }
+  },
+  "lacy": {
+   "posts": 2,
+   "views": 241,
+   "median": 120,
+   "engagement": 0.83,
+   "best": {
+    "hook": "Would Lacy actually do this on plane?",
+    "views": 213
+   }
+  },
+  "reality": {
+   "posts": 2,
+   "views": 235,
+   "median": 117,
+   "engagement": 2.13,
+   "best": {
+    "hook": "Nije joj bilo nimalo svejedno",
+    "views": 179
+   }
+  }
+ },
+ "top": [
+  {
+   "hook": "Ljatif objasnio dramu oko bačenog telefona",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 34540
+  },
+  {
+   "hook": "Da li Mire stvarno botuje preglede?",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 10732
+  },
+  {
+   "hook": "Genije odbrusio svima koji traže pare",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 9862
+  },
+  {
+   "hook": "Koliko Ljatif duguje Baki za kameru?",
+   "slot": "balkan2",
+   "kind": "clip",
+   "views": 6441
+  },
+  {
+   "hook": "Koliko je plena Zile upravo ukrao?",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 5094
+  },
+  {
+   "hook": "Zile uleteo u zasedu sa Lambom",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 4777
+  },
+  {
+   "hook": "Did Kai Cenat really lose to AI?",
+   "slot": "kai",
+   "kind": "clip",
+   "views": 2978
+  },
+  {
+   "hook": "Zašto Genije preti likovanjem uživo?",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 2562
+  },
+  {
+   "hook": "Zile sam rešio šestoricu u sekundi",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 2379
+  },
+  {
+   "hook": "Kai Cenat cannot believe this gift",
+   "slot": "kai",
+   "kind": "clip",
+   "views": 1959
+  }
+ ],
+ "health": {
+  "jobs": {},
+  "errors": {}
+ },
+ "team": {
+  "proposals": 4,
+  "approved": 3,
+  "rejected": 0
+ },
+ "tips": {
+  "settled": 4,
+  "won": 3
+ },
+ "goals": [],
+ "comment": "* Total views grew from 1,682 to 129,323 and total posts grew from 6 to 154.\n* One Instagram tips account fell in views from 1,682 to 5,856 (median fell from 258 to 178).\n* Next best action: focus on the top clip format which reached 123,653 views across 120 posts.\n* Goal at risk: followers change dropped to 0."
+}
