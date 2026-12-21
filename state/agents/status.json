@@ -11,14 +11,14 @@
    "summary": "Drama clips are our engine, but AI quota is out and Baka Prase has no clips. Ops is checking both today. Please OK the free 2nd Gemini key idea and the 6 items waiting for you."
   },
   "ops": {
-   "runs": 3,
-   "state": "working",
+   "runs": 4,
+   "state": "done",
    "task": "List the 17 failed AI jobs and mark which can safely retry after the quota resets. Find out why carczarr_baka has 0 clips and why tips and gtatips posted 0 in 24h. Check the maligangster 'no clip waiting' error, since it shows 27 waiting cl",
    "job": "check",
    "started_at": 1797860448,
-   "finished_at": 1797859576,
-   "last_ok": 1797859576,
-   "summary": "AI quota exhausted blocking 17 jobs; carczarr_baka queue empty."
+   "finished_at": 1797860460,
+   "last_ok": 1797860460,
+   "summary": "17 jobs failed due to AI quota exhaustion, blocking carczarr_baka and maligangster clip publishing."
   },
   "analyst": {
    "runs": 3,
@@ -96,8 +96,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 58; 0 alert(s) sent"
   }
  },
- "current": "ops",
- "updated": 1797860448,
+ "current": null,
+ "updated": 1797860460,
  "done_today": {
   "2026-12-21": [
    "analyst/analyze",

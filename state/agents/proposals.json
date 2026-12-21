@@ -120,5 +120,15 @@
   "why": "post/biciklom_whatif failed due to missing whatif script.",
   "patch": null,
   "status": "pending"
+ },
+ {
+  "id": "ops8604600",
+  "at": 1797860460,
+  "by": "ops",
+  "kind": "idea",
+  "title": "Add 2nd Gemini key",
+  "why": "Current free API quota is exhausted blocking 17 jobs",
+  "patch": null,
+  "status": "pending"
  }
 ]
