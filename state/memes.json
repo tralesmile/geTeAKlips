@@ -2162,5 +2162,48 @@
   "direct": null,
   "likes": 0,
   "views": 19
+ },
+ {
+  "format": "chat",
+  "topic": "spisak za prodavnicu",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Idem na minut do prodavnice, treba li nesto?"
+   },
+   {
+    "from": "Mama",
+    "text": "Samo hleb."
+   },
+   {
+    "from": "Mama",
+    "text": "I mleko, jogurt, kilo banana, tri kisele i prasak za ves."
+   },
+   {
+    "from": "Cale",
+    "text": "Uzmi meni novine i dva piva."
+   },
+   {
+    "from": "Ja",
+    "text": "Rekli ste samo hleb?"
+   },
+   {
+    "from": "Mama",
+    "text": "Pa kad vec ides..."
+   }
+  ],
+  "jokes": [],
+  "caption": "Odes po hleb u papucama, vratis se sa dva puna cegera i 4.000 dinara manje u novcaniku. Koliko cesto vam se ovo desi? 😂🛒",
+  "comment": "Koliko kesa u proseku donesete kad idete 'samo po jednu stvar'? 👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797873205,
+  "request_id": "001f7bbc7c924f36a57b45e582382e4f",
+  "direct": null
  }
 ]

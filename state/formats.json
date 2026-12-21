@@ -16,14 +16,16 @@
  "toon_turn_biciklom_whatif": 1,
  "toon_used_whatif": [
   "Earth rotation stop",
-  "giant insects biology"
+  "giant insects biology",
+  "Earth planetary rings"
  ],
- "toon_turn_carczarr_story": 3,
+ "toon_turn_carczarr_story": 4,
  "toon_used_prica": [
   "zima yugo slava",
   "Baba i tehnologija",
   "dijaspora za božić",
-  "balkanska svadba pecenje"
+  "balkanska svadba pecenje",
+  "balkanski humor auto"
  ],
  "toon_turn_carczarr_auto": 2,
  "toon_used_auto": [
@@ -47,5 +49,5 @@
  "toon_used_aita": [
   "Roommate wedding betrayal"
  ],
- "toon_turn_malogaze_whatif": 1
+ "toon_turn_malogaze_whatif": 2
 }
