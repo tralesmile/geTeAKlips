@@ -1225,7 +1225,9 @@
    ],
    "id": "1797770817",
    "date": "2026-12-20",
-   "direct": null
+   "direct": null,
+   "won": true,
+   "score": "2:1"
   },
   {
    "league": "Belgijska liga",
@@ -1247,7 +1249,9 @@
    ],
    "id": "1797779816",
    "date": "2026-12-20",
-   "direct": null
+   "direct": null,
+   "won": false,
+   "score": "3:2"
   },
   {
    "league": "La Liga",
@@ -1269,6 +1273,30 @@
    ],
    "id": "1797790275",
    "date": "2026-12-20",
+   "direct": null,
+   "won": true,
+   "score": "0:3"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Rio Ave",
+   "away": "Benfica",
+   "kickoff": "19:45",
+   "tip": "X2",
+   "tip_name": "Dupla šansa na goste",
+   "confidence": 5,
+   "reasons": [
+    "Benfica u fantastičnoj seriji sa 5 uzastopnih pobeda u gostima.",
+    "Rio Ave ima slabu formu i samo 3 pobede ove sezone.",
+    "Ogromna razlika u kvalitetu i učinku u korist Benfike."
+   ],
+   "caption": "Benfica je u sjajnoj seriji i večeras je veliki favorit protiv blede ekipe Rio Avea. Dupla šansa na goste je idealan izbor za stabilan tiket. Igrate li i vi ovaj tip?",
+   "sources": [
+    "https://liga-portugal.pt",
+    "https://flashscore.com"
+   ],
+   "id": "1797855398",
+   "date": "2026-12-21",
    "direct": null
   }
  ]
