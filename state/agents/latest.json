@@ -94,15 +94,17 @@
   "new_proposals": 0
  },
  "worker": {
-  "summary": "handed to Claude 1: Fixed hook box position, HUD-safe · 5 waiting for your OK",
+  "summary": "handed to Claude 3: Free AI backups: Groq + Cloudflare Workers AI behind Gemini; Keep clip posting independent of AI quota, and show the real Claude error; Alert when a slot posts 0 in 24h or a clip queue drops below 4 · 0 waiting for your OK",
   "applied": [],
   "handed_to_claude": [
-   "Fixed hook box position, HUD-safe"
+   "Free AI backups: Groq + Cloudflare Workers AI behind Gemini",
+   "Keep clip posting independent of AI quota, and show the real Claude error",
+   "Alert when a slot posts 0 in 24h or a clip queue drops below 4"
   ],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1797934781,
+  "at": 1797934805,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

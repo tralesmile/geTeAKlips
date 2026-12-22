@@ -159,7 +159,7 @@
   "title": "Free AI backups: Groq + Cloudflare Workers AI behind Gemini",
   "why": "Gemini quota ran out 5-9x an hour on bad days. Groq (~1,000 requests/day, needs your free key from console.groq.com saved in Clip Studio) + Cloudflare Workers AI (10,000 neurons/day, account we already have). Serbian text stays on Gemini. Details: FUTURE_PLAN.md step 0.5.",
   "patch": null,
-  "status": "pending"
+  "status": "approved"
  },
  {
   "id": "ops9305680440",
@@ -169,7 +169,7 @@
   "title": "Keep clip posting independent of AI quota, and show the real Claude error",
   "why": "12 AI failures in 24h with Claude's 400 reason cut off; clips still posted, but tips and gtatips posted 0 and the agents stalled.",
   "patch": null,
-  "status": "pending"
+  "status": "approved"
  },
  {
   "id": "ops9305680441",
@@ -179,7 +179,7 @@
   "title": "Alert when a slot posts 0 in 24h or a clip queue drops below 4",
   "why": "tips and gtatips posted 0, Baka has only 7 clips and kai has 4, and the reporter sent 0 alerts.",
   "patch": null,
-  "status": "pending"
+  "status": "approved"
  },
  {
   "id": "res9306089690",
@@ -189,7 +189,8 @@
   "title": "Question-hook test on Mire and Ljatif clips",
   "why": "The top hooks on gta, kai, dom and balkan2 are all questions (Mire 11,127 views vs. an 862 median); try it on 5 waiting clips and compare medians next week.",
   "patch": null,
-  "status": "pending"
+  "status": "noted",
+  "done_at": 1797934805
  },
  {
   "id": "res9306089701",
@@ -199,7 +200,8 @@
   "title": "Write one batch of tip cards and memes after the Gemini quota resets",
   "why": "tips and gtatips posted 0 in 24h; Chelsea vs Aston Villa (MK 500+) and fuel prices (MK 1000+) are live topics that would go stale.",
   "patch": null,
-  "status": "pending"
+  "status": "noted",
+  "done_at": 1797934805
  },
  {
   "id": "des9342582110",
