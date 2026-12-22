@@ -1,20 +1,6 @@
 {
- "updated": 1797894567,
+ "updated": 1797899118,
  "clips": [
-  {
-   "name": "20261220111236_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220111236_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220111236_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
-   "made_at": 1797765290,
-   "hook": "Kako je Mire upravo ovako poginuo?",
-   "title": "Mire doživeo nervni slom usred meča",
-   "caption": "Mire nije mogao da veruje šta ga je pogodilo usred meča, reakcija je čisto zlato. Šta biste vi uradili na njegovom mestu?",
-   "layout": "split",
-   "duration": null,
-   "check": null
-  },
   {
    "name": "20261220124540_00_kaicenat_v2963591977_1600.mp4",
    "streamer": "kaicenat",
@@ -1189,6 +1175,264 @@
      "Podakle → Odakle",
      "nama → nam",
      "pusidola, → pussydestroyer,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221233716_01_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_01_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_01_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "made_at": 1797896444,
+   "hook": "Did Dom just get caught cheating?",
+   "title": "Dom Accused Of Hacking In Roblox Spelling Bee",
+   "caption": "Dom uses AI to destroy a public Roblox spelling lobby and everyone thinks he is hacking. Would you report him?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Quaggintillion. → Quinquagintillion.",
+     "Quaggintillion. → Quinquagintillion.",
+     "Monokotileadness. → Monocotyledonness."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221233716_02_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_02_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_02_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "made_at": 1797896503,
+   "hook": "Dom let AI pick a comment",
+   "title": "Dom Lets AI Pick The Best Chat Comment",
+   "caption": "Dom told the AI controlling his computer to pick the best chat message and it roasted him. Who told the AI to say that?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221233716_03_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_03_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_03_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "made_at": 1797896553,
+   "hook": "Dom heard the AI country beat",
+   "title": "Dom Reacts To AI Making Country Music",
+   "caption": "Dom asked AI for an aggressive rap beat on BandLab but got Morgan Wallen instead. Should he rap on it anyway?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Wallenby, → Wallen"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221233716_04_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_04_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_04_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "made_at": 1797896609,
+   "hook": "Dom saw the AI subscription price",
+   "title": "Dom Gets Hit With A 100 Dollar AI Bill",
+   "caption": "Dom runs out of AI computer control tokens mid game and sees the insane monthly price. Is 100 dollars way too much?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221233716_05_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_05_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_05_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "made_at": 1797896662,
+   "hook": "Why does Dom hate this AI beat so much?",
+   "title": "Dom Listens To The Worst AI Beat Ever",
+   "caption": "Dom checks the finished rock beat made by AI on BandLab and instantly regrets it. Is this the worst beat of 2026?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221233716_06_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_06_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_06_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "made_at": 1797896731,
+   "hook": "Can AI actually produce a hit for Dom?",
+   "title": "Dom Watches AI Make A Drake Beat On BandLab",
+   "caption": "Dom commands an AI to take over his screen and cook up a Drake beat from scratch. Is music production over?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221233716_07_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_07_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_07_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "made_at": 1797896788,
+   "hook": "What does AI really want to do in life?",
+   "title": "Dom Asks AI What It Wants To Do In Life",
+   "caption": "Dom lets an AI search whatever it wants on YouTube and discovers its dream in life. Did you expect that answer?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221235444_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221235444_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221235444_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+   "made_at": 1797897364,
+   "hook": "Delić objasnio šta traži kod žena",
+   "title": "Delić objasnio razliku između lepih i velikih",
+   "caption": "Delić otvorio dušu na lajvu i objasnio kakve devojke zapravo voli. Da li se slažete sa njim?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Morat → Mora",
+     "ima, → da",
+     "morat → mora",
+     "ima → da",
+     "bezobrazen, → bezobrazan",
+     "je → ja"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261221235444_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221235444_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221235444_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+   "made_at": 1797897430,
+   "hook": "Da li je Delić stvarno dobar?",
+   "title": "Delić se iznervirao zbog prozivki u četu",
+   "caption": "Delić poludeo na lajvu kad su ga napali u četu i objasnio kakav je čovek. Ko je ovde u pravu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 4,
+    "texts_fixed": [],
+    "examples": [
+     "glike, → like"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222001629_00_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222001629_00_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222001629_00_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
+   "made_at": 1797898717,
+   "hook": "Mire se dogovara sa auto-mafijom",
+   "title": "Mire se dogovara sa auto-mafijom posle krađe auta",
+   "caption": "Mire ušao u ozbiljne pregovore sa auto-mafijom i sredio situaciju na svoj način. Ko je ovde glavni? #mire #balkan #srbija #balkantiktok",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [
+     "Čeo? → Ćao?",
+     "7 → sedam",
+     "-8 → osam",
+     "-8 → osam",
+     "-8. → osam."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222001629_01_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222001629_01_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222001629_01_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
+   "made_at": 1797898810,
+   "hook": "Zašto je Mire popizdeo na ovog lika?",
+   "title": "Mire izgubio živce i odbrusio svima usred lajva",
+   "caption": "Mire totalno pukao i pokazao svima ko je gazda u lajvu. Nema više zezanja sa njim! #mire #balkan #srbija #vlog",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook"
+    ],
+    "examples": [
+     "nacetaj → načetaj",
+     "Nacetaj → načetaj",
+     "izadji → izađi"
     ],
     "rejected": null
    }
