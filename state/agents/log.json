@@ -808,5 +808,17 @@
   "agent": "designer",
   "kind": "start",
   "text": "design: Review screen text overlay and hook placement on upcoming GTA TikTok clips."
+ },
+ {
+  "at": 1797934258,
+  "agent": "designer",
+  "kind": "proposal",
+  "text": "2 new proposal(s) for your OK"
+ },
+ {
+  "at": 1797934258,
+  "agent": "designer",
+  "kind": "done",
+  "text": "Hooks are readable, but 2 of 4 clips have a weak first frame. Mire's hook is not on screen at all, and the Delić and Zile boxes sit on top of game HUD. The 'Da li …?' pattern is our proven winner (11,127 views), so I used it for the new hooks."
  }
 ]

@@ -123,77 +123,81 @@
   "new_proposals": 0
  },
  "designer": {
-  "summary": "Reviewed 4 upcoming clips (reality, Ljatif, Genije, Zile) and boosted hooks/captions for higher engagement.",
+  "summary": "Hooks are readable, but 2 of 4 clips have a weak first frame. Mire's hook is not on screen at all, and the Delić and Zile boxes sit on top of game HUD. The 'Da li …?' pattern is our proven winner (11,127 views), so I used it for the new hooks.",
   "reviews": [
    {
     "n": 1,
-    "clip": "20261221125719_00_reality_7721412280419618087_60.mp4",
-    "score": 7,
-    "thumb": "Ensure Aleksandra's expression and the studio lights are clear and high contrast.",
-    "better_hook": "Šta su joj to rekli da se ovako ukočila?"
+    "clip": "20261222002753_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+    "score": 5,
+    "thumb": "The white hook box covers the green charity bar and the seam between face and game. Move it fully onto the game area, or up over the dark wall behind the streamer. The face is dark and looking down, so if a better frame exists, pick one with eyes up. The game is a slow TFT board, so a frame with a bigger moment would help.",
+    "better_hook": "Da li Delić stvarno čituje u svakoj igrici?"
    },
    {
     "n": 2,
-    "clip": "20261221122717_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
-    "score": 8,
-    "thumb": "Highlight the police car and gun sights in the thumbnail for instant action recognition.",
-    "better_hook": "Ljatif upao u policijsku zasedu! Šta bi ti uradio?"
+    "clip": "20261222001629_01_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
+    "score": 4,
+    "thumb": "The thumbnail shows only the subtitle 'KAKO JE PROBLEM?', not the hook. Show the hook box in the first frame. The frame looks calm (3 people standing in snow), but the hook and caption promise anger ('popizdeo', 'pukao'). Use a frame closer to the argument, or make the hook less extreme. Keep the subtitle off the face and body.",
+    "better_hook": "Da li je Mire stvarno popizdeo na ovog lika?"
    },
    {
     "n": 3,
-    "clip": "20261221064935_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.mp4",
-    "score": 8,
-    "thumb": "Center the explosion or fire effect clearly in the thumbnail frame.",
-    "better_hook": "Geniju pukao auto usred ulice! Totalni haos"
+    "clip": "20261221233716_07_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+    "score": 7,
+    "thumb": "The hook is clear and creates curiosity. The yellow subtitle 'EXPLORE THE DEEP' sits on busy YouTube text and gets close to the taskbar and watermark at the bottom. Raise it a bit and keep the bottom strip clear. The streamer's face is partly cut off, so shift the crop a little to show his reaction.",
+    "better_hook": "Did AI really just say this is its dream in life?"
    },
    {
     "n": 4,
-    "clip": "20261221063352_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_45348.mp4",
-    "score": 9,
-    "thumb": "Zoom in slightly on Zile's shocked face next to the in-game scene.",
-    "better_hook": "Da li je Zile upravo izgubio sve pare?"
+    "clip": "20261221223813_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.mp4",
+    "score": 6,
+    "thumb": "The hook box covers the game HUD (the 'SUBOVI' score bar). Move it up so the score stays visible. The caption says 'šokirao' but the face looks calm. The streamer's eyes are down, so pick a frame with a reaction. The yellow word highlight on 'TU' works, so keep it.",
+    "better_hook": "Da li je Zile stvarno zaradio ovoliko?"
    }
   ],
   "style_rules": [
-   "Hooks should pose an immediate question or highlight intense action to drive completion rates.",
-   "Keep captions engaging and direct viewers to comment with their opinion.",
-   "Match language (Serbian latinica) strictly to the audience demographic."
+   "Start hooks with 'Da li [streamer] stvarno …?' for Mire, Delić and Zile clips. Our best GTA TikTok post (11,127 views) used 'Da li Mire stvarno botuje preglede?'. This is one clip, so data is thin, but it is our best proof.",
+   "The hook must be on screen in the first frame, not only a subtitle. Clip 2 shows only 'KAKO JE PROBLEM?'.",
+   "The hook, caption and frame must match. If the hook says anger, the frame should show anger. Do not promise 'pukao' over a calm scene.",
+   "Keep hooks to 8 words or fewer, in capitals, with one yellow highlighted word.",
+   "Place the hook box in one fixed spot: on the game area, below the facecam seam, and never over the HUD, score bar or donation bar.",
+   "Keep the bottom 20% of the frame clear of subtitles, because TikTok's own caption and buttons sit there.",
+   "Use English hooks only for Dom and Kai clips. Their best hooks ('Did Dom really mean to do that?', 'Did Kai Cenat really lose to AI?') are English questions. Use Serbian latinica for Balkan streamers."
   ],
   "looked_at": [
    {
     "n": 1,
-    "clip": "20261221125719_00_reality_7721412280419618087_60.mp4",
-    "streamer": "reality",
-    "hook": "Aleksandri je bilo neprijatno u studiju",
-    "caption": "Aleksandra nije znala šta ju je snašlo u ovom trenutku. Kako biste vi reagovali na njenom mestu?"
+    "clip": "20261222002753_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+    "streamer": "delic",
+    "hook": "Da li Delić stvarno stalno čituje?",
+    "caption": "Delić se pravda nakon što su ga drugari optužili da čituje u svakoj mogućoj igrici. Da li mu verujete?"
    },
    {
     "n": 2,
-    "clip": "20261221122717_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
-    "streamer": "ljatif",
-    "hook": "Ljatif uleteo u zasedu policije",
-    "caption": "Ljatif i ekipa uleteli u zasedu policije na mostu kao u akcionom filmu! Da li bi ti preživeo ovo?"
+    "clip": "20261222001629_01_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
+    "streamer": "mireoriginal",
+    "hook": "Zašto je Mire popizdeo na ovog lika?",
+    "caption": "Mire totalno pukao i pokazao svima ko je gazda u lajvu. Nema više zezanja sa njim! #mire #balkan #srbija #vlog"
    },
    {
     "n": 3,
-    "clip": "20261221064935_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.mp4",
-    "streamer": "genije",
-    "hook": "Geniju eksplodirao auto usred vožnje",
-    "caption": "Genije je pokušao da zakoči u GTA ali je usledio potpuni haos i eksplozija ispod točkova. Da li je ovo najveći peh ikada?"
+    "clip": "20261221233716_07_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+    "streamer": "dom",
+    "hook": "What does AI really want to do in life?",
+    "caption": "Dom lets an AI search whatever it wants on YouTube and discovers its dream in life. Did you expect that answer?"
    },
    {
     "n": 4,
-    "clip": "20261221063352_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_45348.mp4",
+    "clip": "20261221223813_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.mp4",
     "streamer": "zile",
-    "hook": "Da li je Zile upravo bacio 50 miliona?",
-    "caption": "Zile ne veruje šta ga je snašlo i koliko para je otišlo u vetar! Osta čovek bez svega za sekund. Pišite u komentare ko je kriv za ovo!"
+    "hook": "Koliko je Zile upravo zaradio?",
+    "caption": "Zile se šokirao kad je čuo kolika je cifra u pitanju! Da li biste vi ovo prihvatili? #zile #zilebalkan #sok"
    }
   ],
   "agent": "designer",
   "job": "design",
-  "at": 1797862010,
-  "task": "Review the captions and first-frame text for the next 3 gta and balkan2 posts and make each one clearer and punchier. Write any caption-style change as a PROPOSAL for the owner. Do not change live posts.",
-  "new_proposals": 0
+  "at": 1797934258,
+  "task": "Review screen text overlay and hook placement on upcoming GTA TikTok clips.",
+  "new_proposals": 2
  },
  "orchestrator_brief": {
   "headline": "AI quota exhaustion blocked 17 jobs and left the Baka Prase slot empty while GTA clips hit 48k views.",

@@ -51,14 +51,14 @@
    "last_ok": 1797930622
   },
   "designer": {
-   "runs": 1,
-   "state": "working",
+   "runs": 2,
+   "state": "done",
    "task": "Review screen text overlay and hook placement on upcoming GTA TikTok clips.",
    "job": "design",
    "started_at": 1797934142,
-   "finished_at": 1797862010,
-   "summary": "Reviewed 4 upcoming clips (reality, Ljatif, Genije, Zile) and boosted hooks/captions for higher engagement.",
-   "last_ok": 1797862010
+   "finished_at": 1797934258,
+   "summary": "Hooks are readable, but 2 of 4 clips have a weak first frame. Mire's hook is not on screen at all, and the Delić and Zile boxes sit on top of game HUD. The 'Da li …?' pattern is our proven winner (11,127 views), so I used it for the new hooks.",
+   "last_ok": 1797934258
   },
   "worker": {
    "runs": 5,
@@ -99,12 +99,13 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": "designer",
- "updated": 1797934142,
+ "current": null,
+ "updated": 1797934258,
  "done_today": {
   "2026-12-22": [
    "analyst/analyze",
    "creator/create",
+   "designer/design",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot",

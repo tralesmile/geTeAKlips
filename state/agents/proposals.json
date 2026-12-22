@@ -200,5 +200,25 @@
   "why": "tips and gtatips posted 0 in 24h; Chelsea vs Aston Villa (MK 500+) and fuel prices (MK 1000+) are live topics that would go stale.",
   "patch": null,
   "status": "pending"
+ },
+ {
+  "id": "des9342582110",
+  "at": 1797934258,
+  "by": "designer",
+  "kind": "build",
+  "title": "Fixed hook box position, HUD-safe",
+  "why": "In 2 of 4 upcoming thumbnails (Delić, Zile) the hook box covers game HUD or a charity bar, and in clip 2 the hook is missing from the first frame.",
+  "patch": null,
+  "status": "pending"
+ },
+ {
+  "id": "des9342582111",
+  "at": 1797934258,
+  "by": "designer",
+  "kind": "idea",
+  "title": "Hook must match the clip's mood",
+  "why": "Mire's hook and caption say 'popizdeo / pukao', but the thumbnail shows a calm talk; the Mire hooks that worked were questions about what he did, not exaggerated emotion.",
+  "patch": null,
+  "status": "pending"
  }
 ]
