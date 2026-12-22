@@ -46,7 +46,7 @@
   "title": "Filter Balkan streams for dispute keywords",
   "why": "Top clips this week explicitly hinged on tangible disputes ('telefon', 'duguje', 'kamera') yielding 34,515 and 6,440 views.",
   "patch": null,
-  "status": "pending"
+  "status": "rejected"
  },
  {
   "id": "cla8379100",
@@ -56,7 +56,7 @@
   "title": "Stop the daily AI blackout: add a 2nd free Gemini key",
   "why": "On 6 of the last 7 days every AI job failed between about 13:00 and 19:00 Skopje (Gemini keys out of daily quota) and the Claude backup is refused with 'credit balance too low'; this morning all 4 Gemini agents failed too. Clip picking, hooks and memes need AI, so slots like Baka Prase and Ljatif stay empty. Fix (free): create a Gemini API key on a second Google account and save it in Clip Studio ",
   "patch": null,
-  "status": "pending"
+  "status": "rejected"
  },
  {
   "id": "cla8379100",
@@ -66,7 +66,7 @@
   "title": "AI budget guard: save Gemini quota for clip picking",
   "why": "The free Gemini quota runs out every afternoon, right when clips, memes and toons all ask for AI at once. Build: count AI calls per job and key each day, show it in Clip Studio, and when 80% is used let clip picking go first and push memes/toons/agents to the cheaper model or later.",
   "patch": null,
-  "status": "pending"
+  "status": "rejected"
  },
  {
   "id": "cla8379100",
@@ -76,7 +76,7 @@
   "title": "Hook A/B test: judge by median, not average",
   "why": "TikTok hook A averages 1,704 vs B 983 over 7 days, but one Ljatif clip (34,540 views) is in A; without it A averages about 904, so B is actually ahead. Averages can make the bot pick the wrong hook style. Show the median and post count per style in the report and the Analyst's context.",
   "patch": null,
-  "status": "pending"
+  "status": "rejected"
  },
  {
   "id": "cla8379110",
@@ -86,7 +86,7 @@
   "title": "Keep yugoslovenko Instagram mostly original (Instagram 30-day repost rule)",
   "why": "Instagram now checks each account over a rolling 30 days; if most posts are reposts it is treated as an aggregator and not recommended to new people (socialmediatoday.com, Apr 2026). Our own numbers agree: reposted clips on IG get ~150-170 views. Rule: at least 2 of every 3 posts on yugoslovenko IG should be our own memes/toons; reality reposts stay a minority.",
   "patch": null,
-  "status": "pending"
+  "status": "rejected"
  },
  {
   "id": "ana8441690",
@@ -109,7 +109,7 @@
     }
    }
   },
-  "status": "pending"
+  "status": "rejected"
  },
  {
   "id": "ops8595760",

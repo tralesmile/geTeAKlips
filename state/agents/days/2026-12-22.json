@@ -354,5 +354,23 @@
   "at": 1797934258,
   "task": "Review screen text overlay and hook placement on upcoming GTA TikTok clips.",
   "new_proposals": 2
+ },
+ "worker": {
+  "summary": "rejected 6 · 7 waiting for your OK",
+  "applied": [],
+  "handed_to_claude": [],
+  "rejected": [
+   "Filter Balkan streams for dispute keywords",
+   "Stop the daily AI blackout: add a 2nd free Gemini key",
+   "AI budget guard: save Gemini quota for clip picking",
+   "Hook A/B test: judge by median, not average",
+   "Keep yugoslovenko Instagram mostly original (Instagram 30-day repost rule)",
+   "Pause Kai TikTok slot"
+  ],
+  "agent": "worker",
+  "job": "apply",
+  "at": 1797934433,
+  "task": "Apply what the owner approved.",
+  "new_proposals": 0
  }
 }

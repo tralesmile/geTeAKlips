@@ -61,14 +61,14 @@
    "last_ok": 1797934258
   },
   "worker": {
-   "runs": 5,
-   "state": "working",
+   "runs": 6,
+   "state": "done",
    "task": "Apply what the owner approved.",
    "job": "apply",
    "started_at": 1797934259,
-   "finished_at": 1797865758,
-   "last_ok": 1797865758,
-   "summary": "nothing new approved · 6 waiting for your OK"
+   "finished_at": 1797934433,
+   "last_ok": 1797934433,
+   "summary": "rejected 6 · 7 waiting for your OK"
   },
   "claude_strategist": {
    "runs": 1,
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": "worker",
- "updated": 1797934259,
+ "current": null,
+ "updated": 1797934433,
  "done_today": {
   "2026-12-22": [
    "analyst/analyze",
@@ -109,7 +109,8 @@
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot",
-   "researcher/research"
+   "researcher/research",
+   "worker/apply"
   ]
  },
  "fails_today": {
