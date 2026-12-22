@@ -1,0 +1,11 @@
+{
+ "reporter": {
+  "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent",
+  "alerts": [],
+  "agent": "reporter",
+  "job": "snapshot",
+  "at": 1797926971,
+  "task": "Save today's numbers and send alerts.",
+  "new_proposals": 0
+ }
+}
