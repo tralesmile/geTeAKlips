@@ -1,5 +1,5 @@
 {
- "updated": 1797970380,
+ "updated": 1797974114,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1137,6 +1137,175 @@
    "layout": "reality",
    "duration": 33,
    "check": null
+  },
+  {
+   "name": "20261222202425_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_17001.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222202425_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_17001.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222202425_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_17001.mp4",
+   "made_at": 1797971188,
+   "hook": "Zašto Ljatif misli da je ovo propast?",
+   "title": "Ljatif poludeo i priznao istinu o strimovanju",
+   "caption": "Ljatif potpuno pukao i ispričao surovu istinu o strimovanju i parama. Da li je ovo previše za 20 sati? Koje je vaše mišljenje?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 18,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "ću, → Ćuti",
+     "Delike, → Deliću,",
+     "brin. → brini",
+     "zi → se",
+     "Sede → Sve",
+     "i → da,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222202425_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_17001.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222202425_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_17001.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222202425_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_17001.mp4",
+   "made_at": 1797971246,
+   "hook": "Ljatif bacio pola miliona ni za šta",
+   "title": "Ljatif totalno pukao i bacio pola miliona",
+   "caption": "Ljatif ostao bez teksta kad je shvatio šta je uradio sa parama! Pola miliona bačeno u sekundi. Zapratite za još ovakvih klipova!",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Kaj → Kao",
+     "osjećaj, → osećaj,",
+     "konim → kojem",
+     "tuc → tu"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222203820_01_zile_01a29945-d7c8-7c6b-84d7-8d5be306d430_37285.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222203820_01_zile_01a29945-d7c8-7c6b-84d7-8d5be306d430_37285.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222203820_01_zile_01a29945-d7c8-7c6b-84d7-8d5be306d430_37285.mp4",
+   "made_at": 1797971994,
+   "hook": "Zašto Zile vrišti zbog deset miliona?",
+   "title": "Zile izgubio živce zbog cene za Lamba",
+   "caption": "Zile se iznervirao na strimu kad je video koliko mu para fali za Lambo od deset miliona! Koji auto vi skupljate?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 8,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [
+     "Dvijeljade. → Dve",
+     "nijem → nijesam",
+     "nijem → nijesam",
+     "dvijet → dva",
+     "bura → evra",
+     "dvijet → dva"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222205044_00_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_00_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_00_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
+   "made_at": 1797972707,
+   "hook": "Baka Prase ostavio 20 dinara bakšiša",
+   "title": "Baka Prase otkrio kakav je baksis ostavio konobaru",
+   "caption": "Baka Prase objasnio zašto je ostavio samo 20 dinara bakšiša na ogroman račun u restoranu. Da li je u pravu ili ne?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook",
+     "caption",
+     "comment"
+    ],
+    "examples": [
+     "lute, → lud"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222205044_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
+   "made_at": 1797972767,
+   "hook": "Baka Prase brutalno o Marku Jacku",
+   "title": "Baka Prase progovorio o Marku Jacku i gledanosti",
+   "caption": "Baka Prase bez dlake na jeziku otkrio istinu o Marku Jacku i tome koliko zapravo drži hajp na strimu. Šta vi mislite?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption",
+     "comment"
+    ],
+    "examples": [
+     "Moraz, → Moraš",
+     "mogo → mogao",
+     "osasto. → svašta",
+     "Ašto? → Zašto",
+     "šupo. → šupak",
+     "mentalač, → mentalac"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222205044_02_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_02_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_02_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
+   "made_at": 1797972833,
+   "hook": "Baka Prase se pohvalio pa pokajao",
+   "title": "Baka Prase kupio patike pa ga Igor pokopao",
+   "caption": "Baka Prase se prisetio kako je kupio patike od 5000 dinara i kako ga je Igor u sekundi spustio. Kako biste vi reagovali?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [
+     "comment"
+    ],
+    "examples": [
+     "si → se",
+     "si → se",
+     "bravi, → brate,"
+    ],
+    "rejected": null
+   }
   }
  ]
 }

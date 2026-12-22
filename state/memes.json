@@ -2328,6 +2328,49 @@
   "request_id": "54dd6151c5cc48d08afb399978be28de",
   "direct": null,
   "likes": 3,
-  "views": 171
+  "views": 169
+ },
+ {
+  "format": "chat",
+  "topic": "slatkiši koji se čuvaju za goste",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Je l' mogu da otvorim ove bajadere iz ormara, jede mi se nešto slatko?"
+   },
+   {
+    "from": "Mama",
+    "text": "Ne pipaj to, to stoji za goste ako neko naiđe."
+   },
+   {
+    "from": "Ćale",
+    "text": "Ženo, te bajadere stoje tu od prošlog Đurđevdana, prošao im rok."
+   },
+   {
+    "from": "Mama",
+    "text": "Neka stoje, lepo izgleda na stolu uz kafu."
+   },
+   {
+    "from": "Ja",
+    "text": "Znači gostima nudiš bajato, a meni ne daš?"
+   },
+   {
+    "from": "Mama",
+    "text": "Oni uzmu jednu iz pristojnosti, ti bi pojeo celu kutiju za dva minuta."
+   }
+  ],
+  "jokes": [],
+  "caption": "Svaka balkanska kuća ima onu jednu bombonjeru koja služi isključivo kao dekoracija za goste. Da li i vaša mama čuva slatkiše pod ključem? 😂👇",
+  "comment": "Koliko je najduže neka bombonjera stajala kod vas u kući pre nego što je neko pojeo? 💀",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1797974108,
+  "request_id": "e3583b4f4a9f44798023f98f992cfbdc",
+  "direct": null
  }
 ]
