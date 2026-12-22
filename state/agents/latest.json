@@ -60,42 +60,37 @@
   "new_proposals": 2
  },
  "analyst": {
-  "summary": "Mire outperforms Ljatif on GTA TikTok, data is thin, and stream dispute keyword filtering is a solid idea.",
+  "summary": "Mire clips dominate GTA TikTok with 53,685 views and 862 median, while Ljatif lacks a dedicated account in the numbers and performs lower.",
   "wins": [
-   "GTA TikTok reached 48,077 views in 7 days",
-   "Kai YouTube continues steady performance with 1,253 median views"
+   "GTA TikTok reached 53k views led by Mire drama",
+   "kai/youtube is strong with 9,703 views and 1,431 median"
   ],
   "losses": [
-   "AI quota exhaustion caused 17 job failures blocking multiple clip slots"
+   "AI quota exhaustion caused 12 errors in 24h blocking research and creator agents",
+   "tips and gtatips posted 0 in 24h"
   ],
   "audience": [
    {
     "account": "gta/tiktok",
-    "who": "Balkan TikTok users interested in gaming and streamer drama",
-    "they_like": "Mire streamer drama and botting accusations",
+    "who": "Balkan TikTok users interested in gaming drama",
+    "they_like": "Streamer drama hooks like Da li Mire stvarno botuje preglede",
     "avoid": "Low-energy clips"
-   },
-   {
-    "account": "balkan2/tiktok",
-    "who": "Balkan TikTok users following creator debts and lifestyle",
-    "they_like": "Ljatif debt drama and confrontation hooks",
-    "avoid": "Generic clips"
    }
   ],
   "best_hours": [
-   "13:07 High engagement window for TikTok streamer clips based on current traffic"
+   "16:00 ... highest average views per post (3,195 views across 7 posts) in 7-day data"
   ],
   "findings": [
    {
-    "finding": "Mire botting drama heavily outperforms Ljatif debt drama on GTA TikTok, while data across accounts remains thin.",
-    "evidence": "gta/tiktok has 24 posts, 48,077 views, median 880, best 10,732 (Mire). balkan2/tiktok has 17 posts, 15,599 views, median 674, best 6,441 and 34,540 last week (Ljatif). Data volume is low.",
-    "action": "Prioritize Mire clips for GTA TikTok while keeping Ljatif clips flowing on balkan2."
+    "finding": "Mire clips on GTA TikTok perform exceptionally well compared to general streamer clips",
+    "evidence": "gta/tiktok has 25 posts, 53,685 views, 862 median, and 11,127 best view with best hook Da li Mire stvarno botuje preglede",
+    "action": "Keep Mire and Ljatif drama clips flowing to GTA TikTok while monitoring AI quotas"
    }
   ],
   "agent": "analyst",
   "job": "analyze",
-  "at": 1797860469,
-  "task": "Compare Mire vs Ljatif using the median and post count per streamer on gta and balkan2 TikTok, not just the best clip. Best clips so far: Mire 10,732, Ljatif 6,441, and Ljatif 34,540 last week. Say clearly that the data is thin. Then judge the pending idea 'filter Balkan streams for dispute keywords' (telefon, duguje, kamera) and give a yes/no recommendation.",
+  "at": 1797930578,
+  "task": "Compare performance between Mire (862 median on GTA) and Ljatif clips on TikTok.",
   "new_proposals": 0
  },
  "worker": {

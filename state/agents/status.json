@@ -21,14 +21,14 @@
    "summary": "Clip posting is fine: GTA posted 4 of 4 slots, Baka 2 of 2, and no GitHub jobs failed. But Gemini's free quota ran out, the Claude backup also fails, and tips and gtatips posted 0 in 24h."
   },
   "analyst": {
-   "runs": 4,
-   "state": "working",
+   "runs": 5,
+   "state": "done",
    "task": "Compare performance between Mire (862 median on GTA) and Ljatif clips on TikTok.",
    "job": "analyze",
    "started_at": 1797930570,
-   "finished_at": 1797860469,
-   "last_ok": 1797860469,
-   "summary": "Mire outperforms Ljatif on GTA TikTok, data is thin, and stream dispute keyword filtering is a solid idea."
+   "finished_at": 1797930578,
+   "last_ok": 1797930578,
+   "summary": "Mire clips dominate GTA TikTok with 53,685 views and 862 median, while Ljatif lacks a dedicated account in the numbers and performs lower."
   },
   "researcher": {
    "runs": 0,
@@ -97,10 +97,11 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": "analyst",
- "updated": 1797930570,
+ "current": null,
+ "updated": 1797930578,
  "done_today": {
   "2026-12-22": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
