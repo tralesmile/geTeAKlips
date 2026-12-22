@@ -820,5 +820,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "Hooks are readable, but 2 of 4 clips have a weak first frame. Mire's hook is not on screen at all, and the Delić and Zile boxes sit on top of game HUD. The 'Da li …?' pattern is our proven winner (11,127 views), so I used it for the new hooks."
+ },
+ {
+  "at": 1797934259,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
