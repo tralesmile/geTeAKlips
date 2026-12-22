@@ -874,5 +874,11 @@
   "agent": "claude_director",
   "kind": "done",
   "text": "Checked: no failed runs; AI quota empty and Claude backup fails with 'credit balance too low' (billing, owner). Fixed: whatif script retry+reason. Built 1 approved item (oldest); the rest wait for next days."
+ },
+ {
+  "at": 1797937733,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]
