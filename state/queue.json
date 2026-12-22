@@ -1,5 +1,5 @@
 {
- "updated": 1797980353,
+ "updated": 1797980977,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1452,6 +1452,87 @@
      "ladeš? → lažeš",
      "Treboj → Treba",
      "kot. → kod"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222225737_00_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222225737_00_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222225737_00_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_0.mp4",
+   "made_at": 1797980384,
+   "hook": "Da li Marko zavisi od Baka Praseta?",
+   "title": "Baka Prase o Marku Jacku: Nema leba da jede bez mene!",
+   "caption": "Baka Prase brutalno o Marku Jacku i tome zašto ne može bez njega. Da li je u pravu?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "nastavit → nastaviti",
+     "Sedna → Seda",
+     "tače, → taće",
+     "če, → će",
+     "htio → hteo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222225737_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222225737_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222225737_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_0.mp4",
+   "made_at": 1797980491,
+   "hook": "Baka Prase besan na Marka Jacka",
+   "title": "Baka Prase pobesneo: Marko Jack sad traži pare od Bufača?!",
+   "caption": "Baka Prase proziva Marka Jacka što traži pare za meč nakon što ga je javno vređao. Ko je ovde u pravu?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "doćeš → dođeš",
+     "doćeš → dođeš"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222225737_02_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222225737_02_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222225737_02_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_0.mp4",
+   "made_at": 1797980607,
+   "hook": "Zašto Baka Prase urla na YouTube?",
+   "title": "Baka Prase poludeo na YouTube: Mogu da mi gase sve kanale!",
+   "caption": "Baka Prase screams at YouTube after hitting massive views on his brand new channel despite bans. Who can stop him now?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "odluga → otvara",
+     "odluga → otvara",
+     "terenciji → treći",
+     "kabas! → kabaš!"
     ],
     "rejected": null
    }
