@@ -1,132 +1,6 @@
 {
- "updated": 1797970463,
+ "updated": 1797974025,
  "posts": [
-  {
-   "name": "20261215123607_01_zile_01a27504-5d30-7710-aa19-275ab60b9105_36536.mp4",
-   "request_id": "a7edc30856e94179807f5f19d58e2e80",
-   "posted_at": 1797365520,
-   "streamer": "zile",
-   "hook": "Zile uleteo u haos sa Lambom",
-   "title": "Zile u be\u017eaniji sa Lambom i plenom",
-   "layout": "split",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "hook_style": "A",
-   "recycled_from": null,
-   "profile": "balkan2",
-   "user": "default",
-   "direct": null,
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 1699,
-     "likes": 14,
-     "comments": 1,
-     "shares": 1
-    }
-   },
-   "views": 1699,
-   "likes": 14,
-   "comments": 1,
-   "shares": 1
-  },
-  {
-   "name": "top3_kai_20261215.mp4",
-   "request_id": "db9e15e50e3549fc859b88520db08060",
-   "posted_at": 1797365597,
-   "streamer": "top3-kai",
-   "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 15.12. #shorts",
-   "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 15.12. #shorts",
-   "layout": "top3",
-   "source": null,
-   "platforms": [
-    "youtube"
-   ],
-   "hook_style": null,
-   "recycled_from": null,
-   "profile": null,
-   "user": null,
-   "direct": null,
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=UKPWXL5UvP8"
-   },
-   "per_platform": {
-    "youtube": {
-     "views": 1091,
-     "likes": 9,
-     "comments": 0,
-     "shares": 1
-    }
-   },
-   "views": 1091,
-   "likes": 9,
-   "comments": 0,
-   "shares": 1
-  },
-  {
-   "name": "20261215172008_01_kaicenat_clip2693682602_0.mp4",
-   "request_id": "d02b53ea3f5746b0b96e7e4fc954822e",
-   "posted_at": 1797365606,
-   "streamer": "kaicenat",
-   "hook": "Kai Cenat did NOT expect this entrance",
-   "title": "Kai Cenat Shocked By Special Guest Entrance in GTA 6",
-   "layout": "irl",
-   "source": "twitch-clip",
-   "platforms": [
-    "tiktok"
-   ],
-   "hook_style": "A",
-   "recycled_from": null,
-   "profile": "kai",
-   "user": "kai",
-   "direct": null,
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 264,
-     "likes": 10,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 264,
-   "likes": 10,
-   "comments": 1,
-   "shares": 0
-  },
-  {
-   "name": "20261215111844_00_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
-   "request_id": "ac9c7882586343aeb4642c30da0e4957",
-   "posted_at": 1797365662,
-   "streamer": "dom",
-   "hook": "Can Dom really give away GTA 6?",
-   "title": "Dom Bets GTA 6 On A Karaoke Challenge",
-   "layout": "irl",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "hook_style": "B",
-   "recycled_from": null,
-   "profile": "dom",
-   "user": "dom",
-   "direct": null,
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 147,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 147,
-   "likes": 0,
-   "comments": 1,
-   "shares": 0
-  },
   {
    "name": "20261215113520_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_2205.mp4",
    "request_id": "cb95759dc7aa4948870d1b8af3e06134",
@@ -1007,13 +881,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 11345,
+     "views": 11352,
      "likes": 213,
      "comments": 8,
      "shares": 26
     }
    },
-   "views": 11345,
+   "views": 11352,
    "likes": 213,
    "comments": 8,
    "shares": 26
@@ -1612,13 +1486,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 646,
+     "views": 649,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 646,
+   "views": 649,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -1743,16 +1617,16 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 10692,
+     "views": 10705,
      "likes": 222,
      "comments": 5,
-     "shares": 8
+     "shares": 9
     }
    },
-   "views": 10692,
+   "views": 10705,
    "likes": 222,
    "comments": 5,
-   "shares": 8
+   "shares": 9
   },
   {
    "name": "20261218153118_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_19530.mp4",
@@ -2556,13 +2430,13 @@
      "shares": 2
     },
     "tiktok": {
-     "views": 312,
+     "views": 313,
      "likes": 4,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 318,
+   "views": 319,
    "likes": 4,
    "comments": 2,
    "shares": 2
@@ -2650,7 +2524,7 @@
    "links": {},
    "per_platform": {
     "youtube": {
-     "views": 2339,
+     "views": 2427,
      "likes": 16,
      "comments": 1,
      "shares": 1
@@ -2662,7 +2536,7 @@
      "shares": 0
     }
    },
-   "views": 2340,
+   "views": 2428,
    "likes": 16,
    "comments": 2,
    "shares": 1
@@ -2865,13 +2739,13 @@
      "shares": 0
     },
     "instagram": {
-     "views": 326,
+     "views": 335,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 336,
+   "views": 345,
    "likes": 1,
    "comments": 2,
    "shares": 0
@@ -2897,7 +2771,7 @@
    "links": {},
    "per_platform": {
     "youtube": {
-     "views": 4257,
+     "views": 4358,
      "likes": 9,
      "comments": 1,
      "shares": 1
@@ -2909,7 +2783,7 @@
      "shares": 0
     }
    },
-   "views": 4257,
+   "views": 4358,
    "likes": 9,
    "comments": 2,
    "shares": 1
@@ -3306,13 +3180,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 744,
+     "views": 745,
      "likes": 7,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 744,
+   "views": 745,
    "likes": 7,
    "comments": 1,
    "shares": 0
@@ -3492,14 +3366,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 529,
-     "likes": 4,
+     "views": 857,
+     "likes": 6,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 529,
-   "likes": 4,
+   "views": 857,
+   "likes": 6,
    "comments": 1,
    "shares": 0
   },
@@ -3585,13 +3459,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1353,
+     "views": 1354,
      "likes": 9,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1353,
+   "views": 1354,
    "likes": 9,
    "comments": 1,
    "shares": 0
@@ -3651,14 +3525,14 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 7067,
-     "likes": 31,
+     "views": 7251,
+     "likes": 32,
      "comments": 6,
      "shares": 0
     }
    },
-   "views": 7067,
-   "likes": 31,
+   "views": 7251,
+   "likes": 32,
    "comments": 6,
    "shares": 0
   },
@@ -3713,14 +3587,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 11850,
-     "likes": 150,
+     "views": 11914,
+     "likes": 151,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 11850,
-   "likes": 150,
+   "views": 11914,
+   "likes": 151,
    "comments": 1,
    "shares": 2
   },
@@ -3837,13 +3711,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 635,
+     "views": 638,
      "likes": 10,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 635,
+   "views": 638,
    "likes": 10,
    "comments": 0,
    "shares": 0
@@ -3868,14 +3742,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 126,
-     "likes": 0,
+     "views": 207,
+     "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 126,
-   "likes": 0,
+   "views": 207,
+   "likes": 1,
    "comments": 1,
    "shares": 0
   },
@@ -3899,13 +3773,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 135,
+     "views": 173,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 135,
+   "views": 173,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -3930,13 +3804,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 136,
+     "views": 137,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 136,
+   "views": 137,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -3992,13 +3866,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 831,
+     "views": 847,
      "likes": 10,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 831,
+   "views": 847,
    "likes": 10,
    "comments": 1,
    "shares": 0
@@ -4085,14 +3959,14 @@
    "links": {},
    "per_platform": {
     "youtube": {
-     "views": 803,
-     "likes": 11,
+     "views": 813,
+     "likes": 12,
      "comments": 0,
      "shares": 1
     }
    },
-   "views": 803,
-   "likes": 11,
+   "views": 813,
+   "likes": 12,
    "comments": 0,
    "shares": 1
   },
@@ -4116,13 +3990,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 206,
+     "views": 210,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 206,
+   "views": 210,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -4178,13 +4052,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 126,
+     "views": 127,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 126,
+   "views": 127,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -4271,13 +4145,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 254,
+     "views": 258,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 254,
+   "views": 258,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -4364,13 +4238,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 82,
+     "views": 90,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 82,
+   "views": 90,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -4395,13 +4269,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 155,
+     "views": 156,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 155,
+   "views": 156,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -4426,13 +4300,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 65,
+     "views": 71,
      "likes": 0,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 65,
+   "views": 71,
    "likes": 0,
    "comments": 0,
    "shares": 0
@@ -4523,13 +4397,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 858,
+     "views": 863,
      "likes": 15,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 858,
+   "views": 863,
    "likes": 15,
    "comments": 1,
    "shares": 0
@@ -4554,13 +4428,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 99,
+     "views": 107,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 99,
+   "views": 107,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -4585,13 +4459,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 277,
+     "views": 383,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 277,
+   "views": 383,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -4616,13 +4490,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 69,
+     "views": 92,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 69,
+   "views": 92,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -4647,13 +4521,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 59,
+     "views": 75,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 59,
+   "views": 75,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -4678,13 +4552,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 105,
+     "views": 230,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 105,
+   "views": 230,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -4709,13 +4583,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 51,
+     "views": 60,
      "likes": 0,
      "comments": 0,
      "shares": 0
     }
    },
-   "views": 51,
+   "views": 60,
    "likes": 0,
    "comments": 0,
    "shares": 0
@@ -4740,14 +4614,14 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 367,
-     "likes": 4,
+     "views": 660,
+     "likes": 6,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 367,
-   "likes": 4,
+   "views": 660,
+   "likes": 6,
    "comments": 1,
    "shares": 1
   },
@@ -4771,13 +4645,13 @@
    "links": {},
    "per_platform": {
     "instagram": {
-     "views": 132,
+     "views": 134,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 132,
+   "views": 134,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -4802,15 +4676,139 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 12,
+     "views": 31,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 12,
+   "views": 31,
    "likes": 0,
    "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261221160538_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_0.mp4",
+   "request_id": "0e780dc554124ec9988bddecfda903e9",
+   "posted_at": 1797970222,
+   "streamer": "ljatif",
+   "hook": "Ljatif oplja\u010dkao celu banku, pa ovo",
+   "title": "Ljatif i plja\u010dka cele banke: ovo niko nije o\u010dekivao",
+   "layout": "split",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "A",
+   "recycled_from": null,
+   "profile": "balkan2",
+   "user": "default",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 20,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   },
+   "views": 20,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
+  },
+  {
+   "name": "20261220154531_25_pink_videoplayback_7741.mp4",
+   "request_id": "d919f43e218a4a6c9a9c48c77da92e65",
+   "posted_at": 1797970284,
+   "streamer": "pink",
+   "hook": "Kad takmi\u010dar donese kola\u010de Desingerici",
+   "title": "Desingerica i kola\u010di",
+   "layout": "irl",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": null,
+   "recycled_from": null,
+   "profile": "maligangster",
+   "user": "tips",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 34,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 34,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "20261221233716_01_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+   "request_id": "04e393ba7a304873b950ab9dd40cf389",
+   "posted_at": 1797970371,
+   "streamer": "dom",
+   "hook": "Did Dom just get caught cheating?",
+   "title": "Dom Accused Of Hacking In Roblox Spelling Bee",
+   "layout": "split",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "B",
+   "recycled_from": null,
+   "profile": "dom",
+   "user": "dom",
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "tiktok": {
+     "views": 73,
+     "likes": 1,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 73,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0
+  },
+  {
+   "name": "top3_kai_20261222.mp4",
+   "request_id": "2b97c049c9834adb88639296fdda0342",
+   "posted_at": 1797970621,
+   "streamer": "top3-kai",
+   "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 22.12. #shorts",
+   "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 22.12. #shorts",
+   "layout": "top3",
+   "source": null,
+   "platforms": [
+    "youtube"
+   ],
+   "hook_style": null,
+   "recycled_from": null,
+   "profile": null,
+   "user": null,
+   "direct": null,
+   "links": {},
+   "per_platform": {
+    "youtube": {
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    }
+   },
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
    "shares": 0
   }
  ]
