@@ -832,5 +832,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "rejected 6 · 7 waiting for your OK"
+ },
+ {
+  "at": 1797934697,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
