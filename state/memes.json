@@ -2266,5 +2266,23 @@
   "posted_at": 1797941537,
   "request_id": "cebb670566474f8b859034ad289293bc",
   "direct": null
+ },
+ {
+  "format": "jokes",
+  "topic": "dnevna doza balkanskih viceva",
+  "label": "VICEVI",
+  "title": "4 KRATKA VICA ZA DANAS: Treći me je dotukao",
+  "jokes": [
+   "Pita sin ćaleta:\n- Ćale, šta je to teorija relativiteta?\n- Vidi sine, kad majstor kaže 'stižem za 5 minuta', čekaš 3 sata. A kad stigne račun za struju, ode plata za 5 sekundi.",
+   "Došao majstor kod baka Rade da popravi šporet:\n- Bako, pa ovde vam radi samo jedna ringla!\n- Sine moj, pa i meni radi samo jedan bubreg, pa ne kukam nego kuvam ručak!",
+   "Zaustavlja policajac vozača u tri ujutru:\n- Gospodine, gde ste pošli u ovo doba?\n- Na predavanje o štetnosti kasnog izlaska i lošim navikama.\n- Ko bre drži to predavanje u tri ujutru?\n- Moja žena čim uđem u kuću.",
+   "Pita komšija komšiju u zgradi:\n- Šta ti je to sa ulaznim vratima, što škripe ovako jezivo?\n- Ma to mi je alarm za taštu, čim škripnu znam da imam tačno pet sekundi da pobegnem u garažu."
+  ],
+  "caption": "Nema boljeg leka za naporan dan od dobrog starog humora! Koji vic vam je danas najviše popravio raspoloženje? 💬👇",
+  "comment": "Koji je pobednik dana? 1, 2, 3 ili 4? 👇",
+  "mode": "vicevi",
+  "posted_at": 1797952440,
+  "request_id": "42d6e20b6a6e4d44a378df9305c0b493",
+  "direct": null
  }
 ]

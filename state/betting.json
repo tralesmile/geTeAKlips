@@ -1370,6 +1370,28 @@
    "id": "1797941765",
    "date": "2026-12-22",
    "direct": null
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Braga",
+   "away": "Académico de Viseu",
+   "kickoff": "19:45",
+   "tip": "1",
+   "tip_name": "Pobeda domaćina",
+   "confidence": 4,
+   "reasons": [
+    "Braga je apsolutni favorit na svom terenu protiv slabijeg rivala.",
+    "Domaćin ulazi motivisan da prekine promenljivu seriju rezultata.",
+    "Gosti imaju samo jednu pobedu u poslednjih pet utakmica."
+   ],
+   "caption": "Braga na svom stadionu dočekuje Académico de Viseu i želi sigurna tri boda pred svojim navijačima. Razlika u kvalitetu dva tima je velika, pa očekujemo da domaćin opravda ulogu favorita. Da li i vi stavljate jedinicu na tiketu?",
+   "sources": [
+    "https://www.ligaportugal.pt",
+    "https://www.flashscore.com"
+   ],
+   "id": "1797952866",
+   "date": "2026-12-22",
+   "direct": null
   }
  ]
 }
