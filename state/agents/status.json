@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 5,
-   "state": "working",
+   "runs": 6,
+   "state": "done",
    "task": "Read the numbers and set today's focus; give each agent one concrete task.",
    "job": "plan",
    "started_at": 1797926973,
-   "finished_at": 1797862016,
-   "last_ok": 1797862016,
-   "summary": "17 AI jobs failed due to empty API quotas, pausing carczarr_baka, but GTA drama clips (Mire, Ljatif) lead our 90k weekly views."
+   "finished_at": 1797926983,
+   "last_ok": 1797926983,
+   "summary": "GTA TikTok hit 53k views led by Mire drama; today we keep clips moving and resolve AI quota blocks."
   },
   "ops": {
    "runs": 5,
@@ -97,10 +97,11 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": "orchestrator",
- "updated": 1797926973,
+ "current": null,
+ "updated": 1797926983,
  "done_today": {
   "2026-12-22": [
+   "orchestrator/plan",
    "reporter/snapshot"
   ]
  },
