@@ -22,10 +22,10 @@
   },
   "analyst": {
    "runs": 4,
-   "state": "done",
-   "task": "Compare Mire vs Ljatif using the median and post count per streamer on gta and balkan2 TikTok, not just the best clip. Best clips so far: Mire 10,732, Ljatif 6,441, and Ljatif 34,540 last week. Say clearly that the data is thin. Then judge ",
+   "state": "working",
+   "task": "Compare performance between Mire (862 median on GTA) and Ljatif clips on TikTok.",
    "job": "analyze",
-   "started_at": 1797860461,
+   "started_at": 1797930570,
    "finished_at": 1797860469,
    "last_ok": 1797860469,
    "summary": "Mire outperforms Ljatif on GTA TikTok, data is thin, and stream dispute keyword filtering is a solid idea."
@@ -97,8 +97,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1797930568,
+ "current": "analyst",
+ "updated": 1797930570,
  "done_today": {
   "2026-12-22": [
    "ops/check",
