@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 6,
-   "state": "working",
+   "runs": 7,
+   "state": "done",
    "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
    "job": "brief",
    "started_at": 1797937732,
-   "finished_at": 1797926983,
-   "last_ok": 1797926983,
-   "summary": "GTA TikTok hit 53k views led by Mire drama; today we keep clips moving and resolve AI quota blocks."
+   "finished_at": 1797937795,
+   "last_ok": 1797937795,
+   "summary": "Clip queues are posting fine, but AI quota errors stopped text generation for memes and betting tips."
   },
   "ops": {
    "runs": 6,
@@ -99,14 +99,15 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": "orchestrator",
- "updated": 1797937732,
+ "current": null,
+ "updated": 1797937795,
  "done_today": {
   "2026-12-22": [
    "analyst/analyze",
    "creator/create",
    "designer/design",
    "ops/check",
+   "orchestrator/brief",
    "orchestrator/plan",
    "reporter/snapshot",
    "researcher/research",

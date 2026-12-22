@@ -204,45 +204,48 @@
   "new_proposals": 2
  },
  "orchestrator_brief": {
-  "headline": "AI quota exhaustion blocked 17 jobs and left the Baka Prase slot empty while GTA clips hit 48k views.",
-  "summary": "17 AI jobs failed due to empty API quotas, pausing carczarr_baka, but GTA drama clips (Mire, Ljatif) lead our 90k weekly views.",
+  "headline": "GTA TikTok hit 53,685 views with Mire drama, but AI quota ran out and Claude backup has no credit.",
+  "summary": "Clip queues are posting fine, but AI quota errors stopped text generation for memes and betting tips.",
   "did": [
-   "Ops found 17 failed AI jobs caused by exhausted Gemini and Claude quotas, blocking carczarr_baka and maligangster.",
-   "Analyst noted GTA TikTok reached 48k views in 7 days, showing Mire drama outperforms Ljatif debt angles while data is thin.",
-   "Designer reviewed upcoming clip hooks and captions for gta and balkan2 to boost engagement."
+   "Tracked 100,966 views across 11 accounts (GTA TikTok leads with 53,685 views and 862 median).",
+   "Confirmed Mire drama clips drive our highest views (best hook hit 11,127 views with 'Da li Mire stvarno botuje preglede?').",
+   "Investigated 12 AI quota failures: Gemini free limit ran out, and Claude backup returned 400 because credit balance is too low.",
+   "Observed tips and gtatips accounts posted 0 in 24h because AI text generation stalled.",
+   "Generated 6 Serbian Latinica hooks for upcoming Mire and Ljatif clips based on proven question formats."
   ],
-  "why": "API limits directly starve our top-performing TikTok slots of fresh clips, halting our core growth engine.",
+  "why": "Mire drama on GTA TikTok is our strongest growth engine right now, but AI quota blocks stop new clip captioning, memes, and betting tips from generating.",
   "where": [
    "gta/tiktok",
-   "balkan2/tiktok",
-   "carczarr_baka"
+   "tips",
+   "gtatips",
+   "balkan2",
+   "kai/youtube"
   ],
   "improve": [
-   "Add a free 2nd Gemini key to stop afternoon AI quota blackouts.",
-   "Prioritize Mire drama clips on GTA TikTok based on higher median performance.",
-   "Investigate maligangster slot queue assignment to clear the 27 waiting clips."
+   "Add a second free Gemini API key to Clip Studio so text generation stops crashing every afternoon.",
+   "Prioritize question hooks ('Da li je X stvarno...?') on remaining Mire and Ljatif clips in the GTA queue.",
+   "Verify if tips and gtatips queue refill automatically once Gemini free daily quota resets."
   ],
   "build_next": [
-   "Free 2nd Gemini key integration to prevent daily AI generation stops.",
-   "Stream dispute keyword filter for Balkan streams to capture high-value arguments."
+   "Chat story generator 'Viber porodica' (reported at ~78% completion) to post text drama without video clipping."
   ],
   "needs_you": [
-   "Approve proposal to add a 2nd free Gemini key to fix AI job failures.",
-   "Approve proposal to filter Balkan streams for dispute keywords."
+   "Decide whether to add a second free Gemini API key in settings or top up Claude backup balance to stop daily 400 errors."
   ],
   "team": {
-   "orchestrator": "Led daily planning and compiled team outputs.",
-   "ops": "Investigated 17 failed AI jobs and quota blockages.",
-   "analyst": "Compared Mire vs Ljatif performance on TikTok and reviewed keyword filtering.",
-   "worker": "Checked pending approvals and queue states.",
-   "reporter": "Tracked daily metrics (90,528 views over 7 days, 58 queue).",
-   "designer": "Enhanced hooks and captions for upcoming posts."
+   "reporter": "Saved daily snapshot of 11 accounts, 2,594 followers, and 91 queued clips.",
+   "ops": "Audited 12 AI quota blocks, checked 91 queued clips, and reported 0 posts on tips and gtatips.",
+   "analyst": "Analyzed GTA TikTok performance (53k views) and confirmed Mire question hooks win.",
+   "researcher": "Checked trends in MK/RS/HR and mapped sports and local trends to betting and meme formats.",
+   "creator": "Drafted 6 Serbian Latinica hook scripts for Mire and Ljatif drama clips.",
+   "claude_director": "Fixed whatif retry script and confirmed Claude backup fails due to low credit balance.",
+   "claude_strategist": "Identified daily afternoon quota exhaustion and advised adding a second Gemini key."
   },
-  "date": "2026-12-21",
-  "pending": 8,
+  "date": "2026-12-22",
+  "pending": 0,
   "agent": "orchestrator",
   "job": "brief",
-  "at": 1797862016,
+  "at": 1797937795,
   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
   "new_proposals": 0
  },
