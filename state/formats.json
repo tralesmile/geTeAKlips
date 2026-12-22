@@ -21,9 +21,10 @@
   "Earth rotation stop",
   "giant insects biology",
   "Earth planetary rings",
-  "Oceans losing salt"
+  "Oceans losing salt",
+  "Falling into Jupiter"
  ],
- "toon_turn_carczarr_story": 5,
+ "toon_turn_carczarr_story": 6,
  "toon_used_prica": [
   "zima yugo slava",
   "Baba i tehnologija",
@@ -31,7 +32,8 @@
   "balkanska svadba pecenje",
   "balkanski humor auto",
   "balkanska nova godina",
-  "tehnologija i sarmu"
+  "tehnologija i sarmu",
+  "balkanska slava auto"
  ],
  "toon_turn_carczarr_auto": 3,
  "toon_used_auto": [
@@ -59,5 +61,5 @@
   "Roommate wedding betrayal",
   "Family dog drama"
  ],
- "toon_turn_malogaze_whatif": 3
+ "toon_turn_malogaze_whatif": 4
 }
