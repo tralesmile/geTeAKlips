@@ -1,16 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a1f251-0b40-71d3-989b-8dfe35e54e0f",
-      "streamer": "dom",
-      "window": [
-        39766,
-        50566
-      ],
-      "result": "error:model did not return a JSON array",
-      "at": "2026-11-26 11:09"
-    },
-    {
       "id": "v2940760392",
       "streamer": "lacy",
       "window": [
@@ -1999,6 +1989,16 @@
       ],
       "result": "ok:3",
       "at": "2026-12-22 20:53"
+    },
+    {
+      "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
+      "streamer": "ljatif",
+      "window": [
+        11601,
+        17001
+      ],
+      "result": "ok:2",
+      "at": "2026-12-22 21:46"
     }
   ],
   "progress": {
