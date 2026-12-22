@@ -31,13 +31,14 @@
    "summary": "Mire clips dominate GTA TikTok with 53,685 views and 862 median, while Ljatif lacks a dedicated account in the numbers and performs lower."
   },
   "researcher": {
-   "runs": 0,
-   "state": "working",
+   "runs": 1,
+   "state": "done",
    "task": "Find current live drama topics across Balkan streamers to guide new clips.",
    "job": "research",
    "started_at": 1797930580,
-   "finished_at": 1797862035,
-   "summary": "Gemini quota ran out before my turn today; I run again tomorrow at 09:50."
+   "finished_at": 1797930609,
+   "summary": "Google Trends shows no Balkan streamer drama today, so I can't name a live streamer beef from this data. I used no web search. What we can use: football and fuel/weather topics, plus our own proof that 'Da li…?' question hooks on Mire clips work (best clip 11,127 views).",
+   "last_ok": 1797930609
   },
   "creator": {
    "runs": 0,
@@ -97,14 +98,15 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": "researcher",
- "updated": 1797930580,
+ "current": null,
+ "updated": 1797930609,
  "done_today": {
   "2026-12-22": [
    "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
-   "reporter/snapshot"
+   "reporter/snapshot",
+   "researcher/research"
   ]
  },
  "fails_today": {

@@ -180,5 +180,25 @@
   "why": "tips and gtatips posted 0, Baka has only 7 clips and kai has 4, and the reporter sent 0 alerts.",
   "patch": null,
   "status": "pending"
+ },
+ {
+  "id": "res9306089690",
+  "at": 1797930608,
+  "by": "researcher",
+  "kind": "idea",
+  "title": "Question-hook test on Mire and Ljatif clips",
+  "why": "The top hooks on gta, kai, dom and balkan2 are all questions (Mire 11,127 views vs. an 862 median); try it on 5 waiting clips and compare medians next week.",
+  "patch": null,
+  "status": "pending"
+ },
+ {
+  "id": "res9306089701",
+  "at": 1797930608,
+  "by": "researcher",
+  "kind": "idea",
+  "title": "Write one batch of tip cards and memes after the Gemini quota resets",
+  "why": "tips and gtatips posted 0 in 24h; Chelsea vs Aston Villa (MK 500+) and fuel prices (MK 1000+) are live topics that would go stale.",
+  "patch": null,
+  "status": "pending"
  }
 ]
