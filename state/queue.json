@@ -1,5 +1,5 @@
 {
- "updated": 1797978257,
+ "updated": 1797980353,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1344,6 +1344,115 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222223700_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_6201.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222223700_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_6201.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222223700_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_6201.mp4",
+   "made_at": 1797979102,
+   "hook": "Ljatif poludeo zbog kombija",
+   "title": "Ljatif poludeo na ekipu zbog kombija",
+   "caption": "Ljatif je potpuno izgubio živce kada su saigrači počeli da mu prozivaju kombi. Da li je u pravu ili preteruje?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "odsuđujete → osuđujete",
+     "retard → retardi"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222223700_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_6201.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222223700_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_6201.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222223700_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_6201.mp4",
+   "made_at": 1797979189,
+   "hook": "Ljatif uhvatio saigrača u krađi",
+   "title": "Ljatif uhvatio saigrača kako mu krade zlato",
+   "caption": "Ljatif je uhvatio saigrača kako mu iza leđa uzima zlato i napravio opšti haos. Kako biste vi reagovali na ovo?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "vrej. → vređaj",
+     "uzal. → uzvratio",
+     "petne → petnaest",
+     "zlatih → zlatnih"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222224954_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_14171.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222224954_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_14171.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222224954_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_14171.mp4",
+   "made_at": 1797979865,
+   "hook": "Genije odbio donaciju od 2000",
+   "title": "Genije poludeo na fana koji je prodao auto zbog donacije",
+   "caption": "Genije poručio fanu koji je prodao auto da prestane slati pare i otvori firmu. Šta vi mislite o ovome?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 2,
+    "texts_fixed": [
+     "comment"
+    ],
+    "examples": [
+     "troši → trošiti",
+     "slat, → slati"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222224954_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_14171.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222224954_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_14171.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222224954_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_14171.mp4",
+   "made_at": 1797979981,
+   "hook": "Da li će se Genije izvući?",
+   "title": "Genije napravio opšti haos u GTA 5 RP",
+   "caption": "Genije upao u totalni haos u GTA 5 RP tokom akcije sa policijom. Kako biste vi reagovali u ovoj situaciji?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 11,
+    "dropped": 1,
+    "texts_fixed": [
+     "hook",
+     "title"
+    ],
+    "examples": [
+     "sto → što",
+     "ladeš? → lažeš",
+     "stá → šta",
+     "ladeš? → lažeš",
+     "Treboj → Treba",
+     "kot. → kod"
+    ],
     "rejected": null
    }
   }
