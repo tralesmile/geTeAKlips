@@ -1,5 +1,5 @@
 {
- "updated": 1797968560,
+ "updated": 1797970380,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -296,20 +296,6 @@
    "check": null
   },
   {
-   "name": "20261220154531_25_pink_videoplayback_7741.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154531_25_pink_videoplayback_7741.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154531_25_pink_videoplayback_7741.mp4",
-   "made_at": 1797781582,
-   "hook": "Kad takmičar donese kolače Desingerici",
-   "title": "Desingerica i kolači",
-   "caption": "Desingerica se oduševio kolačima! Hrana iznad svega! 🍪😋 #yugoslovenko #desingerica #kolaci #hrana",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
    "name": "20261221122717_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
    "streamer": "ljatif",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221122717_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.jpg",
@@ -502,20 +488,6 @@
    "title": "Kai Cenat Talks To A Fan's Mom Live",
    "caption": "Kai Cenat runs into a dedicated fan and actually talks to his mom live on stream. What would you do in this situation?",
    "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261221160538_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_0.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221160538_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221160538_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_0.mp4",
-   "made_at": 1797869209,
-   "hook": "Ljatif opljačkao celu banku, pa ovo",
-   "title": "Ljatif i pljačka cele banke: ovo niko nije očekivao",
-   "caption": "Ljatif nakon pljačke cele banke eksplodira od emocija u live-u. Ko je kriv za ovo? Napiši u komentar!",
-   "layout": "split",
    "duration": null,
    "check": null
   },
@@ -818,31 +790,6 @@
      "Podakle → Odakle",
      "nama → nam",
      "pusidola, → pussydestroyer,"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261221233716_01_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_01_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_01_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "made_at": 1797896444,
-   "hook": "Did Dom just get caught cheating?",
-   "title": "Dom Accused Of Hacking In Roblox Spelling Bee",
-   "caption": "Dom uses AI to destroy a public Roblox spelling lobby and everyone thinks he is hacking. Would you report him?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Quaggintillion. → Quinquagintillion.",
-     "Quaggintillion. → Quinquagintillion.",
-     "Monokotileadness. → Monocotyledonness."
     ],
     "rejected": null
    }

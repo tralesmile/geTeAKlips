@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797164433,
-  "source": "clips/kaicenat",
-  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
-  "run": "49107781689"
- },
- {
   "at": 1797164439,
   "source": "ai",
   "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
@@ -1799,5 +1793,11 @@
   "source": "agents/orchestrator",
   "message": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro",
   "run": "50787221229"
+ },
+ {
+  "at": 1797970233,
+  "source": "post/yugo_reality",
+  "message": "upload failed, clip kept for the next slot: YouTube daily upload limit of Upload-Post was reached (their side); try again after 09:00",
+  "run": "51157744688"
  }
 ]
