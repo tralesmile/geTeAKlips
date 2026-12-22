@@ -209,7 +209,7 @@
   "title": "Fixed hook box position, HUD-safe",
   "why": "In 2 of 4 upcoming thumbnails (Delić, Zile) the hook box covers game HUD or a charity bar, and in clip 2 the hook is missing from the first frame.",
   "patch": null,
-  "status": "pending"
+  "status": "approved"
  },
  {
   "id": "des9342582111",
@@ -219,6 +219,7 @@
   "title": "Hook must match the clip's mood",
   "why": "Mire's hook and caption say 'popizdeo / pukao', but the thumbnail shows a calm talk; the Mire hooks that worked were questions about what he did, not exaggerated emotion.",
   "patch": null,
-  "status": "pending"
+  "status": "noted",
+  "done_at": 1797934781
  }
 ]

@@ -94,20 +94,15 @@
   "new_proposals": 0
  },
  "worker": {
-  "summary": "rejected 6 · 7 waiting for your OK",
+  "summary": "handed to Claude 1: Fixed hook box position, HUD-safe · 5 waiting for your OK",
   "applied": [],
-  "handed_to_claude": [],
-  "rejected": [
-   "Filter Balkan streams for dispute keywords",
-   "Stop the daily AI blackout: add a 2nd free Gemini key",
-   "AI budget guard: save Gemini quota for clip picking",
-   "Hook A/B test: judge by median, not average",
-   "Keep yugoslovenko Instagram mostly original (Instagram 30-day repost rule)",
-   "Pause Kai TikTok slot"
+  "handed_to_claude": [
+   "Fixed hook box position, HUD-safe"
   ],
+  "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1797934433,
+  "at": 1797934781,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

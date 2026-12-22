@@ -61,14 +61,14 @@
    "last_ok": 1797934258
   },
   "worker": {
-   "runs": 6,
-   "state": "working",
+   "runs": 7,
+   "state": "done",
    "task": "Apply what the owner approved.",
    "job": "apply",
    "started_at": 1797934696,
-   "finished_at": 1797934433,
-   "last_ok": 1797934433,
-   "summary": "rejected 6 · 7 waiting for your OK"
+   "finished_at": 1797934781,
+   "last_ok": 1797934781,
+   "summary": "handed to Claude 1: Fixed hook box position, HUD-safe · 5 waiting for your OK"
   },
   "claude_strategist": {
    "runs": 1,
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": "worker",
- "updated": 1797934696,
+ "current": null,
+ "updated": 1797934781,
  "done_today": {
   "2026-12-22": [
    "analyst/analyze",
