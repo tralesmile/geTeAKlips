@@ -249,7 +249,7 @@ posting:
       # 20 Dec (owner): Kai clips stopped on TikTok (median 227 views); there MaloGaze now makes
       # original English videos: malogaze_whatif, malogaze_aita, malogaze_wyr = 4 a day
       platforms: [youtube]         # ~1,310 median views
-      times: ["15:07", "18:07"]
+      times: ["12:07", "15:07"]   # 22 Dec (owner): 18:07 -> 12:07; Upload-Post's shared YouTube limit runs out by evening
     gta:                           # GTA 6 Top Moments (many streamers)
       platforms: [tiktok]
       # TikTok restricted this new account for posting too much (until Nov 30);

@@ -586,3 +586,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 22 Dec: Claude Director: `toons.script` retries up to 4 times with the fact-check complaint fed back, and its error now says why (fix for "no whatif script passed").
 - 22 Dec: a failed upload (e.g. Upload-Post's shared YouTube daily limit, hit at the 18:07 Kai slot on 21 and 22 Dec)
   is now listed in Clip Studio "Problems" instead of only in the job log.
+- 22 Dec: Kai (MaloGaze YouTube) posts at 12:07 and 15:07 instead of 15:07 and 18:07 (owner): the evening upload hit
+  Upload-Post's shared YouTube daily limit on 21 and 22 Dec. 12:07 is the first posting run of the day.
