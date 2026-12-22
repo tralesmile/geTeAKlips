@@ -52,10 +52,10 @@
   },
   "designer": {
    "runs": 1,
-   "state": "done",
-   "task": "Review the captions and first-frame text for the next 3 gta and balkan2 posts and make each one clearer and punchier. Write any caption-style change as a PROPOSAL for the owner. Do not change live posts.",
+   "state": "working",
+   "task": "Review screen text overlay and hook placement on upcoming GTA TikTok clips.",
    "job": "design",
-   "started_at": 1797862000,
+   "started_at": 1797934142,
    "finished_at": 1797862010,
    "summary": "Reviewed 4 upcoming clips (reality, Ljatif, Genije, Zile) and boosted hooks/captions for higher engagement.",
    "last_ok": 1797862010
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1797930622,
+ "current": "designer",
+ "updated": 1797934142,
  "done_today": {
   "2026-12-22": [
    "analyst/analyze",

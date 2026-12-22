@@ -1,6 +1,6 @@
 {
- "made_at": 1797930537,
- "made_local": "2026-12-22 10:08",
+ "made_at": 1797934142,
+ "made_local": "2026-12-22 11:09",
  "totals": {
   "views_7d": 100966,
   "posts_7d": 148,
@@ -468,15 +468,15 @@
  ],
  "errors_24h": {
   "ai": {
-   "count": 12,
+   "count": 9,
    "last": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\""
   },
   "agents/researcher": {
-   "count": 3,
+   "count": 2,
    "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
   },
   "agents/creator": {
-   "count": 3,
+   "count": 2,
    "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
   },
   "agents/designer": {
