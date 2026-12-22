@@ -1,5 +1,5 @@
 {
- "updated": 1797952870,
+ "updated": 1797955898,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1069,33 +1069,6 @@
      "ima → da",
      "bezobrazen, → bezobrazan",
      "je → ja"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261222001629_01_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222001629_01_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222001629_01_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
-   "made_at": 1797898810,
-   "hook": "Zašto je Mire popizdeo na ovog lika?",
-   "title": "Mire izgubio živce i odbrusio svima usred lajva",
-   "caption": "Mire totalno pukao i pokazao svima ko je gazda u lajvu. Nema više zezanja sa njim! #mire #balkan #srbija #vlog",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [
-     "hook"
-    ],
-    "examples": [
-     "nacetaj → načetaj",
-     "Nacetaj → načetaj",
-     "izadji → izađi"
     ],
     "rejected": null
    }
