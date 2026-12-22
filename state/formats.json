@@ -11,7 +11,10 @@
   "Teleport anywhere once a day / Rewind time by 5 minutes once a day",
   "Pass every exam and interview effortlessly / Never experience burnout or fatigue again",
   "Unlimited in-game currency in every game / Front-row VIP tickets to any live event",
-  "Spawn your favorite fresh meal on demand / Never clean, do laundry, or dishes again"
+  "Spawn your favorite fresh meal on demand / Never clean, do laundry, or dishes again",
+  "Get $500 every time you beat a video game / Never wait in any line or traffic again",
+  "Always know what people truly think of you / Always say the exact right thing to anyone",
+  "Free unlimited groceries & snacks forever / Free first-class flights anywhere for life"
  ],
  "story_used_sr": [
   "punac slava laž"
@@ -36,19 +39,21 @@
   "balkanska slava auto",
   "tašta u poseti"
  ],
- "toon_turn_carczarr_auto": 3,
+ "toon_turn_carczarr_auto": 4,
  "toon_used_auto": [
   "Golf 2 legenda",
   "Legenda Zastava 101",
-  "Legenda Mercedes W124"
+  "Legenda Mercedes W124",
+  "Legenda BMW Kockica"
  ],
- "toon_turn_yugo_toons": 8,
+ "toon_turn_yugo_toons": 9,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
   "yugo-grejac",
   "vatrogasci",
-  "deda-noga"
+  "deda-noga",
+  "pet-zivotinja"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [

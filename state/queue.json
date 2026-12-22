@@ -1,5 +1,5 @@
 {
- "updated": 1797974114,
+ "updated": 1797978257,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1223,33 +1223,6 @@
    }
   },
   {
-   "name": "20261222205044_00_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_00_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_00_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
-   "made_at": 1797972707,
-   "hook": "Baka Prase ostavio 20 dinara bakšiša",
-   "title": "Baka Prase otkrio kakav je baksis ostavio konobaru",
-   "caption": "Baka Prase objasnio zašto je ostavio samo 20 dinara bakšiša na ogroman račun u restoranu. Da li je u pravu ili ne?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [
-     "hook",
-     "caption",
-     "comment"
-    ],
-    "examples": [
-     "lute, → lud"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261222205044_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.jpg",
@@ -1304,6 +1277,73 @@
      "si → se",
      "bravi, → brate,"
     ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222214352_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_11601.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222214352_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_11601.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222214352_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_11601.mp4",
+   "made_at": 1797975921,
+   "hook": "Ljatif uhvatio saigrača u laži",
+   "title": "Ljatif poludeo na saigrača zbog prodaje plena",
+   "caption": "Ljatif je poludeo kada je shvatio da mu saigrač radi iza leđa! Sve ima snimljeno na strimu. Ko je ovde u pravu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222214352_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_11601.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222214352_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_11601.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222214352_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_11601.mp4",
+   "made_at": 1797975998,
+   "hook": "Ljatif izneo brutalan plen iz akcije",
+   "title": "Ljatif izneo pola miliona i rekordan plen",
+   "caption": "Ljatif i ekipa su izneli nezamisliv plen iz ove pljačke! Pola miliona i brdo opreme. Da li je ovo najbolji beg do sada?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "iznila? → izneo",
+     "dmrl, → umro",
+     "zuzeli → uzeli"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222221052_00_kaicenat_clip3548734634_30.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222221052_00_kaicenat_clip3548734634_30.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222221052_00_kaicenat_clip3548734634_30.mp4",
+   "made_at": 1797977577,
+   "hook": "Why is Kai Cenat freaking out right now",
+   "title": "Kai Cenat Reacts to Someone Going to Jail",
+   "caption": "Kai Cenat predicts someone is going to jail and completely freaks out on stream. Do you think he's getting bailed out?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
     "rejected": null
    }
   }
