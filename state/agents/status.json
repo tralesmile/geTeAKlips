@@ -81,9 +81,9 @@
   },
   "claude_director": {
    "runs": 1,
-   "state": "done",
+   "state": "working",
    "task": "Daily check, fixes and approved builds",
-   "started_at": 1797849713,
+   "started_at": 1797936104,
    "finished_at": 1797849734,
    "last_ok": 1797849734,
    "summary": "Checked runs, errors, queue: posting works; AI out of quota (Gemini keys used up, Claude API credit empty). Built yt-dlp 15-min timeout; whatif script fix left for tomorrow."
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1797934805,
+ "current": "claude_director",
+ "updated": 1797936104,
  "done_today": {
   "2026-12-22": [
    "analyst/analyze",
