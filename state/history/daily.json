@@ -275,5 +275,298 @@
     }
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "updated": 1797906510,
+  "accounts": {
+   "default/tiktok": {
+    "followers": 9,
+    "views": 7420,
+    "reach": 2919,
+    "profile_views": 207,
+    "likes": 1526,
+    "comments": 21,
+    "shares": 2
+   },
+   "default/youtube": {
+    "followers": 85,
+    "views": 208,
+    "reach": 0,
+    "profile_views": 0,
+    "likes": 0,
+    "comments": 42,
+    "shares": 2,
+    "saves": 0,
+    "watch_min": 15,
+    "avg_view_s": 4
+   },
+   "default/instagram": {
+    "followers": 701,
+    "views": 32964,
+    "reach": 23277,
+    "profile_views": 134,
+    "likes": 124,
+    "comments": 242,
+    "shares": 14,
+    "saves": 7
+   },
+   "kai/tiktok": {
+    "followers": 5,
+    "views": 2411,
+    "reach": 1436,
+    "profile_views": 141,
+    "likes": 535,
+    "comments": 20,
+    "shares": 0
+   },
+   "kai/youtube": {
+    "followers": 5,
+    "views": 13403,
+    "reach": 0,
+    "profile_views": 0,
+    "likes": 92,
+    "comments": 35,
+    "shares": 1,
+    "saves": 0,
+    "watch_min": 1687,
+    "avg_view_s": 8
+   },
+   "gta/tiktok": {
+    "followers": 40,
+    "views": 42448,
+    "reach": 24875,
+    "profile_views": 2355,
+    "likes": 4240,
+    "comments": 30,
+    "shares": 45
+   },
+   "gta/instagram": {
+    "followers": 52,
+    "views": 384,
+    "reach": 122,
+    "profile_views": 1,
+    "likes": 0,
+    "comments": 57,
+    "shares": 0,
+    "saves": 0
+   },
+   "tips/tiktok": {
+    "followers": 0,
+    "views": 1539,
+    "reach": 0,
+    "profile_views": 0,
+    "likes": 0,
+    "comments": 4,
+    "shares": 0
+   },
+   "tips/youtube": {
+    "followers": 39,
+    "views": 8,
+    "reach": 0,
+    "profile_views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch_min": 0,
+    "avg_view_s": 0
+   },
+   "tips/instagram": {
+    "followers": 1627,
+    "views": 37525,
+    "reach": 20853,
+    "profile_views": 206,
+    "likes": 172,
+    "comments": 133,
+    "shares": 120,
+    "saves": 18
+   },
+   "dom/tiktok": {
+    "followers": 30,
+    "views": 4632,
+    "reach": 3405,
+    "profile_views": 80,
+    "likes": 1217,
+    "comments": 21,
+    "shares": 0
+   }
+  },
+  "made": {
+   "kai/tiktok": {
+    "posts": 1,
+    "views": 56
+   },
+   "dom/tiktok": {
+    "posts": 1,
+    "views": 47
+   }
+  },
+  "totals": {
+   "posts": 2,
+   "queue": 93,
+   "followers": 2593,
+   "errors": 21,
+   "ai_quota_errors": 21
+  },
+  "errors": {
+   "ai": 12,
+   "agents/researcher": 3,
+   "agents/creator": 3,
+   "agents/designer": 2,
+   "agents/orchestrator": 1
+  },
+  "jobs": {
+   "Daily stats": {
+    "ok": 0,
+    "failed": 0,
+    "other": 1,
+    "last": {
+     "at": "2026-12-22T02:23:03Z",
+     "result": "in_progress",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50953404957"
+    }
+   },
+   "pages build and deployment": {
+    "ok": 70,
+    "failed": 0,
+    "other": 63,
+    "last": {
+     "at": "2026-12-22T02:16:20Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50952343977"
+    }
+   },
+   "YouTube Top 3": {
+    "ok": 4,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-22T02:10:40Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50951446948"
+    }
+   },
+   "Make clips": {
+    "ok": 11,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-22T00:08:41Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50932062500"
+    }
+   },
+   "Post clip": {
+    "ok": 16,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-22T00:08:40Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50932059295"
+    }
+   },
+   "Analyze a video": {
+    "ok": 2,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T21:30:19Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50903689866"
+    }
+   },
+   "Probe sources": {
+    "ok": 3,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T21:29:14Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50903488627"
+    }
+   },
+   "Test a new format": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T21:19:26Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50901620277"
+    }
+   },
+   "Fix GTA titles on YouTube": {
+    "ok": 2,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T20:23:07Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50890895364"
+    }
+   },
+   "Health check": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T19:57:59Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50886182171"
+    }
+   },
+   "Trend radar": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T19:24:16Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50879952010"
+    }
+   },
+   "AI report": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T16:48:14Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50850229654"
+    }
+   },
+   "Deploy Clip Studio API": {
+    "ok": 3,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T16:14:07Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50843395728"
+    }
+   },
+   "AI agents": {
+    "ok": 11,
+    "failed": 0,
+    "other": 2,
+    "last": {
+     "at": "2026-12-21T15:08:53Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50830280962"
+    }
+   },
+   "Check Gemini keys": {
+    "ok": 3,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-21T14:21:08Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/50820978650"
+    }
+   }
+  }
  }
 ]
