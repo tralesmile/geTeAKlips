@@ -688,5 +688,11 @@
   "agent": "claude_strategist",
   "kind": "proposal",
   "text": "1 new proposal(s) for your OK"
+ },
+ {
+  "at": 1797926936,
+  "agent": "reporter",
+  "kind": "start",
+  "text": "snapshot: Save today's numbers and send alerts."
  }
 ]
