@@ -772,5 +772,11 @@
   "agent": "analyst",
   "kind": "done",
   "text": "Mire clips dominate GTA TikTok with 53,685 views and 862 median, while Ljatif lacks a dedicated account in the numbers and performs lower."
+ },
+ {
+  "at": 1797930580,
+  "agent": "researcher",
+  "kind": "start",
+  "text": "research: Find current live drama topics across Balkan streamers to guide new clips."
  }
 ]

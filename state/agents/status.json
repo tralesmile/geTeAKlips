@@ -32,10 +32,10 @@
   },
   "researcher": {
    "runs": 0,
-   "state": "failed",
-   "task": "Run after the Gemini quota resets, not in the afternoon. Find 5 current Balkan streamer disputes (not reality-show footage) that fit our 'tangible argument' pattern. Also find 2 Baka Prase angles, since that account has no clips. Give a sou",
+   "state": "working",
+   "task": "Find current live drama topics across Balkan streamers to guide new clips.",
    "job": "research",
-   "started_at": 1797860470,
+   "started_at": 1797930580,
    "finished_at": 1797862035,
    "summary": "Gemini quota ran out before my turn today; I run again tomorrow at 09:50."
   },
@@ -97,8 +97,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1797930578,
+ "current": "researcher",
+ "updated": 1797930580,
  "done_today": {
   "2026-12-22": [
    "analyst/analyze",
