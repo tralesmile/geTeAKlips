@@ -1,5 +1,5 @@
 {
- "updated": 1797937804,
+ "updated": 1797941877,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1206,29 +1206,6 @@
      "moj → nemoj",
      "Nijed → Nijedna",
      "Riga → Riba"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261222002753_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222002753_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222002753_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
-   "made_at": 1797899390,
-   "hook": "Da li Delić stvarno stalno čituje?",
-   "title": "Delića optužili da čituje u svakoj igrici",
-   "caption": "Delić se pravda nakon što su ga drugari optužili da čituje u svakoj mogućoj igrici. Da li mu verujete?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Deći → Deliću"
     ],
     "rejected": null
    }

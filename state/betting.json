@@ -1297,7 +1297,9 @@
    ],
    "id": "1797855398",
    "date": "2026-12-21",
-   "direct": null
+   "direct": null,
+   "won": true,
+   "score": "2:5"
   },
   {
    "league": "Liga Portugal",
@@ -1319,7 +1321,9 @@
    ],
    "id": "1797866004",
    "date": "2026-12-21",
-   "direct": null
+   "direct": null,
+   "won": true,
+   "score": "3:4"
   },
   {
    "league": "La Liga",
@@ -1341,6 +1345,30 @@
    ],
    "id": "1797877617",
    "date": "2026-12-21",
+   "direct": null,
+   "won": true,
+   "score": "2:1"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Sporting CP",
+   "away": "Estoril",
+   "kickoff": "21:45",
+   "tip": "1",
+   "tip_name": "Pobeda domaćina",
+   "confidence": 5,
+   "reasons": [
+    "Sporting kući drži dominantan učinak i jaku formu.",
+    "Estoril je u seriji loših rezultata i slabašan u gostima.",
+    "Ogromna razlika u kvalitetu i kvota od 1.22 jasno govore."
+   ],
+   "caption": "Sporting večeras dočekuje ekipu Estorila i sve osim pobede domaćina bilo bi ogromno iznenađenje. Lavovi su apsolutni favoriti na svom terenu, a bodovi su im neophodni u borbi za vrh. Igrate li i vi ovaj tip na vašim tiketima?",
+   "sources": [
+    "https://www.ligaportugal.pt",
+    "https://www.flashscore.com"
+   ],
+   "id": "1797941765",
+   "date": "2026-12-22",
    "direct": null
   }
  ]
