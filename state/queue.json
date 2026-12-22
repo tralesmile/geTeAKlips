@@ -1,62 +1,6 @@
 {
- "updated": 1797899118,
+ "updated": 1797907198,
  "clips": [
-  {
-   "name": "20261220124540_00_kaicenat_v2963591977_1600.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220124540_00_kaicenat_v2963591977_1600.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220124540_00_kaicenat_v2963591977_1600.mp4",
-   "made_at": 1797770813,
-   "hook": "Kai Cenat makes whole stream scream",
-   "title": "Kai Cenat's Unhinged Reaction On Stream",
-   "caption": "Kai Cenat lets out a scream that shakes the whole stream. Did anyone else get jump scared by this reaction?",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220125822_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_30371.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220125822_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_30371.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220125822_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_30371.mp4",
-   "made_at": 1797771655,
-   "hook": "Zašto Genije više ne može da izdrži?",
-   "title": "Genije PUKAO nakon 27 dana maratonskog strima!",
-   "caption": "Genije admits he is completely burned out after 27 days of non-stop streaming. Could you survive this marathon?",
-   "layout": "split",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220142914_00_zile_01a28eaf-5910-7300-8d39-2c7840116b91_18083.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220142914_00_zile_01a28eaf-5910-7300-8d39-2c7840116b91_18083.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220142914_00_zile_01a28eaf-5910-7300-8d39-2c7840116b91_18083.mp4",
-   "made_at": 1797777030,
-   "hook": "Kako je Zile preziveo ovu poteru?",
-   "title": "Zile jedva izvukao zivu glavu u poteri",
-   "caption": "Zile je uleteo u ludu poteru i za dlaku pobegao debilima u BMW-u! Da li biste vi preziveli ovo?",
-   "layout": "split",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220142914_01_zile_01a28eaf-5910-7300-8d39-2c7840116b91_18083.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220142914_01_zile_01a28eaf-5910-7300-8d39-2c7840116b91_18083.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220142914_01_zile_01a28eaf-5910-7300-8d39-2c7840116b91_18083.mp4",
-   "made_at": 1797777111,
-   "hook": "Zile priznao kako prilazi kad popije",
-   "title": "Zile otkrio kako prilazi devojkama kad popije",
-   "caption": "Zile je bez dlake na jeziku otkrio sta radi kad popije koju vise u gradu. Ko je gori od njega kad se napije?",
-   "layout": "split",
-   "duration": null,
-   "check": null
-  },
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
    "streamer": "pink",
@@ -1433,6 +1377,54 @@
      "nacetaj → načetaj",
      "Nacetaj → načetaj",
      "izadji → izađi"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222002753_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222002753_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222002753_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+   "made_at": 1797899335,
+   "hook": "Kakve devojke Delić zapravo bira?",
+   "title": "Delić napravio opšti haos raspravom o devojkama",
+   "caption": "Delić pokrenuo najjaču raspravu na strimu i napravio totalni haos u sobi. Sa kime se vi više slažete?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "moj → nemoj",
+     "Nijed → Nijedna",
+     "Riga → Riba"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261222002753_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222002753_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222002753_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+   "made_at": 1797899390,
+   "hook": "Da li Delić stvarno stalno čituje?",
+   "title": "Delića optužili da čituje u svakoj igrici",
+   "caption": "Delić se pravda nakon što su ga drugari optužili da čituje u svakoj mogućoj igrici. Da li mu verujete?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Deći → Deliću"
     ],
     "rejected": null
    }
