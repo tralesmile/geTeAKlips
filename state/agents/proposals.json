@@ -160,5 +160,25 @@
   "why": "Gemini quota ran out 5-9x an hour on bad days. Groq (~1,000 requests/day, needs your free key from console.groq.com saved in Clip Studio) + Cloudflare Workers AI (10,000 neurons/day, account we already have). Serbian text stays on Gemini. Details: FUTURE_PLAN.md step 0.5.",
   "patch": null,
   "status": "pending"
+ },
+ {
+  "id": "ops9305680440",
+  "at": 1797930568,
+  "by": "ops",
+  "kind": "build",
+  "title": "Keep clip posting independent of AI quota, and show the real Claude error",
+  "why": "12 AI failures in 24h with Claude's 400 reason cut off; clips still posted, but tips and gtatips posted 0 and the agents stalled.",
+  "patch": null,
+  "status": "pending"
+ },
+ {
+  "id": "ops9305680441",
+  "at": 1797930568,
+  "by": "ops",
+  "kind": "build",
+  "title": "Alert when a slot posts 0 in 24h or a clip queue drops below 4",
+  "why": "tips and gtatips posted 0, Baka has only 7 clips and kai has 4, and the reporter sent 0 alerts.",
+  "patch": null,
+  "status": "pending"
  }
 ]

@@ -11,14 +11,14 @@
    "summary": "GTA TikTok hit 53k views led by Mire drama; today we keep clips moving and resolve AI quota blocks."
   },
   "ops": {
-   "runs": 5,
-   "state": "working",
+   "runs": 6,
+   "state": "done",
    "task": "Check the 12 AI quota failures and ensure Baka Prase and GTA clip queues remain filled.",
    "job": "check",
    "started_at": 1797930537,
-   "finished_at": 1797865348,
-   "last_ok": 1797865348,
-   "summary": "Main clip slots are posting (31 posts in 24h), but AI is out of quota, carczarr_baka, tips and gtatips posted 0, and no queued clip or paused slot was touched."
+   "finished_at": 1797930568,
+   "last_ok": 1797930568,
+   "summary": "Clip posting is fine: GTA posted 4 of 4 slots, Baka 2 of 2, and no GitHub jobs failed. But Gemini's free quota ran out, the Claude backup also fails, and tips and gtatips posted 0 in 24h."
   },
   "analyst": {
    "runs": 4,
@@ -97,10 +97,11 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": "ops",
- "updated": 1797930537,
+ "current": null,
+ "updated": 1797930568,
  "done_today": {
   "2026-12-22": [
+   "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
   ]

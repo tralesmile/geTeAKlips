@@ -25,5 +25,47 @@
   "at": 1797926983,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
+ },
+ "ops": {
+  "health": "warning",
+  "summary": "Clip posting is fine: GTA posted 4 of 4 slots, Baka 2 of 2, and no GitHub jobs failed. But Gemini's free quota ran out, the Claude backup also fails, and tips and gtatips posted 0 in 24h.",
+  "issues": [
+   {
+    "title": "AI quota: 12 failures in 24h, and the backup fails too",
+    "cause": "Gemini free quota is used up (or no key left for gemini-3.5-flash-lite). Claude then returns a 400 error. The reason is cut off in the digest, so I can't tell if it's billing or a bad request. The researcher (3), creator (3), designer (2) and orchestrator (1) agents were all hit.",
+    "fix": "Claude should read the full Claude 400 message and fix it if it's a bad request. If it is a credit or billing problem, that costs money, so the owner decides. Until then, agents retry on the next run when the Gemini quota resets.",
+    "who": "claude"
+   },
+   {
+    "title": "tips (memes) and gtatips (betting) posted 0 in 24h",
+    "cause": "Both slots are active with 3 to 4 times a day, and neither appears in the 7-day stats. They probably depend on AI text and are blocked by the quota. This is a guess; the digest doesn't confirm it.",
+    "fix": "Check whether these two jobs ran and why nothing posted. If the cause is quota, they will stay empty until Gemini resets or Claude works again.",
+    "who": "claude"
+   },
+   {
+    "title": "Baka Prase queue is short: 7 clips, 2 posts a day",
+    "cause": "7 clips lasts about 3.5 days. Baka has only 2 posts so far (median 100 views), which is too little data to judge it. Refilling probably needs AI for captions, so the quota could stall it. That is not confirmed.",
+    "fix": "Watch the Baka queue daily. If it drops below 4, ask Claude to refill it by hand. Do not delete anything.",
+    "who": "bot"
+   },
+   {
+    "title": "GTA queue is healthy, but Mire clips are few",
+    "cause": "The gta slot has 38 waiting, about 9 days at 4 posts a day. But mireoriginal has only 5 in the queue, and the list for the other streamers is cut off, so I can't see Ljatif. The pool is shared with balkan2 (32 waiting), so Mire clips may run out sooner than the total suggests. Mire drama is the top hook (11,127 views).",
+    "fix": "Check the Mire and Ljatif counts in the Clip Studio queue. If either is below 5, fetch more of their clips first.",
+    "who": "bot"
+   },
+   {
+    "title": "Kai and yugo_reality posted fewer than their slots",
+    "cause": "kai posted 1 of 2 slots and yugo_reality 1 of 3 in 24h. No failed jobs were reported. Their queues are small (4 and 5 clips), so the queues may be why. Not confirmed.",
+    "fix": "Check whether the slots skipped because of the small queues or because of a posting limit.",
+    "who": "claude"
+   }
+  ],
+  "failed_jobs": [],
+  "agent": "ops",
+  "job": "check",
+  "at": 1797930568,
+  "task": "Check the 12 AI quota failures and ensure Baka Prase and GTA clip queues remain filled.",
+  "new_proposals": 2
  }
 }
