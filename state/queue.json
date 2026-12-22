@@ -1,5 +1,5 @@
 {
- "updated": 1797941877,
+ "updated": 1797945277,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1256,6 +1256,20 @@
     "examples": [],
     "rejected": null
    }
+  },
+  {
+   "name": "20261222121811_00_reality_7721521556303744289_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222121811_00_reality_7721521556303744289_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222121811_00_reality_7721521556303744289_60.mp4",
+   "made_at": 1797941891,
+   "hook": "Da li je ovo pobednik Supertalenta?",
+   "title": "Rudolf Mijačević na sceni Supertalenta",
+   "caption": "Rudolf Mijačević je privukao veliku pažnju svojim nastupom na Supertalentu. Kakvi su vaši utisci o ovom nastupu?",
+   "layout": "reality",
+   "duration": 60,
+   "check": null
   }
  ]
 }

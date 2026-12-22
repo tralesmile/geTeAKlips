@@ -39,12 +39,13 @@
   "Legenda Zastava 101",
   "Legenda Mercedes W124"
  ],
- "toon_turn_yugo_toons": 6,
+ "toon_turn_yugo_toons": 7,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
   "yugo-grejac",
-  "vatrogasci"
+  "vatrogasci",
+  "deda-noga"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
