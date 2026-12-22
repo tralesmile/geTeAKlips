@@ -1,50 +1,5 @@
 [
  {
-  "name": "20261127214446_0_pink_Z56vbEVdWdY_34.mp4",
-  "request_id": "2a1991d58e084ed09e8725c7d47081e4",
-  "posted_at": 1795904020,
-  "streamer": "pink",
-  "hook": "Kandidat toliko siguran da \u017eiri sumnja u svoj sluh",
-  "title": "Mijat i njegova sopstvena pesma",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261128231940_00_dom_01a1f251-0b40-71d3-989b-8dfe35e54e0f_18166.mp4",
-  "request_id": "fc11d49bbb30412ca7f6beb5592bd2b2",
-  "posted_at": 1795954463,
-  "streamer": "dom",
-  "hook": "Dom feels way too bad about this",
-  "title": "Dom Feels Guilty After This in GTA 6",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
-  "name": "20261129074737_01_lacy_v2943681257_13757.mp4",
-  "request_id": "1645bbf7587540a0af4ede2cbd7be532",
-  "posted_at": 1795957965,
-  "streamer": "lacy",
-  "hook": "Lacy's break up with the Christmas tree",
-  "title": "Lacy Can't Figure Out the Christmas Tree Lights in GTA 6",
-  "layout": "gameplay",
-  "source": "twitch-vod",
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "links": {}
- },
- {
   "name": "20261129075029_00_kaicenat_clip1429306369_13.mp4",
   "request_id": "d1bf73a9d33a4e34bcc551974a1d1a97",
   "posted_at": 1795961511,
@@ -6631,6 +6586,63 @@
   "hook_style": null,
   "recycled_from": null,
   "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261221184431_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
+  "request_id": "d5b42349e2004a57887cab0cb06d313d",
+  "posted_at": 1797963041,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase napao sopstveni \u010det u\u017eivo",
+  "title": "Baka Prase poludeo zbog komentara u \u010detu",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261222143616_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_22401.mp4",
+  "request_id": "dc8c140ba1bd45e0bfa6c2f948dd30ad",
+  "posted_at": 1797963196,
+  "streamer": "ljatif",
+  "hook": "Za\u0161to je Ljatif ovako poludeo?",
+  "title": "Ljatif izgubio \u017eivce usred opasne plja\u010dke",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "1797963597_toon_yugo_toons",
+  "request_id": "2993afb0775f4bdc9a499ca1f605f3e6",
+  "posted_at": 1797963597,
+  "streamer": "toon",
+  "hook": "Nikad ne glumi gazdu pred ta\u0161tom!",
+  "title": "Nikad ne glumi gazdu pred ta\u0161tom!",
+  "layout": "toon",
+  "source": "prica: ta\u0161ta u poseti",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "profile": "yugo_toons",
   "user": "tips",
   "direct": null,
   "links": {}

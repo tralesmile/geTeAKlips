@@ -1,5 +1,5 @@
 {
- "updated": 1797962239,
+ "updated": 1797963601,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -716,20 +716,6 @@
    "check": null
   },
   {
-   "name": "20261221184431_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221184431_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221184431_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
-   "made_at": 1797878846,
-   "hook": "Baka Prase napao sopstveni čet uživo",
-   "title": "Baka Prase poludeo zbog komentara u četu",
-   "caption": "Baka Prase izgoreo na lajvu jer se svi prave pametni u komentarima. Kako biste vi reagovali na ovo?",
-   "layout": "split",
-   "duration": null,
-   "check": null
-  },
-  {
    "name": "20261221184431_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221184431_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.jpg",
@@ -1207,27 +1193,6 @@
      "terem. → teren.",
      "iznesimo. → iznesemo."
     ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261222143616_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_22401.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222143616_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_22401.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222143616_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_22401.mp4",
-   "made_at": 1797950258,
-   "hook": "Zašto je Ljatif ovako poludeo?",
-   "title": "Ljatif izgubio živce usred opasne pljačke",
-   "caption": "Ljatif poludeo i izgubio živce tokom lude pljačke i pucnjave! Ko je ovde ispao veći bot? #ljatif #balkan #srbija #gaming",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
     "rejected": null
    }
   },
