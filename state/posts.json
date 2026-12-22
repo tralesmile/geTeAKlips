@@ -1,65 +1,5 @@
 [
  {
-  "name": "20261127215131_0_pink_Z56vbEVdWdY_19.mp4",
-  "request_id": "bec2611ee34541a0950f24b473c99dc6",
-  "posted_at": 1795878729,
-  "streamer": "pink",
-  "hook": "Kad ti 2008. bude \u201eu mladosti\u201c",
-  "title": "Bend iz davne 2008.",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261128131103_02_clix_clip3386396493_10.mp4",
-  "request_id": "7d8a89d5f0534596afdab9fed675537e",
-  "posted_at": 1795878780,
-  "streamer": "clix",
-  "hook": "Clix gets real with his loyals",
-  "title": "Clix Gets Real With His Loyal Chat During GTA 6 Stream",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
-  "name": "20261128141101_00_lacy_v2942722041_2190.mp4",
-  "request_id": "e078a4ecda16431ba6b272154179a409",
-  "posted_at": 1795882320,
-  "streamer": "lacy",
-  "hook": "Lacy's deal for Agers is insane",
-  "title": "Lacy Reveals His Insane Offer to Agers and Rise",
-  "layout": "irl",
-  "source": "twitch-vod",
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "links": {}
- },
- {
-  "name": "20261128141236_00_kaicenat_v2942754066_864.mp4",
-  "request_id": "303a2ad9423a4762bcc0bb2b62cc9859",
-  "posted_at": 1795885903,
-  "streamer": "kaicenat",
-  "hook": "Kai gets the weirdest Black Friday call",
-  "title": "Kai Cenat Gets The Weirdest Black Friday Call On Stream | GTA 6",
-  "layout": "irl",
-  "source": "twitch-vod",
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
   "name": "20261128161124_01_clix_clip2095468300_19.mp4",
   "request_id": "b114438cd86d49ef8e7c2afe6954112f",
   "posted_at": 1795889567,
@@ -6592,6 +6532,86 @@
   "hook_style": null,
   "recycled_from": null,
   "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261221235444_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
+  "request_id": "ee0c25384c2445ab8f2cf36db647f81a",
+  "posted_at": 1797948674,
+  "streamer": "delic",
+  "hook": "Da li je Deli\u0107 stvarno dobar?",
+  "title": "Deli\u0107 se iznervirao zbog prozivki u \u010detu",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261221221308_00_kaicenat_v2964358650_7019.mp4",
+  "request_id": "a5484016bea041f493f2ef22e67ffa6d",
+  "posted_at": 1797948724,
+  "streamer": "kaicenat",
+  "hook": "Why did she mention his star sign",
+  "title": "Kai Cenat Gets The Funniest Response IRL",
+  "layout": "gameplay",
+  "source": "twitch-vod",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=oQPR1fPgPpM"
+  }
+ },
+ {
+  "name": "20261222121811_00_reality_7721521556303744289_60.mp4",
+  "request_id": "a3d29f2fd83b450ead5943e1c43ad286",
+  "posted_at": 1797948773,
+  "streamer": "reality",
+  "hook": "Da li je ovo pobednik Supertalenta?",
+  "title": "Rudolf Mija\u010devi\u0107 na sceni Supertalenta",
+  "layout": "reality",
+  "source": "viktorhrsak1",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "profile": "yugo_reality",
+  "user": "tips",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=VxH00x4lnDg"
+  }
+ },
+ {
+  "name": "20261220154723_27_pink_videoplayback_8084.mp4",
+  "request_id": "15ed4f1754ae48e8bfd4e91b55a81d0d",
+  "posted_at": 1797948894,
+  "streamer": "pink",
+  "hook": "Kad sazna\u0161 da je kandidatkinja pejza\u017eni psiholog",
+  "title": "Pejza\u017eni psiholog u emisiji",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "profile": "maligangster",
   "user": "tips",
   "direct": null,
   "links": {}

@@ -1,5 +1,5 @@
 {
- "updated": 1797945277,
+ "updated": 1797948904,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -319,20 +319,6 @@
    "hook": "Kad žiri ne dobije svoj deo kolača",
    "title": "Zorica drži lekciju o kolačima",
    "caption": "Zorica Brunclik zamera jer nije dobila kolače! Reakcija objasnila! 🍰😤 #yugoslovenko #zoricabrunclik #smehotres",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220154723_27_pink_videoplayback_8084.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154723_27_pink_videoplayback_8084.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154723_27_pink_videoplayback_8084.mp4",
-   "made_at": 1797781731,
-   "hook": "Kad saznaš da je kandidatkinja pejzažni psiholog",
-   "title": "Pejzažni psiholog u emisiji",
-   "caption": "Karleuša u šoku zbog profesije kandidatkinje: 'Ljubi psihologa!' 🧠🌿 #yugoslovenko #karleusa #psiholog",
    "layout": "irl",
    "duration": null,
    "check": null
@@ -856,27 +842,6 @@
    "check": null
   },
   {
-   "name": "20261221221308_00_kaicenat_v2964358650_7019.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221221308_00_kaicenat_v2964358650_7019.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221221308_00_kaicenat_v2964358650_7019.mp4",
-   "made_at": 1797891265,
-   "hook": "Why did she mention his star sign",
-   "title": "Kai Cenat Gets The Funniest Response IRL",
-   "caption": "Kai Cenat was completely shocked after hearing this mom's reaction during an IRL moment. Did she really bring up his zodiac sign?",
-   "layout": "gameplay",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261221223813_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221223813_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.jpg",
@@ -1109,29 +1074,6 @@
    }
   },
   {
-   "name": "20261221235444_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221235444_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221235444_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
-   "made_at": 1797897430,
-   "hook": "Da li je Delić stvarno dobar?",
-   "title": "Delić se iznervirao zbog prozivki u četu",
-   "caption": "Delić poludeo na lajvu kad su ga napali u četu i objasnio kakav je čovek. Ko je ovde u pravu?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 4,
-    "texts_fixed": [],
-    "examples": [
-     "glike, → like"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261222001629_00_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222001629_00_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.jpg",
@@ -1256,20 +1198,6 @@
     "examples": [],
     "rejected": null
    }
-  },
-  {
-   "name": "20261222121811_00_reality_7721521556303744289_60.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222121811_00_reality_7721521556303744289_60.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222121811_00_reality_7721521556303744289_60.mp4",
-   "made_at": 1797941891,
-   "hook": "Da li je ovo pobednik Supertalenta?",
-   "title": "Rudolf Mijačević na sceni Supertalenta",
-   "caption": "Rudolf Mijačević je privukao veliku pažnju svojim nastupom na Supertalentu. Kakvi su vaši utisci o ovom nastupu?",
-   "layout": "reality",
-   "duration": 60,
-   "check": null
   }
  ]
 }
