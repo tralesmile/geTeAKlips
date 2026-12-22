@@ -584,3 +584,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 21 Dec: `FUTURE_PLAN.md` (owner's plan: GROW accounts with lightly edited clips, ORIGINAL accounts, isolated RISK
   reality accounts, stages G1→O, proposed account map) and the research behind it in `research/`.
 - 22 Dec: Claude Director: `toons.script` retries up to 4 times with the fact-check complaint fed back, and its error now says why (fix for "no whatif script passed").
+- 22 Dec: a failed upload (e.g. Upload-Post's shared YouTube daily limit, hit at the 18:07 Kai slot on 21 and 22 Dec)
+  is now listed in Clip Studio "Problems" instead of only in the job log.

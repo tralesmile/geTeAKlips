@@ -581,6 +581,10 @@ def post_one(profile, acct, cfg, assets, turns):
     save_turns(turns)
     if resp.status_code >= 300 or all_failed(resp):
         print(f"[{profile}] upload failed; clip stays in the queue for the next slot")
+        why = resp.text[:300]
+        if "daily upload limit" in why:      # Upload-Post's shared YouTube quota (resets ~09:00 Skopje)
+            why = "YouTube daily upload limit of Upload-Post was reached (their side); try again after 09:00"
+        log_error(f"post/{profile}", f"upload failed, clip kept for the next slot: {why}")
         return False
     final = wait_for_links(resp, len(platforms))
     fails = platform_failures(final)
