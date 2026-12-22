@@ -202,10 +202,12 @@ Likovi (opiši ih na slikama tačno ovako):
         brief += ("\nAI za slike ne zna imena modela: za svaki auto u 'picture' opiši izgled tačno (oblik karoserije, "
                   "broj vrata, farovi, boja, epoha), npr. 'a small boxy white 1980s 3-door hatchback with square "
                   "headlights' za Yugo.")
-    for _ in range(3):
-        s = ask(cfg, brief + "\n\n" + base.format(used="; ".join(used[-40:]) or "-"))
+    why, fix = "", ""
+    for _ in range(4):
+        s = ask(cfg, brief + fix + "\n\n" + base.format(used="; ".join(used[-40:]) or "-"))
         scenes = [x for x in s.get("scenes", []) if x.get("text") and x.get("picture")]
         if len(scenes) < 3:
+            why = f"only {len(scenes)} usable scenes"
             continue
         s["scenes"] = scenes[:7]
         if joke:
@@ -215,8 +217,15 @@ Likovi (opiši ih na slikama tačno ovako):
         chk = ask(cfg, CHECK.format(script=json.dumps(s, ensure_ascii=False)))
         if chk.get("ok") is True:
             return s
+        why = f"fact check: {str(chk.get('wrong'))[:150]}"
         print(f"[toon] fact check failed: {chk.get('wrong')}")
-    raise RuntimeError(f"no {series} script passed")
+        # tell the next try what was wrong, and ask for a safer, well-known topic
+        fix = (f"\nThe last script had a wrong or doubtful claim ({str(chk.get('wrong'))[:200]}). "
+               "Pick a DIFFERENT topic with only well-known, safe facts, and avoid exact numbers you are unsure of."
+               if lang != "sr" else
+               f"\nPrethodna skripta je imala netačnu ili sumnjivu tvrdnju ({str(chk.get('wrong'))[:200]}). "
+               "Izaberi DRUGU temu sa samo opštepoznatim, sigurnim činjenicama i bez brojeva u koje nisi siguran.")
+    raise RuntimeError(f"no {series} script passed ({why or 'no reply'})")
 
 
 def scene_times(scenes, words, total):

@@ -80,13 +80,13 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   },
   "claude_director": {
-   "runs": 1,
-   "state": "working",
+   "runs": 2,
+   "state": "done",
    "task": "Daily check, fixes and approved builds",
    "started_at": 1797936104,
-   "finished_at": 1797849734,
-   "last_ok": 1797849734,
-   "summary": "Checked runs, errors, queue: posting works; AI out of quota (Gemini keys used up, Claude API credit empty). Built yt-dlp 15-min timeout; whatif script fix left for tomorrow."
+   "finished_at": 1797936140,
+   "last_ok": 1797936140,
+   "summary": "Checked: no failed runs; AI quota empty and Claude backup fails with 'credit balance too low' (billing, owner). Fixed: whatif script retry+reason. Built 1 approved item (oldest); the rest wait for next days."
   },
   "reporter": {
    "runs": 6,
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
   }
  },
- "current": "claude_director",
- "updated": 1797936104,
+ "current": null,
+ "updated": 1797936140,
  "done_today": {
   "2026-12-22": [
    "analyst/analyze",

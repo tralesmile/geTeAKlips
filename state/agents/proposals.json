@@ -19,7 +19,9 @@
   "title": "Fix whatif script generator pipeline",
   "why": "1 biciklom_whatif post failed today because no script was passed to renderer.",
   "patch": null,
-  "status": "approved"
+  "status": "done",
+  "done_at": 1797936140,
+  "result": "toons.script: 4 tries, fact-check complaint fed back to the next try, error shows the reason"
  },
  {
   "id": "ana8007190",
@@ -119,7 +121,9 @@
   "title": "Fix biciklom_whatif script generator",
   "why": "post/biciklom_whatif failed due to missing whatif script.",
   "patch": null,
-  "status": "approved"
+  "status": "done",
+  "done_at": 1797936140,
+  "result": "Same fix as ops8006671 (duplicate)"
  },
  {
   "id": "ops8604600",
