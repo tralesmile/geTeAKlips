@@ -12,10 +12,10 @@
   },
   "ops": {
    "runs": 6,
-   "state": "done",
-   "task": "Check the 12 AI quota failures and ensure Baka Prase and GTA clip queues remain filled.",
+   "state": "working",
+   "task": "Verify the YouTube daily limit reset on yugo_reality after 09:00 and integrate the approved free Groq fallback for AI text generation.",
    "job": "check",
-   "started_at": 1797930537,
+   "started_at": 1798016936,
    "finished_at": 1797930568,
    "last_ok": 1797930568,
    "summary": "Clip posting is fine: GTA posted 4 of 4 slots, Baka 2 of 2, and no GitHub jobs failed. But Gemini's free quota ran out, the Claude backup also fails, and tips and gtatips posted 0 in 24h."
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798013463,
+ "current": "ops",
+ "updated": 1798016936,
  "done_today": {
   "2026-12-23": [
    "orchestrator/plan",
