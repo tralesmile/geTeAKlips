@@ -1,5 +1,5 @@
 {
- "updated": 1798024280,
+ "updated": 1798028420,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -294,141 +294,6 @@
    "layout": "irl",
    "duration": null,
    "check": null
-  },
-  {
-   "name": "20261221233716_03_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_03_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_03_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "made_at": 1797896553,
-   "hook": "Dom heard the AI country beat",
-   "title": "Dom Reacts To AI Making Country Music",
-   "caption": "Dom asked AI for an aggressive rap beat on BandLab but got Morgan Wallen instead. Should he rap on it anyway?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Wallenby, → Wallen"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261221233716_04_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_04_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_04_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "made_at": 1797896609,
-   "hook": "Dom saw the AI subscription price",
-   "title": "Dom Gets Hit With A 100 Dollar AI Bill",
-   "caption": "Dom runs out of AI computer control tokens mid game and sees the insane monthly price. Is 100 dollars way too much?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261221233716_05_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_05_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_05_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "made_at": 1797896662,
-   "hook": "Why does Dom hate this AI beat so much?",
-   "title": "Dom Listens To The Worst AI Beat Ever",
-   "caption": "Dom checks the finished rock beat made by AI on BandLab and instantly regrets it. Is this the worst beat of 2026?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261221233716_06_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_06_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_06_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "made_at": 1797896731,
-   "hook": "Can AI actually produce a hit for Dom?",
-   "title": "Dom Watches AI Make A Drake Beat On BandLab",
-   "caption": "Dom commands an AI to take over his screen and cook up a Drake beat from scratch. Is music production over?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261221233716_07_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_07_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221233716_07_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-   "made_at": 1797896788,
-   "hook": "What does AI really want to do in life?",
-   "title": "Dom Asks AI What It Wants To Do In Life",
-   "caption": "Dom lets an AI search whatever it wants on YouTube and discovers its dream in life. Did you expect that answer?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261221235444_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221235444_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221235444_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
-   "made_at": 1797897364,
-   "hook": "Delić objasnio šta traži kod žena",
-   "title": "Delić objasnio razliku između lepih i velikih",
-   "caption": "Delić otvorio dušu na lajvu i objasnio kakve devojke zapravo voli. Da li se slažete sa njim?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Morat → Mora",
-     "ima, → da",
-     "morat → mora",
-     "ima → da",
-     "bezobrazen, → bezobrazan",
-     "je → ja"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261222002753_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
@@ -1452,33 +1317,6 @@
    }
   },
   {
-   "name": "20261223032352_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_8771.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223032352_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_8771.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223032352_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_8771.mp4",
-   "made_at": 1797996333,
-   "hook": "Zašto Genije ovako urla na Laru?",
-   "title": "Genije poludeo kad je čuo ocenu",
-   "caption": "Genije nije mogao da veruje da je Lara dobila osmicu na ispitu a igrala je igrice po ceo dan! Da li ste vi ikad ovako položili?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 3,
-    "texts_fixed": [],
-    "examples": [
-     "vjero, → verovatno",
-     "kaj → šta",
-     "učil, → učio",
-     "v → su",
-     "Obrate, → Brate"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261223032352_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_8771.mp4",
    "streamer": "genije",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223032352_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_8771.jpg",
@@ -1701,6 +1539,267 @@
    "layout": "reality",
    "duration": 11,
    "check": null
+  },
+  {
+   "name": "20261223114244_00_kaicenat_v2966107028_5272.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223114244_00_kaicenat_v2966107028_5272.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223114244_00_kaicenat_v2966107028_5272.mp4",
+   "made_at": 1798026267,
+   "hook": "Did Kai Cenat actually expect to lose?",
+   "title": "Kai Cenat loses it and screams on stream",
+   "caption": "Kai Cenat loses his mind and goes wild with a loud reaction on stream. Did you expect him to react like this? Let us know below!",
+   "layout": "gameplay",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223115453_00_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_00_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_00_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "made_at": 1798026952,
+   "hook": "Dom completely loses it in charades",
+   "title": "Dom completely loses his mind during charades game",
+   "caption": "Dom loses his mind during a chaotic charades game on stream. Wait until you hear his reaction to this guess! Would you rage like this?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223115453_01_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_01_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_01_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "made_at": 1798027014,
+   "hook": "Dom cannot believe this charades answer",
+   "title": "Dom's hilarious reaction to the worst charades guess",
+   "caption": "Dom can't handle the absolute nonsense happening in this charades round. Have you ever seen a worse guess? Drop a comment below!",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Vlan, → Lani"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223115453_02_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_02_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_02_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "made_at": 1798027075,
+   "hook": "How did Dom not guess this?",
+   "title": "Dom gets completely baited by this charades guess",
+   "caption": "Dom gets completely faked out during a tense round of charades with chat. Can you guess what happened next? Let me know below!",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "put → to"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223115453_03_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_03_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_03_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "made_at": 1798027122,
+   "hook": "Can you believe Dom heard this?",
+   "title": "Dom reacts to the most unhinged charades guess",
+   "caption": "Dom loses all faith in chat after this wild charades guess. Have you ever heard anything more ridiculous on stream?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223115453_04_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_04_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_04_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "made_at": 1798027190,
+   "hook": "Why did Dom get this for Christmas?",
+   "title": "Dom unboxes the most random Christmas present on stream",
+   "caption": "Dom unboxes a completely unexpected Christmas present live on stream. Wait until you see what it actually is! Would you want this?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Blaze. → plays",
+     "Find → station",
+     "China. → five."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223115453_05_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_05_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_05_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "made_at": 1798027246,
+   "hook": "Dom roasts live Whatnot shopping streams",
+   "title": "Dom completely roasts this live shopping stream",
+   "caption": "Dom watches a live auction stream and has zero filter for what he's seeing. Have you ever bought something off Whatnot?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "givy → givey",
+     "givy. → givey",
+     "givy. → givey",
+     "givy. → givey",
+     "Homfim → Harding"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223115453_06_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_06_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_06_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "made_at": 1798027282,
+   "hook": "What is going on in this call?",
+   "title": "Dom calls out the funniest behavior on stream",
+   "caption": "Dom calls out someone in the discord call for the funniest reason. You won't believe what happened right here. Thoughts?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "moron → mothafuckin"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223115453_07_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_07_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_07_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
+   "made_at": 1798027342,
+   "hook": "Dom tries to guess what his present is",
+   "title": "Dom tries to guess his Christmas present live",
+   "caption": "Dom tries to guess his Christmas present while everyone watches on stream. Can you guess what it is before the end?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "same? → scene?",
+     "5, → VI,",
+     "6? → VI?",
+     "Jordan? → Jordans?"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223121142_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_54153.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223121142_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_54153.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223121142_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_54153.mp4",
+   "made_at": 1798027940,
+   "hook": "Zašto je Delić spomenuo efekat leptira",
+   "title": "Delić u okršaju sa ekipom zbog efekta leptira",
+   "caption": "Delić objašnjava saigračima šta je efekat leptira nakon što su ga napali zbog asocijacije u igri Codenames. Da li je u pravu?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "gledal → gledao",
+     "nis → nisam",
+     "gledal → gledao",
+     "epikat → efekat"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223121142_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_54153.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223121142_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_54153.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223121142_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_54153.mp4",
+   "made_at": 1798027975,
+   "hook": "Delić podivljao zbog rasprave o vuku",
+   "title": "Delić i ekipa se posvađali oko zveri",
+   "caption": "Delić ulazi u žestoku raspravu sa ekipom tokom Codenamesa oko toga da li je vuk zver ili zverina. Šta vi mislite ko je u pravu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "košto → Ko",
+     "bro, → te,",
+     "tukovic → tuković"
+    ],
+    "rejected": null
+   }
   }
  ]
 }
