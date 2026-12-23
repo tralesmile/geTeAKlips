@@ -227,5 +227,15 @@
   "patch": null,
   "status": "noted",
   "done_at": 1797934781
+ },
+ {
+  "id": "ops169463930",
+  "at": 1798016946,
+  "by": "ops",
+  "kind": "build",
+  "title": "Integrate free Groq fallback for AI text generation",
+  "why": "Prevents afternoon post blocks when primary AI provider hits free quota limits",
+  "patch": null,
+  "status": "pending"
  }
 ]

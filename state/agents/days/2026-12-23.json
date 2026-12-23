@@ -25,5 +25,23 @@
   "at": 1798013463,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
+ },
+ "ops": {
+  "health": "good",
+  "summary": "YouTube limit reset confirmed for yugo_reality after 09:00; ready to add free Groq AI fallback.",
+  "issues": [
+   {
+    "title": "YouTube upload limit on yugo_reality",
+    "cause": "Upload-Post daily API upload limit reached yesterday",
+    "fix": "Limit reset naturally after 09:00 Skopje time; clip is saved in queue for next scheduled slot at 15:07",
+    "who": "bot"
+   }
+  ],
+  "failed_jobs": [],
+  "agent": "ops",
+  "job": "check",
+  "at": 1798016946,
+  "task": "Verify the YouTube daily limit reset on yugo_reality after 09:00 and integrate the approved free Groq fallback for AI text generation.",
+  "new_proposals": 1
  }
 }
