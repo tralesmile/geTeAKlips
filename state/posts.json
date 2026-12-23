@@ -1,50 +1,5 @@
 [
  {
-  "name": "20261130191501_00_genije_01a22705-9130-7b29-81dc-2ae7424d261b_77279.mp4",
-  "request_id": "3b8d129dd1b54f93af82e5bc437ef0e9",
-  "posted_at": 1796148662,
-  "streamer": "genije",
-  "hook": "Genije ne mo\u017ee da se zaustavi",
-  "title": "Genije se raspalio na streamu, \u010dista ludnica",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261201171159_00_lacy_clip95455435_0.mp4",
-  "request_id": "922224ae023b4fa7bdb6830ebcff2e27",
-  "posted_at": 1796148798,
-  "streamer": "lacy",
-  "hook": "Does Lucia survive? Lacy panics",
-  "title": "Lacy Panics as Lucia Fights to Survive in GTA 6",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
-  "name": "20261130231316_01_lacy_v2944697080_22152.mp4",
-  "request_id": "517f028b5c9945d9a76fbc7195bf250a",
-  "posted_at": 1796152276,
-  "streamer": "lacy",
-  "hook": "Lacy's genius business idea already exists",
-  "title": "Lacy Pitches a $10 Business Idea and Gets Roasted Instantly",
-  "layout": "split",
-  "source": "twitch-vod",
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "links": {}
- },
- {
   "name": "20261201181101_00_kaicenat_v2945762113_1096.mp4",
   "request_id": "32c78832f0784af5934d521f0724ef39",
   "posted_at": 1796155982,
@@ -6764,5 +6719,62 @@
   "direct": null,
   "links": {},
   "mirror_of": null
+ },
+ {
+  "name": "20261222205044_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
+  "request_id": "12a2146dffd14249858959de19e960db",
+  "posted_at": 1798049588,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase brutalno o Marku Jacku",
+  "title": "Baka Prase progovorio o Marku Jacku i gledanosti",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "20261223014218_00_stale_01a29f32-b818-7a79-b412-f3ae234b008e_0.mp4",
+  "request_id": "1a4d6398cf504c49b3c34404e8ba865b",
+  "posted_at": 1798049710,
+  "streamer": "stale",
+  "hook": "Stale ulo\u017eio 60.000\u20ac u devojku",
+  "title": "Stale otkrio za\u0161to je ulo\u017eio 60.000\u20ac u devojku",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {}
+ },
+ {
+  "name": "1798050007_toon_yugo_toons",
+  "request_id": "9cff51cd4a6f4bc5be67a736c72d116c",
+  "posted_at": 1798050007,
+  "streamer": "toon",
+  "hook": "Svekrvin tajni recept na slavi",
+  "title": "Svekrvin tajni recept na slavi",
+  "layout": "toon",
+  "source": "prica: svekrva slava kola\u010di",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {}
  }
 ]

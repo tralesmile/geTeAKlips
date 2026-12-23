@@ -1,5 +1,5 @@
 {
- "updated": 1798048396,
+ "updated": 1798050011,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -515,37 +515,6 @@
    }
   },
   {
-   "name": "20261222205044_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
-   "made_at": 1797972767,
-   "hook": "Baka Prase brutalno o Marku Jacku",
-   "title": "Baka Prase progovorio o Marku Jacku i gledanosti",
-   "caption": "Baka Prase bez dlake na jeziku otkrio istinu o Marku Jacku i tome koliko zapravo drži hajp na strimu. Šta vi mislite?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption",
-     "comment"
-    ],
-    "examples": [
-     "Moraz, → Moraš",
-     "mogo → mogao",
-     "osasto. → svašta",
-     "Ašto? → Zašto",
-     "šupo. → šupak",
-     "mentalač, → mentalac"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261222205044_02_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222205044_02_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.jpg",
@@ -1015,32 +984,6 @@
      "fazoni, → fazon,",
      "odi → ode",
      "chillija. → čiluje."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223014218_00_stale_01a29f32-b818-7a79-b412-f3ae234b008e_0.mp4",
-   "streamer": "stale",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223014218_00_stale_01a29f32-b818-7a79-b412-f3ae234b008e_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223014218_00_stale_01a29f32-b818-7a79-b412-f3ae234b008e_0.mp4",
-   "made_at": 1797990234,
-   "hook": "Stale uložio 60.000€ u devojku",
-   "title": "Stale otkrio zašto je uložio 60.000€ u devojku",
-   "caption": "Stale objašnjava zašto je uložio 60.000€ u devojku i zašto je pametna žena investicija. Šta vi mislite o ovome?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "perspekt → perspektivan",
-     "talanat → talenat",
-     "vidjet → vidite",
-     "zamisli → zamislim"
     ],
     "rejected": null
    }
