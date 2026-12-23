@@ -346,7 +346,7 @@ posting:
       times: ["15:07", "18:07", "21:07"]
       approval: auto               # fully automatic (owner, 20 Dec)
       hashtags: "#pinkovezvezde #desingerica #karleusa #balkan #smesno"
-      mirror: {profile: dom, platforms: [instagram]}   # 23 Dec (owner): the same clip also to plavimikimaus Instagram
+      mirror: {profile: dom, platforms: [instagram], name: plavimikimaus}   # 23 Dec (owner): the same clip also to plavimikimaus Instagram
     dom:                           # Biciklom: Dom + Clix (83% US viewers)
       # (Lacy removed 2 Dec: his clips got 2-5 views here; TikTok hid them)
       platforms: [tiktok]          # YouTube gets the daily Top 3 instead

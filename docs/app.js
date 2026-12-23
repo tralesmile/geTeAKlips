@@ -102,6 +102,7 @@ function slotDist(hm, ts) {
 }
 function accountFor(post, platform) {
   const P = S.data.profiles;
+  if (post.mirror_of) return post.profile;          // named copy of another slot's post (e.g. plavimikimaus)
   if ((post.streamer || "").startsWith("top3-")) return "top3:" + post.streamer.slice(5);
   if (post.profile && P[post.profile]) {
     if (P[post.profile].platforms.includes(platform)) return post.profile;
@@ -185,6 +186,7 @@ views.overview = () => {
   <h2>Accounts</h2>
   <div class="grid cards acccards">
     ${Object.values(P).filter(p => !p.paused).map(accCard).join("")}
+    ${Object.values(P).filter(p => !p.paused && p.mirror && p.mirror.name).map(p => accCard({ ...p, name: p.mirror.name, platforms: p.mirror.platforms || [] })).join("")}
     <div class="card"><b>yugoslovenko memes</b><div class="big" style="margin-top:6px">${fmt(memeAvg)}</div><div class="muted" style="font-size:12px">avg views, last ${memes.length} memes</div></div>
     <div class="card"><b>tipsterko record</b><div class="big" style="margin-top:6px">${won}/${tips.length}</div><div class="muted" style="font-size:12px">last ${tips.length} settled tips · ${tips.map(t => t.won ? "✅" : "❌").join("")}</div></div>
   </div>

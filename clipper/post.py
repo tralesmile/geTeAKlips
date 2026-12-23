@@ -59,7 +59,7 @@ def drop_stale(assets, cfg):
     return kept
 
 
-def log_post(name, meta, resp, platforms, profile=None, user=None, extra_links=None):
+def log_post(name, meta, resp, platforms, profile=None, user=None, extra_links=None, extra=None):
     """Remember each post (for the daily stats job)."""
     try:
         request_id = resp.json().get("request_id")
@@ -78,6 +78,7 @@ def log_post(name, meta, resp, platforms, profile=None, user=None, extra_links=N
                 "links": dict(post_links(resp.text), **{
                     {"instagram": "Instagram", "youtube": "YouTube"}.get(k, k): v
                     for k, v in (extra_links or {}).items() if v})})
+    log[-1].update(extra or {})
     POSTS_LOG.write_text(json.dumps(log[-400:], indent=1))
 
 
@@ -348,7 +349,7 @@ def in_window(times, cfg, now=None):
 MIN_GAP_MINUTES = 75  # the backup trigger fires right after GitHub's: never post twice
 
 
-def mirror(name, meta, cfg, spec):
+def mirror(name, meta, cfg, spec, source=None):
     """Also post the clip to another profile's accounts (e.g. one shared Instagram
     and X). Not for campaigns, so no alert; a failure here never blocks anything."""
     if not spec or not spec.get("profile"):
@@ -373,6 +374,8 @@ def mirror(name, meta, cfg, spec):
         if r.status_code < 300 or "x" not in attempt:
             if r.status_code >= 300 or all_failed(r):
                 log_error(f"mirror/{spec['profile']}", f"copy of {name} to {attempt} failed: {r.text[:200]}")
+            elif spec.get("name"):       # named copy (e.g. plavimikimaus): track its views as its own account
+                log_post(name, meta, r, attempt, spec["name"], spec["profile"], extra={"mirror_of": source})
             return
 
 
@@ -567,7 +570,7 @@ def post_one(profile, acct, cfg, assets, turns):
         resp = FakeResp({"success": True, "results": {
             k: {"success": True, "url": v} for k, v in direct_links.items()}})
         log_post(name, meta, resp, all_platforms, profile, acct.get("upload_user", profile))
-        mirror(name, meta, cfg, acct.get("mirror"))
+        mirror(name, meta, cfg, acct.get("mirror"), profile)
         keep_for_compilation(name, meta_name, meta, cfg)
         for n in (name, meta_name, name[:-4] + ".jpg"):
             if n in names:

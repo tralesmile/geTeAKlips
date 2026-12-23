@@ -595,3 +595,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   sharing the Pink clip pool with MaliGangster (each clip goes to one account); reality rule in CLAUDE.md updated.
 - 23 Dec (fix, owner): plavimikimaus Instagram gets the **same** clip as MaliGangster at the same time (`mirror` on the
   `maligangster` slot, Upload-Post profile `dom`) instead of its own slot. A failed copy now shows in Problems.
+- 23 Dec: a `mirror` with a `name` (plavimikimaus) is logged in posts.json as its own account (`mirror_of`), so its
+  views are tracked and it has its own card on the Overview and its own rows in Posts/Reports.
