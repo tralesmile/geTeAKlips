@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 7,
-   "state": "done",
-   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
-   "job": "brief",
-   "started_at": 1797937732,
+   "state": "working",
+   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+   "job": "plan",
+   "started_at": 1798013363,
    "finished_at": 1797937795,
    "last_ok": 1797937795,
    "summary": "Clip queues are posting fine, but AI quota errors stopped text generation for memes and betting tips."
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798013361,
+ "current": "orchestrator",
+ "updated": 1798013363,
  "done_today": {
   "2026-12-23": [
    "reporter/snapshot"
