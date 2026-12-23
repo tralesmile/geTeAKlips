@@ -1,19 +1,19 @@
 {
  "orchestrator_plan": {
   "focus": "Keep Mire and Ljatif drama clips flowing to TikTok while resolving afternoon AI quota blocks.",
-  "why": "GTA TikTok leads with 53,685 views, but 12 AI quota errors blocked clip creation and slot updates.",
+  "why": "GTA TikTok and balkan2 TikTok generated over 63,000 views this week, but daily AI quota limits stall automated posts.",
   "tasks": {
-   "ops": "Check the 12 AI quota failures and ensure Baka Prase and GTA clip queues remain filled.",
-   "analyst": "Compare performance between Mire (862 median on GTA) and Ljatif clips on TikTok.",
-   "researcher": "Find current live drama topics across Balkan streamers to guide new clips.",
-   "creator": "Write 5 Serbian Latinica hook options for upcoming Mire and Ljatif clips.",
-   "designer": "Review screen text overlay and hook placement on upcoming GTA TikTok clips."
+   "ops": "Verify the YouTube daily limit reset on yugo_reality after 09:00 and integrate the approved free Groq fallback for AI text generation.",
+   "analyst": "Compare Mire versus Ljatif clip performance on gta/tiktok and balkan2/tiktok to highlight our top-performing hooks.",
+   "researcher": "Find recent high-drama moments and trending topics from ex-YU streamer live feeds to add to the clip pipeline.",
+   "creator": "Draft 5 high-curiosity Serbian Latinica question hooks focused on Mire and Ljatif drama for upcoming TikTok clips.",
+   "designer": "Adjust hook text box positioning on upcoming thumbnails to avoid overlapping game HUDs and bottom subtitles."
   },
-  "summary": "GTA TikTok hit 53k views led by Mire drama; today we keep clips moving and resolve AI quota blocks.",
-  "date": "2026-12-22",
+  "summary": "Focusing on Mire and Ljatif TikTok clips today while setting up free AI fallbacks to stop afternoon post blocks.",
+  "date": "2026-12-23",
   "agent": "orchestrator",
   "job": "plan",
-  "at": 1797926983,
+  "at": 1798013463,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
  },

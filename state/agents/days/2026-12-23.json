@@ -7,5 +7,23 @@
   "at": 1798013361,
   "task": "Save today's numbers and send alerts.",
   "new_proposals": 0
+ },
+ "orchestrator_plan": {
+  "focus": "Keep Mire and Ljatif drama clips flowing to TikTok while resolving afternoon AI quota blocks.",
+  "why": "GTA TikTok and balkan2 TikTok generated over 63,000 views this week, but daily AI quota limits stall automated posts.",
+  "tasks": {
+   "ops": "Verify the YouTube daily limit reset on yugo_reality after 09:00 and integrate the approved free Groq fallback for AI text generation.",
+   "analyst": "Compare Mire versus Ljatif clip performance on gta/tiktok and balkan2/tiktok to highlight our top-performing hooks.",
+   "researcher": "Find recent high-drama moments and trending topics from ex-YU streamer live feeds to add to the clip pipeline.",
+   "creator": "Draft 5 high-curiosity Serbian Latinica question hooks focused on Mire and Ljatif drama for upcoming TikTok clips.",
+   "designer": "Adjust hook text box positioning on upcoming thumbnails to avoid overlapping game HUDs and bottom subtitles."
+  },
+  "summary": "Focusing on Mire and Ljatif TikTok clips today while setting up free AI fallbacks to stop afternoon post blocks.",
+  "date": "2026-12-23",
+  "agent": "orchestrator",
+  "job": "plan",
+  "at": 1798013463,
+  "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+  "new_proposals": 0
  }
 }
