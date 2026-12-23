@@ -1,5 +1,6 @@
 """Tests every Gemini key once (workflow key-check.yml). Prints key numbers, never keys."""
 import collections
+import os
 
 import requests
 
