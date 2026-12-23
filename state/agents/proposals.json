@@ -268,7 +268,8 @@
   "title": "Standardize Ljatif clip captions around earnings hooks",
   "why": "Ljatif's top performer reached 1,355 views using 'Koliko je [streamer] uzeo' text style.",
   "patch": null,
-  "status": "pending"
+  "status": "noted",
+  "done_at": 1798037892
  },
  {
   "id": "res170783420",
@@ -278,7 +279,8 @@
   "title": "Focus Ljatif queue on money/earnings curiosity hooks",
   "why": "Analyst confirmed Ljatif performs best with money hooks (1,355 views) and Zile's top short also used this pattern.",
   "patch": null,
-  "status": "pending"
+  "status": "noted",
+  "done_at": 1798037892
  },
  {
   "id": "res170783421",
@@ -288,6 +290,7 @@
   "title": "Filter Genije and Mire clips for car and scam fails",
   "why": "The best clip across all Balkan accounts was Genije's Lada fail at 12,124 views (median is 863).",
   "patch": null,
-  "status": "pending"
+  "status": "noted",
+  "done_at": 1798037892
  }
 ]
