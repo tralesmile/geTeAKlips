@@ -45,6 +45,17 @@ def main():
         print("CLAUDE BACKUP:", "works" if "OK" in _claude("Reply with the word OK.", 20, 0, cfg).upper() else "odd answer")
     except (LLMError, requests.RequestException) as e:
         print("CLAUDE BACKUP: fails:", str(e)[:200])
+    groq = os.environ.get("GROQ_API_KEY", "").strip()
+    if not groq:
+        print("GROQ KEY: not found (GitHub secret GROQ_API_KEY is missing or empty)")
+    else:
+        try:
+            r = requests.get("https://api.groq.com/openai/v1/models", timeout=30,
+                             headers={"Authorization": f"Bearer {groq}"})
+            print("GROQ KEY:", {200: "works", 401: "invalid key", 429: "out of quota now"}.get(r.status_code,
+                                                                                         f"error {r.status_code}"))
+        except requests.RequestException as e:
+            print("GROQ KEY: could not reach Groq:", str(e)[:150])
 
 
 if __name__ == "__main__":
