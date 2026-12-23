@@ -42,10 +42,10 @@
   },
   "creator": {
    "runs": 1,
-   "state": "done",
-   "task": "Write 5 Serbian Latinica hook options for upcoming Mire and Ljatif clips.",
+   "state": "working",
+   "task": "Draft 5 high-curiosity Serbian Latinica question hooks focused on Mire and Ljatif drama for upcoming TikTok clips.",
    "job": "create",
-   "started_at": 1797930611,
+   "started_at": 1798017080,
    "finished_at": 1797930622,
    "summary": "6 Serbian Latinica hook and script options for Mire and Ljatif clips based on top GTA TikTok performance.",
    "last_ok": 1797930622
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798017078,
+ "current": "creator",
+ "updated": 1798017080,
  "done_today": {
   "2026-12-23": [
    "analyst/analyze",
