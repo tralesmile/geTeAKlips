@@ -75,7 +75,11 @@ def main():
             words, _, _ = captions.proofread(words, lang, cfg, f"{meta.get('credit')} livestream clip", {})
             peak = meta["peak"] - meta["start"] if meta.get("peak") else None
             out = folder / f"sample_{name}.mp4"
-            safe = (meta.get("safety") or None)
+            safe = meta.get("safety")
+            if not safe:                    # clips made before 23 Dec: run the new safety check too
+                from . import safety
+                safe = safety.check(raw, meta["end"] - meta["start"], cfg)
+                print(f"{name} safety: {safe}")
             edit.render(raw, out, words, meta["hook"], meta.get("credit", name), peak=peak,
                         facecam=streamer.get("facecam"), streamer=streamer.get("cam_key", name),
                         tag="", safety=safe, style=dict(STYLE, **extra))
