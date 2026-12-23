@@ -1,5 +1,5 @@
 {
- "updated": 1797960333,
+ "updated": 1797986991,
  "accounts": {
   "default/instagram": {
    "user": "default",
@@ -24,6 +24,16 @@
    ],
    "paused_slots": [],
    "name": "carczarr TikTok",
+   "active": true
+  },
+  "kai/instagram": {
+   "user": "kai",
+   "platform": "instagram",
+   "slots": [
+    "yugomemi_baka"
+   ],
+   "paused_slots": [],
+   "name": "yugomemi IG",
    "active": true
   },
   "kai/youtube": {
