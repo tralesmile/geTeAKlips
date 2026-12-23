@@ -527,10 +527,9 @@ def render(src, dst, words, hook, credit, peak=None, facecam=None, streamer=None
             t1 = map_time(min(w[1], dur), segments, skip) or t0 + 0.3
             out_words.append((t0, max(t1, t0 + 0.08), w[2], w[3]))
 
-    if safety and safety.get("frame") == "wide":   # AI: the point needs the whole wide picture
-        layout, params = "wide", {}
-    else:
-        layout, params = detect_layout(src, facecam, streamer)
+    layout, params = detect_layout(src, facecam, streamer)
+    if safety and safety.get("frame") == "wide" and layout != "split":
+        layout, params = "wide", {}    # AI: the point needs the whole wide picture (face cam + game stays split)
     print(f"layout: {layout} {params}")
     ass = dst.with_suffix(".ass")
     # on-screen keyword tag (TikTok reads on-screen text for search)
