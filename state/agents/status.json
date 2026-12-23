@@ -89,32 +89,24 @@
    "summary": "Checked: no failed runs; AI quota empty and Claude backup fails with 'credit balance too low' (billing, owner). Fixed: whatif script retry+reason. Built 1 approved item (oldest); the rest wait for next days."
   },
   "reporter": {
-   "runs": 6,
-   "state": "working",
+   "runs": 7,
+   "state": "done",
    "task": "Save today's numbers and send alerts.",
    "job": "snapshot",
    "started_at": 1798013332,
-   "finished_at": 1797926971,
-   "last_ok": 1797926971,
-   "summary": "saved today's numbers: 11 accounts, 2,594 followers in total, queue 91; 0 alert(s) sent"
+   "finished_at": 1798013361,
+   "last_ok": 1798013361,
+   "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": "reporter",
- "updated": 1798013332,
+ "current": null,
+ "updated": 1798013361,
  "done_today": {
-  "2026-12-22": [
-   "analyst/analyze",
-   "creator/create",
-   "designer/design",
-   "ops/check",
-   "orchestrator/brief",
-   "orchestrator/plan",
-   "reporter/snapshot",
-   "researcher/research",
-   "worker/apply"
+  "2026-12-23": [
+   "reporter/snapshot"
   ]
  },
  "fails_today": {
-  "2026-12-22": {}
+  "2026-12-23": {}
  }
 }
