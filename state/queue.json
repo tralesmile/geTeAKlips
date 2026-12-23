@@ -1,5 +1,5 @@
 {
- "updated": 1798028420,
+ "updated": 1798031481,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -294,31 +294,6 @@
    "layout": "irl",
    "duration": null,
    "check": null
-  },
-  {
-   "name": "20261222002753_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222002753_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222002753_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
-   "made_at": 1797899335,
-   "hook": "Kakve devojke Delić zapravo bira?",
-   "title": "Delić napravio opšti haos raspravom o devojkama",
-   "caption": "Delić pokrenuo najjaču raspravu na strimu i napravio totalni haos u sobi. Sa kime se vi više slažete?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "moj → nemoj",
-     "Nijed → Nijedna",
-     "Riga → Riba"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261222071033_00_mireoriginal_01a29422-13d8-7829-826d-bcf6a136943c_19387.mp4",
@@ -1409,33 +1384,6 @@
    }
   },
   {
-   "name": "20261223034411_01_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_01_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_01_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
-   "made_at": 1797997618,
-   "hook": "Zašto je Baka Prase štrajkovao fan kanal",
-   "title": "Baka Prase besan jer mu kradu Vlogmas video snimke",
-   "caption": "Baka Prase se iznervirao jer mu likovi kradu tek objavljene Vlogmas klipove i uzimaju preglede. Ko je ovde u pravu?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [
-     "hook",
-     "comment"
-    ],
-    "examples": [
-     "kaklinci → klinci",
-     "retard... → retardirani"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261223034411_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.jpg",
@@ -1797,6 +1745,67 @@
      "košto → Ko",
      "bro, → te,",
      "tukovic → tuković"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223122606_00_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223122606_00_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223122606_00_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.mp4",
+   "made_at": 1798028865,
+   "hook": "Zašto je Zile odlepio usred lajva?",
+   "title": "Zile ostao bez teksta zbog love i auta",
+   "caption": "Zile potpuno odlepio i šokirao čet s ovim potezom. Da li biste uradili isto ovo? #zile #balkan #smesno",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 9,
+    "dropped": 2,
+    "texts_fixed": [
+     "hook",
+     "caption"
+    ],
+    "examples": [
+     "žile. → Zile.",
+     "izalj, → izađi,",
+     "Zaj → Zajedno",
+     "dub → duo",
+     "dub → duo",
+     "jač. → jači."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223122606_01_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223122606_01_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223122606_01_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.mp4",
+   "made_at": 1798028929,
+   "hook": "Zile poludio kad je vidio ovo",
+   "title": "Zile totalno poludio tokom akcije",
+   "caption": "Zile totalno poludio i napravio ludnicu uživo na streamu. Šta bi vi uradili u ovoj situaciji? #zile #balkanstreamer #fyp",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 12,
+    "dropped": 0,
+    "texts_fixed": [
+     "comment"
+    ],
+    "examples": [
+     "Nijem → Nismo",
+     "tista. → čista.",
+     "ješ → još",
+     "boxe. → boxove.",
+     "Matine, → Martine,",
+     "šte → šta"
     ],
     "rejected": null
    }
