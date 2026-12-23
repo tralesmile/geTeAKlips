@@ -1,5 +1,5 @@
 {
- "updated": 1798035384,
+ "updated": 1798039210,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1034,29 +1034,6 @@
    }
   },
   {
-   "name": "20261223011734_01_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_9423.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223011734_01_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_9423.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223011734_01_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_9423.mp4",
-   "made_at": 1797988822,
-   "hook": "Koliko biliona zapravo ima Tutz?",
-   "title": "Tutz izbrojao preko 300 biliona na strimu",
-   "caption": "Tutz nije mogao da veruje sopstvenim očima kada je video ovu ogromnu cifru na ekranu. Koliko ste vi najviše imali?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 2,
-    "texts_fixed": [],
-    "examples": [
-     "d. → 300"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261223014218_00_stale_01a29f32-b818-7a79-b412-f3ae234b008e_0.mp4",
    "streamer": "stale",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223014218_00_stale_01a29f32-b818-7a79-b412-f3ae234b008e_0.jpg",
@@ -1248,7 +1225,7 @@
    "made_at": 1797995328,
    "hook": "Ljatif se skroz zbunio uživo",
    "title": "Ljatif se pomešao dok je objašnjavao rutinu",
-   "caption": "Ljatif makes a hilarious verbal slip while explaining his morning routine on stream. Did you catch it?",
+   "caption": "Ljatif se skroz pomešao dok je objašnjavao svoju jutarnju rutinu na strimu. Da li ste uhvatili šta je rekao?",
    "layout": "split",
    "duration": null,
    "check": {
@@ -1729,6 +1706,124 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261223141904_00_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_18076.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223141904_00_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_18076.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223141904_00_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_18076.mp4",
+   "made_at": 1798035611,
+   "hook": "Mire optužen da je prevario grad",
+   "title": "Mire optužen da je prevario pola grada na GTA V RP",
+   "caption": "Mire talks about how the inspector accused him of scamming half the city in GTA V. Would you panic in this situation?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook",
+     "title"
+    ],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223141904_01_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_18076.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223141904_01_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_18076.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223141904_01_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_18076.mp4",
+   "made_at": 1798035774,
+   "hook": "Mire shvatio da je kupio ukradeno",
+   "title": "Mire provalio da su mu uvalili ukradenu robu u GTA V",
+   "caption": "Mire finds out that the deal he made was with stolen goods in GTA V. Do you think he should return the items or keep the money?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 7,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Grče, → Juče,",
+     "prekče, → prekjuče,",
+     "bara → para",
+     "očastim → počastim",
+     "Hradeno, → Ukradeno,",
+     "smijeli → smeli"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223144049_00_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_22624.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223144049_00_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_22624.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223144049_00_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_22624.mp4",
+   "made_at": 1798036957,
+   "hook": "Zile poludeo zbog tuđih miliona",
+   "title": "Zile poludeo na strimere koji imaju 50 miliona",
+   "caption": "Zile nije mogao da izdrži pa je sasuo sve u lice strimerima koji glume bogataše. Da li ste na njegovoj strani?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Ste → Sve ste",
+     "klošar → klošari"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223144049_01_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_22624.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223144049_01_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_22624.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223144049_01_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_22624.mp4",
+   "made_at": 1798037062,
+   "hook": "Zile vrišti na engleskom usred meča",
+   "title": "Zile počeo da vrišti na engleskom nakon što su ga napali",
+   "caption": "Zile je krenuo da objašnjava likovima na engleskom da je samo civil nakon što su otvorili vatru na njega. Da li vas je nasmejao?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 7,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "šlaša, → slaša,",
+     "šlaša, → slaša,",
+     "puš → push",
+     "puš → push",
+     "Nemoh! → Nemoj!",
+     "puš → push"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223144602_00_reality_7721479677499493671_36.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223144602_00_reality_7721479677499493671_36.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223144602_00_reality_7721479677499493671_36.mp4",
+   "made_at": 1798037162,
+   "hook": "Rudolf Mijačević zapevao u finalu Supertalenta",
+   "title": "Rudolf Mijačević u finalu Supertalenta u Zagrebu!",
+   "caption": "Rudolf Mijačević je svojim nastupom u finalu Supertalenta podigao atmosferu u Zagrebu. Da li je po vama zaslužio pobedu?",
+   "layout": "reality",
+   "duration": 36,
+   "check": null
   }
  ]
 }

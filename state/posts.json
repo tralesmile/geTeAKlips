@@ -1,20 +1,5 @@
 [
  {
-  "name": "20261130191108_00_clix_clip2438544663_0.mp4",
-  "request_id": "edacd650af324456a568fa5d710f6b46",
-  "posted_at": 1796083908,
-  "streamer": "clix",
-  "hook": "Clix wastes no time in GTA 6",
-  "title": "Clix Wastes No Time Picking a Fight in GTA 6",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "links": {}
- },
- {
   "name": "20261130004419_01_dom_01a1f251-0b40-71d3-989b-8dfe35e54e0f_7366.mp4",
   "request_id": "7de9e22d931642cf8cb7f893584340c1",
   "posted_at": 1796091236,
@@ -6734,5 +6719,24 @@
   "direct": null,
   "links": {},
   "mirror_of": null
+ },
+ {
+  "name": "20261223011734_01_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_9423.mp4",
+  "request_id": "754d6f4530de45a7a1b8c6428e6b9b5f",
+  "posted_at": 1798038697,
+  "streamer": "tutz",
+  "hook": "Koliko biliona zapravo ima Tutz?",
+  "title": "Tutz izbrojao preko 300 biliona na strimu",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {}
  }
 ]
