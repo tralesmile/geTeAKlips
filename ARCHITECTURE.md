@@ -597,3 +597,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   `maligangster` slot, Upload-Post profile `dom`) instead of its own slot. A failed copy now shows in Problems.
 - 23 Dec: a `mirror` with a `name` (plavimikimaus) is logged in posts.json as its own account (`mirror_of`), so its
   views are tracked and it has its own card on the Overview and its own rows in Posts/Reports.
+- 23 Dec: animated videos (`kind: toon`: stories, cars, What if) are uploaded with the AI label (`is_ai_generated`,
+  `facebook_is_ai_generated`) after TikTok held back an unlabelled AI car video from non-followers.

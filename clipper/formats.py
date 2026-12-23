@@ -409,6 +409,10 @@ def upload(user, platforms, video, meta, cfg, slot):
             ("youtube_description", meta["caption"]), ("privacyStatus", "public"),
             ("categoryId", meta.get("category", "24")), ("media_type", "REELS"), ("share_to_feed", "true"),
             ("first_comment", meta.get("comment", "")), ("thumb_offset", "800"), ("cover_timestamp", "800")]
+    if (cfg["posting"]["profiles"].get(slot) or {}).get("kind") == "toon":
+        # animated stories, cars, What if: made with AI pictures and AI voice. Platforms require the AI label
+        # (TikTok held back a car video on 23 Dec without it). One flag covers TikTok, YouTube, Instagram, Threads, X.
+        data += [("is_ai_generated", "true"), ("facebook_is_ai_generated", "true")]
     data += [("platform[]", p) for p in platforms]
     with open(video, "rb") as f:
         r = requests.post("https://api.upload-post.com/api/upload",
