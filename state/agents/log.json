@@ -1006,5 +1006,11 @@
   "agent": "creator",
   "kind": "done",
   "text": "Drafted 6 high-curiosity Serbian Latinica hooks and scripts focusing on Mire and Ljatif drama for TikTok clips."
+ },
+ {
+  "at": 1798020537,
+  "agent": "designer",
+  "kind": "start",
+  "text": "design: Adjust hook text box positioning on upcoming thumbnails to avoid overlapping game HUDs and bottom subtitles."
  }
 ]
