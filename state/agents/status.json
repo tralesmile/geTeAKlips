@@ -51,14 +51,14 @@
    "last_ok": 1798017367
   },
   "designer": {
-   "runs": 2,
-   "state": "working",
+   "runs": 3,
+   "state": "done",
    "task": "Adjust hook text box positioning on upcoming thumbnails to avoid overlapping game HUDs and bottom subtitles.",
    "job": "design",
    "started_at": 1798020536,
-   "finished_at": 1797934258,
-   "summary": "Hooks are readable, but 2 of 4 clips have a weak first frame. Mire's hook is not on screen at all, and the Delić and Zile boxes sit on top of game HUD. The 'Da li …?' pattern is our proven winner (11,127 views), so I used it for the new hooks.",
-   "last_ok": 1797934258
+   "finished_at": 1798020616,
+   "summary": "Adjusting hook text box positioning upwards across all next thumbnails to prevent overlap with game HUDs and subtitles.",
+   "last_ok": 1798020616
   },
   "worker": {
    "runs": 8,
@@ -99,12 +99,13 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": "designer",
- "updated": 1798020536,
+ "current": null,
+ "updated": 1798020616,
  "done_today": {
   "2026-12-23": [
    "analyst/analyze",
    "creator/create",
+   "designer/design",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot",

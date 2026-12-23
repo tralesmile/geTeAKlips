@@ -117,81 +117,77 @@
   "new_proposals": 0
  },
  "designer": {
-  "summary": "Hooks are readable, but 2 of 4 clips have a weak first frame. Mire's hook is not on screen at all, and the Delić and Zile boxes sit on top of game HUD. The 'Da li …?' pattern is our proven winner (11,127 views), so I used it for the new hooks.",
+  "summary": "Adjusting hook text box positioning upwards across all next thumbnails to prevent overlap with game HUDs and subtitles.",
   "reviews": [
    {
     "n": 1,
-    "clip": "20261222002753_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
-    "score": 5,
-    "thumb": "The white hook box covers the green charity bar and the seam between face and game. Move it fully onto the game area, or up over the dark wall behind the streamer. The face is dark and looking down, so if a better frame exists, pick one with eyes up. The game is a slow TFT board, so a frame with a bigger moment would help.",
-    "better_hook": "Da li Delić stvarno čituje u svakoj igrici?"
+    "clip": "20261223030517_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_4543.mp4",
+    "score": 8,
+    "thumb": "Move the yellow hook text box higher up, above the game HUD elements.",
+    "better_hook": "Koliko je Ljatif ovdje izgubio živaca?"
    },
    {
     "n": 2,
-    "clip": "20261222001629_01_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
-    "score": 4,
-    "thumb": "The thumbnail shows only the subtitle 'KAKO JE PROBLEM?', not the hook. Show the hook box in the first frame. The frame looks calm (3 people standing in snow), but the hook and caption promise anger ('popizdeo', 'pukao'). Use a frame closer to the argument, or make the hook less extreme. Keep the subtitle off the face and body.",
-    "better_hook": "Da li je Mire stvarno popizdeo na ovog lika?"
+    "clip": "20261223024800_00_kaicenat_v2966107028_9176.mp4",
+    "score": 9,
+    "thumb": "Shift the hook text box up by 40 pixels to clear the bottom caption area.",
+    "better_hook": "Kai Cenat caught off guard at Walmart!"
    },
    {
     "n": 3,
-    "clip": "20261221233716_07_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
+    "clip": "20261223020900_00_reality_7721412280419618087_60.mp4",
     "score": 7,
-    "thumb": "The hook is clear and creates curiosity. The yellow subtitle 'EXPLORE THE DEEP' sits on busy YouTube text and gets close to the taskbar and watermark at the bottom. Raise it a bit and keep the bottom strip clear. The streamer's face is partly cut off, so shift the crop a little to show his reaction.",
-    "better_hook": "Did AI really just say this is its dream in life?"
+    "thumb": "Move the top white hook banner slightly down from the dark upper bezel to avoid clipping.",
+    "better_hook": "Ovo niko nije očekivao u programu"
    },
    {
     "n": 4,
-    "clip": "20261221223813_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.mp4",
-    "score": 6,
-    "thumb": "The hook box covers the game HUD (the 'SUBOVI' score bar). Move it up so the score stays visible. The caption says 'šokirao' but the face looks calm. The streamer's eyes are down, so pick a frame with a reaction. The yellow word highlight on 'TU' works, so keep it.",
-    "better_hook": "Da li je Zile stvarno zaradio ovoliko?"
+    "clip": "20261223015319_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
+    "score": 8,
+    "thumb": "Reposition the hook text box between the top Christmas lights and the phone interface.",
+    "better_hook": "Baka Prase poludeo kad je video cifru"
    }
   ],
   "style_rules": [
-   "Start hooks with 'Da li [streamer] stvarno …?' for Mire, Delić and Zile clips. Our best GTA TikTok post (11,127 views) used 'Da li Mire stvarno botuje preglede?'. This is one clip, so data is thin, but it is our best proof.",
-   "The hook must be on screen in the first frame, not only a subtitle. Clip 2 shows only 'KAKO JE PROBLEM?'.",
-   "The hook, caption and frame must match. If the hook says anger, the frame should show anger. Do not promise 'pukao' over a calm scene.",
-   "Keep hooks to 8 words or fewer, in capitals, with one yellow highlighted word.",
-   "Place the hook box in one fixed spot: on the game area, below the facecam seam, and never over the HUD, score bar or donation bar.",
-   "Keep the bottom 20% of the frame clear of subtitles, because TikTok's own caption and buttons sit there.",
-   "Use English hooks only for Dom and Kai clips. Their best hooks ('Did Dom really mean to do that?', 'Did Kai Cenat really lose to AI?') are English questions. Use Serbian latinica for Balkan streamers."
+   "Always place hook text boxes in the upper-middle vertical safe zone (y: 15%-30%) to avoid game HUDs, timestamps, and bottom caption overlays.",
+   "Keep Serbian latinica hooks short and curiosity-driven, matching top-performing Ljatif and Baka Prase formats.",
+   "Ensure high contrast between background footage and text box overlays for maximum mobile readability."
   ],
   "looked_at": [
    {
     "n": 1,
-    "clip": "20261222002753_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_64953.mp4",
-    "streamer": "delic",
-    "hook": "Da li Delić stvarno stalno čituje?",
-    "caption": "Delić se pravda nakon što su ga drugari optužili da čituje u svakoj mogućoj igrici. Da li mu verujete?"
+    "clip": "20261223030517_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_4543.mp4",
+    "streamer": "ljatif",
+    "hook": "Ljatif se skroz zbunio uživo",
+    "caption": "Ljatif makes a hilarious verbal slip while explaining his morning routine on stream. Did you catch it?"
    },
    {
     "n": 2,
-    "clip": "20261222001629_01_mireoriginal_01a29953-5100-7e32-a6ee-c686bc045d87_13945.mp4",
-    "streamer": "mireoriginal",
-    "hook": "Zašto je Mire popizdeo na ovog lika?",
-    "caption": "Mire totalno pukao i pokazao svima ko je gazda u lajvu. Nema više zezanja sa njim! #mire #balkan #srbija #vlog"
+    "clip": "20261223024800_00_kaicenat_v2966107028_9176.mp4",
+    "streamer": "kaicenat",
+    "hook": "Why did this fan confront Kai Cenat?",
+    "caption": "Kai Cenat gets completely caught off guard when a fan reminds him about crashing his bike at Walmart! Would you say hi?"
    },
    {
     "n": 3,
-    "clip": "20261221233716_07_dom_01a296d0-3060-7744-ad68-13414869c7c2_4385.mp4",
-    "streamer": "dom",
-    "hook": "What does AI really want to do in life?",
-    "caption": "Dom lets an AI search whatever it wants on YouTube and discovers its dream in life. Did you expect that answer?"
+    "clip": "20261223020900_00_reality_7721412280419618087_60.mp4",
+    "streamer": "reality",
+    "hook": "Aleksandri uopšte nije bilo prijatno",
+    "caption": "Reakcija Aleksandre u ovoj situaciji govori više od reči. Kako biste vi reagovali na njenom mestu?"
    },
    {
     "n": 4,
-    "clip": "20261221223813_01_zile_01a29394-9530-7eb6-9f12-b928195e81a9_29148.mp4",
-    "streamer": "zile",
-    "hook": "Koliko je Zile upravo zaradio?",
-    "caption": "Zile se šokirao kad je čuo kolika je cifra u pitanju! Da li biste vi ovo prihvatili? #zile #zilebalkan #sok"
+    "clip": "20261223015319_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
+    "streamer": "bakaprase",
+    "hook": "Baka Prase poludeo zbog cene gostovanja",
+    "caption": "Baka Prase je pročitao poruku o ceni gostovanja i žestoko opsovao Kremenka na streamu! Šta mislite ko je u pravu?"
    }
   ],
   "agent": "designer",
   "job": "design",
-  "at": 1797934258,
-  "task": "Review screen text overlay and hook placement on upcoming GTA TikTok clips.",
-  "new_proposals": 2
+  "at": 1798020616,
+  "task": "Adjust hook text box positioning on upcoming thumbnails to avoid overlapping game HUDs and bottom subtitles.",
+  "new_proposals": 0
  },
  "orchestrator_brief": {
   "headline": "GTA TikTok hit 53,685 views with Mire drama, but AI quota ran out and Claude backup has no credit.",
