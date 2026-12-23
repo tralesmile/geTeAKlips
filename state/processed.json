@@ -1,46 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a224d1-4c10-7327-83a7-a14fe39bf861",
-      "streamer": "ljatif",
-      "window": [
-        21480,
-        26880
-      ],
-      "result": "ok:8",
-      "at": "2026-11-29 09:45"
-    },
-    {
-      "id": "01a222cc-e4d8-7405-853f-f8c280ef7c7e",
-      "streamer": "zile",
-      "window": [
-        31552,
-        36952
-      ],
-      "result": "ok:8",
-      "at": "2026-11-29 10:17"
-    },
-    {
-      "id": "01a1f46b-05e8-799a-b036-bceafb750f68",
-      "streamer": "lux27",
-      "window": [
-        0,
-        1266
-      ],
-      "result": "ok:3",
-      "at": "2026-11-29 10:25"
-    },
-    {
-      "id": "01a221e4-8c60-7b6e-8e3d-a3cd9d2baed5",
-      "streamer": "genije",
-      "window": [
-        44494,
-        49894
-      ],
-      "result": "error:Command '['ffmpeg', '-v', 'error', '-i', '/home/runner/work/geTeAKlips/geTeAKlips/work/01a221e4-8c60-7b6e-8e3d-a3cd9d2ba",
-      "at": "2026-11-29 10:26"
-    },
-    {
       "id": "01a218b0-06d8-7ef1-b2e4-b416a65bc15f",
       "streamer": "mireoriginal",
       "window": [
@@ -1999,6 +1959,46 @@
       ],
       "result": "ok:3",
       "at": "2026-12-23 01:58"
+    },
+    {
+      "id": "01a29fed-9020-77b8-9878-0909fd54d625",
+      "streamer": "ljatif",
+      "window": [
+        4543,
+        9943
+      ],
+      "result": "ok:2",
+      "at": "2026-12-23 03:08"
+    },
+    {
+      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+      "streamer": "genije",
+      "window": [
+        8771,
+        14171
+      ],
+      "result": "ok:2",
+      "at": "2026-12-23 03:26"
+    },
+    {
+      "id": "01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f",
+      "streamer": "tutz",
+      "window": [
+        4023,
+        9423
+      ],
+      "result": "ok:2",
+      "at": "2026-12-23 03:32"
+    },
+    {
+      "id": "01a29fc9-f2f0-7675-b382-da37794302d1",
+      "streamer": "bakaprase",
+      "window": [
+        0,
+        3264
+      ],
+      "result": "ok:5",
+      "at": "2026-12-23 03:52"
     }
   ],
   "progress": {
@@ -2107,7 +2107,8 @@
     "01a29e61-8568-7c5f-928f-d2d37efe5f71": 28876.0,
     "01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f": 14823.0,
     "01a29f32-b818-7a79-b412-f3ae234b008e": 4197.0,
-    "01a29fc9-f2f0-7675-b382-da37794302d1": 8664.0
+    "01a29fc9-f2f0-7675-b382-da37794302d1": 8664.0,
+    "01a29fed-9020-77b8-9878-0909fd54d625": 9943.0
   },
   "moments_done": [
     "tw:4107031754",
@@ -2567,7 +2568,8 @@
     "tw:1478895725",
     "tw:4110370400",
     "tw:3627586877",
-    "tw:3548734634"
+    "tw:3548734634",
+    "tw:1981132797"
   ],
   "moment_windows": {
     "v2934866208": [
@@ -5122,6 +5124,12 @@
       [
         0.0,
         60.0
+      ]
+    ],
+    "v2966107028": [
+      [
+        9094.0,
+        9199.0
       ]
     ]
   },
