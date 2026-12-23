@@ -81,9 +81,9 @@
   },
   "claude_director": {
    "runs": 2,
-   "state": "done",
+   "state": "working",
    "task": "Daily check, fixes and approved builds",
-   "started_at": 1797936104,
+   "started_at": 1798022506,
    "finished_at": 1797936140,
    "last_ok": 1797936140,
    "summary": "Checked: no failed runs; AI quota empty and Claude backup fails with 'credit balance too low' (billing, owner). Fixed: whatif script retry+reason. Built 1 approved item (oldest); the rest wait for next days."
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798020632,
+ "current": "claude_director",
+ "updated": 1798022506,
  "done_today": {
   "2026-12-23": [
    "analyst/analyze",
