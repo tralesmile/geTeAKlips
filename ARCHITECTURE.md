@@ -601,3 +601,4 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 23 Dec: animated videos (`kind: toon`: stories, cars, What if) are uploaded with the AI label (`is_ai_generated`,
   `facebook_is_ai_generated`) after TikTok held back an unlabelled AI car video from non-followers.
 - 23 Dec: Claude Director built proposal ops8653481: a meme/tips slot that posts nothing and a slot skipped because all platforms are blocked now log a Problem; failed AI calls are listed in `state/ai_failed.json`.
+- 23 Dec: one waiting Ljatif clip had an English caption; corrected to Serbian via `state/text_fixes.json`.
