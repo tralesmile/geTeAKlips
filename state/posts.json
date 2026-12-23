@@ -1,21 +1,5 @@
 [
  {
-  "name": "20261201202803_00_lacy_clip3167696967_3.mp4",
-  "request_id": "54ad3835b86c49a28b6d9e2f79c465f7",
-  "posted_at": 1796163071,
-  "streamer": "lacy",
-  "hook": "Lacy plans the craziest bridge jump",
-  "title": "Lacy Plans a Wild Bridge Jump in GTA 6",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "instagram",
-   "youtube"
-  ],
-  "links": {}
- },
- {
   "name": "20261201122731_01_dom_01a1f251-0b40-71d3-989b-8dfe35e54e0f_0.mp4",
   "request_id": "ba248872b28c44718835df14aae6628d",
   "posted_at": 1796163125,
@@ -6784,5 +6768,26 @@
   "user": "kai",
   "direct": null,
   "links": {}
+ },
+ {
+  "name": "top3_kai_20261223.mp4",
+  "request_id": "d51cbd44514f4a9da0c90d98492acfb8",
+  "posted_at": 1798056878,
+  "streamer": "top3-kai",
+  "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 23.12. #shorts",
+  "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 23.12. #shorts",
+  "layout": "top3",
+  "source": null,
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "profile": null,
+  "user": null,
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=Sd4d4htmxfQ"
+  }
  }
 ]
