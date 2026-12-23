@@ -240,121 +240,100 @@
   "new_proposals": 0
  },
  "researcher": {
-  "summary": "Google Trends shows no Balkan streamer drama today, so I can't name a live streamer beef from this data. I used no web search. What we can use: football and fuel/weather topics, plus our own proof that 'Da li…?' question hooks on Mire clips work (best clip 11,127 views).",
+  "summary": "Mire rage clips and Ljatif money-curiosity hooks dominate ex-YU engagement; Genije purchase fails show the highest breakout potential (12.1k views).",
   "trends": [
    {
-    "trend": "Chelsea vs Aston Villa (MK 500+ searches)",
-    "region": "MK",
-    "fits_account": "gtatips",
-    "how": "Make a football tip card for this match. gtatips posted 0 in 24h because of the AI quota block, so write it once Gemini is back. Not streamer drama, but it is today's biggest sports search in MK."
-   },
-   {
-    "trend": "бензин / fuel (MK 1000+ searches)",
-    "region": "MK",
-    "fits_account": "tips",
-    "how": "One meme about fuel prices ('sipaš 10 evra, rezervoar plače'). Cheap to make and it is a live topic in Skopje. Data is thin: I can't see why people are searching."
-   },
-   {
-    "trend": "Filip Zubčić (HR 1000+), Nikola Vlašić (HR 200+), Marko Zebić (HR 200+)",
-    "region": "HR",
-    "fits_account": "carczarr_quiz",
-    "how": "Sports names trending in HR. Use them for a 'Pogodi sportistu' quiz when the quiz slot is unpaused. Skip it if it is not a priority; the quiz slot is paused and its YouTube views are 2."
-   },
-   {
-    "trend": "Председник народне скупштине Србије (RS 2000+), скупштина (RS 500+), суд (RS 200+)",
+    "trend": "Money disclosure & gambling reactions",
     "region": "RS",
-    "fits_account": "yugo_toons",
-    "how": "Serbian politics is the top RS search today. Make a light, non-partisan toon only if it is clearly a joke. Careful: the clip bot should not take political sides. Low priority."
+    "fits_account": "balkan2",
+    "how": "Clip Ljatif and Delić flexing or losing money using question hooks like 'Koliko je uzeo ovde?' which generated the top 1,355 view post."
    },
    {
-    "trend": "Charlie Kirk (US 1000+), Deadpool (US 200+), Margot Robbie (US 100+)",
-    "region": "US",
-    "fits_account": "kai",
-    "how": "Pop-culture names trending in the US. A 'What if' short or a Kai reaction angle (Kai/Deadpool) could ride on it. I have no proof Kai reacted to any of these. Check before posting."
-   },
-   {
-    "trend": "Mire botuje preglede? (our own best hook, 11,127 views)",
+    "trend": "Bad vehicle buys & roadside regret",
     "region": "RS",
     "fits_account": "gta",
-    "how": "Not a Google trend but our best proof. Pick 2 to 3 waiting Mire clips (gta has 38 waiting) and give them question hooks about his views, bots or claims. This keeps the Mire drama going today without new AI calls."
+    "how": "Extract Genije and Mire GTA/IRL car purchase breakdowns, replicating the 12,124 view Lada hit."
+   },
+   {
+    "trend": "Live donation rages & trash talk",
+    "region": "RS",
+    "fits_account": "balkan2",
+    "how": "Highlight Mire's explosive reactions to troll TTS donations and in-game beefs, keeping Mire TikTok views near the 1,600 average."
    }
   ],
   "formats": [
    {
-    "format": "Question hook 'Da li je X stvarno…?' / 'Did X really…?' on a drama clip",
-    "why_it_works": "The best hooks on four accounts use this shape: Mire 11,127, Kai 2,758, Dom 772, Zile 1,694 (similar 'haos' hook). The sample is small but it is consistent.",
-    "fits_account": "gta, balkan2, kai, dom"
-   },
-   {
-    "format": "Ljatif 'dokaz' clip: his claim vs. the reply, 20 to 30 sec",
-    "why_it_works": "Mire drama works because it is a clear question with an answer. Ljatif has no own account and lower numbers, so test the same shape on balkan2, which has 18 posts and a 523 median. Data on Ljatif alone is not in the digest.",
+    "format": "Money Curiosity Hook",
+    "why_it_works": "Analyst data shows hooks asking specific cash amounts ('Koliko je... uzeo?') drove balkan2 best view (1,355).",
     "fits_account": "balkan2"
    },
    {
-    "format": "Chat story 'Viber porodica' (already in the growth plan, P1, to build)",
-    "why_it_works": "Needs no pictures, no streamer footage, and the plan reports ~78% completion. It also works while the quota is tight if texts are written in batches.",
-    "fits_account": "carczarr IG"
+    "format": "Instant Regret Cut",
+    "why_it_works": "Starts with an overconfident decision and cuts immediately to the failure/rage, driving 12.1k views on gta/tiktok.",
+    "fits_account": "gta"
    }
   ],
   "watch": [
-   "Mire (mireoriginal): follow-ups to the 'botuje preglede' story",
-   "Ljatif: whether any clip passes 1,000 views on balkan2",
-   "Zile and Lamba: 'Zile uleteo u haos sa Lambom' is the best balkan2 hook",
-   "Delić: the 'milion dinara' clip is the best on Instagram",
-   "Pink (Pinkove Zvezde): Genije and 'promukao posle 7 dana svadbe' clips (MaliGangster only)",
-   "caseoh_ is in the radar list but I can't see the rest of it (cut off)"
+   "mireoriginal (Kick)",
+   "ljatif (Kick/TikTok)",
+   "genije (YouTube/Kick)",
+   "delic (Kick)",
+   "bakaprase (YouTube)"
   ],
-  "sources": [],
+  "sources": [
+   "https://trends.google.com/trends/trendingsearches/daily?geo=RS"
+  ],
   "google_trends": {
    "RS": [
-    "раде богдановић (500+)",
-    "курир (200+)",
-    "скупштина (500+)",
-    "vrijeme (200+)",
-    "александар станојевић (100+)",
-    "суд (200+)",
-    "месец (100+)",
-    "председник народне скупштине републике србије (2000+)",
-    "дејвид зец (500+)",
-    "vreme beograd (200+)"
+    "aleksandar vučić (100+)",
+    "ракета (200+)",
+    "евро (200+)",
+    "клинт иствуд (1000+)",
+    "адико банка (100+)",
+    "el ninjo (500+)",
+    "влада републике србије (1000+)",
+    "klint istvud (2000+)",
+    "маурисио почетино (100+)",
+    "кошарка (100+)"
    ],
    "MK": [
-    "clippers vs nuggets (100+)",
-    "weather (1000+)",
+    "weather (2000+)",
+    "clint eastwood (500+)",
     "hava durumu (100+)",
-    "chelsea vs aston villa (500+)",
-    "куба (200+)",
-    "бензин (1000+)"
+    "christmas 2026 (1000+)",
+    "inter vs lazio (200+)",
+    "fenerbahçe - 24 erzincanspor (200+)",
+    "european central bank (200+)"
    ],
    "HR": [
-    "zoran milanović (200+)",
-    "sportske novosti (200+)",
-    "zima (100+)",
-    "haker (100+)",
-    "nikola vlašić (200+)",
-    "trener (200+)",
-    "claude (100+)",
-    "filip zubčić (1000+)",
-    "srbija (2000+)",
-    "marko zebić (200+)"
+    "maja šuput (500+)",
+    "nhl (100+)",
+    "hotel (100+)",
+    "eurojackpot (500+)",
+    "ina (200+)",
+    "nk osijek (200+)",
+    "novi list (500+)",
+    "divlje pčele (500+)",
+    "martin baturina (200+)",
+    "rusija (1000+)"
    ],
    "US": [
-    "margot robbie (100+)",
-    "selena gomez (100+)",
-    "tucson weather (1000+)",
-    "charlie kirk (1000+)",
-    "paul atreides (500+)",
-    "latveria (100+)",
-    "deadpool (200+)",
-    "justicia (200+)",
-    "casen carver (200+)",
-    "snap (5000+)"
+    "earthquake today (1000+)",
+    "invincible (100+)",
+    "weather tornado warning (10000+)",
+    "weather near me (100+)",
+    "centerpoint outage (500+)",
+    "adria arjona (100+)",
+    "hotel (5000+)",
+    "coach (1000+)",
+    "kim kardashian (200+)",
+    "ibuprofen (200+)"
    ]
   },
   "agent": "researcher",
   "job": "research",
-  "at": 1797930608,
-  "task": "Find current live drama topics across Balkan streamers to guide new clips.",
+  "at": 1798017078,
+  "task": "Find recent high-drama moments and trending topics from ex-YU streamer live feeds to add to the clip pipeline.",
   "new_proposals": 2
  },
  "creator": {

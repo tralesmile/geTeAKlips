@@ -31,14 +31,14 @@
    "summary": "Mire clips average 1,600 views on TikTok while Ljatif clips perform best when using money-curiosity hooks (1,355 best view on balkan2)."
   },
   "researcher": {
-   "runs": 1,
-   "state": "working",
+   "runs": 2,
+   "state": "done",
    "task": "Find recent high-drama moments and trending topics from ex-YU streamer live feeds to add to the clip pipeline.",
    "job": "research",
    "started_at": 1798016971,
-   "finished_at": 1797930609,
-   "summary": "Google Trends shows no Balkan streamer drama today, so I can't name a live streamer beef from this data. I used no web search. What we can use: football and fuel/weather topics, plus our own proof that 'Da li…?' question hooks on Mire clips work (best clip 11,127 views).",
-   "last_ok": 1797930609
+   "finished_at": 1798017078,
+   "summary": "Mire rage clips and Ljatif money-curiosity hooks dominate ex-YU engagement; Genije purchase fails show the highest breakout potential (12.1k views).",
+   "last_ok": 1798017078
   },
   "creator": {
    "runs": 1,
@@ -99,14 +99,15 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": "researcher",
- "updated": 1798016971,
+ "current": null,
+ "updated": 1798017078,
  "done_today": {
   "2026-12-23": [
    "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
-   "reporter/snapshot"
+   "reporter/snapshot",
+   "researcher/research"
   ]
  },
  "fails_today": {

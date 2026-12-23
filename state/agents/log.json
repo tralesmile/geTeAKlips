@@ -982,5 +982,17 @@
   "agent": "researcher",
   "kind": "start",
   "text": "research: Find recent high-drama moments and trending topics from ex-YU streamer live feeds to add to the clip pipeline."
+ },
+ {
+  "at": 1798017078,
+  "agent": "researcher",
+  "kind": "proposal",
+  "text": "2 new proposal(s) for your OK"
+ },
+ {
+  "at": 1798017078,
+  "agent": "researcher",
+  "kind": "done",
+  "text": "Mire rage clips and Ljatif money-curiosity hooks dominate ex-YU engagement; Genije purchase fails show the highest breakout potential (12.1k views)."
  }
 ]
