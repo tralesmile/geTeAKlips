@@ -1,5 +1,5 @@
 {
- "updated": 1797985144,
+ "updated": 1797986115,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -292,34 +292,6 @@
    "title": "Balkanski Džoni Dep",
    "caption": "Džoni Dep u Pinkovim zvezdama! Karleuša oduševljena nastupom! 🎬🎸 #yugoslovenko #karleusa #johnnydepp",
    "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261221122717_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221122717_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221122717_00_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
-   "made_at": 1797856105,
-   "hook": "Ljatif shvatio da je pokraden",
-   "title": "Ljatif poludeo kad je video da nema para",
-   "caption": "Ljatif ostao bez para usred akcije i potpuno poludeo kad je video stanje! Ko ga je pokrao?",
-   "layout": "split",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261221122717_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221122717_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221122717_01_ljatif_01a294ce-c6c8-74a6-a70b-00c656ac72af_9562.mp4",
-   "made_at": 1797856191,
-   "hook": "Ljatif uleteo u zasedu policije",
-   "title": "Ljatif uleteo u filmsku poteru sa policijom",
-   "caption": "Ljatif i ekipa uleteli u zasedu policije na mostu kao u akcionom filmu! Da li bi ti preživeo ovo?",
-   "layout": "split",
    "duration": null,
    "check": null
   },
@@ -1512,6 +1484,59 @@
      "odluga → otvara",
      "terenciji → treći",
      "kabas! → kabaš!"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223002749_00_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223002749_00_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223002749_00_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.mp4",
+   "made_at": 1797985790,
+   "hook": "Zašto je Mire napao policajca?",
+   "title": "Mire poludeo na policiju usred saslušanja u GTA RP",
+   "caption": "Mire je izgubio živce u policijskoj stanici tokom saslušanja jer mu inspektor ne da razlog hapšenja u GTA RP. Ko je ovde u pravu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "Kapšinja, → Kaptšinja,",
+     "rješivanja → lišavanja",
+     "lisce, → lisine,",
+     "lagodite → zagospodarite",
+     "ukrašli. → uhapsili."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223002749_01_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223002749_01_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223002749_01_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.mp4",
+   "made_at": 1797985884,
+   "hook": "Da li je Mire stvarno mafijaš?",
+   "title": "Inspektor optužio Mireta da je auto mafija u GTA RP",
+   "caption": "Policija je optužila Mireta da vodi auto mafiju u GTA RP, a njegov odgovor je nasmejao sve na strimu. Da li je Mire nevinašce?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "dažem → dižem",
+     "Jel → Je"
     ],
     "rejected": null
    }
