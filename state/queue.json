@@ -1,5 +1,5 @@
 {
- "updated": 1798056937,
+ "updated": 1798060572,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1455,31 +1455,6 @@
    }
   },
   {
-   "name": "20261223121142_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_54153.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223121142_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_54153.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223121142_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_54153.mp4",
-   "made_at": 1798027975,
-   "hook": "Delić podivljao zbog rasprave o vuku",
-   "title": "Delić i ekipa se posvađali oko zveri",
-   "caption": "Delić ulazi u žestoku raspravu sa ekipom tokom Codenamesa oko toga da li je vuk zver ili zverina. Šta vi mislite ko je u pravu?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "košto → Ko",
-     "bro, → te,",
-     "tukovic → tuković"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261223122606_01_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223122606_01_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.jpg",
@@ -1649,32 +1624,6 @@
    "layout": "reality",
    "duration": 40,
    "check": null
-  },
-  {
-   "name": "20261223182231_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
-   "made_at": 1798050292,
-   "hook": "Baka Prase pogodio dva blekdžeka",
-   "title": "Baka Prase vezao dva blekdžeka zaredom na strimu",
-   "caption": "Baka Prase je vezao dve bolesne pobede na blekdžeku i odlučio da odmah digne pare. Šta biste vi uradili na njegovom mestu?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Čuvu → mu,",
-     "Vaj, → Daj,",
-     "vaj → daj",
-     "dvedesetki, → dvadesetki,"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261223182231_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",

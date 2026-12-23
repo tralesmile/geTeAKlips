@@ -2466,6 +2466,49 @@
   "request_id": "b43957fe394044dbabf2bb28a38660fd",
   "direct": null,
   "likes": 0,
-  "views": 159
+  "views": 158
+ },
+ {
+  "format": "chat",
+  "topic": "mama pronalazi izgubljene stvari",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Mama, gde su mi ključevi od auta, tražim pola sata, nema ih nigde"
+   },
+   {
+    "from": "Mama",
+    "text": "Na polici u hodniku gde ih uvek ostavis"
+   },
+   {
+    "from": "Ja",
+    "text": "Evo, gledam pravo u policu, bukvalno nema ništa, prazna je"
+   },
+   {
+    "from": "Mama",
+    "text": "Ako ja sad ustanem i nadjem ih sta cemo onda"
+   },
+   {
+    "from": "Ja",
+    "text": "Našao sam, stvorili su se sami u sekundi, ne ustaj molim te"
+   },
+   {
+    "from": "Ćale",
+    "text": "Tako je meni nasla pasos koji sam bacio pre deset godina"
+   }
+  ],
+  "jokes": [],
+  "caption": "Ova rečenica leči slepilo brže od bilo koje medicine na svetu. Da li i vaša mama ima ovu natprirodnu moć? 😂👇",
+  "comment": "Koliko puta vam se ovo desilo u životu? 1) Svaki dan 😭 2) Ne smem ni da brojim 💀",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798060566,
+  "request_id": "8bfc640cb2f64dbab06b32914f8f26ea",
+  "direct": null
  }
 ]
