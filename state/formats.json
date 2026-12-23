@@ -26,9 +26,10 @@
   "Earth planetary rings",
   "Oceans losing salt",
   "Falling into Jupiter",
-  "Sun vanishing hypothetical"
+  "Sun vanishing hypothetical",
+  "Giant insects biology"
  ],
- "toon_turn_carczarr_story": 7,
+ "toon_turn_carczarr_story": 8,
  "toon_used_prica": [
   "zima yugo slava",
   "Baba i tehnologija",
@@ -39,7 +40,8 @@
   "tehnologija i sarmu",
   "balkanska slava auto",
   "tašta u poseti",
-  "balkanski humor auto"
+  "balkanski humor auto",
+  "punac i radovi"
  ],
  "toon_turn_carczarr_auto": 4,
  "toon_used_auto": [
@@ -71,5 +73,5 @@
   "Family dog drama",
   "Family money betrayal"
  ],
- "toon_turn_malogaze_whatif": 5
+ "toon_turn_malogaze_whatif": 6
 }

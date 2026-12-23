@@ -1,5 +1,5 @@
 {
- "updated": 1798042283,
+ "updated": 1798046265,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -263,20 +263,6 @@
    "hook": "Kad Desingerica ocenjuje previše agresivno pevanje",
    "title": "Desingerica o agresivnom pevanju",
    "caption": "Desingerica iskren: 'Previše pre-afektirano i agresivno za moj ukus!' 🎯 #yugoslovenko #desingerica #ziri",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220154329_23_pink_videoplayback_6438.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154329_23_pink_videoplayback_6438.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154329_23_pink_videoplayback_6438.mp4",
-   "made_at": 1797781459,
-   "hook": "Kad se više svađaš na sceni nego što pevaš",
-   "title": "Svađa umesto pevanja",
-   "caption": "Viki Violeta brutalno iskrena prema kandidatu! Reakcije neprocenjive 😂 #yugoslovenko #vikivioleta #komentari",
    "layout": "irl",
    "duration": null,
    "check": null
@@ -1804,6 +1790,20 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261223161449_00_reality_7721522821796515111_40.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223161449_00_reality_7721522821796515111_40.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223161449_00_reality_7721522821796515111_40.mp4",
+   "made_at": 1798042489,
+   "hook": "Rudolf Mijačević najavljuje pobedu na Supertalentu",
+   "title": "Rudolf Mijačević: Pobednik Supertalenta 2026?",
+   "caption": "Rudolf Mijačević tvrdi da je osigurao titulu pobednika na Supertalentu. Šta vi mislite o njegovim šansama za pobedu?",
+   "layout": "reality",
+   "duration": 40,
+   "check": null
   }
  ]
 }
