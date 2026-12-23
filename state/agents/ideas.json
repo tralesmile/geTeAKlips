@@ -58,5 +58,95 @@
   "why": "Uses the proven 'Da li…?' question structure from our top-performing GTA clips.",
   "at": 1797930622,
   "by": "creator"
+ },
+ {
+  "account": "balkan2",
+  "format": "clip",
+  "title": "Mire i Ljatif - Koliko su zapravo uzeli",
+  "hook": "Da li Mire i Ljatif uopšte dele pare sa lajvova?",
+  "script": [
+   "Mire je opet napravio haos u lajvu.",
+   "Svi pričaju o cifri koju je Ljatif pomenuo.",
+   "Pogledajte kako je Mire reagovao na ovo pitanje.",
+   "Da li je ovo kraj njihovog prijateljstva?"
+  ],
+  "why": "Ljatif clips perform best with money-curiosity hooks, averaging 1,355 views on balkan2.",
+  "at": 1798017366,
+  "by": "creator"
+ },
+ {
+  "account": "gta",
+  "format": "clip",
+  "title": "Mire drama i botovanje pregleda",
+  "hook": "Da li Mire stvarno botuje preglede u lajvu?",
+  "script": [
+   "Chat je poludeo kada je ovo izaшло na videlo.",
+   "Mire je pokušao da sakrije istinu od publike.",
+   "Ovo dokazuje šta se dešavа iza kulisa.",
+   "Niko nije očekivao ovakav obrt."
+  ],
+  "why": "Mire clips average 1,600 views on TikTok and rage/drama hooks dominate ex-YU engagement.",
+  "at": 1798017366,
+  "by": "creator"
+ },
+ {
+  "account": "balkan2",
+  "format": "clip",
+  "title": "Ljatifova tajna zarada",
+  "hook": "Koliko je Ljatif upravo ovdje uzeo?",
+  "script": [
+   "Ova suma je šokirala sve gledaoce u lajvu.",
+   "Ljatif nije hteo da kaže tačnu cifru.",
+   "Ali chat je odmah sve izračunao.",
+   "Pogledajte reakciju pre nego što je ugasio stream."
+  ],
+  "why": "Directly builds on the best-performing hook style on balkan2 (money-curiosity for Ljatif).",
+  "at": 1798017366,
+  "by": "creator"
+ },
+ {
+  "account": "gta",
+  "format": "clip",
+  "title": "Mire rage moment i svađa",
+  "hook": "Mire se totalno pogubio u lajvu",
+  "script": [
+   "Kada su ga pitali za Ljatifa, nastao je muk.",
+   "Onda je Mire planuo i opsovao sve redom.",
+   "Ovo je snimak koji svi traže na TikToku.",
+   "Pogledajte do kraja da vidite izraz lica."
+  ],
+  "why": "Mire rage clips are proven high-engagement drivers in the ex-YU TikTok ecosystem.",
+  "at": 1798017366,
+  "by": "creator"
+ },
+ {
+  "account": "balkan2",
+  "format": "clip",
+  "title": "Ljatif raskrinkao Mireta",
+  "hook": "Ljatif konačno otkrio šta mu je Mire uradio iza leđa",
+  "script": [
+   "Ovo niko nije smeo glasno da kaže.",
+   "Ljatif je izneo dokaze pred hiljadama ljudi.",
+   "Mireov odgovor je bio potpuno neočekivan.",
+   "Ko ovde zapravo govori istinu?"
+  ],
+  "why": "Combines interpersonal streamer drama with high-curiosity questioning to maximize TikTok retention.",
+  "at": 1798017366,
+  "by": "creator"
+ },
+ {
+  "account": "gta",
+  "format": "clip",
+  "title": "Mire i Ljatif sukob oko fanova",
+  "hook": "Svađa Mireta i Ljatifa izmakla kontroli",
+  "script": [
+   "Sve je počelo običnim pitanjem u chatu.",
+   "Mire je optužio Ljatifa za krađu publike.",
+   "Ljatif mu nije ostao dužan.",
+   "Ovaj klip je već preplavio mreže."
+  ],
+  "why": "Leverages the strong 11k+ view potential seen on top GTA account drama clips.",
+  "at": 1798017366,
+  "by": "creator"
  }
 ]
