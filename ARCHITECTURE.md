@@ -363,6 +363,7 @@ slot; currently unused), `memes.slots / vicevi_days / reels / story`, `betting`,
 | `queue.json` | Waiting clips with hook, caption, layout, thumbnail URL (for the website and `pick_clip`). |
 | `posting.json` | Whose turn it is per slot, last post time. |
 | `processed.json` | VODs already clipped. |
+| `ai_failed.json` | Last 50 failed AI calls `{at, caller, prompt (first 120 chars), run}`, written by `llm.complete()` when every provider failed; the retry list. |
 | `errors.json` | Last 300 problems `{at, source, message, count, run}`; deduped per hour. Sources like `post/<slot>`, `clips/<streamer>`, `ai`, `direct/<slot>`, `pinkove-zvezde`. Shown in the website's Problems list. |
 | `memes.json`, `betting.json`, `pink.json`, `compilations.json`, `recycled.json`, `winners.json`, `facecams.json` | Memory of each feature (history, results, done links, last Top 3 day per channel, re-posts, detected facecam boxes). |
 | `radar.json`, `reports/`, `analyses/`, `suggested_times.json` | Radar, AI reports, video analyses, suggested posting times. |
@@ -599,3 +600,4 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   views are tracked and it has its own card on the Overview and its own rows in Posts/Reports.
 - 23 Dec: animated videos (`kind: toon`: stories, cars, What if) are uploaded with the AI label (`is_ai_generated`,
   `facebook_is_ai_generated`) after TikTok held back an unlabelled AI car video from non-followers.
+- 23 Dec: Claude Director built proposal ops8653481: a meme/tips slot that posts nothing and a slot skipped because all platforms are blocked now log a Problem; failed AI calls are listed in `state/ai_failed.json`.

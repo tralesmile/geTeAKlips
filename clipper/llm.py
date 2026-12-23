@@ -121,6 +121,31 @@ def _claude(prompt, max_tokens, search, cfg, images=None):
 PROVIDERS = {"gemini": _gemini, "claude": _claude}
 
 
+def _note_failed_job(prompt):
+    """state/ai_failed.json: the last 50 failed AI calls (which part of the code asked, first words
+    of the prompt), so the owner/agents can see what to retry. Never raises."""
+    try:
+        import json, time, inspect
+        from .common import ROOT
+        caller = "?"
+        for fr in inspect.stack()[1:8]:
+            if not fr.filename.endswith("llm.py"):
+                caller = f"{fr.filename.rsplit('/', 1)[-1]}:{fr.function}"
+                break
+        path = ROOT / "state" / "ai_failed.json"
+        try:
+            items = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            items = []
+        items.append({"at": int(time.time()), "caller": caller,
+                      "prompt": " ".join(str(prompt).split())[:120],
+                      "run": os.environ.get("GITHUB_RUN_ID")})
+        path.parent.mkdir(exist_ok=True)
+        path.write_text(json.dumps(items[-50:], indent=1, ensure_ascii=False), encoding="utf-8")
+    except Exception:
+        pass
+
+
 def complete(cfg, prompt, max_tokens=12000, search=0, images=None):
     """Text reply to `prompt`. `search` > 0 lets the model use live web search.
     `images` = [(mime type, bytes), ...] lets the model look at pictures."""
@@ -136,4 +161,5 @@ def complete(cfg, prompt, max_tokens=12000, search=0, images=None):
             errors.append(f"{name}: {str(e)[:200]}")
     from .common import log_error
     log_error("ai", "all AI providers failed: " + " | ".join(errors))
+    _note_failed_job(prompt)
     raise LLMError("all AI providers failed: " + " | ".join(errors))

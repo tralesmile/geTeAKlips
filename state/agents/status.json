@@ -80,13 +80,13 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   },
   "claude_director": {
-   "runs": 2,
-   "state": "working",
+   "runs": 3,
+   "state": "done",
    "task": "Daily check, fixes and approved builds",
    "started_at": 1798022506,
-   "finished_at": 1797936140,
-   "last_ok": 1797936140,
-   "summary": "Checked: no failed runs; AI quota empty and Claude backup fails with 'credit balance too low' (billing, owner). Fixed: whatif script retry+reason. Built 1 approved item (oldest); the rest wait for next days."
+   "finished_at": 1798022535,
+   "last_ok": 1798022535,
+   "summary": "Checked workflows (all green), errors (Gemini quota/Claude credit low, YouTube limit on yugo_reality), approved builds. Built ops8653481: skipped slots log a Problem + failed AI call list. Next in line: Groq/Cloudflare backups (needs your Groq key)."
   },
   "reporter": {
    "runs": 7,
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": "claude_director",
- "updated": 1798022506,
+ "current": null,
+ "updated": 1798022535,
  "done_today": {
   "2026-12-23": [
    "analyst/analyze",

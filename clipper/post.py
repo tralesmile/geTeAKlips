@@ -503,6 +503,8 @@ def post_one(profile, acct, cfg, assets, turns):
         if ok:
             turns[profile] = {"last": "meme", "at": int(time.time())}
             save_turns(turns)
+        else:   # the slot posted nothing: the owner must see it (23 Dec 2026)
+            log_error(f"post/{profile}", f"{acct['kind']} slot posted nothing (see the run log)")
         return False  # nothing taken from the clip queue
     names = {a["name"] for a in assets}
     clips = [a["name"] for a in assets if a["name"].endswith(".mp4")]
@@ -548,6 +550,7 @@ def post_one(profile, acct, cfg, assets, turns):
         return False
     if not platforms:
         print(f"[{profile}] all platforms blocked for now; skipping")
+        log_error(f"post/{profile}", "slot skipped: all platforms blocked for now")
         return False
 
     def upload(plats):

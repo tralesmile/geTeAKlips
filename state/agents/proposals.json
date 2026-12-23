@@ -153,7 +153,9 @@
   "title": "Log an error when a slot skips, and add a retry list for failed AI jobs",
   "why": "tips and gtatips posted 0 with no error logged, and the 17 failed AI calls can't be listed one by one.",
   "patch": null,
-  "status": "approved"
+  "status": "done",
+  "done_at": 1798022535,
+  "result": "Slots that post nothing or are skipped (blocked) now show in Problems; failed AI calls are listed in state/ai_failed.json."
  },
  {
   "id": "cla8885006550",
