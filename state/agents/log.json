@@ -1060,5 +1060,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "Numbers are healthy (111,970 views in 7 days, 156 posts, queue 90), but Groq is not live yet and the YouTube fix is only partly proven."
+ },
+ {
+  "at": 1798037870,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
