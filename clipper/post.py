@@ -371,6 +371,8 @@ def mirror(name, meta, cfg, spec):
             return
         print(f"mirror to {spec['profile']} {attempt}:", r.status_code, r.text[:300])
         if r.status_code < 300 or "x" not in attempt:
+            if r.status_code >= 300 or all_failed(r):
+                log_error(f"mirror/{spec['profile']}", f"copy of {name} to {attempt} failed: {r.text[:200]}")
             return
 
 
