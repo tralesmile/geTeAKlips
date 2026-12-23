@@ -238,7 +238,7 @@
   "title": "Integrate free Groq fallback for AI text generation",
   "why": "Prevents afternoon post blocks when primary AI provider hits free quota limits",
   "patch": null,
-  "status": "pending"
+  "status": "approved"
  },
  {
   "id": "ana169696900",
@@ -258,7 +258,8 @@
     }
    }
   },
-  "status": "pending"
+  "status": "applied",
+  "done_at": 1798037971
  },
  {
   "id": "ana169696901",

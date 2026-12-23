@@ -84,13 +84,17 @@
   "new_proposals": 2
  },
  "worker": {
-  "summary": "nothing new approved · 2 waiting for your OK",
-  "applied": [],
-  "handed_to_claude": [],
+  "summary": "applied 1: Shift balkan2 afternoon slot from 17:07 to 16:07; handed to Claude 1: Integrate free Groq fallback for AI text generation · 0 waiting for your OK",
+  "applied": [
+   "Shift balkan2 afternoon slot from 17:07 to 16:07"
+  ],
+  "handed_to_claude": [
+   "Integrate free Groq fallback for AI text generation"
+  ],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798037892,
+  "at": 1798037971,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

@@ -23,7 +23,15 @@
     "yugomemi_baka": "yugomemi Instagram (Baka Prase)",
     "plavimikimaus": "plavimikimaus Instagram (Pinkove Zvezde)"
   },
-  "profiles": {},
+  "profiles": {
+    "balkan2": {
+      "times": [
+        "15:07",
+        "16:07",
+        "21:07"
+      ]
+    }
+  },
   "streamers": {
     "ljatif": {
       "queue_target": 10
