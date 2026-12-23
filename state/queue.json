@@ -1,5 +1,5 @@
 {
- "updated": 1798039210,
+ "updated": 1798042283,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1107,35 +1107,6 @@
    }
   },
   {
-   "name": "20261223015319_01_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223015319_01_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223015319_01_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
-   "made_at": 1797990984,
-   "hook": "Koliko je Baka Prase osvojio ovde?",
-   "title": "Baka Prase osvojio 3000 evra u jednom spinu",
-   "caption": "Baka Prase je pogodio strašan dobitak od 3000 evra na casino streamu i totalno podivljao! Šta biste vi uradili sa ovim parama?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 1,
-    "texts_fixed": [
-     "hook"
-    ],
-    "examples": [
-     "nega → Nema",
-     "leo. → Lele!",
-     "kle → gle",
-     "jak → Jack",
-     "tri → hiljade"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261223015319_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223015319_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.jpg",
@@ -1812,18 +1783,27 @@
    }
   },
   {
-   "name": "20261223144602_00_reality_7721479677499493671_36.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223144602_00_reality_7721479677499493671_36.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223144602_00_reality_7721479677499493671_36.mp4",
-   "made_at": 1798037162,
-   "hook": "Rudolf Mijačević zapevao u finalu Supertalenta",
-   "title": "Rudolf Mijačević u finalu Supertalenta u Zagrebu!",
-   "caption": "Rudolf Mijačević je svojim nastupom u finalu Supertalenta podigao atmosferu u Zagrebu. Da li je po vama zaslužio pobedu?",
-   "layout": "reality",
-   "duration": 36,
-   "check": null
+   "name": "20261223161016_00_kaicenat_v2966107028_19297.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223161016_00_kaicenat_v2966107028_19297.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223161016_00_kaicenat_v2966107028_19297.mp4",
+   "made_at": 1798042263,
+   "hook": "Kai Cenat caught Fanum lackin",
+   "title": "Kai Cenat caught Fanum lackin on stream",
+   "caption": "Kai Cenat catches Fanum lackin during a hilarious stream moment. Would you have panicked like this? Let us know below!",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Black → Block"
+    ],
+    "rejected": null
+   }
   }
  ]
 }
