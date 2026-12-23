@@ -976,5 +976,11 @@
   "agent": "analyst",
   "kind": "done",
   "text": "Mire clips average 1,600 views on TikTok while Ljatif clips perform best when using money-curiosity hooks (1,355 best view on balkan2)."
+ },
+ {
+  "at": 1798016972,
+  "agent": "researcher",
+  "kind": "start",
+  "text": "research: Find recent high-drama moments and trending topics from ex-YU streamer live feeds to add to the clip pipeline."
  }
 ]
