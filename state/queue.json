@@ -1,5 +1,5 @@
 {
- "updated": 1798060572,
+ "updated": 1798064623,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1626,34 +1626,6 @@
    "check": null
   },
   {
-   "name": "20261223182231_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
-   "made_at": 1798050365,
-   "hook": "Zašto Baka Prase ide na suđenje",
-   "title": "Baka Prase iskreno o utaji poreza i suđenju",
-   "caption": "Baka Prase je na strimu objasnio šta se dešava sa suđenjem i utajom poreza od milion dinara. Šta vi mislite o ovome?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 8,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "milijon → milion",
-     "zade → zadesi",
-     "bukavno → bukvalno",
-     "Zanim → Zamisli",
-     "lixa → Luxa",
-     "dva → 27"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261223182231_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.jpg",
@@ -1713,6 +1685,55 @@
    "layout": "split",
    "duration": null,
    "check": null
+  },
+  {
+   "name": "20261223222119_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222119_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222119_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
+   "made_at": 1798064520,
+   "hook": "Zašto je Delić ovoliko pobesneo",
+   "title": "Delić skroz poludeo i izvređao ekipu tokom kviza",
+   "caption": "Delić nije mogao da veruje kakav su mu odgovor priznali pa je brutalno pobesneo na ekipu. Da li biste vi isto reagovali?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "čoveča, → čovečuljak,",
+     "čoveča, → čovečuljak,",
+     "usta. → u usta."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
+   "made_at": 1798064554,
+   "hook": "Zašto Delić ne prihvata poraz",
+   "title": "Delić brutalno odbrusio u lajvu nakon tesnog finiša",
+   "caption": "Delić je skroz podivljao kada su proglasili pobednika runde u kvizu i nimalo se nije suzdržavao. Šta mislite ko je u pravu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "veš → više",
+     "paina. → paura."
+    ],
+    "rejected": null
+   }
   }
  ]
 }

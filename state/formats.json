@@ -14,7 +14,10 @@
   "Spawn your favorite fresh meal on demand / Never clean, do laundry, or dishes again",
   "Get $500 every time you beat a video game / Never wait in any line or traffic again",
   "Always know what people truly think of you / Always say the exact right thing to anyone",
-  "Free unlimited groceries & snacks forever / Free first-class flights anywhere for life"
+  "Free unlimited groceries & snacks forever / Free first-class flights anywhere for life",
+  "Max out Steam library or free DoorDash for life / Always hit clip or never queue with toxic randoms",
+  "Skip 8 AM classes forever or drop finals entirely / Endless energy all day or perfect skin every time",
+  "Streamer mode on 24/7 or custom HUD in real life / God-tier setup for free or rent paid for 5 years"
  ],
  "story_used_sr": [
   "punac slava laž"
@@ -44,14 +47,15 @@
   "punac i radovi",
   "svekrva slava kolači"
  ],
- "toon_turn_carczarr_auto": 4,
+ "toon_turn_carczarr_auto": 5,
  "toon_used_auto": [
   "Golf 2 legenda",
   "Legenda Zastava 101",
   "Legenda Mercedes W124",
-  "Legenda BMW Kockica"
+  "Legenda BMW Kockica",
+  "Legenda Lada Niva"
  ],
- "toon_turn_yugo_toons": 11,
+ "toon_turn_yugo_toons": 12,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -59,7 +63,8 @@
   "vatrogasci",
   "deda-noga",
   "pet-zivotinja",
-  "perica-pas"
+  "perica-pas",
+  "baba-wifi"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
