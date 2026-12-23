@@ -21,14 +21,14 @@
    "summary": "YouTube limit reset confirmed for yugo_reality after 09:00; ready to add free Groq AI fallback."
   },
   "analyst": {
-   "runs": 5,
-   "state": "working",
+   "runs": 6,
+   "state": "done",
    "task": "Compare Mire versus Ljatif clip performance on gta/tiktok and balkan2/tiktok to highlight our top-performing hooks.",
    "job": "analyze",
    "started_at": 1798016948,
-   "finished_at": 1797930578,
-   "last_ok": 1797930578,
-   "summary": "Mire clips dominate GTA TikTok with 53,685 views and 862 median, while Ljatif lacks a dedicated account in the numbers and performs lower."
+   "finished_at": 1798016969,
+   "last_ok": 1798016969,
+   "summary": "Mire clips average 1,600 views on TikTok while Ljatif clips perform best when using money-curiosity hooks (1,355 best view on balkan2)."
   },
   "researcher": {
    "runs": 1,
@@ -99,10 +99,11 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": "analyst",
- "updated": 1798016948,
+ "current": null,
+ "updated": 1798016969,
  "done_today": {
   "2026-12-23": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"

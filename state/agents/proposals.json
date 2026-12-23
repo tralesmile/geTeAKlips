@@ -237,5 +237,35 @@
   "why": "Prevents afternoon post blocks when primary AI provider hits free quota limits",
   "patch": null,
   "status": "pending"
+ },
+ {
+  "id": "ana169696900",
+  "at": 1798016969,
+  "by": "analyst",
+  "kind": "settings",
+  "title": "Shift balkan2 afternoon slot from 17:07 to 16:07",
+  "why": "16:00 is our highest view hour (3,632 avg views) compared to 17:00 (177 avg views).",
+  "patch": {
+   "profiles": {
+    "balkan2": {
+     "times": [
+      "15:07",
+      "16:07",
+      "21:07"
+     ]
+    }
+   }
+  },
+  "status": "pending"
+ },
+ {
+  "id": "ana169696901",
+  "at": 1798016969,
+  "by": "analyst",
+  "kind": "idea",
+  "title": "Standardize Ljatif clip captions around earnings hooks",
+  "why": "Ljatif's top performer reached 1,355 views using 'Koliko je [streamer] uzeo' text style.",
+  "patch": null,
+  "status": "pending"
  }
 ]

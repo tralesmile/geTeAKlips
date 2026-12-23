@@ -36,38 +36,52 @@
   "new_proposals": 1
  },
  "analyst": {
-  "summary": "Mire clips dominate GTA TikTok with 53,685 views and 862 median, while Ljatif lacks a dedicated account in the numbers and performs lower.",
+  "summary": "Mire clips average 1,600 views on TikTok while Ljatif clips perform best when using money-curiosity hooks (1,355 best view on balkan2).",
   "wins": [
-   "GTA TikTok reached 53k views led by Mire drama",
-   "kai/youtube is strong with 9,703 views and 1,431 median"
+   "Mire clips (mireoriginal/tiktok) average 1,600 views per post across 9 posts.",
+   "gta/tiktok leads clip performance with 54,726 views in 7 days and 863 median.",
+   "Ljatif money-curiosity hook ('Koliko je Ljatif upravo ovdje uzeo?') achieved best post on balkan2/tiktok (1,355 views)."
   ],
   "losses": [
-   "AI quota exhaustion caused 12 errors in 24h blocking research and creator agents",
-   "tips and gtatips posted 0 in 24h"
+   "balkan2/tiktok has a low median of 387 views compared to gta/tiktok median of 863.",
+   "Data digest has thin breakdown on individual Mire vs Ljatif clips on gta/tiktok specifically."
   ],
   "audience": [
    {
     "account": "gta/tiktok",
-    "who": "Balkan TikTok users interested in gaming drama",
-    "they_like": "Streamer drama hooks like Da li Mire stvarno botuje preglede",
-    "avoid": "Low-energy clips"
+    "who": "Balkan stream drama & GTA community (15-25)",
+    "they_like": "Regret, fail, and drama story hooks (Genije Lada got 12,124 views)",
+    "avoid": "Generic gameplay clips without clear conflict hook"
+   },
+   {
+    "account": "balkan2/tiktok",
+    "who": "Balkan kick stream watchers",
+    "they_like": "Earnings and money curiosity question hooks ('Koliko je... uzeo?')",
+    "avoid": "Slow intros without immediate cash/drama hook"
    }
   ],
   "best_hours": [
-   "16:00 ... highest average views per post (3,195 views across 7 posts) in 7-day data"
+   "16:00 (16:07 slot) - 3,632 average views across 7 posts",
+   "19:00 (19:07 slot) - 1,433 average views across 12 posts",
+   "15:00 (15:07 slot) - 1,089 average views across 22 posts"
   ],
   "findings": [
    {
-    "finding": "Mire clips on GTA TikTok perform exceptionally well compared to general streamer clips",
-    "evidence": "gta/tiktok has 25 posts, 53,685 views, 862 median, and 11,127 best view with best hook Da li Mire stvarno botuje preglede",
-    "action": "Keep Mire and Ljatif drama clips flowing to GTA TikTok while monitoring AI quotas"
+    "finding": "Mire clips pull higher baseline views than Ljatif clips on TikTok.",
+    "evidence": "mireoriginal/tiktok averages 1,600 views (9 posts), outperforming balkan2/tiktok account median (387 views).",
+    "action": "Keep Mire clips prominently featured in prime gta/tiktok slots."
+   },
+   {
+    "finding": "Money-curiosity hooks drive Ljatif top views.",
+    "evidence": "'Koliko je Ljatif upravo ovdje uzeo?' is the #1 clip on balkan2/tiktok with 1,355 views.",
+    "action": "Frame future Ljatif clip hooks around cash or earnings questions."
    }
   ],
   "agent": "analyst",
   "job": "analyze",
-  "at": 1797930578,
-  "task": "Compare performance between Mire (862 median on GTA) and Ljatif clips on TikTok.",
-  "new_proposals": 0
+  "at": 1798016969,
+  "task": "Compare Mire versus Ljatif clip performance on gta/tiktok and balkan2/tiktok to highlight our top-performing hooks.",
+  "new_proposals": 2
  },
  "worker": {
   "summary": "handed to Claude 3: Free AI backups: Groq + Cloudflare Workers AI behind Gemini; Keep clip posting independent of AI quota, and show the real Claude error; Alert when a slot posts 0 in 24h or a clip queue drops below 4 · 0 waiting for your OK",

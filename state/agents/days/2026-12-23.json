@@ -43,5 +43,53 @@
   "at": 1798016946,
   "task": "Verify the YouTube daily limit reset on yugo_reality after 09:00 and integrate the approved free Groq fallback for AI text generation.",
   "new_proposals": 1
+ },
+ "analyst": {
+  "summary": "Mire clips average 1,600 views on TikTok while Ljatif clips perform best when using money-curiosity hooks (1,355 best view on balkan2).",
+  "wins": [
+   "Mire clips (mireoriginal/tiktok) average 1,600 views per post across 9 posts.",
+   "gta/tiktok leads clip performance with 54,726 views in 7 days and 863 median.",
+   "Ljatif money-curiosity hook ('Koliko je Ljatif upravo ovdje uzeo?') achieved best post on balkan2/tiktok (1,355 views)."
+  ],
+  "losses": [
+   "balkan2/tiktok has a low median of 387 views compared to gta/tiktok median of 863.",
+   "Data digest has thin breakdown on individual Mire vs Ljatif clips on gta/tiktok specifically."
+  ],
+  "audience": [
+   {
+    "account": "gta/tiktok",
+    "who": "Balkan stream drama & GTA community (15-25)",
+    "they_like": "Regret, fail, and drama story hooks (Genije Lada got 12,124 views)",
+    "avoid": "Generic gameplay clips without clear conflict hook"
+   },
+   {
+    "account": "balkan2/tiktok",
+    "who": "Balkan kick stream watchers",
+    "they_like": "Earnings and money curiosity question hooks ('Koliko je... uzeo?')",
+    "avoid": "Slow intros without immediate cash/drama hook"
+   }
+  ],
+  "best_hours": [
+   "16:00 (16:07 slot) - 3,632 average views across 7 posts",
+   "19:00 (19:07 slot) - 1,433 average views across 12 posts",
+   "15:00 (15:07 slot) - 1,089 average views across 22 posts"
+  ],
+  "findings": [
+   {
+    "finding": "Mire clips pull higher baseline views than Ljatif clips on TikTok.",
+    "evidence": "mireoriginal/tiktok averages 1,600 views (9 posts), outperforming balkan2/tiktok account median (387 views).",
+    "action": "Keep Mire clips prominently featured in prime gta/tiktok slots."
+   },
+   {
+    "finding": "Money-curiosity hooks drive Ljatif top views.",
+    "evidence": "'Koliko je Ljatif upravo ovdje uzeo?' is the #1 clip on balkan2/tiktok with 1,355 views.",
+    "action": "Frame future Ljatif clip hooks around cash or earnings questions."
+   }
+  ],
+  "agent": "analyst",
+  "job": "analyze",
+  "at": 1798016969,
+  "task": "Compare Mire versus Ljatif clip performance on gta/tiktok and balkan2/tiktok to highlight our top-performing hooks.",
+  "new_proposals": 2
  }
 }
