@@ -1,5 +1,5 @@
 {
- "updated": 1798053312,
+ "updated": 1798056937,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -252,67 +252,6 @@
    "layout": "irl",
    "duration": null,
    "check": null
-  },
-  {
-   "name": "20261220154234_22_pink_videoplayback_6334.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154234_22_pink_videoplayback_6334.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154234_22_pink_videoplayback_6334.mp4",
-   "made_at": 1797781406,
-   "hook": "Kad Desingerica ocenjuje previše agresivno pevanje",
-   "title": "Desingerica o agresivnom pevanju",
-   "caption": "Desingerica iskren: 'Previše pre-afektirano i agresivno za moj ukus!' 🎯 #yugoslovenko #desingerica #ziri",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261222071033_00_mireoriginal_01a29422-13d8-7829-826d-bcf6a136943c_19387.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222071033_00_mireoriginal_01a29422-13d8-7829-826d-bcf6a136943c_19387.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222071033_00_mireoriginal_01a29422-13d8-7829-826d-bcf6a136943c_19387.mp4",
-   "made_at": 1797923748,
-   "hook": "Mire otvorio kofer i zatekao milion",
-   "title": "Mire otkrio šta je zatekao u punom koferu",
-   "caption": "Mire priča o koferu sa milionom i šta se zapravo desilo kada ga je otvorio. Da li biste vi uzeli ove pare?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "mulio → muljao",
-     "zatvori. → zatvorim",
-     "podeblja → podebljam",
-     "ukupio → kupio"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261222071033_01_mireoriginal_01a29422-13d8-7829-826d-bcf6a136943c_19387.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222071033_01_mireoriginal_01a29422-13d8-7829-826d-bcf6a136943c_19387.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222071033_01_mireoriginal_01a29422-13d8-7829-826d-bcf6a136943c_19387.mp4",
-   "made_at": 1797923814,
-   "hook": "Da li čačkalica stvarno popravlja net?",
-   "title": "Mire objasnio kako rešiti internet sa čačkalicom",
-   "caption": "Mire daje najjači IT savet ikada za popravku interneta i rutera sa čačkalicom. Da li ovo stvarno pomaže?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
   },
   {
    "name": "20261222141914_00_kaicenat_v2965099067_14550.mp4",
@@ -1310,20 +1249,6 @@
    }
   },
   {
-   "name": "20261223035206_r_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.mp4",
-   "streamer": "genije",
-   "thumb": null,
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223035206_r_genije_01a27480-6bd8-792b-98e5-73b522643f61_24971.mp4",
-   "made_at": 1797997928,
-   "hook": "Genije kupio Ladu pa se pokajao",
-   "title": "Genije pukao pare na Ladu u GTA",
-   "caption": "Genije je kupio Ladu u GTA pa odjednom saznao da stiže pet novih klasa vozila. Da li ste i vi nekad ovako pukli pare?",
-   "layout": "split",
-   "duration": null,
-   "check": null
-  },
-  {
    "name": "20261223035212_r_reality_7721634329155112231_11.mp4",
    "streamer": "reality",
    "thumb": null,
@@ -1377,29 +1302,6 @@
     "texts_fixed": [],
     "examples": [
      "Vlan, → Lani"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223115453_02_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_02_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_02_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "made_at": 1798027075,
-   "hook": "How did Dom not guess this?",
-   "title": "Dom gets completely baited by this charades guess",
-   "caption": "Dom gets completely faked out during a tense round of charades with chat. Can you guess what happened next? Let me know below!",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "put → to"
     ],
     "rejected": null
    }
