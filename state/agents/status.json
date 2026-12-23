@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 8,
-   "state": "done",
-   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
-   "job": "plan",
-   "started_at": 1798013363,
+   "state": "working",
+   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
+   "job": "brief",
+   "started_at": 1798024133,
    "finished_at": 1798013463,
    "last_ok": 1798013463,
    "summary": "Focusing on Mire and Ljatif TikTok clips today while setting up free AI fallbacks to stop afternoon post blocks."
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798022535,
+ "current": "orchestrator",
+ "updated": 1798024133,
  "done_today": {
   "2026-12-23": [
    "analyst/analyze",
