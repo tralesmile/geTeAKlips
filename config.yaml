@@ -177,8 +177,8 @@ streamers:
     credit: "Baka Prase"
     language: sr
     whisper_model: base
-    queue_target: 6            # 21 Dec (owner): more Baka clips
-    clips_per_vod: 3
+    queue_target: 12           # 23 Dec: Baka now feeds carczarr TikTok (2/day) + yugomemi Instagram (4/day)
+    clips_per_vod: 5
     look_back_vods: 5
     skip_gambling: false       # 21 Dec (owner): casino content is allowed. true = no casino clips (gambling.py)
     focus: "(any part: just chatting, IRL, stories, arguments, casino wins, losses and reactions. STRONGLY
@@ -245,6 +245,11 @@ posting:
       upload_user: default
       platforms: [tiktok]
       times: ["19:07", "23:07"]
+    yugomemi_baka:                 # 23 Dec (owner): new Instagram yugomemi (Upload-Post profile "kai") = Baka Prase Kick reels, 4/day
+      upload_user: kai
+      platforms: [instagram]
+      streamers: [bakaprase]
+      times: ["14:07", "17:07", "20:07", "22:07"]
     kai:                           # Kai Cenat -> MaloGaze YouTube only (+ the daily Top 3)
       # 20 Dec (owner): Kai clips stopped on TikTok (median 227 views); there MaloGaze now makes
       # original English videos: malogaze_whatif, malogaze_aita, malogaze_wyr = 4 a day

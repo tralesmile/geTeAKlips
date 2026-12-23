@@ -124,6 +124,7 @@ don't match the account names; slot names (`gta`, `tips`, `gtatips`) are left ov
 |---|---|---|
 | @marlog2 TikTok | GROW | Serbian streamers except Baka (+ Goldenito, Aca Janković if approved) |
 | carczarr TikTok | GROW | **Baka Prase only** (+ his circle: Marko Jack, BFC fighters) |
+| yugomemi Instagram | GROW | Baka Prase Kick reels, 4/day (added 23 Dec, live) |
 | MaloGaze YouTube | GROW → G2 | Kai Cenat (+ weekly "Kai recap" as first original) |
 | Biciklom TikTok | GROW | Dom / Clix (campaign rules) |
 | yugoslovenko Instagram | ORIGINAL | Balkan memes + animated stories + a recurring character series |
