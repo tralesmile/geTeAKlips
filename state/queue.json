@@ -1,5 +1,5 @@
 {
- "updated": 1798050011,
+ "updated": 1798053312,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1746,6 +1746,121 @@
    "caption": "Rudolf Mijačević tvrdi da je osigurao titulu pobednika na Supertalentu. Šta vi mislite o njegovim šansama za pobedu?",
    "layout": "reality",
    "duration": 40,
+   "check": null
+  },
+  {
+   "name": "20261223182231_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+   "made_at": 1798050292,
+   "hook": "Baka Prase pogodio dva blekdžeka",
+   "title": "Baka Prase vezao dva blekdžeka zaredom na strimu",
+   "caption": "Baka Prase je vezao dve bolesne pobede na blekdžeku i odlučio da odmah digne pare. Šta biste vi uradili na njegovom mestu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Čuvu → mu,",
+     "Vaj, → Daj,",
+     "vaj → daj",
+     "dvedesetki, → dvadesetki,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223182231_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+   "made_at": 1798050365,
+   "hook": "Zašto Baka Prase ide na suđenje",
+   "title": "Baka Prase iskreno o utaji poreza i suđenju",
+   "caption": "Baka Prase je na strimu objasnio šta se dešava sa suđenjem i utajom poreza od milion dinara. Šta vi mislite o ovome?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 8,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "milijon → milion",
+     "zade → zadesi",
+     "bukavno → bukvalno",
+     "Zanim → Zamisli",
+     "lixa → Luxa",
+     "dva → 27"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223182231_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+   "made_at": 1798050423,
+   "hook": "Koliko je Baka Prase zaradio ovde",
+   "title": "Baka Prase napravio ludnicu nakon ogromnog dobitka",
+   "caption": "Baka Prase je pogodio ogromnu ruku na blekdžeku i proslavio u svom stilu. Da li biste vi stali ovde ili išli dalje?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Umamuli → Umam mu",
+     "znajuči → znajući",
+     "bret. → bre",
+     "nemo → nemoj"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223182231_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+   "made_at": 1798050471,
+   "hook": "Baka Prase dobio iz prve",
+   "title": "Baka Prase dobio bolesnu dobitak iz prvog pokušaja",
+   "caption": "Baka Prase je pogodio nemogući dobitak na slotovima iz prvog pokušaja. Da li ste ikada videli ovakvu sreću u uživo prenosu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223182755_r_kaicenat_clip3235851247_0.mp4",
+   "streamer": "kaicenat",
+   "thumb": null,
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182755_r_kaicenat_clip3235851247_0.mp4",
+   "made_at": 1798050477,
+   "hook": "Why did Kai Cenat scream like this?",
+   "title": "Kai Cenat Unbelievable GTA 6 Reaction Moment",
+   "caption": "Kai Cenat loses it completely during this insane GTA 6 stream moment. Did you catch this live?",
+   "layout": "split",
+   "duration": null,
    "check": null
   }
  ]
