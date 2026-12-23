@@ -201,10 +201,18 @@ def clip_file(raw, title, source, key, cfg, pcfg, n):
                                   "Brunclik, takmičari", {k: pick.get(k) for k in ("hook", "title", "caption", "comment")})
             pick = dict(pick, **texts)
             peak = float(pick.get("peak", a)) - a
+            safe = None
+            if switch("clip_safety"):       # AI: wide or vertical frame, blur risky areas, skip unsafe clips
+                from . import safety
+                safe = safety.check(cut, b - a, cfg)
+                print(f"pink clip {base} safety: {safe}")
+                if safe and safe["skip"]:
+                    print(f"pink clip {base} skipped: not safe to post ({safe['why']})")
+                    continue
             out, layout = edit.render(cut, folder / f"{base}.mp4", words, pick["hook"],
                                       "Pinkove Zvezde",
                                       peak=peak if 0 < peak < b - a else None,
-                                      streamer=NAME, tag="")
+                                      streamer=NAME, tag="", safety=safe)
             meta = {"streamer": NAME, "credit": "Pinkove Zvezde", "hook": pick["hook"],
                     "title": pick.get("title", pick["hook"]), "caption": pick["caption"],
                     "comment": pick.get("comment", ""), "tags": pcfg.get("hashtags", ""),

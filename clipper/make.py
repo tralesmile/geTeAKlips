@@ -222,6 +222,15 @@ def render_clip(streamer, url, c, folder, base, cfg):
                 print(f"clip {base} skipped: gambling ({said or 'on screen'})")
                 raw.unlink(missing_ok=True)
                 return 0
+        safe = None
+        if switch("clip_safety"):        # AI: wide or vertical frame, blur risky areas, skip unsafe clips
+            from . import safety
+            safe = safety.check(raw, c["end"] - c["start"], cfg)
+            print(f"clip {base} safety: {safe}")
+            if safe and safe["skip"]:
+                print(f"clip {base} skipped: not safe to post ({safe['why']})")
+                raw.unlink(missing_ok=True)
+                return 0
         # owner's rule: check subtitles + texts before they go on the video
         from . import captions
         ctx = (f"{credit} livestream clip. {streamer.get('focus', '')} Tag: {streamer.get('tag', '')}. "
@@ -235,8 +244,9 @@ def render_clip(streamer, url, c, folder, base, cfg):
         out, layout = edit.render(raw, folder / f"{base}.mp4", words, c["hook"], credit,
                                   peak=peak, facecam=streamer.get("facecam"),
                                   streamer=streamer.get("cam_key", streamer["name"]),
-                                  tag=streamer.get("tag", ""))
+                                  tag=streamer.get("tag", ""), safety=safe)
         meta = dict(c, credit=credit, streamer=streamer["name"], vod=url, layout=layout,
+                    safety=safe,
                     cover_ms=getattr(edit.render, "cover_ms", 500),
                     made_at=int(time.time()))
         if streamer.get("tags") is not None:   # own hashtags (e.g. Balkan account)

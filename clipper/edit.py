@@ -289,6 +289,9 @@ def layout_graph(layout, p, sw, sh, src="[vc]", out="[lay]"):
         cx = int(np.clip((x0 + x1) / 2 - cw / 2, 0, sw - cw)) // 2 * 2
         return (f"{src}crop={cw}:{sh}:{cx}:0,split=2[a][b];[a]{blur_bg}[bg];"
                 f"[b]scale={W}:-2[fg];[bg][fg]overlay=0:(H-h)/2{out}")
+    if layout == "wide":                           # whole 16:9 picture in the middle, blurred copy behind
+        return (f"{src}split=2[a][b];[a]{blur_bg}[bg];"
+                f"[b]scale={W}:-2[fg];[bg][fg]overlay=0:(H-h)/2{out}")
     gh_out = 1350                                  # gameplay: tall 4:5 centre crop
     cw = int(sh * W / gh_out) // 2 * 2
     gx = (sw - cw) // 2 // 2 * 2
@@ -301,6 +304,7 @@ TEXT_Y = {  # (captions, hook, credit) y positions per layout
     "split": (1185, CAM_H, 1855),
     "irl": (1330, 300, 1855),
     "gameplay": (1160, 210, 1855),
+    "wide": (1330, 300, 1855),        # whole wide picture in the middle (AI choice, 23 Dec)
     "toon": (1520, 175, 1860),        # animated videos: picture in the middle, captions under it
 }
 
@@ -463,7 +467,7 @@ def write_ass(path, words, hook, credit, out_dur, layout, hook_until):
 # ── render ─────────────────────────────────────────────────────────────
 
 def render(src, dst, words, hook, credit, peak=None, facecam=None, streamer=None,
-           tag="GTA 6"):
+           tag="GTA 6", safety=None):
     """src: 16:9 clip. words: [(start, end, text)] in src time. peak: src time of
     the best moment (for the cold-open teaser). Returns (dst, layout)."""
     dst = Path(dst)
@@ -484,7 +488,10 @@ def render(src, dst, words, hook, credit, peak=None, facecam=None, streamer=None
             t1 = map_time(min(w[1], dur), segments, skip) or t0 + 0.3
             out_words.append((t0, max(t1, t0 + 0.08), w[2], w[3]))
 
-    layout, params = detect_layout(src, facecam, streamer)
+    if safety and safety.get("frame") == "wide":   # AI: the point needs the whole wide picture
+        layout, params = "wide", {}
+    else:
+        layout, params = detect_layout(src, facecam, streamer)
     print(f"layout: {layout} {params}")
     ass = dst.with_suffix(".ass")
     # on-screen keyword tag (TikTok reads on-screen text for search)
@@ -498,7 +505,11 @@ def render(src, dst, words, hook, credit, peak=None, facecam=None, streamer=None
                      f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS[a{i}];")
         labels.append(f"[v{i}][a{i}]")
     graph = "".join(parts) + f"{''.join(labels)}concat=n={len(segments)}:v=1:a=1[vc][ac];"
-    graph += layout_graph(layout, params, sw, sh) + ";"
+    boxes = (safety or {}).get("blur") or []
+    if boxes:                                      # AI: blur areas that could get the post restricted
+        from .safety import blur_graph
+        graph += blur_graph(boxes, sw, sh)
+    graph += layout_graph(layout, params, sw, sh, src="[vb]" if boxes else "[vc]") + ";"
 
     bumps = punch_times(loud, segments, skip, out_dur, teaser)
     zoom = "+".join(f"0.07*max(0,1-abs(it-{t:.2f})/0.35)" for t in bumps) or "0"

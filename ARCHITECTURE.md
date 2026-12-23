@@ -603,3 +603,8 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 23 Dec: Claude Director built proposal ops8653481: a meme/tips slot that posts nothing and a slot skipped because all platforms are blocked now log a Problem; failed AI calls are listed in `state/ai_failed.json`.
 - 23 Dec: one waiting Ljatif clip had an English caption; corrected to Serbian via `state/text_fixes.json`.
 - 23 Dec: "Check AI keys" (`key-check.yml`) also tests the Groq key (secret GROQ_API_KEY).
+- 23 Dec: AI safety + frame check before each new streamer / Pink clip is edited (`clipper/safety.py`, switch
+  `clip_safety` in Control): Gemini looks at 6 frames and picks the frame ("vertical" = cut as before, "wide" = the
+  whole 16:9 picture in the middle on a blurred background, new layout `wide`), blurs fixed risky areas (casino /
+  betting ads and promo codes, QR codes, phone numbers, plates, nudity, other platforms' logos) and skips clips that
+  can't be posted at all. Files stay 9:16 (Shorts/Reels/TikTok need vertical). A failed check never blocks a clip.

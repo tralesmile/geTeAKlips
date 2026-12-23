@@ -66,7 +66,8 @@ def apply_studio(cfg):
 SWITCH_DEFAULTS = {"posting": True, "clip_making": True, "memes": True, "tips": True,
                    "top3": True, "pinkove_zvezde": True, "recycle": True, "radar": True,
                    "reports": True, "formats": True, "reality": True, "radar_auto": False,
-                   "agents": True, "alerts": True, "caption_check": True}
+                   "agents": True, "alerts": True, "caption_check": True,
+                   "clip_safety": True}
 
 
 def switch(name):
