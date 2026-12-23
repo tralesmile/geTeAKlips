@@ -1,5 +1,5 @@
 {
- "updated": 1798031481,
+ "updated": 1798035384,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -277,20 +277,6 @@
    "hook": "Kad se više svađaš na sceni nego što pevaš",
    "title": "Svađa umesto pevanja",
    "caption": "Viki Violeta brutalno iskrena prema kandidatu! Reakcije neprocenjive 😂 #yugoslovenko #vikivioleta #komentari",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220154421_24_pink_videoplayback_6779.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154421_24_pink_videoplayback_6779.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154421_24_pink_videoplayback_6779.mp4",
-   "made_at": 1797781529,
-   "hook": "Kad Karleuša proglasi kandidata za Džonija Depa",
-   "title": "Balkanski Džoni Dep",
-   "caption": "Džoni Dep u Pinkovim zvezdama! Karleuša oduševljena nastupom! 🎬🎸 #yugoslovenko #karleusa #johnnydepp",
    "layout": "irl",
    "duration": null,
    "check": null
@@ -1229,20 +1215,6 @@
    "check": null
   },
   {
-   "name": "20261223020900_00_reality_7721412280419618087_60.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223020900_00_reality_7721412280419618087_60.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223020900_00_reality_7721412280419618087_60.mp4",
-   "made_at": 1797991740,
-   "hook": "Aleksandri uopšte nije bilo prijatno",
-   "title": "Aleksandri uopšte nije bilo prijatno 😂 #idjshow",
-   "caption": "Reakcija Aleksandre u ovoj situaciji govori više od reči. Kako biste vi reagovali na njenom mestu?",
-   "layout": "reality",
-   "duration": 60,
-   "check": null
-  },
-  {
    "name": "20261223030517_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_4543.mp4",
    "streamer": "ljatif",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223030517_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_4543.jpg",
@@ -1489,27 +1461,6 @@
    "check": null
   },
   {
-   "name": "20261223114244_00_kaicenat_v2966107028_5272.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223114244_00_kaicenat_v2966107028_5272.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223114244_00_kaicenat_v2966107028_5272.mp4",
-   "made_at": 1798026267,
-   "hook": "Did Kai Cenat actually expect to lose?",
-   "title": "Kai Cenat loses it and screams on stream",
-   "caption": "Kai Cenat loses his mind and goes wild with a loud reaction on stream. Did you expect him to react like this? Let us know below!",
-   "layout": "gameplay",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261223115453_00_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
    "streamer": "dom",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_00_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
@@ -1745,37 +1696,6 @@
      "košto → Ko",
      "bro, → te,",
      "tukovic → tuković"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223122606_00_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223122606_00_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223122606_00_zile_01a29e90-c710-7f59-b5a0-1b15e12e802d_28024.mp4",
-   "made_at": 1798028865,
-   "hook": "Zašto je Zile odlepio usred lajva?",
-   "title": "Zile ostao bez teksta zbog love i auta",
-   "caption": "Zile potpuno odlepio i šokirao čet s ovim potezom. Da li biste uradili isto ovo? #zile #balkan #smesno",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 9,
-    "dropped": 2,
-    "texts_fixed": [
-     "hook",
-     "caption"
-    ],
-    "examples": [
-     "žile. → Zile.",
-     "izalj, → izađi,",
-     "Zaj → Zajedno",
-     "dub → duo",
-     "dub → duo",
-     "jač. → jači."
     ],
     "rejected": null
    }
