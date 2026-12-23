@@ -132,6 +132,7 @@ don't match the account names; slot names (`gta`, `tips`, `gtatips`) are left ov
 | carczarr Instagram | ORIGINAL | animated Balkan stories + cars |
 | @tipsterko Instagram | ORIGINAL | tips + result cards (tip → ✅/❌ next day) |
 | MaliGangster TikTok | RISK | Pinkove Zvezde, moving to commentary formats |
+| plavimikimaus Instagram | RISK | Pinkove Zvezde, 3/day (added 23 Dec, live) |
 | Reality YouTube | RISK | reality; pause if still ~0 by 2 Jan |
 | **new** film-recap TikTok (+ later YouTube Shorts) | RISK | film & series recaps with AI narrator (owner chose real films/series, 21 Dec) |
 

@@ -45,6 +45,7 @@ A **slot** (also called *profile* in code) is one posting account/role. Defined 
 | `balkan2` | carczarr TikTok | Balkan clips | TikTok | `default` | 15:07 17:07 21:07 |
 | `carczarr_baka` | carczarr TikTok | Baka Prase clips, test of 14 posts from 20 Dec; casino content allowed (owner, 21 Dec) | TikTok | `default` | 19:07 23:07 |
 | `yugomemi_baka` | yugomemi Instagram | Baka Prase Kick clips (added 23 Dec) | Instagram | `kai` | 14:07 17:07 20:07 22:07 |
+| `plavimikimaus` | plavimikimaus Instagram | Pinkove Zvezde clips from `pink-inbox` (added 23 Dec) | Instagram | `dom` | 13:07 17:07 20:07 |
 | `kai` | MaloGaze YouTube | Kai Cenat clips (TikTok stopped 20 Dec) + the daily Top 3 | YouTube | `kai` | 12:07 15:07 |
 | `gta` | @marlog2 | Balkan clips (main Balkan account) | TikTok | `gta` | 13:07 16:07 19:07 22:07 |
 | `dom` | Biciklom | Dom clips (83 % US audience) | TikTok | `dom` | 21:07 01:07 |
@@ -591,3 +592,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   Upload-Post's shared YouTube daily limit on 21 and 22 Dec. 12:07 is the first posting run of the day.
 - 23 Dec: new Instagram account yugomemi (on the Upload-Post profile `kai`) posts Baka Prase clips 4 a day (slot
   `yugomemi_baka`); Baka now keeps 12 clips waiting and takes 5 per stream (each clip still goes to one account only).
+- 23 Dec: new Instagram plavimikimaus (Upload-Post profile `dom`) posts Pinkove Zvezde clips 3 a day (slot `plavimikimaus`),
+  sharing the Pink clip pool with MaliGangster (each clip goes to one account); reality rule in CLAUDE.md updated.

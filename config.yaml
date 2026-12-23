@@ -346,6 +346,13 @@ posting:
       times: ["15:07", "18:07", "21:07"]
       approval: auto               # fully automatic (owner, 20 Dec)
       hashtags: "#pinkovezvezde #desingerica #karleusa #balkan #smesno"
+    plavimikimaus:                 # 23 Dec (owner): new Instagram plavimikimaus (Upload-Post profile "dom") = Pinkove Zvezde, 3/day
+      upload_user: dom
+      streamers: [pink]            # same Pink clips as MaliGangster (cut by us from pink-inbox); each clip goes to one account
+      platforms: [instagram]
+      times: ["13:07", "17:07", "20:07"]
+      approval: auto
+      hashtags: "#pinkovezvezde #desingerica #karleusa #balkan #smesno"
     dom:                           # Biciklom: Dom + Clix (83% US viewers)
       # (Lacy removed 2 Dec: his clips got 2-5 views here; TikTok hid them)
       platforms: [tiktok]          # YouTube gets the daily Top 3 instead
