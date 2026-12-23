@@ -1,66 +1,6 @@
 {
   "processed": [
     {
-      "id": "v2941986361",
-      "streamer": "lacy",
-      "window": [
-        527,
-        11327
-      ],
-      "result": "error:400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages",
-      "at": "2026-11-27 19:19"
-    },
-    {
-      "id": "v2941936181",
-      "streamer": "lacy",
-      "window": [
-        0,
-        2166
-      ],
-      "result": "error:400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages",
-      "at": "2026-11-27 20:12"
-    },
-    {
-      "id": "01a1fa65-9620-775a-8dc0-b3e82aa77f6c",
-      "streamer": "dom",
-      "window": [
-        0,
-        3217
-      ],
-      "result": "error:command failed (1): yt-dlp\n",
-      "at": "2026-11-28 11:07"
-    },
-    {
-      "id": "01a1f251-0b40-71d3-989b-8dfe35e54e0f",
-      "streamer": "dom",
-      "window": [
-        18166,
-        28966
-      ],
-      "result": "ok:5",
-      "at": "2026-11-29 00:06"
-    },
-    {
-      "id": "01a1e5f4-3fc0-741a-8561-ee66278a7fc7",
-      "streamer": "delic",
-      "window": [
-        9508,
-        14908
-      ],
-      "result": "ok:7",
-      "at": "2026-11-29 09:20"
-    },
-    {
-      "id": "01a222f4-6238-79d0-b6f3-fc064fff14c5",
-      "streamer": "mireoriginal",
-      "window": [
-        16027,
-        21427
-      ],
-      "result": "error:Command '['ffmpeg', '-v', 'error', '-i', '/home/runner/work/geTeAKlips/geTeAKlips/work/01a222f4-6238-79d0-b6f3-fc064fff1",
-      "at": "2026-11-29 09:21"
-    },
-    {
       "id": "01a224d1-4c10-7327-83a7-a14fe39bf861",
       "streamer": "ljatif",
       "window": [
@@ -1999,6 +1939,66 @@
       ],
       "result": "ok:3",
       "at": "2026-12-22 23:03"
+    },
+    {
+      "id": "01a29e61-8568-7c5f-928f-d2d37efe5f71",
+      "streamer": "mireoriginal",
+      "window": [
+        23476,
+        28876
+      ],
+      "result": "ok:2",
+      "at": "2026-12-23 00:31"
+    },
+    {
+      "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
+      "streamer": "ljatif",
+      "window": [
+        801,
+        6201
+      ],
+      "result": "ok:2",
+      "at": "2026-12-23 00:52"
+    },
+    {
+      "id": "01a29945-d7c8-7c6b-84d7-8d5be306d430",
+      "streamer": "zile",
+      "window": [
+        31885,
+        37285
+      ],
+      "result": "ok:2",
+      "at": "2026-12-23 01:11"
+    },
+    {
+      "id": "01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f",
+      "streamer": "tutz",
+      "window": [
+        9423,
+        14823
+      ],
+      "result": "ok:2",
+      "at": "2026-12-23 01:20"
+    },
+    {
+      "id": "01a29f32-b818-7a79-b412-f3ae234b008e",
+      "streamer": "stale",
+      "window": [
+        0,
+        4197
+      ],
+      "result": "ok:2",
+      "at": "2026-12-23 01:45"
+    },
+    {
+      "id": "01a29fc9-f2f0-7675-b382-da37794302d1",
+      "streamer": "bakaprase",
+      "window": [
+        3264,
+        8664
+      ],
+      "result": "ok:3",
+      "at": "2026-12-23 01:58"
     }
   ],
   "progress": {
@@ -2103,7 +2103,11 @@
     "01a29422-13d8-7829-826d-bcf6a136943c": 24787.0,
     "01a299fe-5e10-7061-90bd-b18f4a95759c": 27801.0,
     "01a29945-d7c8-7c6b-84d7-8d5be306d430": 42685.0,
-    "01a29aab-3fe0-7a2c-b552-6e965e0ffb08": 7787.0
+    "01a29aab-3fe0-7a2c-b552-6e965e0ffb08": 7787.0,
+    "01a29e61-8568-7c5f-928f-d2d37efe5f71": 28876.0,
+    "01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f": 14823.0,
+    "01a29f32-b818-7a79-b412-f3ae234b008e": 4197.0,
+    "01a29fc9-f2f0-7675-b382-da37794302d1": 8664.0
   },
   "moments_done": [
     "tw:4107031754",
