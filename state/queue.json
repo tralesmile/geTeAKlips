@@ -1,5 +1,5 @@
 {
- "updated": 1798064623,
+ "updated": 1798066283,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1732,6 +1732,54 @@
      "veš → više",
      "paina. → paura."
     ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223222424_00_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
+   "streamer": "lux27",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222424_00_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222424_00_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
+   "made_at": 1798064822,
+   "hook": "Kako je Lux27 ostao bez para?",
+   "title": "Lux27 izgubio sve pare u sekundi",
+   "caption": "Lux27 je upravo izgubio sve pare na streamu i totalno poludeo pred svima! Da li biste vi nastavili da igrate?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "čeo → ceo",
+     "zanimivo → zanimljivo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
+   "streamer": "lux27",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
+   "made_at": 1798064888,
+   "hook": "Da li je Lux27 ovde prevaren?",
+   "title": "Lux27 poludeo zbog prevare na donacijama",
+   "caption": "Lux27 je shvatio da su pokušali da ga prevare za donaciju i nastao je potpuni haos na lajvu! Ko je ovde u pravu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption",
+     "comment"
+    ],
+    "examples": [],
     "rejected": null
    }
   }
