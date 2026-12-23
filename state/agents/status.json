@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 8,
-   "state": "working",
+   "runs": 9,
+   "state": "done",
    "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
    "job": "brief",
    "started_at": 1798024133,
-   "finished_at": 1798013463,
-   "last_ok": 1798013463,
-   "summary": "Focusing on Mire and Ljatif TikTok clips today while setting up free AI fallbacks to stop afternoon post blocks."
+   "finished_at": 1798024167,
+   "last_ok": 1798024167,
+   "summary": "Numbers are healthy (111,970 views in 7 days, 156 posts, queue 90), but Groq is not live yet and the YouTube fix is only partly proven."
   },
   "ops": {
    "runs": 7,
@@ -99,14 +99,15 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": "orchestrator",
- "updated": 1798024133,
+ "current": null,
+ "updated": 1798024167,
  "done_today": {
   "2026-12-23": [
    "analyst/analyze",
    "creator/create",
    "designer/design",
    "ops/check",
+   "orchestrator/brief",
    "orchestrator/plan",
    "reporter/snapshot",
    "researcher/research",

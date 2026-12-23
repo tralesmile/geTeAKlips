@@ -1,41 +1,55 @@
 {
- "headline": "GTA TikTok hit 53,685 views with Mire drama, but AI quota ran out and Claude backup has no credit.",
- "summary": "Clip queues are posting fine, but AI quota errors stopped text generation for memes and betting tips.",
+ "headline": "Mire and Ljatif drama clips are the plan today, but the afternoon AI quota block is still not fixed and needs your OK plus a free Groq key.",
+ "summary": "Numbers are healthy (111,970 views in 7 days, 156 posts, queue 90), but Groq is not live yet and the YouTube fix is only partly proven.",
  "did": [
-  "Tracked 100,966 views across 11 accounts (GTA TikTok leads with 53,685 views and 862 median).",
-  "Confirmed Mire drama clips drive our highest views (best hook hit 11,127 views with 'Da li Mire stvarno botuje preglede?').",
-  "Investigated 12 AI quota failures: Gemini free limit ran out, and Claude backup returned 400 because credit balance is too low.",
-  "Observed tips and gtatips accounts posted 0 in 24h because AI text generation stalled.",
-  "Generated 6 Serbian Latinica hooks for upcoming Mire and Ljatif clips based on proven question formats."
+  "Reporter saved today's numbers: 12 accounts, 2,605 followers, queue 90, 27 posts in 24h, 0 alerts.",
+  "Ops: the yugo_reality YouTube upload limit hit yesterday has reset after 09:00. The blocked clip is queued for the 15:07 slot. Not proven until it actually posts, so check after 15:07.",
+  "Ops: the Groq fallback is NOT added yet. It is waiting for your approval, and Claude Director says it also needs your Groq key.",
+  "Claude Director: all workflows green. Built a change so skipped slots now log a Problem and list the failed AI calls. Known errors: Gemini quota and Claude credit are low.",
+  "Analyst: gta/tiktok led with 54,726 views in 7 days (median 863). The best Ljatif post on balkan2/tiktok is 'Koliko je Ljatif upravo ovdje uzeo?' with 1,355 views. Mire clips on mireoriginal/tiktok average 1,600 views over 9 posts.",
+  "Analyst caveat: the 'Mire beats Ljatif' claim compares an average with a median on different accounts. There is no clean per-clip Mire vs Ljatif split on gta. Treat it as a hint, not proof.",
+  "Researcher: money questions ('Koliko je uzeo?') fit balkan2. Regret and fail clips fit gta, for example the Genije Lada clip with 12,124 views. That is one clip, so it is a lead, not a trend.",
+  "Creator wrote 6 hooks (5 were asked for). Some are statements, not questions, and two have stray Cyrillic letters in the script ('izaшло', 'dešavа').",
+  "Designer reviewed 4 clips (scores 7-9) and wants hook boxes in the upper-middle zone (15-30% from top) to avoid HUDs and subtitles. One note says move the reality banner down, another says move the others up, so the rule needs one clear version."
  ],
- "why": "Mire drama on GTA TikTok is our strongest growth engine right now, but AI quota blocks stop new clip captioning, memes, and betting tips from generating.",
+ "why": "Posting only works if the AI can write captions all day. Right now quota runs out in the afternoon, and 16:00-19:00 is when our best views happen (16:07 slot: 3,632 average, but only 7 posts, so thin data). A free backup keeps those slots filled while drama clips keep winning.",
  "where": [
-  "gta/tiktok",
-  "tips",
-  "gtatips",
-  "balkan2",
-  "kai/youtube"
+  "gta/tiktok (main view source, 54,726 views in 7 days)",
+  "balkan2/tiktok (low median of 387, money hooks help)",
+  "mireoriginal/tiktok",
+  "yugo_reality YouTube (limit reset, check the 15:07 post)",
+  "AI text generation (Gemini quota, no Claude credit)",
+  "Hook text placement on thumbnails"
  ],
  "improve": [
-  "Add a second free Gemini API key to Clip Studio so text generation stops crashing every afternoon.",
-  "Prioritize question hooks ('Da li je X stvarno...?') on remaining Mire and Ljatif clips in the GTA queue.",
-  "Verify if tips and gtatips queue refill automatically once Gemini free daily quota resets."
+  "Fix the afternoon AI block first: approve Groq and add the key safely. Strategist also suggests a 2nd Gemini key; check Google's rules on extra keys before doing that, and use Groq first.",
+  "Before posting the creator hooks, check each one against the real clip. 'Mire botuje preglede', 'krađa publike' and 'raskrinkao' accuse real people of things the clip may not show. Use only hooks the clip actually proves, and fix the typos.",
+  "Test money-question hooks on Ljatif for 1-2 weeks and count results per clip (Mire vs Ljatif on gta, balkan2). One best post of 1,355 views is not enough to make it a rule."
  ],
  "build_next": [
-  "Chat story generator 'Viber porodica' (reported at ~78% completion) to post text drama without video clipping."
+  "Groq fallback for AI text, so posts continue when Gemini runs out (free, waiting on your OK and key).",
+  "A per-clip tag (streamer + hook type) so the analyst can compare Mire vs Ljatif properly next week.",
+  "A simple hook check that rejects accusation-style claims and non-Latin letters in Serbian text.",
+  "One fixed hook-box position rule for the designer, covering both normal clips and the reality banner."
  ],
  "needs_you": [
-  "Decide whether to add a second free Gemini API key in settings or top up Claude backup balance to stop daily 400 errors."
+  "Approve ops169463930 (free Groq fallback) and add your Groq key as a GitHub secret. Never paste it in chat or text.",
+  "Ljatif money hooks: ana169696901 and res170783420 are almost the same. Suggest approving one as a test, not both.",
+  "ana169696900 (move balkan2 slot from 17:07 to 16:07): data is thin (7 posts at 16:07). Suggest approving only as a 1-2 week test, or waiting.",
+  "res170783421 (filter Genije/Mire car and scam fails): based on one 12,124-view clip. Low risk, OK as a test if you agree.",
+  "Tell us if you want a 2nd Gemini key. It is free, but it must follow Google's terms."
  ],
  "team": {
-  "reporter": "Saved daily snapshot of 11 accounts, 2,594 followers, and 91 queued clips.",
-  "ops": "Audited 12 AI quota blocks, checked 91 queued clips, and reported 0 posts on tips and gtatips.",
-  "analyst": "Analyzed GTA TikTok performance (53k views) and confirmed Mire question hooks win.",
-  "researcher": "Checked trends in MK/RS/HR and mapped sports and local trends to betting and meme formats.",
-  "creator": "Drafted 6 Serbian Latinica hook scripts for Mire and Ljatif drama clips.",
-  "claude_director": "Fixed whatif retry script and confirmed Claude backup fails due to low credit balance.",
-  "claude_strategist": "Identified daily afternoon quota exhaustion and advised adding a second Gemini key."
+  "reporter": "Saved today's numbers (2,605 followers, queue 90), no alerts.",
+  "orchestrator": "Set today's focus on Mire/Ljatif drama and fixing the afternoon AI block.",
+  "ops": "Confirmed the YouTube limit reset on yugo_reality; the clip posts at 15:07. Groq is still waiting for approval and a key.",
+  "analyst": "Showed gta/tiktok leads and money hooks work for Ljatif, but the Mire vs Ljatif data is thin.",
+  "researcher": "Found money-disclosure and regret/fail clip ideas to add to the pipeline, plus a watch list (mireoriginal, ljatif, genije, delic, bakaprase).",
+  "creator": "Wrote 6 Serbian hooks; they need fact checks and typo fixes before use.",
+  "designer": "Reviewed 4 clips and proposed moving hook boxes to the upper-middle safe zone.",
+  "claude_director": "Checked workflows (all green) and built better logging for skipped slots; the Groq backup is next.",
+  "claude_strategist": "Last report was about 2 days ago: AI quota runs out every afternoon, drama clips win, 4 proposals waiting."
  },
- "date": "2026-12-22",
- "pending": 0
+ "date": "2026-12-23",
+ "pending": 5
 }

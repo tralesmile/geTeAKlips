@@ -1054,5 +1054,11 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
+ },
+ {
+  "at": 1798024167,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "Numbers are healthy (111,970 views in 7 days, 156 posts, queue 90), but Groq is not live yet and the YouTube fix is only partly proven."
  }
 ]
