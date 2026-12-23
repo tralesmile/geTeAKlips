@@ -1,195 +1,203 @@
 {
- "made_at": 1797937732,
- "made_local": "2026-12-22 12:08",
+ "made_at": 1798013332,
+ "made_local": "2026-12-23 09:08",
  "totals": {
-  "views_7d": 100966,
-  "posts_7d": 148,
+  "views_7d": 111970,
+  "posts_7d": 156,
   "posts_24h": 27,
-  "queue": 91
+  "queue": 90
  },
  "accounts_7d": {
   "gta/tiktok": {
    "posts": 25,
-   "views": 53685,
-   "median": 862,
-   "best": 11127,
-   "best_hook": "Da li Mire stvarno botuje preglede?",
-   "best_streamer": "mireoriginal"
-  },
-  "balkan2/tiktok": {
-   "posts": 18,
-   "views": 10890,
-   "median": 523,
-   "best": 1694,
-   "best_hook": "Zile uleteo u haos sa Lambom",
-   "best_streamer": "zile"
+   "views": 54726,
+   "median": 863,
+   "best": 12124,
+   "best_hook": "Genije kupio Ladu pa se pokajao",
+   "best_streamer": "genije"
   },
   "kai/youtube": {
    "posts": 7,
-   "views": 9703,
-   "median": 1431,
-   "best": 2758,
-   "best_hook": "Did Kai Cenat really lose to AI?",
+   "views": 14443,
+   "median": 1913,
+   "best": 4497,
+   "best_hook": "Why did Kai Cenat scream like this?",
    "best_streamer": "kaicenat"
   },
+  "balkan2/tiktok": {
+   "posts": 18,
+   "views": 8559,
+   "median": 387,
+   "best": 1355,
+   "best_hook": "Koliko je Ljatif upravo ovdje uzeo?",
+   "best_streamer": "ljatif"
+  },
   "yugo_reality/youtube": {
-   "posts": 3,
-   "views": 4814,
-   "median": 9,
-   "best": 4799,
+   "posts": 4,
+   "views": 7652,
+   "median": 67,
+   "best": 7511,
    "best_hook": "Rudolf Mijačević pobednik Supertalenta 2026",
    "best_streamer": "reality"
   },
   "None/youtube": {
    "posts": 6,
-   "views": 4733,
-   "median": 930,
-   "best": 1091,
-   "best_hook": "Top 3 Kai Cenat moments of the day 😂 15.12. #shorts",
+   "views": 4714,
+   "median": 929,
+   "best": 1051,
+   "best_hook": "Top 3 Kai Cenat moments of the day 😂 16.12. #shorts",
    "best_streamer": "top3-kai"
   },
+  "maligangster/tiktok": {
+   "posts": 8,
+   "views": 4187,
+   "median": 607,
+   "best": 906,
+   "best_hook": "Kad saznaš da je kandidatkinja pejzažni psiholog",
+   "best_streamer": "pink"
+  },
+  "dom/tiktok": {
+   "posts": 13,
+   "views": 4043,
+   "median": 232,
+   "best": 809,
+   "best_hook": "Dom was stunned checking his GTA progress",
+   "best_streamer": "dom"
+  },
   "kai/tiktok": {
-   "posts": 20,
-   "views": 4110,
-   "median": 224,
+   "posts": 16,
+   "views": 3165,
+   "median": 220,
    "best": 471,
    "best_hook": "Kai Cenat cannot believe this gift",
    "best_streamer": "kaicenat"
   },
-  "dom/tiktok": {
-   "posts": 13,
-   "views": 3700,
-   "median": 232,
-   "best": 772,
-   "best_hook": "Did Dom really mean to do that?",
-   "best_streamer": "dom"
-  },
   "default/instagram": {
-   "posts": 20,
-   "views": 2757,
-   "median": 164,
-   "best": 191,
+   "posts": 16,
+   "views": 2420,
+   "median": 168,
+   "best": 192,
    "best_hook": "Delić otkrio cifru od milion dinara",
    "best_streamer": "delic"
   },
-  "maligangster/tiktok": {
-   "posts": 5,
-   "views": 1539,
-   "median": 337,
-   "best": 610,
-   "best_hook": "Kad izađeš na binu promukao kao posle 7 dana svadbe",
-   "best_streamer": "pink"
-  },
   "yugo_toons/instagram": {
-   "posts": 7,
-   "views": 1000,
+   "posts": 10,
+   "views": 1455,
    "median": 143,
    "best": 164,
    "best_hook": "Mujo rešava podelu pice",
    "best_streamer": "toon"
   },
-  "pink/instagram": {
-   "posts": 5,
-   "views": 907,
-   "median": 154,
-   "best": 270,
-   "best_hook": "Zašto Genije plače od smeha uživo?",
-   "best_streamer": "genije"
+  "carczarr_baka/tiktok": {
+   "posts": 4,
+   "views": 1427,
+   "median": 331,
+   "best": 764,
+   "best_hook": "Šta je Baku toliko razbesnelo?",
+   "best_streamer": "bakaprase"
+  },
+  "malogaze_wyr/tiktok": {
+   "posts": 4,
+   "views": 1087,
+   "median": 228,
+   "best": 573,
+   "best_hook": "The Hardest Would You Rather Ever (Gen Z Edition)",
+   "best_streamer": "wyr"
   },
   "carczarr_story/instagram": {
-   "posts": 6,
-   "views": 677,
-   "median": 118,
+   "posts": 8,
+   "views": 970,
+   "median": 129,
    "best": 151,
    "best_hook": "Kad gastarbajter šlepa stari Yugo",
    "best_streamer": "toon"
   },
-  "malogaze_wyr/tiktok": {
-   "posts": 3,
-   "views": 562,
-   "median": 227,
-   "best": 229,
-   "best_hook": "The Hardest 'Would You Rather' Ever (Gen Z Edition)",
-   "best_streamer": "wyr"
-  },
   "malogaze_whatif/tiktok": {
-   "posts": 3,
-   "views": 452,
-   "median": 175,
-   "best": 221,
-   "best_hook": "What if insects grew to human size?",
+   "posts": 5,
+   "views": 897,
+   "median": 221,
+   "best": 286,
+   "best_hook": "What if Earth had rings?",
    "best_streamer": "toon"
   },
-  "carczarr_auto/tiktok": {
-   "posts": 1,
-   "views": 308,
-   "median": 308,
-   "best": 308,
-   "best_hook": "Zašto je Golf 2 večna legenda?",
-   "best_streamer": "toon"
+  "pink/instagram": {
+   "posts": 4,
+   "views": 650,
+   "median": 155,
+   "best": 186,
+   "best_hook": "Kad pokušaš da objasniš žiriju da nije za 4 glasa",
+   "best_streamer": "pink"
   },
   "yugo_reality/instagram": {
    "posts": 2,
-   "views": 304,
-   "median": 152,
-   "best": 241,
+   "views": 436,
+   "median": 218,
+   "best": 372,
    "best_hook": "Nije joj bilo nimalo svejedno",
    "best_streamer": "reality"
   },
+  "carczarr_auto/tiktok": {
+   "posts": 1,
+   "views": 313,
+   "median": 313,
+   "best": 313,
+   "best_hook": "Zašto je Golf 2 večna legenda?",
+   "best_streamer": "toon"
+  },
   "carczarr_auto/instagram": {
-   "posts": 2,
-   "views": 200,
-   "median": 100,
+   "posts": 3,
+   "views": 270,
+   "median": 129,
    "best": 134,
    "best_hook": "Balkanska ikona: nepoderivi Stojadin",
    "best_streamer": "toon"
   },
-  "carczarr_baka/tiktok": {
-   "posts": 2,
-   "views": 200,
-   "median": 100,
-   "best": 113,
-   "best_hook": "Šta je Baku toliko razbesnelo?",
-   "best_streamer": "bakaprase"
+  "malogaze_aita/tiktok": {
+   "posts": 4,
+   "views": 225,
+   "median": 38,
+   "best": 149,
+   "best_hook": "I stole my sister's dog.",
+   "best_streamer": "toon"
   },
   "biciklom_whatif/tiktok": {
    "posts": 1,
-   "views": 192,
-   "median": 192,
-   "best": 192,
+   "views": 193,
+   "median": 193,
+   "best": 193,
    "best_hook": "What If Earth Stopped 5 Seconds",
    "best_streamer": "toon"
   },
   "biciklom_story/tiktok": {
    "posts": 1,
-   "views": 117,
-   "median": 117,
-   "best": 117,
+   "views": 118,
+   "median": 118,
+   "best": 118,
    "best_hook": "He stole my car to impress her",
    "best_streamer": "story"
   },
-  "malogaze_aita/tiktok": {
-   "posts": 3,
-   "views": 95,
-   "median": 1,
-   "best": 94,
-   "best_hook": "I stole my sister's dog.",
-   "best_streamer": "toon"
-  },
   "default/youtube": {
-   "posts": 5,
-   "views": 14,
+   "posts": 4,
+   "views": 9,
    "median": 3,
-   "best": 7,
-   "best_hook": "Zašto Genije ne veruje ovom glumcu?",
-   "best_streamer": "genije"
+   "best": 3,
+   "best_hook": "Koliko je novca Zile upravo uzeo",
+   "best_streamer": "zile"
   },
   "carczarr_auto/youtube": {
    "posts": 1,
-   "views": 5,
-   "median": 5,
-   "best": 5,
+   "views": 7,
+   "median": 7,
+   "best": 7,
    "best_hook": "Zašto je Golf 2 večna legenda?",
+   "best_streamer": "toon"
+  },
+  "carczarr_stabi/youtube": {
+   "posts": 2,
+   "views": 2,
+   "median": 1,
+   "best": 2,
+   "best_hook": "Šta bi bilo da zabrane rakiju?",
    "best_streamer": "toon"
   },
   "carczarr_quiz/youtube": {
@@ -199,128 +207,124 @@
    "best": 2,
    "best_hook": "Pogodi igrača: Legenda Serije A i heroj nacije! ⚽",
    "best_streamer": "quiz"
-  },
-  "carczarr_stabi/youtube": {
-   "posts": 2,
-   "views": 0,
-   "median": 0,
-   "best": 0,
-   "best_hook": "Šta bi bilo da svi dođu",
-   "best_streamer": "toon"
   }
  },
  "accounts_prev_7d": {},
  "streamers_7d": {
   "genije/tiktok": {
-   "posts": 14,
-   "avg": 2290
-  },
-  "mireoriginal/tiktok": {
-   "posts": 9,
-   "avg": 1618
-  },
-  "reality/youtube": {
-   "posts": 3,
-   "avg": 1604
+   "posts": 12,
+   "avg": 2861
   },
   "kaicenat/youtube": {
    "posts": 7,
-   "avg": 1386
+   "avg": 2063
   },
-  "zile/tiktok": {
-   "posts": 13,
-   "avg": 1125
+  "reality/youtube": {
+   "posts": 4,
+   "avg": 1913
+  },
+  "mireoriginal/tiktok": {
+   "posts": 9,
+   "avg": 1600
   },
   "ljatif/tiktok": {
-   "posts": 3,
-   "avg": 841
-  },
-  "top3-kai/youtube": {
-   "posts": 6,
-   "avg": 788
-  },
-  "pink/tiktok": {
    "posts": 5,
-   "avg": 307
-  },
-  "dom/tiktok": {
-   "posts": 13,
-   "avg": 284
-  },
-  "delic/tiktok": {
-   "posts": 2,
-   "avg": 281
-  },
-  "kaicenat/tiktok": {
-   "posts": 20,
-   "avg": 205
-  },
-  "delic/instagram": {
-   "posts": 1,
-   "avg": 191
-  },
-  "wyr/tiktok": {
-   "posts": 3,
-   "avg": 187
-  },
-  "pink/instagram": {
-   "posts": 1,
-   "avg": 176
-  },
-  "genije/instagram": {
-   "posts": 8,
-   "avg": 168
-  },
-  "ljatif/instagram": {
-   "posts": 2,
-   "avg": 166
-  },
-  "zile/instagram": {
-   "posts": 7,
-   "avg": 163
-  },
-  "reality/instagram": {
-   "posts": 2,
-   "avg": 152
-  },
-  "toon/tiktok": {
-   "posts": 8,
-   "avg": 130
-  },
-  "toon/instagram": {
-   "posts": 14,
-   "avg": 129
-  },
-  "story/tiktok": {
-   "posts": 1,
-   "avg": 117
+   "avg": 885
   },
   "stale/tiktok": {
    "posts": 1,
-   "avg": 115
+   "avg": 818
+  },
+  "top3-kai/youtube": {
+   "posts": 6,
+   "avg": 785
+  },
+  "zile/tiktok": {
+   "posts": 11,
+   "avg": 749
+  },
+  "pink/tiktok": {
+   "posts": 8,
+   "avg": 523
+  },
+  "bakaprase/tiktok": {
+   "posts": 4,
+   "avg": 356
   },
   "tutz/tiktok": {
    "posts": 1,
-   "avg": 114
+   "avg": 313
   },
-  "bakaprase/tiktok": {
+  "dom/tiktok": {
+   "posts": 13,
+   "avg": 311
+  },
+  "wyr/tiktok": {
+   "posts": 4,
+   "avg": 271
+  },
+  "reality/instagram": {
    "posts": 2,
-   "avg": 100
+   "avg": 218
+  },
+  "kaicenat/tiktok": {
+   "posts": 16,
+   "avg": 197
+  },
+  "delic/instagram": {
+   "posts": 1,
+   "avg": 192
+  },
+  "delic/tiktok": {
+   "posts": 4,
+   "avg": 186
+  },
+  "pink/instagram": {
+   "posts": 1,
+   "avg": 186
+  },
+  "ljatif/instagram": {
+   "posts": 2,
+   "avg": 167
+  },
+  "zile/instagram": {
+   "posts": 6,
+   "avg": 163
+  },
+  "genije/instagram": {
+   "posts": 6,
+   "avg": 152
+  },
+  "toon/tiktok": {
+   "posts": 11,
+   "avg": 148
+  },
+  "toon/instagram": {
+   "posts": 20,
+   "avg": 131
+  },
+  "story/tiktok": {
+   "posts": 1,
+   "avg": 118
   },
   "mireoriginal/instagram": {
-   "posts": 6,
-   "avg": 79
+   "posts": 4,
+   "avg": 115
   },
   "story/instagram": {
    "posts": 1,
-   "avg": 66
+   "avg": 67
   },
-  "genije/youtube": {
-   "posts": 2,
+  "zile/youtube": {
+   "posts": 1,
    "avg": 3
   },
   "mireoriginal/youtube": {
    "posts": 1,
+   "avg": 3
+  },
+  "toon/youtube": {
+   "posts": 3,
    "avg": 3
   },
   "ljatif/youtube": {
@@ -331,176 +335,156 @@
    "posts": 1,
    "avg": 2
   },
-  "toon/youtube": {
-   "posts": 3,
-   "avg": 1
-  },
-  "zile/youtube": {
+  "genije/youtube": {
    "posts": 1,
-   "avg": 1
+   "avg": 0
   }
  },
  "hours_7d": {
   "16:00": {
    "posts": 7,
-   "avg": 3195
+   "avg": 3632
   },
   "19:00": {
-   "posts": 10,
-   "avg": 1431
-  },
-  "22:00": {
-   "posts": 10,
-   "avg": 1162
+   "posts": 12,
+   "avg": 1433
   },
   "15:00": {
-   "posts": 21,
-   "avg": 954
+   "posts": 22,
+   "avg": 1089
+  },
+  "22:00": {
+   "posts": 9,
+   "avg": 811
+  },
+  "18:00": {
+   "posts": 13,
+   "avg": 572
+  },
+  "13:00": {
+   "posts": 16,
+   "avg": 488
   },
   "21:00": {
    "posts": 24,
    "avg": 486
   },
-  "13:00": {
-   "posts": 16,
-   "avg": 471
-  },
-  "18:00": {
-   "posts": 11,
-   "avg": 273
-  },
   "01:00": {
-   "posts": 9,
+   "posts": 10,
    "avg": 229
   },
-  "17:00": {
-   "posts": 18,
-   "avg": 186
-  },
-  "20:00": {
-   "posts": 17,
-   "avg": 139
-  },
   "23:00": {
-   "posts": 9,
-   "avg": 137
+   "posts": 13,
+   "avg": 185
+  },
+  "17:00": {
+   "posts": 16,
+   "avg": 177
   },
   "14:00": {
    "posts": 10,
-   "avg": 136
+   "avg": 153
+  },
+  "20:00": {
+   "posts": 16,
+   "avg": 130
   }
  },
  "hook_ab_7d": {
-  "hook A/tiktok": {
-   "posts": 42,
-   "avg": 975
+  "hook B/youtube": {
+   "posts": 6,
+   "avg": 1417
   },
   "hook A/youtube": {
    "posts": 5,
-   "avg": 932
+   "avg": 1189
+  },
+  "hook A/tiktok": {
+   "posts": 43,
+   "avg": 1021
   },
   "hook B/tiktok": {
-   "posts": 36,
-   "avg": 878
-  },
-  "hook B/youtube": {
-   "posts": 7,
-   "avg": 722
+   "posts": 33,
+   "avg": 848
   },
   "hook B/instagram": {
-   "posts": 15,
-   "avg": 157
+   "posts": 12,
+   "avg": 160
   },
   "hook A/instagram": {
-   "posts": 9,
-   "avg": 124
+   "posts": 7,
+   "avg": 137
   }
  },
  "top_posts_7d": [
   {
    "profile": "gta",
+   "streamer": "genije",
+   "hook": "Genije kupio Ladu pa se pokajao",
+   "views": 12124
+  },
+  {
+   "profile": "gta",
    "streamer": "mireoriginal",
    "hook": "Da li Mire stvarno botuje preglede?",
-   "views": 11127
+   "views": 11389
   },
   {
    "profile": "gta",
    "streamer": "genije",
    "hook": "Genije odbrusio svima koji traže pare",
-   "views": 10566
-  },
-  {
-   "profile": "gta",
-   "streamer": "genije",
-   "hook": "Genije kupio Ladu pa se pokajao",
-   "views": 7924
-  },
-  {
-   "profile": "gta",
-   "streamer": "zile",
-   "hook": "Koliko je plena Zile upravo ukrao?",
-   "views": 5228
+   "views": 10736
   },
   {
    "profile": "yugo_reality",
    "streamer": "reality",
    "hook": "Rudolf Mijačević pobednik Supertalenta 2026",
-   "views": 4799
+   "views": 7511
+  },
+  {
+   "profile": "kai",
+   "streamer": "kaicenat",
+   "hook": "Why did Kai Cenat scream like this?",
+   "views": 4497
   },
   {
    "profile": "kai",
    "streamer": "kaicenat",
    "hook": "Did Kai Cenat really lose to AI?",
-   "views": 2982
+   "views": 2983
   },
   {
    "profile": "gta",
    "streamer": "genije",
    "hook": "Zašto Genije preti likovanjem uživo?",
-   "views": 2675
+   "views": 2715
   },
   {
-   "profile": "gta",
-   "streamer": "zile",
-   "hook": "Zile sam rešio šestoricu u sekundi",
-   "views": 2428
+   "profile": "kai",
+   "streamer": "kaicenat",
+   "hook": "Kai Cenat caught staring at cashier",
+   "views": 2507
   }
  ],
  "errors_24h": {
-  "ai": {
-   "count": 5,
-   "last": "all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"error\",\"error\""
-  },
-  "agents/researcher": {
+  "post/yugo_reality": {
    "count": 1,
-   "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
-  },
-  "agents/creator": {
-   "count": 1,
-   "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
-  },
-  "agents/designer": {
-   "count": 1,
-   "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
-  },
-  "agents/orchestrator": {
-   "count": 1,
-   "last": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of q"
+   "last": "upload failed, clip kept for the next slot: YouTube daily upload limit of Upload-Post was reached (their side); try again after 09:00"
   }
  },
  "queue_by_streamer": {
-  "pink": 24,
-  "kaicenat": 4,
-  "dom": 13,
-  "delic": 7,
-  "mireoriginal": 5,
-  "reality": 5,
-  "ljatif": 10,
-  "zile": 6,
-  "genije": 4,
-  "bakaprase": 7,
-  "tutz": 3,
-  "stale": 3,
+  "pink": 21,
+  "kaicenat": 5,
+  "ljatif": 14,
+  "genije": 5,
+  "bakaprase": 11,
+  "zile": 7,
+  "tutz": 5,
+  "stale": 5,
+  "dom": 5,
+  "delic": 4,
+  "mireoriginal": 4,
+  "reality": 4,
   "lux27": 0
  },
  "slots": {
@@ -525,7 +509,7 @@
     "genije",
     "lux27"
    ],
-   "waiting_clips": 32
+   "waiting_clips": 34
   },
   "balkan2": {
    "kind": "clips",
@@ -547,7 +531,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 32
+   "waiting_clips": 34
   },
   "carczarr_baka": {
    "kind": "clips",
@@ -563,13 +547,31 @@
    "streamers": [
     "bakaprase"
    ],
-   "waiting_clips": 7
+   "waiting_clips": 11
+  },
+  "yugomemi_baka": {
+   "kind": "clips",
+   "times": [
+    "14:07",
+    "17:07",
+    "20:07",
+    "22:07"
+   ],
+   "platforms": [
+    "instagram"
+   ],
+   "paused": false,
+   "posted_24h": 0,
+   "streamers": [
+    "bakaprase"
+   ],
+   "waiting_clips": 11
   },
   "kai": {
    "kind": "clips",
    "times": [
-    "15:07",
-    "18:07"
+    "12:07",
+    "15:07"
    ],
    "platforms": [
     "youtube"
@@ -579,7 +581,7 @@
    "streamers": [
     "kaicenat"
    ],
-   "waiting_clips": 4
+   "waiting_clips": 5
   },
   "gta": {
    "kind": "clips",
@@ -604,7 +606,7 @@
     "tutz",
     "stale"
    ],
-   "waiting_clips": 38
+   "waiting_clips": 44
   },
   "tips": {
    "kind": "memes",
@@ -740,7 +742,7 @@
    "streamers": [
     "reality"
    ],
-   "waiting_clips": 5
+   "waiting_clips": 4
   },
   "pink": {
    "kind": "clips",
@@ -761,7 +763,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 56
+   "waiting_clips": 55
   },
   "maligangster": {
    "kind": "clips",
@@ -778,7 +780,7 @@
    "streamers": [
     "pink"
    ],
-   "waiting_clips": 24
+   "waiting_clips": 21
   },
   "dom": {
    "kind": "clips",
@@ -794,12 +796,12 @@
    "streamers": [
     "dom"
    ],
-   "waiting_clips": 13
+   "waiting_clips": 5
   }
  },
  "tipsterko": {
-  "settled": 50,
-  "wins": 35
+  "settled": 53,
+  "wins": 38
  },
  "radar": [
   {
@@ -827,20 +829,12 @@
    "vods_7d": null
   },
   {
-   "name": "lacy",
-   "ours": true,
-   "paused": true,
-   "perf": null,
-   "suggestion": "",
-   "vods_7d": null
-  },
-  {
    "name": "adinross",
    "ours": false,
    "paused": null,
    "perf": null,
    "suggestion": "Candidate: active and watched → worth a test",
-   "vods_7d": 4
+   "vods_7d": 3
   },
   {
    "name": "clix",
@@ -855,48 +849,68 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 21,
-    "avg": 1394,
-    "best": 10385
+    "posts": 19,
+    "avg": 1823,
+    "best": 11447
    },
-   "suggestion": "Strong: 1394 avg views vs 670 typical → clip more",
-   "vods_7d": 1
+   "suggestion": "Strong: 1823 avg views vs 822 typical → clip more · no streams in the last 7 days",
+   "vods_7d": 0
   },
   {
    "name": "bakaprase",
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 1,
-    "avg": 35,
-    "best": 35
+    "posts": 2,
+    "avg": 121,
+    "best": 123
    },
    "suggestion": "",
-   "vods_7d": 5
+   "vods_7d": 6
+  },
+  {
+   "name": "lacy",
+   "ours": true,
+   "paused": true,
+   "perf": null,
+   "suggestion": "",
+   "vods_7d": null
   },
   {
    "name": "mireoriginal",
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 16,
+    "posts": 15,
     "avg": 949,
-    "best": 11064
+    "best": 11324
    },
    "suggestion": "",
-   "vods_7d": 6
+   "vods_7d": 7
   },
   {
    "name": "zile",
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 21,
-    "avg": 774,
-    "best": 5203
+    "posts": 19,
+    "avg": 826,
+    "best": 5256
    },
    "suggestion": "",
    "vods_7d": 9
+  },
+  {
+   "name": "kaicenat",
+   "ours": true,
+   "paused": false,
+   "perf": {
+    "posts": 19,
+    "avg": 822,
+    "best": 3457
+   },
+   "suggestion": "",
+   "vods_7d": null
   },
   {
    "name": "dom",
@@ -904,32 +918,20 @@
    "paused": false,
    "perf": {
     "posts": 13,
-    "avg": 263,
-    "best": 772
+    "avg": 320,
+    "best": 808
    },
    "suggestion": "",
    "vods_7d": 6
-  },
-  {
-   "name": "kaicenat",
-   "ours": true,
-   "paused": false,
-   "perf": {
-    "posts": 22,
-    "avg": 566,
-    "best": 2757
-   },
-   "suggestion": "",
-   "vods_7d": null
   },
   {
    "name": "ljatif",
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 6,
-    "avg": 430,
-    "best": 793
+    "posts": 5,
+    "avg": 602,
+    "best": 1351
    },
    "suggestion": "",
    "vods_7d": 4
@@ -939,9 +941,9 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 3,
-    "avg": 249,
-    "best": 301
+    "posts": 5,
+    "avg": 179,
+    "best": 303
    },
    "suggestion": "",
    "vods_7d": 1
@@ -951,57 +953,62 @@
  "followers": {
   "carczarr TikTok": {
    "followers": 9,
-   "views_30d": 7657,
+   "views_30d": 8407,
    "change_7d": null
   },
   "carczarr YouTube": {
    "followers": 85,
-   "views_30d": 208,
+   "views_30d": 206,
    "change_7d": null
   },
   "carczarr IG": {
-   "followers": 701,
-   "views_30d": 31533,
+   "followers": 700,
+   "views_30d": 31891,
    "change_7d": null
   },
   "MaloGaze TikTok": {
    "followers": 5,
-   "views_30d": 2607,
+   "views_30d": 2622,
    "change_7d": null
   },
   "MaloGaze YouTube": {
    "followers": 5,
-   "views_30d": 13403,
+   "views_30d": 17161,
+   "change_7d": null
+  },
+  "yugomemi IG": {
+   "followers": 12,
+   "views_30d": 0,
    "change_7d": null
   },
   "@marlog2 TikTok": {
-   "followers": 40,
-   "views_30d": 43944,
+   "followers": 41,
+   "views_30d": 34012,
    "change_7d": null
   },
   "@tipsterko IG": {
    "followers": 52,
-   "views_30d": 385,
+   "views_30d": 396,
    "change_7d": null
   },
   "MaliGangster TikTok": {
    "followers": 0,
-   "views_30d": 1642,
+   "views_30d": 4189,
    "change_7d": null
   },
   "Reality YouTube": {
-   "followers": 40,
-   "views_30d": 8,
+   "followers": 42,
+   "views_30d": 9,
    "change_7d": null
   },
   "yugoslovenko IG": {
-   "followers": 1627,
-   "views_30d": 36724,
+   "followers": 1625,
+   "views_30d": 38297,
    "change_7d": null
   },
   "Biciklom TikTok": {
-   "followers": 30,
-   "views_30d": 5070,
+   "followers": 29,
+   "views_30d": 4900,
    "change_7d": null
   }
  },
