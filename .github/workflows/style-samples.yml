@@ -1,0 +1,40 @@
+name: Style samples (review only)
+
+# Renders sample videos of new editing options for the owner to review. Posts nothing, changes no queue.
+on:
+  workflow_dispatch:
+    inputs:
+      streamers:
+        description: "Streamers to make samples of"
+        default: "bakaprase ljatif kaicenat"
+
+permissions:
+  contents: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-models-v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
+          STREAMERS: ${{ inputs.streamers }}
+        run: python -m clipper.style_samples

@@ -6,6 +6,7 @@ Layouts (picked automatically per clip):
   irl      - camera-only scenes: 9:16 crop that follows the people
   gameplay - no face found: square gameplay crop on a blurred background
 """
+import re
 import subprocess
 from pathlib import Path
 
@@ -422,7 +423,13 @@ def _chunks(words):
     return chunks
 
 
-def write_ass(path, words, hook, credit, out_dur, layout, hook_until):
+GREEN = "&H0033FF66&"               # money / numbers in the karaoke style
+
+MONEY = re.compile(r"\d|EVR|EURA|EURO|DOLAR|\$|€|PARE|PARA|HILJAD|MILION|MILIJAR|K$")
+
+
+def write_ass(path, words, hook, credit, out_dur, layout, hook_until, style=None):
+    style_opts = style or {}
     cap_y, hook_y, credit_y = TEXT_Y[layout]
     style = ("Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, "
              "BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, "
@@ -437,6 +444,12 @@ def write_ass(path, words, hook, credit, out_dur, layout, hook_until):
         "0,0,0,0,100,100,0,0,3,20,0,5,70,70,0,1",
         f"Style: Credit,{FONT},36,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,"
         "0,0,0,0,100,100,2,0,1,3,1,5,40,40,0,1",
+        f"Style: Story,{FONT},50,&H00FFFFFF,&H00FFFFFF,&H40000000,&H40000000,"
+        "0,0,0,0,100,100,0,0,3,18,0,5,90,90,0,1",
+        f"Style: Verdict,{FONT},76,&H00101010,&H00101010,&H004DE1FF,&H004DE1FF,"
+        "0,0,0,0,100,100,1,0,3,26,0,5,60,60,0,1",
+        f"Style: Option,{FONT},62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,"
+        "0,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1",
         "", "[Events]",
         "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
@@ -446,6 +459,21 @@ def write_ass(path, words, hook, credit, out_dur, layout, hook_until):
     if credit:
         lines.append(f"Dialogue: 0,{_ts(0)},{_ts(out_dur)},Credit,,0,0,0,,"
                      f"{{\\pos(540,{credit_y})\\alpha&H30&}}{_clean(credit.upper())}")
+    story = (style_opts.get("backstory") or "").strip()
+    if story:   # A: one line of backstory/context under the hook, first ~4 s
+        sy = (hook_y + 150) if layout != "split" else CAM_H + 150
+        lines.append(f"Dialogue: 2,{_ts(0.2)},{_ts(min(4.2, out_dur))},Story,,0,0,0,,"
+                     f"{{\\pos(540,{sy})\\fad(200,200)\\q2}}{_clean(story)}")
+    verdict = style_opts.get("verdict") or {}
+    if verdict.get("question") and out_dur > 8:   # H: "who is right?" card in the last 2.8 s
+        t0 = out_dur - 2.8
+        lines.append(f"Dialogue: 3,{_ts(t0)},{_ts(out_dur)},Verdict,,0,0,0,,"
+                     f"{{\\pos(540,560)\\fad(150,0)\\fscx70\\fscy70\\t(0,160,\\fscx100\\fscy100)}}"
+                     f"{_clean(verdict['question'].upper())}")
+        for i, opt in enumerate((verdict.get("options") or [])[:2]):
+            lines.append(f"Dialogue: 3,{_ts(t0 + 0.25 + i * 0.2)},{_ts(out_dur)},Option,,0,0,0,,"
+                         f"{{\\pos(540,{700 + i * 85})\\fad(120,0)}}{i + 1} = {_clean(opt.upper())}")
+    karaoke = style_opts.get("karaoke")
     chunks = _chunks(words)
     for ci, chunk in enumerate(chunks):
         texts = [_clean(w[2]) for w in chunk]
@@ -456,9 +484,17 @@ def write_ass(path, words, hook, credit, out_dur, layout, hook_until):
             end = min(chunk[k + 1][0], end_of_chunk) if k + 1 < len(chunk) else end_of_chunk
             if end - start < 0.05:
                 continue
-            parts = [(f"{{\\c{YELLOW}}}{t}{{\\c&H00FFFFFF&}}" if j == k else t)
-                     for j, t in enumerate(texts)]
-            pop = "\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)" if k == 0 else ""
+            if karaoke:   # B: active word yellow and bigger, money/numbers green
+                parts = []
+                for j, t in enumerate(texts):
+                    col = YELLOW if j == k else (GREEN if MONEY.search(t) else "&H00FFFFFF&")
+                    big = "\\fscx118\\fscy118" if j == k else ""
+                    parts.append(f"{{\\c{col}{big}}}{t}{{\\c&H00FFFFFF&\\fscx100\\fscy100}}")
+                pop = "\\fscx92\\fscy92\\t(0,70,\\fscx100\\fscy100)"
+            else:
+                parts = [(f"{{\\c{YELLOW}}}{t}{{\\c&H00FFFFFF&}}" if j == k else t)
+                         for j, t in enumerate(texts)]
+                pop = "\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)" if k == 0 else ""
             lines.append(f"Dialogue: 1,{_ts(start)},{_ts(end)},Cap,,0,0,0,,"
                          f"{{\\pos(540,{cap_y}){pop}}}{' '.join(parts)}")
     Path(path).write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -467,7 +503,10 @@ def write_ass(path, words, hook, credit, out_dur, layout, hook_until):
 # ── render ─────────────────────────────────────────────────────────────
 
 def render(src, dst, words, hook, credit, peak=None, facecam=None, streamer=None,
-           tag="GTA 6", safety=None):
+           tag="GTA 6", safety=None, style=None):
+    """style (owner's review, 24 Dec; all off by default): backstory=str, karaoke=bool, shake=bool,
+    progress=bool, loop=bool, verdict={"question", "options"}."""
+    style = style or {}
     """src: 16:9 clip. words: [(start, end, text)] in src time. peak: src time of
     the best moment (for the cold-open teaser). Returns (dst, layout)."""
     dst = Path(dst)
@@ -496,7 +535,7 @@ def render(src, dst, words, hook, credit, peak=None, facecam=None, streamer=None
     ass = dst.with_suffix(".ass")
     # on-screen keyword tag (TikTok reads on-screen text for search)
     label = f"{credit} \u2022 {tag}" if credit and tag else credit
-    write_ass(ass, out_words, hook, label, out_dur, layout, hook_until=teaser + 2.6)
+    write_ass(ass, out_words, hook, label, out_dur, layout, hook_until=teaser + 2.6, style=style)
 
     parts, labels = [], []
     for i, (a, b) in enumerate(segments):
@@ -513,17 +552,39 @@ def render(src, dst, words, hook, credit, peak=None, facecam=None, streamer=None
 
     bumps = punch_times(loud, segments, skip, out_dur, teaser)
     zoom = "+".join(f"0.07*max(0,1-abs(it-{t:.2f})/0.35)" for t in bumps) or "0"
+    shake_x = shake_y = "0"
+    real = [t for t in bumps if t > teaser + 0.5]
+    if style.get("shake") and real:     # E: big zoom + shake on the loudest moment
+        t = real[0]
+        zoom += f"+0.10*max(0,1-abs(it-{t:.2f})/0.45)"
+        env = f"max(0,1-abs(it-{t:.2f})/0.4)"
+        shake_x, shake_y = f"18*sin(it*71)*{env}", f"14*sin(it*53+1)*{env}"
     flash = (f",drawbox=x=0:y=0:w={W}:h={H}:color=white@0.55:t=fill:"
              f"enable='between(t,{teaser:.2f},{teaser + 0.07:.2f})'") if teaser else ""
-    graph += (f"[lay]zoompan=z='1+{zoom}':d=1:x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':"
+    bar = ""
+    if style.get("progress"):           # F: thin progress bar at the bottom
+        bar = (f"[v0];color=c=0xFFE14D:s={W}x12:r=30:d={out_dur + 1:.2f}[pb];"
+               f"[v0][pb]overlay=x='-w+w*t/{max(out_dur, 1):.2f}':y={H - 12}:shortest=1")
+    graph += (f"[lay]zoompan=z='1+{zoom}':d=1:x='iw/2-iw/zoom/2+({shake_x})':y='ih/2-ih/zoom/2+({shake_y})':"
               f"s={W}x{H}:fps=30{flash},"
-              f"subtitles=filename='{ass.resolve()}':fontsdir='{FONT_DIR}'[v];"
+              f"subtitles=filename='{ass.resolve()}':fontsdir='{FONT_DIR}'{bar}[v];"
               f"[ac]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
     run(["ffmpeg", "-y", "-v", "error", "-i", src, "-filter_complex", graph,
          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
          "-pix_fmt", "yuv420p", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k",
          "-movflags", "+faststart", dst])
     ass.unlink(missing_ok=True)
+    if style.get("loop") and out_dur > 6:   # G: the last 0.4 s fades into the first frame (seamless replay)
+        tmp = dst.with_name(dst.stem + "_loop.mp4")
+        f = 0.4
+        run(["ffmpeg", "-y", "-v", "error", "-i", dst, "-filter_complex",
+             f"[0:v]split=2[m][h];[h]trim=0:{f},setpts=PTS-STARTPTS[head];"
+             f"[m][head]xfade=transition=fade:duration={f}:offset={out_dur - f:.2f}[v];"
+             f"[0:a]asplit=2[ma][ha];[ha]atrim=0:{f},asetpts=PTS-STARTPTS[hd];"
+             f"[ma][hd]acrossfade=d={f}[a]",
+             "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp])
+        tmp.replace(dst)
     # cover frame: the peak of the cold-open teaser, else the loudest moment
     if teaser:
         cover = 0.5

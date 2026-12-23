@@ -608,3 +608,7 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   whole 16:9 picture in the middle on a blurred background, new layout `wide`), blurs fixed risky areas (casino /
   betting ads and promo codes, QR codes, phone numbers, plates, nudity, other platforms' logos) and skips clips that
   can't be posted at all. Files stay 9:16 (Shorts/Reels/TikTok need vertical). A failed check never blocks a clip.
+- 24 Dec: new editing options in `edit.render(style=...)`, **off for real clips until the owner approves**: A backstory
+  card, B karaoke captions (active word bigger, money/numbers green), E zoom + shake on the loudest moment, F progress
+  bar, G loop ending (last 0.4 s fades into the first frame), H "Ko je u pravu? 1/2" end card. Samples: Actions →
+  "Style samples (review only)" (`style-samples.yml`, `clipper/style_samples.py`) → GitHub release `samples`.
