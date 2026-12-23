@@ -1,5 +1,5 @@
 {
- "updated": 1797986115,
+ "updated": 1797987375,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -293,34 +293,6 @@
    "caption": "Džoni Dep u Pinkovim zvezdama! Karleuša oduševljena nastupom! 🎬🎸 #yugoslovenko #karleusa #johnnydepp",
    "layout": "irl",
    "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261221125439_00_reality_7721634329155112231_11.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221125439_00_reality_7721634329155112231_11.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221125439_00_reality_7721634329155112231_11.mp4",
-   "made_at": 1797857679,
-   "hook": "Rudolf Mijačević pobednik Supertalenta 2026",
-   "title": "Rudolf Mijačević je pobednik Supertalenta 2026!",
-   "caption": "Da li je Rudolf zasluženo odneo pobedu u Supertalentu?",
-   "layout": "reality",
-   "duration": 11,
-   "check": null
-  },
-  {
-   "name": "20261221125524_00_reality_7721524006305713441_55.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221125524_00_reality_7721524006305713441_55.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261221125524_00_reality_7721524006305713441_55.mp4",
-   "made_at": 1797857724,
-   "hook": "Rudolf Mijačević pobednik Supertalenta 2026",
-   "title": "Rudolf Mijačević je pobednik Supertalenta 2026!",
-   "caption": "Da li je Rudolf zasluženo odneo pobedu u Supertalentu?",
-   "layout": "reality",
-   "duration": 55,
    "check": null
   },
   {
@@ -1537,6 +1509,61 @@
     "examples": [
      "dažem → dižem",
      "Jel → Je"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223004844_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223004844_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223004844_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.mp4",
+   "made_at": 1797987007,
+   "hook": "Ljatif prozvao Žilea: nemaš ni pare",
+   "title": "Ljatif prozvao Žilea zbog love: vozi Lambo, a nema ništa",
+   "caption": "Ljatif u streamu bez dlake na jeziku: zeza Žilea što vozi Lambo, a nema ni za hile. Ko je u pravu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "menje → manje"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261223004844_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223004844_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223004844_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.mp4",
+   "made_at": 1797987122,
+   "hook": "Ljatif priča najveći fejl u istoriji",
+   "title": "Ljatif prepričava najveći fejl u istoriji: Branko se krije od Bake",
+   "caption": "Ljatif prepričava urnebesnu priču: Branko beži sa Delićem i krije se iza stepenica da ga Baka ne vidi. Šta biste vi?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [
+     "title",
+     "caption"
+    ],
+    "examples": [
+     "Auta → A",
+     "Deliće. → Delića",
+     "Blaise → bleji",
+     "Blaise → bleji",
+     "iz → iza"
     ],
     "rejected": null
    }
