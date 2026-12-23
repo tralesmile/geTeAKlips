@@ -61,14 +61,14 @@
    "last_ok": 1798020616
   },
   "worker": {
-   "runs": 8,
-   "state": "working",
+   "runs": 9,
+   "state": "done",
    "task": "Apply what the owner approved.",
    "job": "apply",
    "started_at": 1798020618,
-   "finished_at": 1797934805,
-   "last_ok": 1797934805,
-   "summary": "handed to Claude 3: Free AI backups: Groq + Cloudflare Workers AI behind Gemini; Keep clip posting independent of AI quota, and show the real Claude error; Alert when a slot posts 0 in 24h or a clip queue drops below 4 · 0 waiting for your OK"
+   "finished_at": 1798020632,
+   "last_ok": 1798020632,
+   "summary": "nothing new approved · 5 waiting for your OK"
   },
   "claude_strategist": {
    "runs": 1,
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
   }
  },
- "current": "worker",
- "updated": 1798020618,
+ "current": null,
+ "updated": 1798020632,
  "done_today": {
   "2026-12-23": [
    "analyst/analyze",
@@ -109,7 +109,8 @@
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot",
-   "researcher/research"
+   "researcher/research",
+   "worker/apply"
   ]
  },
  "fails_today": {

@@ -349,5 +349,16 @@
   "at": 1798020616,
   "task": "Adjust hook text box positioning on upcoming thumbnails to avoid overlapping game HUDs and bottom subtitles.",
   "new_proposals": 0
+ },
+ "worker": {
+  "summary": "nothing new approved · 5 waiting for your OK",
+  "applied": [],
+  "handed_to_claude": [],
+  "rejected": [],
+  "agent": "worker",
+  "job": "apply",
+  "at": 1798020632,
+  "task": "Apply what the owner approved.",
+  "new_proposals": 0
  }
 }

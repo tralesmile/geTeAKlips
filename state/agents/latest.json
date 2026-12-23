@@ -84,17 +84,13 @@
   "new_proposals": 2
  },
  "worker": {
-  "summary": "handed to Claude 3: Free AI backups: Groq + Cloudflare Workers AI behind Gemini; Keep clip posting independent of AI quota, and show the real Claude error; Alert when a slot posts 0 in 24h or a clip queue drops below 4 · 0 waiting for your OK",
+  "summary": "nothing new approved · 5 waiting for your OK",
   "applied": [],
-  "handed_to_claude": [
-   "Free AI backups: Groq + Cloudflare Workers AI behind Gemini",
-   "Keep clip posting independent of AI quota, and show the real Claude error",
-   "Alert when a slot posts 0 in 24h or a clip queue drops below 4"
-  ],
+  "handed_to_claude": [],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1797934805,
+  "at": 1798020632,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },
