@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 10,
-   "state": "working",
+   "runs": 11,
+   "state": "done",
    "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
    "job": "brief",
    "started_at": 1798110534,
-   "finished_at": 1798100095,
-   "last_ok": 1798100095,
-   "summary": "gta/tiktok leads with 51,704 views (7d); focus today is Mire/Ljatif drama, checking dom TikTok block, and filling kai queue (3 clips left)."
+   "finished_at": 1798110679,
+   "last_ok": 1798110679,
+   "summary": "Balkan drama and money hooks lead views while we need you to check the dom TikTok app and approve 4 proposals."
   },
   "ops": {
    "runs": 8,
@@ -99,14 +99,15 @@
    "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
   }
  },
- "current": "orchestrator",
- "updated": 1798110534,
+ "current": null,
+ "updated": 1798110679,
  "done_today": {
   "2026-12-24": [
    "analyst/analyze",
    "creator/create",
    "designer/design",
    "ops/check",
+   "orchestrator/brief",
    "orchestrator/plan",
    "reporter/snapshot",
    "researcher/research",

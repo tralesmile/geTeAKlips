@@ -344,5 +344,56 @@
   "at": 1798107213,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
+ },
+ "orchestrator_brief": {
+  "headline": "Weekly views reached 133,947, but dom TikTok was restricted by TikTok and Kai YouTube is down to 3 clips.",
+  "summary": "Balkan drama and money hooks lead views while we need you to check the dom TikTok app and approve 4 proposals.",
+  "did": [
+   "Tracked 133,947 total views across 12 accounts (7d), led by gta/tiktok with 51,704 views.",
+   "Analyzed Ljatif clip performance on balkan2 (309 median views) compared to gta/tiktok (592 median).",
+   "Scripted 6 new Mire and Ljatif drama hooks in Serbian latinica targeting exact cash amounts.",
+   "Flagged that dom TikTok is restricted from posting by TikTok, leaving 7 clips paused safely in queue.",
+   "Added a free Groq AI fallback in the code to handle Gemini quota runouts in the afternoon."
+  ],
+  "why": "Specific money figures drive the highest views (like Genije's 12.7k hit), but platform restrictions and empty queues threaten daily growth.",
+  "where": [
+   "dom/tiktok",
+   "gta/tiktok",
+   "balkan2/tiktok",
+   "kai/youtube",
+   "yugo_reality/youtube"
+  ],
+  "improve": [
+   "Check dom TikTok notifications in the phone app and pause uploads until TikTok lifts the restriction.",
+   "Use exact cash amounts in titles (like 500€ or 1.000€) to lift balkan2 view medians above 309.",
+   "Restock Kai Cenat clips today because the 2-a-day schedule will empty the remaining 3 clips tomorrow."
+  ],
+  "build_next": [
+   "Activate the free Groq API key backup to keep clip captions generating when Gemini hits daily limits.",
+   "Set hook banner height to 22% in the renderer so text never covers gameplay HUD elements."
+  ],
+  "needs_you": [
+   "Open the dom TikTok app on your phone and check Notifications/Account Status for why posting was restricted.",
+   "Approve proposal ops1033871570: Pause dom TikTok until the restriction clears.",
+   "Approve proposals res1037534090 & res1037534091: Deploy money drama templates and exact cash sums for Mire/Ljatif.",
+   "Approve proposal des1071790170: Set hook banner offset to 22% height.",
+   "Add a free GROQ_API_KEY secret on GitHub so AI captioning never stops."
+  ],
+  "team": {
+   "reporter": "Saved daily snapshot of 12 accounts, 2,607 followers, and 76 queued clips.",
+   "orchestrator": "Assigned tasks to inspect dom TikTok block, evaluate Ljatif medians, and prepare money hooks.",
+   "ops": "Found TikTok posting block on dom and warned Kai YouTube has only 3 clips left.",
+   "analyst": "Compared Ljatif 309 median against gta/tiktok 592 median and mapped top posting hours.",
+   "researcher": "Identified streamer debt reveals and purchase regrets as the top Balkan trend.",
+   "creator": "Wrote 6 clip scripts in Serbian latinica focused on cash disputes and stream rage.",
+   "claude_director": "Built Groq free fallback and investigated failed Gemini key checks."
+  },
+  "date": "2026-12-24",
+  "pending": 4,
+  "agent": "orchestrator",
+  "job": "brief",
+  "at": 1798110679,
+  "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
+  "new_proposals": 0
  }
 }
