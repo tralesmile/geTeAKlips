@@ -1,5 +1,5 @@
 {
- "updated": 1798115032,
+ "updated": 1798118325,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -252,168 +252,6 @@
    "layout": "irl",
    "duration": null,
    "check": null
-  },
-  {
-   "name": "20261223002749_00_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223002749_00_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223002749_00_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.mp4",
-   "made_at": 1797985790,
-   "hook": "Zašto je Mire napao policajca?",
-   "title": "Mire poludeo na policiju usred saslušanja u GTA RP",
-   "caption": "Mire je izgubio živce u policijskoj stanici tokom saslušanja jer mu inspektor ne da razlog hapšenja u GTA RP. Ko je ovde u pravu?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "Kapšinja, → Kaptšinja,",
-     "rješivanja → lišavanja",
-     "lisce, → lisine,",
-     "lagodite → zagospodarite",
-     "ukrašli. → uhapsili."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223002749_01_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223002749_01_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223002749_01_mireoriginal_01a29e61-8568-7c5f-928f-d2d37efe5f71_23476.mp4",
-   "made_at": 1797985884,
-   "hook": "Da li je Mire stvarno mafijaš?",
-   "title": "Inspektor optužio Mireta da je auto mafija u GTA RP",
-   "caption": "Policija je optužila Mireta da vodi auto mafiju u GTA RP, a njegov odgovor je nasmejao sve na strimu. Da li je Mire nevinašce?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "dažem → dižem",
-     "Jel → Je"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223004844_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223004844_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223004844_00_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.mp4",
-   "made_at": 1797987007,
-   "hook": "Ljatif prozvao Žilea: nemaš ni pare",
-   "title": "Ljatif prozvao Žilea zbog love: vozi Lambo, a nema ništa",
-   "caption": "Ljatif u streamu bez dlake na jeziku: zeza Žilea što vozi Lambo, a nema ni za hile. Ko je u pravu?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "menje → manje"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223004844_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223004844_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223004844_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_801.mp4",
-   "made_at": 1797987122,
-   "hook": "Ljatif priča najveći fejl u istoriji",
-   "title": "Ljatif prepričava najveći fejl u istoriji: Branko se krije od Bake",
-   "caption": "Ljatif prepričava urnebesnu priču: Branko beži sa Delićem i krije se iza stepenica da ga Baka ne vidi. Šta biste vi?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [
-     "title",
-     "caption"
-    ],
-    "examples": [
-     "Auta → A",
-     "Deliće. → Delića",
-     "Blaise → bleji",
-     "Blaise → bleji",
-     "iz → iza"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223010711_00_zile_01a29945-d7c8-7c6b-84d7-8d5be306d430_31885.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223010711_00_zile_01a29945-d7c8-7c6b-84d7-8d5be306d430_31885.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223010711_00_zile_01a29945-d7c8-7c6b-84d7-8d5be306d430_31885.mp4",
-   "made_at": 1797988172,
-   "hook": "Zile pukao skroz u lajvu",
-   "title": "Zile potpuno poludeo i izgoreo tokom lajva",
-   "caption": "Zile skroz izgubio živce i napravio totalni haos u lajvu! Ko ga je ovako iznervirao? Recite nam u komentarima.",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [
-     "title"
-    ],
-    "examples": [
-     "čulo → čuo",
-     "kriminalici. → kriminalci",
-     "vatši → watch",
-     "vun. → out",
-     "Vun → Watch",
-     "pao. → out"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223010711_01_zile_01a29945-d7c8-7c6b-84d7-8d5be306d430_31885.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223010711_01_zile_01a29945-d7c8-7c6b-84d7-8d5be306d430_31885.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223010711_01_zile_01a29945-d7c8-7c6b-84d7-8d5be306d430_31885.mp4",
-   "made_at": 1797988312,
-   "hook": "Zile ostao u šoku zbog ovoga",
-   "title": "Zile totalno u šoku u toku lajva",
-   "caption": "Zile totalno u šoku, ovo stvarno nije očekivao da će da vidi u lajvu! Šta vi mislite o ovome?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "praljavi! → prljavi!",
-     "Praljavi, → Prljavi,"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261223011734_00_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_9423.mp4",
@@ -1572,15 +1410,164 @@
    }
   },
   {
-   "name": "20261224120626_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224120626_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
+   "name": "20261224122347_00_kaicenat_v2967135881_6133.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224122347_00_kaicenat_v2967135881_6133.jpg",
    "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224120626_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "made_at": 1798114115,
-   "hook": "Zašto ova igra ubija u po dana?",
-   "title": "Baka Prase skroz odlepio na nove igre u lajvu",
-   "caption": "Baka Prase se totalno pogubio dok je vrteo igrice u lajvu. Koja je vama omiljena? #bakaprase #slot #smesno",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224122347_00_kaicenat_v2967135881_6133.mp4",
+   "made_at": 1798115436,
+   "hook": "Why did Kai Cenat do this?",
+   "title": "Kai Cenat Pays For A Stranger's Table",
+   "caption": "Kai Cenat surprises a table by paying for their entire meal during Christmas. What would you do if Kai did this for you?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "y → y'all",
+     "Y → Y'all",
+     "y → y'all"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224123750_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224123750_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224123750_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.mp4",
+   "made_at": 1798115967,
+   "hook": "Zašto je Genije ovako pobesneo",
+   "title": "Genije POBESNEO u uživo prenosu zbog tajmera!",
+   "caption": "Genije je skroz poludeo na strimu kada je shvatio da su mu se promenila podešavanja tajmera. Da li biste vi odreagovali isto?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 9,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "twajca, → dvojica",
+     "drmdo, → drmao",
+     "jebacu → jebaću",
+     "usta. → u usta",
+     "drmdo, → drmao",
+     "pomero, → pomerao"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224123750_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.mp4",
+   "streamer": "genije",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224123750_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224123750_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.mp4",
+   "made_at": 1798116112,
+   "hook": "Zašto Genije psuje gledaoce na strimu",
+   "title": "Genije SOČNO PSOVAO gledaoce u chatu!",
+   "caption": "Genije nije mogao da izdrži pritisak chata koji spama poruke pa je počeo sočno da psuje uživo na strimu. Šta mislite o ovome?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "mater, → materi",
+     "Minute → minut"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224124952_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224124952_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224124952_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
+   "made_at": 1798117162,
+   "hook": "Da li je novi dečko lepši od Tutza?",
+   "title": "Tutz ocenjuje novog dečka iz četa",
+   "caption": "Tutz traži sliku novog dečka iz četa da proveri da li je lepši od njega. Šta vi mislite o ovome?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224124952_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224124952_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224124952_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
+   "made_at": 1798117377,
+   "hook": "Tutz nema pojma šta uopšte igra",
+   "title": "Tutz prvi put igra Skibidi igricu u Robloxu",
+   "caption": "Tutz ušao u Skibidi na Robloxu i nema blage veze šta se dešava ni zašto svi vrište. Jeste igrali ovo?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Vejev, → vejv"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224131039_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "made_at": 1798117988,
+   "hook": "Da li Marko Jack ima šanse?",
+   "title": "Baka Prase stao u odbranu Marka Jacka",
+   "caption": "Baka Prase objasnio zašto svi potcenjuju Marka Jacka pred meč. Mislite li da Marko ima šanse da pobedi?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 7,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "prevaziće, → prevaziđe",
+     "prevaziće, → prevaziđe",
+     "prevaziće, → prevaziđe",
+     "ludna → luda",
+     "ludija → ludja",
+     "dobi, → dobiti"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224131039_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "made_at": 1798118129,
+   "hook": "Baka Prase otkrio ishod borbe",
+   "title": "Baka Prase predviđa ishod borbe",
+   "caption": "Baka Prase analizirao borbu i otkrio ko će koga ošuriti u ringu na kondiciju. Ko je vaš favorit u ovom meču?",
    "layout": "split",
    "duration": null,
    "check": {
@@ -1591,8 +1578,34 @@
      "caption"
     ],
     "examples": [
-     "Če → Ću",
-     "če → u"
+     "neš → nećeš",
+     "moće → moći"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224131039_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "made_at": 1798118269,
+   "hook": "Baka Prase zaboravio da ima Ferari",
+   "title": "Baka Prase zaboravio da je kupio Ferrari",
+   "caption": "Baka Prase ispričao kako je skroz zaboravio da je kupio novog Ferarija u Nemačkoj. Kako biste vi reagovali na ovo?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Vije → Vide",
+     "vije → Vide",
+     "se → ste",
+     "učekali. → dočekali"
     ],
     "rejected": null
    }

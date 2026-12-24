@@ -57,7 +57,7 @@
   "Legenda BMW Kockica",
   "Legenda Lada Niva"
  ],
- "toon_turn_yugo_toons": 12,
+ "toon_turn_yugo_toons": 13,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -66,7 +66,8 @@
   "deda-noga",
   "pet-zivotinja",
   "perica-pas",
-  "baba-wifi"
+  "baba-wifi",
+  "nezainteresovan"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
