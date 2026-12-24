@@ -1,12 +1,6 @@
 [
  {
   "at": 1797164444,
-  "source": "ai",
-  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
-  "run": "49107781689"
- },
- {
-  "at": 1797164444,
   "source": "clips/kaicenat",
   "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
   "run": "49107781689"
@@ -1799,5 +1793,11 @@
   "source": "post/dom",
   "message": "upload failed, clip kept for the next slot: {\"success\":true,\"results\":{\"tiktok\":{\"success\":false,\"error\":\"TikTok has restricted this account from posting. Posting via API is not allowed. Please contact TikTok support. If this issue persists, please contact support at [email hidden]. Learn more: https://docs.upload-post.com/resources/com",
   "run": "51470139068"
+ },
+ {
+  "at": 1798112465,
+  "source": "clips/genije",
+  "message": "stream part: Expecting property name enclosed in double quotes: line 12 column 3 (char 460)",
+  "run": "51551085484"
  }
 ]
