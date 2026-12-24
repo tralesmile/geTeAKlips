@@ -2532,5 +2532,27 @@
   "direct": null,
   "likes": 0,
   "views": 180
+ },
+ {
+  "format": "jokes",
+  "topic": "kratki porodicni balkanski vicevi",
+  "label": "BALKANSKI HUMOR",
+  "text": "",
+  "title": "4 balkanska vica za danas, treći me dokusurio",
+  "items": [],
+  "slides": [],
+  "chat": [],
+  "jokes": [
+   "Pita sin ćaleta:\n- Ćale, je l' istina da u nekim delovima sveta muž uopšte ne poznaje ženu dok se ne oženi?\nĆale uzdahne sa kauča:\n- Sine moj, tako ti je svuda na planeti, samo ti niko ne govori na vreme.",
+   "Dolazi zet kod tašte na nedeljni ručak:\n- Tašto, kako služi zdravlje?\nTaasta tužno vrti glavom:\n- E moj zete, loše skroz, nikako da mi dođe kraj.\nZet je potapse po ramenu:\n- Nemojte tako, ne treba nikad gubiti nadu.",
+   "Pita žena muža uz kafu:\n- Dragi, šta bi uradio da dobijem milione na lotou?\nMuž kaže:\n- Uzeo bih pola i otišao zauvek.\nŽena vadi tiket iz novčanika:\n- E pa pogodila sam sedmicu, evo ti sto dinara i da te više očima ne vidim.",
+   "Komšija viče preko ograde u nedelju u sedam ujutru:\n- Komšo, pobogu, što pališ tu kosilicu ovako rano?\nKomšija ugasi motor pa kaže:\n- Pa da te probudim da pijemo kafu komšijski, vidim da bi spavao do podne sram te bilo."
+  ],
+  "caption": "Nedeljna doza balkanskog humora za lepši dan. Koji vic vam je najjači, 1, 2, 3 ili 4? 😂👇",
+  "comment": "Glasajte: 1, 2, 3 ili 4? Meni tašta bez konkurencije 💀",
+  "mode": "vicevi",
+  "posted_at": 1798125586,
+  "request_id": "36d916d4015c4b1791a2bb4a274223f2",
+  "direct": null
  }
 ]
