@@ -332,7 +332,8 @@
   "title": "Tag Mire vs Ljatif clip titles with exact sums",
   "why": "Delić's top clip hit 192 views mentioning 'milion dinara', showing numeric stakes boost click-through.",
   "patch": null,
-  "status": "pending"
+  "status": "noted",
+  "done_at": 1798137036
  },
  {
   "id": "des1071790170",
@@ -342,6 +343,6 @@
   "title": "Standardize hook banner Y-offset to 22% height in clip renderer",
   "why": "Current clips place banners inconsistently between 15% and 35%, cutting into webcam borders and game interfaces.",
   "patch": null,
-  "status": "pending"
+  "status": "approved"
  }
 ]

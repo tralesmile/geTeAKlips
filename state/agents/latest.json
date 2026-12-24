@@ -109,13 +109,15 @@
   "new_proposals": 0
  },
  "worker": {
-  "summary": "nothing new approved · 4 waiting for your OK",
+  "summary": "handed to Claude 1: Standardize hook banner Y-offset to 22% height in clip renderer · 2 waiting for your OK",
   "applied": [],
-  "handed_to_claude": [],
+  "handed_to_claude": [
+   "Standardize hook banner Y-offset to 22% height in clip renderer"
+  ],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798107213,
+  "at": 1798137036,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },
