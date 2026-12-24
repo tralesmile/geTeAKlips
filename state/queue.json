@@ -1,5 +1,5 @@
 {
- "updated": 1798118325,
+ "updated": 1798121711,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -237,151 +237,6 @@
    "caption": "Bosanac objasnio šta misli o novim pesmama: 'Tekst smandrljan, borba za život!' 💀 #yugoslovenko #bosanac #muzika",
    "layout": "irl",
    "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220154127_21_pink_videoplayback_5815.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154127_21_pink_videoplayback_5815.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154127_21_pink_videoplayback_5815.mp4",
-   "made_at": 1797781352,
-   "hook": "Kad ti Karleuša kaže da si balkanska Britni Spirs",
-   "title": "Balkanska Britni Spirs",
-   "caption": "Karleuša u svom stilu: 'Gazi pevanje, igraš, izgledaš kao Britni Spirs!' 🔥💃 #yugoslovenko #karleusa #britnespears",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261223011734_00_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_9423.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223011734_00_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_9423.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223011734_00_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_9423.mp4",
-   "made_at": 1797988734,
-   "hook": "Da li Tutz zna tajnu milionera?",
-   "title": "Tutz objasnio kako developeri uzimaju milione",
-   "caption": "Tutz otkriva foru kako milioneri uzimaju pare kad im ponestane novca za čilovanje. Da li se slažete sa njim?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "tebe → To",
-     "ižavo, → izmuzao,",
-     "hajpe → hajpa",
-     "fazoni, → fazon,",
-     "odi → ode",
-     "chillija. → čiluje."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223014218_01_stale_01a29f32-b818-7a79-b412-f3ae234b008e_0.mp4",
-   "streamer": "stale",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223014218_01_stale_01a29f32-b818-7a79-b412-f3ae234b008e_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223014218_01_stale_01a29f32-b818-7a79-b412-f3ae234b008e_0.mp4",
-   "made_at": 1797990346,
-   "hook": "Zašto Stale vozi prljavi BMW?",
-   "title": "Stale objasnio zašto mu BMW izgleda kao Yugo",
-   "caption": "Stale otkrio zašto nikada ne pere svoj skupoceni BMW i zašto mu auto izgleda kao Yugo. Koji auto vi vozite?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223015319_00_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223015319_00_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223015319_00_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
-   "made_at": 1797990887,
-   "hook": "Da li Marko Jack stvarno kupuje botove",
-   "title": "Baka Prase dokazao da Marko Jack botuje preglede",
-   "caption": "Baka Prase je uočio da Marko Jack ima iste ljude u čatu i 5000 botovanih gledalaca! Šta vi mislite o ovome?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 4,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "poruki, → poruke",
-     "lej. → ljudi"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223015319_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223015319_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223015319_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
-   "made_at": 1797991093,
-   "hook": "Baka Prase poludeo zbog cene gostovanja",
-   "title": "Baka Prase poludeo kad je čuo novu tarifu",
-   "caption": "Baka Prase je pročitao poruku o ceni gostovanja i žestoko opsovao Kremenka na streamu! Šta mislite ko je u pravu?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 8,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "dolaza → dolazak",
-     "ku → u",
-     "troško → troškovi",
-     "dolazka. → dolaska",
-     "mršu → mrš",
-     "materino? → materinu"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223020255_00_reality_7721528293509418273_41.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223020255_00_reality_7721528293509418273_41.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223020255_00_reality_7721528293509418273_41.mp4",
-   "made_at": 1797991375,
-   "hook": "Pobednik Supertalenta napravio spektakl u Areni",
-   "title": "Pobednik Supertalenta napravio spektakl u Areni",
-   "caption": "Pobednik Supertalenta podigao je celu dvoranu na noge neverovatnim nastupom. Kako vam se čini ova atmosfera?",
-   "layout": "reality",
-   "duration": 41,
-   "check": null
-  },
-  {
-   "name": "20261223020600_00_reality_7721864618951363873_47.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223020600_00_reality_7721864618951363873_47.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223020600_00_reality_7721864618951363873_47.mp4",
-   "made_at": 1797991560,
-   "hook": "Rudolf Mijačević: Prva izjava nakon pobede",
-   "title": "Rudolf Mijačević: Prva izjava nakon pobede!",
-   "caption": "Rudolf Mijačević se oglasio odmah nakon proglašenja pobede. Da li je zasluženo pobedio?",
-   "layout": "reality",
-   "duration": 47,
    "check": null
   },
   {
@@ -1041,31 +896,6 @@
    "check": null
   },
   {
-   "name": "20261223222119_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222119_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222119_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
-   "made_at": 1798064520,
-   "hook": "Zašto je Delić ovoliko pobesneo",
-   "title": "Delić skroz poludeo i izvređao ekipu tokom kviza",
-   "caption": "Delić nije mogao da veruje kakav su mu odgovor priznali pa je brutalno pobesneo na ekipu. Da li biste vi isto reagovali?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "čoveča, → čovečuljak,",
-     "čoveča, → čovečuljak,",
-     "usta. → u usta."
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
    "streamer": "delic",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.jpg",
@@ -1305,20 +1135,6 @@
    }
   },
   {
-   "name": "20261224105832_00_reality_7722549999002864929_60.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224105832_00_reality_7722549999002864929_60.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224105832_00_reality_7722549999002864929_60.mp4",
-   "made_at": 1798109912,
-   "hook": "Susret Karleuše i Desingerice u Šimanovcima",
-   "title": "Karleuša i Desingerica: Susret u Šimanovcima",
-   "caption": "Jelena Karleuša i Desingerica privukli su pažnju čim su se sreli po njenom dolasku. Šta mislite o ovoj kombinaciji?",
-   "layout": "reality",
-   "duration": 60,
-   "check": null
-  },
-  {
    "name": "20261224110504_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
    "streamer": "ljatif",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224110504_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.jpg",
@@ -1405,31 +1221,6 @@
     "examples": [
      "pavetka. → pamet, pamet.",
      "kuć. → kuću."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224122347_00_kaicenat_v2967135881_6133.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224122347_00_kaicenat_v2967135881_6133.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224122347_00_kaicenat_v2967135881_6133.mp4",
-   "made_at": 1798115436,
-   "hook": "Why did Kai Cenat do this?",
-   "title": "Kai Cenat Pays For A Stranger's Table",
-   "caption": "Kai Cenat surprises a table by paying for their entire meal during Christmas. What would you do if Kai did this for you?",
-   "layout": "wide",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "y → y'all",
-     "Y → Y'all",
-     "y → y'all"
     ],
     "rejected": null
    }
@@ -1606,6 +1397,62 @@
      "vije → Vide",
      "se → ste",
      "učekali. → dočekali"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224131039_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "made_at": 1798118576,
+   "hook": "Baka Prase spaja Bizu i Jacka",
+   "title": "Baka Prase želi meč Bize i Marka Jacka",
+   "caption": "Baka Prase predlaže najluđi spektakl na Balkanu: Biza i Marko Jack u istoj areni. Da li biste gledali ovaj šou?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 8,
+    "dropped": 3,
+    "texts_fixed": [],
+    "examples": [
+     "šov, → šou",
+     "tukovati. → tučovati",
+     "smišaj, → mešaj",
+     "bif, → beef",
+     "razumšu. → razumeš",
+     "Imaj → Imali"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224131039_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "made_at": 1798118741,
+   "hook": "Zašto Muđa ne ulaže u klipove?",
+   "title": "Baka Prase bez dlake na jeziku o Muđi",
+   "caption": "Baka Prase otvoreno prokomentarisao zašto Muđa po njemu ne ulaže pare u svoj YouTube sadržaj. Šta mislite o tome?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook",
+     "title",
+     "caption"
+    ],
+    "examples": [
+     "kjerove → kerove",
+     "Ivo, → ovo"
     ],
     "rejected": null
    }
