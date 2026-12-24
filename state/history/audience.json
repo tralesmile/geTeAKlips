@@ -125,7 +125,7 @@
     }
    ]
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "default/instagram": {
   "followers": {
@@ -191,49 +191,49 @@
     "BA": 19
    },
    "city": {
-    "Philadelphia, Pennsylvania": 2,
     "London, England": 2,
+    "Philadelphia, Pennsylvania": 2,
+    "Novaci, Novaci Municipality": 2,
     "São Paulo, São Paulo (state)": 3,
-    "Rio de Janeiro, Rio de Janeiro (state)": 2,
     "Perth, Western Australia": 2,
-    "Oslo, Oslo": 2,
+    "Rio de Janeiro, Rio de Janeiro (state)": 3,
+    "Oslo, Oslo": 3,
     "League City, Texas": 2,
     "Tulsa, Oklahoma": 3,
     "Lagos, Lagos State": 3,
-    "Budapest, Budapest": 2,
+    "Durham, North Carolina": 2,
     "Sétif, Sétif Province": 2,
     "Sarajevo, Federation of Bosnia and Herzegovina": 5,
     "Indore, Madhya Pradesh": 2,
     "Petrovac, Central Serbia": 2,
-    "Ocala, Florida": 2,
     "Lahore, Punjab": 2,
     "Cacak, Central Serbia": 3,
     "Kruševac, Central Serbia": 2,
+    "Oklahoma City, Oklahoma": 2,
     "Edmonton, Alberta": 2,
-    "Durban, KwaZulu-Natal": 2,
     "Banja Luka, Republika Srpska": 5,
-    "Belgrade, Central Serbia": 21,
-    "Rome, Lazio": 2,
-    "Chennai, Tamil Nadu": 2,
+    "Belgrade, Central Serbia": 20,
     "Detroit, Michigan": 2,
+    "Rome, Lazio": 2,
     "Toronto, Ontario": 3,
     "Enterprise, Nevada": 2,
     "Houston, Texas": 2,
+    "Vrcin, Central Serbia": 2,
     "Bucharest, Bucharest": 3,
     "Montclair, California": 2,
-    "Riyadh, Riyadh Region": 2,
     "Cape Town, Western Cape": 3,
+    "Zajecar, Central Serbia": 2,
     "New York, New York": 5,
-    "Chouf, Mount Lebanon Governorate": 2,
     "Cairo, Cairo Governorate": 2,
-    "Port Elizabeth, Eastern Cape": 2,
     "Krugersdorp, Gauteng": 2,
+    "Port Elizabeth, Eastern Cape": 2,
     "Mumbai, Maharashtra": 3,
     "Bengaluru, Karnataka": 2,
     "Sremska Kamenica, Vojvodina": 2,
     "Nairobi, Nairobi": 4,
     "Lexington, Kentucky": 2,
     "Sofia, Sofia City Province": 2,
+    "Tashkent, Tashkent Region": 2,
     "Miami, Florida": 3,
     "San Diego, California": 2
    }
@@ -345,10 +345,6 @@
    "metric": "reach",
    "points": [
     {
-     "date": "2026-11-25",
-     "value": 798.0
-    },
-    {
      "date": "2026-11-26",
      "value": 524.0
     },
@@ -458,11 +454,15 @@
     },
     {
      "date": "2026-12-23",
-     "value": 306.0
+     "value": 346.0
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0.0
     }
    ]
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "default/tiktok": {
   "timeseries": {
@@ -878,7 +878,7 @@
    "start_date": "2026-11-24",
    "end_date": "2026-12-23"
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "kai/tiktok": {
   "timeseries": {
@@ -1294,7 +1294,7 @@
    "start_date": "2026-11-24",
    "end_date": "2026-12-23"
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "kai/youtube": {
   "timeseries": {
@@ -1422,16 +1422,12 @@
     }
    ]
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "gta/instagram": {
   "timeseries": {
    "metric": "reach",
    "points": [
-    {
-     "date": "2026-11-25",
-     "value": 6.0
-    },
     {
      "date": "2026-11-26",
      "value": 5.0
@@ -1543,10 +1539,14 @@
     {
      "date": "2026-12-23",
      "value": 4.0
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0.0
     }
    ]
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "gta/tiktok": {
   "timeseries": {
@@ -1962,7 +1962,7 @@
    "start_date": "2026-11-24",
    "end_date": "2026-12-23"
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "tips/tiktok": {
   "timeseries": {
@@ -2378,28 +2378,28 @@
    "start_date": "2026-11-24",
    "end_date": "2026-12-23"
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "tips/instagram": {
   "followers": {
    "age": {
     "13-17": 19,
     "18-24": 72,
-    "25-34": 294,
+    "25-34": 293,
     "35-44": 451,
     "45-54": 400,
-    "55-64": 239,
-    "65+": 151
+    "55-64": 238,
+    "65+": 152
    },
    "gender": {
     "F": 458,
-    "M": 979,
+    "M": 978,
     "U": 189
    },
    "country": {
     "NO": 1,
     "DE": 127,
-    "RS": 636,
+    "RS": 635,
     "RU": 1,
     "BE": 3,
     "PT": 1,
@@ -2424,8 +2424,8 @@
     "ZA": 2,
     "CL": 1,
     "CM": 1,
-    "MX": 1,
     "GR": 1,
+    "MX": 1,
     "IT": 5,
     "ES": 4,
     "XK": 21,
@@ -2441,49 +2441,49 @@
    },
    "city": {
     "Subotica, Vojvodina": 8,
+    "Novaci, Novaci Municipality": 7,
     "Valjevo, Central Serbia": 7,
     "Šabac, Central Serbia": 9,
     "Smederevo, Central Serbia": 6,
     "Prokuplje, Central Serbia": 8,
     "Berlin, Berlin": 6,
-    "Zagreb, Zagreb": 45,
-    "Niš, Central Serbia": 17,
-    "Budva, Budva Municipality": 6,
+    "Zagreb, Zagreb": 46,
+    "Niš, Central Serbia": 16,
     "Novi Pazar, Central Serbia": 12,
-    "Split, Split-Dalmatia County": 7,
     "Bor, Central Serbia": 7,
-    "Pirot, Central Serbia": 8,
-    "Pula, Istria County": 5,
-    "Maribor, Drava Statistical Region": 11,
+    "Split, Split-Dalmatia County": 7,
+    "Pirot, Central Serbia": 9,
+    "Maribor, Drava Statistical Region": 12,
     "Skopje, Municipality of Centar (Skopje)": 32,
-    "Medvedja, Central Serbia": 6,
+    "Medvedja, Central Serbia": 7,
     "Jagodina, Central Serbia": 5,
     "Sarajevo, Federation of Bosnia and Herzegovina": 19,
-    "Rijeka, Primorje-Gorski Kotar County": 24,
-    "Vlasotince, Central Serbia": 7,
+    "Mostar, Federation of Bosnia and Herzegovina": 6,
+    "Rijeka, Primorje-Gorski Kotar County": 25,
+    "Vlasotince, Central Serbia": 6,
     "Ivanjica, Central Serbia": 7,
-    "Offenbach am Main, Hessen": 5,
-    "Podgorica, Podgorica Capital City": 87,
+    "Podgorica, Podgorica Capital City": 88,
     "Nikšić, Nikšić Municipality": 11,
-    "Wien, Vienna": 23,
     "Kragujevac, Central Serbia": 23,
-    "Cacak, Central Serbia": 11,
+    "Wien, Vienna": 23,
+    "Cacak, Central Serbia": 10,
     "Kraljevo, Central Serbia": 12,
-    "Kruševac, Central Serbia": 13,
+    "Kruševac, Central Serbia": 14,
     "Banja Luka, Republika Srpska": 12,
-    "Belgrade, Central Serbia": 173,
+    "Belgrade, Central Serbia": 172,
     "Gevgelija, Gevgelija Municipality": 6,
-    "Pančevo, Vojvodina": 12,
-    "Novi Sad, Vojvodina": 24,
+    "Pančevo, Vojvodina": 13,
+    "Novi Sad, Vojvodina": 22,
     "Vranje, Central Serbia": 12,
     "Zrenjanin, Vojvodina": 10,
-    "Ljubljana, Central Slovenia Statistical Region": 13,
-    "Vrcin, Central Serbia": 6,
-    "Obrenovac, Central Serbia": 9,
-    "Ovca, Central Serbia": 7,
+    "Ljubljana, Central Slovenia Statistical Region": 14,
+    "Obrenovac, Central Serbia": 10,
+    "Ovca, Central Serbia": 6,
     "Slavonski Brod, Brod-Posavina County": 6,
+    "Zajecar, Central Serbia": 5,
     "Kumanovo, Kumanovo Municipality": 5,
-    "Ohrid, Ohrid Municipality": 8,
+    "Ohrid, Ohrid Municipality": 7,
+    "Stuttgart, Baden-Württemberg": 5,
     "Osijek, Osijek-Baranja County": 7
    }
   },
@@ -2573,10 +2573,6 @@
   "timeseries": {
    "metric": "reach",
    "points": [
-    {
-     "date": "2026-11-25",
-     "value": 527.0
-    },
     {
      "date": "2026-11-26",
      "value": 540.0
@@ -2687,11 +2683,15 @@
     },
     {
      "date": "2026-12-23",
-     "value": 879.0
+     "value": 917.0
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0.0
     }
    ]
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "tips/youtube": {
   "timeseries": {
@@ -2819,7 +2819,7 @@
     }
    ]
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "dom/tiktok": {
   "timeseries": {
@@ -3235,16 +3235,12 @@
    "start_date": "2026-11-24",
    "end_date": "2026-12-23"
   },
-  "updated": 1798073460
+  "updated": 1798099759
  },
  "kai/instagram": {
   "timeseries": {
    "metric": "reach",
    "points": [
-    {
-     "date": "2026-11-25",
-     "value": 0.0
-    },
     {
      "date": "2026-11-26",
      "value": 0.0
@@ -3356,9 +3352,13 @@
     {
      "date": "2026-12-23",
      "value": 109.0
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0.0
     }
    ]
   },
-  "updated": 1798073460
+  "updated": 1798099759
  }
 }

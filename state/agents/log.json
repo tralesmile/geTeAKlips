@@ -1084,5 +1084,11 @@
   "agent": "reporter",
   "kind": "start",
   "text": "snapshot: Save today's numbers and send alerts."
+ },
+ {
+  "at": 1798099762,
+  "agent": "reporter",
+  "kind": "done",
+  "text": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
  }
 ]
