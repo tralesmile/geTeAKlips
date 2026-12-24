@@ -1246,5 +1246,11 @@
   "agent": "claude_director",
   "kind": "done",
   "text": "Checked: posting timer hourly OK, runs green; Gemini out of quota, Claude has no credit; dom TikTok restricted by TikTok. Built: Groq free AI backup (needs GROQ_API_KEY secret); longer AI error text."
+ },
+ {
+  "at": 1798110534,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]
