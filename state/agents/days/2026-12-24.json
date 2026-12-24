@@ -68,5 +68,53 @@
   "at": 1798103387,
   "task": "Verify if yugo_reality YouTube uploads cleanly after 09:00 and check the posting restriction error on dom TikTok.",
   "new_proposals": 1
+ },
+ "analyst": {
+  "summary": "Ljatif clips on balkan2 reach a 309 view median, trailing gta/tiktok's 592 median, though per-streamer data on gta remains thin.",
+  "wins": [
+   "gta/tiktok leads overall views with 51,704 views (592 median across 25 posts).",
+   "kai/youtube generates a 2,606 view median across 8 posts (24,452 total views).",
+   "maligangster/tiktok maintains a strong 600 view median across 11 posts (5,293 total views)."
+  ],
+  "losses": [
+   "balkan2/tiktok median sits at 309 views across 17 posts, 48% below gta/tiktok.",
+   "kai/tiktok yields only a 220 view median (12 posts, 2,260 views) compared to Kai YouTube performance.",
+   "default/youtube and carczarr_stabi/youtube get almost no reach (3 and 1 view medians)."
+  ],
+  "audience": [
+   {
+    "account": "gta/tiktok",
+    "who": "Balkan youth following GTA V gaming streamers and drama.",
+    "they_like": "Car drama and funny stream reactions (best hook: 'Genije kupio Ladu pa se pokajao' - 12,713 views).",
+    "avoid": "Generic slow clips without high initial impact."
+   },
+   {
+    "account": "balkan2/tiktok",
+    "who": "Balkan audience interested in streamer money and conflict clips.",
+    "they_like": "Cash and earnings drama (best hook: 'Koliko je Ljatif upravo ovdje uzeo?' - 1,468 views).",
+    "avoid": "Clips without clear visual context."
+   }
+  ],
+  "best_hours": [
+   "12:00 (avg 8,439 views, 1 post) - strong hit for Kai Cenat YouTube content.",
+   "16:00 (avg 3,677 views, 7 posts) - effective afternoon slot for Balkan streamer clips."
+  ],
+  "findings": [
+   {
+    "finding": "Ljatif on balkan2 achieves a 309 view median, lower than the 592 median on gta/tiktok.",
+    "evidence": "balkan2/tiktok posted 17 times with a 309 median (best clip 1,468 views). gta/tiktok posted 25 times with a 592 median (best clip 12,713 views).",
+    "action": "Focus Ljatif content on high-stakes drama and money hooks to test raising balkan2 median closer to gta/tiktok levels."
+   },
+   {
+    "finding": "Per-streamer median comparison on gta/tiktok is limited by thin data.",
+    "evidence": "Digest provides total account median (592) and best streamer (genije), but does not break down Ljatif's specific median performance on gta/tiktok.",
+    "action": "Treat gta/tiktok as an account-level benchmark until individual streamer medians are logged separately."
+   }
+  ],
+  "agent": "analyst",
+  "job": "analyze",
+  "at": 1798103462,
+  "task": "Compare median view performance for Ljatif (309 median on balkan2) against overall gta/tiktok median (592), noting thin per-streamer data on gta.",
+  "new_proposals": 0
  }
 }
