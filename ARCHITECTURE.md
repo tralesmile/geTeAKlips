@@ -617,3 +617,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   H "Ko je u pravu?") for every new streamer and Pink clip (`clipper/style.py`, switch `edit_style` in Control).
   The AI texts for A and H are proofread like all on-screen text; clips already waiting keep the old look.
 - 24 Dec: Claude Director built the Groq free AI backup (`llm.py`, order gemini → groq → claude, `GROQ_API_KEY` passed to the workflows, Control tab order list); AI error messages are no longer cut at 200 characters. Cloudflare Workers AI backup is still to do.
+- 24 Dec: the AI's clip list is read more forgivingly (extra commas, curly quotes), after a Genije stream part was
+  skipped because of one stray comma.
