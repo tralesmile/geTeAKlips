@@ -209,10 +209,12 @@ def clip_file(raw, title, source, key, cfg, pcfg, n):
                 if safe and safe["skip"]:
                     print(f"pink clip {base} skipped: not safe to post ({safe['why']})")
                     continue
+            from .style import extras      # A B E F G H edits (owner, 24 Dec)
+            look = extras(pick["hook"], "Pinkove Zvezde", words, "sr", cfg)
             out, layout = edit.render(cut, folder / f"{base}.mp4", words, pick["hook"],
                                       "Pinkove Zvezde",
                                       peak=peak if 0 < peak < b - a else None,
-                                      streamer=NAME, tag="", safety=safe)
+                                      streamer=NAME, tag="", safety=safe, style=look)
             meta = {"streamer": NAME, "credit": "Pinkove Zvezde", "hook": pick["hook"],
                     "title": pick.get("title", pick["hook"]), "caption": pick["caption"],
                     "comment": pick.get("comment", ""), "tags": pcfg.get("hashtags", ""),

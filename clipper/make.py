@@ -241,12 +241,14 @@ def render_clip(streamer, url, c, folder, base, cfg):
         c.update(texts)
         c["caption_check"] = check
         peak = c["peak"] - c["start"] if c.get("peak") else None
+        from .style import extras          # A B E F G H edits (owner, 24 Dec)
+        look = extras(c["hook"], credit, words, cfg.get("language") or "en", cfg)
         out, layout = edit.render(raw, folder / f"{base}.mp4", words, c["hook"], credit,
                                   peak=peak, facecam=streamer.get("facecam"),
                                   streamer=streamer.get("cam_key", streamer["name"]),
-                                  tag=streamer.get("tag", ""), safety=safe)
+                                  tag=streamer.get("tag", ""), safety=safe, style=look)
         meta = dict(c, credit=credit, streamer=streamer["name"], vod=url, layout=layout,
-                    safety=safe,
+                    safety=safe, style=look,
                     cover_ms=getattr(edit.render, "cover_ms", 500),
                     made_at=int(time.time()))
         if streamer.get("tags") is not None:   # own hashtags (e.g. Balkan account)

@@ -613,3 +613,6 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   bar, G loop ending (last 0.4 s fades into the first frame), H "Ko je u pravu? 1/2" end card. Samples: Actions →
   "Style samples (review only)" (`style-samples.yml`, `clipper/style_samples.py`) → GitHub release `samples`.
 - 24 Dec: the AI "wide" frame no longer replaces the face cam + game split layout (the split already shows both).
+- 24 Dec: the owner approved all six new edits (A backstory, B karaoke, E zoom + shake, F progress bar, G loop,
+  H "Ko je u pravu?") for every new streamer and Pink clip (`clipper/style.py`, switch `edit_style` in Control).
+  The AI texts for A and H are proofread like all on-screen text; clips already waiting keep the old look.

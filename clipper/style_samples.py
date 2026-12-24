@@ -14,7 +14,6 @@ from pathlib import Path
 
 from . import captions, edit
 from .common import WORK, load_config, run
-from .llm import complete
 from .make import clip_words, download_section
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "tralesmile/geTeAKlips")
@@ -34,27 +33,6 @@ def newest_meta(streamer, folder):
     return None, None
 
 
-def texts_for(meta, words, lang, cfg):
-    said = " ".join(w[2] for w in words)[:3000]
-    language = "Serbian (latinica, with č ć š ž đ)" if lang == "sr" else "English"
-    prompt = f"""A short vertical clip of {meta.get('credit')} (livestream). Hook on screen: "{meta.get('hook')}".
-What is said in the clip: {said}
-
-Write in {language}, ONLY as JSON:
-{{"backstory": "ONE short line (max 60 characters) of context before the moment, like a friend telling you
-what's going on. Only facts the clip itself shows or says; never accuse anyone of anything not shown.",
- "question": "a short 'who is right?' style question for the end card (max 22 characters)",
- "options": ["option 1 (max 16 characters)", "option 2 (max 16 characters)"]}}"""
-    m = re.search(r"\{.*\}", complete(cfg, prompt, max_tokens=4000), re.S)
-    d = json.loads(m.group(0)) if m else {}
-    _, fixed, _ = captions.proofread([], lang, cfg, f"{meta.get('credit')} livestream clip",
-                                     {"backstory": d.get("backstory", ""), "question": d.get("question", ""),
-                                      "o1": (d.get("options") or ["", ""])[0], "o2": (d.get("options") or ["", ""])[-1]})
-    return {"backstory": fixed.get("backstory", ""),
-            "verdict": {"question": fixed.get("question", ""),
-                        "options": [x for x in (fixed.get("o1"), fixed.get("o2")) if x]}}
-
-
 def main():
     cfg = load_config()
     folder = WORK / "samples"
@@ -70,7 +48,8 @@ def main():
             raw = download_section(meta["vod"], meta["start"], meta["end"], folder / f"{name}_raw.mp4")
             words = clip_words(raw, cfg, streamer)
             lang = streamer.get("language", "en")
-            extra = texts_for(meta, words, lang, cfg)
+            from .style import ai_texts
+            extra = ai_texts(meta.get("hook", ""), meta.get("credit", name), words, lang, cfg)
             print(f"{name}: {extra}")
             words, _, _ = captions.proofread(words, lang, cfg, f"{meta.get('credit')} livestream clip", {})
             peak = meta["peak"] - meta["start"] if meta.get("peak") else None
