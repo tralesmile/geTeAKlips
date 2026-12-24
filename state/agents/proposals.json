@@ -312,7 +312,8 @@
     }
    }
   },
-  "status": "pending"
+  "status": "applied",
+  "done_at": 1798137178
  },
  {
   "id": "res1037534090",
@@ -322,7 +323,8 @@
   "title": "Deploy Money Mystery hook templates on balkan2 and gta",
   "why": "balkan2's best clip (1,468 views) and gta's best clip (12,713 views) both centered on money and car purchases.",
   "patch": null,
-  "status": "pending"
+  "status": "noted",
+  "done_at": 1798137178
  },
  {
   "id": "res1037534091",
