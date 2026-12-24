@@ -1,5 +1,5 @@
 {
- "updated": 1798128695,
+ "updated": 1798134063,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -221,20 +221,6 @@
    "hook": "Kad profesor muzičkog dođe u takmičenje",
    "title": "Profa u Pinkovim zvezdama",
    "caption": "Karleuša daje nadimak 'Profa' takmičaru koji predaje solfeđo! 🎓🎶 #yugoslovenko #profa #karleusa #muzickaskola",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220154040_20_pink_videoplayback_5744.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154040_20_pink_videoplayback_5744.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220154040_20_pink_videoplayback_5744.mp4",
-   "made_at": 1797781286,
-   "hook": "Kad Bosanac ocenjuje modernu muziku",
-   "title": "Bosanac o modernoj muzici",
-   "caption": "Bosanac objasnio šta misli o novim pesmama: 'Tekst smandrljan, borba za život!' 💀 #yugoslovenko #bosanac #muzika",
    "layout": "irl",
    "duration": null,
    "check": null
@@ -1324,6 +1310,29 @@
     "examples": [
      "džabu. → džabe.",
      "Manjimo → Imamo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224162508_01_kaicenat_v2967135881_4283.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224162508_01_kaicenat_v2967135881_4283.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224162508_01_kaicenat_v2967135881_4283.mp4",
+   "made_at": 1798130196,
+   "hook": "Kai Cenat did NOT expect this answer",
+   "title": "Kai Cenat Couldn't Stop Laughing At This Moment",
+   "caption": "Kai Cenat gets completely caught off guard during an IRL stream and can't stop laughing. What would you do in this situation?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "TV. → tweaking"
     ],
     "rejected": null
    }

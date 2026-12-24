@@ -31,9 +31,10 @@
   "Falling into Jupiter",
   "Sun vanishing hypothetical",
   "Giant insects biology",
-  "Earth losing atmosphere"
+  "Earth losing atmosphere",
+  "Earth's core freezing"
  ],
- "toon_turn_carczarr_story": 9,
+ "toon_turn_carczarr_story": 10,
  "toon_used_prica": [
   "zima yugo slava",
   "Baba i tehnologija",
@@ -47,7 +48,8 @@
   "balkanski humor auto",
   "punac i radovi",
   "svekrva slava kolači",
-  "Balkanska svadba Yugo"
+  "Balkanska svadba Yugo",
+  "Balkanska slava haos"
  ],
  "toon_turn_carczarr_auto": 5,
  "toon_used_auto": [
@@ -83,5 +85,5 @@
   "Family money betrayal",
   "Family wedding drama"
  ],
- "toon_turn_malogaze_whatif": 7
+ "toon_turn_malogaze_whatif": 8
 }

@@ -2556,5 +2556,48 @@
   "direct": null,
   "likes": 0,
   "views": 31
+ },
+ {
+  "format": "chat",
+  "topic": "gasenje bojlera pre tusiranja",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ćale",
+    "text": "Ko je sad ušao u kupatilo?"
+   },
+   {
+    "from": "Sestra",
+    "text": "Ja, na brzinu da operem kosu."
+   },
+   {
+    "from": "Ćale",
+    "text": "Jesi ugasila bojler?"
+   },
+   {
+    "from": "Sestra",
+    "text": "Nisam, šta ima veze?"
+   },
+   {
+    "from": "Ćale",
+    "text": "Izlazi napolje odmah, hoćeš u novinama da završiš?"
+   },
+   {
+    "from": "Mama",
+    "text": "I stavi peškir pod vrata, poplavićeš parket."
+   }
+  ],
+  "jokes": [],
+  "caption": "Pravilo broj jedan u svakoj balkanskoj kući. Gasite li bojler ili rizikujete? ⚡🚿",
+  "comment": "Da čujemo: gasite li bojler pre tuširanja? 🅰️ Uvek, strah je jači 🅱️ Nikad, živim na ivici",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798132747,
+  "request_id": "5759935f85714251a5509ef3f1a444e9",
+  "direct": null
  }
 ]
