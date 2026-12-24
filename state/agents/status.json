@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 9,
-   "state": "working",
+   "runs": 10,
+   "state": "done",
    "task": "Read the numbers and set today's focus; give each agent one concrete task.",
    "job": "plan",
    "started_at": 1798099764,
-   "finished_at": 1798024167,
-   "last_ok": 1798024167,
-   "summary": "Numbers are healthy (111,970 views in 7 days, 156 posts, queue 90), but Groq is not live yet and the YouTube fix is only partly proven."
+   "finished_at": 1798100095,
+   "last_ok": 1798100095,
+   "summary": "gta/tiktok leads with 51,704 views (7d); focus today is Mire/Ljatif drama, checking dom TikTok block, and filling kai queue (3 clips left)."
   },
   "ops": {
    "runs": 7,
@@ -99,10 +99,11 @@
    "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
   }
  },
- "current": "orchestrator",
- "updated": 1798099764,
+ "current": null,
+ "updated": 1798100095,
  "done_today": {
   "2026-12-24": [
+   "orchestrator/plan",
    "reporter/snapshot"
   ]
  },

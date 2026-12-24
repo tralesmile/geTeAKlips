@@ -7,5 +7,23 @@
   "at": 1798099761,
   "task": "Save today's numbers and send alerts.",
   "new_proposals": 0
+ },
+ "orchestrator_plan": {
+  "focus": "Keep Mire and Ljatif drama clips flowing on TikTok, restock low clip queues, and handle account posting errors.",
+  "why": "gta/tiktok leads views with 51,704 in 7 days, but kai queue has only 3 clips left and dom/tiktok got restricted by TikTok.",
+  "tasks": {
+   "ops": "Verify if yugo_reality YouTube uploads cleanly after 09:00 and check the posting restriction error on dom TikTok.",
+   "analyst": "Compare median view performance for Ljatif (309 median on balkan2) against overall gta/tiktok median (592), noting thin per-streamer data on gta.",
+   "researcher": "Find current Balkan streamer drama trends and money-related clip hooks that fit balkan2 and gta slots.",
+   "creator": "Write 5 short drama hooks in Serbian latinica for new Mire and Ljatif clips.",
+   "designer": "Review upcoming gta/tiktok clip thumbnails to ensure hook text sits in the 15-30% top zone above game HUD elements."
+  },
+  "summary": "gta/tiktok leads with 51,704 views (7d); focus today is Mire/Ljatif drama, checking dom TikTok block, and filling kai queue (3 clips left).",
+  "date": "2026-12-24",
+  "agent": "orchestrator",
+  "job": "plan",
+  "at": 1798100095,
+  "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+  "new_proposals": 0
  }
 }
