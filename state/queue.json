@@ -1,5 +1,5 @@
 {
- "updated": 1798134110,
+ "updated": 1798136689,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -779,30 +779,6 @@
    }
   },
   {
-   "name": "20261224100152_00_zile_01a2a3bd-64a0-70b2-9005-95b0b4212fbf_26481.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224100152_00_zile_01a2a3bd-64a0-70b2-9005-95b0b4212fbf_26481.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224100152_00_zile_01a2a3bd-64a0-70b2-9005-95b0b4212fbf_26481.mp4",
-   "made_at": 1798106789,
-   "hook": "Da li Zile ima pevački talenat?",
-   "title": "Zile zapevao čuveni narodnjak na lajvu",
-   "caption": "Zile pao u sevdah usred lajva i zapevao veliki kafanski hit. Kako ocenjujete njegovo pevanje od 1 do 10?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "stijena, → stena",
-     "razvijena. → razbijena"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261224100152_01_zile_01a2a3bd-64a0-70b2-9005-95b0b4212fbf_26481.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224100152_01_zile_01a2a3bd-64a0-70b2-9005-95b0b4212fbf_26481.jpg",
@@ -1036,32 +1012,6 @@
     "texts_fixed": [],
     "examples": [
      "Vejev, → vejv"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224131039_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "made_at": 1798118129,
-   "hook": "Baka Prase otkrio ishod borbe",
-   "title": "Baka Prase predviđa ishod borbe",
-   "caption": "Baka Prase analizirao borbu i otkrio ko će koga ošuriti u ringu na kondiciju. Ko je vaš favorit u ovom meču?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "neš → nećeš",
-     "moće → moći"
     ],
     "rejected": null
    }

@@ -49,7 +49,8 @@
   "punac i radovi",
   "svekrva slava kolači",
   "Balkanska svadba Yugo",
-  "Balkanska slava haos"
+  "Balkanska slava haos",
+  "svekrva i komšija"
  ],
  "toon_turn_carczarr_auto": 5,
  "toon_used_auto": [
@@ -59,7 +60,7 @@
   "Legenda BMW Kockica",
   "Legenda Lada Niva"
  ],
- "toon_turn_yugo_toons": 13,
+ "toon_turn_yugo_toons": 14,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
