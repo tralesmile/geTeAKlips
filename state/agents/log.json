@@ -1150,5 +1150,11 @@
   "agent": "ops",
   "kind": "done",
   "text": "Dom TikTok is blocked by TikTok itself (owner must check the app). Yugo_reality YouTube can't be confirmed yet: its next slot is 15:07. Kai queue is low at 3 clips."
+ },
+ {
+  "at": 1798103389,
+  "agent": "analyst",
+  "kind": "start",
+  "text": "analyze: Compare median view performance for Ljatif (309 median on balkan2) against overall gta/tiktok median (592), noting thin per-streamer data on gta."
  }
 ]

@@ -22,10 +22,10 @@
   },
   "analyst": {
    "runs": 6,
-   "state": "done",
-   "task": "Compare Mire versus Ljatif clip performance on gta/tiktok and balkan2/tiktok to highlight our top-performing hooks.",
+   "state": "working",
+   "task": "Compare median view performance for Ljatif (309 median on balkan2) against overall gta/tiktok median (592), noting thin per-streamer data on gta.",
    "job": "analyze",
-   "started_at": 1798016948,
+   "started_at": 1798103388,
    "finished_at": 1798016969,
    "last_ok": 1798016969,
    "summary": "Mire clips average 1,600 views on TikTok while Ljatif clips perform best when using money-curiosity hooks (1,355 best view on balkan2)."
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798103387,
+ "current": "analyst",
+ "updated": 1798103388,
  "done_today": {
   "2026-12-24": [
    "ops/check",
