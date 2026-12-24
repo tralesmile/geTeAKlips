@@ -333,5 +333,16 @@
   "at": 1798107179,
   "task": "Review upcoming gta/tiktok clip thumbnails to ensure hook text sits in the 15-30% top zone above game HUD elements.",
   "new_proposals": 1
+ },
+ "worker": {
+  "summary": "nothing new approved · 4 waiting for your OK",
+  "applied": [],
+  "handed_to_claude": [],
+  "rejected": [],
+  "agent": "worker",
+  "job": "apply",
+  "at": 1798107213,
+  "task": "Apply what the owner approved.",
+  "new_proposals": 0
  }
 }
