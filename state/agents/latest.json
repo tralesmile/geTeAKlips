@@ -362,91 +362,61 @@
   "new_proposals": 2
  },
  "creator": {
-  "summary": "Drafted 6 high-curiosity Serbian Latinica hooks and scripts focusing on Mire and Ljatif drama for TikTok clips.",
+  "summary": "Created 6 Serbian latinica drama hooks and clip concepts for Mire and Ljatif focused on cash figures and debt arguments.",
   "ideas": [
    {
-    "account": "balkan2",
-    "format": "clip",
-    "title": "Mire i Ljatif - Koliko su zapravo uzeli",
-    "hook": "Da li Mire i Ljatif uopšte dele pare sa lajvova?",
-    "script": [
-     "Mire je opet napravio haos u lajvu.",
-     "Svi pričaju o cifri koju je Ljatif pomenuo.",
-     "Pogledajte kako je Mire reagovao na ovo pitanje.",
-     "Da li je ovo kraj njihovog prijateljstva?"
-    ],
-    "why": "Ljatif clips perform best with money-curiosity hooks, averaging 1,355 views on balkan2."
-   },
-   {
     "account": "gta",
     "format": "clip",
-    "title": "Mire drama i botovanje pregleda",
-    "hook": "Da li Mire stvarno botuje preglede u lajvu?",
-    "script": [
-     "Chat je poludeo kada je ovo izaшло na videlo.",
-     "Mire je pokušao da sakrije istinu od publike.",
-     "Ovo dokazuje šta se dešavа iza kulisa.",
-     "Niko nije očekivao ovakav obrt."
-    ],
-    "why": "Mire clips average 1,600 views on TikTok and rage/drama hooks dominate ex-YU engagement."
+    "title": "Ljatif dug od 500 evra",
+    "hook": "Kome Ljatif duguje 500 evra uživo?",
+    "script": "Ljatif otvara poruke na lajvu.\nGledaoci vide prozivku za neplaćen dug.\nLjatif poludi i objašnjava situaciju.\nPita chat ko je zapravo kriv.",
+    "why": "Top views on Balkan accounts come from debt drama and specific cash amounts."
    },
    {
     "account": "balkan2",
     "format": "clip",
-    "title": "Ljatifova tajna zarada",
-    "hook": "Koliko je Ljatif upravo ovdje uzeo?",
-    "script": [
-     "Ova suma je šokirala sve gledaoce u lajvu.",
-     "Ljatif nije hteo da kaže tačnu cifru.",
-     "Ali chat je odmah sve izračunao.",
-     "Pogledajte reakciju pre nego što je ugasio stream."
-    ],
-    "why": "Directly builds on the best-performing hook style on balkan2 (money-curiosity for Ljatif)."
-   },
-   {
-    "account": "gta",
-    "format": "clip",
-    "title": "Mire rage moment i svađa",
-    "hook": "Mire se totalno pogubio u lajvu",
-    "script": [
-     "Kada su ga pitali za Ljatifa, nastao je muk.",
-     "Onda je Mire planuo i opsovao sve redom.",
-     "Ovo je snimak koji svi traže na TikToku.",
-     "Pogledajte do kraja da vidite izraz lica."
-    ],
-    "why": "Mire rage clips are proven high-engagement drivers in the ex-YU TikTok ecosystem."
+    "title": "Mire odbio donaciju od 1000 evra",
+    "hook": "Zašto je Mire odbio 1.000€ pred svima?",
+    "script": "Stiže donacija sa čudnim uslovom.\nMire zaustavlja strim i besni na ekran.\nVraća novac i proziva donatora.\nZavršava pitanjem: Da li biste vi uzeli pare?",
+    "why": "Money controversies trigger high comment counts and replay loops."
    },
    {
     "account": "balkan2",
     "format": "clip",
-    "title": "Ljatif raskrinkao Mireta",
-    "hook": "Ljatif konačno otkrio šta mu je Mire uradio iza leđa",
-    "script": [
-     "Ovo niko nije smeo glasno da kaže.",
-     "Ljatif je izneo dokaze pred hiljadama ljudi.",
-     "Mireov odgovor je bio potpuno neočekivan.",
-     "Ko ovde zapravo govori istinu?"
-    ],
-    "why": "Combines interpersonal streamer drama with high-curiosity questioning to maximize TikTok retention."
+    "title": "Ljatif priznao cifru sa Kika",
+    "hook": "Ljatif priznao tačnu cifru sa Kika!",
+    "script": "Chat pita Ljatifa koliko tačno zarađuje.\nLjatif vadi telefon i okreće ekran.\nReakcija na cifru šokirala pratioce.\nPita publiku da li je premalo za taj stres.",
+    "why": "Earnings questions hit 1.4k views on balkan2 as the top performer."
    },
    {
     "account": "gta",
     "format": "clip",
-    "title": "Mire i Ljatif sukob oko fanova",
-    "hook": "Svađa Mireta i Ljatifa izmakla kontroli",
-    "script": [
-     "Sve je počelo običnim pitanjem u chatu.",
-     "Mire je optužio Ljatifa za krađu publike.",
-     "Ljatif mu nije ostao dužan.",
-     "Ovaj klip je već preplavio mreže."
-    ],
-    "why": "Leverages the strong 11k+ view potential seen on top GTA account drama clips."
+    "title": "Mire napao donatora zbog 2 evra",
+    "hook": "Poslao mu 2€ pa ga Mire odmah izvređao?!",
+    "script": "Gledalac šalje 2 evra uz uvredljivu glasovnu poruku.\nMire prekida igru i ustaje sa stolice.\nBrutalna rasprava i blokiranje korisnika uživo.\nGlasanje na kraju: Ko je u pravu?",
+    "why": "Petty money arguments and rage moments drive TikTok comments and shares."
+   },
+   {
+    "account": "gta",
+    "format": "clip",
+    "title": "Ljatif bacio telefon od 1200 evra",
+    "hook": "Dao 1.200€ za telefon pa ga razbio na lajvu!",
+    "script": "Ljatif se nervira tokom partije.\nBira telefon sa stola i baca ga o pod.\nPrikazuje ekran i shvata šta je uradio.\nKaje se pred celim chatom.",
+    "why": "Purchase regrets and rage destructions match the Genije 12.7k view hook format."
+   },
+   {
+    "account": "balkan2",
+    "format": "clip",
+    "title": "Mire priznao minus od 3000 evra",
+    "hook": "Mire u minusu 3.000€ pred Novu godinu?!",
+    "script": "Mire lista troškove strima na tabli.\nShvata da je u minusu 3.000 evra ovog meseca.\nKrivi moderatore i prekida prenos.\nZavršni ekran: Da li Mire preteruje?",
+    "why": "Concrete debt numbers create strong retention and debate."
    }
   ],
   "agent": "creator",
   "job": "create",
-  "at": 1798017367,
-  "task": "Draft 5 high-curiosity Serbian Latinica question hooks focused on Mire and Ljatif drama for upcoming TikTok clips.",
+  "at": 1798103806,
+  "task": "Write 5 short drama hooks in Serbian latinica for new Mire and Ljatif clips.",
   "new_proposals": 0
  }
 }

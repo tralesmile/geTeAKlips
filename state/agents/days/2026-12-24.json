@@ -203,5 +203,63 @@
   "at": 1798103753,
   "task": "Find current Balkan streamer drama trends and money-related clip hooks that fit balkan2 and gta slots.",
   "new_proposals": 2
+ },
+ "creator": {
+  "summary": "Created 6 Serbian latinica drama hooks and clip concepts for Mire and Ljatif focused on cash figures and debt arguments.",
+  "ideas": [
+   {
+    "account": "gta",
+    "format": "clip",
+    "title": "Ljatif dug od 500 evra",
+    "hook": "Kome Ljatif duguje 500 evra uživo?",
+    "script": "Ljatif otvara poruke na lajvu.\nGledaoci vide prozivku za neplaćen dug.\nLjatif poludi i objašnjava situaciju.\nPita chat ko je zapravo kriv.",
+    "why": "Top views on Balkan accounts come from debt drama and specific cash amounts."
+   },
+   {
+    "account": "balkan2",
+    "format": "clip",
+    "title": "Mire odbio donaciju od 1000 evra",
+    "hook": "Zašto je Mire odbio 1.000€ pred svima?",
+    "script": "Stiže donacija sa čudnim uslovom.\nMire zaustavlja strim i besni na ekran.\nVraća novac i proziva donatora.\nZavršava pitanjem: Da li biste vi uzeli pare?",
+    "why": "Money controversies trigger high comment counts and replay loops."
+   },
+   {
+    "account": "balkan2",
+    "format": "clip",
+    "title": "Ljatif priznao cifru sa Kika",
+    "hook": "Ljatif priznao tačnu cifru sa Kika!",
+    "script": "Chat pita Ljatifa koliko tačno zarađuje.\nLjatif vadi telefon i okreće ekran.\nReakcija na cifru šokirala pratioce.\nPita publiku da li je premalo za taj stres.",
+    "why": "Earnings questions hit 1.4k views on balkan2 as the top performer."
+   },
+   {
+    "account": "gta",
+    "format": "clip",
+    "title": "Mire napao donatora zbog 2 evra",
+    "hook": "Poslao mu 2€ pa ga Mire odmah izvređao?!",
+    "script": "Gledalac šalje 2 evra uz uvredljivu glasovnu poruku.\nMire prekida igru i ustaje sa stolice.\nBrutalna rasprava i blokiranje korisnika uživo.\nGlasanje na kraju: Ko je u pravu?",
+    "why": "Petty money arguments and rage moments drive TikTok comments and shares."
+   },
+   {
+    "account": "gta",
+    "format": "clip",
+    "title": "Ljatif bacio telefon od 1200 evra",
+    "hook": "Dao 1.200€ za telefon pa ga razbio na lajvu!",
+    "script": "Ljatif se nervira tokom partije.\nBira telefon sa stola i baca ga o pod.\nPrikazuje ekran i shvata šta je uradio.\nKaje se pred celim chatom.",
+    "why": "Purchase regrets and rage destructions match the Genije 12.7k view hook format."
+   },
+   {
+    "account": "balkan2",
+    "format": "clip",
+    "title": "Mire priznao minus od 3000 evra",
+    "hook": "Mire u minusu 3.000€ pred Novu godinu?!",
+    "script": "Mire lista troškove strima na tabli.\nShvata da je u minusu 3.000 evra ovog meseca.\nKrivi moderatore i prekida prenos.\nZavršni ekran: Da li Mire preteruje?",
+    "why": "Concrete debt numbers create strong retention and debate."
+   }
+  ],
+  "agent": "creator",
+  "job": "create",
+  "at": 1798103806,
+  "task": "Write 5 short drama hooks in Serbian latinica for new Mire and Ljatif clips.",
+  "new_proposals": 0
  }
 }
