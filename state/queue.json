@@ -1,5 +1,5 @@
 {
- "updated": 1798125592,
+ "updated": 1798128695,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -237,189 +237,6 @@
    "caption": "Bosanac objasnio šta misli o novim pesmama: 'Tekst smandrljan, borba za život!' 💀 #yugoslovenko #bosanac #muzika",
    "layout": "irl",
    "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261223032352_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_8771.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223032352_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_8771.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223032352_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_8771.mp4",
-   "made_at": 1797996382,
-   "hook": "Genije saznao da je skemovao sam sebe",
-   "title": "Genije otkrio veliku grešku na tajmeru",
-   "caption": "Genije je tek nakon deset dana shvatio da mu je tajmer na subathonu sve računao duplo! Koliko bi vi izdržali da strimujete?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": true
-   }
-  },
-  {
-   "name": "20261223032941_00_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_4023.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223032941_00_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_4023.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223032941_00_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_4023.mp4",
-   "made_at": 1797996648,
-   "hook": "Zašto se Tutz ovoliko iznervirao",
-   "title": "Tutz pobesneo zbog drugog naloga",
-   "caption": "Tutz je izgubio živce na lajvu dok je objašnjavao problem sa nalogom. Da li misliš da je bio u pravu?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "sliko → slikaou"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223032941_01_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_4023.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223032941_01_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_4023.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223032941_01_tutz_01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f_4023.mp4",
-   "made_at": 1797996719,
-   "hook": "Tutz očitao lekciju ekipi",
-   "title": "Tutz objasnio kako se radi posao",
-   "caption": "Tutz gave a passionate speech on stream about doing work properly without shortcuts. What do you think?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223034411_00_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_00_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_00_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
-   "made_at": 1797997558,
-   "hook": "Baka Prase izbacio Marka Jacka",
-   "title": "Baka Prase ponizio Marka Jacka i otkazao mu borbu",
-   "caption": "Baka Prase otkriva kako je Marko Jack tražio posebne uslove za meč i kako ga je odbrusio. Da li biste vi uradili isto?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "sedje → sede",
-     "nene, → ne",
-     "odje. → odle"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223034411_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
-   "made_at": 1797997699,
-   "hook": "Baka Prase pukao brdo para na devojku",
-   "title": "Baka Prase objašnjava kako ga je Magdalena opet prevarila za pare",
-   "caption": "Baka Prase priča koliko je novca potrošio na izlazak i kako ga je Magdalena opet prevarila. Šta vi mislite o ovome?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223034411_03_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_03_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_03_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
-   "made_at": 1797997806,
-   "hook": "Koje borce je Baka Prase upravo potvrdio",
-   "title": "Baka Prase zvanično potvrdio meč Kristijana Golubovića i Vase Bakočevića",
-   "caption": "Baka Prase saopštava ogromne vesti za BFC i potvrđuje mečeve najvećih zvezda Balkana. Ko je vaš favorit?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "Bakočuvić → Vaso Bakočević",
-     "Kristian → Kristijan",
-     "Glubić → Golubović",
-     "Bajice → Bajić",
-     "potvrđaju → potvrđuju"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223034411_04_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_04_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223034411_04_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_0.mp4",
-   "made_at": 1797997923,
-   "hook": "Baka Prase odbrusio borcu koji traži pare",
-   "title": "Baka Prase besan na borca koji traži više para, a gubi mečeve",
-   "caption": "Baka Prase iskreno progovorio o borcima koji gube borbe a traže ogroman novac za BFC. Da li je u pravu?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [
-     "title"
-    ],
-    "examples": [
-     "trajiš → traži",
-     "odkazao → otkazao",
-     "toga → toliko"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223035212_r_reality_7721634329155112231_11.mp4",
-   "streamer": "reality",
-   "thumb": null,
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223035212_r_reality_7721634329155112231_11.mp4",
-   "made_at": 1797997933,
-   "hook": "Rudolf Mijačević pobednik Supertalenta 2026",
-   "title": "Rudolf Mijačević pobednik Supertalenta 2026!",
-   "caption": "Da li je Rudolf zasluženo odneo pobedu u Supertalentu? Pišite nam u komentarima!",
-   "layout": "reality",
-   "duration": 11,
    "check": null
   },
   {
@@ -770,20 +587,6 @@
     ],
     "rejected": null
    }
-  },
-  {
-   "name": "20261223161449_00_reality_7721522821796515111_40.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223161449_00_reality_7721522821796515111_40.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223161449_00_reality_7721522821796515111_40.mp4",
-   "made_at": 1798042489,
-   "hook": "Rudolf Mijačević najavljuje pobedu na Supertalentu",
-   "title": "Rudolf Mijačević: Pobednik Supertalenta 2026?",
-   "caption": "Rudolf Mijačević tvrdi da je osigurao titulu pobednika na Supertalentu. Šta vi mislite o njegovim šansama za pobedu?",
-   "layout": "reality",
-   "duration": 40,
-   "check": null
   },
   {
    "name": "20261223182231_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
@@ -1247,34 +1050,6 @@
     "texts_fixed": [],
     "examples": [
      "Vejev, → vejv"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224131039_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "made_at": 1798117988,
-   "hook": "Da li Marko Jack ima šanse?",
-   "title": "Baka Prase stao u odbranu Marka Jacka",
-   "caption": "Baka Prase objasnio zašto svi potcenjuju Marka Jacka pred meč. Mislite li da Marko ima šanse da pobedi?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 7,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "prevaziće, → prevaziđe",
-     "prevaziće, → prevaziđe",
-     "prevaziće, → prevaziđe",
-     "ludna → luda",
-     "ludija → ludja",
-     "dobi, → dobiti"
     ],
     "rejected": null
    }
