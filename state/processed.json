@@ -1,16 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a23270-20f8-73c0-b1fe-1b12522db8fb",
-      "streamer": "zile",
-      "window": [
-        25901,
-        31301
-      ],
-      "result": "retry:error:400 Client Error: Bad Request for ",
-      "at": "2026-12-02 19:37"
-    },
-    {
       "id": "01a22fea-fcb8-72a7-9bb1-4fdc0738f05b",
       "streamer": "dom",
       "window": [
@@ -1999,6 +1989,16 @@
       ],
       "result": "ok:2",
       "at": "2026-12-24 23:00"
+    },
+    {
+      "id": "01a2a855-6350-7f79-888b-545300dced05",
+      "streamer": "mireoriginal",
+      "window": [
+        15079,
+        20479
+      ],
+      "result": "ok:2",
+      "at": "2026-12-24 23:32"
     }
   ],
   "progress": {
