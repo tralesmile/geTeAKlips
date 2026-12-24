@@ -1,5 +1,5 @@
 {
- "updated": 1798151408,
+ "updated": 1798152467,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1334,6 +1334,27 @@
     "examples": [
      "the → is"
     ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224223021_02_kaicenat_v2967962797_818.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224223021_02_kaicenat_v2967962797_818.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224223021_02_kaicenat_v2967962797_818.mp4",
+   "made_at": 1798151667,
+   "hook": "Why did Kai Cenat scream right here?",
+   "title": "Kai Cenat's chaotic reaction leaves chat speechless",
+   "caption": "Kai Cenat had the craziest reaction during this crazy stream moment. Can you guess what made him scream like this? Let me know below!",
+   "layout": "gameplay",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
     "rejected": null
    }
   }
