@@ -52,10 +52,10 @@
   },
   "designer": {
    "runs": 3,
-   "state": "done",
-   "task": "Adjust hook text box positioning on upcoming thumbnails to avoid overlapping game HUDs and bottom subtitles.",
+   "state": "working",
+   "task": "Review upcoming gta/tiktok clip thumbnails to ensure hook text sits in the 15-30% top zone above game HUD elements.",
    "job": "design",
-   "started_at": 1798020536,
+   "started_at": 1798106936,
    "finished_at": 1798020616,
    "summary": "Adjusting hook text box positioning upwards across all next thumbnails to prevent overlap with game HUDs and subtitles.",
    "last_ok": 1798020616
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798103806,
+ "current": "designer",
+ "updated": 1798106936,
  "done_today": {
   "2026-12-24": [
    "analyst/analyze",
