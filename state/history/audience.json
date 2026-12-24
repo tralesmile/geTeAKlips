@@ -4,10 +4,6 @@
    "metric": "views",
    "points": [
     {
-     "date": "2026-11-24",
-     "value": 40
-    },
-    {
      "date": "2026-11-25",
      "value": 30
     },
@@ -122,10 +118,14 @@
     {
      "date": "2026-12-23",
      "value": 0
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0
     }
    ]
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "default/instagram": {
   "followers": {
@@ -458,20 +458,16 @@
     },
     {
      "date": "2026-12-23",
-     "value": 0.0
+     "value": 306.0
     }
    ]
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "default/tiktok": {
   "timeseries": {
    "metric": "views",
    "points": [
-    {
-     "date": "2026-11-24",
-     "value": 3642
-    },
     {
      "date": "2026-11-25",
      "value": 3591
@@ -582,10 +578,14 @@
     },
     {
      "date": "2026-12-22",
-     "value": 0
+     "value": 3330
     },
     {
      "date": "2026-12-23",
+     "value": 0
+    },
+    {
+     "date": "2026-12-24",
      "value": 0
     }
    ]
@@ -601,104 +601,98 @@
    },
    {
     "hour": "1",
-    "followers_online": 20
+    "followers_online": 21
    },
    {
     "hour": "2",
-    "followers_online": 9
+    "followers_online": 10
    },
    {
     "hour": "3",
-    "followers_online": 6
-   },
-   {
-    "hour": "4",
-    "followers_online": 3
-   },
-   {
-    "hour": "5",
     "followers_online": 7
    },
    {
+    "hour": "4",
+    "followers_online": 5
+   },
+   {
+    "hour": "5",
+    "followers_online": 9
+   },
+   {
     "hour": "6",
-    "followers_online": 12
+    "followers_online": 14
    },
    {
     "hour": "7",
-    "followers_online": 11
+    "followers_online": 14
    },
    {
     "hour": "8",
-    "followers_online": 19
+    "followers_online": 21
    },
    {
     "hour": "9",
-    "followers_online": 26
+    "followers_online": 30
    },
    {
     "hour": "10",
-    "followers_online": 37
+    "followers_online": 41
    },
    {
     "hour": "11",
-    "followers_online": 46
+    "followers_online": 48
    },
    {
     "hour": "12",
-    "followers_online": 31
+    "followers_online": 33
    },
    {
     "hour": "13",
-    "followers_online": 26
+    "followers_online": 27
    },
    {
     "hour": "14",
-    "followers_online": 25
+    "followers_online": 29
    },
    {
     "hour": "15",
-    "followers_online": 22
+    "followers_online": 24
    },
    {
     "hour": "16",
-    "followers_online": 40
+    "followers_online": 44
    },
    {
     "hour": "17",
-    "followers_online": 40
+    "followers_online": 42
    },
    {
     "hour": "18",
-    "followers_online": 39
+    "followers_online": 41
    },
    {
     "hour": "19",
-    "followers_online": 37
+    "followers_online": 38
    },
    {
     "hour": "20",
-    "followers_online": 40
+    "followers_online": 44
    },
    {
     "hour": "21",
-    "followers_online": 48
+    "followers_online": 50
    },
    {
     "hour": "22",
-    "followers_online": 54
+    "followers_online": 55
    },
    {
     "hour": "23",
-    "followers_online": 48
+    "followers_online": 50
    }
   ],
   "followers_daily": [
-   {
-    "date": "2026-11-23",
-    "total": 0,
-    "new": 0,
-    "lost": 0
-   },
    {
     "date": "2026-11-24",
     "total": 0,
@@ -872,22 +866,24 @@
     "total": 0,
     "new": 0,
     "lost": 0
+   },
+   {
+    "date": "2026-12-23",
+    "total": 0,
+    "new": 0,
+    "lost": 0
    }
   ],
   "range": {
-   "start_date": "2026-11-23",
-   "end_date": "2026-12-22"
+   "start_date": "2026-11-24",
+   "end_date": "2026-12-23"
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "kai/tiktok": {
   "timeseries": {
    "metric": "views",
    "points": [
-    {
-     "date": "2026-11-24",
-     "value": 2469
-    },
     {
      "date": "2026-11-25",
      "value": 1968
@@ -998,10 +994,14 @@
     },
     {
      "date": "2026-12-22",
-     "value": 0
+     "value": 1408
     },
     {
      "date": "2026-12-23",
+     "value": 0
+    },
+    {
+     "date": "2026-12-24",
      "value": 0
     }
    ]
@@ -1013,11 +1013,11 @@
   "online_hours": [
    {
     "hour": "0",
-    "followers_online": 32
+    "followers_online": 33
    },
    {
     "hour": "1",
-    "followers_online": 10
+    "followers_online": 11
    },
    {
     "hour": "2",
@@ -1037,84 +1037,78 @@
    },
    {
     "hour": "6",
-    "followers_online": 15
+    "followers_online": 17
    },
    {
     "hour": "7",
-    "followers_online": 22
+    "followers_online": 24
    },
    {
     "hour": "8",
-    "followers_online": 42
+    "followers_online": 44
    },
    {
     "hour": "9",
-    "followers_online": 55
-   },
-   {
-    "hour": "10",
-    "followers_online": 55
-   },
-   {
-    "hour": "11",
-    "followers_online": 55
-   },
-   {
-    "hour": "12",
-    "followers_online": 37
-   },
-   {
-    "hour": "13",
-    "followers_online": 43
-   },
-   {
-    "hour": "14",
-    "followers_online": 55
-   },
-   {
-    "hour": "15",
-    "followers_online": 51
-   },
-   {
-    "hour": "16",
-    "followers_online": 60
-   },
-   {
-    "hour": "17",
-    "followers_online": 57
-   },
-   {
-    "hour": "18",
     "followers_online": 58
    },
    {
-    "hour": "19",
+    "hour": "10",
+    "followers_online": 58
+   },
+   {
+    "hour": "11",
+    "followers_online": 57
+   },
+   {
+    "hour": "12",
+    "followers_online": 38
+   },
+   {
+    "hour": "13",
+    "followers_online": 45
+   },
+   {
+    "hour": "14",
+    "followers_online": 58
+   },
+   {
+    "hour": "15",
+    "followers_online": 56
+   },
+   {
+    "hour": "16",
     "followers_online": 65
+   },
+   {
+    "hour": "17",
+    "followers_online": 60
+   },
+   {
+    "hour": "18",
+    "followers_online": 61
+   },
+   {
+    "hour": "19",
+    "followers_online": 67
    },
    {
     "hour": "20",
-    "followers_online": 65
+    "followers_online": 70
    },
    {
     "hour": "21",
-    "followers_online": 55
+    "followers_online": 58
    },
    {
     "hour": "22",
-    "followers_online": 40
+    "followers_online": 42
    },
    {
     "hour": "23",
-    "followers_online": 37
+    "followers_online": 39
    }
   ],
   "followers_daily": [
-   {
-    "date": "2026-11-23",
-    "total": 0,
-    "new": 0,
-    "lost": 0
-   },
    {
     "date": "2026-11-24",
     "total": 0,
@@ -1288,22 +1282,24 @@
     "total": 0,
     "new": 0,
     "lost": 0
+   },
+   {
+    "date": "2026-12-23",
+    "total": 0,
+    "new": 0,
+    "lost": 0
    }
   ],
   "range": {
-   "start_date": "2026-11-23",
-   "end_date": "2026-12-22"
+   "start_date": "2026-11-24",
+   "end_date": "2026-12-23"
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "kai/youtube": {
   "timeseries": {
    "metric": "views",
    "points": [
-    {
-     "date": "2026-11-24",
-     "value": 0
-    },
     {
      "date": "2026-11-25",
      "value": 0
@@ -1419,10 +1415,14 @@
     {
      "date": "2026-12-23",
      "value": 0
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0
     }
    ]
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "gta/instagram": {
   "timeseries": {
@@ -1542,20 +1542,16 @@
     },
     {
      "date": "2026-12-23",
-     "value": 0.0
+     "value": 4.0
     }
    ]
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "gta/tiktok": {
   "timeseries": {
    "metric": "views",
    "points": [
-    {
-     "date": "2026-11-24",
-     "value": 0
-    },
     {
      "date": "2026-11-25",
      "value": 1
@@ -1666,10 +1662,14 @@
     },
     {
      "date": "2026-12-22",
-     "value": 0
+     "value": 10876
     },
     {
      "date": "2026-12-23",
+     "value": 0
+    },
+    {
+     "date": "2026-12-24",
      "value": 0
     }
    ]
@@ -1681,15 +1681,15 @@
   "online_hours": [
    {
     "hour": "0",
-    "followers_online": 92
+    "followers_online": 97
    },
    {
     "hour": "1",
-    "followers_online": 54
+    "followers_online": 58
    },
    {
     "hour": "2",
-    "followers_online": 35
+    "followers_online": 37
    },
    {
     "hour": "3",
@@ -1697,92 +1697,86 @@
    },
    {
     "hour": "4",
-    "followers_online": 25
+    "followers_online": 27
    },
    {
     "hour": "5",
-    "followers_online": 42
+    "followers_online": 49
    },
    {
     "hour": "6",
-    "followers_online": 87
+    "followers_online": 97
    },
    {
     "hour": "7",
-    "followers_online": 91
+    "followers_online": 100
    },
    {
     "hour": "8",
-    "followers_online": 105
+    "followers_online": 115
    },
    {
     "hour": "9",
-    "followers_online": 124
+    "followers_online": 140
    },
    {
     "hour": "10",
-    "followers_online": 144
+    "followers_online": 158
    },
    {
     "hour": "11",
-    "followers_online": 188
+    "followers_online": 206
    },
    {
     "hour": "12",
-    "followers_online": 192
+    "followers_online": 206
    },
    {
     "hour": "13",
-    "followers_online": 207
+    "followers_online": 225
    },
    {
     "hour": "14",
-    "followers_online": 209
+    "followers_online": 226
    },
    {
     "hour": "15",
-    "followers_online": 185
+    "followers_online": 201
    },
    {
     "hour": "16",
-    "followers_online": 186
+    "followers_online": 202
    },
    {
     "hour": "17",
-    "followers_online": 193
+    "followers_online": 210
    },
    {
     "hour": "18",
-    "followers_online": 197
+    "followers_online": 210
    },
    {
     "hour": "19",
-    "followers_online": 207
+    "followers_online": 225
    },
    {
     "hour": "20",
-    "followers_online": 215
+    "followers_online": 234
    },
    {
     "hour": "21",
-    "followers_online": 204
+    "followers_online": 221
    },
    {
     "hour": "22",
-    "followers_online": 180
+    "followers_online": 196
    },
    {
     "hour": "23",
-    "followers_online": 135
+    "followers_online": 151
    }
   ],
   "followers_daily": [
-   {
-    "date": "2026-11-23",
-    "total": 0,
-    "new": 0,
-    "lost": 0
-   },
    {
     "date": "2026-11-24",
     "total": 0,
@@ -1956,22 +1950,24 @@
     "total": 0,
     "new": 0,
     "lost": 0
+   },
+   {
+    "date": "2026-12-23",
+    "total": 0,
+    "new": 0,
+    "lost": 0
    }
   ],
   "range": {
-   "start_date": "2026-11-23",
-   "end_date": "2026-12-22"
+   "start_date": "2026-11-24",
+   "end_date": "2026-12-23"
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "tips/tiktok": {
   "timeseries": {
    "metric": "views",
    "points": [
-    {
-     "date": "2026-11-24",
-     "value": 0
-    },
     {
      "date": "2026-11-25",
      "value": 0
@@ -2082,10 +2078,14 @@
     },
     {
      "date": "2026-12-22",
-     "value": 0
+     "value": 2851
     },
     {
      "date": "2026-12-23",
+     "value": 0
+    },
+    {
+     "date": "2026-12-24",
      "value": 0
     }
    ]
@@ -2193,12 +2193,6 @@
    }
   ],
   "followers_daily": [
-   {
-    "date": "2026-11-23",
-    "total": 0,
-    "new": 0,
-    "lost": 0
-   },
    {
     "date": "2026-11-24",
     "total": 0,
@@ -2372,13 +2366,19 @@
     "total": 0,
     "new": 0,
     "lost": 0
+   },
+   {
+    "date": "2026-12-23",
+    "total": 0,
+    "new": 0,
+    "lost": 0
    }
   ],
   "range": {
-   "start_date": "2026-11-23",
-   "end_date": "2026-12-22"
+   "start_date": "2026-11-24",
+   "end_date": "2026-12-23"
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "tips/instagram": {
   "followers": {
@@ -2687,20 +2687,16 @@
     },
     {
      "date": "2026-12-23",
-     "value": 0.0
+     "value": 879.0
     }
    ]
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "tips/youtube": {
   "timeseries": {
    "metric": "views",
    "points": [
-    {
-     "date": "2026-11-24",
-     "value": 1
-    },
     {
      "date": "2026-11-25",
      "value": 1
@@ -2816,19 +2812,19 @@
     {
      "date": "2026-12-23",
      "value": 0
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0
     }
    ]
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "dom/tiktok": {
   "timeseries": {
    "metric": "views",
    "points": [
-    {
-     "date": "2026-11-24",
-     "value": 1384
-    },
     {
      "date": "2026-11-25",
      "value": 1277
@@ -2939,10 +2935,14 @@
     },
     {
      "date": "2026-12-22",
-     "value": 0
+     "value": 845
     },
     {
      "date": "2026-12-23",
+     "value": 0
+    },
+    {
+     "date": "2026-12-24",
      "value": 0
     }
    ]
@@ -2954,15 +2954,15 @@
   "online_hours": [
    {
     "hour": "0",
-    "followers_online": 127
+    "followers_online": 128
    },
    {
     "hour": "1",
-    "followers_online": 118
+    "followers_online": 117
    },
    {
     "hour": "2",
-    "followers_online": 98
+    "followers_online": 100
    },
    {
     "hour": "3",
@@ -2974,7 +2974,7 @@
    },
    {
     "hour": "5",
-    "followers_online": 69
+    "followers_online": 70
    },
    {
     "hour": "6",
@@ -2982,7 +2982,7 @@
    },
    {
     "hour": "7",
-    "followers_online": 54
+    "followers_online": 57
    },
    {
     "hour": "8",
@@ -2998,15 +2998,15 @@
    },
    {
     "hour": "11",
-    "followers_online": 62
+    "followers_online": 61
    },
    {
     "hour": "12",
-    "followers_online": 83
+    "followers_online": 79
    },
    {
     "hour": "13",
-    "followers_online": 93
+    "followers_online": 95
    },
    {
     "hour": "14",
@@ -3018,7 +3018,7 @@
    },
    {
     "hour": "16",
-    "followers_online": 115
+    "followers_online": 113
    },
    {
     "hour": "17",
@@ -3034,11 +3034,11 @@
    },
    {
     "hour": "20",
-    "followers_online": 134
+    "followers_online": 135
    },
    {
     "hour": "21",
-    "followers_online": 133
+    "followers_online": 132
    },
    {
     "hour": "22",
@@ -3050,12 +3050,6 @@
    }
   ],
   "followers_daily": [
-   {
-    "date": "2026-11-23",
-    "total": 0,
-    "new": 0,
-    "lost": 0
-   },
    {
     "date": "2026-11-24",
     "total": 0,
@@ -3229,13 +3223,19 @@
     "total": 0,
     "new": 0,
     "lost": 0
+   },
+   {
+    "date": "2026-12-23",
+    "total": 0,
+    "new": 0,
+    "lost": 0
    }
   ],
   "range": {
-   "start_date": "2026-11-23",
-   "end_date": "2026-12-22"
+   "start_date": "2026-11-24",
+   "end_date": "2026-12-23"
   },
-  "updated": 1798013358
+  "updated": 1798073460
  },
  "kai/instagram": {
   "timeseries": {
@@ -3355,10 +3355,10 @@
     },
     {
      "date": "2026-12-23",
-     "value": 0.0
+     "value": 109.0
     }
    ]
   },
-  "updated": 1798013358
+  "updated": 1798073460
  }
 }
