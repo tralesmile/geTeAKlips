@@ -2137,7 +2137,7 @@
   "request_id": "1b89e434a60f4d3595eb0c1ac3fbd5d7",
   "direct": null,
   "likes": 1,
-  "views": 301
+  "views": 303
  },
  {
   "format": "jokes",
@@ -2417,7 +2417,7 @@
   "request_id": "e9bb70d443ef4b0cab4e87d8353619bd",
   "direct": null,
   "likes": 0,
-  "views": 64
+  "views": 68
  },
  {
   "format": "chat",
@@ -2555,7 +2555,7 @@
   "request_id": "36d916d4015c4b1791a2bb4a274223f2",
   "direct": null,
   "likes": 0,
-  "views": 47
+  "views": 51
  },
  {
   "format": "chat",
@@ -2600,6 +2600,6 @@
   "request_id": "5759935f85714251a5509ef3f1a444e9",
   "direct": null,
   "likes": 0,
-  "views": 172
+  "views": 175
  }
 ]
