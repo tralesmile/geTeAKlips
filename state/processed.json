@@ -1,26 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a22e5c-2340-75b3-98e4-aef1cb2e427f",
-      "streamer": "ljatif",
-      "window": [
-        0,
-        2691
-      ],
-      "result": "retry:error:400 Client Error: Bad Request for ",
-      "at": "2026-12-02 16:17"
-    },
-    {
-      "id": "v2946556805",
-      "streamer": "clix",
-      "window": [
-        9325,
-        20125
-      ],
-      "result": "retry:error:400 Client Error: Bad Request for ",
-      "at": "2026-12-02 18:25"
-    },
-    {
       "id": "v2945635510",
       "streamer": "clix",
       "window": [
@@ -1989,6 +1969,36 @@
       ],
       "result": "ok:5",
       "at": "2026-12-24 13:25"
+    },
+    {
+      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+      "streamer": "delic",
+      "window": [
+        43353,
+        48753
+      ],
+      "result": "ok:2",
+      "at": "2026-12-24 14:39"
+    },
+    {
+      "id": "01a2a7db-12d0-7d06-8ab1-ccdd58b90078",
+      "streamer": "lux27",
+      "window": [
+        0,
+        3801
+      ],
+      "result": "ok:0",
+      "at": "2026-12-24 14:43"
+    },
+    {
+      "id": "01a285e7-d9b0-7582-b6bf-72df08173d89",
+      "streamer": "bakaprase",
+      "window": [
+        0,
+        3341
+      ],
+      "result": "ok:5",
+      "at": "2026-12-24 15:15"
     }
   ],
   "progress": {
@@ -2104,7 +2114,8 @@
     "01a2a4a1-a250-783e-a549-d895b3205e99": 3570.0,
     "01a2a2fa-3f98-7b81-8f61-7bc9be5c70de": 43394.0,
     "01a2a3bd-64a0-70b2-9005-95b0b4212fbf": 31881.0,
-    "01a2a2f7-1700-77e6-a17f-ee6de8c81c26": 15485.0
+    "01a2a2f7-1700-77e6-a17f-ee6de8c81c26": 15485.0,
+    "01a2a7db-12d0-7d06-8ab1-ccdd58b90078": 3801.0
   },
   "moments_done": [
     "tw:4107031754",
