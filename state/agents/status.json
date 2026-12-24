@@ -61,14 +61,14 @@
    "last_ok": 1798107179
   },
   "worker": {
-   "runs": 14,
-   "state": "done",
+   "runs": 13,
+   "state": "working",
    "task": "Apply what the owner approved.",
    "job": "apply",
-   "started_at": 1798137059,
-   "finished_at": 1798137178,
-   "last_ok": 1798137178,
-   "summary": "applied 1: Pause dom TikTok until the restriction is checked · 0 waiting for your OK"
+   "started_at": 1798137193,
+   "finished_at": 1798137036,
+   "last_ok": 1798137036,
+   "summary": "handed to Claude 1: Standardize hook banner Y-offset to 22% height in clip renderer · 2 waiting for your OK"
   },
   "claude_strategist": {
    "runs": 1,
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798137178,
+ "current": "worker",
+ "updated": 1798137193,
  "done_today": {
   "2026-12-24": [
    "analyst/analyze",
