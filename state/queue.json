@@ -1,5 +1,5 @@
 {
- "updated": 1798152467,
+ "updated": 1798153784,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1355,6 +1355,57 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224224920_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_20479.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224224920_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_20479.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224224920_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_20479.mp4",
+   "made_at": 1798152944,
+   "hook": "Miretu ukrali auto i traže otkup",
+   "title": "Miretu ukrali Audi pa traže otkup",
+   "caption": "Mire saznao da su mu ukrali Audi i traže otkup da ga vrate! Šta biste vi uradili u ovoj situaciji?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "nijedla → nijedan",
+     "nemao → nema"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224224920_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_20479.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224224920_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_20479.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224224920_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_20479.mp4",
+   "made_at": 1798153185,
+   "hook": "Zašto je policija Miretu oduzela Audi?",
+   "title": "Miretu policija zaplenila Audi zbog krvi",
+   "caption": "Miretu policija zaplenila Audi jer su unutra pronašli tragove krvi! Kako biste se vi izvukli od policije?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Aldi, → Audi,",
+     "zaplenjen → zaplenio",
+     "tucnjave → tuče",
+     "njejaja. → nje.",
+     "ladici → ladi"
+    ],
     "rejected": null
    }
   }
