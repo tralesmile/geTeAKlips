@@ -81,9 +81,9 @@
   },
   "claude_director": {
    "runs": 3,
-   "state": "done",
+   "state": "working",
    "task": "Daily check, fixes and approved builds",
-   "started_at": 1798022506,
+   "started_at": 1798108908,
    "finished_at": 1798022535,
    "last_ok": 1798022535,
    "summary": "Checked workflows (all green), errors (Gemini quota/Claude credit low, YouTube limit on yugo_reality), approved builds. Built ops8653481: skipped slots log a Problem + failed AI call list. Next in line: Groq/Cloudflare backups (needs your Groq key)."
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798107213,
+ "current": "claude_director",
+ "updated": 1798108908,
  "done_today": {
   "2026-12-24": [
    "analyst/analyze",
