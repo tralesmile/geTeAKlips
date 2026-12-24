@@ -1,5 +1,5 @@
 {
- "updated": 1798147159,
+ "updated": 1798151408,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1170,34 +1170,6 @@
     "texts_fixed": [],
     "examples": [
      "TV. → tweaking"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224183806_00_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_00_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_00_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
-   "made_at": 1798137778,
-   "hook": "Dom watched the worst choke ever",
-   "title": "Dom Loses His Mind Over Asteroid Hit",
-   "caption": "Dom watches an insane marble race lead vanish in seconds after a sudden asteroid hit. Who choked harder?",
-   "layout": "wide",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Soles → Souls",
-     "Soles → Souls",
-     "Soles → Souls",
-     "Soles → Souls",
-     "Soles → Souls",
-     "Soles → Souls"
     ],
     "rejected": null
    }
