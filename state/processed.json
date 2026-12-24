@@ -1,16 +1,6 @@
 {
   "processed": [
     {
-      "id": "v2945635510",
-      "streamer": "clix",
-      "window": [
-        7899,
-        18699
-      ],
-      "result": "retry:error:400 Client Error: Bad Request for ",
-      "at": "2026-12-02 19:28"
-    },
-    {
       "id": "01a234f0-7aa8-7c8b-a12c-7206138d751a",
       "streamer": "dom",
       "window": [
@@ -1999,6 +1989,16 @@
       ],
       "result": "ok:5",
       "at": "2026-12-24 15:15"
+    },
+    {
+      "id": "01a2a5da-5518-7506-9dd4-6da571fb1dac",
+      "streamer": "dom",
+      "window": [
+        9258,
+        20058
+      ],
+      "result": "ok:8",
+      "at": "2026-12-24 19:00"
     }
   ],
   "progress": {
@@ -2115,7 +2115,8 @@
     "01a2a2fa-3f98-7b81-8f61-7bc9be5c70de": 43394.0,
     "01a2a3bd-64a0-70b2-9005-95b0b4212fbf": 31881.0,
     "01a2a2f7-1700-77e6-a17f-ee6de8c81c26": 15485.0,
-    "01a2a7db-12d0-7d06-8ab1-ccdd58b90078": 3801.0
+    "01a2a7db-12d0-7d06-8ab1-ccdd58b90078": 3801.0,
+    "01a2a5da-5518-7506-9dd4-6da571fb1dac": 20058.0
   },
   "moments_done": [
     "tw:4107031754",
