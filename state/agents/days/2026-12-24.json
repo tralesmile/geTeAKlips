@@ -261,5 +261,77 @@
   "at": 1798103806,
   "task": "Write 5 short drama hooks in Serbian latinica for new Mire and Ljatif clips.",
   "new_proposals": 0
+ },
+ "designer": {
+  "summary": "Top hook banners sit too low at ~33% on gaming clips or missing entirely; shifting hook text to 20-25% keeps game HUDs and split-screen dividers clean.",
+  "reviews": [
+   {
+    "n": 1,
+    "clip": "20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
+    "score": 7,
+    "thumb": "Move banner up from 33% to the 20-25% chest area of facecam so it clears the game HUD and balance display completely.",
+    "better_hook": "Lux27 izgubio 1.620$ zbog jedne greške?"
+   },
+   {
+    "n": 2,
+    "clip": "20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
+    "score": 4,
+    "thumb": "Top hook banner is completely missing; add the white hook banner at 20-25% above the donation bar.",
+    "better_hook": "Zašto Delić gubi 10.000€ u sekundi?"
+   },
+   {
+    "n": 3,
+    "clip": "20261223182231_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+    "score": 6,
+    "thumb": "Shift banner up from 32% to 22% over Baka's shirt; add exact multiplier 442X to trigger high-roller interest.",
+    "better_hook": "Baka Prase ubo 442X dobitak iz prve!"
+   },
+   {
+    "n": 4,
+    "clip": "20261223161449_00_reality_7721522821796515111_40.mp4",
+    "score": 8,
+    "thumb": "Good 15% top placement above stage action; crop closer to stage center so the judges' desk fills more width.",
+    "better_hook": "Rudolf šokirao žiri: Pobeđujem na Supertalentu!"
+   }
+  ],
+  "style_rules": [
+   "Position hook banner strictly between 20% and 27% video height to prevent clashing with streamer chin or game HUD borders.",
+   "Include exact cash figures or win multipliers in gaming/gambling hooks as high-number hooks dominate Balkan view medians."
+  ],
+  "looked_at": [
+   {
+    "n": 1,
+    "clip": "20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
+    "streamer": "lux27",
+    "hook": "Da li je Lux27 ovde prevaren?",
+    "caption": "Lux27 je shvatio da su pokušali da ga prevare za donaciju i nastao je potpuni haos na lajvu! Ko je ovde u pravu?"
+   },
+   {
+    "n": 2,
+    "clip": "20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
+    "streamer": "delic",
+    "hook": "Zašto Delić ne prihvata poraz",
+    "caption": "Delić je skroz podivljao kada su proglasili pobednika runde u kvizu i nimalo se nije suzdržavao. Šta mislite ko je u pravu?"
+   },
+   {
+    "n": 3,
+    "clip": "20261223182231_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+    "streamer": "bakaprase",
+    "hook": "Baka Prase dobio iz prve",
+    "caption": "Baka Prase je pogodio nemogući dobitak na slotovima iz prvog pokušaja. Da li ste ikada videli ovakvu sreću u uživo prenosu?"
+   },
+   {
+    "n": 4,
+    "clip": "20261223161449_00_reality_7721522821796515111_40.mp4",
+    "streamer": "reality",
+    "hook": "Rudolf Mijačević najavljuje pobedu na Supertalentu",
+    "caption": "Rudolf Mijačević tvrdi da je osigurao titulu pobednika na Supertalentu. Šta vi mislite o njegovim šansama za pobedu?"
+   }
+  ],
+  "agent": "designer",
+  "job": "design",
+  "at": 1798107179,
+  "task": "Review upcoming gta/tiktok clip thumbnails to ensure hook text sits in the 15-30% top zone above game HUD elements.",
+  "new_proposals": 1
  }
 }

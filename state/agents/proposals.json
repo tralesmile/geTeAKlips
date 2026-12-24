@@ -329,5 +329,15 @@
   "why": "Delić's top clip hit 192 views mentioning 'milion dinara', showing numeric stakes boost click-through.",
   "patch": null,
   "status": "pending"
+ },
+ {
+  "id": "des1071790170",
+  "at": 1798107179,
+  "by": "designer",
+  "kind": "build",
+  "title": "Standardize hook banner Y-offset to 22% height in clip renderer",
+  "why": "Current clips place banners inconsistently between 15% and 35%, cutting into webcam borders and game interfaces.",
+  "patch": null,
+  "status": "pending"
  }
 ]

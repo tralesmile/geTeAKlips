@@ -142,77 +142,76 @@
   "new_proposals": 0
  },
  "designer": {
-  "summary": "Adjusting hook text box positioning upwards across all next thumbnails to prevent overlap with game HUDs and subtitles.",
+  "summary": "Top hook banners sit too low at ~33% on gaming clips or missing entirely; shifting hook text to 20-25% keeps game HUDs and split-screen dividers clean.",
   "reviews": [
    {
     "n": 1,
-    "clip": "20261223030517_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_4543.mp4",
-    "score": 8,
-    "thumb": "Move the yellow hook text box higher up, above the game HUD elements.",
-    "better_hook": "Koliko je Ljatif ovdje izgubio živaca?"
+    "clip": "20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
+    "score": 7,
+    "thumb": "Move banner up from 33% to the 20-25% chest area of facecam so it clears the game HUD and balance display completely.",
+    "better_hook": "Lux27 izgubio 1.620$ zbog jedne greške?"
    },
    {
     "n": 2,
-    "clip": "20261223024800_00_kaicenat_v2966107028_9176.mp4",
-    "score": 9,
-    "thumb": "Shift the hook text box up by 40 pixels to clear the bottom caption area.",
-    "better_hook": "Kai Cenat caught off guard at Walmart!"
+    "clip": "20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
+    "score": 4,
+    "thumb": "Top hook banner is completely missing; add the white hook banner at 20-25% above the donation bar.",
+    "better_hook": "Zašto Delić gubi 10.000€ u sekundi?"
    },
    {
     "n": 3,
-    "clip": "20261223020900_00_reality_7721412280419618087_60.mp4",
-    "score": 7,
-    "thumb": "Move the top white hook banner slightly down from the dark upper bezel to avoid clipping.",
-    "better_hook": "Ovo niko nije očekivao u programu"
+    "clip": "20261223182231_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+    "score": 6,
+    "thumb": "Shift banner up from 32% to 22% over Baka's shirt; add exact multiplier 442X to trigger high-roller interest.",
+    "better_hook": "Baka Prase ubo 442X dobitak iz prve!"
    },
    {
     "n": 4,
-    "clip": "20261223015319_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
+    "clip": "20261223161449_00_reality_7721522821796515111_40.mp4",
     "score": 8,
-    "thumb": "Reposition the hook text box between the top Christmas lights and the phone interface.",
-    "better_hook": "Baka Prase poludeo kad je video cifru"
+    "thumb": "Good 15% top placement above stage action; crop closer to stage center so the judges' desk fills more width.",
+    "better_hook": "Rudolf šokirao žiri: Pobeđujem na Supertalentu!"
    }
   ],
   "style_rules": [
-   "Always place hook text boxes in the upper-middle vertical safe zone (y: 15%-30%) to avoid game HUDs, timestamps, and bottom caption overlays.",
-   "Keep Serbian latinica hooks short and curiosity-driven, matching top-performing Ljatif and Baka Prase formats.",
-   "Ensure high contrast between background footage and text box overlays for maximum mobile readability."
+   "Position hook banner strictly between 20% and 27% video height to prevent clashing with streamer chin or game HUD borders.",
+   "Include exact cash figures or win multipliers in gaming/gambling hooks as high-number hooks dominate Balkan view medians."
   ],
   "looked_at": [
    {
     "n": 1,
-    "clip": "20261223030517_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_4543.mp4",
-    "streamer": "ljatif",
-    "hook": "Ljatif se skroz zbunio uživo",
-    "caption": "Ljatif makes a hilarious verbal slip while explaining his morning routine on stream. Did you catch it?"
+    "clip": "20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
+    "streamer": "lux27",
+    "hook": "Da li je Lux27 ovde prevaren?",
+    "caption": "Lux27 je shvatio da su pokušali da ga prevare za donaciju i nastao je potpuni haos na lajvu! Ko je ovde u pravu?"
    },
    {
     "n": 2,
-    "clip": "20261223024800_00_kaicenat_v2966107028_9176.mp4",
-    "streamer": "kaicenat",
-    "hook": "Why did this fan confront Kai Cenat?",
-    "caption": "Kai Cenat gets completely caught off guard when a fan reminds him about crashing his bike at Walmart! Would you say hi?"
+    "clip": "20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
+    "streamer": "delic",
+    "hook": "Zašto Delić ne prihvata poraz",
+    "caption": "Delić je skroz podivljao kada su proglasili pobednika runde u kvizu i nimalo se nije suzdržavao. Šta mislite ko je u pravu?"
    },
    {
     "n": 3,
-    "clip": "20261223020900_00_reality_7721412280419618087_60.mp4",
-    "streamer": "reality",
-    "hook": "Aleksandri uopšte nije bilo prijatno",
-    "caption": "Reakcija Aleksandre u ovoj situaciji govori više od reči. Kako biste vi reagovali na njenom mestu?"
+    "clip": "20261223182231_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
+    "streamer": "bakaprase",
+    "hook": "Baka Prase dobio iz prve",
+    "caption": "Baka Prase je pogodio nemogući dobitak na slotovima iz prvog pokušaja. Da li ste ikada videli ovakvu sreću u uživo prenosu?"
    },
    {
     "n": 4,
-    "clip": "20261223015319_02_bakaprase_01a29fc9-f2f0-7675-b382-da37794302d1_3264.mp4",
-    "streamer": "bakaprase",
-    "hook": "Baka Prase poludeo zbog cene gostovanja",
-    "caption": "Baka Prase je pročitao poruku o ceni gostovanja i žestoko opsovao Kremenka na streamu! Šta mislite ko je u pravu?"
+    "clip": "20261223161449_00_reality_7721522821796515111_40.mp4",
+    "streamer": "reality",
+    "hook": "Rudolf Mijačević najavljuje pobedu na Supertalentu",
+    "caption": "Rudolf Mijačević tvrdi da je osigurao titulu pobednika na Supertalentu. Šta vi mislite o njegovim šansama za pobedu?"
    }
   ],
   "agent": "designer",
   "job": "design",
-  "at": 1798020616,
-  "task": "Adjust hook text box positioning on upcoming thumbnails to avoid overlapping game HUDs and bottom subtitles.",
-  "new_proposals": 0
+  "at": 1798107179,
+  "task": "Review upcoming gta/tiktok clip thumbnails to ensure hook text sits in the 15-30% top zone above game HUD elements.",
+  "new_proposals": 1
  },
  "orchestrator_brief": {
   "headline": "Mire and Ljatif drama clips are the plan today, but the afternoon AI quota block is still not fixed and needs your OK plus a free Groq key.",

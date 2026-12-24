@@ -1198,5 +1198,17 @@
   "agent": "designer",
   "kind": "start",
   "text": "design: Review upcoming gta/tiktok clip thumbnails to ensure hook text sits in the 15-30% top zone above game HUD elements."
+ },
+ {
+  "at": 1798107179,
+  "agent": "designer",
+  "kind": "proposal",
+  "text": "1 new proposal(s) for your OK"
+ },
+ {
+  "at": 1798107179,
+  "agent": "designer",
+  "kind": "done",
+  "text": "Top hook banners sit too low at ~33% on gaming clips or missing entirely; shifting hook text to 20-25% keeps game HUDs and split-screen dividers clean."
  }
 ]

@@ -51,14 +51,14 @@
    "last_ok": 1798103806
   },
   "designer": {
-   "runs": 3,
-   "state": "working",
+   "runs": 4,
+   "state": "done",
    "task": "Review upcoming gta/tiktok clip thumbnails to ensure hook text sits in the 15-30% top zone above game HUD elements.",
    "job": "design",
    "started_at": 1798106936,
-   "finished_at": 1798020616,
-   "summary": "Adjusting hook text box positioning upwards across all next thumbnails to prevent overlap with game HUDs and subtitles.",
-   "last_ok": 1798020616
+   "finished_at": 1798107179,
+   "summary": "Top hook banners sit too low at ~33% on gaming clips or missing entirely; shifting hook text to 20-25% keeps game HUDs and split-screen dividers clean.",
+   "last_ok": 1798107179
   },
   "worker": {
    "runs": 11,
@@ -99,12 +99,13 @@
    "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
   }
  },
- "current": "designer",
- "updated": 1798106936,
+ "current": null,
+ "updated": 1798107179,
  "done_today": {
   "2026-12-24": [
    "analyst/analyze",
    "creator/create",
+   "designer/design",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot",
