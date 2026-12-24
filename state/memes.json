@@ -2600,6 +2600,49 @@
   "request_id": "5759935f85714251a5509ef3f1a444e9",
   "direct": null,
   "likes": 0,
-  "views": 175
+  "views": 172
+ },
+ {
+  "format": "chat",
+  "topic": "odmaranje ociju ispred televizora",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Ko je opet ostavio upaljeno svetlo u hodniku?"
+   },
+   {
+    "from": "Ja",
+    "text": "Nisam ja, tek sam ušao u kuću."
+   },
+   {
+    "from": "Mama",
+    "text": "I televizor u dnevnoj radi a nikog nema unutra."
+   },
+   {
+    "from": "Ćale",
+    "text": "Ne diraj televizor, gledam Dnevnik."
+   },
+   {
+    "from": "Ja",
+    "text": "Ćale, spavaš već dva sata sa daljinskim u ruci."
+   },
+   {
+    "from": "Ćale",
+    "text": "Ne spavam nego odmaram oci i pratim. Ne prebacuj nista."
+   }
+  ],
+  "jokes": [],
+  "caption": "Univerzalna istina svakog balkanskog doma. Da li i vaš ćale ima ugrađen senzor za daljinski čim probate da promenite kanal? 😂📺",
+  "comment": "Koliko puta se vaš ćale probudio u sekundi čim stisnete dugme na daljinskom? 👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798147157,
+  "request_id": "76c6410c1bc4494285ca3553d084b185",
+  "direct": null
  }
 ]

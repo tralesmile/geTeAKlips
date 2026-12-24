@@ -1,5 +1,5 @@
 {
- "updated": 1798143839,
+ "updated": 1798147159,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -646,30 +646,6 @@
    }
   },
   {
-   "name": "20261223222424_00_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
-   "streamer": "lux27",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222424_00_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222424_00_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
-   "made_at": 1798064822,
-   "hook": "Kako je Lux27 ostao bez para?",
-   "title": "Lux27 izgubio sve pare u sekundi",
-   "caption": "Lux27 je upravo izgubio sve pare na streamu i totalno poludeo pred svima! Da li biste vi nastavili da igrate?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "čeo → ceo",
-     "zanimivo → zanimljivo"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
    "streamer": "lux27",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.jpg",
@@ -1005,34 +981,6 @@
      "bif, → beef",
      "razumšu. → razumeš",
      "Imaj → Imali"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224131039_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "made_at": 1798118741,
-   "hook": "Zašto Muđa ne ulaže u klipove?",
-   "title": "Baka Prase bez dlake na jeziku o Muđi",
-   "caption": "Baka Prase otvoreno prokomentarisao zašto Muđa po njemu ne ulaže pare u svoj YouTube sadržaj. Šta mislite o tome?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [
-     "hook",
-     "title",
-     "caption"
-    ],
-    "examples": [
-     "kjerove → kerove",
-     "Ivo, → ovo"
     ],
     "rejected": null
    }
