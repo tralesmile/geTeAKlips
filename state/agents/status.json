@@ -62,10 +62,10 @@
   },
   "worker": {
    "runs": 11,
-   "state": "done",
+   "state": "working",
    "task": "Apply what the owner approved.",
    "job": "apply",
-   "started_at": 1798037907,
+   "started_at": 1798107181,
    "finished_at": 1798037971,
    "last_ok": 1798037971,
    "summary": "applied 1: Shift balkan2 afternoon slot from 17:07 to 16:07; handed to Claude 1: Integrate free Groq fallback for AI text generation · 0 waiting for your OK"
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798107179,
+ "current": "worker",
+ "updated": 1798107181,
  "done_today": {
   "2026-12-24": [
    "analyst/analyze",

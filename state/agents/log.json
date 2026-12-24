@@ -1210,5 +1210,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "Top hook banners sit too low at ~33% on gaming clips or missing entirely; shifting hook text to 20-25% keeps game HUDs and split-screen dividers clean."
+ },
+ {
+  "at": 1798107181,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
