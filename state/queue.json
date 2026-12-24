@@ -1,5 +1,5 @@
 {
- "updated": 1798139923,
+ "updated": 1798143839,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -207,20 +207,6 @@
    "hook": "Kad Viki kritikuje a Karleuša brani svog pulena",
    "title": "Okršaj Viki i Karleuše",
    "caption": "Viki protiv Karleuše: Krajevi su loši vs Krajevi su fenomenalni! 💥 #yugoslovenko #karleusa #viki #dramatizacija",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220153947_19_pink_videoplayback_5327.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153947_19_pink_videoplayback_5327.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153947_19_pink_videoplayback_5327.mp4",
-   "made_at": 1797781237,
-   "hook": "Kad profesor muzičkog dođe u takmičenje",
-   "title": "Profa u Pinkovim zvezdama",
-   "caption": "Karleuša daje nadimak 'Profa' takmičaru koji predaje solfeđo! 🎓🎶 #yugoslovenko #profa #karleusa #muzickaskola",
    "layout": "irl",
    "duration": null,
    "check": null
@@ -704,27 +690,6 @@
      "comment"
     ],
     "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224090601_01_mireoriginal_01a2a2fa-3f98-7b81-8f61-7bc9be5c70de_37994.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224090601_01_mireoriginal_01a2a2fa-3f98-7b81-8f61-7bc9be5c70de_37994.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224090601_01_mireoriginal_01a2a2fa-3f98-7b81-8f61-7bc9be5c70de_37994.mp4",
-   "made_at": 1798103840,
-   "hook": "Mire se totalno pogubio ovde",
-   "title": "Mire pukao živce i napravio haos na lajvu",
-   "caption": "Mire više ne zna šta radi i totalno je izgubio živce tokom gradnje! Ko je ovo ispratio do kraja? 😂",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
     "rejected": null
    }
   },
