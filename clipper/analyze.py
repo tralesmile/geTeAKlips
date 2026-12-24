@@ -134,6 +134,8 @@ def _first_json_array(text):
 
 
 def parse_clips(text, cfg, duration, window_start=0.0):
+    # AI sometimes writes almost-JSON: a comma before } or ], or curly quotes (genije, 24 Dec)
+    text = re.sub(r",\s*([}\]])", r"\1", text.replace("\u201c", '"').replace("\u201d", '"'))
     match = re.search(r"\[.*\]", text, re.S)
     raw = None
     if match:
@@ -147,7 +149,10 @@ def parse_clips(text, cfg, duration, window_start=0.0):
     elif "[" in text and "}" in text:
         # reply cut off (max_tokens): keep the complete items
         body = text[text.index("["): text.rindex("}") + 1]
-        raw = json.loads(body + "]")
+        try:
+            raw = json.loads(body + "]")
+        except ValueError:
+            raw = _first_json_array(body + "]") or []
     else:
         raise ValueError("model did not return a JSON array")
     clips, taken = [], []
