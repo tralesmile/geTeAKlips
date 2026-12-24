@@ -1,5 +1,5 @@
 {
- "updated": 1798071634,
+ "updated": 1798081950,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -251,122 +251,6 @@
    "caption": "Karleuša u svom stilu: 'Gazi pevanje, igraš, izgledaš kao Britni Spirs!' 🔥💃 #yugoslovenko #karleusa #britnespears",
    "layout": "irl",
    "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261222141914_00_kaicenat_v2965099067_14550.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222141914_00_kaicenat_v2965099067_14550.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222141914_00_kaicenat_v2965099067_14550.mp4",
-   "made_at": 1797949228,
-   "hook": "Kai Cenat gets surrounded by police",
-   "title": "Kai Cenat Realizes He Might Be Going To Jail",
-   "caption": "Kai Cenat gets pulled over by five police cars and realizes backup is being called. Do you think someone is going to jail?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "polices → police"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261222142814_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_59553.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222142814_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_59553.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222142814_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_59553.mp4",
-   "made_at": 1797949762,
-   "hook": "Delić ušao u brutalnu raspravu",
-   "title": "Delić i Marko Jack napravili haos oko gilda u WoW-u",
-   "caption": "Delić i Marko Jack su ušli u žestoku raspravu tokom WoW strima oko gilda i prozivanja. Koga vi podržavate?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [
-     "title",
-     "caption"
-    ],
-    "examples": [
-     "vrete. → brate",
-     "pišim → pišem",
-     "vrete. → brate"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261222142814_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_59553.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222142814_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_59553.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222142814_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_59553.mp4",
-   "made_at": 1797949819,
-   "hook": "Zašto je Delić ovoliko vrištao",
-   "title": "Delić poludeo u lajvu zbog greške saigrača",
-   "caption": "Delić nije mogao da zadrži bes tokom igre pa je nastao potpuni haos na strimu. Pogledajte njegovu reakciju!",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 7,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "raznesimo. → raznesemo.",
-     "I → ti",
-     "pitch. → pič.",
-     "pitch? → pič?",
-     "terem. → teren.",
-     "iznesimo. → iznesemo."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261222143616_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_22401.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222143616_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_22401.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222143616_01_ljatif_01a299fe-5e10-7061-90bd-b18f4a95759c_22401.mp4",
-   "made_at": 1797950322,
-   "hook": "Da li je ovo kraj za Ljatifa?",
-   "title": "Ljatif napravio haos pa završio stream",
-   "caption": "Kraj strima i totalni lom! Ljatif se pozdravio sa svima posle ludnice. Jeste li ispratili sve? #ljatif #balkan #streamer #laku_noc",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 3,
-    "texts_fixed": [],
-    "examples": [
-     "Kenya → kraj"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261222144037_00_reality_7721421967563230503_33.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222144037_00_reality_7721421967563230503_33.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261222144037_00_reality_7721421967563230503_33.mp4",
-   "made_at": 1797950437,
-   "hook": "Voditeljka HRT-a izgubila ravnotežu u studiju",
-   "title": "Voditeljka HRT Dnevnika izgubila ravnotežu u studiju!",
-   "caption": "Voditeljka HRT Dnevnika imala je neočekivani trenutak u studiju kada je nakratko izgubila ravnotežu. Kako biste vi reagovali da vam se ovo desi u programu uživo?",
-   "layout": "reality",
-   "duration": 33,
    "check": null
   },
   {
