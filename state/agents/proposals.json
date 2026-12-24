@@ -293,5 +293,21 @@
   "patch": null,
   "status": "noted",
   "done_at": 1798037892
+ },
+ {
+  "id": "ops1033871570",
+  "at": 1798103387,
+  "by": "ops",
+  "kind": "settings",
+  "title": "Pause dom TikTok until the restriction is checked",
+  "why": "TikTok reported a posting restriction on dom, and repeated attempts on a restricted account add nothing. The 7 queued clips stay safe.",
+  "patch": {
+   "profiles": {
+    "dom": {
+     "paused": true
+    }
+   }
+  },
+  "status": "pending"
  }
 ]

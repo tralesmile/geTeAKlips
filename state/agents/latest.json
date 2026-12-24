@@ -18,21 +18,46 @@
   "new_proposals": 0
  },
  "ops": {
-  "health": "good",
-  "summary": "YouTube limit reset confirmed for yugo_reality after 09:00; ready to add free Groq AI fallback.",
+  "health": "warning",
+  "summary": "Dom TikTok is blocked by TikTok itself (owner must check the app). Yugo_reality YouTube can't be confirmed yet: its next slot is 15:07. Kai queue is low at 3 clips.",
   "issues": [
    {
-    "title": "YouTube upload limit on yugo_reality",
-    "cause": "Upload-Post daily API upload limit reached yesterday",
-    "fix": "Limit reset naturally after 09:00 Skopje time; clip is saved in queue for next scheduled slot at 15:07",
+    "title": "Dom TikTok: posting restricted by TikTok",
+    "cause": "TikTok says it has restricted this account from posting. This is on TikTok's side, not a bot bug. The one failed upload was kept in the queue (7 clips waiting). Data is thin: only 1 error in 24h.",
+    "fix": "Open the dom TikTok app and check Account status / Notifications for the restriction reason and end date. Do not try workarounds. The bot's next try is 21:07. If it fails again, leave the account alone until the restriction ends.",
+    "who": "owner"
+   },
+   {
+    "title": "Yugo_reality YouTube: not verified after 09:00",
+    "cause": "The earlier error was Upload-Post's daily YouTube limit, which they said resets after 09:00. The slots are 15:07, 17:07 and 21:07, so no upload has been tried since 09:00. 2 posts went out in 24h, 1 failed, 4 clips are waiting and none were lost.",
+    "fix": "Recheck after the 15:07 slot. If it fails again with the same limit error, the limit is probably shared across our YouTube accounts. Claude should then look at spreading or reducing YouTube uploads.",
+    "who": "bot"
+   },
+   {
+    "title": "Failed job: Check Gemini keys (1 of 4 runs failed)",
+    "cause": "One Gemini key check failed in 24h. Likely a key that is out of quota, expired or temporarily rejected. The log was not given, so I don't know which.",
+    "fix": "Open the run log (run 51439911709) and see which key failed. If the same key fails again, replace it. Don't paste keys anywhere.",
+    "who": "claude"
+   },
+   {
+    "title": "Kai YouTube queue is low (3 clips)",
+    "cause": "The slot posts 2 a day (12:07, 15:07), so 3 clips last about 1.5 days. Kai is our 2nd best account (median 2,606).",
+    "fix": "Fetch more kaicenat clips today so the 12:07 and 15:07 slots don't run empty.",
     "who": "bot"
    }
   ],
-  "failed_jobs": [],
+  "failed_jobs": [
+   {
+    "job": "Check Gemini keys",
+    "failed": 1,
+    "of": 4,
+    "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51439911709"
+   }
+  ],
   "agent": "ops",
   "job": "check",
-  "at": 1798016946,
-  "task": "Verify the YouTube daily limit reset on yugo_reality after 09:00 and integrate the approved free Groq fallback for AI text generation.",
+  "at": 1798103387,
+  "task": "Verify if yugo_reality YouTube uploads cleanly after 09:00 and check the posting restriction error on dom TikTok.",
   "new_proposals": 1
  },
  "analyst": {

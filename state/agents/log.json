@@ -1138,5 +1138,17 @@
   "agent": "ops",
   "kind": "start",
   "text": "check: Verify if yugo_reality YouTube uploads cleanly after 09:00 and check the posting restriction error on dom TikTok."
+ },
+ {
+  "at": 1798103387,
+  "agent": "ops",
+  "kind": "proposal",
+  "text": "1 new proposal(s) for your OK"
+ },
+ {
+  "at": 1798103387,
+  "agent": "ops",
+  "kind": "done",
+  "text": "Dom TikTok is blocked by TikTok itself (owner must check the app). Yugo_reality YouTube can't be confirmed yet: its next slot is 15:07. Kai queue is low at 3 clips."
  }
 ]

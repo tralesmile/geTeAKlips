@@ -11,14 +11,14 @@
    "summary": "gta/tiktok leads with 51,704 views (7d); focus today is Mire/Ljatif drama, checking dom TikTok block, and filling kai queue (3 clips left)."
   },
   "ops": {
-   "runs": 7,
-   "state": "working",
+   "runs": 8,
+   "state": "done",
    "task": "Verify if yugo_reality YouTube uploads cleanly after 09:00 and check the posting restriction error on dom TikTok.",
    "job": "check",
    "started_at": 1798103341,
-   "finished_at": 1798016946,
-   "last_ok": 1798016946,
-   "summary": "YouTube limit reset confirmed for yugo_reality after 09:00; ready to add free Groq AI fallback."
+   "finished_at": 1798103387,
+   "last_ok": 1798103387,
+   "summary": "Dom TikTok is blocked by TikTok itself (owner must check the app). Yugo_reality YouTube can't be confirmed yet: its next slot is 15:07. Kai queue is low at 3 clips."
   },
   "analyst": {
    "runs": 6,
@@ -99,10 +99,11 @@
    "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
   }
  },
- "current": "ops",
- "updated": 1798103341,
+ "current": null,
+ "updated": 1798103387,
  "done_today": {
   "2026-12-24": [
+   "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
   ]
