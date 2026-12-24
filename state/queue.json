@@ -1,5 +1,5 @@
 {
- "updated": 1798110705,
+ "updated": 1798115032,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1300,34 +1300,6 @@
    }
   },
   {
-   "name": "20261224090601_00_mireoriginal_01a2a2fa-3f98-7b81-8f61-7bc9be5c70de_37994.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224090601_00_mireoriginal_01a2a2fa-3f98-7b81-8f61-7bc9be5c70de_37994.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224090601_00_mireoriginal_01a2a2fa-3f98-7b81-8f61-7bc9be5c70de_37994.mp4",
-   "made_at": 1798103446,
-   "hook": "Mire poludeo zbog cene u igrici",
-   "title": "Mire popizdeo kad je video cenu u igrici",
-   "caption": "Mire skroz poludeo i iznervirao se zbog cene usred prenosa! Ko je ovde u pravu? Recite nam u komentarima 👇",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "šlako → slako",
-     "jučer → juče",
-     "platići → platiću",
-     "gijemo → dijemo",
-     "Jeli, → Jel",
-     "dulazim → dolazim"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261224090601_01_mireoriginal_01a2a2fa-3f98-7b81-8f61-7bc9be5c70de_37994.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224090601_01_mireoriginal_01a2a2fa-3f98-7b81-8f61-7bc9be5c70de_37994.jpg",
@@ -1507,6 +1479,123 @@
    "layout": "reality",
    "duration": 60,
    "check": null
+  },
+  {
+   "name": "20261224110504_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224110504_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224110504_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
+   "made_at": 1798110870,
+   "hook": "Ljatif potpuno poludio nakon ove pljačke",
+   "title": "Ljatif poludio na streamu nakon brutalne pljačke",
+   "caption": "Ljatif izgubio živce totalno i napravio haos na streamu. Je li ovo najluđa reakcija ikad? Koji je vama omiljeni momenat?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": true
+   }
+  },
+  {
+   "name": "20261224110504_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224110504_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224110504_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
+   "made_at": 1798111599,
+   "hook": "Ljatif molio za pare pa dobio ovo",
+   "title": "Ljatif šokiran kad je video koliko para je dobio",
+   "caption": "Kad Ljatif ostane bez dinara pa mu ulete sa ogromnom lovom na streamu! Da li biste vi ovo uradili za druga?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [
+     "title"
+    ],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224114526_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224114526_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224114526_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
+   "made_at": 1798113370,
+   "hook": "Tutz traži sliku njenog novog dečka",
+   "title": "Tutz ocenjuje dečka od gledateljke uživo u programu",
+   "caption": "Tutz zahteva od gledateljke da pošalje sliku svog dečka kako bi lično procenio da li je lepši od njega. Da li biste dali Tutz-u da vas proceni?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224114526_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224114526_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224114526_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
+   "made_at": 1798113546,
+   "hook": "Da li se gledateljka stvarno udala?",
+   "title": "Tutz ne može da veruje kakve vesti stižu iz chata",
+   "caption": "Tutz je ostao zatečen kada je u chatu pročitao vesti da se gledateljka udala i da ima dečka. Kako biste vi reagovali na ove vesti?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook"
+    ],
+    "examples": [
+     "pavetka. → pamet, pamet.",
+     "kuć. → kuću."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224120626_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224120626_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224120626_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "made_at": 1798114115,
+   "hook": "Zašto ova igra ubija u po dana?",
+   "title": "Baka Prase skroz odlepio na nove igre u lajvu",
+   "caption": "Baka Prase se totalno pogubio dok je vrteo igrice u lajvu. Koja je vama omiljena? #bakaprase #slot #smesno",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "Če → Ću",
+     "če → u"
+    ],
+    "rejected": null
+   }
   }
  ]
 }
