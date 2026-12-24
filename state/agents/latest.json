@@ -275,100 +275,90 @@
   "new_proposals": 0
  },
  "researcher": {
-  "summary": "Mire rage clips and Ljatif money-curiosity hooks dominate ex-YU engagement; Genije purchase fails show the highest breakout potential (12.1k views).",
+  "summary": "Money questions and purchase regrets dominate top Balkan views (Genije 12.7k, Ljatif 1.4k); focus hooks on exact cash figures and debt drama.",
   "trends": [
    {
-    "trend": "Money disclosure & gambling reactions",
+    "trend": "Streamer income and spending exposes",
     "region": "RS",
     "fits_account": "balkan2",
-    "how": "Clip Ljatif and Delić flexing or losing money using question hooks like 'Koliko je uzeo ovde?' which generated the top 1,355 view post."
+    "how": "Use hooks like 'Koliko je Ljatif uzeo za jedan sat?' or 'Mire otkrio dugove' to trigger curiosity on TikTok."
    },
    {
-    "trend": "Bad vehicle buys & roadside regret",
-    "region": "RS",
+    "trend": "Car purchase regrets and flexes",
+    "region": "HR",
     "fits_account": "gta",
-    "how": "Extract Genije and Mire GTA/IRL car purchase breakdowns, replicating the 12,124 view Lada hit."
-   },
-   {
-    "trend": "Live donation rages & trash talk",
-    "region": "RS",
-    "fits_account": "balkan2",
-    "how": "Highlight Mire's explosive reactions to troll TTS donations and in-game beefs, keeping Mire TikTok views near the 1,600 average."
+    "how": "Follow up Genije's 12.7k Lada hit with hooks like 'Koliko je pukao para na popravku' or comparing streamer car prices."
    }
   ],
   "formats": [
    {
-    "format": "Money Curiosity Hook",
-    "why_it_works": "Analyst data shows hooks asking specific cash amounts ('Koliko je... uzeo?') drove balkan2 best view (1,355).",
+    "format": "Exact Amount Reveal Hook",
+    "why_it_works": "Top hooks on balkan2 ('Koliko je uzeo?') and default ('cifru od milion dinara') prove viewers watch until the exact sum is revealed.",
     "fits_account": "balkan2"
    },
    {
-    "format": "Instant Regret Cut",
-    "why_it_works": "Starts with an overconfident decision and cuts immediately to the failure/rage, driving 12.1k views on gta/tiktok.",
+    "format": "Streamer Receipt Confrontation",
+    "why_it_works": "Capitalises on Mire and Ljatif drama with split screens or 'Ko je u pravu?' over unpaid money or stream donations.",
     "fits_account": "gta"
    }
   ],
   "watch": [
-   "mireoriginal (Kick)",
-   "ljatif (Kick/TikTok)",
-   "genije (YouTube/Kick)",
-   "delic (Kick)",
-   "bakaprase (YouTube)"
+   "Genije (Lada repairs and budget challenges)",
+   "Ljatif (TikTok gifts and earnings disputes)",
+   "Mireoriginal (reactions to Ljatif)",
+   "Baka Prase (clashes with other creators)"
   ],
-  "sources": [
-   "https://trends.google.com/trends/trendingsearches/daily?geo=RS"
-  ],
+  "sources": [],
   "google_trends": {
    "RS": [
-    "aleksandar vučić (100+)",
-    "ракета (200+)",
-    "евро (200+)",
-    "клинт иствуд (1000+)",
-    "адико банка (100+)",
-    "el ninjo (500+)",
-    "влада републике србије (1000+)",
-    "klint istvud (2000+)",
-    "маурисио почетино (100+)",
-    "кошарка (100+)"
+    "александар станојевић (100+)",
+    "никола јокић (500+)",
+    "владе ђуровић (500+)",
+    "нови сад (500+)",
+    "европска комисија (200+)",
+    "жељко обрадовић (200+)",
+    "lakers vs nuggets (2000+)",
+    "хороскоп (2000+)",
+    "кошарка (2000+)",
+    "министарство правде републике србије (2000+)"
    ],
    "MK": [
-    "weather (2000+)",
-    "clint eastwood (500+)",
-    "hava durumu (100+)",
-    "christmas 2026 (1000+)",
-    "inter vs lazio (200+)",
-    "fenerbahçe - 24 erzincanspor (200+)",
-    "european central bank (200+)"
+    "lakers vs nuggets (200+)",
+    "hava durumu (200+)",
+    "пожар (1000+)",
+    "galatasaray - muş 1984 (200+)",
+    "al-ahli vs al-nassr (200+)",
+    "клинт иствуд (500+)"
    ],
    "HR": [
-    "maja šuput (500+)",
-    "nhl (100+)",
-    "hotel (100+)",
-    "eurojackpot (500+)",
-    "ina (200+)",
-    "nk osijek (200+)",
-    "novi list (500+)",
-    "divlje pčele (500+)",
-    "martin baturina (200+)",
-    "rusija (1000+)"
+    "iker almena (200+)",
+    "josip dabro (100+)",
+    "grand theft auto vi (100+)",
+    "fc bayern münchen (100+)",
+    "starlink (100+)",
+    "mješovite borilačke vještine (200+)",
+    "ante šušnjar (200+)",
+    "sve ili ništa (200+)",
+    "dalmacija (100+)",
+    "adriano jagušić (500+)"
    ],
    "US": [
-    "earthquake today (1000+)",
-    "invincible (100+)",
-    "weather tornado warning (10000+)",
-    "weather near me (100+)",
-    "centerpoint outage (500+)",
-    "adria arjona (100+)",
-    "hotel (5000+)",
-    "coach (1000+)",
-    "kim kardashian (200+)",
-    "ibuprofen (200+)"
+    "power outage near me (200+)",
+    "am (200+)",
+    "consumers energy (200+)",
+    "blade (100+)",
+    "perth wildcats (200+)",
+    "las vegas weather (200+)",
+    "friday (200+)",
+    "remodeling (200+)",
+    "nicki minaj (100+)",
+    "isabel may (200+)"
    ]
   },
   "agent": "researcher",
   "job": "research",
-  "at": 1798017078,
-  "task": "Find recent high-drama moments and trending topics from ex-YU streamer live feeds to add to the clip pipeline.",
+  "at": 1798103753,
+  "task": "Find current Balkan streamer drama trends and money-related clip hooks that fit balkan2 and gta slots.",
   "new_proposals": 2
  },
  "creator": {

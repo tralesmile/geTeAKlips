@@ -31,14 +31,14 @@
    "summary": "Ljatif clips on balkan2 reach a 309 view median, trailing gta/tiktok's 592 median, though per-streamer data on gta remains thin."
   },
   "researcher": {
-   "runs": 2,
-   "state": "working",
+   "runs": 3,
+   "state": "done",
    "task": "Find current Balkan streamer drama trends and money-related clip hooks that fit balkan2 and gta slots.",
    "job": "research",
    "started_at": 1798103464,
-   "finished_at": 1798017078,
-   "summary": "Mire rage clips and Ljatif money-curiosity hooks dominate ex-YU engagement; Genije purchase fails show the highest breakout potential (12.1k views).",
-   "last_ok": 1798017078
+   "finished_at": 1798103753,
+   "summary": "Money questions and purchase regrets dominate top Balkan views (Genije 12.7k, Ljatif 1.4k); focus hooks on exact cash figures and debt drama.",
+   "last_ok": 1798103753
   },
   "creator": {
    "runs": 2,
@@ -99,14 +99,15 @@
    "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
   }
  },
- "current": "researcher",
- "updated": 1798103464,
+ "current": null,
+ "updated": 1798103753,
  "done_today": {
   "2026-12-24": [
    "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
-   "reporter/snapshot"
+   "reporter/snapshot",
+   "researcher/research"
   ]
  },
  "fails_today": {
