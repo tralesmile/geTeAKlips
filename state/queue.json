@@ -1,5 +1,5 @@
 {
- "updated": 1798136689,
+ "updated": 1798139923,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1017,32 +1017,6 @@
    }
   },
   {
-   "name": "20261224131039_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "made_at": 1798118269,
-   "hook": "Baka Prase zaboravio da ima Ferari",
-   "title": "Baka Prase zaboravio da je kupio Ferrari",
-   "caption": "Baka Prase ispričao kako je skroz zaboravio da je kupio novog Ferarija u Nemačkoj. Kako biste vi reagovali na ovo?",
-   "layout": "wide",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Vije → Vide",
-     "vije → Vide",
-     "se → ste",
-     "učekali. → dočekali"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261224131039_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
@@ -1283,6 +1257,197 @@
     "texts_fixed": [],
     "examples": [
      "TV. → tweaking"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224183806_00_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_00_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_00_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "made_at": 1798137778,
+   "hook": "Dom watched the worst choke ever",
+   "title": "Dom Loses His Mind Over Asteroid Hit",
+   "caption": "Dom watches an insane marble race lead vanish in seconds after a sudden asteroid hit. Who choked harder?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Soles → Souls",
+     "Soles → Souls",
+     "Soles → Souls",
+     "Soles → Souls",
+     "Soles → Souls",
+     "Soles → Souls"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224183806_01_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_01_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_01_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "made_at": 1798137903,
+   "hook": "Dom got spoiled on GTA 6",
+   "title": "Dom Reacts To GTA 6 Ending Spoilers",
+   "caption": "Dom reacts after getting spoiled on the GTA 6 story ending during the stream. Would you be mad?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Lecari. → Lacy",
+     "Lecari → Lacy"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224183806_02_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_02_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_02_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "made_at": 1798138000,
+   "hook": "Why did Dom roast this setup?",
+   "title": "Dom Roasts A Stranger's DIY Headphone Stand",
+   "caption": "Dom couldn't believe what this guy glued to his desk as a headphone holder. Rate this setup 1-10?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "can. → cans."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224183806_03_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_03_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_03_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "made_at": 1798138139,
+   "hook": "Dom schools Australian girl on food",
+   "title": "Dom Argues American Food With Australian Girl",
+   "caption": "Dom proves that American fast food runs the entire world during a hilarious video call. Who won the debate?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [
+     "Chick → Chick-fil-A"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224183806_04_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_04_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_04_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "made_at": 1798138346,
+   "hook": "Dom finds the funniest pause frame",
+   "title": "Dom Cries Laughing At Wrestling Crowd Freeze Frame",
+   "caption": "Dom pauses the wrestling broadcast and spots his friend looking crazy in the crowd. How bad was that face?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224183806_05_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_05_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_05_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "made_at": 1798138492,
+   "hook": "Why is Dom yelling at Beast?",
+   "title": "Dom Flames His 35-Year-Old Friend On Call",
+   "caption": "Dom calls out his friend Beast for begging teenagers in stream chat for Cash App money. Was Dom right?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Images → Beast"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224183806_06_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_06_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_06_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "made_at": 1798138613,
+   "hook": "How did Souls win this race?",
+   "title": "Dom Reacts To Insane Marble Comeback Win",
+   "caption": "Dom commentates an impossible 1v1 comeback at 94% in Marbles on Stream. Best race finish ever?",
+   "layout": "gameplay",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Soles → Souls",
+     "Soles → Souls",
+     "Soles → Souls",
+     "Soles. → Souls"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224183806_07_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_07_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_07_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+   "made_at": 1798138832,
+   "hook": "Dom trolls stranger who recognized him",
+   "title": "Dom Trolls A Stranger On Video Chat",
+   "caption": "Dom runs into a fan who recognizes him and decides to give the most unhinged fake name. Did he believe him?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "the → is"
     ],
     "rejected": null
    }
