@@ -1162,5 +1162,11 @@
   "agent": "analyst",
   "kind": "done",
   "text": "Ljatif clips on balkan2 reach a 309 view median, trailing gta/tiktok's 592 median, though per-streamer data on gta remains thin."
+ },
+ {
+  "at": 1798103464,
+  "agent": "researcher",
+  "kind": "start",
+  "text": "research: Find current Balkan streamer drama trends and money-related clip hooks that fit balkan2 and gta slots."
  }
 ]
