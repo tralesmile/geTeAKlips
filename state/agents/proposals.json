@@ -165,7 +165,9 @@
   "title": "Free AI backups: Groq + Cloudflare Workers AI behind Gemini",
   "why": "Gemini quota ran out 5-9x an hour on bad days. Groq (~1,000 requests/day, needs your free key from console.groq.com saved in Clip Studio) + Cloudflare Workers AI (10,000 neurons/day, account we already have). Serbian text stays on Gemini. Details: FUTURE_PLAN.md step 0.5.",
   "patch": null,
-  "status": "approved"
+  "status": "done",
+  "done_at": 1798108955,
+  "result": "Groq free backup added to llm.py (gemini, groq, claude). Needs GROQ_API_KEY secret. Cloudflare Workers AI part still to do."
  },
  {
   "id": "ops9305680440",
@@ -238,7 +240,9 @@
   "title": "Integrate free Groq fallback for AI text generation",
   "why": "Prevents afternoon post blocks when primary AI provider hits free quota limits",
   "patch": null,
-  "status": "approved"
+  "status": "done",
+  "done_at": 1798108956,
+  "result": "Same as the Groq backup built today (llm.py)."
  },
  {
   "id": "ana169696900",

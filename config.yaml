@@ -407,9 +407,10 @@ youtube_compilations:
   # Clix & Dom Top 3 stopped 9 Dec (0 views)
 
 # AI for picking moments, hooks, memes and tips (clipper/llm.py). Gemini's free
-# tier first; Claude only if Gemini fails or has no key (GEMINI_API_KEY secret).
+# tier first; then Groq (free, key GROQ_API_KEY, text only); Claude last (paid).
 llm:
-  order: [gemini, claude]
+  order: [gemini, groq, claude]
+  groq_model: openai/gpt-oss-120b
 
 # Re-post winners (clipper/recycle.py, runs with make-clips): a clip with this many
 # views goes to the other accounts that post the same streamer.

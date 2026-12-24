@@ -770,7 +770,7 @@ views.setup = () => {
     <p class="muted small">Times, platforms, pause and approval are in <a href="#schedule">Schedule</a>; direct posting per platform in <a href="#accounts">Accounts</a>.</p></div></section>
 
   <section><h2>AI</h2><div class="panel grid3">
-    <label class="field"><span>Order to try</span><select onchange="setCfg('llm.order', this.value.split(','))">${["gemini,claude", "gemini", "claude,gemini"].map(o => `<option ${String(llm.order || ["gemini", "claude"]) === o ? "selected" : ""} value="${o}">${o.replace(",", " → ")}</option>`).join("")}</select></label>
+    <label class="field"><span>Order to try</span><select onchange="setCfg('llm.order', this.value.split(','))">${["gemini,groq,claude", "gemini,claude", "gemini", "claude,gemini"].map(o => `<option ${String(llm.order || ["gemini", "groq", "claude"]) === o ? "selected" : ""} value="${o}">${o.replace(",", " → ")}</option>`).join("")}</select></label>
     <label class="field" style="grid-column:span 2"><span>Gemini models, best first</span><input value="${esc((llm.gemini_models || ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]).join(", "))}" onchange="setCfg('llm.gemini_models', this.value.split(',').map(x=>x.trim()).filter(Boolean))"><em>Change these when Google releases new models.</em></label>
   </div></section>
 

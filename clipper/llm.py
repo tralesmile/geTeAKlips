@@ -1,6 +1,6 @@
-"""One place for every AI call: Gemini (free tier) first, Claude as the fallback.
+"""One place for every AI call: Gemini (free tier) first, then Groq (free), then Claude.
 
-Order comes from config `llm.order` (default: gemini, then claude). A provider is
+Order comes from config `llm.order` (default: gemini, groq, claude). A provider is
 skipped when its key is missing; if one fails (no credit, rate limit, outage),
 the next one is tried, so the bot keeps posting when one of them runs out.
 """
@@ -10,6 +10,7 @@ import time
 
 import requests
 
+GROQ_MODEL = "openai/gpt-oss-120b"
 GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
 
 
@@ -114,11 +115,34 @@ def _claude(prompt, max_tokens, search, cfg, images=None):
                                "content-type": "application/json"},
                       json=body, timeout=300)
     if r.status_code >= 400:
-        raise LLMError(f"Claude {r.status_code}: {r.text[:200]}")
+        raise LLMError(f"Claude {r.status_code}: {r.text[:400]}")
     return "".join(b.get("text", "") for b in r.json().get("content", []) if b.get("type") == "text")
 
 
-PROVIDERS = {"gemini": _gemini, "claude": _claude}
+def _groq(prompt, max_tokens, search, cfg, images=None):
+    """Free backup (console.groq.com, key in GROQ_API_KEY). Text only: no pictures and no live web
+    search (an answer without the search would be made up), so those calls skip to the next provider."""
+    key = (os.environ.get("GROQ_API_KEY") or "").strip()
+    if not key:
+        raise LLMError("no GROQ_API_KEY")
+    if images or search:
+        raise LLMError("Groq has no pictures or web search")
+    model = (cfg.get("llm") or {}).get("groq_model") or GROQ_MODEL
+    r = requests.post("https://api.groq.com/openai/v1/chat/completions",
+                      headers={"Authorization": f"Bearer {key}", "content-type": "application/json"},
+                      json={"model": model, "temperature": 0.8,
+                            "max_completion_tokens": min(max(max_tokens, 4096), 16000),
+                            "messages": [{"role": "user", "content": prompt}]}, timeout=120)
+    if r.status_code >= 400:
+        raise LLMError(f"Groq {r.status_code}: {r.text[:400]}")
+    choices = r.json().get("choices") or []
+    text = ((choices[0].get("message") or {}).get("content") or "") if choices else ""
+    if not text.strip():
+        raise LLMError("Groq: empty reply")
+    return text
+
+
+PROVIDERS = {"gemini": _gemini, "groq": _groq, "claude": _claude}
 
 
 def _note_failed_job(prompt):
@@ -149,7 +173,7 @@ def _note_failed_job(prompt):
 def complete(cfg, prompt, max_tokens=12000, search=0, images=None):
     """Text reply to `prompt`. `search` > 0 lets the model use live web search.
     `images` = [(mime type, bytes), ...] lets the model look at pictures."""
-    order = (cfg.get("llm") or {}).get("order") or ["gemini", "claude"]
+    order = (cfg.get("llm") or {}).get("order") or ["gemini", "groq", "claude"]
     errors = []
     for name in order:
         try:
@@ -158,7 +182,7 @@ def complete(cfg, prompt, max_tokens=12000, search=0, images=None):
                 print(f"[llm] used {name} after: {' | '.join(errors)}", file=sys.stderr)
             return text
         except (LLMError, requests.RequestException) as e:
-            errors.append(f"{name}: {str(e)[:200]}")
+            errors.append(f"{name}: {str(e)[:400]}")
     from .common import log_error
     log_error("ai", "all AI providers failed: " + " | ".join(errors))
     _note_failed_job(prompt)
