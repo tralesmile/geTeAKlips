@@ -21,14 +21,14 @@
    "summary": "3 errors in 24h: JSON parse crash on Genije, 8 min yt-dlp timeout on Kai Cenat, and yugo_reality queue is empty."
   },
   "analyst": {
-   "runs": 7,
-   "state": "working",
+   "runs": 8,
+   "state": "done",
    "task": "Compare Mire and Ljatif clip medians on gta/tiktok (median 596) versus balkan2/tiktok (median 307) to see which hooks hit higher views.",
    "job": "analyze",
    "started_at": 1798189759,
-   "finished_at": 1798103462,
-   "last_ok": 1798103462,
-   "summary": "Ljatif clips on balkan2 reach a 309 view median, trailing gta/tiktok's 592 median, though per-streamer data on gta remains thin."
+   "finished_at": 1798189840,
+   "last_ok": 1798189840,
+   "summary": "Comparison of Mire/Ljatif clips on gta/tiktok vs balkan2/tiktok shows gta hits nearly double the median views."
   },
   "researcher": {
    "runs": 3,
@@ -99,10 +99,11 @@
    "summary": "saved today's numbers: 12 accounts, 2,613 followers in total, queue 55; 0 alert(s) sent"
   }
  },
- "current": "analyst",
- "updated": 1798189759,
+ "current": null,
+ "updated": 1798189840,
  "done_today": {
   "2026-12-25": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
