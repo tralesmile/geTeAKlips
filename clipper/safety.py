@@ -34,7 +34,9 @@ plates, nudity, gore, another platform's logo or watermark. Only areas visible i
 a bit larger than the thing itself. Ordinary game HUD, chat, names and faces are NOT blurred. Nothing: [].
 
 skip: true only if the clip itself cannot be posted even with blur: sexual content, real violence or gore,
-drug use, a child at risk, self-harm."""
+drug use, a child at risk, self-harm, OR the clip is mainly online casino / slots / roulette / betting play
+(TikTok does not recommend gambling content; these posts get ~0 views). A casino sponsor panel at the side of
+a normal chat or game clip is NOT a reason to skip: blur it."""
 
 
 def check(video, seconds, cfg):

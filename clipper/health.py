@@ -13,6 +13,24 @@ from .common import load_state, queue_assets, run
 HOURS = 13
 
 
+def low_slots():
+    """Clip slots with less than one day of clips waiting (owner, 25 Dec: a missed day costs 80-95% of views)."""
+    try:
+        from .common import clip_streamer, load_config
+        from .post import profiles
+        names = [a["name"] for a in queue_assets() if a["name"].endswith(".mp4")]
+        out = []
+        for prof, acct in profiles(load_config()).items():
+            if acct["kind"] != "clips" or not acct["streamers"] or not acct["times"]:
+                continue
+            have = sum(1 for n in names if clip_streamer(n) in acct["streamers"])
+            if have < len(acct["times"]):
+                out.append(f"⚠️ {prof}: only {have} clip(s) waiting for {len(acct['times'])} posts a day")
+        return out
+    except Exception as e:      # the report must still go out
+        return [f"⚠️ queue check failed: {e}"]
+
+
 def recent_runs(repo, since):
     out = run(["gh", "api", f"repos/{repo}/actions/runs?per_page=100&created=>={since}"],
               capture=True, check=False)
@@ -66,6 +84,7 @@ def main():
     problems += [f"⚠️ {e}" for e in errors]
     if queued == 0:
         problems.append("⚠️ Queue is empty: nothing left to post")
+    problems += low_slots()
     if not runs:
         problems.append("⚠️ No workflow ran in the last 13h (are Actions enabled?)")
 

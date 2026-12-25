@@ -107,9 +107,9 @@ suggests the step, the owner approves it in Clip Studio.
 | carczarr TikTok | `balkan2`, `carczarr_baka` | same Serbian streamers **+** Baka Prase |
 | carczarr Instagram | `carczarr_story`, `carczarr_auto` | animated Balkan stories + car videos |
 | MaloGaze YouTube | `kai` | Kai Cenat clips |
-| MaloGaze TikTok | `malogaze_whatif`, `malogaze_aita`, `malogaze_wyr` | What if, animated stories, would you rather |
+| MaloGaze TikTok | `malogaze_whatif`, `malogaze_wyr` (`malogaze_aita` paused 25 Dec) | What if, would you rather |
 | yugoslovenko Instagram | `tips` (memes), `yugo_toons` | memes + animated vicevi & priče |
-| @tipsterko Instagram | `gtatips` | football tips |
+| @tipsterko Instagram | `gtatips` | football tips (paused 25 Dec, growth plan step 8) |
 | MaliGangster TikTok | `maligangster` | Pinkove Zvezde |
 | Reality YouTube | `yugo_reality` | reality clips |
 | Biciklom TikTok | `dom` | Dom + Clix |

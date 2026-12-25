@@ -51,14 +51,14 @@ A **slot** (also called *profile* in code) is one posting account/role. Defined 
 | `tips` | yugoslovenko memes | original memes (`kind: memes`) | Instagram | `tips` | 13:07 16:07 18:07 22:07 |
 | `pink` | yugoslovenko Reels | Pinkove Zvezde / Balkan clips. **Paused 20 Dec**: yugoslovenko only posts original memes and toons | Instagram | `tips` | – |
 | `maligangster` | MaliGangster TikTok | Pinkove Zvezde only, cut from `pink-inbox` episodes (shares them with `pink`); fully automatic; own `hashtags` | TikTok | `tips` | 15:07 18:07 21:07 (+ the same clip to plavimikimaus Instagram, `mirror`) |
-| `gtatips` | @tipsterko | football tips (`kind: betting`) | Instagram | `gta` | 13:07 16:07 19:07 |
+| `gtatips` | @tipsterko | football tips (`kind: betting`) | Instagram | `gta` | 13:07 16:07 19:07 (**paused 25 Dec**: reach dead) |
 | `carczarr_quiz` | carczarr YouTube | football quiz "Pogodi igrača" (`kind: quiz`, sr) | YouTube | `default` | – (**paused 20 Dec**) |
 | `carczarr_story` | carczarr IG | animated Balkan story (`kind: toon`, series `prica`) | Instagram | `default` | 13:07 18:07 |
 | `carczarr_auto` | carczarr IG | animated car videos in Serbian (`toon`/`auto`) | Instagram | `default` | 23:07 |
 | `carczarr_stabi` | carczarr YouTube | "Šta bi bilo kad bi…" (`toon`/`stabi`) | YouTube | `default` | – (**paused 20 Dec**) |
 | `yugo_toons` | yugoslovenko | animated vicevi + priče, recurring characters (`toon`/`vic`,`prica`) | Instagram | `tips` | 14:07 19:07 23:07 |
 | `malogaze_whatif` | MaloGaze | "What if…?" (`toon`/`whatif`, en), main genre there | TikTok | `kai` | 18:07 01:07 |
-| `malogaze_aita` | MaloGaze | animated "Am I wrong?" stories (`toon`/`aita`, en) | TikTok | `kai` | 20:07 |
+| `malogaze_aita` | MaloGaze | animated "Am I wrong?" stories (`toon`/`aita`, en) | TikTok | `kai` | 20:07 (**paused 25 Dec**: weakest format) |
 | `malogaze_wyr` | MaloGaze | "Would you rather" (`kind: wyr`, en) | TikTok | `kai` | 23:07 |
 
 Posting runs only happen 13:07–03:07 Skopje (post.yml cron), so slot times must be in that range.
@@ -621,3 +621,9 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   skipped because of one stray comma.
 - 25 Dec: Claude Director: AI error reasons are now the short API message (e.g. "credit balance is too low") instead of a cut-off JSON; checked that posting never uses AI (proposal ops9305680440).
 - 25 Dec: research report "Views and followers growth plan" saved in `research/` (own-data diagnosis per account + plan).
+- 25 Dec: growth plan switched on (owner: "i agree with all"): @marlog2 (`gta` slot) gives ~3 of 4 posts to its winners
+  Ljatif, Genije, Zile (`favor:` key, `post.pick_clip`), Ljatif/Genije queue 5; no casino-centred clips anywhere
+  (clip-finding prompt + safety skip; sponsor panels still only blurred); @tipsterko and MaloGaze AITA paused (studio.json);
+  yugoslovenko joke carousel only Wed + Sat; repeated AI titles blocked (`formats.unique_title`); reports judge by
+  median and "% above the account's median", real comments without our own (`analysis.py`); posts tagged
+  `edit_style`; health report warns when a clip slot has less than a day of clips waiting.

@@ -325,9 +325,19 @@ def make_quiz(cfg, acct, folder, state):
     parts.append(segment(quiz_card(theme, q, 3, "outro", handle), a, d + 0.8, folder / "o.mp4"))
     out = concat(parts, folder / "quiz.mp4")
     state.setdefault("quiz_used", []).append(q["answer"])
-    title = q.get("title") or "Pogodi igrača iz 3 traga!"
+    title = unique_title(state, q.get("title"), f"Pogodi igrača iz 3 traga #{len(state.get('titles_used', [])) + 1}")
     return out, {"title": title, "caption": f"{q.get('caption', '')}\n{q.get('hashtags', '#fudbal #kviz')}".strip(),
                  "hook": title, "comment": "Koji trag te je odao? 👇", "category": "17", "topic": q["answer"]}
+
+
+def unique_title(state, title, fallback):
+    """Never repeat a title (owner, 25 Dec: "The Hardest Would You Rather Ever" went out 3 times)."""
+    used = state.setdefault("titles_used", [])
+    if not title or title.lower() in (u.lower() for u in used):
+        title = fallback
+    used.append(title)
+    del used[:-200]
+    return title
 
 
 def make_wyr(cfg, acct, folder, state):
@@ -349,7 +359,7 @@ def make_wyr(cfg, acct, folder, state):
                          folder / "o.mp4"))
     out = concat(parts, folder / "wyr.mp4")
     state.setdefault("wyr_used", []).extend(f"{x} / {y}" for x, y in rounds)
-    title = w.get("title") or "Would you rather...?"
+    title = unique_title(state, w.get("title"), f"Would you rather {rounds[0][0]}?"[:70])
     return out, {"title": title, "caption": f"{w.get('caption', '')}\n{w.get('hashtags', '#wouldyourather')}".strip(),
                  "hook": title, "comment": "Drop your 3 picks 👇 (e.g. red, blue, red)", "category": "24",
                  "topic": rounds[0][0]}

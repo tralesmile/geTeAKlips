@@ -111,7 +111,7 @@ streamers:
     credit: "Ljatif"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
+    queue_target: 5            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -144,7 +144,7 @@ streamers:
     credit: "Genije"
     language: sr
     whisper_model: base        # fast transcript of the stream; captions use small
-    queue_target: 3            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
+    queue_target: 5            # feeds @marlog2 + carczarr TikTok + yugoslovenko Reels
     focus: "(any game, IRL or just chatting)"
     tag: ""
     tags: "#balkan #srbija #kick #strim #smesno #viral"
@@ -180,8 +180,8 @@ streamers:
     queue_target: 12           # 23 Dec: Baka now feeds carczarr TikTok (2/day) + yugomemi Instagram (4/day)
     clips_per_vod: 5
     look_back_vods: 5
-    skip_gambling: false       # 21 Dec (owner): casino content is allowed. true = no casino clips (gambling.py)
-    focus: "(any part: just chatting, IRL, stories, arguments, casino wins, losses and reactions. STRONGLY
+    skip_gambling: false       # 21 Dec: casino allowed; 25 Dec (owner): no casino-centred clips (AI prompt + safety skip), sponsor panel blurred. true = no casino clips (gambling.py)
+    focus: "(any part: just chatting, IRL, stories, arguments, money stories and reactions; NO casino/slots play (owner, 25 Dec). STRONGLY
       prefer moments with Marko Jack in the room or talking, the owner's favourite)"
     tag: ""
     tags: "#bakaprase #balkan #srbija #kick #smesno"
@@ -260,6 +260,7 @@ posting:
       # TikTok restricted this new account for posting too much (until Nov 30);
       # restart gently with 2/day
       times: ["13:07", "16:07", "19:07", "22:07"]   # 4/day since 9 Dec (5,900 avg, 40K hit)
+      favor: [ljatif, genije, zile]   # 25 Dec (owner): the winners get ~3 of 4 posts (3.6x / 2.2x / 1.2x median)
     tips:                          # Yugoslovenko: original Serbian memes (no clips)
       kind: memes
       platforms: [instagram]
@@ -366,7 +367,7 @@ memes:
   slots: {"13:07": relatable, "16:07": vicevi, "18:07": relatable, "22:07": relatable}   # 14 Dec: relatable is the steady one; 1 carousel a day
   story: true            # also put each meme in the Instagram Story
   reels: true            # post memes as short Reels (chat reveal / zoom / joke by joke)
-  vicevi_days: [0, 1, 2, 3, 4, 5, 6]   # vicevi carousel every day at 16:07 (test from 14 Dec)
+  vicevi_days: [2, 5]   # 25 Dec (owner): jokes only Wed + Sat; the other days relatable memes
 
 # Football tips page (Instagram of Upload-Post profile "gta"): 3 tips a day from
 # today's real fixtures (Claude web search), short analysis, yesterday's record.

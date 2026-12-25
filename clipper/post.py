@@ -4,6 +4,7 @@ Run by .github/workflows/post.yml a few times a day.
 """
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -79,6 +80,7 @@ def log_post(name, meta, resp, platforms, profile=None, user=None, extra_links=N
                     {"instagram": "Instagram", "youtube": "YouTube"}.get(k, k): v
                     for k, v in (extra_links or {}).items() if v})})
     log[-1].update(extra or {})
+    log[-1]["edit_style"] = bool(meta.get("style"))     # new edits (24 Dec) on/off, to judge them later
     POSTS_LOG.write_text(json.dumps(log[-400:], indent=1))
 
 
@@ -211,9 +213,16 @@ def _layouts():
         return {}
 
 
-def pick_clip(clips, names, last=None, priority=()):
+def pick_clip(clips, names, last=None, priority=(), favor=()):
     """Take turns between this account's streamers; post each one's newest clip.
-    Streamers in `priority` (e.g. Pinkove Zvezde) always go first when they have one."""
+    Streamers in `priority` (e.g. Pinkove Zvezde) always go first when they have one.
+    Streamers in `favor` (the account's winners) get about 3 of every 4 posts (owner, 25 Dec)."""
+    fav = [n for n in names if n in favor and any(clip_streamer(c) == n for c in clips)]
+    if fav and (last not in fav or random.random() < 0.75):
+        names = fav
+    elif fav:   # the 1 in 4 for the others: a random one of them, so each still gets a turn
+        names = [n for n in names if n not in favor and any(clip_streamer(c) == n for c in clips)] or names
+        last = random.choice(names)
     for who in priority:
         mine = [c for c in clips if clip_streamer(c) == who]
         if mine:
@@ -514,7 +523,7 @@ def post_one(profile, acct, cfg, assets, turns):
         ok = set((cfg.get("studio") or {}).get("approved") or [])
         clips = [c for c in clips if c in ok]
     name = pick_clip(clips, acct["streamers"], turns.get(profile, {}).get("last"),
-                     acct.get("priority", []))
+                     acct.get("priority", []), acct.get("favor", []))
     wanted = os.environ.get("POST_CLIP", "").strip()   # "Post now" from Clip Studio
     if wanted and wanted in clips:
         name = wanted

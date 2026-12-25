@@ -5,6 +5,7 @@ state/reports/index.json for Clip Studio's Insights tab, and pushes a short
 summary to the phone (ntfy).
 """
 import collections
+import statistics
 import json
 import os
 import time
@@ -34,14 +35,23 @@ def rows(posts, since, until):
 
 
 def agg(items, key):
-    d = collections.defaultdict(lambda: [0, 0, 0])
+    """Per group: posts, total views, MEDIAN views (one viral post can't swing it, owner 25 Dec), the share of
+    posts above their own account's median ("hit rate"), likes. "avg" is kept for old readers."""
+    items = list(items)
+    acc = collections.defaultdict(list)
+    for p, pl, v, l in items:
+        acc[f"{p.get('profile') or p['streamer']}/{pl}"].append(v)
+    normal = {k: statistics.median(v) for k, v in acc.items()}
+    d = collections.defaultdict(lambda: [[], 0, 0])
     for p, pl, v, l in items:
         k = key(p, pl)
-        d[k][0] += 1
-        d[k][1] += v
+        d[k][0].append(v)
         d[k][2] += l
-    return {k: {"posts": n, "views": v, "avg": round(v / n) if n else 0, "likes": l}
-            for k, (n, v, l) in sorted(d.items(), key=lambda kv: -kv[1][1])}
+        d[k][1] += v > normal[f"{p.get('profile') or p['streamer']}/{pl}"]
+    return {k: {"posts": len(vs), "views": sum(vs), "median": round(statistics.median(vs)),
+                "above_account_median": f"{round(100 * up / len(vs))}%", "avg": round(sum(vs) / len(vs)),
+                "likes": l}
+            for k, (vs, up, l) in sorted(d.items(), key=lambda kv: -statistics.median(kv[1][0]))}
 
 
 def summary(cfg):
@@ -66,7 +76,13 @@ def summary(cfg):
     fm = collections.defaultdict(list)
     for m in memes:
         fm[m.get("format")].append(m["views"])
-    out["memes_by_format"] = {k: {"n": len(v), "avg": round(sum(v) / len(v))} for k, v in fm.items()}
+    out["memes_by_format"] = {k: {"n": len(v), "median": round(statistics.median(v)), "avg": round(sum(v) / len(v))}
+                              for k, v in fm.items()}
+    # real comments: our own first comment is subtracted (66% of posts show exactly 1 = only ours)
+    real = [max(0, ((x or {}).get("comments") or 0) - (1 if p.get("hook") else 0))
+            for p in stats if now - 7 * DAY <= p.get("posted_at", 0) for x in (p.get("per_platform") or {}).values()]
+    out["real_comments_7d"] = {"total": sum(real), "posts_with_any": sum(1 for c in real if c)}
+    out["note"] = "Judge by median and above_account_median, never by avg (one viral post swings it)."
     tips = [t for t in load("state/betting.json", {"tips": []})["tips"] if t.get("won") in (True, False)][-21:]
     out["tips_last_21"] = {"won": sum(1 for t in tips if t["won"]), "settled": len(tips),
                            "examples": [f"{t.get('home')}-{t.get('away')} {t.get('tip')}: "
@@ -123,7 +139,7 @@ def best_times(cfg):
         h = {hr: v for hr, v in hours.get(name, {}).items() if len(v) >= 2}
         if sum(len(v) for v in h.values()) < 8:
             continue
-        avg = {hr: statistics_mean(v) for hr, v in h.items()}
+        avg = {hr: statistics.median(v) for hr, v in h.items()}      # median, not mean (25 Dec)
         cur = sorted(acct["times"])
         k = len(cur)
         ranked = sorted(avg, key=lambda hr: -avg[hr])
