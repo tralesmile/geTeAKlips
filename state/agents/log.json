@@ -1288,5 +1288,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "nothing new approved · 0 waiting for your OK"
+ },
+ {
+  "at": 1798186129,
+  "agent": "reporter",
+  "kind": "start",
+  "text": "snapshot: Save today's numbers and send alerts."
  }
 ]
