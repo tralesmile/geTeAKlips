@@ -1,5 +1,5 @@
 {
- "updated": 1798220466,
+ "updated": 1798222730,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -969,30 +969,6 @@
    }
   },
   {
-   "name": "20261225065738_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225065738_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225065738_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
-   "made_at": 1798182439,
-   "hook": "Delić otkrio šta ako izgubi",
-   "title": "Delić iskreno o borbi sa Markom Jackom i sramoti",
-   "caption": "Delić priznao šta bi se desilo ako izgubi meč od Marka Jacka na Bakinom događaju. Ko pobeđuje u borbi?",
-   "layout": "wide",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "si. → se."
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261225065738_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
    "streamer": "delic",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225065738_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.jpg",
@@ -1122,37 +1098,6 @@
      "Nemo, → Nemoj",
      "močiš → mokriš",
      "moči! → mokri!"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261225074952_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "made_at": 1798185380,
-   "hook": "Baka Prase sprema haos za konferenciju",
-   "title": "Baka Prase otkrio plan za borbu i Marka Džeka",
-   "caption": "Baka Prase i Marko Džek pričaju o predstojećoj borbi i face to face konferenciji. Ko nosi pobedu?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 9,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "vrate, → vrati",
-     "dešan. → dešavan",
-     "Če → Će",
-     "doćemo, → doći",
-     "če → će",
-     "doćem → doći"
     ],
     "rejected": null
    }
