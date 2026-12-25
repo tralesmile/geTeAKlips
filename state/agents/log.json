@@ -1348,5 +1348,11 @@
   "agent": "ops",
   "kind": "start",
   "text": "check: Fix the JSON parse error in clips/genije, resolve yt-dlp timeout for kaicenat, and restock the empty yugo_reality clip queue."
+ },
+ {
+  "at": 1798189757,
+  "agent": "ops",
+  "kind": "done",
+  "text": "3 errors in 24h: JSON parse crash on Genije, 8 min yt-dlp timeout on Kai Cenat, and yugo_reality queue is empty."
  }
 ]

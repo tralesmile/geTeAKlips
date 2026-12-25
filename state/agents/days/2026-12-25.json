@@ -25,5 +25,35 @@
   "at": 1798186213,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
+ },
+ "ops": {
+  "health": "warning",
+  "summary": "3 errors in 24h: JSON parse crash on Genije, 8 min yt-dlp timeout on Kai Cenat, and yugo_reality queue is empty.",
+  "issues": [
+   {
+    "title": "clips/genije JSON parse failure",
+    "cause": "AI output returned invalid JSON formatting in stream part detection",
+    "fix": "Sanitize and repair JSON string before json.loads in clipper script",
+    "who": "claude"
+   },
+   {
+    "title": "clips/kaicenat yt-dlp timeout",
+    "cause": "Downloading Kai Cenat VOD took longer than 8 minute subprocess limit",
+    "fix": "Add yt-dlp download section limits and adjust download quality flags",
+    "who": "claude"
+   },
+   {
+    "title": "yugo_reality queue empty",
+    "cause": "Queue for reality streamer is at 0, causing missed post slot",
+    "fix": "Run reality clipper workflow to restock buffer before 15:07 slot",
+    "who": "bot"
+   }
+  ],
+  "failed_jobs": [],
+  "agent": "ops",
+  "job": "check",
+  "at": 1798189757,
+  "task": "Fix the JSON parse error in clips/genije, resolve yt-dlp timeout for kaicenat, and restock the empty yugo_reality clip queue.",
+  "new_proposals": 0
  }
 }

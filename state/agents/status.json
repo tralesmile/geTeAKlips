@@ -11,14 +11,14 @@
    "summary": "Focusing on restocking empty clip queues (yugo_reality is at 0), fixing 2 code errors, and posting Mire/Ljatif drama clips."
   },
   "ops": {
-   "runs": 8,
-   "state": "working",
+   "runs": 9,
+   "state": "done",
    "task": "Fix the JSON parse error in clips/genije, resolve yt-dlp timeout for kaicenat, and restock the empty yugo_reality clip queue.",
    "job": "check",
    "started_at": 1798189730,
-   "finished_at": 1798103387,
-   "last_ok": 1798103387,
-   "summary": "Dom TikTok is blocked by TikTok itself (owner must check the app). Yugo_reality YouTube can't be confirmed yet: its next slot is 15:07. Kai queue is low at 3 clips."
+   "finished_at": 1798189757,
+   "last_ok": 1798189757,
+   "summary": "3 errors in 24h: JSON parse crash on Genije, 8 min yt-dlp timeout on Kai Cenat, and yugo_reality queue is empty."
   },
   "analyst": {
    "runs": 7,
@@ -99,10 +99,11 @@
    "summary": "saved today's numbers: 12 accounts, 2,613 followers in total, queue 55; 0 alert(s) sent"
   }
  },
- "current": "ops",
- "updated": 1798189730,
+ "current": null,
+ "updated": 1798189757,
  "done_today": {
   "2026-12-25": [
+   "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
   ]
