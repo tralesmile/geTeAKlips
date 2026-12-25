@@ -117,7 +117,7 @@
   },
   "made": {},
   "totals": {
-   "posts": 5,
+   "posts": 31,
    "queue": 58,
    "followers": 2591,
    "errors": 33,
@@ -431,7 +431,7 @@
    }
   },
   "totals": {
-   "posts": 11,
+   "posts": 31,
    "queue": 79,
    "followers": 2592,
    "errors": 0,
@@ -698,7 +698,7 @@
    }
   },
   "totals": {
-   "posts": 2,
+   "posts": 39,
    "queue": 90,
    "followers": 2605,
    "errors": 1,
@@ -923,7 +923,7 @@
    }
   },
   "totals": {
-   "posts": 1,
+   "posts": 37,
    "queue": 76,
    "followers": 2607,
    "errors": 2,
@@ -1038,7 +1038,7 @@
  },
  {
   "date": "2026-12-25",
-  "updated": 1798186155,
+  "updated": 1798219468,
   "accounts": {
    "default/youtube": {
     "followers": 85,
@@ -1165,60 +1165,101 @@
   "made": {
    "kai/tiktok": {
     "posts": 1,
-    "views": 8
+    "views": 177
+   },
+   "kai/youtube": {
+    "posts": 2,
+    "views": 1544
+   },
+   "gta/tiktok": {
+    "posts": 2,
+    "views": 214
+   },
+   "tips/instagram": {
+    "posts": 3,
+    "views": 143
+   },
+   "default/instagram": {
+    "posts": 1,
+    "views": 39
+   },
+   "kai/instagram": {
+    "posts": 2,
+    "views": 7
+   },
+   "default/tiktok": {
+    "posts": 1,
+    "views": 149
+   },
+   "tips/tiktok": {
+    "posts": 1,
+    "views": 164
+   },
+   "dom/instagram": {
+    "posts": 1,
+    "views": 44
    }
   },
   "totals": {
-   "posts": 1,
-   "queue": 55,
+   "posts": 14,
+   "queue": 63,
    "followers": 2613,
-   "errors": 3,
+   "errors": 4,
    "ai_quota_errors": 0
   },
   "errors": {
-   "clips/genije": 1,
-   "post/yugo_reality": 1,
+   "post/yugo_reality": 3,
    "clips/kaicenat": 1
   },
   "jobs": {
-   "pages build and deployment": {
-    "ok": 51,
-    "failed": 0,
-    "other": 19,
-    "last": {
-     "at": "2026-12-25T08:08:52Z",
-     "result": "in_progress",
-     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51752787466"
-    }
-   },
-   "AI agents": {
-    "ok": 7,
+   "Post clip": {
+    "ok": 16,
     "failed": 0,
     "other": 2,
     "last": {
-     "at": "2026-12-25T08:08:40Z",
-     "result": "in_progress",
-     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51752760817"
+     "at": "2026-12-25T17:21:38Z",
+     "result": "pending",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51821136854"
+    }
+   },
+   "pages build and deployment": {
+    "ok": 48,
+    "failed": 0,
+    "other": 21,
+    "last": {
+     "at": "2026-12-25T17:21:32Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51821125087"
+    }
+   },
+   "Trend radar": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-25T16:49:32Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51817189218"
     }
    },
    "Make clips": {
-    "ok": 12,
+    "ok": 10,
     "failed": 0,
     "other": 0,
     "last": {
-     "at": "2026-12-25T06:34:09Z",
+     "at": "2026-12-25T16:08:40Z",
      "result": "success",
-     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51740447924"
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51812128157"
     }
    },
-   "Post clip": {
-    "ok": 17,
+   "AI agents": {
+    "ok": 8,
     "failed": 0,
-    "other": 0,
+    "other": 1,
     "last": {
-     "at": "2026-12-25T03:01:19Z",
+     "at": "2026-12-25T15:21:11Z",
      "result": "success",
-     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51713669801"
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51806271184"
     }
    },
    "Health check": {
@@ -1249,36 +1290,6 @@
      "at": "2026-12-25T00:17:37Z",
      "result": "success",
      "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51692698291"
-    }
-   },
-   "Trend radar": {
-    "ok": 1,
-    "failed": 0,
-    "other": 0,
-    "last": {
-     "at": "2026-12-24T16:49:49Z",
-     "result": "success",
-     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51628367008"
-    }
-   },
-   "AI report": {
-    "ok": 1,
-    "failed": 0,
-    "other": 0,
-    "last": {
-     "at": "2026-12-24T14:47:40Z",
-     "result": "success",
-     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51607990697"
-    }
-   },
-   "Check Gemini keys": {
-    "ok": 1,
-    "failed": 0,
-    "other": 0,
-    "last": {
-     "at": "2026-12-24T09:17:08Z",
-     "result": "success",
-     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51553767800"
     }
    }
   }

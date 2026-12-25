@@ -9,7 +9,11 @@
   "patch": null,
   "status": "done",
   "done_at": 1797849734,
-  "result": "Long section downloads time out after 15 min (was 25); short ones stay at 8 min."
+  "result": "Long section downloads time out after 15 min (was 25); short ones stay at 8 min.",
+  "outcome": {
+   "state": "not_measured",
+   "why": "no number to compare for this one"
+  }
  },
  {
   "id": "ops8006671",
@@ -21,7 +25,11 @@
   "patch": null,
   "status": "done",
   "done_at": 1797936140,
-  "result": "toons.script: 4 tries, fact-check complaint fed back to the next try, error shows the reason"
+  "result": "toons.script: 4 tries, fact-check complaint fed back to the next try, error shows the reason",
+  "outcome": {
+   "state": "not_measured",
+   "why": "no number to compare for this one"
+  }
  },
  {
   "id": "ana8007190",
@@ -38,7 +46,22 @@
    }
   },
   "status": "applied",
-  "done_at": 1797801253
+  "done_at": 1797801253,
+  "undo": {
+   "streamers": {
+    "ljatif": {
+     "queue_target": 3
+    }
+   }
+  },
+  "outcome": {
+   "state": "measuring",
+   "metric": "views",
+   "on": [
+    "ljatif"
+   ],
+   "until": 1798492453
+  }
  },
  {
   "id": "ana8007191",
@@ -123,7 +146,11 @@
   "patch": null,
   "status": "done",
   "done_at": 1797936140,
-  "result": "Same fix as ops8006671 (duplicate)"
+  "result": "Same fix as ops8006671 (duplicate)",
+  "outcome": {
+   "state": "not_measured",
+   "why": "no number to compare for this one"
+  }
  },
  {
   "id": "ops8604600",
@@ -155,7 +182,11 @@
   "patch": null,
   "status": "done",
   "done_at": 1798022535,
-  "result": "Slots that post nothing or are skipped (blocked) now show in Problems; failed AI calls are listed in state/ai_failed.json."
+  "result": "Slots that post nothing or are skipped (blocked) now show in Problems; failed AI calls are listed in state/ai_failed.json.",
+  "outcome": {
+   "state": "not_measured",
+   "why": "no number to compare for this one"
+  }
  },
  {
   "id": "cla8885006550",
@@ -167,7 +198,11 @@
   "patch": null,
   "status": "done",
   "done_at": 1798108955,
-  "result": "Groq free backup added to llm.py (gemini, groq, claude). Needs GROQ_API_KEY secret. Cloudflare Workers AI part still to do."
+  "result": "Groq free backup added to llm.py (gemini, groq, claude). Needs GROQ_API_KEY secret. Cloudflare Workers AI part still to do.",
+  "outcome": {
+   "state": "not_measured",
+   "why": "no number to compare for this one"
+  }
  },
  {
   "id": "ops9305680440",
@@ -179,7 +214,11 @@
   "patch": null,
   "status": "done",
   "done_at": 1798195349,
-  "result": "AI errors now show the short real reason (e.g. Claude: credit balance too low). Posting never calls AI, so it was already independent of AI quota."
+  "result": "AI errors now show the short real reason (e.g. Claude: credit balance too low). Posting never calls AI, so it was already independent of AI quota.",
+  "outcome": {
+   "state": "not_measured",
+   "why": "no number to compare for this one"
+  }
  },
  {
   "id": "ops9305680441",
@@ -221,7 +260,8 @@
   "title": "Fixed hook box position, HUD-safe",
   "why": "In 2 of 4 upcoming thumbnails (Delić, Zile) the hook box covers game HUD or a charity bar, and in clip 2 the hook is missing from the first frame.",
   "patch": null,
-  "status": "approved"
+  "status": "approved",
+  "note": "Keep the split-screen banner on the line between camera and game (y=640, 33%); only fix other layouts."
  },
  {
   "id": "des9342582111",
@@ -244,7 +284,11 @@
   "patch": null,
   "status": "done",
   "done_at": 1798108956,
-  "result": "Same as the Groq backup built today (llm.py)."
+  "result": "Same as the Groq backup built today (llm.py).",
+  "outcome": {
+   "state": "not_measured",
+   "why": "no number to compare for this one"
+  }
  },
  {
   "id": "ana169696900",
@@ -265,7 +309,26 @@
    }
   },
   "status": "applied",
-  "done_at": 1798037971
+  "done_at": 1798037971,
+  "undo": {
+   "profiles": {
+    "balkan2": {
+     "times": [
+      "15:07",
+      "17:07",
+      "21:07"
+     ]
+    }
+   }
+  },
+  "outcome": {
+   "state": "measuring",
+   "metric": "median_views",
+   "on": [
+    "balkan2"
+   ],
+   "until": 1798729171
+  }
  },
  {
   "id": "ana169696901",
@@ -315,7 +378,18 @@
    }
   },
   "status": "applied",
-  "done_at": 1798137178
+  "done_at": 1798137178,
+  "undo": {
+   "profiles": {
+    "dom": {
+     "paused": false
+    }
+   }
+  },
+  "outcome": {
+   "state": "not_measured",
+   "why": "paused, so there are no new posts to compare"
+  }
  },
  {
   "id": "res1037534090",
@@ -347,7 +421,9 @@
   "title": "Standardize hook banner Y-offset to 22% height in clip renderer",
   "why": "Current clips place banners inconsistently between 15% and 35%, cutting into webcam borders and game interfaces.",
   "patch": null,
-  "status": "approved"
+  "status": "rejected",
+  "done_at": 1798219458,
+  "result": "cancelled on 25 Dec: 22% would cover the streamer's face"
  },
  {
   "id": "res1898715230",
@@ -377,6 +453,8 @@
   "title": "Anchor split-screen clip banners to video seam",
   "why": "In 50/50 split layouts like GTA clips, fixed 22% banner height risks colliding with facecams, whereas anchoring at 30-33% cleanly divides camera and game.",
   "patch": null,
-  "status": "pending"
+  "status": "outdated",
+  "done_at": 1798219458,
+  "result": "already so: on split clips the banner sits at 33%, on the line between camera and game"
  }
 ]

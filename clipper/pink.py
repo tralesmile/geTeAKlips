@@ -220,7 +220,8 @@ def clip_file(raw, title, source, key, cfg, pcfg, n):
                     "comment": pick.get("comment", ""), "tags": pcfg.get("hashtags", ""),
                     "notify": False, "media_type": "REELS", "vod": source, "layout": layout,
                     "cover_ms": getattr(edit.render, "cover_ms", 500),
-                    "made_at": int(time.time()), "caption_check": check}
+                    "made_at": int(time.time()), "caption_check": check,
+                    "said": " ".join(w[2].strip() for w in words)[:700]}
             (folder / f"{base}.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
             thumb = make_thumb(out, meta["cover_ms"])
             run(["gh", "release", "upload", "queue", out, folder / f"{base}.json",

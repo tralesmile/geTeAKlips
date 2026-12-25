@@ -231,6 +231,19 @@ def job_results():
 
 # ---------------------------------------------------------------- the daily row
 
+def fix_post_counts(daily, log):
+    """Posts per day, counted again for every day the post log still covers. The evening job often runs after
+    midnight, so a day's own row was last written in the morning, before most of its posts."""
+    days = [day_of(p["posted_at"]) for p in log if p.get("posted_at")]
+    if not days:
+        return
+    first = min(days)                              # the oldest day in the log may be cut off: leave it
+    memes = [day_of(m["posted_at"]) for m in jload(ROOT / "state" / "memes.json", []) if m.get("posted_at")]
+    for r in daily:
+        if r["date"] > first:
+            r.setdefault("totals", {})["posts"] = days.count(r["date"]) + memes.count(r["date"])
+
+
 def snapshot(cfg, fetch=True):
     accs = accounts(cfg)
     n = archive_posts(cfg)
@@ -276,6 +289,7 @@ def snapshot(cfg, fetch=True):
         "jobs": job_results() or row.get("jobs") or {},
     })
     daily.sort(key=lambda r: r["date"])
+    fix_post_counts(daily, log)
     jsave(DIR / "daily.json", daily)
     if audience:
         old = jload(DIR / "audience.json", {})

@@ -141,6 +141,7 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 | `captions.py` | Subtitle and text check (owner's rule, 21 Dec): Serbian Cyrillic → latinica, Whisper's made-up lines ("Hvala na gledanju", "Thanks for watching") and stuck repeats removed, then AI proofreading of the subtitle words + hook/title/caption (switch `caption_check`; cheap model `captions.models`; timings never change; a reply that changes >35 % of words is ignored). `proofread_json` checks every text in an AI reply (used by `formats.ask` and memes). |
 | `history.py` | Long-term history for the Reports tab (§4d): archives every post's numbers by month, one daily row (followers/views/reach per account from Upload-Post analytics, posts, queue, errors, job results, AI quota), TikTok/Instagram audience, and phone alerts. |
 | `periodic.py` | Weekly (Mon) and monthly (1st) reports from the history, with a short AI comment, saved for Reports → Reports and pushed to the phone. |
+| `learning.py` | What the team learns (§4c): results of approved changes after 7 days, and the shared memory every agent reads. |
 | `agents.py` | The AI agent team (§4c): runs the due Gemini agents one after another, stores their work, proposals and the daily brief; CLI for the Claude agents (`report`, `propose`, `done`). |
 | `mergeposts.py` | Merges state/posts.json (newest 400 posts) when two workflows push at once. Must exit 0 when there is nothing new, or the save step never pushes. |
 
@@ -226,11 +227,11 @@ Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedul
 | 09:05 | 🧭 Orchestrator | plan: sets today's focus, gives every agent a task (state/agents/plan.json) |
 | 09:20 | 🛠 Ops | failed jobs, errors, missed posts, empty queues; who fixes what (bot / Claude / owner) |
 | 09:35 | 📊 Analyst | what works per account / hour / streamer / hook; audience profile per account |
-| 09:50 | 🔎 Researcher | Google Trends RS/MK/HR/US (+ web search when Gemini allows it), formats |
-| 10:05 | ✍️ Creator | 6 content ideas with hook + script → idea bank (state/agents/ideas.json) |
-| 10:20 | 🎨 Designer | looks at the next 4 queue thumbnails (Gemini vision) + hooks/captions |
 | 09:00 | 📑 Reporter | (code) saves the day's numbers (history.py) and sends alerts; Mon 11:50 weekly report, 1st 11:55 monthly report |
-| 10:35 | ⚙️ Worker | (code, no AI) applies approved settings proposals to studio.json; approved builds → Claude |
+| 09:50 | ✍️ Creator | Google Trends RS/MK/HR/US + 3 stronger hooks for clips that really exist in the queue + 3 format ideas (invented characters only). Took over the Researcher's job on 25 Dec |
+| 10:05 | 🎨 Designer | looks at the next 4 queue thumbnails (Gemini vision) + hooks/captions |
+| 10:20 | ✅ Checker | compares every new suggestion and idea with the facts; blocks invented, repeated or vague ones; marks evidence high/medium/low and what a suggestion would replace |
+| 10:35 | ⚙️ Worker | (code, no AI) applies approved settings, cancels and takes back what the owner asks, hands approved builds to Claude |
 | 11:41 | 🧠 Claude Director | Claude task: health check, fixes, builds one approved proposal |
 | 12:05 | 🧭 Orchestrator | brief: daily brief (state/agents/brief.json) + phone push (ntfy) |
 | Mon 08:23 | ♟️ Claude Strategist | Claude task: weekly web research + proposals |
@@ -244,12 +245,26 @@ Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedul
   streamer paused/queue_target, switches except `posting`; `build` = code work for Claude; `idea`). The owner taps
   Approve/Reject in Clip Studio (saved in `studio.json → agents.decisions`, then the Worker is started). Invalid
   settings patches are turned into ideas. Pending ones expire after 10 days; at most 20 wait.
+- **Checker gate:** new suggestions are saved as `checking`; the Checker turns them into `pending` (owner sees them,
+  phone alert) or `blocked` (with a reason). If the Checker could not run, the Worker shows them as "Not checked".
+  Answers to the owner's own questions skip the gate. Ideas need a clear "ok" or they are removed.
+- **Did it work?** (`learning.py`): when a change goes live it is measured after 7 days (+1 day so views settle)
+  against the 7 days before, adjusted for how all other posts moved: `worked` ≥ +20 %, `hurt` ≤ -20 %, else
+  `no_effect`; `unclear` under 5 posts on either side. Builds are measured only when the suggestion names a number
+  (`measure`: median_views | views | errors). `hurt` creates an "Undo" suggestion. Result in `proposal.outcome`.
+- **Memory** (`state/agents/memory.json`, rebuilt by code, in every agent's prompt): owner's rules (studio.json
+  `agents.lessons`, never expire), measured results (60 days), rejections (45), Checker blocks (14). Never an AI's
+  own opinion. The owner removes a lesson in Clip Studio (`agents.forget`).
+- **Take back / cancel:** `agents.decisions[id]` = approved | rejected | undo. `undo` restores the values saved in
+  `proposal.undo`; `rejected` on an approved build cancels it; `replaces` closes the older approved suggestion.
 - **Files** (state/agents/): `status.json` (state/task/summary per agent, `current`, `done_today`), `log.json`
   (activity, last 300), `latest.json` (newest output per agent), `days/<date>.json` (kept 14 days), `plan.json`,
   `brief.json`, `proposals.json`, `ideas.json`, `digest.json` (also followers and a short audience summary per account from §4d, so the Analyst describes the real audience).
-- **Website:** `docs/agents.js` (tab "AI team" / bottom bar "Team"): working-now strip, daily brief, plan,
-  proposals with Approve/Reject, team cards (status, task, last result, next run, See work, Run now), timeline,
-  activity, idea bank. Refreshes every minute. Overview shows a one-line team strip.
+- **Website:** `docs/agents.js` (data, live board, building blocks) + `docs/office.js` (the page, since 25 Dec): one
+  phone screen with the live office (own SVG, moves only when an agent really works), three numbers and one
+  decision card (swipe right = approve, left = reject, 5 s to undo, then saved together). Everything else opens as
+  a sheet: brief, results, follow a clip (journey from stream to views), memory, ask, live feed, more. Also the
+  "last 7 days" story (`stOpen`) and TV mode (`#tv`). `weekTotals()` is the one place that counts views and posts.
 - **Claude agents** report with `python -m clipper.agents report <id> --state working|done|failed --summary ..`,
   propose with `propose`, close builds with `done <proposal id>`. Their instructions live in `agents/*.md`, so the
   scheduled-task prompts stay short and never go stale.
@@ -538,6 +553,12 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 21 Dec: Clip Studio "Gemini key" box checks a pasted key with Google instead of requiring it to start with
   "AIza" (Google's newer keys can look different).
 - 21 Dec: fix: the agents' in-between saves now include state/history (they were failing and a run hung ~25 min).
+- 25 Dec: smarter AI team (owner agreed to all steps): new ✅ Checker, results measured after 7 days, shared memory,
+  take back / cancel; Researcher merged into Creator, which may only use real clips (24 invented ideas about real
+  streamers removed). New Team page (live office, one screen, swipe), weekly story, clip journey, TV mode. Fixed:
+  posts per day in the history (days were frozen at their morning value), one shared 7-day total on all pages
+  (memes included), views never go down, squashed chart labels on phones. Banner at 22 % cancelled: split clips
+  already have it on the line between camera and game (33 %).
 - 21 Dec: FUTURE_PLAN step 3.5 recorded: new RISK account with automatic film/series recaps (studied @djmovie269);
   owner chose real films and series on a new account only; not built yet.
 - 21 Dec: FUTURE_PLAN step 0.5 recorded (free AI backups: Groq + Cloudflare Workers AI) and offered as a build

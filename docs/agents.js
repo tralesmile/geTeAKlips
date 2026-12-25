@@ -1,5 +1,5 @@
-/* Clip Studio → Agents: the AI team (clipper/agents.py). Who is working on what, the daily brief,
-   proposals to approve, every agent's latest work, the day's timeline and the activity log.
+/* Clip Studio → Agents: data and building blocks of the AI team page (clipper/agents.py).
+   The page itself, the office, the sheets, the story and TV mode are in office.js.
    Data: state/agents/*.json (written by the agents workflow and by the Claude scheduled tasks). */
 
 async function loadAgentData() {
@@ -7,15 +7,17 @@ async function loadAgentData() {
     getJSON("state/agents/status.json", { agents: {} }), getJSON("state/agents/log.json", []),
     getJSON("state/agents/latest.json", {}), getJSON("state/agents/plan.json", {}), getJSON("state/agents/brief.json", {}),
     getJSON("state/agents/proposals.json", []), getJSON("state/agents/ideas.json", [])]);
-  const answers = await getJSON("state/agents/answers.json", []);
-  return { status, log, latest, plan, brief, proposals, ideas, answers, loaded: now() };
+  const [answers, memory, daily] = await Promise.all([getJSON("state/agents/answers.json", []),
+    getJSON("state/agents/memory.json", { lessons: [] }), getJSON("state/history/daily.json", [])]);
+  return { status, log, latest, plan, brief, proposals, ideas, answers, memory, daily, loaded: now() };
 }
 
 const AG_ENGINE = { gemini: ["Gemini", "pill"], claude: ["Claude", "pill on"], code: ["Code", "pill"] };
 const agTeam = () => (S.data.cfg.agents || {}).team || [];
 const agSched = () => ((S.data.cfg.agents || {}).schedule || []).map(r => ({ agent: r[0], job: r[1], at: r[2], days: (r[3] || []).map(d => String(d).slice(0, 3).toLowerCase()) }));
 const agToday = r => { const { dow } = skopje(), dom = "d" + Number(localParts(now()).day.slice(8)); return !r.days.length || r.days.includes(dow) || r.days.includes(dom); };
-const agName = id => { const a = agTeam().find(x => x.id === id); return a ? `${a.emoji} ${a.name}` : id; };
+const agTab = () => { const t = (location.hash || "").slice(1).split("&")[0]; return t === "agents" || t === "tv" ? t : ""; };   // pages with live parts
+const agName = id => { const a = agTeam().find(x => x.id === id); return a ? `${a.emoji} ${a.name}` : id === "researcher" ? "🔎 Researcher" : id; };
 const skopje = () => { const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: TZ, weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(new Date()).map(x => [x.type, x.value])); return { dow: p.weekday.toLowerCase(), hm: `${p.hour === "24" ? "00" : p.hour}:${p.minute}` }; };
 
 function agNext(id) {             // next scheduled job of this agent (today or later), as text
@@ -31,10 +33,10 @@ function agVal(v, depth = 0) {     // render any agent output readably
   if (typeof v !== "object") return esc(String(v));
   if (Array.isArray(v)) {
     if (!v.length) return '<span class="muted">—</span>';
-    return `<ul class="aglist">${v.slice(0, 12).map(x => `<li>${typeof x === "object" && x ? Object.entries(x).filter(([, y]) => y !== "" && y != null).map(([k, y]) => `<b>${esc(k)}:</b> ${typeof y === "object" ? esc(JSON.stringify(y)) : esc(String(y))}`).join(" · ") : esc(String(x))}</li>`).join("")}</ul>`;
+    return `<ul class="aglist">${v.slice(0, 12).map(x => `<li>${typeof x === "object" && x ? Object.entries(x).filter(([k, y]) => y !== "" && y != null && !["n", "id", "clip", "at", "by", "status"].includes(k)).map(([k, y]) => `<b>${esc(k)}:</b> ${typeof y === "object" ? esc(JSON.stringify(y)) : esc(String(y))}`).join(" · ") : esc(String(x))}</li>`).join("")}</ul>`;
   }
   if (depth > 1) return esc(JSON.stringify(v));
-  return Object.entries(v).map(([k, y]) => `<div><b>${esc(k)}:</b> ${agVal(y, depth + 1)}</div>`).join("");
+  return Object.entries(v).map(([k, y]) => `<div><b>${esc(k.replace(/_/g, " "))}:</b> ${agVal(y, depth + 1)}</div>`).join("");
 }
 
 function patchText(patch) {
@@ -49,7 +51,7 @@ function patchText(patch) {
 
 const AG_STATE = { working: ["run", "Working"], done: ["ok", "Done"], failed: ["fail", "Failed"] };
 const PROP_KIND = { settings: "Settings change", build: "Build (Claude)", idea: "Idea" };
-const PROP_STATUS = { approved: "Approved · waiting for the builder (Claude, daily 11:41)", applied: "Applied ✓", done: "Built ✓", rejected: "Rejected", noted: "Noted", expired: "Expired", outdated: "Closed: already done or duplicate" };
+const PROP_STATUS = { approved: "Approved · waiting for the builder (Claude, daily 11:41)", applied: "Applied ✓", done: "Built ✓", rejected: "Rejected", noted: "Noted", expired: "Expired", replaced: "Replaced", undone: "Taken back", blocked: "Blocked by the Checker", checking: "With the Checker", outdated: "Closed: already done or duplicate" };
 
 /* ---------- live board (Clip Studio API /live, Durable Object) ----------
    Agents report every step there; the page asks every 4 s, so you see who works on what right away. */
@@ -64,22 +66,6 @@ function agState(id) {             // freshest of: live board, status.json
 const agTeamLive = () => agTeam().map(a => ({ a, s: agState(a.id) }));
 const agWorking = () => agTeamLive().filter(x => x.s.state === "working" && (!x.s.seen || now() - x.s.seen < 3600));
 const agClock = t => { const d = Math.max(0, now() - t | 0); return d < 3600 ? `${d / 60 | 0}:${String(d % 60).padStart(2, "0")}` : `${d / 3600 | 0}h ${(d % 3600) / 60 | 0}m`; };
-
-function agHero() {
-  const w = agWorking();
-  const conn = !agLiveOn() ? `<span class="cr-conn off">no live link</span>`
-    : S.liveErr ? `<span class="cr-conn off">live link lost, retrying</span>` : `<span class="cr-conn"><i></i>LIVE</span>`;
-  if (!w.length) {
-    const { hm } = skopje(), sched = agSched().filter(agToday).sort((a, b) => a.at.localeCompare(b.at)), nxt = sched.find(r => r.at > hm);
-    return `<div class="cr-hero idle"><div class="cr-top">${conn}<span class="muted">${S.live?.updated ? "last signal " + ago(S.live.updated) : ""}</span></div>
-      <div class="cr-idle"><div class="cr-orb"></div><div><b>Team is resting</b><span>${nxt ? `Next: ${agName(nxt.agent)} at ${nxt.at}` : sched[0] ? `Next: ${agName(sched[0].agent)} tomorrow at ${sched[0].at}` : ""}</span></div></div></div>`;
-  }
-  return `<div class="cr-hero"><div class="cr-top">${conn}<span class="muted">${w.length} working</span></div>${w.map(({ a, s }) => `
-    <div class="cr-now"><span class="cr-emoji">${a.emoji}</span><div class="cr-main"><span class="cr-label">WORKING NOW</span>
-      <b>${esc(a.name)}</b><em>${esc(s.task || "")}</em>
-      <div class="cr-step"><span>${esc(s.step || "Working")}</span><span class="cr-time" data-since="${s.started_at || now()}">${agClock(s.started_at || now())}</span></div>
-      <div class="cr-bar"><i style="width:${Math.max(4, Math.min(100, s.pct || 5))}%"></i></div></div></div>`).join("")}</div>`;
-}
 
 function agFeed() {
   const lines = (S.live?.feed?.length ? S.live.feed : (S.data.agents?.log || []).slice(-40)).slice(-30).reverse(), seen = S.feedSeen || 0;
@@ -98,17 +84,9 @@ function agTimeline() {
   }).join("");
 }
 
-function agCards() { return agTeam().map(a => agentCard(a)).join(""); }
-
-function agPaint() {                // repaint only the live parts (keeps scroll and open details)
-  if ((location.hash || "").slice(1).split("&")[0] !== "agents") return;
-  for (const [id, fn] of [["agHero", agHero], ["agHealth", agHealth], ["agBoard", agBoardHtml], ["agCards", agCards], ["agFeed", agFeed], ["agTl", agTimeline]]) { const el = document.getElementById(id); if (el) el.innerHTML = fn(); }
-  S.feedSeen = Math.max(S.feedSeen || 0, ...(S.live?.feed || []).map(l => l.at));
-}
-
 async function agPoll() {
-  if (!agLiveOn() || document.hidden || (location.hash || "").slice(1).split("&")[0] !== "agents" || !S.data) return;
-  try { const b = await cs("/live"); S.liveErr = false; if (!S.live || b.updated !== S.live.updated) { S.live = b; agPaint(); } }
+  if (!agLiveOn() || document.hidden || !agTab() || !S.data) return;
+  try { const b = await cs("/live"); S.liveErr = false; if (!S.live || b.updated !== S.live.updated) { S.live = b; tmRepaint(); } }
   catch { if (!S.liveErr) { S.liveErr = true; agPaint(); } }
 }
 setInterval(agPoll, AG_LIVE_MS);
@@ -164,24 +142,6 @@ function agBoardHtml() {
     ? `<details ${S.boardOpen ? "open" : ""} ontoggle="S.boardOpen=this.open"><summary class="muted" style="padding:6px 0">${later.length - 4} more later today</summary>${later.slice(4).map(row).join("")}</details>` : "");
 }
 
-/* ---------- did an approved change help? median views 7 days before vs after ---------- */
-function agEffect(p) {
-  if (p.status !== "applied" || !p.done_at || !p.patch) return "";
-  const slots = Object.keys(p.patch.profiles || {}), streamers = Object.keys(p.patch.streamers || {});
-  if (!slots.length && !streamers.length) return "";
-  const mine = x => slots.includes(x.profile) || streamers.includes(x.streamer);
-  const views = x => Object.values(x.per_platform || {}).reduce((a, v) => a + (v.views || 0), 0);
-  const med = a => { if (!a.length) return null; const s = [...a].sort((x, y) => x - y); return s[s.length >> 1]; };
-  const before = S.data.posts.filter(x => mine(x) && x.posted_at < p.done_at && x.posted_at > p.done_at - 7 * 86400).map(views);
-  const after = S.data.posts.filter(x => mine(x) && x.posted_at >= p.done_at && x.posted_at < p.done_at + 7 * 86400 && now() - x.posted_at > 86400).map(views);
-  const daysLeft = Math.ceil(7 - (now() - p.done_at) / 86400);
-  if (after.length < 3) return `<div class="eff wait">Measuring the effect… ${daysLeft > 0 ? `${daysLeft} day(s) left` : "too few posts yet"}</div>`;
-  const b = med(before), a = med(after);
-  if (b == null) return `<div class="eff">After: median ${fmt(a)} views per post (${after.length} posts)</div>`;
-  const ch = b ? Math.round((a - b) / b * 100) : 0;
-  return `<div class="eff ${ch >= 10 ? "up" : ch <= -10 ? "down" : ""}">Median views per post: ${fmt(b)} before → ${fmt(a)} after (${ch > 0 ? "+" : ""}${ch}%)</div>`;
-}
-
 /* ---------- ask an agent ---------- */
 const AG_ASKABLE = () => agTeam().filter(a => a.engine === "gemini");
 function agAskHtml() {
@@ -198,7 +158,7 @@ window.agAsk = async () => {
   const st = S.data.studio; st.agents ||= {}; st.agents.requests = [...(st.agents.requests || []), { id: "q" + Date.now(), agent, text, at: now() | 0 }].slice(-30);
   await saveStudio();
   runWf("agents.yml", { agent, job: "ask" });
-  render();
+  $("#askText")?.blur(); tmSheetPaint();
 };
 
 function agentCard(a) {
@@ -220,89 +180,20 @@ function agentCard(a) {
   </div>`;
 }
 
-function proposalItem(p) {
-  const pending = p.status === "pending" && !((S.data.studio.agents || {}).decisions || {})[p.id];
-  const dec = ((S.data.studio.agents || {}).decisions || {})[p.id];
-  return `<div class="item"><div class="main">
-    <div class="row"><span class="pill ${p.kind === "settings" ? "on" : ""}">${PROP_KIND[p.kind] || p.kind}</span><b>${esc(p.title)}</b></div>
-    <div class="muted" style="font-size:13px;margin-top:4px">${esc(p.why)}</div>
-    ${p.patch ? `<div style="font-size:13px;margin-top:4px">${patchText(p.patch)}</div>` : ""}
-    <div class="muted" style="font-size:12px;margin-top:4px">by ${agName(p.by)} · ${ago(p.at)} · ${esc(p.id)}${p.result ? " · " + esc(p.result) : ""}</div>${agEffect(p)}</div>
-    <div class="row">${pending ? `<button class="small primary" onclick="agDecide('${p.id}','approved')">Approve</button><button class="small ghost" onclick="agDecide('${p.id}','rejected')">Reject</button>`
-      : `<span class="muted" style="font-size:12px">${dec && p.status === "pending" ? (dec === "approved" ? "Approved · Worker applies it" : "Rejected") : PROP_STATUS[p.status] || p.status}</span>`}</div></div>`;
-}
-
-views.agents = () => {
-  const A = S.data.agents || { status: { agents: {} }, log: [], latest: {}, plan: {}, brief: {}, proposals: [], ideas: [] };
-  const st = A.status.agents || {}, team = agTeam(), cur = A.status.current && st[A.status.current]?.state === "working" ? A.status.current : Object.keys(st).find(k => st[k].state === "working");
-  const { dow, hm } = skopje(), done = ((A.status.done_today || {})[localParts(now()).day] || []);
-  const sched = agSched().filter(agToday).sort((a, b) => a.at.localeCompare(b.at));
-  const nxt = sched.find(r => r.at > hm);
-  const b = A.brief || {}, plan = A.plan || {};
-  const pending = A.proposals.filter(p => p.status === "pending").reverse();
-  const recent = A.proposals.filter(p => p.status !== "pending" && p.status !== "expired").slice(-12).reverse();
-  const onSw = sw("agents");
-  return `<h1>AI team</h1><div class="sub">Live: who is working on what, updated every few seconds. The agents only suggest: nothing about your accounts changes until you tap Approve.</div>
-  ${!onSw ? `<div class="card" style="border-color:var(--warn)">⏸ The AI team is switched off (Control → AI agent team).</div>` : ""}
-  <div id="agHero">${agHero()}</div>
-  <div class="hstrip" id="agHealth">${agHealth()}</div>
-
-  <h2>Today's posts</h2>
-  <div class="card pboard" id="agBoard">${agBoardHtml()}</div>
-
-  <h2>Ask the team</h2>
-  <div class="card">${agAskHtml()}</div>
-
-  ${b.headline ? `<h2>Daily brief <span class="muted" style="font-size:13px">${esc(b.date || "")}</span></h2>
-  <div class="card brief"><div class="big" style="font-size:19px">${esc(b.headline)}</div>
-    ${b.why ? `<p class="muted" style="margin:6px 0 0">${esc(b.why)}</p>` : ""}
-    <div class="grid cards" style="margin-top:12px">
-      ${[["What we did", b.did], ["Where", b.where], ["How to improve", b.improve], ["Build next", b.build_next], ["Needs you", b.needs_you]].filter(([, v]) => v && v.length).map(([t, v]) => `<div><b>${t}</b>${agVal(v)}</div>`).join("")}
-    </div></div>` : ""}
-
-  ${plan.focus ? `<h2>Today's plan</h2><div class="card"><b>🎯 ${esc(plan.focus)}</b>${plan.why ? `<div class="muted" style="font-size:13px">${esc(plan.why)}</div>` : ""}
-    <div class="list" style="margin-top:8px">${Object.entries(plan.tasks || {}).map(([k, t]) => `<div class="item"><div style="min-width:130px">${agName(k)}</div><div class="main" style="font-size:13px">${esc(t)}</div></div>`).join("")}</div></div>` : ""}
-
-  <h2>Waiting for your OK ${pending.length ? `<span class="pill off">${pending.length}</span>` : ""}</h2>
-  <div class="card list">${pending.map(proposalItem).join("") || '<p class="muted">Nothing waiting. New suggestions appear here every morning.</p>'}</div>
-  ${recent.length ? `<details style="margin-top:10px"><summary class="muted">Recent decisions (${recent.length})</summary><div class="card list">${recent.map(proposalItem).join("")}</div></details>` : ""}
-
-  <h2>Live feed</h2>
-  <div class="card cr-feed" id="agFeed">${agFeed()}</div>
-
-  <h2>The team</h2>
-  <div class="grid cards" id="agCards">${agCards()}</div>
-
-  <h2>Today's timeline</h2>
-  <div class="card cr-timeline" id="agTl">${agTimeline()}</div>
-
-  ${A.ideas.length ? `<h2>Idea bank</h2><div class="card list">${A.ideas.slice(-12).reverse().map(i => `<div class="item"><div class="main"><b>${esc(i.title)}</b> <span class="pill">${esc(i.account || "")}</span> <span class="pill">${esc(i.format || "")}</span>
-    ${i.hook ? `<div style="font-size:13px">🎣 ${esc(i.hook)}</div>` : ""}${i.why ? `<div class="muted" style="font-size:12px">${esc(i.why)}</div>` : ""}</div></div>`).join("")}</div>` : ""}
-
-  <div class="row" style="margin-top:18px"><button onclick="agRun('all')">Run the whole team now</button><button class="ghost" onclick="agReload()">Refresh</button></div>`;
-};
-
-window.agToggle = id => { S.agOpen = S.agOpen === id ? null : id; render(); };
+window.agToggle = id => { S.agOpen = S.agOpen === id ? null : id; tmSheetPaint(); };
 window.agRun = id => runWf("agents.yml", { agent: id, job: "" });
-window.agReload = async () => { S.data.agents = await loadAgentData(); render(); };
-window.agDecide = async (id, dec) => {
-  if (!needToken()) return;
-  const st = S.data.studio; st.agents ||= {}; st.agents.decisions = Object.assign({}, st.agents.decisions || {}, { [id]: dec });
-  await saveStudio();
-  if (dec === "approved") runWf("agents.yml", { agent: "worker", job: "" });   // apply it now
-};
-
+window.agReload = async () => { S.data.agents = await loadAgentData(); tmRepaint(); };
 /* compact team strip for the Overview page */
 function agentStrip() {
   const A = S.data.agents; if (!A) return "";
   const st = A.status.agents || {}, w = agWorking(), cur = w[0]?.a.id;
-  const pending = A.proposals.filter(p => p.status === "pending").length;
+  const pending = agPending().length;
   const line = cur ? `${agName(cur)} is working: ${esc(w[0].s.step || w[0].s.task || "")}` : A.brief.headline ? `🧭 ${esc(A.brief.headline)}` : "AI team: first run tomorrow morning";
   return `<a class="card agstrip" href="#agents"><span class="dot ${cur ? "run" : "ok"}"></span><span class="main">${line}</span>${pending ? `<span class="pill off">${pending} to approve</span>` : ""}<span class="muted">AI team →</span></a>`;
 }
 
 /* full refresh every minute (brief, plan, proposals); live parts refresh every 4 s above */
 setInterval(async () => {
-  if ((location.hash || "").slice(1).split("&")[0] !== "agents" || !S.data || document.hidden) return;
-  try { S.data.agents = await loadAgentData(); if (!document.activeElement || document.activeElement === document.body) render(); } catch { }
+  if (!agTab() || !S.data || document.hidden) return;
+  try { S.data.agents = await loadAgentData(); tmRepaint(); } catch { }
 }, 60000);

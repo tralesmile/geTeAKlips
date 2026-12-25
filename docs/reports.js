@@ -17,7 +17,20 @@ async function loadReportData() {
     getJSON("state/history/audience.json", {}), getJSON("state/history/alerts.json", []),
     getJSON("state/history/reports/index.json", []), getJSON("state/agents/digest.json", {}),
     ...months.map(m => getJSON(`state/history/posts-${m}.json`, []))]);
-  const archive = posts.flat().sort((a, b) => a.at - b.at);
+  const archive = posts.flat();
+  /* the archive is saved once or twice a day; add the newest view counts and posts the app already loaded */
+  const byId = Object.fromEntries(archive.map(r => [r.id, r]));
+  for (const p of S.data.posts) {
+    const id = p.request_id || `${p.name}@${p.posted_at}`, r = byId[id];
+    if (r) { if ((p.views || 0) > (r.views || 0)) Object.assign(r, { views: p.views, likes: p.likes, comments: p.comments, shares: p.shares, per_platform: p.per_platform || r.per_platform }); }
+    else { const k = S.data.profiles[p.profile]?.kind; archive.push({ id, at: p.posted_at, slot: p.profile, user: p.user, kind: !k || k === "clips" ? "clip" : k, streamer: p.streamer, hook: p.hook || p.title || "", hook_style: p.hook_style, layout: p.layout, source: p.source, recycled: !!p.recycled_from, platforms: p.platforms || [], per_platform: p.per_platform || {}, views: p.views || 0, likes: p.likes || 0, comments: p.comments || 0, shares: p.shares || 0 }); }
+  }
+  for (const m of S.data.memes || []) {
+    const id = m.request_id || `meme@${m.posted_at}`, r = byId[id];
+    if (r) r.views = Math.max(r.views || 0, m.views || 0);
+    else if (m.posted_at) archive.push({ id, at: m.posted_at, slot: m.profile || "tips", user: m.user || "tips", kind: `meme:${m.format || "meme"}`, hook: m.topic || m.title || "", platforms: m.platforms || ["instagram"], per_platform: {}, views: m.views || 0, likes: m.likes || 0, comments: 0, shares: 0 });
+  }
+  archive.sort((a, b) => a.at - b.at);
   return { daily, accounts: accs.accounts || {}, audience, alerts, index, digest, archive, loaded: now() };
 }
 async function rpEnsure() {
@@ -48,17 +61,17 @@ function bars(rows, opt = {}) {      // rows: [{label, value, sub, color}]
 }
 
 function lineChart(series, labels) {   // series: [{name, values[], color}]
-  const W = 700, H = 190, P = 28, all = series.flatMap(s => s.values.filter(v => v != null));
+  const W = Math.max(300, Math.min(700, innerWidth - 66)), H = 190, P = 34, all = series.flatMap(s => s.values.filter(v => v != null));
   if (!all.length || labels.length < 2) return '<p class="muted">Not enough days yet. The history started on 21 Dec 2026; this fills in day by day.</p>';
   const max = Math.max(...all), min = Math.min(0, ...all), x = i => P + (W - P - 6) * i / (labels.length - 1), y = v => H - P - (H - P - 8) * (v - min) / Math.max(1, max - min);
-  let svg = `<svg class="chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">`;
+  let svg = `<svg class="chart" viewBox="0 0 ${W} ${H}" style="height:auto">`;
   [0, .5, 1].forEach(t => { const v = min + (max - min) * t; svg += `<line x1="${P}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="2" y="${y(v) + 4}" font-size="10" fill="var(--muted)">${fmt(Math.round(v))}</text>`; });
   series.forEach((s, j) => {
     const pts = s.values.map((v, i) => v == null ? null : `${x(i)},${y(v)}`).filter(Boolean);
     if (pts.length) svg += `<polyline fill="none" stroke="${s.color || COLORS[j % COLORS.length]}" stroke-width="2" points="${pts.join(" ")}"/>`;
   });
-  const step = Math.ceil(labels.length / 7);
-  labels.forEach((l, i) => { if (i % step === 0 || i === labels.length - 1) svg += `<text x="${x(i)}" y="${H - 8}" font-size="10" text-anchor="middle" fill="var(--muted)">${esc(l.slice(5))}</text>`; });
+  const step = Math.ceil(labels.length / (W < 500 ? 5 : 8));
+  labels.forEach((l, i) => { if (i % step === 0) svg += `<text x="${x(i)}" y="${H - 8}" font-size="10" text-anchor="middle" fill="var(--muted)">${esc(l.slice(5))}</text>`; });
   svg += "</svg>";
   const legend = series.length > 1 ? `<div class="row" style="margin-top:6px;flex-wrap:wrap">${series.map((s, j) => `<span class="row" style="gap:4px;font-size:12px"><span class="dot" style="background:${s.color || COLORS[j % COLORS.length]}"></span>${esc(s.name)}</span>`).join("")}</div>` : "";
   return svg + legend;

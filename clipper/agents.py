@@ -1,9 +1,12 @@
 """The AI agent team: an orchestrator plus specialists, all on free Gemini, shown in Clip Studio → Agents.
 
 Daily order (config.yaml → agents.schedule, Skopje time, before posting starts):
-  orchestrator/plan → ops → analyst → researcher → creator → designer → worker → (Claude Director)
+  reporter → orchestrator/plan → ops → analyst → creator → designer → checker → worker → (Claude Director)
   → orchestrator/brief (daily brief to the phone).
 Jobs run one after another inside one workflow (agents.yml, one run at a time), so they never overlap.
+
+Every agent first reads the team's memory (clipper/learning.py). New suggestions wait as "checking" until the
+Checker has compared them with the facts; only then the owner sees them.
 
 Agents only SUGGEST changes ("proposals"). The owner approves or rejects them in Clip Studio
 (studio.json → agents.decisions). The Worker then applies approved settings changes (only a safe
@@ -35,6 +38,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 from . import digest as digest_mod
+from . import learning
 from .common import ROOT, SWITCH_DEFAULTS, alert, load_config, log_error, switch
 from .llm import LLMError, complete
 
@@ -202,7 +206,9 @@ def parse_json(text):
 def ask(cfg, agent, task, context, schema, images=None, search=0):
     me = team(cfg).get(agent, {})
     prompt = (f"You are {me.get('name', agent)}, one agent in an AI team. Your role: {me.get('role', '')}\n"
-              f"{RULES}\n\nTODAY'S TASK FROM THE ORCHESTRATOR: {task}\n\nCONTEXT:\n{context}\n\n"
+              f"{RULES}\n\nWHAT THE TEAM LEARNED (respect this, don't suggest rejected things again):\n"
+              f"{learning.memory_text() or '- nothing yet'}\n\n"
+              f"TODAY'S TASK FROM THE ORCHESTRATOR: {task}\n\nCONTEXT:\n{context}\n\n"
               f"Reply with ONLY one JSON object, no markdown, in this shape:\n{schema}")
     last = None
     for attempt in range(2):
@@ -227,7 +233,8 @@ def J(x, limit=9000):
 
 
 PROPOSAL_SCHEMA = ('"proposals": [{"kind": "settings|build|idea", "title": "short", "why": "evidence in one '
-                   'sentence", "patch": {only for kind settings, see below}}]')
+                   'sentence", "patch": {only for kind settings, see below}, "measure": {"metric": '
+                   '"median_views|views|errors|none", "on": ["slot, streamer or error source it should move"]}}]')
 PATCH_HELP = ("A settings patch may only use: {\"profiles\": {\"<slot>\": {\"times\": [\"HH:MM\", ...], "
               "\"platforms\": [\"tiktok\"|\"instagram\"|\"youtube\"], \"paused\": true|false}}}, "
               "{\"streamers\": {\"<name>\": {\"paused\": true|false, \"queue_target\": 1-10}}} or "
@@ -266,7 +273,7 @@ def orchestrator_plan(cfg, d, task):
            f"\nYesterday's brief: {J(yesterday, 2500)}\nOpen proposals: {J(open_props, 2000)}\nYour team: {J(roster)}")
     out = ask(cfg, "orchestrator", task, ctx,
               '{"focus": "one sentence: the most important goal today", "why": "one sentence", '
-              '"tasks": {"ops": "...", "analyst": "...", "researcher": "...", "creator": "...", "designer": "..."}, '
+              '"tasks": {"ops": "...", "analyst": "...", "creator": "...", "designer": "..."}, '
               '"summary": "one line for the owner"}')
     out["date"] = today()
     jsave("plan.json", out)
@@ -339,32 +346,65 @@ def trends():
     return out
 
 
-def researcher(cfg, d, task):
-    t = trends()
-    ctx = base_context(cfg, d, ("radar", "top_posts_7d")) + f"\nGoogle Trends today (search topics): {J(t, 3500)}"
-    out = ask(cfg, "researcher", task, ctx,
-              '{"summary": "one line", "trends": [{"trend": "...", "region": "RS|MK|HR|US", '
-              '"fits_account": "slot", "how": "how we could use it today"}], '
-              '"formats": [{"format": "...", "why_it_works": "...", "fits_account": "..."}], '
-              '"watch": ["streamers, pages or topics to watch"], "sources": ["urls if you used web search"], '
-              + PROPOSAL_SCHEMA + "}\n" + PATCH_HELP, search=0)   # free Gemini blocks web search
-    out["google_trends"] = t
-    return out
+def real_clips(limit=14):
+    """Clips that really exist (waiting in the queue), newest first, with what is said in them."""
+    clips = sorted(((jload("../queue.json", {}) or {}).get("clips") or []), key=lambda c: -(c.get("made_at") or 0))
+    return [{"clip": c["name"], "streamer": c.get("streamer"), "hook": c.get("hook"), "title": c.get("title"),
+             "caption": (c.get("caption") or "")[:220], "said": (c.get("said") or "")[:500]} for c in clips[:limit]]
+
+
+def names_real_person(cfg, text):
+    """True when a text mentions one of our streamers (also in Serbian cases: Ljatifov, Miretu)."""
+    stems = {re.sub(r"[^a-z]", "", s["name"].lower())[:5] for s in cfg.get("streamers") or []}
+    words = re.findall(r"[a-zčćšžđ]+", str(text).lower())
+    return any(w.startswith(st) for st in stems if len(st) >= 4 for w in words)
+
+
+def keep_real_ideas(cfg, out, clips):
+    """Code check before the Checker: hooks need a clip that exists, format ideas may not use real people."""
+    known = {c["clip"]: c for c in clips}
+    good, dropped = [], 0
+    for h in out.get("hooks") or []:
+        c = known.get(str(h.get("clip"))) if isinstance(h, dict) else None
+        if c and h.get("better_hook"):
+            good.append({"type": "hook", "clip": c["clip"], "account": c["streamer"], "format": "clip",
+                         "title": c.get("title") or c.get("hook") or "", "hook": str(h["better_hook"])[:120],
+                         "old_hook": c.get("hook"), "why": str(h.get("why", ""))[:240]})
+        else:
+            dropped += 1
+    for f in out.get("formats") or []:
+        if not isinstance(f, dict) or not f.get("title") or \
+                names_real_person(cfg, " ".join(str(f.get(k, "")) for k in ("title", "hook", "script"))):
+            dropped += 1
+            continue
+        good.append({"type": "format", **{k: str(f.get(k, ""))[:900] for k in
+                                          ("account", "format", "title", "hook", "script", "why")}})
+    return good, dropped
 
 
 def creator(cfg, d, task):
-    bank = jload("ideas.json", [])
-    ctx = (base_context(cfg, d, ("top_posts_7d",)) +
-           f"\nIdeas already in the bank (don't repeat): {J([i.get('title') for i in bank[-40:]], 2500)}")
+    t, clips, bank = trends(), real_clips(), jload("ideas.json", [])
+    ctx = (base_context(cfg, d, ("radar", "top_posts_7d")) + f"\nGoogle Trends today: {J(t, 3000)}"
+           f"\nREAL CLIPS waiting to be posted (\"said\" = what is really said in them): {J(clips, 9000)}"
+           f"\nIdeas already in the bank (don't repeat): {J([i.get('title') for i in bank[-40:]], 2000)}")
     out = ask(cfg, "creator", task, ctx,
-              '{"summary": "one line", "ideas": [{"account": "slot", "format": "meme|toon|chat|quiz|clip|story|...", '
-              '"title": "...", "hook": "first 2 seconds on screen", "script": "3-6 short lines", '
-              '"why": "why this audience will watch"}], ' + PROPOSAL_SCHEMA + "}\nGive 6 ideas. "
-              + PATCH_HELP)
+              '{"summary": "one line", "trends": [{"trend": "...", "region": "RS|MK|HR|US", "fits_account": "slot", '
+              '"how": "how we could use it today"}], '
+              '"hooks": [{"clip": "exact clip name from REAL CLIPS", "better_hook": "same language as the clip", '
+              '"why": "..."}], '
+              '"formats": [{"account": "slot", "format": "meme|toon|chat|quiz|wyr|story", "title": "...", '
+              '"hook": "first 2 seconds on screen", "script": "3-6 short lines", "why": "why this audience watches"}], '
+              + PROPOSAL_SCHEMA + "}\nGive 3 hooks and 3 format ideas. HARD RULES: a hook may only say what the clip's "
+              "title, caption or \"said\" text really shows; never invent events, sums of money, accusations or quotes. "
+              "Format ideas use invented characters only: never a streamer, celebrity or other real person. " + PATCH_HELP)
+    good, dropped = keep_real_ideas(cfg, out, clips)
+    for k in ("hooks", "formats"):
+        out.pop(k, None)
     stamp = int(time.time())
-    for i in out.get("ideas") or []:
-        bank.append(dict(i, at=stamp, by="creator"))
-    jsave("ideas.json", bank[-120:])
+    for n, i in enumerate(good):
+        i.update(id=f"i{stamp}{n}", at=stamp, by="creator", status="checking")
+    out.update(ideas=good, dropped=dropped, google_trends=t)
+    jsave("ideas.json", (bank + good)[-120:])
     return out
 
 
@@ -409,7 +449,8 @@ def orchestrator_brief(cfg, d, task):
     ctx = (f"Now: {local_now():%A %d %b %Y %H:%M} Skopje.\nPlan: {J(jload('plan.json', {}), 1500)}\n"
            f"Today's agent outputs: {J(outs, 11000)}\nClaude agents: {J(claude, 1500)}\n"
            f"Waiting for the owner's OK: {J([(p['id'], p['title']) for p in pending], 1500)}\n"
-           f"Totals: {J(d.get('totals'))}")
+           f"Totals: {J(d.get('totals'))}\n"
+           "Only repeat facts from the agent outputs; the Checker's blocked items are not facts.")
     out = ask(cfg, "orchestrator", task, ctx,
               '{"headline": "one sentence", "summary": "one line", "did": ["what the team did today and what it found"], '
               '"why": "why this matters for growth", "where": ["which accounts / parts this is about"], '
@@ -481,9 +522,17 @@ def norm(t):
     return re.sub(r"[^a-z0-9]+", " ", str(t).lower()).strip()
 
 
-def add_proposals(cfg, agent, items):
+def tell_owner(props):
+    waiting = sum(1 for p in props if p["status"] == "pending")
+    alert("proposals", f"🧭 {waiting} suggestion(s) waiting for your OK",
+          "Your AI team has new, checked suggestions. Approve or reject them in Clip Studio → AI team.", priority=3)
+
+
+def add_proposals(cfg, agent, items, hold=True):
+    """Save new suggestions. hold=True: they wait for the Checker before the owner sees them."""
+    hold = hold and "checker" in team(cfg)
     props = jload("proposals.json", [])
-    recent = [p for p in props if p.get("status") in ("pending", "approved") or p.get("at", 0) > time.time() - 14 * 86400]
+    recent = [p for p in props if p.get("status") in ("checking", "pending", "approved") or p.get("at", 0) > time.time() - 14 * 86400]
     known = {norm(p.get("title")) for p in recent}
     added = 0
     for i, p in enumerate((items or [])[:3]):
@@ -497,7 +546,8 @@ def add_proposals(cfg, agent, items):
             kind, patch = "idea", None            # not a safe settings change: keep it as an idea
         props.append({"id": f"{agent[:3]}{int(time.time() * 1000) % 10**9}{i}", "at": int(time.time()), "by": agent, "kind": kind,
                       "title": str(p["title"])[:140], "why": str(p.get("why", ""))[:400], "patch": patch,
-                      "status": "pending"})
+                      "measure": p.get("measure") if isinstance(p.get("measure"), dict) else None,
+                      "status": "checking" if hold else "pending"})
         known.add(norm(p["title"]))
         added += 1
     pending = [p for p in props if p["status"] == "pending"]
@@ -505,10 +555,9 @@ def add_proposals(cfg, agent, items):
         p["status"] = "expired"
     jsave("proposals.json", props[-200:])
     if added:
-        log(agent, "proposal", f"{added} new proposal(s) for your OK")
-        waiting = sum(1 for p in props if p["status"] == "pending")
-        alert("proposals", f"🧭 {waiting} suggestion(s) waiting for your OK",
-              "Your AI team has new suggestions. Approve or reject them in Clip Studio → AI team.", priority=3)
+        log(agent, "proposal", f"{added} new suggestion(s)" + (" for the Checker" if hold else " for your OK"))
+        if not hold:
+            tell_owner(props)
     return added
 
 
@@ -572,6 +621,83 @@ def tidy_proposals(cfg):
     return closed
 
 
+def checker(cfg, d, task):
+    """Second pair of eyes: new suggestions and ideas reach the owner only after this."""
+    props, bank = jload("proposals.json", []), jload("ideas.json", [])
+    todo = [p for p in props if p["status"] == "checking"
+            or (p["status"] == "pending" and (p.get("check") or {}).get("ok") is None)]
+    ideas = [i for i in bank if i.get("status") == "checking"]
+    if not todo and not ideas:
+        return {"summary": "nothing new to check"}
+    clips = {c["clip"]: c for c in real_clips(60)}
+    slim = lambda p: {k: p.get(k) for k in ("id", "by", "kind", "title", "why", "patch")}   # noqa: E731
+    live_now = [slim(p) for p in props if p["status"] == "approved"
+                or (p["status"] in ("applied", "done") and p.get("done_at", 0) > time.time() - 21 * 86400)]
+    ctx = (base_context(cfg, d, ("streamers_7d", "hours_7d", "queue_by_streamer")) +
+           f"\n\nNEW SUGGESTIONS TO CHECK: {J([slim(p) for p in todo], 7000)}"
+           f"\nALREADY APPROVED OR LIVE: {J(live_now, 5000)}"
+           f"\nNEW IDEAS TO CHECK (with the real clip they are about): "
+           f"{J([dict({k: i.get(k) for k in ('id', 'type', 'title', 'hook', 'script')}, real_clip=clips.get(i.get('clip'))) for i in ideas], 8000)}")
+    out = ask(cfg, "checker", task, ctx,
+              '{"summary": "one line for the owner", "proposals": [], "checked": [{"id": "suggestion id", '
+              '"verdict": "ok|block", "confidence": "high|medium|low", "note": "one short sentence for the owner", '
+              '"replaces": "id of an ALREADY APPROVED OR LIVE item it contradicts, else empty"}], '
+              '"ideas": [{"id": "idea id", "verdict": "ok|block", "note": "short"}]}\n'
+              "Check every item. BLOCK a suggestion when its evidence is not in the numbers or contradicts them, when "
+              "it repeats something live, rejected or already built, or when it is too vague to act on. "
+              "confidence = how strong the numbers are (under 10 posts is low). If a good suggestion contradicts an "
+              "approved one, keep it ok and fill replaces. BLOCK an idea when its hook or script claims anything the "
+              "real clip's title, caption or said text does not show, or names a real person in an invented story.")
+    verdict = {str(x.get("id")): x for x in (out.get("checked") or []) if isinstance(x, dict)}
+    ids = {p["id"] for p in props if p["status"] in ("approved", "applied")}
+    ok = blocked = 0
+    for p in todo:
+        v = verdict.get(p["id"])
+        if not v:
+            continue                              # not answered: the Worker lets it through as "not checked"
+        note = str(v.get("note", ""))[:240]
+        if v.get("verdict") == "block":
+            p.update(status="blocked", done_at=int(time.time()), result=note)
+            blocked += 1
+            continue
+        conf = v.get("confidence") if v.get("confidence") in ("high", "medium", "low") else "low"
+        p.update(status="pending", check={"ok": True, "confidence": conf, "note": note})
+        if str(v.get("replaces") or "") in ids and v["replaces"] != p["id"]:
+            p["replaces"] = v["replaces"]
+        ok += 1
+    iv = {str(x.get("id")): x for x in (out.get("ideas") or []) if isinstance(x, dict)}
+    bad = {i["id"] for i in ideas if (iv.get(i["id"]) or {}).get("verdict") != "ok"}   # ideas: only a clear ok passes
+    for i in ideas:
+        i["status"] = "ok"
+    jsave("ideas.json", [i for i in bank if i.get("id") not in bad])
+    jsave("proposals.json", props)
+    learning.memory(cfg)
+    if ok:
+        tell_owner(props)
+    return {"summary": f"checked {len(todo)} suggestion(s) and {len(ideas)} idea(s): {ok} passed, "
+                       f"{blocked} blocked, {len(bad)} idea(s) removed",
+            "checked": [{"title": p["title"], "result": "blocked" if p["status"] == "blocked" else "passed",
+                         "note": p.get("result") if p["status"] == "blocked" else (p.get("check") or {}).get("note")}
+                        for p in todo if p["id"] in verdict]}
+
+
+def undo_patch(cfg, patch):
+    """The values a settings patch is about to replace, so the change can be taken back. None if unknown."""
+    out = {}
+    profs = (cfg.get("posting") or {}).get("profiles") or {}
+    streamers = {s["name"]: s for s in cfg.get("streamers") or []}
+    for top, src in (("profiles", profs), ("streamers", streamers)):
+        for name, o in (patch.get(top) or {}).items():
+            for k in o:
+                old = (src.get(name) or {}).get(k, False if k == "paused" else None)
+                if old is None:
+                    return None
+                out.setdefault(top, {}).setdefault(name, {})[k] = old
+    for k in patch.get("switches") or {}:
+        out.setdefault("switches", {})[k] = switch(k)
+    return out or None
+
+
 def apply_patch(studio, patch):
     for slot, o in (patch.get("profiles") or {}).items():
         studio.setdefault("profiles", {}).setdefault(slot, {}).update(o)
@@ -582,19 +708,43 @@ def apply_patch(studio, patch):
 
 
 def worker(cfg, d, task):
+    props = jload("proposals.json", [])
+    late = [p for p in props if p["status"] == "checking"]
+    for p in late:                                # the Checker could not run: show them, marked as not checked
+        p.update(status="pending", check={"ok": None, "note": "The Checker could not look at this one"})
+    bank = jload("ideas.json", [])
+    if any(i.get("status") == "checking" for i in bank):      # unchecked ideas never stay in the bank
+        jsave("ideas.json", [i for i in bank if i.get("status") != "checking"])
+    if late:
+        jsave("proposals.json", props)
+        tell_owner(props)
     tidied = tidy_proposals(cfg)
     path = ROOT / "studio.json"
     studio = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     decisions = (studio.get("agents") or {}).get("decisions") or {}
     props = jload("proposals.json", [])
-    applied, handed, rejected, expired = [], [], [], 0
+    applied, handed, rejected, expired, undone = [], [], [], 0, []
+    byid = {p["id"]: p for p in props}
     for p in props:
         dec = decisions.get(p["id"])
+        if p["status"] == "approved" and dec == "rejected":       # cancelled before it was built
+            p.update(status="rejected", done_at=int(time.time()), result="cancelled before it was built")
+            rejected.append(p["title"])
+            continue
+        if p["status"] == "applied" and dec == "undo" and valid_patch(cfg, p.get("undo")):
+            apply_patch(studio, p["undo"])
+            p.update(status="undone", undone_at=int(time.time()), result="taken back by you")
+            undone.append(p["title"])
+            continue
+        old = byid.get(p.get("replaces"))
+        if p["status"] == "pending" and dec == "approved" and old and old["status"] == "approved":
+            old.update(status="replaced", done_at=int(time.time()), result=f"replaced by: {p['title']}"[:200])
         if p["status"] == "pending" and dec == "rejected":
-            p["status"] = "rejected"
+            p["status"], p["done_at"] = "rejected", int(time.time())
             rejected.append(p["title"])
         elif p["status"] == "pending" and dec == "approved":
             if p["kind"] == "settings" and valid_patch(cfg, p.get("patch")):
+                p["undo"] = undo_patch(cfg, p["patch"])
                 apply_patch(studio, p["patch"])
                 p["status"], p["done_at"] = "applied", int(time.time())
                 applied.append(p["title"])
@@ -606,10 +756,13 @@ def worker(cfg, d, task):
         elif p["status"] == "pending" and p.get("at", 0) < time.time() - 10 * 86400:
             p["status"] = "expired"
             expired += 1
-    if applied:
+    if applied or undone:
         path.write_text(json.dumps(studio, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     jsave("proposals.json", props)
+    learning.update(cfg)                          # starts measuring what was just applied, refreshes the memory
     parts = []
+    if undone:
+        parts.append(f"took back {len(undone)}: " + "; ".join(undone))
     if applied:
         parts.append(f"applied {len(applied)}: " + "; ".join(applied))
     if handed:
@@ -646,7 +799,7 @@ def answer_requests(cfg, d, task, agent):
         answers.append({"id": q["id"], "agent": agent, "q": str(q.get("text", ""))[:500], "at": int(time.time()),
                         "answer": str(out.get("answer", ""))[:2000], "next_steps": out.get("next_steps") or []})
         if out.get("proposals"):
-            add_proposals(cfg, agent, out["proposals"])
+            add_proposals(cfg, agent, out["proposals"], hold=False)   # you asked, so you see them right away
     jsave("answers.json", answers[-60:])
     return {"summary": f"answered {len(todo)} question(s) from you", "answers": [a["answer"] for a in answers[-len(todo):]]}
 
@@ -655,8 +808,11 @@ def reporter_snapshot(cfg, d, task):
     from . import history
     row = history.snapshot(cfg)
     sent = history.alerts(cfg, row)
+    news = learning.update(cfg)
+    for n in news:
+        log("reporter", "result", n)
     t = row.get("totals") or {}
-    return {"summary": f"saved today's numbers: {len(row.get('accounts') or {})} accounts, "
+    return {"results": news, "summary": f"saved today's numbers: {len(row.get('accounts') or {})} accounts, "
                        f"{t.get('followers', 0):,} followers in total, queue {t.get('queue', 0)}; "
                        f"{len(sent)} alert(s) sent", "alerts": [x[1] for x in sent]}
 
@@ -672,16 +828,16 @@ def reporter_report(kind):
 
 
 JOBS = {("orchestrator", "plan"): orchestrator_plan, ("ops", "check"): ops, ("analyst", "analyze"): analyst,
-        ("researcher", "research"): researcher, ("creator", "create"): creator, ("designer", "design"): designer,
+        ("checker", "check"): checker, ("creator", "create"): creator, ("designer", "design"): designer,
         ("worker", "apply"): worker, ("orchestrator", "brief"): orchestrator_brief,
         ("reporter", "snapshot"): reporter_snapshot, ("reporter", "weekly"): reporter_report("week"),
         ("reporter", "monthly"): reporter_report("month")}
+CHECK_TASK = "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones."
 DEFAULT_TASKS = {
     "plan": "Read the numbers and set today's focus; give each agent one concrete task.",
     "check": "Check the last 24 hours: failed jobs, errors, missed posts, empty queues. Say what broke and who fixes it.",
     "analyze": "Find what works and what doesn't per account, hour, streamer and hook; describe each audience.",
-    "research": "Find today's trends and formats our accounts can use, Balkans first.",
-    "create": "Write 6 new content ideas for the accounts that need them most.",
+    "create": "Find today's trends, write stronger hooks for clips we really have, and new format ideas.",
     "design": "Review the next thumbnails, hooks and captions; make them stronger.",
     "apply": "Apply what the owner approved.",
     "snapshot": "Save today's numbers and send alerts.",
@@ -710,6 +866,8 @@ def run_job(cfg, agent, job, d=None):
         raise SystemExit(f"unknown job {agent}/{job} (Claude agents run as Claude scheduled tasks)")
     task = (jload("plan.json", {}).get("tasks") or {}).get(agent) if jload("plan.json", {}).get("date") == today() \
         and job not in ("plan", "brief", "apply", "snapshot", "weekly", "monthly") else None
+    if agent == "checker":
+        task = CHECK_TASK
     task = task or DEFAULT_TASKS.get(job, "Answer the owner's question")
     set_status(agent, "working", task, job=job)
     log(agent, "start", f"{job}: {task}")
@@ -723,7 +881,7 @@ def run_job(cfg, agent, job, d=None):
         live(agent, step="Saving the results", pct=90)
         out = out if isinstance(out, dict) else {"summary": str(out)}
         out.update({"agent": agent, "job": job, "at": int(time.time()), "task": task})
-        n = add_proposals(cfg, agent, out.pop("proposals", None)) if agent not in ("worker", "reporter") else 0
+        n = add_proposals(cfg, agent, out.pop("proposals", None)) if agent not in ("worker", "reporter", "checker") else 0
         out["new_proposals"] = n
         day = jload(f"days/{today()}.json", {})
         slot = agent if job not in ("plan", "brief", "weekly", "monthly") else f"{agent}_{job}"
@@ -798,6 +956,8 @@ def main():
     ap.add_argument("--kind", default="idea")
     ap.add_argument("--title", default="")
     ap.add_argument("--why", default="")
+    ap.add_argument("--metric", default="", help="median_views|views|errors: what should move if it works")
+    ap.add_argument("--on", default="", help="slot, streamer or error source for --metric, comma separated")
     ap.add_argument("--patch", default="", help="JSON settings patch (kind settings)")
     a = ap.parse_args()
     cfg = load_config()
@@ -814,7 +974,9 @@ def main():
         return
     if a.cmd == "propose":                    # Claude agents suggest something for the owner's OK
         patch = json.loads(a.patch) if a.patch else None
-        n = add_proposals(cfg, a.agent, [{"kind": a.kind, "title": a.title, "why": a.why, "patch": patch}])
+        n = add_proposals(cfg, a.agent, [{"kind": a.kind, "title": a.title, "why": a.why, "patch": patch,
+                                       "measure": {"metric": a.metric, "on": [x.strip() for x in a.on.split(",") if x.strip()]}
+                                       if a.metric else None}])
         print("added" if n else "not added (duplicate or invalid)")
         return
     if a.cmd == "done":                       # Claude finished an approved build

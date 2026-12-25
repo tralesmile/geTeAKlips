@@ -178,7 +178,7 @@ views.overview = () => {
   ${problemsBanner()}
   ${!S.token && !S.session ? `<div class="banner">Read-only mode. Add your GitHub token in <a href="#settings">Control</a> to change schedules, delete clips and start runs.</div>` : ""}
   <div class="grid kpis">
-    ${kpi(fmt(total), "views (7 days)", `<div class="today">today <b>${fmt(rT.reduce((a, x) => a + x.views, 0))}</b></div>`)}${kpi(posts7, "posts (7 days)", `<div class="today">today <b>${postsT}</b></div>`)}${kpi(fmt(posts7 ? Math.round(total / posts7) : 0), "avg views / post", `<div class="today">clips waiting <b>${(d.queue?.clips || []).length}</b></div>`)}
+    ${kpi(fmt(weekTotals(7).views), "views (7 days)", `<div class="today">today <b>${fmt(rT.reduce((a, x) => a + x.views, 0))}</b></div>`)}${kpi(weekTotals(7).posts, "posts (7 days)", `<div class="today">today <b>${postsT}</b></div>`)}${kpi(fmt(posts7 ? Math.round(total / posts7) : 0), "avg views / post", `<div class="today">clips waiting <b>${(d.queue?.clips || []).length}</b></div>`)}
     ${kpi(best ? fmt(best.views) : "—", "best post", best ? `<div class="muted t" style="font-size:12px">${esc(best.post.hook || "")}</div>` : "")}
   </div>
   <h2>Views per day</h2>
@@ -641,7 +641,7 @@ window.askAI = async () => {
 };
 
 /* ---------- router ---------- */
-const TITLES = { chat: "Chat", reports: "Reports", agents: "AI team", overview: "Overview", queue: "Queue", schedule: "Schedule", posts: "Posts", insights: "Insights & AI", accounts: "Accounts", setup: "Integrations", settings: "Control" };
+const TITLES = { chat: "Chat", reports: "Reports", agents: "AI team", tv: "TV", overview: "Overview", queue: "Queue", schedule: "Schedule", posts: "Posts", insights: "Insights & AI", accounts: "Accounts", setup: "Integrations", settings: "Control" };
 const themeBtn = () => `<button class="small ghost themebtn" onclick="toggleTheme()">${document.documentElement.dataset.theme === "light" ? "☾ Dark mode" : "☀ Light mode"}</button>`;
 window.toggleTheme = () => {
   const t = document.documentElement.dataset.theme === "light" ? "dark" : "light";

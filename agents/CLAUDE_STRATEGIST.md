@@ -13,9 +13,11 @@ Nobody is watching live: never ask questions. Usage is limited: no subagents; at
    Shorts in the Balkans and the US; changes in platform rules or monetisation; what similar accounts do.
    Keep sources.
 4. Review each account against GROWTH_PLAN.md with the numbers: keep, change or stop. Describe each audience.
+   Read `state/agents/memory.json` first (owner's rules, measured results, what he rejected): respect it.
 5. Write up to 5 proposals for the owner (they appear in Clip Studio → AI team to approve):
    `python -m clipper.agents propose claude_strategist --kind build|settings|idea --title "..." --why "evidence"`
-   (settings proposals need `--patch '<json>'`; see PATCH_HELP in clipper/agents.py for the allowed keys).
+   Add `--metric median_views|views|errors --on "slot or streamer"` when a number can show if it worked.
+   The Checker looks at them at 10:20, then the owner sees them (settings proposals need `--patch '<json>'`; see PATCH_HELP in clipper/agents.py for the allowed keys).
 6. Add a dated "Weekly review" section at the end of GROWTH_PLAN.md (short: findings, sources, decisions needed).
    Add one dated line to ARCHITECTURE.md §12 only if you changed how something works.
 7. `python -m clipper.agents report claude_strategist --state done --summary "<2 lines>"`, commit, `git pull

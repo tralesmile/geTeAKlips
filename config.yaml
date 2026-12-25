@@ -481,12 +481,12 @@ agents:
        role: "Checks jobs, errors, missed posts and empty queues; says what broke and who fixes it"}
     - {id: analyst, name: Analyst, emoji: "📊", engine: gemini,
        role: "Audience and performance: what works on which account, when, and why"}
-    - {id: researcher, name: Researcher, emoji: "🔎", engine: gemini,
-       role: "Trends in the Balkans and the US, new formats worth testing"}
     - {id: creator, name: Creator, emoji: "✍️", engine: gemini,
-       role: "Writes new content ideas, hooks and short scripts for each account"}
+       role: "Finds trends, writes stronger hooks for clips we really have, and new format ideas"}
     - {id: designer, name: Designer, emoji: "🎨", engine: gemini,
        role: "Looks at the next thumbnails, hooks and captions and makes them stronger"}
+    - {id: checker, name: Checker, emoji: "✅", engine: gemini,
+       role: "Checks every suggestion and idea against the facts before you see it"}
     - {id: worker, name: Worker, emoji: "⚙️", engine: code,
        role: "Applies what you approved; hands approved builds to Claude"}
     - {id: reporter, name: Reporter, emoji: "📑", engine: code,
@@ -500,9 +500,9 @@ agents:
     - [orchestrator, plan, "09:05"]
     - [ops, check, "09:20"]
     - [analyst, analyze, "09:35"]
-    - [researcher, research, "09:50"]
-    - [creator, create, "10:05"]
-    - [designer, design, "10:20"]
+    - [creator, create, "09:50"]
+    - [designer, design, "10:05"]
+    - [checker, check, "10:20"]
     - [worker, apply, "10:35"]
     - [claude_director, daily, "11:41"]
     - [orchestrator, brief, "12:05"]

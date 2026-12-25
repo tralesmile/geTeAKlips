@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       agent:
-        description: "Agent to run now (orchestrator, ops, analyst, researcher, creator, designer, worker, reporter, all) — empty = what's due"
+        description: "Agent to run now (orchestrator, ops, analyst, creator, designer, checker, worker, reporter, all) — empty = what's due"
         required: false
         default: ""
       job:

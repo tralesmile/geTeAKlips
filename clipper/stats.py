@@ -98,6 +98,15 @@ def fetch_direct(d):
     return per
 
 
+def keep_highest(per, old):
+    """Views, likes ... never go down: Upload-Post sometimes answers with a much lower number for a day."""
+    for plat, o in (old or {}).items():
+        n = per.setdefault(plat, {})
+        for m in METRICS:
+            n[m] = max(n.get(m) or 0, o.get(m) or 0)
+    return per
+
+
 def main():
     cfg = load_config()
     try:
@@ -105,12 +114,18 @@ def main():
     except (OSError, ValueError):
         posts = []
     week_ago = time.time() - 7 * 86400
+    key = lambda p: (p.get("request_id") or p.get("name"), p.get("posted_at"))   # noqa: E731
+    try:
+        before = {key(p): p.get("per_platform") for p in json.loads(STATS.read_text())["posts"]}
+    except (OSError, ValueError, KeyError):
+        before = {}
     rows = []
     for p in posts:
         if not (p.get("request_id") or p.get("direct")) or p.get("posted_at", 0) < week_ago:
             continue
         per = (fetch(p["request_id"]) if p.get("request_id") else {}) or {}
         per.update(fetch_direct(p.get("direct")))
+        per = keep_highest(per, before.get(key(p)))
         if not per:
             continue
         total = {m: sum(v.get(m, 0) for v in per.values()) for m in METRICS}
@@ -130,7 +145,7 @@ def main():
             per.update(fetch_direct(mm.get("direct")))
             if per:
                 mm["likes"] = sum(v.get("likes", 0) for v in per.values())
-                mm["views"] = sum(v.get("views", 0) for v in per.values())
+                mm["views"] = max(mm.get("views") or 0, sum(v.get("views", 0) for v in per.values()))
     if memes:
         mem_path.write_text(json.dumps(memes, ensure_ascii=False, indent=1))
 

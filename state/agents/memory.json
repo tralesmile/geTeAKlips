@@ -1,0 +1,68 @@
+{
+ "updated": 1798219814,
+ "lessons": [
+  {
+   "id": "n-des1071790170",
+   "kind": "no",
+   "text": "The owner said no to: Standardize hook banner Y-offset to 22% height in clip renderer",
+   "at": 1798219458,
+   "expires": 1802107458
+  },
+  {
+   "id": "n-ops8653480",
+   "kind": "no",
+   "text": "The owner said no to: Add a free 2nd Gemini key",
+   "at": 1797865348,
+   "expires": 1801753348
+  },
+  {
+   "id": "n-ops8604600",
+   "kind": "no",
+   "text": "The owner said no to: Add 2nd Gemini key",
+   "at": 1797860460,
+   "expires": 1801748460
+  },
+  {
+   "id": "n-ana8441690",
+   "kind": "no",
+   "text": "The owner said no to: Pause Kai TikTok slot",
+   "at": 1797844169,
+   "expires": 1801732169
+  },
+  {
+   "id": "n-cla8379110",
+   "kind": "no",
+   "text": "The owner said no to: Keep yugoslovenko Instagram mostly original (Instagram 30-day repost rule)",
+   "at": 1797837911,
+   "expires": 1801725911
+  },
+  {
+   "id": "n-cla8379100",
+   "kind": "no",
+   "text": "The owner said no to: Hook A/B test: judge by median, not average",
+   "at": 1797837910,
+   "expires": 1801725910
+  },
+  {
+   "id": "n-cla8379100",
+   "kind": "no",
+   "text": "The owner said no to: AI budget guard: save Gemini quota for clip picking",
+   "at": 1797837910,
+   "expires": 1801725910
+  },
+  {
+   "id": "n-cla8379100",
+   "kind": "no",
+   "text": "The owner said no to: Stop the daily AI blackout: add a 2nd free Gemini key",
+   "at": 1797837910,
+   "expires": 1801725910
+  },
+  {
+   "id": "n-ana8007191",
+   "kind": "no",
+   "text": "The owner said no to: Filter Balkan streams for dispute keywords",
+   "at": 1797800719,
+   "expires": 1801688719
+  }
+ ]
+}

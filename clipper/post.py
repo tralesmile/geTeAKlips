@@ -75,6 +75,9 @@ def log_post(name, meta, resp, platforms, profile=None, user=None, extra_links=N
                 "title": meta.get("title"), "layout": meta.get("layout"),
                 "source": meta.get("source"), "platforms": platforms,
                 "hook_style": meta.get("hook_style"), "recycled_from": meta.get("recycled_from"),
+                "made_at": meta.get("made_at"),        # for the clip journey in Clip Studio
+                "check": {k: (meta.get("caption_check") or {}).get(k) for k in ("ai", "fixed", "dropped")}
+                if meta.get("caption_check") else None,
                 "profile": profile, "user": user, "direct": dict(DIRECT_IDS) or None,
                 "links": dict(post_links(resp.text), **{
                     {"instagram": "Instagram", "youtube": "YouTube"}.get(k, k): v
@@ -713,7 +716,7 @@ def write_queue_index():
                         "url": f"https://github.com/{repo}/releases/download/queue/{n}",
                         "made_at": meta.get("made_at"), "hook": meta.get("hook"),
                         "title": meta.get("title"), "caption": meta.get("caption"),
-                        "layout": meta.get("layout"), "duration": meta.get("duration"),
+                        "layout": meta.get("layout"), "duration": meta.get("duration"), "said": meta.get("said"),
                         "check": {k: (meta.get("caption_check") or {}).get(k) for k in
                                   ("ai", "fixed", "dropped", "texts_fixed", "examples", "rejected")}
                         if meta.get("caption_check") else None})

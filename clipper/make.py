@@ -250,6 +250,7 @@ def render_clip(streamer, url, c, folder, base, cfg):
         meta = dict(c, credit=credit, streamer=streamer["name"], vod=url, layout=layout,
                     safety=safe, style=look,
                     cover_ms=getattr(edit.render, "cover_ms", 500),
+                    said=" ".join(w[2].strip() for w in words)[:700],   # real words, for the AI Creator + Checker
                     made_at=int(time.time()))
         if streamer.get("tags") is not None:   # own hashtags (e.g. Balkan account)
             meta["tags"] = streamer["tags"]

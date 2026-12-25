@@ -139,14 +139,17 @@ def build():
     done = [t for t in betting if t.get("won") in (True, False)]
     wins = sum(1 for t in done if t.get("won") is True)
 
+    memes = [m for m in load("state/memes.json", []) if m.get("posted_at")]   # memes have their own log
+    since = lambda rows, days: [r for r in rows if r.get("posted_at", 0) >= now - days * day]   # noqa: E731
+
     out = {
         "made_at": now,
         "made_local": datetime.fromtimestamp(now, TZ).strftime("%Y-%m-%d %H:%M"),
         "totals": {
-            "views_7d": sum(_views(p, pl) for p in stats if p.get("posted_at", 0) >= now - 7 * day
-                            for pl in p.get("platforms") or []),
-            "posts_7d": sum(1 for p in posts if p.get("posted_at", 0) >= now - 7 * day),
-            "posts_24h": sum(1 for p in posts if p.get("posted_at", 0) >= now - day),
+            "views_7d": sum(_views(p, pl) for p in since(stats, 7) for pl in p.get("platforms") or [])
+            + sum(int(m.get("views") or 0) for m in since(memes, 7)),
+            "posts_7d": len(since(posts, 7)) + len(since(memes, 7)),
+            "posts_24h": len(since(posts, 1)) + len(since(memes, 1)),
             "queue": len(queue),
         },
         "accounts_7d": perf(stats, now - 7 * day, now),
