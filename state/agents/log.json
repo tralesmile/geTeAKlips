@@ -1366,5 +1366,11 @@
   "agent": "analyst",
   "kind": "done",
   "text": "Comparison of Mire/Ljatif clips on gta/tiktok vs balkan2/tiktok shows gta hits nearly double the median views."
+ },
+ {
+  "at": 1798189842,
+  "agent": "researcher",
+  "kind": "start",
+  "text": "research: Find fresh Balkan streamer drama topics involving Mire, Ljatif, and Genije, plus recent reality moments for yugo_reality."
  }
 ]
