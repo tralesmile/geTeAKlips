@@ -22,10 +22,10 @@
   },
   "analyst": {
    "runs": 7,
-   "state": "done",
-   "task": "Compare median view performance for Ljatif (309 median on balkan2) against overall gta/tiktok median (592), noting thin per-streamer data on gta.",
+   "state": "working",
+   "task": "Compare Mire and Ljatif clip medians on gta/tiktok (median 596) versus balkan2/tiktok (median 307) to see which hooks hit higher views.",
    "job": "analyze",
-   "started_at": 1798103388,
+   "started_at": 1798189759,
    "finished_at": 1798103462,
    "last_ok": 1798103462,
    "summary": "Ljatif clips on balkan2 reach a 309 view median, trailing gta/tiktok's 592 median, though per-streamer data on gta remains thin."
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,613 followers in total, queue 55; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798189757,
+ "current": "analyst",
+ "updated": 1798189759,
  "done_today": {
   "2026-12-25": [
    "ops/check",
