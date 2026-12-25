@@ -1,16 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a23c9a-1688-702d-9ccb-76c76ad4612a",
-      "streamer": "mireoriginal",
-      "window": [
-        15325,
-        20725
-      ],
-      "result": "ok:2",
-      "at": "2026-12-03 21:47"
-    },
-    {
       "id": "01a23f57-6998-7459-8673-ad0d436f6a7a",
       "streamer": "dom",
       "window": [
@@ -1999,6 +1989,16 @@
       ],
       "result": "ok:2",
       "at": "2026-12-25 18:43"
+    },
+    {
+      "id": "01a2ad6e-3290-7e27-8f90-4cdf3432142b",
+      "streamer": "tutz",
+      "window": [
+        354,
+        5754
+      ],
+      "result": "ok:2",
+      "at": "2026-12-25 20:31"
     }
   ],
   "progress": {
