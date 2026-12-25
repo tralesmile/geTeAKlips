@@ -1,5 +1,5 @@
 {
- "updated": 1798099759,
+ "updated": 1798159700,
  "accounts": {
   "default/instagram": {
    "user": "default",
@@ -132,9 +132,11 @@
    "slots": [
     "dom"
    ],
-   "paused_slots": [],
+   "paused_slots": [
+    "dom"
+   ],
    "name": "Biciklom TikTok",
-   "active": true
+   "active": false
   }
  }
 }
