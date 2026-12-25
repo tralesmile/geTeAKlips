@@ -1,5 +1,5 @@
 {
- "updated": 1798238835,
+ "updated": 1798240197,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -180,30 +180,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261224110504_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224110504_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224110504_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
-   "made_at": 1798111599,
-   "hook": "Ljatif molio za pare pa dobio ovo",
-   "title": "Ljatif šokiran kad je video koliko para je dobio",
-   "caption": "Kad Ljatif ostane bez dinara pa mu ulete sa ogromnom lovom na streamu! Da li biste vi ovo uradili za druga?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [
-     "title"
-    ],
-    "examples": [],
-    "rejected": null
-   }
   },
   {
    "name": "20261224114526_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
@@ -1445,6 +1421,21 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261225225535_00_reality_7723344077550259495_29.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225225535_00_reality_7723344077550259495_29.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225225535_00_reality_7723344077550259495_29.mp4",
+   "made_at": 1798239335,
+   "hook": "Filip Car polio Daču vrelom vodom",
+   "title": "Skandal u rijalitiju: Car polio Daču vrelom vodom!",
+   "caption": "Filip Car je prišao Dači s leđa i polio ga vrelom vodom. Da li je ovim postupkom pređena svaka granica?",
+   "layout": "reality",
+   "duration": 29,
+   "said": null,
+   "check": null
   }
  ]
 }
