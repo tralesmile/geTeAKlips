@@ -36,9 +36,10 @@
   "Giant insects biology",
   "Earth losing atmosphere",
   "Earth's core freezing",
-  "Mariana Trench pressure"
+  "Mariana Trench pressure",
+  "Earth falling Sun"
  ],
- "toon_turn_carczarr_story": 11,
+ "toon_turn_carczarr_story": 12,
  "toon_used_prica": [
   "zima yugo slava",
   "Baba i tehnologija",
@@ -55,7 +56,8 @@
   "Balkanska svadba Yugo",
   "Balkanska slava haos",
   "svekrva i komšija",
-  "pogrešna svadba humor"
+  "pogrešna svadba humor",
+  "Perica i struja"
  ],
  "toon_turn_carczarr_auto": 6,
  "toon_used_auto": [
@@ -95,5 +97,5 @@
   "Family wedding drama",
   "Neighbor Money Revenge"
  ],
- "toon_turn_malogaze_whatif": 9
+ "toon_turn_malogaze_whatif": 10
 }

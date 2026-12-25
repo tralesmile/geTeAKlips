@@ -1,5 +1,5 @@
 {
- "updated": 1798215109,
+ "updated": 1798219988,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -179,20 +179,6 @@
    "hook": "Kad svratiš u takmičenje onako u prolazu",
    "title": "Usput u prolazu",
    "caption": "Došao iz Nemačke usput pa svratio na Pinkove zvezde! Kakav lik! 😄✈️ #yugoslovenko #takmicenje #dijaspora",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220153758_17_pink_videoplayback_4590.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153758_17_pink_videoplayback_4590.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153758_17_pink_videoplayback_4590.mp4",
-   "made_at": 1797781124,
-   "hook": "Kad Karleuša uverava sve da takmičar šuška",
-   "title": "Karleuša i šuškanje",
-   "caption": "Šuška ili ne šuška? Karleuša provalila detalj u govoru! 🗣️👂 #yugoslovenko #karleusa #balkan",
    "layout": "irl",
    "duration": null,
    "check": null
@@ -1410,6 +1396,89 @@
     "examples": [],
     "rejected": null
    }
+  },
+  {
+   "name": "20261225161409_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_15768.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225161409_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_15768.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225161409_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_15768.mp4",
+   "made_at": 1798215473,
+   "hook": "Zašto je Zile vrisnuo tokom akcije",
+   "title": "Zile preživeo eksploziju bombe u zadnjoj sekundi!",
+   "caption": "Zile je za dlaku preživeo eksploziju bombe direktno pod nogama tokom pljačke. Šta vi mislite o ovom momentu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 10,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "mogam → mogao",
+     "bit → bitu",
+     "buka → Baka",
+     "buka → Baka",
+     "šio. → šišao.",
+     "Ooooj. → Oooj."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225161409_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_15768.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225161409_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_15768.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225161409_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_15768.mp4",
+   "made_at": 1798216123,
+   "hook": "Zašto je Zile poludeo na saigrače",
+   "title": "Zile pobesneo jer su ostali bez auta pred banku!",
+   "caption": "Zile je potpuno izgubio živce kad je shvatio da su ostali bez auta i upropastili tri banke. Da li je u pravu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [
+     "comment"
+    ],
+    "examples": [
+     "svaj → svaki",
+     "pašlo → prošlo",
+     "dvam → dva"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225164156_00_reality_7722830171870432545_53.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225164156_00_reality_7722830171870432545_53.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225164156_00_reality_7722830171870432545_53.mp4",
+   "made_at": 1798216916,
+   "hook": "Emotivni trenuci za Badnji dan",
+   "title": "Emotivan trenutak i pesma za Badnji dan",
+   "caption": "Mir i srećan dom su sve što je potrebno. Kako ste vi proveli Badnji dan?",
+   "layout": "reality",
+   "duration": 53,
+   "check": null
+  },
+  {
+   "name": "20261225164747_00_reality_7722830171870432545_53.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225164747_00_reality_7722830171870432545_53.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225164747_00_reality_7722830171870432545_53.mp4",
+   "made_at": 1798217267,
+   "hook": "Pesma koja pogađa pravo u srce",
+   "title": "Pesma koja pogađa pravo u dušu #shorts",
+   "caption": "Ovi emotivni stihovi podsećaju na prave vrednosti i mir u domu. Koja pesma u vama uvek probudi najjače emocije?",
+   "layout": "reality",
+   "duration": 53,
+   "check": null
   }
  ]
 }

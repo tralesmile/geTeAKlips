@@ -2690,5 +2690,48 @@
   "direct": null,
   "likes": 0,
   "views": 28
+ },
+ {
+  "format": "chat",
+  "topic": "otvaranje prozora na kant",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Otvorio sam prozor u sobi na kant, zagušljivo je."
+   },
+   {
+    "from": "Mama",
+    "text": "Zatvaraj to odmah, ubiće nas promaja!"
+   },
+   {
+    "from": "Baba",
+    "text": "Evo već me seče kroz levu plećku, stavljam komovicu."
+   },
+   {
+    "from": "Ćale",
+    "text": "I posle se čudite koliki je račun, pa kad grejemo celu ulicu."
+   },
+   {
+    "from": "Ja",
+    "text": "Ljudi, prozor je otvoren tek 30 sekundi..."
+   },
+   {
+    "from": "Mama",
+    "text": "Dovoljno da navučeš upalu pluća, zatvaraj i spusti roletnu."
+   }
+  ],
+  "jokes": [],
+  "caption": "Najveći neprijatelj srpskog naroda nije istorija nego prozor otvoren na kant. 💨 Da li se i kod vas promaja tretira kao elementarna nepogoda?",
+  "comment": "Koliko minuta je kod vas dozvoljeno luftiranje pre nego što krene panika? 😂",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798218656,
+  "request_id": "ea3417b04f4443a4a865ee60f3b5d91d",
+  "direct": null
  }
 ]
