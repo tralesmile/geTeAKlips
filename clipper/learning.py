@@ -114,7 +114,8 @@ def results(cfg):
         if p["outcome"]["state"] != "measured":
             continue
         fresh.append(p)
-        if p["outcome"]["verdict"] == "hurt" and p.get("undo"):
+        from .agents import still_live
+        if p["outcome"]["verdict"] == "hurt" and p.get("undo") and still_live(cfg, p.get("patch") or {}):
             o = p["outcome"]
             extra.append({"id": "und" + p["id"], "at": now, "by": "reporter", "kind": "settings", "patch": p["undo"],
                           "title": ("Undo: " + p["title"])[:140], "status": "pending", "of": p["id"],

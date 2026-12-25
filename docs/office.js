@@ -133,6 +133,12 @@ function agOutcome(p) {
   if (o.state === "measured") return `<div class="eff"><span class="sure ${OUT_WORD[o.verdict][1]}">${OUT_WORD[o.verdict][0]}</span> ${OUT_METRIC[o.metric]}: ${fmt(o.before)} → ${fmt(o.after)}${o.others != null ? ` (everything else ${o.others >= 0 ? "+" : ""}${Math.round(o.others * 100)}%)` : ""}${o.why ? `, ${esc(o.why)}` : ""}</div>`;
   return o.state === "not_measured" ? `<div class="eff wait">Not measured: ${esc(o.why)}</div>` : "";
 }
+function agStillLive(p) {              // offer "Take back" only while the setting is still what this change made it
+  const cfg = S.data.cfg, eq = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  return Object.entries(p.patch?.profiles || {}).every(([n, o]) => Object.entries(o).every(([k, v]) => eq((cfg.posting.profiles[n] || {})[k] ?? (k === "paused" ? false : null), v)))
+    && Object.entries(p.patch?.streamers || {}).every(([n, o]) => Object.entries(o).every(([k, v]) => eq((cfg.streamers.find(s => s.name === n) || {})[k] ?? (k === "paused" ? false : null), v)))
+    && Object.entries(p.patch?.switches || {}).every(([k, v]) => sw(k) === v);
+}
 function tmResults() {
   const P = [...S.data.agents.proposals].reverse(), dec = agDecisions(), wait = id => DQ.list.find(q => q.id === id);
   const live = P.filter(p => ["applied", "done"].includes(p.status)).sort((a, b) => ({ measured: 0, measuring: 1 }[a.outcome?.state] ?? 2) - ({ measured: 0, measuring: 1 }[b.outcome?.state] ?? 2));
@@ -142,7 +148,7 @@ function tmResults() {
   return `<p class="muted">Each change is compared with the 7 days before it, and with how all other posts did in the same week.</p>
     ${DQ.list.length ? `<div class="dq"><span>Saving…</span><button class="small" onclick="dqUndo()">Undo</button></div>` : ""}
     ${coming.length ? `<h3>Approved, not built yet</h3><div class="list">${coming.map(p => row(p, `<button class="small" onclick="agDecide('${esc(p.id)}','rejected')">Cancel</button>`)).join("")}</div>` : ""}
-    <h3>Live changes</h3><div class="list">${live.map(p => row(p, p.status === "applied" && p.undo && dec[p.id] !== "undo" && !wait(p.id) ? `<button class="small" onclick="agDecide('${esc(p.id)}','undo')">Take back</button>` : "")).join("") || '<p class="muted">Nothing yet.</p>'}</div>
+    <h3>Live changes</h3><div class="list">${live.map(p => row(p, p.status === "applied" && p.undo && agStillLive(p) && dec[p.id] !== "undo" && !wait(p.id) ? `<button class="small" onclick="agDecide('${esc(p.id)}','undo')">Take back</button>` : "")).join("") || '<p class="muted">Nothing yet.</p>'}</div>
     <details><summary class="muted">Not used (${other.length})</summary><div class="list">${other.map(p => `<div class="item"><div class="main"><b>${esc(p.title)}</b><div class="muted" style="font-size:12px">${PROP_STATUS[p.status] || p.status}${p.result ? ": " + esc(p.result) : ""}</div></div></div>`).join("")}</div></details>`;
 }
 function tmMemory() {

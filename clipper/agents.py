@@ -698,6 +698,11 @@ def undo_patch(cfg, patch):
     return out or None
 
 
+def still_live(cfg, patch):
+    """True while the settings are still what this patch set (nobody changed them since)."""
+    return undo_patch(cfg, patch) == patch
+
+
 def apply_patch(studio, patch):
     for slot, o in (patch.get("profiles") or {}).items():
         studio.setdefault("profiles", {}).setdefault(slot, {}).update(o)
@@ -730,6 +735,9 @@ def worker(cfg, d, task):
         if p["status"] == "approved" and dec == "rejected":       # cancelled before it was built
             p.update(status="rejected", done_at=int(time.time()), result="cancelled before it was built")
             rejected.append(p["title"])
+            continue
+        if p["status"] == "applied" and dec == "undo" and not still_live(cfg, p.get("patch") or {}):
+            p.update(status="done", result="not taken back: these settings were changed again since")
             continue
         if p["status"] == "applied" and dec == "undo" and valid_patch(cfg, p.get("undo")):
             apply_patch(studio, p["undo"])

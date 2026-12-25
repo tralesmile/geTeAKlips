@@ -256,7 +256,7 @@ Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedul
   `agents.lessons`, never expire), measured results (60 days), rejections (45), Checker blocks (14). Never an AI's
   own opinion. The owner removes a lesson in Clip Studio (`agents.forget`).
 - **Take back / cancel:** `agents.decisions[id]` = approved | rejected | undo. `undo` restores the values saved in
-  `proposal.undo`; `rejected` on an approved build cancels it; `replaces` closes the older approved suggestion.
+  `proposal.undo`, only while nobody changed those settings since; `rejected` on an approved build cancels it; `replaces` closes the older approved suggestion.
 - **Files** (state/agents/): `status.json` (state/task/summary per agent, `current`, `done_today`), `log.json`
   (activity, last 300), `latest.json` (newest output per agent), `days/<date>.json` (kept 14 days), `plan.json`,
   `brief.json`, `proposals.json`, `ideas.json`, `digest.json` (also followers and a short audience summary per account from §4d, so the Analyst describes the real audience).
