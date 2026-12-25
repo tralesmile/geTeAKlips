@@ -86,13 +86,13 @@
   "new_proposals": 0
  },
  "worker": {
-  "summary": "nothing new approved · 0 waiting for your OK",
+  "summary": "nothing new approved · 3 waiting for your OK",
   "applied": [],
   "handed_to_claude": [],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798137196,
+  "at": 1798193516,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },
