@@ -1444,5 +1444,11 @@
   "agent": "claude_director",
   "kind": "done",
   "text": "Checked: post timer OK (hourly runs, agents 08-10 UTC), no failed runs, Genije JSON bug already fixed 24 Dec, Kai yt-dlp timeout was one-off. Built: AI errors now show short real reason."
+ },
+ {
+  "at": 1798196945,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]
