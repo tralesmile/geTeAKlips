@@ -1,5 +1,5 @@
 {
- "updated": 1798167741,
+ "updated": 1798197041,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -210,138 +210,6 @@
    "layout": "irl",
    "duration": null,
    "check": null
-  },
-  {
-   "name": "20261223161016_00_kaicenat_v2966107028_19297.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223161016_00_kaicenat_v2966107028_19297.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223161016_00_kaicenat_v2966107028_19297.mp4",
-   "made_at": 1798042263,
-   "hook": "Kai Cenat caught Fanum lackin",
-   "title": "Kai Cenat caught Fanum lackin on stream",
-   "caption": "Kai Cenat catches Fanum lackin during a hilarious stream moment. Would you have panicked like this? Let us know below!",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Black → Block"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223182231_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
-   "made_at": 1798050423,
-   "hook": "Koliko je Baka Prase zaradio ovde",
-   "title": "Baka Prase napravio ludnicu nakon ogromnog dobitka",
-   "caption": "Baka Prase je pogodio ogromnu ruku na blekdžeku i proslavio u svom stilu. Da li biste vi stali ovde ili išli dalje?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Umamuli → Umam mu",
-     "znajuči → znajući",
-     "bret. → bre",
-     "nemo → nemoj"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223182231_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182231_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_8741.mp4",
-   "made_at": 1798050471,
-   "hook": "Baka Prase dobio iz prve",
-   "title": "Baka Prase dobio bolesnu dobitak iz prvog pokušaja",
-   "caption": "Baka Prase je pogodio nemogući dobitak na slotovima iz prvog pokušaja. Da li ste ikada videli ovakvu sreću u uživo prenosu?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223182755_r_kaicenat_clip3235851247_0.mp4",
-   "streamer": "kaicenat",
-   "thumb": null,
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223182755_r_kaicenat_clip3235851247_0.mp4",
-   "made_at": 1798050477,
-   "hook": "Why did Kai Cenat scream like this?",
-   "title": "Kai Cenat Unbelievable GTA 6 Reaction Moment",
-   "caption": "Kai Cenat loses it completely during this insane GTA 6 stream moment. Did you catch this live?",
-   "layout": "split",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222119_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_48753.mp4",
-   "made_at": 1798064554,
-   "hook": "Zašto Delić ne prihvata poraz",
-   "title": "Delić brutalno odbrusio u lajvu nakon tesnog finiša",
-   "caption": "Delić je skroz podivljao kada su proglasili pobednika runde u kvizu i nimalo se nije suzdržavao. Šta mislite ko je u pravu?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "veš → više",
-     "paina. → paura."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
-   "streamer": "lux27",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223222424_01_lux27_01a2a4a1-a250-783e-a549-d895b3205e99_0.mp4",
-   "made_at": 1798064888,
-   "hook": "Da li je Lux27 ovde prevaren?",
-   "title": "Lux27 poludeo zbog prevare na donacijama",
-   "caption": "Lux27 je shvatio da su pokušali da ga prevare za donaciju i nastao je potpuni haos na lajvu! Ko je ovde u pravu?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption",
-     "comment"
-    ],
-    "examples": [],
-    "rejected": null
-   }
   },
   {
    "name": "20261224092529_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
@@ -1012,27 +880,6 @@
    }
   },
   {
-   "name": "20261224223021_02_kaicenat_v2967962797_818.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224223021_02_kaicenat_v2967962797_818.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224223021_02_kaicenat_v2967962797_818.mp4",
-   "made_at": 1798151667,
-   "hook": "Why did Kai Cenat scream right here?",
-   "title": "Kai Cenat's chaotic reaction leaves chat speechless",
-   "caption": "Kai Cenat had the craziest reaction during this crazy stream moment. Can you guess what made him scream like this? Let me know below!",
-   "layout": "gameplay",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261224224920_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_20479.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224224920_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_20479.jpg",
@@ -1151,6 +998,297 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225065738_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225065738_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225065738_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
+   "made_at": 1798182439,
+   "hook": "Delić otkrio šta ako izgubi",
+   "title": "Delić iskreno o borbi sa Markom Jackom i sramoti",
+   "caption": "Delić priznao šta bi se desilo ako izgubi meč od Marka Jacka na Bakinom događaju. Ko pobeđuje u borbi?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "si. → se."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225065738_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225065738_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225065738_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
+   "made_at": 1798182550,
+   "hook": "Zašto Marko Jack proziva Delića",
+   "title": "Delić poludeo na Marka Jacka zbog para za borbu",
+   "caption": "Delić besan na Marka Jacka jer tvrdi da se uplašio borbe zbog podele novca kod Bake Praseta. Šta mislite o ovome?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "dobim → dobijem",
+     "milijada, → milijardi",
+     "milijade → milijardi"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225072120_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225072120_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225072120_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.mp4",
+   "made_at": 1798183452,
+   "hook": "Zašto se Ljatif pravda pred svima?",
+   "title": "Ljatifa optužili da mumlja pa progovorio savršeno",
+   "caption": "Ljatifa su ubedili da slabo govori i pljuje dok priča pa je odlučio da popravi dikciju uživo na strimu. Da li ga dobro razumete?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "uradim → uradimo",
+     "kepojete, → ko pjetlove",
+     "popim → popijem",
+     "koca → koka-kole"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225072120_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225072120_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225072120_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.mp4",
+   "made_at": 1798183588,
+   "hook": "Zašto su Ljatifu oduzeli pasoš na putu?",
+   "title": "Ljatif otkrio zašto više ne ide u Zagreb",
+   "caption": "Ljatif je na strimu objasnio gledaocima zašto više ne ide u Zagreb i kako su mu oduzeli putovnicu dok je boravio tamo. Da li verujete u ovo?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Zagrebu, → Zagreb,",
+     "ostami → ostavi",
+     "naslop, → naslov"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225073805_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225073805_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225073805_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.mp4",
+   "made_at": 1798184440,
+   "hook": "Zašto je Zile ovako poddivljao?",
+   "title": "Zile poludeo kad je shvatio gde su pare",
+   "caption": "Zile je skroz poddivljao i počeo da viče kada je shvatio ko mu je uzeo pare. Da li biste vi ovako odreagovali?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 11,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "uzao, → ušao",
+     "Nijem → Nije",
+     "uzao, → ušao",
+     "nade → na",
+     "sponao, → sporedna",
+     "stak, → šta"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225073805_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225073805_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225073805_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.mp4",
+   "made_at": 1798184589,
+   "hook": "Zašto je Zile ovako odreagovao?",
+   "title": "Zile poludeo od šoka na strimu",
+   "caption": "Zile nije mogao da veruje šta se upravo desilo na strimu pa je počeo da urla od šoka. Šta biste vi uradili?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Nemo, → Nemoj",
+     "močiš → mokriš",
+     "moči! → mokri!"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225074952_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "made_at": 1798185139,
+   "hook": "Baka Prase pobesneo u kazinu",
+   "title": "Baka Prase doživeo najgori poraz u kazinu",
+   "caption": "Baka Prase je skroz poludeo nakon što je izgubio u kazinu na neviđen način. Da li biste vi ostali mirni?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Nemo. → Nemoj",
+     "burac? → burazeru?",
+     "burac? → burazeru?",
+     "ti? → ti majku?"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225074952_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "made_at": 1798185264,
+   "hook": "Zašto je Baka pozvao ovog lika",
+   "title": "Baka Prase pozvao ortaka zbog iskorišćenog kondoma",
+   "caption": "Baka Prase je zvao druga uživo u programu i pitao ga za iskorišćeni kondom u stanu. Kako biste reagovali?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 10,
+    "dropped": 4,
+    "texts_fixed": [],
+    "examples": [
+     "iskorišen → iskorišćen",
+     "Miki → kod",
+     "je → njega",
+     "negaj. → je",
+     "Iskorišen → Iskorišćen",
+     "kut → kod"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225074952_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "made_at": 1798185380,
+   "hook": "Baka Prase sprema haos za konferenciju",
+   "title": "Baka Prase otkrio plan za borbu i Marka Džeka",
+   "caption": "Baka Prase i Marko Džek pričaju o predstojećoj borbi i face to face konferenciji. Ko nosi pobedu?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 9,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "vrate, → vrati",
+     "dešan. → dešavan",
+     "Če → Će",
+     "doćemo, → doći",
+     "če → će",
+     "doćem → doći"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225074952_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "made_at": 1798185574,
+   "hook": "Baka Prase probio budžet za stanove",
+   "title": "Baka Prase odrešio kesu za porodice bez doma",
+   "caption": "Baka Prase je objasnio kako je probio sopstveni budžet plaćajući skuplje stanove za ugrožene porodice. Šta vi mislite?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 4,
+    "texts_fixed": [],
+    "examples": [
+     "sako, → sad",
+     "probivam → probijam",
+     "uzijevam → uzimam",
+     "borovak → boravak"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225074952_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "made_at": 1798185702,
+   "hook": "Zašto se Baka i Marko ovako smeju",
+   "title": "Baka Prase i Marko Jack zapalili strim",
+   "caption": "Baka Prase i Marko u svom prepoznatljivom stilu prave potpunu ludnicu na strimu. Koji momenat vam je najsmešniji?",
+   "layout": "wide",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 2,
+    "texts_fixed": [
+     "hook",
+     "title",
+     "caption"
+    ],
+    "examples": [
+     "zanimljen. → zanimljiv",
+     "pitan, → pitanje",
+     "mušiš? → pušiš?"
+    ],
     "rejected": null
    }
   }

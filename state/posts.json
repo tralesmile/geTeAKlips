@@ -1,19 +1,5 @@
 [
  {
-  "name": "20261204131145_01_kaicenat_clip2671183125_0.mp4",
-  "request_id": "08a335cf07d248fa8fb2ec4262ad654f",
-  "posted_at": 1796393578,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat's helicopter jump goes wild",
-  "title": "Kai Cenat Pulls Off Insane Helicopter Jump in GTA 6",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261203154326_00_ljatif_01a238f6-5b18-77ce-9c4d-1148ff4af184_1145.mp4",
   "request_id": "513021ba23f443a886ce426f3cf746d5",
   "posted_at": 1796397162,
@@ -7008,5 +6994,26 @@
   "user": "kai",
   "direct": null,
   "links": {}
+ },
+ {
+  "name": "20261224223021_02_kaicenat_v2967962797_818.mp4",
+  "request_id": "de065f66e59640f2a94b60dba11f6534",
+  "posted_at": 1798197025,
+  "streamer": "kaicenat",
+  "hook": "Why did Kai Cenat scream right here?",
+  "title": "Kai Cenat's chaotic reaction leaves chat speechless",
+  "layout": "gameplay",
+  "source": "twitch-vod",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=LaHnOj6VoAc"
+  }
  }
 ]
