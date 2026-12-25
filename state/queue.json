@@ -1,5 +1,5 @@
 {
- "updated": 1798237179,
+ "updated": 1798238835,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -180,57 +180,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261224103002_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_3371.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224103002_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_3371.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224103002_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_3371.mp4",
-   "made_at": 1798108598,
-   "hook": "Genije besan zbog poteza saigrača",
-   "title": "Genije doživeo nervni slom u Sons of the Forest",
-   "caption": "Genije je totalno pobesneo kada ga je saigrač ubio usred igre Sons of the Forest. Kako biste vi reagovali na njegovom mestu?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": true
-   }
-  },
-  {
-   "name": "20261224103002_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_3371.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224103002_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_3371.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224103002_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_3371.mp4",
-   "made_at": 1798109266,
-   "hook": "Genije razotkrio lažne preglede na strimu",
-   "title": "Genije otkrio istinu o pregledima na strimu",
-   "caption": "Genije je ušao u žestoku raspravu oko broja pregleda i cifara na strimu. Šta vi mislite ko je u pravu?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "sabovo → subova",
-     "našto → nešto",
-     "sabovo → subova",
-     "laži → laže",
-     "oče → hoće",
-     "Zalaga → Zalagao"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261224110504_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
@@ -1442,6 +1391,60 @@
    "duration": 29,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261225223149_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+   "streamer": "lux27",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225223149_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225223149_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+   "made_at": 1798238616,
+   "hook": "Zašto je Lux napao Marka Jacka?",
+   "title": "Lux brutalno o Marku Jacku i Baki Prasetu",
+   "caption": "Lux bez dlake na jeziku otkriva šta misli o Marku Jacku i njegovoj drami sa Bakom Prasetom. Ko je ovde u pravu?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Palit. Marko Jack je najveće smeće koje postoji na internetu. Najveće smeće koje postoji na internetu. Meni je Marko Jack, ono, meni ga je žao jako često. Ali ono govno ide tamo priča da su mu pretili za IFC, on uzeo 200 eura da se provoza sa stravletom i imautom i da isproziva baku prasta.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "prijetili → pretili",
+     "uzao → uzeo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225223149_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+   "streamer": "lux27",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225223149_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225223149_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+   "made_at": 1798238776,
+   "hook": "Lux poklanja stan u Dubaiju",
+   "title": "Lux otkrio plan: Poklanja stan u Dubaiju pratocima!",
+   "caption": "Lux najavljuje svoj najveći giveaway do sada i tvrdi da poklanja stan u Dubaiju. Da li mu verujete da će ovo ispuniti?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Sreću da prije poklonimo stan u Dubaiju. Moj najveći projekat i od tad mi je nekako krenuo na izvor da je bio poklon stana na Zlatiboru. Napravio sam neku matematiku i mislim da mogu da izvučem jedno 80 -90 para za mali stan garsonjeru u Dubaiju od sponzora. Dopuniću ću ja ostalo i da poklonim.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Sveću → Sreću",
+     "Dubaji. → Dubaiju",
+     "izbor → izvor",
+     "grsonjeru → garsonjeru",
+     "Dubaji → Dubaiju",
+     "Dopunit → Dopuniću"
+    ],
+    "rejected": null
+   }
   }
  ]
 }
