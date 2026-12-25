@@ -1,5 +1,5 @@
 {
- "updated": 1798229575,
+ "updated": 1798233427,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -908,30 +908,6 @@
    }
   },
   {
-   "name": "20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
-   "made_at": 1798155121,
-   "hook": "Zašto je Mire izjavio saučešće ortaku?",
-   "title": "Mire u šoku zbog cene auta na rate u GTA",
-   "caption": "Mire je ostao u šoku kad je čuo kolika je kamata na auto u GTA 5 i kako je cena skočila. Da li je ovo najveća prevara?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "savčešće. → saučešće."
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261224233231_r_kaicenat_v2966107028_9176.mp4",
    "streamer": "kaicenat",
    "thumb": null,
@@ -1083,33 +1059,6 @@
      "Nemo, → Nemoj",
      "močiš → mokriš",
      "moči! → mokri!"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261225074952_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "made_at": 1798185574,
-   "hook": "Baka Prase probio budžet za stanove",
-   "title": "Baka Prase odrešio kesu za porodice bez doma",
-   "caption": "Baka Prase je objasnio kako je probio sopstveni budžet plaćajući skuplje stanove za ugrožene porodice. Šta vi mislite?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 4,
-    "texts_fixed": [],
-    "examples": [
-     "sako, → sad",
-     "probivam → probijam",
-     "uzijevam → uzimam",
-     "borovak → boravak"
     ],
     "rejected": null
    }
@@ -1482,6 +1431,50 @@
      "natrčan. → natrčao.",
      "natrčan. → natrčao."
     ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225202431_00_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_354.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225202431_00_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_354.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225202431_00_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_354.mp4",
+   "made_at": 1798230509,
+   "hook": "Tutz odbrusio hejteru zbog para",
+   "title": "Tutz brutalno odbrusio hejteru u četu",
+   "caption": "Tutz je brutalno ućutkao hejtera u četu i objasnio koliko se zapravo zarađuje. Da li je u pravu?",
+   "layout": "split",
+   "duration": null,
+   "said": "Tako da ono, no hate, brate. Ako ti se druži i gleda, sediš, družiš i gledaš. Ako ti se ne druži i ne gleda, odeš i čao, brate. A ne svi pametnjakovići kao oni znaju da li je neko, propo, dal, šta, kako.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225202431_01_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_354.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225202431_01_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_354.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225202431_01_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_354.mp4",
+   "made_at": 1798230673,
+   "hook": "Tutz pobesneo zbog baga u igri",
+   "title": "Tutz poludeo zbog baga u Robloxu",
+   "caption": "Tutz je potpuno izgubio živce zbog baga u Robloxu kada mu je ispao divajn. Kako biste vi reagovali?",
+   "layout": "split",
+   "duration": null,
+   "said": "se prestao da igram ovu igricu. zašto sam ja prestao da igram ovu igricu? Pa kao, Ono, prođeš... Prođeš, brate, sa...",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
     "rejected": null
    }
   }

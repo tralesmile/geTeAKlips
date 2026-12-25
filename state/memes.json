@@ -2734,6 +2734,45 @@
   "request_id": "ea3417b04f4443a4a865ee60f3b5d91d",
   "direct": null,
   "likes": 0,
-  "views": 32
+  "views": 28
+ },
+ {
+  "format": "chat",
+  "topic": "Hodanje bos po pločicama u kući",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Ko to opet hoda bos po kući?!"
+   },
+   {
+    "from": "Ja",
+    "text": "Mama samo sam otišao do kuhinje po vodu na pet sekundi"
+   },
+   {
+    "from": "Mama",
+    "text": "Tako je i komšinica Jela pa sad nosi pojas zimi! Odoše ti bubrezi!"
+   },
+   {
+    "from": "Ćale",
+    "text": "A čije su one papuče nasred hodnika na koje sam se umalo sapleo?"
+   },
+   {
+    "from": "Baba",
+    "text": "Namazite mu rakiju na tabane i obujte mu dva para vunenih čarapa"
+   }
+  ],
+  "jokes": [],
+  "caption": "Koliko puta ste u životu čuli 'Odoše ti bubrezi' čim kročite na pločice bez papuča? 👣 Priznajte, da li i dalje hodate bosi čim mama okrene leđa?",
+  "comment": "Ko je u vašoj kući glavni dežurni policajac za papuče? 1️⃣ Mama 2️⃣ Baba 3️⃣ Ćale",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798233424,
+  "request_id": "e318fdacd15b41e89a4a8f968e0a2375",
+  "direct": null
  }
 ]

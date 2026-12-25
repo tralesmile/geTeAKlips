@@ -1,34 +1,5 @@
 [
  {
-  "name": "20261205171651_02_clix_clip2268714163_31.mp4",
-  "request_id": "cfc8cc7777bc4c7da986a0a024dc97e9",
-  "posted_at": 1796494448,
-  "streamer": "clix",
-  "hook": "Clix finds out where Tofer is really going",
-  "title": "Clix Roasts Tofer's Big Plans in GTA 6",
-  "layout": "gameplay",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261205171318_01_lacy_v2949545691_2170.mp4",
-  "request_id": "8849647cdf3a4f88837bd33f3a8c95be",
-  "posted_at": 1796497857,
-  "streamer": "lacy",
-  "hook": "Lacy paid 100K cash for his new car",
-  "title": "Lacy Pays 100K Cash For His Brand New Car",
-  "layout": "irl",
-  "source": "twitch-vod",
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "links": {}
- },
- {
   "name": "20261205110200_01_genije_01a240b9-a530-722c-b0eb-70d821181152_80317.mp4",
   "request_id": "844edbc4525c4f92adfba5efb5b6c5c8",
   "posted_at": 1796497911,
@@ -7177,5 +7148,57 @@
    "YouTube": "https://www.youtube.com/watch?v=A9aPLOoADl8"
   },
   "edit_style": false
+ },
+ {
+  "name": "20261225074952_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+  "request_id": "191e953066474ccdab6d98abbf86d21a",
+  "posted_at": 1798233010,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase probio bud\u017eet za stanove",
+  "title": "Baka Prase odre\u0161io kesu za porodice bez doma",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798185574,
+  "check": {
+   "ai": true,
+   "fixed": 4,
+   "dropped": 4
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
+  "request_id": "4ce22839045d431e98865f6488133165",
+  "posted_at": 1798233065,
+  "streamer": "mireoriginal",
+  "hook": "Za\u0161to je Mire izjavio sau\u010de\u0161\u0107e ortaku?",
+  "title": "Mire u \u0161oku zbog cene auta na rate u GTA",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798155121,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]
