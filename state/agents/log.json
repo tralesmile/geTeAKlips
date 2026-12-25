@@ -1390,5 +1390,11 @@
   "agent": "creator",
   "kind": "start",
   "text": "create: Write 5 hooks in Serbian latinica about Mire and Ljatif money arguments, like 'Ljatif poludeo zbog duga od 500€'."
+ },
+ {
+  "at": 1798189910,
+  "agent": "creator",
+  "kind": "done",
+  "text": "Created 6 hooks and short scripts in Serbian latinica focused on Mire and Ljatif money arguments for Balkan clip accounts."
  }
 ]

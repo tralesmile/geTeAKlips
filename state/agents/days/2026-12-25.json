@@ -177,5 +177,63 @@
   "at": 1798189871,
   "task": "Find fresh Balkan streamer drama topics involving Mire, Ljatif, and Genije, plus recent reality moments for yugo_reality.",
   "new_proposals": 2
+ },
+ "creator": {
+  "summary": "Created 6 hooks and short scripts in Serbian latinica focused on Mire and Ljatif money arguments for Balkan clip accounts.",
+  "ideas": [
+   {
+    "account": "gta",
+    "format": "clip",
+    "title": "Ljatifov dug od 500 evra",
+    "hook": "Ljatif poludeo zbog duga od 500€",
+    "script": "Mire tvrdi da mu Ljatif duguje 500€ još od prošlog meseca.\nLjatif ulazi u lajv i počinje da viče na saigrače.\nTvrdi da je novac već poslao preko uplate.\nMire mu ne veruje i traži dokaz na ekranu.\nAtmosfera u kanalu se potpuno usijala.",
+    "why": "GTA RP money disputes between Mire and Ljatif perform strongly on gta/tiktok (596 median views)."
+   },
+   {
+    "account": "gta",
+    "format": "clip",
+    "title": "Mire traži odštetu od Ljatifa",
+    "hook": "Mire traži 300€ za propali hejst",
+    "script": "Mire je pao u hejstu i okrivio Ljatifa za grešku.\nTraži da mu Ljatif odmah vrati 300€ iz svog džepa.\nLjatif ga odbija i gasi mikrofon usred rasprave.\nFanovi u chatu pišu da je Mire u pravu.\nSvađa se nastavlja na Discordu.",
+    "why": "Heist failure combined with real/in-game money demands drives high comment engagement."
+   },
+   {
+    "account": "balkan2",
+    "format": "clip",
+    "title": "Ljatif i podela zarade",
+    "hook": "Ljatif odbio da podeli 1000€ zarade",
+    "script": "Ljatif je uzeo donaciju od 1000€ tokom zajedničkog stream-a.\nMire smatra da polovina pripada njemu jer su radili zajedno.\nLjatif tvrdi da je donator napisao samo njegovo ime.\nMire ga optužuje da je pohlepan i napušta poziv.\nChat glasa ko je u pravu.",
+    "why": "Donation splitting arguments create polarising debates in the comments."
+   },
+   {
+    "account": "gta",
+    "format": "clip",
+    "title": "Ljatif uzeo zadnje pare",
+    "hook": "Ljatif uzeo Miretu zadnjih 200€",
+    "script": "Mire je ostao bez novca u igrici i tražio pozajmicu.\nLjatif mu uzima 200€ uz garanciju ali odbija da ih vrati.\nMire gubi živce i preti prijavom administratorima.\nLjatif se smeje i kupuje auto u igri.\nPublika navija u komentarima.",
+    "why": "Betrayal and borrowing arguments keep view duration high."
+   },
+   {
+    "account": "balkan2",
+    "format": "clip",
+    "title": "Mire otkriva Ljatifove dugove",
+    "hook": "Mire raskrinkao Ljatifov tajni dug",
+    "script": "Mire u lajvu čita poruke gde Ljatif traži pare na zajam.\nLjatif pokušava da skrene temu i mutira Mireta.\nMire nastavlja da priča preko drugog kanala.\nOtkriva tačne cifre i rokove koji su prošli.\nDrama balkan streamer scene se ponovo rasplamsava.",
+    "why": "Exposing private text messages creates instant hook retention."
+   },
+   {
+    "account": "default",
+    "format": "clip",
+    "title": "Ljatifova optužba za novac",
+    "hook": "Ljatif optužio Mireta za krađu 400€",
+    "script": "Ljatif tvrdi da mu nedostaje 400€ sa zajedničkog računa.\nOptužuje Mireta da je podigao novac bez pitanja.\nMire mu pokazuje izvode i dokazuje da je sve čisto.\nLjatif ne odustaje i ulazi u žestoku svađu.\nNajgledaniji momenat večernjeg lajva.",
+    "why": "Accusations of theft and live proof showdowns hold watch time till the end."
+   }
+  ],
+  "agent": "creator",
+  "job": "create",
+  "at": 1798189910,
+  "task": "Write 5 hooks in Serbian latinica about Mire and Ljatif money arguments, like 'Ljatif poludeo zbog duga od 500€'.",
+  "new_proposals": 0
  }
 }
