@@ -1414,5 +1414,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "Checked banner alignment on 4 clips: Mire's boundary banner preserves webcam visibility at 30-33% split, Kai and Dom have strong framing, while Baka Prase's top bar needs higher contrast."
+ },
+ {
+  "at": 1798193458,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
