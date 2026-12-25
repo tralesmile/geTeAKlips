@@ -89,32 +89,24 @@
    "summary": "Checked: posting timer hourly OK, runs green; Gemini out of quota, Claude has no credit; dom TikTok restricted by TikTok. Built: Groq free AI backup (needs GROQ_API_KEY secret); longer AI error text."
   },
   "reporter": {
-   "runs": 8,
-   "state": "working",
+   "runs": 9,
+   "state": "done",
    "task": "Save today's numbers and send alerts.",
    "job": "snapshot",
    "started_at": 1798186129,
-   "finished_at": 1798099761,
-   "last_ok": 1798099761,
-   "summary": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
+   "finished_at": 1798186158,
+   "last_ok": 1798186158,
+   "summary": "saved today's numbers: 12 accounts, 2,613 followers in total, queue 55; 0 alert(s) sent"
   }
  },
- "current": "reporter",
- "updated": 1798186129,
+ "current": null,
+ "updated": 1798186158,
  "done_today": {
-  "2026-12-24": [
-   "analyst/analyze",
-   "creator/create",
-   "designer/design",
-   "ops/check",
-   "orchestrator/brief",
-   "orchestrator/plan",
-   "reporter/snapshot",
-   "researcher/research",
-   "worker/apply"
+  "2026-12-25": [
+   "reporter/snapshot"
   ]
  },
  "fails_today": {
-  "2026-12-24": {}
+  "2026-12-25": {}
  }
 }
