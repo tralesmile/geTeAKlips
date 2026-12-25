@@ -1,5 +1,5 @@
 {
- "updated": 1798197041,
+ "updated": 1798201024,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -399,34 +399,6 @@
     "examples": [
      "pavetka. → pamet, pamet.",
      "kuć. → kuću."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224123750_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224123750_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224123750_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.mp4",
-   "made_at": 1798115967,
-   "hook": "Zašto je Genije ovako pobesneo",
-   "title": "Genije POBESNEO u uživo prenosu zbog tajmera!",
-   "caption": "Genije je skroz poludeo na strimu kada je shvatio da su mu se promenila podešavanja tajmera. Da li biste vi odreagovali isto?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 9,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "twajca, → dvojica",
-     "drmdo, → drmao",
-     "jebacu → jebaću",
-     "usta. → u usta",
-     "drmdo, → drmao",
-     "pomero, → pomerao"
     ],
     "rejected": null
    }
