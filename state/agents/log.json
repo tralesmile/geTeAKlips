@@ -1474,5 +1474,11 @@
   "agent": "checker",
   "kind": "start",
   "text": "check: Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones."
+ },
+ {
+  "at": 1798220073,
+  "agent": "checker",
+  "kind": "done",
+  "text": "checked 2 suggestion(s) and 6 idea(s): 2 passed, 0 blocked, 0 idea(s) removed"
  }
 ]

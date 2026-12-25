@@ -11,7 +11,7 @@
   "id": "i17982199310",
   "at": 1798219931,
   "by": "creator",
-  "status": "checking"
+  "status": "ok"
  },
  {
   "type": "hook",
@@ -25,7 +25,7 @@
   "id": "i17982199311",
   "at": 1798219931,
   "by": "creator",
-  "status": "checking"
+  "status": "ok"
  },
  {
   "type": "hook",
@@ -39,7 +39,7 @@
   "id": "i17982199312",
   "at": 1798219931,
   "by": "creator",
-  "status": "checking"
+  "status": "ok"
  },
  {
   "type": "format",
@@ -52,7 +52,7 @@
   "id": "i17982199313",
   "at": 1798219931,
   "by": "creator",
-  "status": "checking"
+  "status": "ok"
  },
  {
   "type": "format",
@@ -65,7 +65,7 @@
   "id": "i17982199314",
   "at": 1798219931,
   "by": "creator",
-  "status": "checking"
+  "status": "ok"
  },
  {
   "type": "format",
@@ -78,6 +78,6 @@
   "id": "i17982199315",
   "at": 1798219931,
   "by": "creator",
-  "status": "checking"
+  "status": "ok"
  }
 ]

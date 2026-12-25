@@ -463,5 +463,25 @@
   "at": 1798219931,
   "task": "Write 5 hooks in Serbian latinica about Mire and Ljatif money arguments, like 'Ljatif poludeo zbog duga od 500€'.",
   "new_proposals": 0
+ },
+ "checker": {
+  "summary": "checked 2 suggestion(s) and 6 idea(s): 2 passed, 0 blocked, 0 idea(s) removed",
+  "checked": [
+   {
+    "title": "Prioritize Genije, Mire, and Ljatif drama clips on gta TikTok account",
+    "result": "passed",
+    "note": "GTA TikTok outperforms Balkan2 with a 575 median across 25 posts versus 309 over 15 posts."
+   },
+   {
+    "title": "Restock yugo_reality queue with Supertalent and Pink highlights",
+    "result": "passed",
+    "note": "Queue is at 0 and caused 3 failed posts, though data is thin at 8 total posts."
+   }
+  ],
+  "agent": "checker",
+  "job": "check",
+  "at": 1798220072,
+  "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
+  "new_proposals": 0
  }
 }
