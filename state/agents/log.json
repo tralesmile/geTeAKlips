@@ -1384,5 +1384,11 @@
   "agent": "researcher",
   "kind": "done",
   "text": "Identified fresh GTA RP drama topics for Mire, Ljatif, and Genije, plus reality highlights to refill the empty yugo_reality queue."
+ },
+ {
+  "at": 1798189873,
+  "agent": "creator",
+  "kind": "start",
+  "text": "create: Write 5 hooks in Serbian latinica about Mire and Ljatif money arguments, like 'Ljatif poludeo zbog duga od 500€'."
  }
 ]
