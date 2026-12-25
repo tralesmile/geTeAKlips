@@ -1,5 +1,5 @@
 {
- "updated": 1798204452,
+ "updated": 1798208036,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -193,20 +193,6 @@
    "hook": "Kad Karleuša uverava sve da takmičar šuška",
    "title": "Karleuša i šuškanje",
    "caption": "Šuška ili ne šuška? Karleuša provalila detalj u govoru! 🗣️👂 #yugoslovenko #karleusa #balkan",
-   "layout": "irl",
-   "duration": null,
-   "check": null
-  },
-  {
-   "name": "20261220153846_18_pink_videoplayback_5103.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153846_18_pink_videoplayback_5103.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153846_18_pink_videoplayback_5103.mp4",
-   "made_at": 1797781184,
-   "hook": "Kad Viki kritikuje a Karleuša brani svog pulena",
-   "title": "Okršaj Viki i Karleuše",
-   "caption": "Viki protiv Karleuše: Krajevi su loši vs Krajevi su fenomenalni! 💥 #yugoslovenko #karleusa #viki #dramatizacija",
    "layout": "irl",
    "duration": null,
    "check": null
@@ -1239,29 +1225,6 @@
    }
   },
   {
-   "name": "20261225123146_01_kaicenat_v2967878539_8103.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225123146_01_kaicenat_v2967878539_8103.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225123146_01_kaicenat_v2967878539_8103.mp4",
-   "made_at": 1798202321,
-   "hook": "Why was Kai Cenat shocked by this",
-   "title": "Kai Cenat Reacts to the Most Creative Gift",
-   "caption": "Kai Cenat unboxes one of the most creative gifts he has ever seen on stream and is completely blown away. What do you think of this?",
-   "layout": "gameplay",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "GIFs → gifts"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261225124816_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.mp4",
    "streamer": "ljatif",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225124816_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.jpg",
@@ -1285,24 +1248,193 @@
    }
   },
   {
-   "name": "20261225124816_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225124816_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225124816_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.mp4",
-   "made_at": 1798203490,
-   "hook": "Kako je Ljatif izvukao pare od komšije?",
-   "title": "Ljatif žicka pare u Robloksu: Komšo daj pušku!",
-   "caption": "Ljatif pronašao najjačeg komšiju u Robloksu i odmah tražio pare i oružje. Da li biste mu vi dali?",
+   "name": "20261225131130_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_21168.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225131130_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_21168.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225131130_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_21168.mp4",
+   "made_at": 1798204523,
+   "hook": "Zile objavio koliko miliona ima",
+   "title": "Zile ostao u šoku zbog 30 miliona",
+   "caption": "Zile je ostao u potpunom šoku kada se potegla priča o milionima i čipovima. Pogledajte ovu burnu reakciju! Šta biste vi uradili?",
    "layout": "split",
    "duration": null,
    "check": {
     "ai": true,
-    "fixed": 1,
-    "dropped": 2,
+    "fixed": 8,
+    "dropped": 1,
     "texts_fixed": [],
     "examples": [
-     "ujde, → ujede"
+     "milijonov → miliona",
+     "retrivat → retrivaj",
+     "Mačiniti → Mačini",
+     "mačiniti → mačini",
+     "naje → na",
+     "Najjačist → Najjači"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225131130_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_21168.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225131130_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_21168.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225131130_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_21168.mp4",
+   "made_at": 1798204972,
+   "hook": "Zašto je Zile vrištao na strimu",
+   "title": "Zile izgubio živce zbog ogromnog pinga",
+   "caption": "Zile više nije mogao da podnese ogroman lag i ping pa je potpuno podivljao na lajvu. Da li i vama ping uništava mečeve?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 3,
+    "texts_fixed": [],
+    "examples": [
+     "stop → pinga",
+     "inga. → kaj.",
+     "fix, → fiks,",
+     "fix, → fiks,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225132925_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "made_at": 1798206181,
+   "hook": "Ko je probudio Baku u krevetu?",
+   "title": "Baka Prase se probudio pored Marka Džeka",
+   "caption": "Baka Prase otkrio kakav je šok doživeo kad se probudio i video Marka Žeka u svom krevetu. Kako biste vi reagovali?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [
+     "title"
+    ],
+    "examples": [
+     "bra, → Brate,",
+     "buras. → buraz.",
+     "Majma, → Majmune,",
+     "bra. → brate.",
+     "bra. → brate."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225132925_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "made_at": 1798206342,
+   "hook": "Zašto je Marko Jack skočio na Baku?",
+   "title": "Baka Prase otkrio šta mu je Marko Jack uradio",
+   "caption": "Baka Prase ispričao kako ga je Marko Jack napao u krevetu dan nakon što ga je javno prozivao na mrežama. Šta mislite o ovome?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 2,
+    "texts_fixed": [
+     "hook",
+     "title",
+     "caption",
+     "comment"
+    ],
+    "examples": [
+     "Te, → E,",
+     "bra, → brate,",
+     "burad → u",
+     "kremet. → krevet.",
+     "zvojice → dvojice"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225132925_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "made_at": 1798206537,
+   "hook": "Zašto je Marko Jack vukao Baku?",
+   "title": "Marko Jack izvukao Baku Praseta iz kreveta",
+   "caption": "Baka Prase podelio haos iz sobe kada ga je Marko Jack uhvatio za nogu i vukao po podu. Ko bi ovo izdržao?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook",
+     "title",
+     "caption"
+    ],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225132925_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "made_at": 1798206943,
+   "hook": "Baka Prase saznao da je Miki izbačen",
+   "title": "Baka Prase u neverici: Mikija izbacila devojka",
+   "caption": "Baka Prase ostao u šoku kada je saznao da je devojka izbacila Mikija iz apartmana usred Zagreba. Šta se desilo?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "izbacil → izbacio",
+     "pričam → da",
+     "Hrvatica → Hrvatice"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225132925_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "made_at": 1798207188,
+   "hook": "Zašto je policija satima proveravala Baku?",
+   "title": "Baka Prase zaustavljen na granici sa Hrvatskom",
+   "caption": "Baka Prase otkrio zašto su ga sat vremena držali na hrvatskoj granici i ko je poslao naređenje odozgo. Šta mislite o ovome?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "dozgo, → odozgo",
+     "provero → provereno",
+     "Burac, → Buraz",
+     "Burac, → Buraz",
+     "bezbednostno → bezbednosno"
     ],
     "rejected": null
    }
