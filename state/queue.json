@@ -1,5 +1,5 @@
 {
- "updated": 1798211972,
+ "updated": 1798215109,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1086,34 +1086,6 @@
      "Nemo, → Nemoj",
      "močiš → mokriš",
      "moči! → mokri!"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261225074952_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "made_at": 1798185264,
-   "hook": "Zašto je Baka pozvao ovog lika",
-   "title": "Baka Prase pozvao ortaka zbog iskorišćenog kondoma",
-   "caption": "Baka Prase je zvao druga uživo u programu i pitao ga za iskorišćeni kondom u stanu. Kako biste reagovali?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 10,
-    "dropped": 4,
-    "texts_fixed": [],
-    "examples": [
-     "iskorišen → iskorišćen",
-     "Miki → kod",
-     "je → njega",
-     "negaj. → je",
-     "Iskorišen → Iskorišćen",
-     "kut → kod"
     ],
     "rejected": null
    }
