@@ -1,6 +1,6 @@
 {
- "made_at": 1798219814,
- "made_local": "2026-12-25 18:30",
+ "made_at": 1798219862,
+ "made_local": "2026-12-25 18:31",
  "totals": {
   "views_7d": 193638,
   "posts_7d": 209,
@@ -661,7 +661,7 @@
    "platforms": [
     "instagram"
    ],
-   "paused": false,
+   "paused": true,
    "posted_24h": 0
   },
   "carczarr_quiz": {
@@ -742,7 +742,7 @@
    "platforms": [
     "tiktok"
    ],
-   "paused": false,
+   "paused": true,
    "posted_24h": 1
   },
   "malogaze_wyr": {

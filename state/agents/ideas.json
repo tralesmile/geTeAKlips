@@ -1,1 +1,83 @@
-[]
+[
+ {
+  "type": "hook",
+  "clip": "20261225073805_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.mp4",
+  "account": "zile",
+  "format": "clip",
+  "title": "Zile poludeo kad je shvatio gde su pare",
+  "hook": "Zile podivljao kad je video ko mu je uzeo pare!",
+  "old_hook": "Zašto je Zile ovako poddivljao?",
+  "why": "Replaces generic question with the exact high-drama conflict described in the caption.",
+  "id": "i17982199310",
+  "at": 1798219931,
+  "by": "creator",
+  "status": "checking"
+ },
+ {
+  "type": "hook",
+  "clip": "20261225131130_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_21168.mp4",
+  "account": "zile",
+  "format": "clip",
+  "title": "Zile ostao u šoku zbog 30 miliona",
+  "hook": "Zile u potpunom šoku zbog 30 miliona i čipova!",
+  "old_hook": "Zile objavio koliko miliona ima",
+  "why": "Adds concrete stakes directly from the caption instead of a vague claim.",
+  "id": "i17982199311",
+  "at": 1798219931,
+  "by": "creator",
+  "status": "checking"
+ },
+ {
+  "type": "hook",
+  "clip": "20261225124816_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.mp4",
+  "account": "ljatif",
+  "format": "clip",
+  "title": "Ljatif pobesneo zbog pasoša: Ne dam putovnicu!",
+  "hook": "Ljatif odbija da vrati putovnicu: Ne dam pasoš!",
+  "old_hook": "Zašto Hrvati traže pasoš od Ljatifa?",
+  "why": "Direct quote and conflict creates immediate urgency compared to a passive question.",
+  "id": "i17982199312",
+  "at": 1798219931,
+  "by": "creator",
+  "status": "checking"
+ },
+ {
+  "type": "format",
+  "account": "carczarr_story",
+  "format": "chat",
+  "title": "Pozajmica od 500€ u porodičnoj grupi",
+  "hook": "Kad rođak traži 500€ a duguje još od 2021.",
+  "script": "Miki: Pozdrav familijo, treba mi 500€ do prvog za registraciju.\nUjak: Prvo vrati onih 300€ što si uzeo za slavu pre tri godine.\nMiki: To je bio poklon, nismo se tako dogovorili!\nTetka: Izbacite ga iz grupe pre nego što zatraži i meni.",
+  "why": "Family money arguments drive high retention and comment debate across Balkan TikTok and Reels.",
+  "id": "i17982199313",
+  "at": 1798219931,
+  "by": "creator",
+  "status": "checking"
+ },
+ {
+  "type": "format",
+  "account": "yugo_toons",
+  "format": "toon",
+  "title": "Majstor i račun za popravku Golfa",
+  "hook": "Majstor rekao 50€ a račun ispao 500€!",
+  "script": "Vlasnik: Majstore, rekao si samo zamena filtera za 50€.\nMajstor: Jesam, al otišlo rame, lamela i vodena pumpa u paketu.\nVlasnik: Pa Golf mi vredi manje od tvojih delova!\nMajstor: Onda ostavi ključeve i pešači kući.",
+  "why": "Unexpected repair bill is a universal Balkan headache that triggers high shares.",
+  "id": "i17982199314",
+  "at": 1798219931,
+  "by": "creator",
+  "status": "checking"
+ },
+ {
+  "type": "format",
+  "account": "biciklom_story",
+  "format": "story",
+  "title": "Roommate Demands Half My Deposit",
+  "hook": "He broke the lease early then demanded my deposit.",
+  "script": "My roommate moved out 4 months before our lease ended.\nHe refused to pay rent but demanded his full deposit back today.\nI showed the landlord the ruined walls and unpaid bills.\nLandlord kept his deposit and gave me a free month.",
+  "why": "Text-based petty justice stories consistently achieve high watch-through on TikTok.",
+  "id": "i17982199315",
+  "at": 1798219931,
+  "by": "creator",
+  "status": "checking"
+ }
+]
