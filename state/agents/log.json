@@ -1450,5 +1450,11 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
+ },
+ {
+  "at": 1798197035,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "Total 160,985 views across 185 posts in 7 days; GTA drama clips lead performance with a 596 view median."
  }
 ]
