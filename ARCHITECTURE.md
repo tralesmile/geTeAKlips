@@ -620,3 +620,4 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 24 Dec: the AI's clip list is read more forgivingly (extra commas, curly quotes), after a Genije stream part was
   skipped because of one stray comma.
 - 25 Dec: Claude Director: AI error reasons are now the short API message (e.g. "credit balance is too low") instead of a cut-off JSON; checked that posting never uses AI (proposal ops9305680440).
+- 25 Dec: research report "Views and followers growth plan" saved in `research/` (own-data diagnosis per account + plan).
