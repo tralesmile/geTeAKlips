@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 11,
-   "state": "done",
-   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
-   "job": "brief",
-   "started_at": 1798110534,
+   "state": "working",
+   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+   "job": "plan",
+   "started_at": 1798186160,
    "finished_at": 1798110679,
    "last_ok": 1798110679,
    "summary": "Balkan drama and money hooks lead views while we need you to check the dom TikTok app and approve 4 proposals."
@@ -99,8 +99,8 @@
    "summary": "saved today's numbers: 12 accounts, 2,613 followers in total, queue 55; 0 alert(s) sent"
   }
  },
- "current": null,
- "updated": 1798186158,
+ "current": "orchestrator",
+ "updated": 1798186160,
  "done_today": {
   "2026-12-25": [
    "reporter/snapshot"
