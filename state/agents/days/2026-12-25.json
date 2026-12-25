@@ -93,5 +93,89 @@
   "at": 1798189840,
   "task": "Compare Mire and Ljatif clip medians on gta/tiktok (median 596) versus balkan2/tiktok (median 307) to see which hooks hit higher views.",
   "new_proposals": 0
+ },
+ "researcher": {
+  "summary": "Identified fresh GTA RP drama topics for Mire, Ljatif, and Genije, plus reality highlights to refill the empty yugo_reality queue.",
+  "trends": [
+   {
+    "trend": "Božićne čestitke i praznične teme",
+    "region": "RS",
+    "fits_account": "yugo_toons",
+    "how": "Use holiday chat format for family holiday banter clips on Instagram/TikTok."
+   },
+   {
+    "trend": "Dominik Livaković trend",
+    "region": "HR",
+    "fits_account": "tips",
+    "how": "Reference recent football headlines in sports/betting content."
+   }
+  ],
+  "formats": [
+   {
+    "format": "GTA RP Voice Chat Bickering (Mire x Ljatif x Genije)",
+    "why_it_works": "gta/tiktok has 596 median views and top post at 13,045 views ('Genije kupio Ladu'), nearly double balkan2 median (307).",
+    "fits_account": "gta"
+   },
+   {
+    "format": "Supertalent / Reality Stage Reactions",
+    "why_it_works": "yugo_reality best clip reached 8,579 views ('Rudolf Mijačević pobednik Supertalenta 2026'), but current queue is 0.",
+    "fits_account": "yugo_reality"
+   }
+  ],
+  "watch": [
+   "Genije GTA RP streams (car fails and arguments)",
+   "Ljatif rage/mute moments during squad games",
+   "Mireoriginal live reactions to Ljatif & Genije",
+   "Pink / Supertalent reality highlights"
+  ],
+  "sources": [],
+  "google_trends": {
+   "RS": [
+    "cestitke za bozic (100+)",
+    "футсал (100+)",
+    "wetter (100+)",
+    "јавни сектор (2000+)",
+    "фк бешикташ (200+)",
+    "б92 (2000+)",
+    "2027 (10000+)",
+    "cedric doumbe (200+)",
+    "sultan ibrahim (100+)",
+    "sinergija gradnja i nekretnine (200+)"
+   ],
+   "MK": [
+    "цена (100+)",
+    "закон (200+)",
+    "министерство (1000+)"
+   ],
+   "HR": [
+    "alistair overeem (200+)",
+    "njemačka (100+)",
+    "kim jong-un (200+)",
+    "čestitka za božić (100+)",
+    "prekid vatre (200+)",
+    "tenk (200+)",
+    "dominik livaković (2000+)",
+    "bozicne cestitke (200+)",
+    "čestitke za božić (1000+)",
+    "wetter (200+)"
+   ],
+   "US": [
+    "terremoto (2000+)",
+    "star wars (100+)",
+    "meta glasses (500+)",
+    "shakira (100+)",
+    "prison break (100+)",
+    "lakers vs 76ers (200+)",
+    "chris henchy arrested (500+)",
+    "san francisco weather (200+)",
+    "emma watson (200+)",
+    "bowl game (2000+)"
+   ]
+  },
+  "agent": "researcher",
+  "job": "research",
+  "at": 1798189871,
+  "task": "Find fresh Balkan streamer drama topics involving Mire, Ljatif, and Genije, plus recent reality moments for yugo_reality.",
+  "new_proposals": 2
  }
 }

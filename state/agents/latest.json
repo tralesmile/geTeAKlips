@@ -238,90 +238,87 @@
   "new_proposals": 0
  },
  "researcher": {
-  "summary": "Money questions and purchase regrets dominate top Balkan views (Genije 12.7k, Ljatif 1.4k); focus hooks on exact cash figures and debt drama.",
+  "summary": "Identified fresh GTA RP drama topics for Mire, Ljatif, and Genije, plus reality highlights to refill the empty yugo_reality queue.",
   "trends": [
    {
-    "trend": "Streamer income and spending exposes",
+    "trend": "Božićne čestitke i praznične teme",
     "region": "RS",
-    "fits_account": "balkan2",
-    "how": "Use hooks like 'Koliko je Ljatif uzeo za jedan sat?' or 'Mire otkrio dugove' to trigger curiosity on TikTok."
+    "fits_account": "yugo_toons",
+    "how": "Use holiday chat format for family holiday banter clips on Instagram/TikTok."
    },
    {
-    "trend": "Car purchase regrets and flexes",
+    "trend": "Dominik Livaković trend",
     "region": "HR",
-    "fits_account": "gta",
-    "how": "Follow up Genije's 12.7k Lada hit with hooks like 'Koliko je pukao para na popravku' or comparing streamer car prices."
+    "fits_account": "tips",
+    "how": "Reference recent football headlines in sports/betting content."
    }
   ],
   "formats": [
    {
-    "format": "Exact Amount Reveal Hook",
-    "why_it_works": "Top hooks on balkan2 ('Koliko je uzeo?') and default ('cifru od milion dinara') prove viewers watch until the exact sum is revealed.",
-    "fits_account": "balkan2"
+    "format": "GTA RP Voice Chat Bickering (Mire x Ljatif x Genije)",
+    "why_it_works": "gta/tiktok has 596 median views and top post at 13,045 views ('Genije kupio Ladu'), nearly double balkan2 median (307).",
+    "fits_account": "gta"
    },
    {
-    "format": "Streamer Receipt Confrontation",
-    "why_it_works": "Capitalises on Mire and Ljatif drama with split screens or 'Ko je u pravu?' over unpaid money or stream donations.",
-    "fits_account": "gta"
+    "format": "Supertalent / Reality Stage Reactions",
+    "why_it_works": "yugo_reality best clip reached 8,579 views ('Rudolf Mijačević pobednik Supertalenta 2026'), but current queue is 0.",
+    "fits_account": "yugo_reality"
    }
   ],
   "watch": [
-   "Genije (Lada repairs and budget challenges)",
-   "Ljatif (TikTok gifts and earnings disputes)",
-   "Mireoriginal (reactions to Ljatif)",
-   "Baka Prase (clashes with other creators)"
+   "Genije GTA RP streams (car fails and arguments)",
+   "Ljatif rage/mute moments during squad games",
+   "Mireoriginal live reactions to Ljatif & Genije",
+   "Pink / Supertalent reality highlights"
   ],
   "sources": [],
   "google_trends": {
    "RS": [
-    "александар станојевић (100+)",
-    "никола јокић (500+)",
-    "владе ђуровић (500+)",
-    "нови сад (500+)",
-    "европска комисија (200+)",
-    "жељко обрадовић (200+)",
-    "lakers vs nuggets (2000+)",
-    "хороскоп (2000+)",
-    "кошарка (2000+)",
-    "министарство правде републике србије (2000+)"
+    "cestitke za bozic (100+)",
+    "футсал (100+)",
+    "wetter (100+)",
+    "јавни сектор (2000+)",
+    "фк бешикташ (200+)",
+    "б92 (2000+)",
+    "2027 (10000+)",
+    "cedric doumbe (200+)",
+    "sultan ibrahim (100+)",
+    "sinergija gradnja i nekretnine (200+)"
    ],
    "MK": [
-    "lakers vs nuggets (200+)",
-    "hava durumu (200+)",
-    "пожар (1000+)",
-    "galatasaray - muş 1984 (200+)",
-    "al-ahli vs al-nassr (200+)",
-    "клинт иствуд (500+)"
+    "цена (100+)",
+    "закон (200+)",
+    "министерство (1000+)"
    ],
    "HR": [
-    "iker almena (200+)",
-    "josip dabro (100+)",
-    "grand theft auto vi (100+)",
-    "fc bayern münchen (100+)",
-    "starlink (100+)",
-    "mješovite borilačke vještine (200+)",
-    "ante šušnjar (200+)",
-    "sve ili ništa (200+)",
-    "dalmacija (100+)",
-    "adriano jagušić (500+)"
+    "alistair overeem (200+)",
+    "njemačka (100+)",
+    "kim jong-un (200+)",
+    "čestitka za božić (100+)",
+    "prekid vatre (200+)",
+    "tenk (200+)",
+    "dominik livaković (2000+)",
+    "bozicne cestitke (200+)",
+    "čestitke za božić (1000+)",
+    "wetter (200+)"
    ],
    "US": [
-    "power outage near me (200+)",
-    "am (200+)",
-    "consumers energy (200+)",
-    "blade (100+)",
-    "perth wildcats (200+)",
-    "las vegas weather (200+)",
-    "friday (200+)",
-    "remodeling (200+)",
-    "nicki minaj (100+)",
-    "isabel may (200+)"
+    "terremoto (2000+)",
+    "star wars (100+)",
+    "meta glasses (500+)",
+    "shakira (100+)",
+    "prison break (100+)",
+    "lakers vs 76ers (200+)",
+    "chris henchy arrested (500+)",
+    "san francisco weather (200+)",
+    "emma watson (200+)",
+    "bowl game (2000+)"
    ]
   },
   "agent": "researcher",
   "job": "research",
-  "at": 1798103753,
-  "task": "Find current Balkan streamer drama trends and money-related clip hooks that fit balkan2 and gta slots.",
+  "at": 1798189871,
+  "task": "Find fresh Balkan streamer drama topics involving Mire, Ljatif, and Genije, plus recent reality moments for yugo_reality.",
   "new_proposals": 2
  },
  "creator": {
