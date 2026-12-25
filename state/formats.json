@@ -20,7 +20,10 @@
   "Streamer mode on 24/7 or custom HUD in real life / God-tier setup for free or rent paid for 5 years",
   "Free drinks & snacks from any cafe forever / Never pay for gas or rideshares for life",
   "Get every new console & phone on launch day / Get sponsored by your dream brand for life",
-  "Your pet lives as long as you in peak health / Earn $25 an hour every time you sleep"
+  "Your pet lives as long as you in peak health / Earn $25 an hour every time you sleep",
+  "Always have perfect audio setup / Every game downloads in 10 secs",
+  "Never hit a red traffic light / Always find a front-row parking spot",
+  "Get $100 every time you ace a quiz / Never have group projects again"
  ],
  "story_used_sr": [
   "punac slava laž"
@@ -60,16 +63,17 @@
   "Perica i struja",
   "rakija podrum komedija"
  ],
- "toon_turn_carczarr_auto": 6,
+ "toon_turn_carczarr_auto": 7,
  "toon_used_auto": [
   "Golf 2 legenda",
   "Legenda Zastava 101",
   "Legenda Mercedes W124",
   "Legenda BMW Kockica",
   "Legenda Lada Niva",
-  "Audi 80 Jaje"
+  "Audi 80 Jaje",
+  "Jugo u Americi"
  ],
- "toon_turn_yugo_toons": 17,
+ "toon_turn_yugo_toons": 18,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -81,7 +85,8 @@
   "baba-wifi",
   "nezainteresovan",
   "slusni-aparat",
-  "autoput"
+  "autoput",
+  "perica-majmun"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
@@ -98,5 +103,8 @@
   "Family wedding drama",
   "Neighbor Money Revenge"
  ],
- "toon_turn_malogaze_whatif": 10
+ "toon_turn_malogaze_whatif": 10,
+ "titles_used": [
+  "Gamer vs. Real Life: Ultimate Dilemma"
+ ]
 }

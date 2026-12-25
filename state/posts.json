@@ -1,62 +1,5 @@
 [
  {
-  "name": "20261205110200_01_genije_01a240b9-a530-722c-b0eb-70d821181152_80317.mp4",
-  "request_id": "844edbc4525c4f92adfba5efb5b6c5c8",
-  "posted_at": 1796497911,
-  "streamer": "genije",
-  "hook": "Genije ostao bez teksta zbog lika",
-  "title": "Genije komentari\u0161e lika sa dobrom glavom u\u017eivo",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261205172001_01_kaicenat_clip4051745922_0.mp4",
-  "request_id": "804de6601ae04410a52a74a413f101c4",
-  "posted_at": 1796501477,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat won't let him leave",
-  "title": "Kai Cenat Reacts Live in GTA 6 - 'I Got You!'",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261205181214_00_dom_01a23fc5-a070-772b-8931-29dd231ba74b_15821.mp4",
-  "request_id": "cfa05e7a79da4defaea64924ad39b261",
-  "posted_at": 1796501551,
-  "streamer": "dom",
-  "hook": "Dom falls in love with a car",
-  "title": "Dom Falls In Love With His New Car in GTA 6",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261205201106_00_lacy_clip3765976832_4.mp4",
-  "request_id": "00add6a7ee2f47728cbe01ce1cb73cf2",
-  "posted_at": 1796508675,
-  "streamer": "lacy",
-  "hook": "Lacy is obsessed with his new car",
-  "title": "Lacy Can't Stop Hyping His New BMW X6M Competition",
-  "layout": "gameplay",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "instagram"
-  ],
-  "links": {}
- },
- {
   "name": "20261205183219_00_mireoriginal_01a246ab-2518-7c01-a2d1-0bcb21844972_6826.mp4",
   "request_id": "60a7adc847f144a4b3510e1dc822eb31",
   "posted_at": 1796508762,
@@ -7200,5 +7143,97 @@
   "direct": null,
   "links": {},
   "edit_style": true
+ },
+ {
+  "name": "20261224183806_01_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+  "request_id": "f0984a05089648f38a0c419e9cb3fc46",
+  "posted_at": 1798236614,
+  "streamer": "dom",
+  "hook": "Dom got spoiled on GTA 6",
+  "title": "Dom Reacts To GTA 6 Ending Spoilers",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798137903,
+  "check": {
+   "ai": true,
+   "fixed": 2,
+   "dropped": 0
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798236873_toon_carczarr_auto",
+  "request_id": "b56c8ef44ffc4cb291386c7b318a826d",
+  "posted_at": 1798236873,
+  "streamer": "toon",
+  "hook": "Kako je Jugo osvojio Ameriku?",
+  "title": "Kako je Jugo osvojio Ameriku?",
+  "layout": "toon",
+  "source": "auto: Jugo u Americi",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "carczarr_auto",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "1798236943_toon_yugo_toons",
+  "request_id": "adf66b7949e245f29da9ab18954e9f22",
+  "posted_at": 1798236943,
+  "streamer": "toon",
+  "hook": "Misterija porodi\u010dnog stabla",
+  "title": "Misterija porodi\u010dnog stabla",
+  "layout": "toon",
+  "source": "vic: perica-majmun",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "1798237177_wyr_malogaze_wyr",
+  "request_id": "18f0c1062937427dac25cb81af23aaba",
+  "posted_at": 1798237177,
+  "streamer": "wyr",
+  "hook": "Gamer vs. Real Life: Ultimate Dilemma",
+  "title": "Gamer vs. Real Life: Ultimate Dilemma",
+  "layout": "wyr",
+  "source": "Always have perfect audio setup",
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "malogaze_wyr",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": false
  }
 ]

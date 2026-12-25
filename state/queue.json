@@ -1,5 +1,5 @@
 {
- "updated": 1798233427,
+ "updated": 1798237179,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -180,82 +180,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261224092529_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224092529_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224092529_00_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
-   "made_at": 1798104690,
-   "hook": "Ljatif zicka pare od svoje ekipe",
-   "title": "Ljatif ostao bez para pa zicka milion od ekipe",
-   "caption": "Ljatif je ponovo ostao bez para na streamu pa zicka pare od saigraca dok ne dobije milion. Da li biste mu vi dali pare?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "uvjede. → ujede"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224092529_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224092529_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224092529_01_ljatif_01a29fed-9020-77b8-9878-0909fd54d625_0.mp4",
-   "made_at": 1798104931,
-   "hook": "Ljatif zatekao policiju u toaletu",
-   "title": "Ljatif podivljao kad je video gde su panduri",
-   "caption": "Ljatif se skroz sokirao i podivljao kada je video gde se policajci stekaju u igrici. Pogledajte njegovu reakciju!",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [
-     "comment"
-    ],
-    "examples": [
-     "si → se",
-     "toletu, → toaletu",
-     "buras, → buraz"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224100152_01_zile_01a2a3bd-64a0-70b2-9005-95b0b4212fbf_26481.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224100152_01_zile_01a2a3bd-64a0-70b2-9005-95b0b4212fbf_26481.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224100152_01_zile_01a2a3bd-64a0-70b2-9005-95b0b4212fbf_26481.mp4",
-   "made_at": 1798107207,
-   "hook": "Zile besan jer opet kradu pare",
-   "title": "Zile poludeo zbog krađe tri milke",
-   "caption": "Zile otkriva kako je ukradeno čak tri miliona i zašto ovakve pljačke više nemaju smisla. Šta biste vi uradili?",
-   "layout": "wide",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [
-     "title"
-    ],
-    "examples": [],
-    "rejected": null
-   }
   },
   {
    "name": "20261224103002_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_3371.mp4",
@@ -652,31 +576,6 @@
     "texts_fixed": [],
     "examples": [
      "TV. → tweaking"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224183806_01_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_01_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224183806_01_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
-   "made_at": 1798137903,
-   "hook": "Dom got spoiled on GTA 6",
-   "title": "Dom Reacts To GTA 6 Ending Spoilers",
-   "caption": "Dom reacts after getting spoiled on the GTA 6 story ending during the stream. Would you be mad?",
-   "layout": "wide",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Lecari. → Lacy",
-     "Lecari → Lacy"
     ],
     "rejected": null
    }
@@ -1477,6 +1376,72 @@
     "examples": [],
     "rejected": null
    }
+  },
+  {
+   "name": "20261225220317_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+   "streamer": "lux27",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225220317_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225220317_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+   "made_at": 1798236430,
+   "hook": "Lux27 brutalno o Marku Jacku",
+   "title": "Lux27 brutalno o Marku Jacku i njegovim prevarama",
+   "caption": "Lux27 bez dlake na jeziku o Marku Jacku i svemu što radi za pare. Da li je ovo prešlo svaku mjeru?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Marko Jacka, Marka Jacka, ljudi, Marka Jacka treba u oganj zapaliti. Marko Jack je najveće smeće koje postoji na internetu. Najveće smeće koje postoji na internetu.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "Jack, → Jacka,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225220317_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+   "streamer": "lux27",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225220317_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225220317_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+   "made_at": 1798236605,
+   "hook": "Zašto Lux nikad nije prešao GTA?",
+   "title": "Lux27 priznao istinu o GTA 6 igrici",
+   "caption": "Lux27 otkriva šta misli o GTA 6 i priznaje da nikada u životu nije prešao nijednu igricu do kraja.",
+   "layout": "irl",
+   "duration": null,
+   "said": "Kako je vaše mišljenje, ljudi, za GTA 6? Kako je vaše mišljenje za GTA 6? Ja ga još još nisam prešao, by the way, nikad u životu nisam prešao ni jedan GTA. I mislio sam da će ovo biti prvi, prešao sam ga 50%, postoji stao.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "uvijek → još",
+     "stalo. → stao"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225221119_00_reality_7723344077550259495_29.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225221119_00_reality_7723344077550259495_29.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225221119_00_reality_7723344077550259495_29.mp4",
+   "made_at": 1798236679,
+   "hook": "Filip Car polio Daču vrelom vodom",
+   "title": "Filip Car polio Daču vrelom vodom! Skandal u rijalitiju",
+   "caption": "Nakon sukoba u rijalitiju Filip Car je s leđa polio Daču vrelom vodom i izazvao potpuni haos. Da li je ovim potezom prešao svaku granicu?",
+   "layout": "reality",
+   "duration": 29,
+   "said": null,
+   "check": null
   }
  ]
 }
