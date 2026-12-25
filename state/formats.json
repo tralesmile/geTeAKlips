@@ -66,7 +66,7 @@
   "Legenda Lada Niva",
   "Audi 80 Jaje"
  ],
- "toon_turn_yugo_toons": 15,
+ "toon_turn_yugo_toons": 16,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -77,7 +77,8 @@
   "perica-pas",
   "baba-wifi",
   "nezainteresovan",
-  "slusni-aparat"
+  "slusni-aparat",
+  "autoput"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [

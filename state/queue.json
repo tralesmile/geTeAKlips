@@ -1,5 +1,5 @@
 {
- "updated": 1798201024,
+ "updated": 1798204452,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1126,32 +1126,6 @@
    }
   },
   {
-   "name": "20261225074952_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "made_at": 1798185139,
-   "hook": "Baka Prase pobesneo u kazinu",
-   "title": "Baka Prase doživeo najgori poraz u kazinu",
-   "caption": "Baka Prase je skroz poludeo nakon što je izgubio u kazinu na neviđen način. Da li biste vi ostali mirni?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Nemo. → Nemoj",
-     "burac? → burazeru?",
-     "burac? → burazeru?",
-     "ti? → ti majku?"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261225074952_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
@@ -1260,6 +1234,75 @@
      "zanimljen. → zanimljiv",
      "pitan, → pitanje",
      "mušiš? → pušiš?"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225123146_01_kaicenat_v2967878539_8103.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225123146_01_kaicenat_v2967878539_8103.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225123146_01_kaicenat_v2967878539_8103.mp4",
+   "made_at": 1798202321,
+   "hook": "Why was Kai Cenat shocked by this",
+   "title": "Kai Cenat Reacts to the Most Creative Gift",
+   "caption": "Kai Cenat unboxes one of the most creative gifts he has ever seen on stream and is completely blown away. What do you think of this?",
+   "layout": "gameplay",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "GIFs → gifts"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225124816_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225124816_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225124816_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.mp4",
+   "made_at": 1798203135,
+   "hook": "Zašto Hrvati traže pasoš od Ljatifa?",
+   "title": "Ljatif pobesneo zbog pasoša: Ne dam putovnicu!",
+   "caption": "Ljatif napravio haos na lajvu kad su mu tražili da vrati putovnicu. Šta vi mislite o ovome?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "črpsku → srpsku"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225124816_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225124816_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225124816_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.mp4",
+   "made_at": 1798203490,
+   "hook": "Kako je Ljatif izvukao pare od komšije?",
+   "title": "Ljatif žicka pare u Robloksu: Komšo daj pušku!",
+   "caption": "Ljatif pronašao najjačeg komšiju u Robloksu i odmah tražio pare i oružje. Da li biste mu vi dali?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [
+     "ujde, → ujede"
     ],
     "rejected": null
    }
