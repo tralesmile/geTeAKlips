@@ -177,7 +177,9 @@
   "title": "Keep clip posting independent of AI quota, and show the real Claude error",
   "why": "12 AI failures in 24h with Claude's 400 reason cut off; clips still posted, but tips and gtatips posted 0 and the agents stalled.",
   "patch": null,
-  "status": "approved"
+  "status": "done",
+  "done_at": 1798195349,
+  "result": "AI errors now show the short real reason (e.g. Claude: credit balance too low). Posting never calls AI, so it was already independent of AI quota."
  },
  {
   "id": "ops9305680441",

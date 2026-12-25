@@ -99,6 +99,19 @@ def reply_text(data):
                    for p in (c.get("content") or {}).get("parts", []) if not p.get("thought"))
 
 
+def _api_error(r):
+    """Short reason from an API error reply ({"error": {"message": ...}}), so the whole reason fits
+    in the Problems list instead of being cut off in the middle of the JSON."""
+    try:
+        e = r.json().get("error")
+        msg = e.get("message") if isinstance(e, dict) else e
+        if msg:
+            return " ".join(str(msg).split())[:200]
+    except Exception:
+        pass
+    return " ".join(r.text.split())[:200]
+
+
 def _claude(prompt, max_tokens, search, cfg, images=None):
     import base64
     key = os.environ.get("ANTHROPIC_API_KEY")
@@ -115,7 +128,7 @@ def _claude(prompt, max_tokens, search, cfg, images=None):
                                "content-type": "application/json"},
                       json=body, timeout=300)
     if r.status_code >= 400:
-        raise LLMError(f"Claude {r.status_code}: {r.text[:400]}")
+        raise LLMError(f"Claude {r.status_code}: {_api_error(r)}")
     return "".join(b.get("text", "") for b in r.json().get("content", []) if b.get("type") == "text")
 
 
@@ -134,7 +147,7 @@ def _groq(prompt, max_tokens, search, cfg, images=None):
                             "max_completion_tokens": min(max(max_tokens, 4096), 16000),
                             "messages": [{"role": "user", "content": prompt}]}, timeout=120)
     if r.status_code >= 400:
-        raise LLMError(f"Groq {r.status_code}: {r.text[:400]}")
+        raise LLMError(f"Groq {r.status_code}: {_api_error(r)}")
     choices = r.json().get("choices") or []
     text = ((choices[0].get("message") or {}).get("content") or "") if choices else ""
     if not text.strip():
