@@ -1,19 +1,5 @@
 [
  {
-  "name": "20261204110245_02_clix_clip3441508812_1.mp4",
-  "request_id": "a8e2185bf9b548daab3ddaf63d6ba6d2",
-  "posted_at": 1796415151,
-  "streamer": "clix",
-  "hook": "Clix reacts the second GTA 6 starts",
-  "title": "Clix's First Reaction Playing GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261204201031_00_lacy_clip3613349431_15.mp4",
   "request_id": "509969e0365f48a69c58d0d03e51a0f6",
   "posted_at": 1796422317,
@@ -7056,5 +7042,24 @@
   "direct": null,
   "links": {},
   "mirror_of": null
+ },
+ {
+  "name": "20261224124952_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
+  "request_id": "fc34fdc8127347cd9a00cc9770048142",
+  "posted_at": 1798211439,
+  "streamer": "tutz",
+  "hook": "Da li je novi de\u010dko lep\u0161i od Tutza?",
+  "title": "Tutz ocenjuje novog de\u010dka iz \u010deta",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {}
  }
 ]
