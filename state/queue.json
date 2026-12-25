@@ -1,5 +1,5 @@
 {
- "updated": 1798219988,
+ "updated": 1798220058,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -13,6 +13,7 @@
    "caption": "Jelena Karleuša zatečena tekstom pesme! Šta vi kažete na ove stihove? 😳🎶 #yugoslovenko #karleusa #show",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -27,6 +28,7 @@
    "caption": "Desingerica i Karleuša u teškom okršaju oko ishrane takmičara! 🍕🤣 #yugoslovenko #desingerica #karleusa",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -41,6 +43,7 @@
    "caption": "Bosanac sašio Šabana nasred emisije! Kakav majstor! 🎤🔥 #yugoslovenko #bosanac #sabansaulic #muzika",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -55,6 +58,7 @@
    "caption": "Zorica Brunclik greškom isključila taster svom kandidatu! Hit reakcija! 🤦‍♀️ neprocenjivo #yugoslovenko #zoricabrunclik",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -69,6 +73,7 @@
    "caption": "Mama sašila odelo i svi ostali bez teksta! Stajling godine! 👔✨ #yugoslovenko #stajling #moda #porodica",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -83,6 +88,7 @@
    "caption": "Čiko Neš u epizodi života! Karleuša dominira sa nadimcima 👑 #yugoslovenko #karleusa #vicevi #balkan",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -97,6 +103,7 @@
    "caption": "Bosanac pozdravlja Mariju i traži auto u programu uživo! Kakav car! 🚗🎶 #yugoslovenko #bosanac #marijaserifovic",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -111,6 +118,7 @@
    "caption": "Karleušin životni plan za takmičarku: prvo zvezda pa deca! 💃👶 #yugoslovenko #karleusa #saveti #balkan",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -125,6 +133,7 @@
    "caption": "Desingerica ubacio majonez i slatki čili u muzičku teoriju! 🌭🤣 #yugoslovenko #desingerica #balkanmemes",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -139,6 +148,7 @@
    "caption": "Desingerica i Karleuša analiziraju kako se Bosanac oblači kad ide na pijacu! 🥬🧥 #yugoslovenko #desingerica #bosanac",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -153,6 +163,7 @@
    "caption": "Sadik Sos kao nova svetska zvezda! Karleuša umire od smeha 🌟 #yugoslovenko #sadiksos #karleusa #smehotres",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -167,6 +178,7 @@
    "caption": "Bosanac otkrio kako stavlja kredu u usta takmičarima da bi otvarali usta! 😯🎶 #yugoslovenko #bosanac #pevanje",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -181,6 +193,7 @@
    "caption": "Došao iz Nemačke usput pa svratio na Pinkove zvezde! Kakav lik! 😄✈️ #yugoslovenko #takmicenje #dijaspora",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": null
   },
   {
@@ -195,6 +208,7 @@
    "caption": "Ljatif je ponovo ostao bez para na streamu pa zicka pare od saigraca dok ne dobije milion. Da li biste mu vi dali pare?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -218,6 +232,7 @@
    "caption": "Ljatif se skroz sokirao i podivljao kada je video gde se policajci stekaju u igrici. Pogledajte njegovu reakciju!",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 3,
@@ -245,6 +260,7 @@
    "caption": "Zile otkriva kako je ukradeno čak tri miliona i zašto ovakve pljačke više nemaju smisla. Šta biste vi uradili?",
    "layout": "wide",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 0,
@@ -268,6 +284,7 @@
    "caption": "Genije je totalno pobesneo kada ga je saigrač ubio usred igre Sons of the Forest. Kako biste vi reagovali na njegovom mestu?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": false,
     "fixed": 0,
@@ -289,6 +306,7 @@
    "caption": "Genije je ušao u žestoku raspravu oko broja pregleda i cifara na strimu. Šta vi mislite ko je u pravu?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 6,
@@ -317,6 +335,7 @@
    "caption": "Kad Ljatif ostane bez dinara pa mu ulete sa ogromnom lovom na streamu! Da li biste vi ovo uradili za druga?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 0,
@@ -340,6 +359,7 @@
    "caption": "Tutz zahteva od gledateljke da pošalje sliku svog dečka kako bi lično procenio da li je lepši od njega. Da li biste dali Tutz-u da vas proceni?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 0,
@@ -361,6 +381,7 @@
    "caption": "Tutz je ostao zatečen kada je u chatu pročitao vesti da se gledateljka udala i da ima dečka. Kako biste vi reagovali na ove vesti?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 2,
@@ -387,6 +408,7 @@
    "caption": "Genije nije mogao da izdrži pritisak chata koji spama poruke pa je počeo sočno da psuje uživo na strimu. Šta mislite o ovome?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 2,
@@ -411,6 +433,7 @@
    "caption": "Tutz ušao u Skibidi na Robloxu i nema blage veze šta se dešava ni zašto svi vrište. Jeste igrali ovo?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -434,6 +457,7 @@
    "caption": "Baka Prase predlaže najluđi spektakl na Balkanu: Biza i Marko Jack u istoj areni. Da li biste gledali ovaj šou?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 8,
@@ -462,6 +486,7 @@
    "caption": "Delić je tokom strima dobio poziv od Marka Jacka i izbila je žestoka svađa. Ko je po vama u pravu?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -485,6 +510,7 @@
    "caption": "Delić je skroz poludeo tokom kviza zbog nerealnog odgovora na pitanje. Da li se i vama ovo dešava?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 0,
@@ -506,6 +532,7 @@
    "caption": "Baka Prase brutally rates Marko Jack on his stream tier list. Is Marko Jack really the funniest guest?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 3,
@@ -531,6 +558,7 @@
    "caption": "Baka Prase prihvatio meč protiv Marka Jacka za 3700 evra. Ko odnosi pobedu u ringu?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 4,
@@ -559,6 +587,7 @@
    "caption": "Baka Prase gets furious after his whole team votes against filming Vlogmas. Should he cancel it?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 0,
@@ -580,6 +609,7 @@
    "caption": "Baka Prase calls Pinki live on stream to ask if Vlogmas should return. Are you excited for Vlogmas?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 2,
@@ -604,6 +634,7 @@
    "caption": "Baka Prase rants live about viewers complaining there are no jobs available. What do you think of his advice?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 2,
@@ -628,6 +659,7 @@
    "caption": "Kai Cenat gets completely caught off guard during an IRL stream and can't stop laughing. What would you do in this situation?",
    "layout": "wide",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -651,6 +683,7 @@
    "caption": "Dom reacts after getting spoiled on the GTA 6 story ending during the stream. Would you be mad?",
    "layout": "wide",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 2,
@@ -675,6 +708,7 @@
    "caption": "Dom couldn't believe what this guy glued to his desk as a headphone holder. Rate this setup 1-10?",
    "layout": "wide",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -698,6 +732,7 @@
    "caption": "Dom proves that American fast food runs the entire world during a hilarious video call. Who won the debate?",
    "layout": "wide",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -721,6 +756,7 @@
    "caption": "Dom pauses the wrestling broadcast and spots his friend looking crazy in the crowd. How bad was that face?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 0,
@@ -742,6 +778,7 @@
    "caption": "Dom calls out his friend Beast for begging teenagers in stream chat for Cash App money. Was Dom right?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -765,6 +802,7 @@
    "caption": "Dom commentates an impossible 1v1 comeback at 94% in Marbles on Stream. Best race finish ever?",
    "layout": "gameplay",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 4,
@@ -791,6 +829,7 @@
    "caption": "Dom runs into a fan who recognizes him and decides to give the most unhinged fake name. Did he believe him?",
    "layout": "wide",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -814,6 +853,7 @@
    "caption": "Mire saznao da su mu ukrali Audi i traže otkup da ga vrate! Šta biste vi uradili u ovoj situaciji?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 2,
@@ -838,6 +878,7 @@
    "caption": "Miretu policija zaplenila Audi jer su unutra pronašli tragove krvi! Kako biste se vi izvukli od policije?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 5,
@@ -865,6 +906,7 @@
    "caption": "Mire nije mogao da izdrži kad je čuo ovu pesmu na strimu pa je nastao potpuni haos. Da li je pesma stvarno toliko loša?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 5,
@@ -892,6 +934,7 @@
    "caption": "Mire je ostao u šoku kad je čuo kolika je kamata na auto u GTA 5 i kako je cena skočila. Da li je ovo najveća prevara?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -915,6 +958,7 @@
    "caption": "Kai Cenat gets completely caught off guard when a fan reminds him about crashing his bike at Walmart! Would you say hi?",
    "layout": "gameplay",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 0,
@@ -936,6 +980,7 @@
    "caption": "Delić priznao šta bi se desilo ako izgubi meč od Marka Jacka na Bakinom događaju. Ko pobeđuje u borbi?",
    "layout": "wide",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -959,6 +1004,7 @@
    "caption": "Delić besan na Marka Jacka jer tvrdi da se uplašio borbe zbog podele novca kod Bake Praseta. Šta mislite o ovome?",
    "layout": "wide",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 3,
@@ -984,6 +1030,7 @@
    "caption": "Ljatifa su ubedili da slabo govori i pljuje dok priča pa je odlučio da popravi dikciju uživo na strimu. Da li ga dobro razumete?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 4,
@@ -1010,6 +1057,7 @@
    "caption": "Ljatif je na strimu objasnio gledaocima zašto više ne ide u Zagreb i kako su mu oduzeli putovnicu dok je boravio tamo. Da li verujete u ovo?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 3,
@@ -1035,6 +1083,7 @@
    "caption": "Zile je skroz poddivljao i počeo da viče kada je shvatio ko mu je uzeo pare. Da li biste vi ovako odreagovali?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 11,
@@ -1063,6 +1112,7 @@
    "caption": "Zile nije mogao da veruje šta se upravo desilo na strimu pa je počeo da urla od šoka. Šta biste vi uradili?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 3,
@@ -1088,6 +1138,7 @@
    "caption": "Baka Prase i Marko Džek pričaju o predstojećoj borbi i face to face konferenciji. Ko nosi pobedu?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 9,
@@ -1118,6 +1169,7 @@
    "caption": "Baka Prase je objasnio kako je probio sopstveni budžet plaćajući skuplje stanove za ugrožene porodice. Šta vi mislite?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 4,
@@ -1144,6 +1196,7 @@
    "caption": "Baka Prase i Marko u svom prepoznatljivom stilu prave potpunu ludnicu na strimu. Koji momenat vam je najsmešniji?",
    "layout": "wide",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 3,
@@ -1173,6 +1226,7 @@
    "caption": "Ljatif napravio haos na lajvu kad su mu tražili da vrati putovnicu. Šta vi mislite o ovome?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 1,
@@ -1196,6 +1250,7 @@
    "caption": "Zile je ostao u potpunom šoku kada se potegla priča o milionima i čipovima. Pogledajte ovu burnu reakciju! Šta biste vi uradili?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 8,
@@ -1224,6 +1279,7 @@
    "caption": "Zile više nije mogao da podnese ogroman lag i ping pa je potpuno podivljao na lajvu. Da li i vama ping uništava mečeve?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 4,
@@ -1250,6 +1306,7 @@
    "caption": "Baka Prase otkrio kakav je šok doživeo kad se probudio i video Marka Žeka u svom krevetu. Kako biste vi reagovali?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 5,
@@ -1279,6 +1336,7 @@
    "caption": "Baka Prase ispričao kako ga je Marko Jack napao u krevetu dan nakon što ga je javno prozivao na mrežama. Šta mislite o ovome?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 5,
@@ -1311,6 +1369,7 @@
    "caption": "Baka Prase podelio haos iz sobe kada ga je Marko Jack uhvatio za nogu i vukao po podu. Ko bi ovo izdržao?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 0,
@@ -1336,6 +1395,7 @@
    "caption": "Baka Prase ostao u šoku kada je saznao da je devojka izbacila Mikija iz apartmana usred Zagreba. Šta se desilo?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 3,
@@ -1361,6 +1421,7 @@
    "caption": "Baka Prase otkrio zašto su ga sat vremena držali na hrvatskoj granici i ko je poslao naređenje odozgo. Šta mislite o ovome?",
    "layout": "irl",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 5,
@@ -1388,6 +1449,7 @@
    "caption": "Kai Cenat sings We Wish You A Merry Christmas to end his holiday stream. Are you ready for next year?",
    "layout": "wide",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 0,
@@ -1409,6 +1471,7 @@
    "caption": "Zile je za dlaku preživeo eksploziju bombe direktno pod nogama tokom pljačke. Šta vi mislite o ovom momentu?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 10,
@@ -1437,6 +1500,7 @@
    "caption": "Zile je potpuno izgubio živce kad je shvatio da su ostali bez auta i upropastili tri banke. Da li je u pravu?",
    "layout": "split",
    "duration": null,
+   "said": null,
    "check": {
     "ai": true,
     "fixed": 3,
@@ -1464,6 +1528,7 @@
    "caption": "Mir i srećan dom su sve što je potrebno. Kako ste vi proveli Badnji dan?",
    "layout": "reality",
    "duration": 53,
+   "said": null,
    "check": null
   },
   {
@@ -1478,6 +1543,7 @@
    "caption": "Ovi emotivni stihovi podsećaju na prave vrednosti i mir u domu. Koja pesma u vama uvek probudi najjače emocije?",
    "layout": "reality",
    "duration": 53,
+   "said": null,
    "check": null
   }
  ]
