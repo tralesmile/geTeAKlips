@@ -1,19 +1,19 @@
 {
  "orchestrator_plan": {
-  "focus": "Keep Mire and Ljatif drama clips flowing on TikTok, restock low clip queues, and handle account posting errors.",
-  "why": "gta/tiktok leads views with 51,704 in 7 days, but kai queue has only 3 clips left and dom/tiktok got restricted by TikTok.",
+  "focus": "Keep Mire and Ljatif drama clips flowing on TikTok, restock empty queues, and fix clip download errors.",
+  "why": "The yugo_reality YouTube queue is completely empty (0 clips), causing missed posts, while genije and kaicenat clipping errors block new content.",
   "tasks": {
-   "ops": "Verify if yugo_reality YouTube uploads cleanly after 09:00 and check the posting restriction error on dom TikTok.",
-   "analyst": "Compare median view performance for Ljatif (309 median on balkan2) against overall gta/tiktok median (592), noting thin per-streamer data on gta.",
-   "researcher": "Find current Balkan streamer drama trends and money-related clip hooks that fit balkan2 and gta slots.",
-   "creator": "Write 5 short drama hooks in Serbian latinica for new Mire and Ljatif clips.",
-   "designer": "Review upcoming gta/tiktok clip thumbnails to ensure hook text sits in the 15-30% top zone above game HUD elements."
+   "ops": "Fix the JSON parse error in clips/genije, resolve yt-dlp timeout for kaicenat, and restock the empty yugo_reality clip queue.",
+   "analyst": "Compare Mire and Ljatif clip medians on gta/tiktok (median 596) versus balkan2/tiktok (median 307) to see which hooks hit higher views.",
+   "researcher": "Find fresh Balkan streamer drama topics involving Mire, Ljatif, and Genije, plus recent reality moments for yugo_reality.",
+   "creator": "Write 5 hooks in Serbian latinica about Mire and Ljatif money arguments, like 'Ljatif poludeo zbog duga od 500€'.",
+   "designer": "Check hook banner alignment at 22% height on upcoming gta/tiktok and balkan2 clips to ensure streamer webcams remain visible."
   },
-  "summary": "gta/tiktok leads with 51,704 views (7d); focus today is Mire/Ljatif drama, checking dom TikTok block, and filling kai queue (3 clips left).",
-  "date": "2026-12-24",
+  "summary": "Focusing on restocking empty clip queues (yugo_reality is at 0), fixing 2 code errors, and posting Mire/Ljatif drama clips.",
+  "date": "2026-12-25",
   "agent": "orchestrator",
   "job": "plan",
-  "at": 1798100095,
+  "at": 1798186213,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
  },

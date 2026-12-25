@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 11,
-   "state": "working",
+   "runs": 12,
+   "state": "done",
    "task": "Read the numbers and set today's focus; give each agent one concrete task.",
    "job": "plan",
    "started_at": 1798186160,
-   "finished_at": 1798110679,
-   "last_ok": 1798110679,
-   "summary": "Balkan drama and money hooks lead views while we need you to check the dom TikTok app and approve 4 proposals."
+   "finished_at": 1798186213,
+   "last_ok": 1798186213,
+   "summary": "Focusing on restocking empty clip queues (yugo_reality is at 0), fixing 2 code errors, and posting Mire/Ljatif drama clips."
   },
   "ops": {
    "runs": 8,
@@ -99,10 +99,11 @@
    "summary": "saved today's numbers: 12 accounts, 2,613 followers in total, queue 55; 0 alert(s) sent"
   }
  },
- "current": "orchestrator",
- "updated": 1798186160,
+ "current": null,
+ "updated": 1798186213,
  "done_today": {
   "2026-12-25": [
+   "orchestrator/plan",
    "reporter/snapshot"
   ]
  },
