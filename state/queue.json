@@ -1,5 +1,5 @@
 {
- "updated": 1798153784,
+ "updated": 1798157995,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -210,172 +210,6 @@
    "layout": "irl",
    "duration": null,
    "check": null
-  },
-  {
-   "name": "20261223115453_00_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_00_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_00_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "made_at": 1798026952,
-   "hook": "Dom completely loses it in charades",
-   "title": "Dom completely loses his mind during charades game",
-   "caption": "Dom loses his mind during a chaotic charades game on stream. Wait until you hear his reaction to this guess! Would you rage like this?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223115453_01_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_01_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_01_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "made_at": 1798027014,
-   "hook": "Dom cannot believe this charades answer",
-   "title": "Dom's hilarious reaction to the worst charades guess",
-   "caption": "Dom can't handle the absolute nonsense happening in this charades round. Have you ever seen a worse guess? Drop a comment below!",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Vlan, → Lani"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223115453_03_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_03_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_03_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "made_at": 1798027122,
-   "hook": "Can you believe Dom heard this?",
-   "title": "Dom reacts to the most unhinged charades guess",
-   "caption": "Dom loses all faith in chat after this wild charades guess. Have you ever heard anything more ridiculous on stream?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223115453_04_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_04_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_04_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "made_at": 1798027190,
-   "hook": "Why did Dom get this for Christmas?",
-   "title": "Dom unboxes the most random Christmas present on stream",
-   "caption": "Dom unboxes a completely unexpected Christmas present live on stream. Wait until you see what it actually is! Would you want this?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Blaze. → plays",
-     "Find → station",
-     "China. → five."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223115453_05_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_05_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_05_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "made_at": 1798027246,
-   "hook": "Dom roasts live Whatnot shopping streams",
-   "title": "Dom completely roasts this live shopping stream",
-   "caption": "Dom watches a live auction stream and has zero filter for what he's seeing. Have you ever bought something off Whatnot?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "givy → givey",
-     "givy. → givey",
-     "givy. → givey",
-     "givy. → givey",
-     "Homfim → Harding"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223115453_06_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_06_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_06_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "made_at": 1798027282,
-   "hook": "What is going on in this call?",
-   "title": "Dom calls out the funniest behavior on stream",
-   "caption": "Dom calls out someone in the discord call for the funniest reason. You won't believe what happened right here. Thoughts?",
-   "layout": "split",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "moron → mothafuckin"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261223115453_07_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_07_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261223115453_07_dom_01a29f3d-6290-7069-8d94-6aaee760eb96_5014.mp4",
-   "made_at": 1798027342,
-   "hook": "Dom tries to guess what his present is",
-   "title": "Dom tries to guess his Christmas present live",
-   "caption": "Dom tries to guess his Christmas present while everyone watches on stream. Can you guess what it is before the end?",
-   "layout": "irl",
-   "duration": null,
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "same? → scene?",
-     "5, → VI,",
-     "6? → VI?",
-     "Jordan? → Jordans?"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261223121142_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_54153.mp4",
@@ -1406,6 +1240,77 @@
      "njejaja. → nje.",
      "ladici → ladi"
     ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224232145_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224232145_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224232145_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
+   "made_at": 1798154646,
+   "hook": "Zašto je Mire ovako poludeo?",
+   "title": "Mire poludeo zbog pesme na strimu",
+   "caption": "Mire nije mogao da izdrži kad je čuo ovu pesmu na strimu pa je nastao potpuni haos. Da li je pesma stvarno toliko loša?",
+   "layout": "irl",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "mogo → mogao",
+     "detega → deteta",
+     "ovna → nova",
+     "druži. → druže",
+     "ukvatilo. → uhvatilo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
+   "made_at": 1798155121,
+   "hook": "Zašto je Mire izjavio saučešće ortaku?",
+   "title": "Mire u šoku zbog cene auta na rate u GTA",
+   "caption": "Mire je ostao u šoku kad je čuo kolika je kamata na auto u GTA 5 i kako je cena skočila. Da li je ovo najveća prevara?",
+   "layout": "split",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "savčešće. → saučešće."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261224233231_r_kaicenat_v2966107028_9176.mp4",
+   "streamer": "kaicenat",
+   "thumb": null,
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224233231_r_kaicenat_v2966107028_9176.mp4",
+   "made_at": 1798155153,
+   "hook": "Why did this fan confront Kai Cenat?",
+   "title": "Kai Cenat gets confronted by a fan at Walmart",
+   "caption": "Kai Cenat gets completely caught off guard when a fan reminds him about crashing his bike at Walmart! Would you say hi?",
+   "layout": "gameplay",
+   "duration": null,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
     "rejected": null
    }
   }
