@@ -235,5 +235,78 @@
   "at": 1798189910,
   "task": "Write 5 hooks in Serbian latinica about Mire and Ljatif money arguments, like 'Ljatif poludeo zbog duga od 500€'.",
   "new_proposals": 0
+ },
+ "designer": {
+  "summary": "Checked banner alignment on 4 clips: Mire's boundary banner preserves webcam visibility at 30-33% split, Kai and Dom have strong framing, while Baka Prase's top bar needs higher contrast.",
+  "reviews": [
+   {
+    "n": 1,
+    "clip": "20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
+    "score": 8,
+    "thumb": "Keep banner centered across the cam/game split line at 30-33%; placing it higher at 22% would cover Mire's chin.",
+    "better_hook": "Mire čuo ratu za auto pa izjavio saučešće ortaku 💀"
+   },
+   {
+    "n": 2,
+    "clip": "20261224223021_02_kaicenat_v2967962797_818.mp4",
+    "score": 7,
+    "thumb": "Nudge the yellow 'WHO WAS RIGHT?' banner up 3% so it does not graze Kai's cap brim, and ensure caption text aligns with the poll.",
+    "better_hook": "Kai Cenat vs girl: who was actually right? 😂"
+   },
+   {
+    "n": 3,
+    "clip": "20261224183806_07_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+    "score": 7,
+    "thumb": "Crop the excess black letterbox area above the banner so the video feeds sit higher and feel less compressed.",
+    "better_hook": "Dom gave a fake identity to a fan who recognised him 💀"
+   },
+   {
+    "n": 4,
+    "clip": "20261224145155_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
+    "score": 6,
+    "thumb": "Increase banner font size and add a solid high-contrast pill behind the text; the thin dark bar disappears into the holiday lights.",
+    "better_hook": "Baka Prase o neradnicima: 'Posla ima ko hoće da radi!' 😡"
+   }
+  ],
+  "style_rules": [
+   "For 50/50 vertical split clips (webcam top, gameplay bottom), anchor hook banners at the 30-33% seam line to avoid covering the streamer face",
+   "Make text banner backgrounds solid white or bright yellow with black text; translucent black ribbons fail on dark/busy streaming backgrounds",
+   "Match video on-screen question banners directly to metadata hook titles to boost completion and comment rates"
+  ],
+  "looked_at": [
+   {
+    "n": 1,
+    "clip": "20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
+    "streamer": "mireoriginal",
+    "hook": "Zašto je Mire izjavio saučešće ortaku?",
+    "caption": "Mire je ostao u šoku kad je čuo kolika je kamata na auto u GTA 5 i kako je cena skočila. Da li je ovo najveća prevara?"
+   },
+   {
+    "n": 2,
+    "clip": "20261224223021_02_kaicenat_v2967962797_818.mp4",
+    "streamer": "kaicenat",
+    "hook": "Why did Kai Cenat scream right here?",
+    "caption": "Kai Cenat had the craziest reaction during this crazy stream moment. Can you guess what made him scream like this? Let me know below!"
+   },
+   {
+    "n": 3,
+    "clip": "20261224183806_07_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
+    "streamer": "dom",
+    "hook": "Dom trolls stranger who recognized him",
+    "caption": "Dom runs into a fan who recognizes him and decides to give the most unhinged fake name. Did he believe him?"
+   },
+   {
+    "n": 4,
+    "clip": "20261224145155_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
+    "streamer": "bakaprase",
+    "hook": "Baka Prase odbrusio svima koji kukaju",
+    "caption": "Baka Prase rants live about viewers complaining there are no jobs available. What do you think of his advice?"
+   }
+  ],
+  "agent": "designer",
+  "job": "design",
+  "at": 1798193457,
+  "task": "Check hook banner alignment at 22% height on upcoming gta/tiktok and balkan2 clips to ensure streamer webcams remain visible.",
+  "new_proposals": 1
  }
 }

@@ -366,5 +366,15 @@
   "why": "yugo_reality generated 8,579 views on its best post but currently has 0 waiting clips.",
   "patch": null,
   "status": "pending"
+ },
+ {
+  "id": "des1934570460",
+  "at": 1798193457,
+  "by": "designer",
+  "kind": "build",
+  "title": "Anchor split-screen clip banners to video seam",
+  "why": "In 50/50 split layouts like GTA clips, fixed 22% banner height risks colliding with facecams, whereas anchoring at 30-33% cleanly divides camera and game.",
+  "patch": null,
+  "status": "pending"
  }
 ]
