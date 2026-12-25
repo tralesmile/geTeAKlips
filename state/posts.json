@@ -1,19 +1,5 @@
 [
  {
-  "name": "20261205021942_00_ljatif_01a242d8-a500-7c68-a8ee-ab4524c4b5bb_11586.mp4",
-  "request_id": "7ae4d0e372864e10a946c76537893e1d",
-  "posted_at": 1796476386,
-  "streamer": "ljatif",
-  "hook": "Ljatif vidi koliko love ima",
-  "title": "Ljatif ostao u \u0161oku kad je video koliko love ima",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
   "name": "20261205131141_01_kaicenat_clip1860661772_27.mp4",
   "request_id": "552a512e4c474869b403d6728dfa2948",
   "posted_at": 1796479900,
@@ -7114,6 +7100,32 @@
   "check": null,
   "profile": "yugo_toons",
   "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261225184404_r_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
+  "request_id": "00003d5c853a400fbcbb60a1d1dc5a91",
+  "posted_at": 1798225838,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase brutalno o Marku Jacku",
+  "title": "Baka Prase progovorio o Marku Jacku i gledanosti",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "A",
+  "recycled_from": "20261222205044_01_bakaprase_01a29aab-3fe0-7a2c-b552-6e965e0ffb08_2387.mp4",
+  "made_at": 1798224246,
+  "check": {
+   "ai": true,
+   "fixed": 6,
+   "dropped": 0
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
   "direct": null,
   "links": {},
   "edit_style": false

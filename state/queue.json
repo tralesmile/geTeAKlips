@@ -1,5 +1,5 @@
 {
- "updated": 1798222730,
+ "updated": 1798225846,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1490,6 +1490,59 @@
    "duration": 53,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261225183422_00_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_5754.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225183422_00_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_5754.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225183422_00_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_5754.mp4",
+   "made_at": 1798223871,
+   "hook": "Tutz skroz poludeo u igrici",
+   "title": "Tutz poludeo zbog igrača u Robloxu",
+   "caption": "Tutz više nije mogao da izdrži u Robloxu pa je skroz poludeo na igrača. Da li je u pravu?",
+   "layout": "split",
+   "duration": null,
+   "said": "Da trčite, da skačete, da igrate igricu, šta mi se nabijate u facu, jebote. Čekam onog da izađe iz sobe, brate, izlazi iz sobe i ja pucam u njega i mi skače ispred face, brate. Ja ne mogu da verujem, jebote. Ono, igrajte normalno igricu, šta vam znači, ovako ide...",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "igrajte → igrate",
+     "Čeka → Čekam",
+     "mano → onog",
+     "njova → njega"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261225183422_01_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_5754.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225183422_01_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_5754.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225183422_01_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_5754.mp4",
+   "made_at": 1798224236,
+   "hook": "Tutz ulovio protivnika u zadnjoj sekundi",
+   "title": "Tutz napravio lud potez u Robloxu",
+   "caption": "Tutz je odmah provalio ko je protivnik i krenuo direktno na njega u Robloxu. Kako mu je ovo uspelo?",
+   "layout": "split",
+   "duration": null,
+   "said": "Kako natrčao, direkt na njega sam natrčao. Direkt na njega sam natrčao. Ula, puca ovaj i pucao pogrešno.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "natrčan, → natrčao",
+     "natrčan. → natrčao.",
+     "natrčan. → natrčao."
+    ],
+    "rejected": null
+   }
   }
  ]
 }
