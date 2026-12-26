@@ -236,6 +236,14 @@
    "on": [
     "post/yugo_reality"
    ]
+  },
+  "outcome": {
+   "state": "measuring",
+   "metric": "errors",
+   "on": [
+    "post/yugo_reality"
+   ],
+   "until": 1798972948
   }
  },
  {
@@ -489,11 +497,12 @@
     "post/yugo_reality"
    ]
   },
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "low",
    "note": "yugo_reality missed 2 posts in 24h because the queue of 3 clips ran out for its 3 daily slots."
-  }
+  },
+  "done_at": 1798309682
  }
 ]
