@@ -1558,5 +1558,11 @@
   "agent": "analyst",
   "kind": "done",
   "text": "Mire and Ljatif clips perform much better on TikTok than Instagram."
+ },
+ {
+  "at": 1798276224,
+  "agent": "creator",
+  "kind": "start",
+  "text": "create: Write Serbian latinica hooks for upcoming Mire and Ljatif drama clips."
  }
 ]

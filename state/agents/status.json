@@ -42,10 +42,10 @@
   },
   "creator": {
    "runs": 5,
-   "state": "done",
-   "task": "Write 5 hooks in Serbian latinica about Mire and Ljatif money arguments, like 'Ljatif poludeo zbog duga od 500€'.",
+   "state": "working",
+   "task": "Write Serbian latinica hooks for upcoming Mire and Ljatif drama clips.",
    "job": "create",
-   "started_at": 1798219860,
+   "started_at": 1798276224,
    "finished_at": 1798219931,
    "summary": "Crafted 3 punchy hooks for waiting Balkan money dispute clips and 3 relatable chat/toon scripts about money arguments.",
    "last_ok": 1798219931
@@ -109,8 +109,8 @@
    "summary": "checked 2 suggestion(s) and 6 idea(s): 2 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798276222,
+ "current": "creator",
+ "updated": 1798276224,
  "done_today": {
   "2026-12-26": [
    "analyst/analyze",
