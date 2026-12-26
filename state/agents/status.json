@@ -52,10 +52,10 @@
   },
   "designer": {
    "runs": 5,
-   "state": "done",
-   "task": "Check hook banner alignment at 22% height on upcoming gta/tiktok and balkan2 clips to ensure streamer webcams remain visible.",
+   "state": "working",
+   "task": "Check hook placements to keep streamer webcams clear on vertical clips.",
    "job": "design",
-   "started_at": 1798193350,
+   "started_at": 1798276236,
    "finished_at": 1798193457,
    "summary": "Checked banner alignment on 4 clips: Mire's boundary banner preserves webcam visibility at 30-33% split, Kai and Dom have strong framing, while Baka Prase's top bar needs higher contrast.",
    "last_ok": 1798193457
@@ -109,8 +109,8 @@
    "summary": "checked 2 suggestion(s) and 6 idea(s): 2 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798276234,
+ "current": "designer",
+ "updated": 1798276236,
  "done_today": {
   "2026-12-26": [
    "analyst/analyze",
