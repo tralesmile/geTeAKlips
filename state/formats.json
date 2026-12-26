@@ -23,7 +23,10 @@
   "Your pet lives as long as you in peak health / Earn $25 an hour every time you sleep",
   "Always have perfect audio setup / Every game downloads in 10 secs",
   "Never hit a red traffic light / Always find a front-row parking spot",
-  "Get $100 every time you ace a quiz / Never have group projects again"
+  "Get $100 every time you ace a quiz / Never have group projects again",
+  "Never drop frames in any game / Hit every single green light",
+  "All your favorite meals stay warm / Never miss an 8 AM class again",
+  "Get paid $20 to study for an hour / Get gifted tier 1 subs randomly"
  ],
  "story_used_sr": [
   "punac slava laž"
@@ -68,7 +71,7 @@
   "tasta zima yugo",
   "Balkanski praznični haos"
  ],
- "toon_turn_carczarr_auto": 7,
+ "toon_turn_carczarr_auto": 8,
  "toon_used_auto": [
   "Golf 2 legenda",
   "Legenda Zastava 101",
@@ -76,9 +79,10 @@
   "Legenda BMW Kockica",
   "Legenda Lada Niva",
   "Audi 80 Jaje",
-  "Jugo u Americi"
+  "Jugo u Americi",
+  "legenda balkanskih puteva"
  ],
- "toon_turn_yugo_toons": 20,
+ "toon_turn_yugo_toons": 21,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -92,7 +96,8 @@
   "slusni-aparat",
   "autoput",
   "perica-majmun",
-  "zena-ne-prica"
+  "zena-ne-prica",
+  "perica-znak"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
@@ -111,6 +116,7 @@
  ],
  "toon_turn_malogaze_whatif": 12,
  "titles_used": [
-  "Gamer vs. Real Life: Ultimate Dilemma"
+  "Gamer vs. Real Life: Ultimate Dilemma",
+  "The Ultimate Gen Z Dilemma: Pick Your Poison"
  ]
 }

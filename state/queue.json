@@ -1,5 +1,5 @@
 {
- "updated": 1798319958,
+ "updated": 1798324270,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -733,28 +733,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261226143142_00_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_00_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_00_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
-   "made_at": 1798295936,
-   "hook": "Dom wastes a million dollars instantly",
-   "title": "Dom regrets spending a million dollars on stream",
-   "caption": "Dom wastes a million dollars and instantly regrets it on stream. Would you do this?",
-   "layout": "split",
-   "duration": null,
-   "said": "The fuck is this? Bro, that shit ass, brudda. I just wasted a million dollars for this bullshit. Come on, give me something crazy, bruh.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
   },
   {
    "name": "20261226143142_01_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
