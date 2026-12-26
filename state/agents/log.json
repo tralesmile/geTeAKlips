@@ -1600,5 +1600,11 @@
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
+ },
+ {
+  "at": 1798279831,
+  "agent": "worker",
+  "kind": "done",
+  "text": "nothing new approved · 3 waiting for your OK"
  }
 ]
