@@ -205,6 +205,24 @@ def upload(group, video, picks, cfg):
     return r.status_code < 300
 
 
+def winner_names():
+    """Posted clips (name without extension) with views >= 2x their account's median."""
+    import statistics
+    try:
+        stats = json.loads(Path("state/stats.json").read_text()).get("posts", [])
+    except (OSError, ValueError):
+        return set()
+    by = {}
+    for p in stats:
+        v = sum((x or {}).get("views") or 0 for x in (p.get("per_platform") or {}).values())
+        by.setdefault(p.get("profile"), []).append((v, p.get("name", "")))
+    out = set()
+    for rows in by.values():
+        med = statistics.median(v for v, _ in rows) if rows else 0
+        out |= {n.rsplit(".", 1)[0] for v, n in rows if v >= max(2 * med, 300)}
+    return out
+
+
 def main():
     cfg = load_config()
     groups = cfg.get("youtube_compilations", []) if switch("top3") else []
@@ -273,9 +291,13 @@ def main():
             log_error("youtube-top3", f"{g['name']}: {e}")
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(done, indent=1))
-    # forget copies older than 8 days (kept for the Top 3 and for re-posting winners)
+    # forget copies older than 8 days (kept for the Top 3 and for re-posting winners); a clip that beat
+    # 2x its account's median is kept 120 days for the backup re-post (post.throwback, owner 26 Dec)
+    winners = winner_names()
     for a in all_assets:
-        if now - stamp_of(a["name"]) > 8 * 86400:
+        age = now - stamp_of(a["name"])
+        base = a["name"].rsplit(".", 1)[0]
+        if age > 8 * 86400 and not (base in winners and age < 120 * 86400):
             run(["gh", "api", "-X", "DELETE",
                  f"repos/{os.environ['GITHUB_REPOSITORY']}/releases/assets/{a['id']}"],
                 check=False)

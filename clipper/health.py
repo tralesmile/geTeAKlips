@@ -13,20 +13,27 @@ from .common import load_state, queue_assets, run
 HOURS = 13
 
 
+def low_accounts(cfg=None):
+    """{slot: {"have", "need", "streamers"}} for clip slots with less than one day of clips waiting.
+    Used by the morning report and by the backup ladder (make.py, post.py; owner, 26 Dec)."""
+    from .common import clip_streamer, load_config
+    from .post import profiles
+    names = [a["name"] for a in queue_assets() if a["name"].endswith(".mp4")]
+    out = {}
+    for prof, acct in profiles(cfg or load_config()).items():
+        if acct["kind"] != "clips" or not acct["streamers"] or not acct["times"]:
+            continue
+        have = sum(1 for n in names if clip_streamer(n) in acct["streamers"])
+        if have < len(acct["times"]):
+            out[prof] = {"have": have, "need": len(acct["times"]), "streamers": acct["streamers"]}
+    return out
+
+
 def low_slots():
     """Clip slots with less than one day of clips waiting (owner, 25 Dec: a missed day costs 80-95% of views)."""
     try:
-        from .common import clip_streamer, load_config
-        from .post import profiles
-        names = [a["name"] for a in queue_assets() if a["name"].endswith(".mp4")]
-        out = []
-        for prof, acct in profiles(load_config()).items():
-            if acct["kind"] != "clips" or not acct["streamers"] or not acct["times"]:
-                continue
-            have = sum(1 for n in names if clip_streamer(n) in acct["streamers"])
-            if have < len(acct["times"]):
-                out.append(f"⚠️ {prof}: only {have} clip(s) waiting for {len(acct['times'])} posts a day")
-        return out
+        return [f"⚠️ {p}: only {a['have']} clip(s) waiting for {a['need']} posts a day"
+                for p, a in low_accounts().items()]
     except Exception as e:      # the report must still go out
         return [f"⚠️ queue check failed: {e}"]
 

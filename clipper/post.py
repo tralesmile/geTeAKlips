@@ -413,6 +413,66 @@ def all_failed(resp):
 POSTED_TAG = "posted"
 
 
+def throwback(profile, acct, cfg):
+    """Backup step 3 (owner, 26 Dec): no new clip for this slot -> re-post one of OUR best clips of the same
+    streamers that this account posted 21+ days ago (winners are kept in the "posted" release for 120 days),
+    with a fresh AI title. Each clip only once per account. Returns the new queue file name or None."""
+    try:
+        posts = read_state("posts.json", [])
+        stats = {p["name"]: p for p in read_state("stats.json", {"posts": []}).get("posts", [])}
+        done = read_state("throwbacks.json", {})
+        kept = {a["name"] for a in json.loads(run(["gh", "api", f"repos/{os.environ.get('GITHUB_REPOSITORY')}"
+                                                   f"/releases/tags/{POSTED_TAG}"], capture=True)).get("assets", [])}
+        now, best = time.time(), None
+        for p in posts:
+            n = p.get("name", "")
+            if (p.get("profile") != profile or clip_streamer(n) not in acct["streamers"] or now - p.get("posted_at", now)
+                    < 21 * 86400 or n in done.get(profile, []) or n not in kept or n[:-4] + ".json" not in kept):
+                continue
+            views = sum((v or {}).get("views") or 0 for v in (stats.get(n, {}).get("per_platform") or {}).values())
+            if best is None or views > best[0]:
+                best = (views, n)
+        if not best:
+            print(f"[{profile}] backup step 3: no old winner to re-post yet")
+            return None
+        views, n = best
+        folder = WORK / "throwback"
+        folder.mkdir(parents=True, exist_ok=True)
+        for f in (n, n[:-4] + ".json"):
+            run(["gh", "release", "download", POSTED_TAG, "-p", f, "-D", folder, "--clobber"])
+        meta = json.loads((folder / (n[:-4] + ".json")).read_text(encoding="utf-8"))
+        st = {s["name"]: s for s in cfg["streamers"]}.get(clip_streamer(n))
+        lang = "sr" if not st or st.get("language") == "sr" else "en"
+        try:
+            from . import captions
+            from .llm import complete
+            ask = (f"Napiši NOV kratak naslov (max 60 znakova) za ponovno objavljen klip. Stari naslov: "
+                   f"\"{meta.get('title') or meta.get('hook')}\". Isti događaj, druge reči, iskreno (bez izmišljanja). "
+                   f"Odgovori samo naslovom." if lang == "sr" else
+                   f"Write a NEW short title (max 60 chars) for a re-posted clip. Old title: "
+                   f"\"{meta.get('title') or meta.get('hook')}\". Same moment, different words, honest. Reply with the title only.")
+            title = complete(cfg, ask, max_tokens=200).strip().strip('"„“')[:80]
+            title = captions.proofread_json({"title": title}, cfg, lang, context="naslov klipa").get("title", title)
+            if title:
+                meta["title"] = title
+        except Exception as e:
+            print(f"[{profile}] throwback title: {e}")
+        parts = n.split("_")
+        new = f"{time.strftime('%Y%m%d%H%M%S', time.gmtime())}_tb_{'_'.join(parts[2:])}"
+        meta["throwback_of"] = n
+        (folder / new).write_bytes((folder / n).read_bytes())
+        (folder / (new[:-4] + ".json")).write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+        run(["gh", "release", "upload", QUEUE_TAG, folder / new, folder / (new[:-4] + ".json"), "--clobber"])
+        done.setdefault(profile, []).append(n)
+        (ROOT / "state" / "throwbacks.json").write_text(json.dumps(done, indent=1))
+        log_error(f"backup/{profile}", f"backup step 3: no new clip, re-posted our best old clip ({views} views) "
+                                       f"with a new title: {meta.get('title')}")
+        return new
+    except Exception as e:
+        print(f"[{profile}] throwback failed: {e}", file=sys.stderr)
+        return None
+
+
 def keep_for_compilation(name, meta_name, meta, cfg):
     """Keep a copy of posted clips that feed a daily YouTube Top 3 (clipper/compile.py)."""
     wanted = {s for c in cfg.get("youtube_compilations", []) for s in c["streamers"]}
@@ -532,6 +592,12 @@ def post_one(profile, acct, cfg, assets, turns):
     wanted = os.environ.get("POST_CLIP", "").strip()   # "Post now" from Clip Studio
     if wanted and wanted in clips:
         name = wanted
+    if not name and not dry and acct.get("approval") != "manual" and switch("backup_repost"):
+        name = throwback(profile, acct, cfg)     # backup step 3: our own best old clip, fresh title
+        if name:
+            assets = json.loads(run(["gh", "api", f"repos/{os.environ.get('GITHUB_REPOSITORY')}/releases/tags/"
+                                                  f"{QUEUE_TAG}"], capture=True)).get("assets", [])
+            names = {a["name"] for a in assets}
     if not name:
         print(f"[{profile}] no clips waiting for {', '.join(acct['streamers'])}")
         if dry:

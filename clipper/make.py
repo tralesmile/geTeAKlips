@@ -422,6 +422,17 @@ def main():
         return
     started = time.time()
     budget = float(os.environ.get("MAKE_BUDGET_MIN", "100")) * 60
+    # Backup ladder (owner, 26 Dec): an account with less than a day of clips first digs into OLDER streams
+    # of its streamers (step 1); reserve streamers (`reserve: true`) are clipped only while it is still low (step 2)
+    try:
+        from .health import low_accounts
+        low = low_accounts(base_cfg)
+    except Exception as e:
+        print(f"low-queue check failed: {e}", file=sys.stderr)
+        low = {}
+    deep = {s for a in low.values() for s in a["streamers"]}
+    if low:
+        print(f"backup ladder: low accounts {sorted(low)}; older streams for {sorted(deep)}")
     for streamer in base_cfg["streamers"]:
         if time.time() - started > budget:     # save progress; the next run continues
             print(f"time budget used ({budget / 60:.0f} min); the next run continues")
@@ -429,6 +440,20 @@ def main():
         cfg = lang_cfg(base_cfg, streamer)
         if streamer.get("paused"):
             continue
+        if streamer.get("reserve"):
+            try:
+                still = streamer.get("profile") in low_accounts(base_cfg)   # fresh count after step 1
+            except Exception:
+                still = False
+            if not still:
+                print(f"{streamer['name']}: reserve streamer, not needed now")
+                continue
+            print(f"{streamer['name']}: reserve streamer used, {streamer.get('profile')} is low on clips")
+            log_error(f"backup/{streamer.get('profile')}", f"backup step 2: making clips from reserve streamer "
+                      f"{streamer.get('credit') or streamer['name']} (main streamers have no new streams)")
+        backup = streamer["name"] in deep
+        if backup:
+            cfg = dict(cfg, look_back_vods=base_cfg.get("backup_look_back_vods", 8))
         # don't count clips that will go stale before the next posting slot
         # (scheduled runs can be hours late), so replacements are made in time
         have = queued_clip_count(streamer["name"],
@@ -462,7 +487,7 @@ def main():
                     log_error(f"clips/{streamer['name']}", f"gambling check: {e}")
                     window = None
                 save_state(state)
-            elif not window and (manual or streamer.get("language")) and duration:
+            elif not window and (manual or streamer.get("language") or backup) and duration:
                 # hand-added VODs are finished streams: once the newest part is
                 # done, keep going backwards chunk by chunk (older parts)
                 window = earlier_window(vod, duration, state, cfg)

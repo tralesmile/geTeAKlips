@@ -187,8 +187,23 @@ streamers:
     tags: "#bakaprase #balkan #srbija #kick #smesno"
     notify: false
 
+  - name: galaksy               # 26 Dec (owner): RESERVE for @marlog2, only clipped while the account is low on clips
+    reserve: true              # backup ladder step 2 (make.py)
+    profile: gta
+    url: https://kick.com/galaksy/videos
+    credit: "Galaksy"
+    language: sr
+    whisper_model: base
+    queue_target: 2
+    focus: "(any game, IRL or just chatting: funny fails, rage, reactions, arguments with chat)"
+    tag: ""
+    tags: "#galaksy #balkan #srbija #kick #strim #smesno"
+    notify: false
+
 # Only look at the newest N VODs of each channel.
 look_back_vods: 2
+# Backup ladder step 1 (owner, 26 Dec): an account with less than a day of clips looks this far back
+backup_look_back_vods: 8
 # Long streams (24/7 marathons) are clipped in chunks of this many hours,
 # newest part first. Each run handles one chunk per streamer.
 chunk_hours: 3

@@ -665,3 +665,9 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 26 Dec: cartoon dubs (owner agreed to all): no credit/AI line on the picture; copy to yugoslovenko Instagram;
   episode numbers; same voice per character; seasonal story hints; learns from our best/worst dub titles;
   Sunday weekly compilation video on Biciklom YouTube.
+- 26 Dec: backup ladder so accounts always have something to post (owner): an account with less than a day of clips
+  (`health.low_accounts`) makes `make.py` go back up to `backup_look_back_vods` (8) streams of its streamers (step 1);
+  reserve streamers (`reserve: true`, first: Galaksy for @marlog2) are clipped only while the account is still low
+  (step 2); if a slot still has no clip, `post.throwback` re-posts the account's best clip from 21+ days ago with a
+  new AI title, once per clip (step 3, switch `backup_repost`, `state/throwbacks.json`). Winners (2x the account
+  median) stay in the "posted" release 120 days instead of 8. Each backup use shows in Clip Studio Problems.
