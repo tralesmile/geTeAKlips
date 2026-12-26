@@ -2137,7 +2137,7 @@
   "request_id": "1b89e434a60f4d3595eb0c1ac3fbd5d7",
   "direct": null,
   "likes": 1,
-  "views": 304
+  "views": 311
  },
  {
   "format": "jokes",
@@ -2393,7 +2393,7 @@
   "request_id": "81c434b1e69d4f43928c4975e6593993",
   "direct": null,
   "likes": 0,
-  "views": 224
+  "views": 225
  },
  {
   "format": "jokes",
@@ -2466,7 +2466,7 @@
   "request_id": "b43957fe394044dbabf2bb28a38660fd",
   "direct": null,
   "likes": 0,
-  "views": 179
+  "views": 180
  },
  {
   "format": "chat",
@@ -2531,7 +2531,7 @@
   "request_id": "7e4f7f97ef47481db790f07c3f892d0f",
   "direct": null,
   "likes": 0,
-  "views": 234
+  "views": 237
  },
  {
   "format": "jokes",
@@ -2555,7 +2555,7 @@
   "request_id": "36d916d4015c4b1791a2bb4a274223f2",
   "direct": null,
   "likes": 0,
-  "views": 62
+  "views": 64
  },
  {
   "format": "chat",
@@ -2645,7 +2645,7 @@
   "request_id": "76c6410c1bc4494285ca3553d084b185",
   "direct": null,
   "likes": 0,
-  "views": 54
+  "views": 57
  },
  {
   "format": "breaking",
@@ -2665,7 +2665,7 @@
   "request_id": "1a1633cc66614155a05736c0e5f1002e",
   "direct": null,
   "likes": 1,
-  "views": 316
+  "views": 351
  },
  {
   "format": "jokes",
@@ -2689,7 +2689,7 @@
   "request_id": "e2725e980d404953a8a38ff1b144186a",
   "direct": null,
   "likes": 0,
-  "views": 47
+  "views": 59
  },
  {
   "format": "chat",
@@ -2734,7 +2734,7 @@
   "request_id": "ea3417b04f4443a4a865ee60f3b5d91d",
   "direct": null,
   "likes": 0,
-  "views": 35
+  "views": 37
  },
  {
   "format": "chat",
@@ -2775,7 +2775,7 @@
   "request_id": "e318fdacd15b41e89a4a8f968e0a2375",
   "direct": null,
   "likes": 0,
-  "views": 162
+  "views": 175
  },
  {
   "format": "breaking",
@@ -2793,7 +2793,9 @@
   "mode": "relatable",
   "posted_at": 1798287340,
   "request_id": "ff8717aa55744fc98b31cfe9a85e2652",
-  "direct": null
+  "direct": null,
+  "likes": 0,
+  "views": 185
  },
  {
   "format": "jokes",
@@ -2815,6 +2817,8 @@
   "mode": "vicevi",
   "posted_at": 1798297977,
   "request_id": "4dae217906b543efac2ee8b6547c1b1d",
-  "direct": null
+  "direct": null,
+  "likes": 0,
+  "views": 7
  }
 ]
