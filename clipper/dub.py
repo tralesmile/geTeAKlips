@@ -37,6 +37,7 @@ FONT_DIR = ROOT / "fonts"
 FONT = "Archivo Black"
 VOICES = {"male": ["Fenrir", "Puck", "Charon", "Algenib", "Orus", "Enceladus"],
           "female": ["Kore", "Leda", "Zephyr", "Aoede"]}
+RUDE = r"\b(kur[čc]\w*|pi[čc]k\w*|jeb\w*|sjeb\w*|zajeb\w*|govn\w*|sran\w*|dupe|guzic\w*|kurv\w*|pederu?)\b"
 COLOURS = ["&H004DE1FF", "&H00FFC04D", "&H007CFF6B", "&H00B48CFF", "&H006B8CFF"]   # ASS &HBBGGRR
 
 
@@ -208,6 +209,10 @@ def write(cfg, title, year, scene, pieces, personas):
         long = [f"replika {l.get('slot')} ima {len(str(l.get('text')).split())} reči, a sme {limit[int(l.get('slot', 0))]}"
                 for l in script.get("lines", []) if int(l.get("slot", 0)) in limit
                 and len(str(l.get("text")).split()) > limit[int(l.get("slot", 0))] + 2]
+        rude = re.findall(RUDE, json.dumps(script, ensure_ascii=False), re.I)
+        if rude:      # family audience: no crude words (owner sample 26 Dec had "kurči" in the hook)
+            f = min(f, 5)
+            grade["problems"] = f"PROSTE REČI ZABRANJENE: {', '.join(set(rude))}. " + str(grade.get("problems") or "")
         if long:      # too long = can't be spoken in time = out of sync: always a failed try
             f = min(f, 6)
             grade["problems"] = "PREDUGAČKE REPLIKE: " + "; ".join(long) + ". " + str(grade.get("problems") or "")

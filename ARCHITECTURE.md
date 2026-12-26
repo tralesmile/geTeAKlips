@@ -654,3 +654,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   nothing posted. Tom & Jerry / Scooby-Doo excluded (still owned). `voice.gemini_speak` takes an acting style.
 - 26 Dec: phone alerts also warn when a clip slot has fewer than 4 clips waiting and when an active slot posted 0 times in 24 h
   (owner-approved proposal ops9305680441; `history.alerts`, `reports.alerts.low_queue`).
+- 26 Dec: cartoon dubs: lines must fit the mouth time, only clips that pass the funny (7+) and Serbian (8+) check are
+  kept, crude words fail the check, old Yugoslav dub names (Popaj, Olivija, Badža). 3 samples sent to the owner.
