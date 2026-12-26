@@ -481,6 +481,11 @@
     "post/yugo_reality"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "low",
+   "note": "yugo_reality missed 2 posts in 24h because the queue of 3 clips ran out for its 3 daily slots."
+  }
  }
 ]

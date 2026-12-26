@@ -309,5 +309,20 @@
   "at": 1798276430,
   "task": "Check hook placements to keep streamer webcams clear on vertical clips.",
   "new_proposals": 0
+ },
+ "checker": {
+  "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed",
+  "checked": [
+   {
+    "title": "Increase reality streamer queue target to 8 clips",
+    "result": "passed",
+    "note": "yugo_reality missed 2 posts in 24h because the queue of 3 clips ran out for its 3 daily slots."
+   }
+  ],
+  "agent": "checker",
+  "job": "check",
+  "at": 1798279805,
+  "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
+  "new_proposals": 0
  }
 }
