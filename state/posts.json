@@ -1,61 +1,5 @@
 [
  {
-  "name": "20261207105548_00_lacy_clip2832153335_0.mp4",
-  "request_id": "9d7a89b4c0d4416685d98ee8d6bb01db",
-  "posted_at": 1796649215,
-  "streamer": "lacy",
-  "hook": "Lacy corrects chat on live stream",
-  "title": "Lacy Corrects Chat: Kills vs Eliminations | GTA 6 Stream",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261207133510_00_delic_01a1e5f4-3fc0-741a-8561-ee66278a7fc7_4108.mp4",
-  "request_id": "03661693405944ef978bc4a766d0e280",
-  "posted_at": 1796652797,
-  "streamer": "delic",
-  "hook": "Deli\u0107 nije imao ni 10 evra",
-  "title": "Deli\u0107 otkriva kad nije imao 10 evra za pretplatu | WoW",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261207122555_00_kaicenat_clip2244379503_13.mp4",
-  "request_id": "40216971a72a4c24b9f75e04492518d9",
-  "posted_at": 1796652912,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat sees GTA 6 first time",
-  "title": "Kai Cenat Reacts to Playing GTA 6 for the First Time",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261207133510_01_delic_01a1e5f4-3fc0-741a-8561-ee66278a7fc7_4108.mp4",
-  "request_id": "51e3f647e40e481bb63f75d131a0a562",
-  "posted_at": 1796656917,
-  "streamer": "delic",
-  "hook": "Deli\u0107 opet bez dropa, puklo mu",
-  "title": "Deli\u0107 ni\u0161ta ne dropuje i pukne u\u017eivo | WoW",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
   "name": "20261207132827_00_lacy_clip276001346_0.mp4",
   "request_id": "8a625c366a8b4ff4a4082dfb5dced9ec",
   "posted_at": 1796659900,
@@ -7451,6 +7395,101 @@
   "direct": null,
   "links": {},
   "edit_style": true
+ },
+ {
+  "name": "20261226153305_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
+  "request_id": "c4027836c65d4dc7bf3823c36d4ba338",
+  "posted_at": 1798315819,
+  "streamer": "delic",
+  "hook": "\u0160ta je Deli\u0107 dobio za ro\u0111endan?",
+  "title": "Deli\u0107 otvorio urnebesan poklon i bacio se od smeha na lajvu",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798299805,
+  "check": {
+   "ai": true,
+   "fixed": 6,
+   "dropped": 0
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261226162830_00_reality_7723562793177206055_60.mp4",
+  "request_id": "d4d2546133b9429991ea8be7d5a84a26",
+  "posted_at": 1798315871,
+  "streamer": "reality",
+  "hook": "Najlu\u0111i trenutak u IDJShow-u",
+  "title": "Najlu\u0111i momenti iz IDJShow-a koji su sve nasmejali!",
+  "layout": "reality",
+  "source": "idjshowfunny",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798302510,
+  "check": null,
+  "profile": "yugo_reality",
+  "user": "tips",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=IkxwZkJj_9A"
+  },
+  "edit_style": false
+ },
+ {
+  "name": "20261220153406_13_pink_videoplayback_4174.mp4",
+  "request_id": "58f388c023b047beb56b44b6bf00cd97",
+  "posted_at": 1798315928,
+  "streamer": "pink",
+  "hook": "Kad \u017eiri ocenjuje stajling mentora za pijacu",
+  "title": "Bosanac ide na pijacu",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797780909,
+  "check": null,
+  "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261220153406_13_pink_videoplayback_4174.mp4",
+  "request_id": "56c024243f57475ebb81d9db3e3f7c8b",
+  "posted_at": 1798315947,
+  "streamer": "pink",
+  "hook": "Kad \u017eiri ocenjuje stajling mentora za pijacu",
+  "title": "Bosanac ide na pijacu",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797780909,
+  "check": null,
+  "profile": "plavimikimaus",
+  "user": "dom",
+  "direct": null,
+  "links": {},
+  "mirror_of": null,
+  "edit_style": false
  },
  {
   "name": "top3_kai_20261226.mp4",
