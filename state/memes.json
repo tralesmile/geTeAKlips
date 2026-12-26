@@ -2795,7 +2795,7 @@
   "request_id": "ff8717aa55744fc98b31cfe9a85e2652",
   "direct": null,
   "likes": 0,
-  "views": 201
+  "views": 207
  },
  {
   "format": "jokes",
@@ -2851,7 +2851,7 @@
   "request_id": "700f896a257d435cb85f8f96e13001da",
   "direct": null,
   "likes": 0,
-  "views": 162
+  "views": 165
  },
  {
   "format": "chat",
@@ -2894,6 +2894,8 @@
   "mode": "relatable",
   "posted_at": 1798319955,
   "request_id": "bc8004b52efe44ca9c8973a4a1cbf72f",
-  "direct": null
+  "direct": null,
+  "likes": 0,
+  "views": 137
  }
 ]
