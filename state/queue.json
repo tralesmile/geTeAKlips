@@ -1,5 +1,5 @@
 {
- "updated": 1798315957,
+ "updated": 1798318155,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1270,6 +1270,79 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261226203139_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_4968.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226203139_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_4968.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226203139_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_4968.mp4",
+   "made_at": 1798317257,
+   "hook": "Zile se zahuktao u svađi",
+   "title": "Zile se uhvatio u koštac u žestokoj svađi oko konflikta",
+   "caption": "Zile se usred strima žestoko raspravlja oko konflikta, a tenzija raste iz sekunde u sekundu. Ko je bio u pravu?",
+   "layout": "split",
+   "duration": null,
+   "said": "Baš na konfliktu. Samo i zađi pođi nas do konfliktu, dok ti ne bude normalan. Meni sada četrdes'. Evo, evo, brate, radimo ono što ste mogli vi da odradite. Ono... Gde ti auto dobijem? Mora sada da kupim i dobijem. Denzel, idemo s iznom debicama. Gde...",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [
+     "comment"
+    ],
+    "examples": [
+     "zadji → zađi",
+     "četres. → četrdes'",
+     "isnom → iznom",
+     "Gjede... → Gde..."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226203139_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_4968.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226203139_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_4968.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226203139_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_4968.mp4",
+   "made_at": 1798317395,
+   "hook": "Hoće li Zile stići na vreme?",
+   "title": "Zile i trka s vremenom: samo 30 sekundi da stignu",
+   "caption": "Zile i ekipa imaju samo 30 sekundi i sve postaje haos, vrisak i trka s vremenom. Da li bi ti stigao?",
+   "layout": "split",
+   "duration": null,
+   "said": "sekundi da uđeš. Tamo uđe u klan i konflikt i enter. On počinje za 4 sekundi, tako da. 3 sekundi, 25. Ja sam tu. Ti, gde si pošao. 2 sekundi. Aj požuri samo. Ideš u klan, u klikni klan. Znam, legendo, znam, nego da li ću da uspem druže, stani. Ajde, ajde, da da mesto se ti.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "gdje → gde",
+     "pošul. → pošao",
+     "lklakni → klikni",
+     "uspijem → uspem",
+     "ću → da",
+     "mi → mesto"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226204527_00_reality_7723614562288782625_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226204527_00_reality_7723614562288782625_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226204527_00_reality_7723614562288782625_60.mp4",
+   "made_at": 1798317927,
+   "hook": "Ovo je bilo baš neprijatno gledati",
+   "title": "Neprijatna situacija u IDJShow emisiji #shorts",
+   "caption": "Neki trenuci u emisiji izazovu čist transfer blama. Kako biste vi reagovali na ovu situaciju?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
   }
  ]
 }
