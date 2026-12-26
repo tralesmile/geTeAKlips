@@ -1,5 +1,5 @@
 {
- "updated": 1798293830,
+ "updated": 1798294529,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -161,21 +161,6 @@
    "hook": "Kad dobiješ nadimak po filmu nasred emisije",
    "title": "Sadik Sos zvezda",
    "caption": "Sadik Sos kao nova svetska zvezda! Karleuša umire od smeha 🌟 #yugoslovenko #sadiksos #karleusa #smehotres",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261220153553_15_pink_videoplayback_4417.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153553_15_pink_videoplayback_4417.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153553_15_pink_videoplayback_4417.mp4",
-   "made_at": 1797781008,
-   "hook": "Kad profesor koristi neobične metode za pevanje",
-   "title": "Bosanac i kreda u ustima",
-   "caption": "Bosanac otkrio kako stavlja kredu u usta takmičarima da bi otvarali usta! 😯🎶 #yugoslovenko #bosanac #pevanje",
    "layout": "irl",
    "duration": null,
    "said": null,
@@ -748,31 +733,6 @@
    "check": null
   },
   {
-   "name": "20261225223149_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
-   "streamer": "lux27",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225223149_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225223149_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
-   "made_at": 1798238616,
-   "hook": "Zašto je Lux napao Marka Jacka?",
-   "title": "Lux brutalno o Marku Jacku i Baki Prasetu",
-   "caption": "Lux bez dlake na jeziku otkriva šta misli o Marku Jacku i njegovoj drami sa Bakom Prasetom. Ko je ovde u pravu?",
-   "layout": "irl",
-   "duration": null,
-   "said": "Palit. Marko Jack je najveće smeće koje postoji na internetu. Najveće smeće koje postoji na internetu. Meni je Marko Jack, ono, meni ga je žao jako često. Ali ono govno ide tamo priča da su mu pretili za IFC, on uzeo 200 eura da se provoza sa stravletom i imautom i da isproziva baku prasta.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "prijetili → pretili",
-     "uzao → uzeo"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261225223149_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
    "streamer": "lux27",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225223149_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.jpg",
@@ -939,28 +899,6 @@
    }
   },
   {
-   "name": "20261226111628_00_kaicenat_clip2692085809_7.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226111628_00_kaicenat_clip2692085809_7.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226111628_00_kaicenat_clip2692085809_7.mp4",
-   "made_at": 1798284215,
-   "hook": "Why did a fan send Kai this?",
-   "title": "Kai Cenat Opens a 7-Page Fan Letter With a Kiss",
-   "caption": "Kai Cenat opens his fan mail and finds a 7-page love letter with actual kiss marks on it. Would you read all seven pages?",
-   "layout": "irl",
-   "duration": null,
-   "said": "There is like a kiss. It's a kiss right here, bro. Whose lips is that? Somebody kiss the letter. Oh my gosh. Oh my, oh, this is a long letter. Oh my, it's seven pages?",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261226113501_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226113501_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.jpg",
@@ -1056,21 +994,6 @@
    "caption": "Ovaj trenutak iz emisije iznenadio je sve gledaoce. Da li ste očekivali ovako nešto od nje?",
    "layout": "reality",
    "duration": 60,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261226121137_00_reality_7723528708505570599_55.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226121137_00_reality_7723528708505570599_55.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226121137_00_reality_7723528708505570599_55.mp4",
-   "made_at": 1798287097,
-   "hook": "Neočekivana situacija u IDJ Show emisiji",
-   "title": "Šok i smeh u IDJ Show emisiji! #shorts",
-   "caption": "Urnebesan momenat iz IDJ Show-a koji je sve iznenadio. Kako biste vi reagovali u ovoj situaciji?",
-   "layout": "reality",
-   "duration": 55,
    "said": null,
    "check": null
   },

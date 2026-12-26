@@ -1,75 +1,5 @@
 [
  {
-  "name": "20261205232026_00_ljatif_01a247cc-1da8-7ceb-b17f-ca1bb34d8fb8_4656.mp4",
-  "request_id": "065e203c2dd14d649b3603bbbe0c07b4",
-  "posted_at": 1796566288,
-  "streamer": "ljatif",
-  "hook": "Ljatif umro za dve sekunde",
-  "title": "Ljatif umire odmah i ne mo\u017ee da veruje | Ljatif highlights",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261206131046_00_kaicenat_clip2574212138_11.mp4",
-  "request_id": "a8fc466715a24fda9911b0688822cefb",
-  "posted_at": 1796566403,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat tells Lazy to give it up",
-  "title": "Kai Cenat Roasts Lazy: \"Just Give It Up\" | GTA 6 Stream",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261205232026_01_ljatif_01a247cc-1da8-7ceb-b17f-ca1bb34d8fb8_4656.mp4",
-  "request_id": "fec3c40b325440f6a4bb79e5acdf7279",
-  "posted_at": 1796569933,
-  "streamer": "ljatif",
-  "hook": "Ljatif proma\u0161io tre\u0107u \u017ertvu za dlaku",
-  "title": "Ljatif ubije dvojicu, tre\u0107i mu pobegne | Ljatif highlights",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261206134604_00_lacy_clip2229257485_0.mp4",
-  "request_id": "2298604b72fa4f02b3cfc1158922183f",
-  "posted_at": 1796573486,
-  "streamer": "lacy",
-  "hook": "Lacy cannot stop repeating this",
-  "title": "Lacy's Instant Reaction Is Priceless | GTA 6",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261206021741_00_zile_01a246e2-7540-744b-b733-a6101b3b0acb_30881.mp4",
-  "request_id": "02050136891a44668329dc4539b62cd2",
-  "posted_at": 1796573602,
-  "streamer": "zile",
-  "hook": "Zile pominje milione i svi ostaju mrtvi",
-  "title": "Zile i tri miliona u ku\u0107i, ovo niko nije o\u010dekivao",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261206151053_02_kaicenat_v2950148853_1017.mp4",
   "request_id": "64b8c1c61bc14474bf506ab034ab623c",
   "posted_at": 1796577134,
@@ -7296,6 +7226,129 @@
   "user": "tips",
   "direct": null,
   "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261225223149_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+  "request_id": "b8def7b541624012b20e6d5f78856d27",
+  "posted_at": 1798294247,
+  "streamer": "lux27",
+  "hook": "Za\u0161to je Lux napao Marka Jacka?",
+  "title": "Lux brutalno o Marku Jacku i Baki Prasetu",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798238616,
+  "check": {
+   "ai": true,
+   "fixed": 2,
+   "dropped": 0
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261226111628_00_kaicenat_clip2692085809_7.mp4",
+  "request_id": "f3d3367e130745388eeddf39c3077e92",
+  "posted_at": 1798294305,
+  "streamer": "kaicenat",
+  "hook": "Why did a fan send Kai this?",
+  "title": "Kai Cenat Opens a 7-Page Fan Letter With a Kiss",
+  "layout": "irl",
+  "source": "twitch-clip",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798284215,
+  "check": {
+   "ai": true,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=kW5hrVkYTwk"
+  },
+  "edit_style": true
+ },
+ {
+  "name": "20261226121137_00_reality_7723528708505570599_55.mp4",
+  "request_id": "8acf292d6053476bb3ba5773a865a2eb",
+  "posted_at": 1798294359,
+  "streamer": "reality",
+  "hook": "Neo\u010dekivana situacija u IDJ Show emisiji",
+  "title": "\u0160ok i smeh u IDJ Show emisiji! #shorts",
+  "layout": "reality",
+  "source": "idjshowfunny",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798287097,
+  "check": null,
+  "profile": "yugo_reality",
+  "user": "tips",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=S2iezKs7J0U"
+  },
+  "edit_style": false
+ },
+ {
+  "name": "20261220153553_15_pink_videoplayback_4417.mp4",
+  "request_id": "47b5da9936cd4f73a320608b5dd815c8",
+  "posted_at": 1798294490,
+  "streamer": "pink",
+  "hook": "Kad profesor koristi neobi\u010dne metode za pevanje",
+  "title": "Bosanac i kreda u ustima",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797781008,
+  "check": null,
+  "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261220153553_15_pink_videoplayback_4417.mp4",
+  "request_id": "0cadeb37d4174ded9dc3b68c073d3db2",
+  "posted_at": 1798294508,
+  "streamer": "pink",
+  "hook": "Kad profesor koristi neobi\u010dne metode za pevanje",
+  "title": "Bosanac i kreda u ustima",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797781008,
+  "check": null,
+  "profile": "plavimikimaus",
+  "user": "dom",
+  "direct": null,
+  "links": {},
+  "mirror_of": null,
   "edit_style": false
  }
 ]
