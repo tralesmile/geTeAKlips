@@ -1,0 +1,70 @@
+name: Cartoon dubs (Biciklom YouTube)
+
+# Makes funny Serbian dubs of public-domain cartoons (clipper/dub.py) and puts them in the clip queue as
+# streamer "crtaci"; the biciklom_crtaci slot posts them. Only clips that pass the funny + Serbian + sync checks.
+on:
+  schedule:
+    - cron: "23 3 * * *"        # 04:23 Skopje
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "queue (top up) or promote (approved files from a branch)"
+        default: "queue"
+      branch:
+        description: "for promote: branch holding the approved mp4 + json"
+        default: "dub-approved"
+      count:
+        description: "how many to make at most"
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dubs
+  cancel-in-progress: false
+
+jobs:
+  dubs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Approved files
+        if: inputs.mode == 'promote'
+        run: git fetch origin ${{ inputs.branch }} && git worktree add /tmp/approved FETCH_HEAD
+      - name: Voice remover (Demucs, CPU)
+        if: inputs.mode != 'promote'
+        run: |
+          pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install demucs soundfile
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/torch
+          key: dub-models-v1
+      - name: Make dubs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          COUNT: ${{ inputs.count || '2' }}
+        timeout-minutes: 100
+        run: |
+          if [ "${{ inputs.mode }}" = "promote" ]; then python -m clipper.dub promote /tmp/approved; else python -m clipper.dub queue; fi
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "clip-bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || (git commit -m "Update cartoon dubs used" && for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*7)); done)

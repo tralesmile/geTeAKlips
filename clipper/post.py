@@ -131,6 +131,8 @@ def build_fields(meta, cfg, platforms=None, profile=None):
         fields += [("brand_content_toggle", "true"), ("hasPaidProductPlacement", "true")]
     if meta.get("media_type"):
         fields.append(("media_type", meta["media_type"]))
+    if meta.get("ai_generated"):      # e.g. cartoon dubs: AI voices -> platform AI label (owner, 26 Dec)
+        fields += [("is_ai_generated", "true"), ("facebook_is_ai_generated", "true")]
     fields += [("platform[]", p) for p in (platforms or posting.get("platforms", []))]
     return fields
 

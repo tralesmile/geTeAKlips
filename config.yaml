@@ -348,6 +348,12 @@ posting:
       approval: auto               # fully automatic (owner, 20 Dec)
       hashtags: "#pinkovezvezde #desingerica #karleusa #balkan #smesno"
       mirror: {profile: dom, platforms: [instagram], name: plavimikimaus}   # 23 Dec (owner): the same clip also to plavimikimaus Instagram
+    biciklom_crtaci:               # 26 Dec (owner): funny Serbian cartoon dubs -> Biciklom YouTube (clipper/dub.py)
+      upload_user: dom
+      streamers: [crtaci]
+      platforms: [youtube]
+      times: ["17:07"]
+      approval: auto
     dom:                           # Biciklom: Dom + Clix (83% US viewers)
       # (Lacy removed 2 Dec: his clips got 2-5 views here; TikTok hid them)
       platforms: [tiktok]          # YouTube gets the daily Top 3 instead
@@ -358,7 +364,8 @@ posting:
 # Only cartoons on the US public-domain lists (copyright not renewed / expired). NEVER Tom & Jerry,
 # Scooby-Doo or anything still owned. Samples first (workflow dub-samples.yml); not posted yet.
 cartoon_dubs:
-  account: {upload_user: dom, platforms: [youtube]}   # Biciklom YouTube, once the owner approves the samples
+  queue_target: 4            # dubs.yml tops the queue up to this many (streamer name "crtaci")
+  hashtags: "#crtani #smesno #balkan #sinhronizacija #popaj #shorts"
   personas: >-
     Popaj (mornar, jak, spanać, sve rešava pesnicom, ponaša se kao ujak iz Bosne);
     Badža (Bluto: bahat komšija, parkira na tuđe mesto, hvali se Nemačkom i Pasatom);
