@@ -1,5 +1,5 @@
 {
- "updated": 1798301559,
+ "updated": 1798303810,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1281,6 +1281,65 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261226160121_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226160121_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226160121_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.mp4",
+   "made_at": 1798301576,
+   "hook": "Zile u haosu usred pucnjave",
+   "title": "Zile usred najluđeg vatrenog okršaja",
+   "caption": "Potpuni haos usred akcije kad je krenula rafalna paljba na Zileta i ekipu. Ko je ovde izvukao deblji kraj?",
+   "layout": "split",
+   "duration": null,
+   "said": "Pare, wow! Brate, ja šta, pucam iza! Smrtal? Čekaj, brate, stojiš na torno. Pare, pokopane. Brate, ima tu dobre maske.",
+   "check": {
+    "ai": true,
+    "fixed": 7,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Pares, → Pare",
+     "ste, → šta",
+     "izak! → iza",
+     "stoješ → stojiš",
+     "Pares, → Pare",
+     "pokopnjene. → pokopane"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226162618_00_reality_7723561805460671777_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226162618_00_reality_7723561805460671777_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226162618_00_reality_7723561805460671777_60.mp4",
+   "made_at": 1798302378,
+   "hook": "U finalu promenila mišljenje",
+   "title": "Da li je ovo šokantan preokret u finalu IDJShow-a?",
+   "caption": "Šta misliš zašto je promenila odluku u poslednjem trenutku?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261226162830_00_reality_7723562793177206055_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226162830_00_reality_7723562793177206055_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226162830_00_reality_7723562793177206055_60.mp4",
+   "made_at": 1798302510,
+   "hook": "Najluđi trenutak u IDJShow-u",
+   "title": "Najluđi momenti iz IDJShow-a koji su sve nasmejali!",
+   "caption": "Ovo niko nije očekivao da će se desiti u emisiji! Da li biste vi reagovali ovako?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
   }
  ]
 }
