@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 14,
-   "state": "working",
+   "runs": 15,
+   "state": "done",
    "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
    "job": "brief",
    "started_at": 1798283336,
-   "finished_at": 1798272639,
-   "last_ok": 1798272639,
-   "summary": "186k views in 7 days; focus on restocking empty queues and pushing Mire/Ljatif drama."
+   "finished_at": 1798283488,
+   "last_ok": 1798283488,
+   "summary": "TikTok drama leads view counts while yugo_reality emptied out and missed scheduled post times."
   },
   "ops": {
    "runs": 10,
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "orchestrator",
- "updated": 1798283336,
+ "current": null,
+ "updated": 1798283488,
  "done_today": {
   "2026-12-26": [
    "analyst/analyze",
@@ -118,6 +118,7 @@
    "creator/create",
    "designer/design",
    "ops/check",
+   "orchestrator/brief",
    "orchestrator/plan",
    "reporter/snapshot",
    "worker/apply"

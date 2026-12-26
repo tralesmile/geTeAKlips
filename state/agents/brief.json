@@ -1,43 +1,43 @@
 {
- "headline": "Balkan drama clips are driving strong TikTok views, while reality queue needs immediate restocking.",
- "summary": "Total 160,985 views across 185 posts in 7 days; GTA drama clips lead performance with a 596 view median.",
+ "headline": "Balkan drama on TikTok drove 186k 7-day views, but yugo_reality missed 2 posts after running out of clips.",
+ "summary": "TikTok drama leads view counts while yugo_reality emptied out and missed scheduled post times.",
  "did": [
-  "Analyst proved Mire and Ljatif clips hit a 596 median on gta/tiktok versus 307 on balkan2/tiktok across 41 posts.",
-  "Ops flagged an empty clip queue on yugo_reality (0 clips) and reviewed clipper errors (Genije JSON fix confirmed, Kai Cenat timeout logged).",
-  "Creator wrote 6 Serbian latinica drama hooks targeting streamer money arguments for gta and balkan2.",
-  "Designer reviewed 4 clips and set the optimal split-screen banner height at 30-33% to keep streamer webcams clear.",
-  "Reporter logged numbers: 12 accounts, 2,613 followers, 55 clips in queue, and 33 posts published in 24h."
+  "Found gta/tiktok leading with a 597 median view count across 25 posts while Instagram drama clips stalled",
+  "Discovered yugo_reality missed 2 posts in 24 hours because the queue hit 0 clips",
+  "Noted streamers genije and stale have 0 clips queued",
+  "Spotted thumbnail flaws: a Kai Cenat clip showed an empty room without his face, and Dom lacked a top hook banner",
+  "Wrote new Serbian latinica hooks and scripts for Delić, Lux27, and MaliGangster"
  ],
- "why": "Mire and Ljatif drama is our top organic growth driver on TikTok, but empty queues like yugo_reality directly cause missed posting slots and lost reach.",
+ "why": "Missed posting slots lose audience momentum, while keeping TikTok fed with Balkan streamer drama yields our highest median views.",
  "where": [
-  "gta/tiktok",
-  "balkan2/tiktok",
-  "yugo_reality (YouTube)",
-  "clips/genije",
-  "clips/kaicenat"
+  "yugo_reality",
+  "gta (TikTok)",
+  "balkan2",
+  "delic",
+  "kaicenat",
+  "tips"
  ],
  "improve": [
-  "Prioritize Mire and Ljatif drama clips on gta/tiktok where views are nearly double balkan2.",
-  "Refill the yugo_reality queue immediately to avoid skipping scheduled YouTube uploads.",
-  "Anchor split-screen text banners at the 30-33% seam line so streamer faces and webcams stay visible."
+  "Increase the yugo_reality queue buffer target to 8 clips to stop missed upload slots",
+  "Fetch fresh stream VODs for genije and stale to restock the empty gta queue",
+  "Ensure Kai Cenat thumbnails capture his facial reaction instead of empty room furniture"
  ],
  "build_next": [
-  "Add download section limits and stream chunking to yt-dlp clipper to permanently prevent 8-minute download timeouts on Kai Cenat VODs."
+  "Streamer face detector for Kai Cenat thumbnail extraction so clips never post with empty room frames"
  ],
  "needs_you": [
-  "Approve proposal res1898715230: Prioritize Genije, Mire, and Ljatif drama clips on gta TikTok account.",
-  "Approve proposal res1898715241: Restock yugo_reality queue with Supertalent and Pink reality highlights.",
-  "Approve proposal des1934570460: Anchor split-screen clip banners to video seam line."
+  "Approve proposal ops2762133710: Increase reality streamer queue target to 8 clips",
+  "Approve proposal res1898715230: Prioritize Genije, Mire, and Ljatif drama clips on gta TikTok account",
+  "Approve proposal res1898715241: Restock yugo_reality queue with Supertalent and Pink highlights"
  ],
  "team": {
-  "reporter": "Tracked 12 accounts, 2,613 followers, 55 queued clips, and confirmed 0 active alert triggers.",
-  "ops": "Audited 3 issues: identified empty yugo_reality queue, confirmed Genije JSON fix, and analyzed Kai Cenat download timeout.",
-  "analyst": "Compared 41 posts across gta/tiktok and balkan2/tiktok, showing gta wins with 596 median views vs 307.",
-  "researcher": "Identified trending GTA RP bickering topics and holiday reality hooks for RS, HR, and MK audiences.",
-  "creator": "Drafted 6 Serbian latinica hook scripts about 200€-1000€ streamer money disputes for GTA clips.",
-  "designer": "Audited 4 video banners and set rule to place banners at 30-33% split seam to protect streamer face cams.",
-  "claude_director": "Verified hourly post timer, confirmed Genije fix from Dec 24, and deployed clear AI error descriptions."
+  "ops": "Reported 2 missed posts on yugo_reality and empty queues for streamers genije and stale",
+  "analyst": "Compared TikTok vs Instagram, showing gta/tiktok hits 597 median views on drama",
+  "creator": "Drafted 6 hooks and format concepts for Delić, Lux27, cartoons, and memes",
+  "designer": "Reviewed 4 thumbnails, flagging empty Kai Cenat frame and missing banner on Dom",
+  "checker": "Validated proposal to raise reality queue target to 8 clips and checked 6 ideas",
+  "claude_director": "Built alerts for low queues under 4 clips and zero posts in 24h"
  },
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "pending": 3
 }
