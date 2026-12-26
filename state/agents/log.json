@@ -1624,5 +1624,11 @@
   "agent": "claude_director",
   "kind": "done",
   "text": "Checked runs, errors, queues: yugo_reality queue ran dry (3 clips left), tips posted 0 in 24h; timer OK. Built alert for low queue (<4) and 0 posts in 24h."
+ },
+ {
+  "at": 1798283336,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]

@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 14,
-   "state": "done",
-   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
-   "job": "plan",
-   "started_at": 1798272565,
+   "state": "working",
+   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
+   "job": "brief",
+   "started_at": 1798283336,
    "finished_at": 1798272639,
    "last_ok": 1798272639,
    "summary": "186k views in 7 days; focus on restocking empty queues and pushing Mire/Ljatif drama."
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798281756,
+ "current": "orchestrator",
+ "updated": 1798283336,
  "done_today": {
   "2026-12-26": [
    "analyst/analyze",
