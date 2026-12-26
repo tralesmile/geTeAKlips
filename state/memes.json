@@ -2820,5 +2820,35 @@
   "direct": null,
   "likes": 0,
   "views": 7
+ },
+ {
+  "format": "chat",
+  "topic": "slanje kućnih aparata na popravku",
+  "label": "PORODIČNA GRUPA",
+  "chat": [
+   {
+    "from": "Ćale",
+    "text": "Sine, odnesi ovaj usisivač kod majstora u ulicu, samo gubi vuču"
+   },
+   {
+    "from": "Ja",
+    "text": "Ćale, ovaj model se pravi od devedesetih, nema više delova za ovo"
+   },
+   {
+    "from": "Ćale",
+    "text": "Ma kakvi nema, to je Nemac, samo mu stavi novu platnenu kesu i radiće još dvadeset godina"
+   },
+   {
+    "from": "Mama",
+    "text": "Nemoj da si lenj, pitaj čoveka lepo, možda ima u fioci negde"
+   }
+  ],
+  "caption": "Svaki put isto u našoj kući... Koji uređaj u kući i dalje radi iako mu je istekao rok pre 15 godina? 🔌👇",
+  "comment": "Taguj ortaka čiji ćale čuva sve stare aparate u podrumu! ⬇️",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798305801,
+  "request_id": "700f896a257d435cb85f8f96e13001da",
+  "direct": null
  }
 ]

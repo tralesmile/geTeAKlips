@@ -41,9 +41,10 @@
   "Earth's core freezing",
   "Mariana Trench pressure",
   "Earth falling Sun",
-  "Human jump physics"
+  "Human jump physics",
+  "Total sleep deprivation"
  ],
- "toon_turn_carczarr_story": 13,
+ "toon_turn_carczarr_story": 14,
  "toon_used_prica": [
   "zima yugo slava",
   "Baba i tehnologija",
@@ -63,7 +64,8 @@
   "pogrešna svadba humor",
   "Perica i struja",
   "rakija podrum komedija",
-  "praznični porodični haos"
+  "praznični porodični haos",
+  "tasta zima yugo"
  ],
  "toon_turn_carczarr_auto": 7,
  "toon_used_auto": [
@@ -106,7 +108,7 @@
   "Family wedding drama",
   "Neighbor Money Revenge"
  ],
- "toon_turn_malogaze_whatif": 11,
+ "toon_turn_malogaze_whatif": 12,
  "titles_used": [
   "Gamer vs. Real Life: Ultimate Dilemma"
  ]

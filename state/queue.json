@@ -1,5 +1,5 @@
 {
- "updated": 1798304802,
+ "updated": 1798307121,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -146,21 +146,6 @@
    "hook": "Kad žiri ocenjuje stajling mentora za pijacu",
    "title": "Bosanac ide na pijacu",
    "caption": "Desingerica i Karleuša analiziraju kako se Bosanac oblači kad ide na pijacu! 🥬🧥 #yugoslovenko #desingerica #bosanac",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261220153511_14_pink_videoplayback_4341.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153511_14_pink_videoplayback_4341.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153511_14_pink_videoplayback_4341.mp4",
-   "made_at": 1797780950,
-   "hook": "Kad dobiješ nadimak po filmu nasred emisije",
-   "title": "Sadik Sos zvezda",
-   "caption": "Sadik Sos kao nova svetska zvezda! Karleuša umire od smeha 🌟 #yugoslovenko #sadiksos #karleusa #smehotres",
    "layout": "irl",
    "duration": null,
    "said": null,
@@ -1360,6 +1345,61 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226170803_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226170803_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226170803_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.mp4",
+   "made_at": 1798305027,
+   "hook": "Zašto je Zile ostao bez teksta",
+   "title": "Zile broji milione u lajvu!",
+   "caption": "Zile je sračunao cifru u lajvu i ostao u potpunom šoku kad je video koliko miliona ima. Da li biste vi sve potrošili?",
+   "layout": "split",
+   "duration": null,
+   "said": "je 20. 20, to je 35, 45, to je 135, 160, 163. 163? Da. Aj, vajb dan kuće stajko. Gore Aj, pohujt. Stavimo još i milku.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 2,
+    "texts_fixed": [
+     "comment"
+    ],
+    "examples": [
+     "vajz → vajb",
+     "Hore → Gore",
+     "pohutit. → pohujt"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226170803_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226170803_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226170803_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.mp4",
+   "made_at": 1798305170,
+   "hook": "Zile našao brutalno vredan loot",
+   "title": "Zile pronašao 150 zlatnih predmeta!",
+   "caption": "Zile nije mogao da veruje kakav loot je izvukao u ovoj rundi i koliko zlata je pokupio. Da li je ovo najjači trenutak?",
+   "layout": "split",
+   "duration": null,
+   "said": "Šta je 150 maks, šta je po po našem voli. Imre, da je kuće sa im, znaš? Šta bi, ajde, čas šta bi.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "što → po",
+     "nasim → našem",
+     "Ča → Šta",
+     "ča → šta"
+    ],
     "rejected": null
    }
   }
