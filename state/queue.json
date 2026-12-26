@@ -1,5 +1,5 @@
 {
- "updated": 1798283516,
+ "updated": 1798287513,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -182,56 +182,6 @@
    "check": null
   },
   {
-   "name": "20261224232145_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224232145_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224232145_00_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
-   "made_at": 1798154646,
-   "hook": "Zašto je Mire ovako poludeo?",
-   "title": "Mire poludeo zbog pesme na strimu",
-   "caption": "Mire nije mogao da izdrži kad je čuo ovu pesmu na strimu pa je nastao potpuni haos. Da li je pesma stvarno toliko loša?",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "mogo → mogao",
-     "detega → deteta",
-     "ovna → nova",
-     "druži. → druže",
-     "ukvatilo. → uhvatilo"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224233231_r_kaicenat_v2966107028_9176.mp4",
-   "streamer": "kaicenat",
-   "thumb": null,
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224233231_r_kaicenat_v2966107028_9176.mp4",
-   "made_at": 1798155153,
-   "hook": "Why did this fan confront Kai Cenat?",
-   "title": "Kai Cenat gets confronted by a fan at Walmart",
-   "caption": "Kai Cenat gets completely caught off guard when a fan reminds him about crashing his bike at Walmart! Would you say hi?",
-   "layout": "gameplay",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261225065738_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
    "streamer": "delic",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225065738_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.jpg",
@@ -253,33 +203,6 @@
      "dobim → dobijem",
      "milijada, → milijardi",
      "milijade → milijardi"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261225072120_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225072120_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225072120_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.mp4",
-   "made_at": 1798183452,
-   "hook": "Zašto se Ljatif pravda pred svima?",
-   "title": "Ljatifa optužili da mumlja pa progovorio savršeno",
-   "caption": "Ljatifa su ubedili da slabo govori i pljuje dok priča pa je odlučio da popravi dikciju uživo na strimu. Da li ga dobro razumete?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "uradim → uradimo",
-     "kepojete, → ko pjetlove",
-     "popim → popijem",
-     "koca → koka-kole"
     ],
     "rejected": null
    }
@@ -1014,6 +937,142 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261226111628_00_kaicenat_clip2692085809_7.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226111628_00_kaicenat_clip2692085809_7.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226111628_00_kaicenat_clip2692085809_7.mp4",
+   "made_at": 1798284215,
+   "hook": "Why did a fan send Kai this?",
+   "title": "Kai Cenat Opens a 7-Page Fan Letter With a Kiss",
+   "caption": "Kai Cenat opens his fan mail and finds a 7-page love letter with actual kiss marks on it. Would you read all seven pages?",
+   "layout": "irl",
+   "duration": null,
+   "said": "There is like a kiss. It's a kiss right here, bro. Whose lips is that? Somebody kiss the letter. Oh my gosh. Oh my, oh, this is a long letter. Oh my, it's seven pages?",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226113501_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226113501_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226113501_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
+   "made_at": 1798285467,
+   "hook": "Mire pao u dugove zbog imanja",
+   "title": "Mire ostao bez dinara i pao u dugove na strimu",
+   "caption": "Mire je uspeo da ode u debeli minus na strimu dok mu ekipa pravi haos. Da li biste vi oprostili ovoliki dug?",
+   "layout": "split",
+   "duration": null,
+   "said": "vratimo. A živine stoji kako stoji, kokoške smo tek kupili, svinje su se popričale, buraz moj. To se se popričale. Jesu, jesu. A za krave će oteliti. Kako, otkad ne imamo bika, moraš. Košta bik da kupim, mora da idem.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "popricale, → popričale",
+     "popricale. → popričale",
+     "otelita → otkad",
+     "moraz. → moraš",
+     "kupam, → kupim"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226113501_01_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226113501_01_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226113501_01_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
+   "made_at": 1798286312,
+   "hook": "Zašto je Mire poddivljao na ekipu",
+   "title": "Mire napravio haos zbog srušene građe na strimu",
+   "caption": "Mire nije mogao da veruje šta su mu saigrači uradili sa drvima na imanju. Kako biste vi reagovali u ovoj situaciji?",
+   "layout": "split",
+   "duration": null,
+   "said": "vinjac, za kokošinjac, za štalu, razumeš? Ne razumem, ovo je katastrofa, brete. Koji deo ne razumeš? Ovo je ludak iz luđake uradio što ste u vazdušnicu uradio. Sarmare, evo me teram ti, Bonsek, gde ćeš? Hoćeš tu da stojiš ti, hoćeš na kamare, gde ćeš ga? Stoj, čekaj, mora da se pokupi, izlazi iz kola, kupi ova drva. Čekaj.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "bret. → brete",
+     "dio → deo",
+     "ludice → luđake",
+     "vastrujicu → vazdušnicu",
+     "gdje → gde",
+     "gdje → gde"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226115851_r_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "streamer": "bakaprase",
+   "thumb": null,
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226115851_r_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
+   "made_at": 1798286332,
+   "hook": "Baka Prase otkrio ishod borbe",
+   "title": "Baka Prase predviđa ishod borbe",
+   "caption": "Baka Prase analizirao borbu i otkrio ko će koga ošuriti u ringu na kondiciju. Ko je vaš favorit u ovom meču?",
+   "layout": "split",
+   "duration": null,
+   "said": null,
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "neš → nećeš",
+     "moće → moći"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226120556_00_reality_7723561566230301991_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226120556_00_reality_7723561566230301991_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226120556_00_reality_7723561566230301991_60.mp4",
+   "made_at": 1798286756,
+   "hook": "Potez koji niko nije očekivao",
+   "title": "Neočekivani trenutak u IDJShow-u! 😅 #idjshow #shorts",
+   "caption": "Ovaj trenutak iz emisije iznenadio je sve gledaoce. Da li ste očekivali ovako nešto od nje?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261226121137_00_reality_7723528708505570599_55.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226121137_00_reality_7723528708505570599_55.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226121137_00_reality_7723528708505570599_55.mp4",
+   "made_at": 1798287097,
+   "hook": "Neočekivana situacija u IDJ Show emisiji",
+   "title": "Šok i smeh u IDJ Show emisiji! #shorts",
+   "caption": "Urnebesan momenat iz IDJ Show-a koji je sve iznenadio. Kako biste vi reagovali u ovoj situaciji?",
+   "layout": "reality",
+   "duration": 55,
+   "said": null,
+   "check": null
   }
  ]
 }
