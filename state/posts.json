@@ -1,33 +1,5 @@
 [
  {
-  "name": "20261207132827_00_lacy_clip276001346_0.mp4",
-  "request_id": "8a625c366a8b4ff4a4082dfb5dced9ec",
-  "posted_at": 1796659900,
-  "streamer": "lacy",
-  "hook": "Lacy and the chat go full party mode",
-  "title": "Lacy Can't Stop Singing 'Hot Hot Hot' on Stream | GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261207160007_00_delic_01a1e5f4-3fc0-741a-8561-ee66278a7fc7_0.mp4",
-  "request_id": "89b37a22e06d46a992d8a2ad2049ff9a",
-  "posted_at": 1796659990,
-  "streamer": "delic",
-  "hook": "Deli\u0107 dobio dijagnozu iz \u0160vajcarske",
-  "title": "Deli\u0107 izlazi sa najte\u017eom dijagnozom ikad | Deli\u0107 reaguje",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261207151140_01_kaicenat_clip2565054738_26.mp4",
   "request_id": "55693263fccb4736a46144f17c86fd04",
   "posted_at": 1796663504,
@@ -7514,5 +7486,57 @@
    "YouTube": "https://www.youtube.com/watch?v=yogg6hS7AXY"
   },
   "edit_style": false
+ },
+ {
+  "name": "20261225132925_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+  "request_id": "2e720dbcf3574a8684539c61b1ef5073",
+  "posted_at": 1798319469,
+  "streamer": "bakaprase",
+  "hook": "Za\u0161to je Marko Jack sko\u010dio na Baku?",
+  "title": "Baka Prase otkrio \u0161ta mu je Marko Jack uradio",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798206342,
+  "check": {
+   "ai": true,
+   "fixed": 5,
+   "dropped": 2
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261225202431_00_tutz_01a2ad6e-3290-7e27-8f90-4cdf3432142b_354.mp4",
+  "request_id": "5e8befb0b71a4749967d6a98f3959a60",
+  "posted_at": 1798319566,
+  "streamer": "tutz",
+  "hook": "Tutz odbrusio hejteru zbog para",
+  "title": "Tutz brutalno odbrusio hejteru u \u010detu",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798230509,
+  "check": {
+   "ai": true,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]

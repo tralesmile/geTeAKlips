@@ -2851,6 +2851,49 @@
   "request_id": "700f896a257d435cb85f8f96e13001da",
   "direct": null,
   "likes": 0,
-  "views": 164
+  "views": 162
+ },
+ {
+  "format": "chat",
+  "topic": "polazak na put u cik zore",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Jeste li spakovali sendviče sa pohovanim mesom za put?"
+   },
+   {
+    "from": "Ja",
+    "text": "Mama, tek je ponoć, dogovor je bio da krećemo sutra u 7 ujutru."
+   },
+   {
+    "from": "Cale",
+    "text": "Ko kaže u 7, krećemo u 3:30 da izbegnemo gužvu na granici."
+   },
+   {
+    "from": "Mama",
+    "text": "Ponesi i deblji duks za svaki slučaj, zna da dune kad se otvore prozori."
+   },
+   {
+    "from": "Ja",
+    "text": "Jul mesec je, u ponoc je 32 stepena."
+   },
+   {
+    "from": "Cale",
+    "text": "Gepek je spakovan pod vaser-vagu, ja vec sedim u kolima."
+   }
+  ],
+  "jokes": [],
+  "caption": "Nema tog alarma koji budi brže od ćaleta koji u 3 ujutru nervozno turira ispred zgrade. U koliko sati vaši kreću na more? 😂🚗",
+  "comment": "U koliko sati se kod vas kretalo na more: u 3 ujutru ili 'kad ustanemo'? 👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798319955,
+  "request_id": "bc8004b52efe44ca9c8973a4a1cbf72f",
+  "direct": null
  }
 ]
