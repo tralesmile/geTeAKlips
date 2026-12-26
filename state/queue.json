@@ -1,5 +1,5 @@
 {
- "updated": 1798294529,
+ "updated": 1798297980,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -522,34 +522,6 @@
      "Burac, → Buraz",
      "Burac, → Buraz",
      "bezbednostno → bezbednosno"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261225161409_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_15768.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225161409_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_15768.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225161409_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_15768.mp4",
-   "made_at": 1798216123,
-   "hook": "Zašto je Zile poludeo na saigrače",
-   "title": "Zile pobesneo jer su ostali bez auta pred banku!",
-   "caption": "Zile je potpuno izgubio živce kad je shvatio da su ostali bez auta i upropastili tri banke. Da li je u pravu?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [
-     "comment"
-    ],
-    "examples": [
-     "svaj → svaki",
-     "pašlo → prošlo",
-     "dvam → dva"
     ],
     "rejected": null
    }
@@ -1099,6 +1071,167 @@
    "duration": null,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261226143142_00_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_00_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_00_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "made_at": 1798295936,
+   "hook": "Dom wastes a million dollars instantly",
+   "title": "Dom regrets spending a million dollars on stream",
+   "caption": "Dom wastes a million dollars and instantly regrets it on stream. Would you do this?",
+   "layout": "split",
+   "duration": null,
+   "said": "The fuck is this? Bro, that shit ass, brudda. I just wasted a million dollars for this bullshit. Come on, give me something crazy, bruh.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226143142_01_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_01_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_01_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "made_at": 1798296565,
+   "hook": "Dom completely loses control on stream",
+   "title": "Dom loses his mind and starts screaming",
+   "caption": "Dom completely loses control and starts screaming on stream. What set him off?",
+   "layout": "split",
+   "duration": null,
+   "said": "You're done! You're done! You're done! Yo, you're done! You're done, faggot! You're done, faggot! You're done, faggot! You're done, faggot! You're done, faggot! You're done, faggot! You're done, I don't care, you're done, you're done, you're done, you're done, you're done, you're done, you're done, you're done. Yeah, I already, I just got one that does the same thing.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226143142_02_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_02_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_02_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "made_at": 1798296976,
+   "hook": "Dom goes crazy over a rare pull",
+   "title": "Dom goes wild after pulling a crazy rare item",
+   "caption": "Dom goes crazy after pulling a super rare item on stream. Can you beat his luck?",
+   "layout": "split",
+   "duration": null,
+   "said": "Oh, let's talk about it. Los, it's over. It's over. It's over. It's over. It's actually over. Yeah, it's literally over for you. It's literally over for you. Oh, it's over. Nigga, epic! That's ass. Whoa, whoa, whoa, Hold",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Loss, → Los"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226143142_03_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_03_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_03_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "made_at": 1798297223,
+   "hook": "Dom pulls back-to-back mythics on stream",
+   "title": "Dom pulls back-to-back mythics and loses his mind",
+   "caption": "Dom pulls back-to-back mythics and goes wild on stream. Have you ever seen luck like this?",
+   "layout": "split",
+   "duration": null,
+   "said": "did I faggot? What did I fucking say? Come on, man. Come on, man. Come on, man. Give me that shit, nigga. Give me that shit, nigga. Fuck you, Lacy. Back to back, Mythics. Back to back, Mythics.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Loss. → Lacy"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226143142_04_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_04_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_04_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "made_at": 1798297431,
+   "hook": "Dom tells chat off in the funniest way",
+   "title": "Dom goes off on chat and loses it",
+   "caption": "Dom goes off on chat in the funniest way possible during his stream. Would you talk back?",
+   "layout": "split",
+   "duration": null,
+   "said": "how much you want them for? What? 10 million? 10? Damn, y'all 'all ahead are head. Yep, yep. Lost, eat my ass. Eat my fucking ass. Eat my fucking shit, kid. Eat my fucking shit.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "y → y'all",
+     "niggas → ahead"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226143142_05_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_05_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_05_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "made_at": 1798297617,
+   "hook": "Why did Dom just freak out over a UFO?",
+   "title": "Dom completely loses it after pulling a UFO",
+   "caption": "Dom completely loses it after pulling a UFO on stream. What's your best pull?",
+   "layout": "split",
+   "duration": null,
+   "said": "Nigga has a UFO, are you shitting me? Oh yeah, Lux, Lux, Lux, look at me now, look at me now, look at me now, okay, okay, okay, didn't think so, didn't think so, okay, appreciate it, Lux, it's been, it's been.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226143142_06_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_06_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_06_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "made_at": 1798297942,
+   "hook": "How did Dom pull this on stream?",
+   "title": "Dom screams after pulling a 4.9 billion item",
+   "caption": "Dom screams at the top of his lungs after pulling a 4.9 billion item on stream.",
+   "layout": "irl",
+   "duration": null,
+   "said": "Over, over, over, What the fuck is going on? I'm higher than you. I'm higher than you. What are you talking about, bitch? Fuck out of here. Oh my god, I hit space. Fuck out of here. Oh my god.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
   }
  ]
 }

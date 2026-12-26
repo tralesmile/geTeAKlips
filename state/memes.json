@@ -2794,5 +2794,27 @@
   "posted_at": 1798287340,
   "request_id": "ff8717aa55744fc98b31cfe9a85e2652",
   "direct": null
+ },
+ {
+  "format": "jokes",
+  "topic": "balkanski vicevi za danas",
+  "label": "DAILY VICEVI",
+  "text": "",
+  "title": "4 nova vica za danas, treći me ubio",
+  "items": [],
+  "slides": [],
+  "chat": [],
+  "jokes": [
+   "Pita snaja svekrvu:\n- Svekrvo, kako pijete kafu?\n- Sa malo mleka i bez stresa.\n- E pa mleka nemamo, a za stres ćemo se lako dogovoriti!",
+   "Zaustavlja policajac vozača:\n- Gospodine, znate li koliko ste brzo vozili?\n- Znam gospodine, al moram brže dok mi ne istekne registracija sutra!",
+   "Pita sin ćaleta:\n- Ćale, kako se zove kad radiš a niko ti ne plaća?\n- Volonterizam, sine.\n- A kad radim s tobom na mešalici?\n- To se zove porodična tradicija!",
+   "Pita doktor pacijenta:\n- Kako spavate u poslednje vreme?\n- Kao beba, doktore!\n- Super, znači mirno?\n- Ma kakvi, budim se na svakih sat vremena i plačem!"
+  ],
+  "caption": "Malo domaće doze humora za lepši dan! Prevucite i javite koji vas je najviše nasmejao 🤣👇",
+  "comment": "Koji vic vam je pobedio danas? 1, 2, 3 ili 4? 👇",
+  "mode": "vicevi",
+  "posted_at": 1798297977,
+  "request_id": "4dae217906b543efac2ee8b6547c1b1d",
+  "direct": null
  }
 ]
