@@ -1,5 +1,5 @@
 {
- "updated": 1798303810,
+ "updated": 1798304802,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1340,6 +1340,28 @@
    "duration": 60,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261226164442_00_kaicenat_clip1189825495_3.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226164442_00_kaicenat_clip1189825495_3.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226164442_00_kaicenat_clip1189825495_3.mp4",
+   "made_at": 1798303964,
+   "hook": "Kai Cenat inspects strange wooden figure",
+   "title": "Kai Cenat Reacts To Wooden Figurine",
+   "caption": "Kai Cenat gets completely caught off guard by a wooden figurine on stream. Did you expect that reaction?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Hold on. You ain't crazy like that. Wow. It's wood. Damn.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
   }
  ]
 }
