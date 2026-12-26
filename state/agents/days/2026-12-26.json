@@ -49,5 +49,37 @@
   "at": 1798276213,
   "task": "Investigate yugo_reality queue and fix download errors causing missed slots.",
   "new_proposals": 1
+ },
+ "analyst": {
+  "summary": "Mire and Ljatif clips perform much better on TikTok than Instagram.",
+  "wins": [
+   "TikTok handles Mire/Ljatif drama well via gta and balkan2 accounts"
+  ],
+  "losses": [
+   "Instagram slots for default clips have zero or very low traction"
+  ],
+  "audience": [
+   {
+    "account": "gta / balkan2",
+    "who": "Balkan gaming fans",
+    "they_like": "streamer drama and reactions",
+    "avoid": "long-form boring sections"
+   }
+  ],
+  "best_hours": [
+   "15:00 active window for TikTok drama clips"
+  ],
+  "findings": [
+   {
+    "finding": "TikTok drives views for Balkan streamer drama while Instagram sits low",
+    "evidence": "gta/tiktok has median 597 views across 25 posts, while default/instagram is paused or dead",
+    "action": "Focus Mire and Ljatif clips on TikTok slots"
+   }
+  ],
+  "agent": "analyst",
+  "job": "analyze",
+  "at": 1798276222,
+  "task": "Compare TikTok vs Instagram performance on Mire and Ljatif clips.",
+  "new_proposals": 0
  }
 }

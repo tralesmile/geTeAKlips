@@ -41,41 +41,35 @@
   "new_proposals": 1
  },
  "analyst": {
-  "summary": "Comparison of Mire/Ljatif clips on gta/tiktok vs balkan2/tiktok shows gta hits nearly double the median views.",
+  "summary": "Mire and Ljatif clips perform much better on TikTok than Instagram.",
   "wins": [
-   "gta/tiktok reached a 596 median with Mire and Ljatif clips, outperforming balkan2/tiktok's 307 median."
+   "TikTok handles Mire/Ljatif drama well via gta and balkan2 accounts"
   ],
   "losses": [
-   "balkan2/tiktok sits at a lower 307 median for the same drama clips, showing weaker hook performance on that account."
+   "Instagram slots for default clips have zero or very low traction"
   ],
   "audience": [
    {
-    "account": "gta/tiktok",
-    "who": "Balkan TikTok users interested in gaming and streamer drama",
-    "they_like": "High-conflict Mire and Ljatif drama moments",
-    "avoid": "Low-energy segments"
-   },
-   {
-    "account": "balkan2/tiktok",
-    "who": "General Balkan TikTok scrollers",
-    "they_like": "Quick streamer highlights",
-    "avoid": "Repetitive hooks"
+    "account": "gta / balkan2",
+    "who": "Balkan gaming fans",
+    "they_like": "streamer drama and reactions",
+    "avoid": "long-form boring sections"
    }
   ],
   "best_hours": [
-   "13:00 ... fits peak gaming/TikTok activity windows based on slot distribution"
+   "15:00 active window for TikTok drama clips"
   ],
   "findings": [
    {
-    "finding": "gta/tiktok outperforms balkan2/tiktok on Mire and Ljatif clips",
-    "evidence": "gta/tiktok median is 596 across 25 posts versus balkan2/tiktok median of 307 across 16 posts",
-    "action": "Prioritize gta/tiktok for Mire and Ljatif drama clips while investigating why balkan2 underperforms"
+    "finding": "TikTok drives views for Balkan streamer drama while Instagram sits low",
+    "evidence": "gta/tiktok has median 597 views across 25 posts, while default/instagram is paused or dead",
+    "action": "Focus Mire and Ljatif clips on TikTok slots"
    }
   ],
   "agent": "analyst",
   "job": "analyze",
-  "at": 1798189840,
-  "task": "Compare Mire and Ljatif clip medians on gta/tiktok (median 596) versus balkan2/tiktok (median 307) to see which hooks hit higher views.",
+  "at": 1798276222,
+  "task": "Compare TikTok vs Instagram performance on Mire and Ljatif clips.",
   "new_proposals": 0
  },
  "worker": {

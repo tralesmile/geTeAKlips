@@ -21,14 +21,14 @@
    "summary": "yugo_reality missed 2 posts in 24h because the queue ran dry before scheduled slots."
   },
   "analyst": {
-   "runs": 8,
-   "state": "working",
+   "runs": 9,
+   "state": "done",
    "task": "Compare TikTok vs Instagram performance on Mire and Ljatif clips.",
    "job": "analyze",
    "started_at": 1798276215,
-   "finished_at": 1798189840,
-   "last_ok": 1798189840,
-   "summary": "Comparison of Mire/Ljatif clips on gta/tiktok vs balkan2/tiktok shows gta hits nearly double the median views."
+   "finished_at": 1798276222,
+   "last_ok": 1798276222,
+   "summary": "Mire and Ljatif clips perform much better on TikTok than Instagram."
   },
   "researcher": {
    "runs": 4,
@@ -109,10 +109,11 @@
    "summary": "checked 2 suggestion(s) and 6 idea(s): 2 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "analyst",
- "updated": 1798276215,
+ "current": null,
+ "updated": 1798276222,
  "done_today": {
   "2026-12-26": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
