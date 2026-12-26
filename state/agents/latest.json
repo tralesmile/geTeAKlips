@@ -103,77 +103,77 @@
   "new_proposals": 0
  },
  "designer": {
-  "summary": "Checked banner alignment on 4 clips: Mire's boundary banner preserves webcam visibility at 30-33% split, Kai and Dom have strong framing, while Baka Prase's top bar needs higher contrast.",
+  "summary": "Inspected 4 thumbnails: Delić and reality banners sit clear of webcams at the top, but Dom lacks a top hook and Kai frame misses the streamer's reaction.",
   "reviews": [
    {
     "n": 1,
-    "clip": "20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
-    "score": 8,
-    "thumb": "Keep banner centered across the cam/game split line at 30-33%; placing it higher at 22% would cover Mire's chin.",
-    "better_hook": "Mire čuo ratu za auto pa izjavio saučešće ortaku 💀"
+    "clip": "20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.mp4",
+    "score": 5,
+    "thumb": "Webcam is tucked safely in the top-right corner, but there is no top banner hook to grab viewers, only a bottom subtitle. Add a top-left/top-center hook banner clear of the webcam.",
+    "better_hook": "How did Dom multiply his cash this fast?"
    },
    {
     "n": 2,
-    "clip": "20261224223021_02_kaicenat_v2967962797_818.mp4",
+    "clip": "20261226004113_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
     "score": 7,
-    "thumb": "Nudge the yellow 'WHO WAS RIGHT?' banner up 3% so it does not graze Kai's cap brim, and ensure caption text aligns with the poll.",
-    "better_hook": "Kai Cenat vs girl: who was actually right? 😂"
+    "thumb": "Top hook banner cleanly avoids Delić's webcam at the bottom-left, but having two stacked white/black boxes clutters the ring view. Merge into one concise headline.",
+    "better_hook": "Marko Jack preskočio konopce usred borbe!"
    },
    {
     "n": 3,
-    "clip": "20261224183806_07_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
-    "score": 7,
-    "thumb": "Crop the excess black letterbox area above the banner so the video feeds sit higher and feel less compressed.",
-    "better_hook": "Dom gave a fake identity to a fan who recognised him 💀"
+    "clip": "20261226001801_00_kaicenat_clip337080511_10.mp4",
+    "score": 4,
+    "thumb": "Kai is completely out of the frame showing just room decorations. Pick a frame showing Kai's shocked face or physical reaction to drive CTR.",
+    "better_hook": "Why did Kai ignore the warning right before this?"
    },
    {
     "n": 4,
-    "clip": "20261224145155_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
+    "clip": "20261225225535_00_reality_7723344077550259495_29.mp4",
     "score": 6,
-    "thumb": "Increase banner font size and add a solid high-contrast pill behind the text; the thin dark bar disappears into the holiday lights.",
-    "better_hook": "Baka Prase o neradnicima: 'Posla ima ko hoće da radi!' 😡"
+    "thumb": "Top banner is clear of faces, but the center video is heavily letterboxed. A tighter vertical crop focused on the confrontation makes the drama immediate on mobile.",
+    "better_hook": "Zašto je Car polio Daču vrelom vodom s leđa?"
    }
   ],
   "style_rules": [
-   "For 50/50 vertical split clips (webcam top, gameplay bottom), anchor hook banners at the 30-33% seam line to avoid covering the streamer face",
-   "Make text banner backgrounds solid white or bright yellow with black text; translucent black ribbons fail on dark/busy streaming backgrounds",
-   "Match video on-screen question banners directly to metadata hook titles to boost completion and comment rates"
+   "Place hook banners at top-center (above webcam overlays) when streamer webcams sit in corners or bottom quadrants.",
+   "Never select an empty room or background frame as the thumbnail for Kai clips; streamer reaction must be visible.",
+   "Balkan drama hooks perform best when using concrete conflict verbs ('preskočio', 'napao', 'polio') instead of generic shock phrases ('u šoku')."
   ],
   "looked_at": [
    {
     "n": 1,
-    "clip": "20261224232145_01_mireoriginal_01a2a855-6350-7f79-888b-545300dced05_15079.mp4",
-    "streamer": "mireoriginal",
-    "hook": "Zašto je Mire izjavio saučešće ortaku?",
-    "caption": "Mire je ostao u šoku kad je čuo kolika je kamata na auto u GTA 5 i kako je cena skočila. Da li je ovo najveća prevara?"
+    "clip": "20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.mp4",
+    "streamer": "dom",
+    "hook": "Dom hits a massive win on stream",
+    "caption": "Dom gets way too excited after hitting a massive multiplier live on stream. What's your biggest win ever?"
    },
    {
     "n": 2,
-    "clip": "20261224223021_02_kaicenat_v2967962797_818.mp4",
-    "streamer": "kaicenat",
-    "hook": "Why did Kai Cenat scream right here?",
-    "caption": "Kai Cenat had the craziest reaction during this crazy stream moment. Can you guess what made him scream like this? Let me know below!"
+    "clip": "20261226004113_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
+    "streamer": "delic",
+    "hook": "Delić u šoku šta radi Marko Jack",
+    "caption": "Delić could not believe his eyes when Marko Jack leaped out of the ring during the fight. Has this ever happened in boxing?"
    },
    {
     "n": 3,
-    "clip": "20261224183806_07_dom_01a2a5da-5518-7506-9dd4-6da571fb1dac_9258.mp4",
-    "streamer": "dom",
-    "hook": "Dom trolls stranger who recognized him",
-    "caption": "Dom runs into a fan who recognizes him and decides to give the most unhinged fake name. Did he believe him?"
+    "clip": "20261226001801_00_kaicenat_clip337080511_10.mp4",
+    "streamer": "kaicenat",
+    "hook": "Why did Kai Cenat ignore this warning",
+    "caption": "Kai Cenat reads a crazy warning note after the cannon explodes live on stream. What would you do in this situation?"
    },
    {
     "n": 4,
-    "clip": "20261224145155_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-    "streamer": "bakaprase",
-    "hook": "Baka Prase odbrusio svima koji kukaju",
-    "caption": "Baka Prase rants live about viewers complaining there are no jobs available. What do you think of his advice?"
+    "clip": "20261225225535_00_reality_7723344077550259495_29.mp4",
+    "streamer": "reality",
+    "hook": "Filip Car polio Daču vrelom vodom",
+    "caption": "Filip Car je prišao Dači s leđa i polio ga vrelom vodom. Da li je ovim postupkom pređena svaka granica?"
    }
   ],
   "agent": "designer",
   "job": "design",
-  "at": 1798193457,
-  "task": "Check hook banner alignment at 22% height on upcoming gta/tiktok and balkan2 clips to ensure streamer webcams remain visible.",
-  "new_proposals": 1
+  "at": 1798276430,
+  "task": "Check hook placements to keep streamer webcams clear on vertical clips.",
+  "new_proposals": 0
  },
  "orchestrator_brief": {
   "headline": "Balkan drama clips are driving strong TikTok views, while reality queue needs immediate restocking.",
