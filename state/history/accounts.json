@@ -1,5 +1,5 @@
 {
- "updated": 1798219468,
+ "updated": 1798245535,
  "accounts": {
   "default/instagram": {
    "user": "default",
@@ -76,9 +76,11 @@
    "slots": [
     "gtatips"
    ],
-   "paused_slots": [],
+   "paused_slots": [
+    "gtatips"
+   ],
    "name": "@tipsterko IG",
-   "active": true
+   "active": false
   },
   "default/youtube": {
    "user": "default",
@@ -102,7 +104,9 @@
     "malogaze_aita",
     "malogaze_wyr"
    ],
-   "paused_slots": [],
+   "paused_slots": [
+    "malogaze_aita"
+   ],
    "name": "MaloGaze TikTok",
    "active": true
   },
