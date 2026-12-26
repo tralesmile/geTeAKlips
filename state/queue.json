@@ -1,5 +1,5 @@
 {
- "updated": 1798310104,
+ "updated": 1798312249,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -150,32 +150,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261225065738_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225065738_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225065738_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
-   "made_at": 1798182550,
-   "hook": "Zašto Marko Jack proziva Delića",
-   "title": "Delić poludeo na Marka Jacka zbog para za borbu",
-   "caption": "Delić besan na Marka Jacka jer tvrdi da se uplašio borbe zbog podele novca kod Bake Praseta. Šta mislite o ovome?",
-   "layout": "wide",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "dobim → dobijem",
-     "milijada, → milijardi",
-     "milijade → milijardi"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261225072120_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.mp4",
@@ -334,36 +308,6 @@
      "inga. → kaj.",
      "fix, → fiks,",
      "fix, → fiks,"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261225132925_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225132925_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
-   "made_at": 1798206181,
-   "hook": "Ko je probudio Baku u krevetu?",
-   "title": "Baka Prase se probudio pored Marka Džeka",
-   "caption": "Baka Prase otkrio kakav je šok doživeo kad se probudio i video Marka Žeka u svom krevetu. Kako biste vi reagovali?",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [
-     "title"
-    ],
-    "examples": [
-     "bra, → Brate,",
-     "buras. → buraz.",
-     "Majma, → Majmune,",
-     "bra. → brate.",
-     "bra. → brate."
     ],
     "rejected": null
    }
@@ -1404,6 +1348,65 @@
      "Sreće, → Sreća",
      "puka. → pukla.",
      "blogu → vlogu"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226185048_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "streamer": "stale",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226185048_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226185048_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "made_at": 1798311317,
+   "hook": "Kako je Stale uspeo ovo da uradi?",
+   "title": "Stale doživeo povredu na lajvu tokom sparinga",
+   "caption": "Stale je hteo lagan sparing na lajvu ali je odmah nastradao zglob. Da li je Stale u pravu što kuka?",
+   "layout": "split",
+   "duration": null,
+   "said": "Znači je okej, može? Može. Pa udari mi ruku, jebem u usta, da te jebem. Šta bi? U zglob si mu udario. Jao debil. Majki ti. Jao. Ufff. Ufff. Ufff. Izvini, izvini.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "title",
+     "caption"
+    ],
+    "examples": [
+     "te → u"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226185048_01_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "streamer": "stale",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226185048_01_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226185048_01_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "made_at": 1798311565,
+   "hook": "Zašto je Stale ovako reagovao?",
+   "title": "Stale pobesneo usred lajva zbog gluposti",
+   "caption": "Stale je potpuno poludeo kada je video šta se radi u sobi zbog malo pregleda i hajpa. Ko je ovde lud?",
+   "layout": "wide",
+   "duration": null,
+   "said": "ti jebem. Šta udaraš od sobu, bre, koji kurac? Pa pravimo hype. Kakav hype? Jebo te hype u dupe, gde Jebo bih se za hype. Pa hoćeš hype ili da... Neću hype, bre. Da budemo cirkus.",
+   "check": {
+    "ai": true,
+    "fixed": 7,
+    "dropped": 1,
+    "texts_fixed": [
+     "hook",
+     "caption"
+    ],
+    "examples": [
+     "sob, → sobu,",
+     "Kaka → Kakav",
+     "dupli, → dupe,",
+     "gdje → gde",
+     "bi → bih",
+     "loćiš → hoćeš"
     ],
     "rejected": null
    }
