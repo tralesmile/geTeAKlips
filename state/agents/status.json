@@ -22,10 +22,10 @@
   },
   "analyst": {
    "runs": 8,
-   "state": "done",
-   "task": "Compare Mire and Ljatif clip medians on gta/tiktok (median 596) versus balkan2/tiktok (median 307) to see which hooks hit higher views.",
+   "state": "working",
+   "task": "Compare TikTok vs Instagram performance on Mire and Ljatif clips.",
    "job": "analyze",
-   "started_at": 1798189759,
+   "started_at": 1798276215,
    "finished_at": 1798189840,
    "last_ok": 1798189840,
    "summary": "Comparison of Mire/Ljatif clips on gta/tiktok vs balkan2/tiktok shows gta hits nearly double the median views."
@@ -109,8 +109,8 @@
    "summary": "checked 2 suggestion(s) and 6 idea(s): 2 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798276213,
+ "current": "analyst",
+ "updated": 1798276215,
  "done_today": {
   "2026-12-26": [
    "ops/check",
