@@ -1582,5 +1582,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "Inspected 4 thumbnails: Delić and reality banners sit clear of webcams at the top, but Dom lacks a top hook and Kai frame misses the streamer's reaction."
+ },
+ {
+  "at": 1798279734,
+  "agent": "checker",
+  "kind": "start",
+  "text": "check: Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones."
  }
 ]

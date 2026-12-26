@@ -100,17 +100,17 @@
   },
   "checker": {
    "runs": 1,
-   "state": "done",
+   "state": "working",
    "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
    "job": "check",
-   "started_at": 1798219966,
+   "started_at": 1798279733,
    "finished_at": 1798220073,
    "last_ok": 1798220073,
    "summary": "checked 2 suggestion(s) and 6 idea(s): 2 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798276430,
+ "current": "checker",
+ "updated": 1798279733,
  "done_today": {
   "2026-12-26": [
    "analyst/analyze",
