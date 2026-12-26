@@ -449,12 +449,13 @@
   "title": "Prioritize Genije, Mire, and Ljatif drama clips on gta TikTok account",
   "why": "gta/tiktok performance (596 median, 13,045 best) strongly outperforms balkan2/tiktok (307 median).",
   "patch": null,
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "GTA TikTok outperforms Balkan2 with a 575 median across 25 posts versus 309 over 15 posts."
-  }
+  },
+  "done_at": 1798309789
  },
  {
   "id": "res1898715241",
@@ -464,12 +465,13 @@
   "title": "Restock yugo_reality queue with Supertalent and Pink highlights",
   "why": "yugo_reality generated 8,579 views on its best post but currently has 0 waiting clips.",
   "patch": null,
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "low",
    "note": "Queue is at 0 and caused 3 failed posts, though data is thin at 8 total posts."
-  }
+  },
+  "done_at": 1798309789
  },
  {
   "id": "des1934570460",
