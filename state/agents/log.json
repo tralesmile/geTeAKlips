@@ -1528,5 +1528,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "186k views in 7 days; focus on restocking empty queues and pushing Mire/Ljatif drama."
+ },
+ {
+  "at": 1798276131,
+  "agent": "ops",
+  "kind": "start",
+  "text": "check: Investigate yugo_reality queue and fix download errors causing missed slots."
  }
 ]

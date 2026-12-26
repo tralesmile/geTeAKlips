@@ -12,10 +12,10 @@
   },
   "ops": {
    "runs": 9,
-   "state": "done",
-   "task": "Fix the JSON parse error in clips/genije, resolve yt-dlp timeout for kaicenat, and restock the empty yugo_reality clip queue.",
+   "state": "working",
+   "task": "Investigate yugo_reality queue and fix download errors causing missed slots.",
    "job": "check",
-   "started_at": 1798189730,
+   "started_at": 1798276131,
    "finished_at": 1798189757,
    "last_ok": 1798189757,
    "summary": "3 errors in 24h: JSON parse crash on Genije, 8 min yt-dlp timeout on Kai Cenat, and yugo_reality queue is empty."
@@ -109,8 +109,8 @@
    "summary": "checked 2 suggestion(s) and 6 idea(s): 2 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798272639,
+ "current": "ops",
+ "updated": 1798276131,
  "done_today": {
   "2026-12-26": [
    "orchestrator/plan",
