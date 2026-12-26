@@ -81,5 +81,160 @@
   "at": 1798276222,
   "task": "Compare TikTok vs Instagram performance on Mire and Ljatif clips.",
   "new_proposals": 0
+ },
+ "creator": {
+  "summary": "Priređeni su novi hookovi za Mire i Ljatif drame i ideje za formate.",
+  "trends": [
+   {
+    "trend": "nikola jokić",
+    "region": "RS",
+    "fits_account": "tips",
+    "how": "Iskoristiti trend oko Jokića za sportske tipove na Instagramu."
+   },
+   {
+    "trend": "автомобил",
+    "region": "MK",
+    "fits_account": "carczarr_auto",
+    "how": "Tematska priča o automobilima za Balkan publiku."
+   },
+   {
+    "trend": "kazna",
+    "region": "HR",
+    "fits_account": "balkan2",
+    "how": "Dramatične situacije u strimovima koje privlače TikTok publiku."
+   }
+  ],
+  "ideas": [
+   {
+    "type": "hook",
+    "clip": "20261226004113_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
+    "account": "delic",
+    "format": "clip",
+    "title": "Delić poludeo na reakciju Marka Jacka u meču",
+    "hook": "Delić poludeo: Ustaj, džeče!",
+    "old_hook": "Delić poludeo zbog Marka Jacka",
+    "why": "Zasniva se direktno na onome što Delić viče u klipu.",
+    "id": "i17982762340",
+    "at": 1798276234,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "hook",
+    "clip": "20261225223149_00_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+    "account": "lux27",
+    "format": "clip",
+    "title": "Lux brutalno o Marku Jacku i Baki Prasetu",
+    "hook": "Lux27: Marko Jack je najveće smeće",
+    "old_hook": "Zašto je Lux napao Marka Jacka?",
+    "why": "Prati tačnu izjavu iz samog klipa bez izmišljanja.",
+    "id": "i17982762341",
+    "at": 1798276234,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "hook",
+    "clip": "20261225223149_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+    "account": "lux27",
+    "format": "clip",
+    "title": "Lux otkrio plan: Poklanja stan u Dubaiju pratocima!",
+    "hook": "Lux poklanja stan u Dubaiju",
+    "old_hook": "Lux poklanja stan u Dubaiju",
+    "why": "Citat direktno iz Luxove najave u klipu.",
+    "id": "i17982762342",
+    "at": 1798276234,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "yugo_toons",
+    "format": "toon",
+    "title": "Komšiluk i računi",
+    "hook": "Kad komšija traži pozajmicu pred slavu",
+    "script": "['Komšija zvoni na vrata u 8 ujutru', 'Traži 50 evra do prvog', 'Kaže vratiće čim prođe rođendan', 'Ti zatvaraš vrata bez reči']",
+    "why": "Balkanska publika obožava humor vezan za svakodnevne komšijske odnose.",
+    "id": "i17982762343",
+    "at": 1798276234,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "carczarr_story",
+    "format": "chat",
+    "title": "Porodična grupa",
+    "hook": "Mama napravila grupu za doček",
+    "script": "['Mama dodala sve u grupu Nova Godina', 'Tetka pita ko pravi sarmu', 'Ujak šalje sliku pečenja', 'Tata napušta grupu']",
+    "why": "Porodične Viber grupe imaju visoko zadržavanje i completion rate.",
+    "id": "i17982762344",
+    "at": 1798276234,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "maligangster",
+    "format": "meme",
+    "title": "Rijaliti reakcije",
+    "hook": "Kad žiri kaže ne može",
+    "script": "['Takmičar peva iz petnih žila', 'Žiri pritisnuo crveno', 'Kad pitaš zašto bre', 'Oni kažu idi vežbaj']",
+    "why": "Pinkove Zvezde i rijaliti sadržaji najbolje prolaze na ovom nalogu.",
+    "id": "i17982762345",
+    "at": 1798276234,
+    "by": "creator",
+    "status": "checking"
+   }
+  ],
+  "dropped": 0,
+  "google_trends": {
+   "RS": [
+    "lebron james (500+)",
+    "наир тикнизјан (200+)",
+    "nikola jokić (500+)",
+    "millennium team (200+)",
+    "русија (200+)",
+    "јан облак (1000+)",
+    "александар вучић (5000+)",
+    "wetter (100+)",
+    "алта банка (1000+)",
+    "warriors vs nuggets (2000+)"
+   ],
+   "MK": [
+    "lakers vs 76ers (200+)",
+    "ученик (500+)",
+    "автомобил (200+)"
+   ],
+   "HR": [
+    "mirjana hrga (200+)",
+    "trener (200+)",
+    "nesreća (1000+)",
+    "jakov milatović (200+)",
+    "glas istre (100+)",
+    "potres rumunjska (1000+)",
+    "wetter (100+)",
+    "kazna (1000+)",
+    "skijanje (500+)",
+    "poplava (2000+)"
+   ],
+   "US": [
+    "clavicular (200+)",
+    "artificial intelligence (100+)",
+    "ascendia online codes (100+)",
+    "x-men (100+)",
+    "sa vs eng (2000+)",
+    "noah jupe (200+)",
+    "the rookie (200+)",
+    "911 (200+)",
+    "seattle mariners (200+)",
+    "kick (2000+)"
+   ]
+  },
+  "agent": "creator",
+  "job": "create",
+  "at": 1798276234,
+  "task": "Write Serbian latinica hooks for upcoming Mire and Ljatif drama clips.",
+  "new_proposals": 0
  }
 }

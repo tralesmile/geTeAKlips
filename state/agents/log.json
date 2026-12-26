@@ -1564,5 +1564,11 @@
   "agent": "creator",
   "kind": "start",
   "text": "create: Write Serbian latinica hooks for upcoming Mire and Ljatif drama clips."
+ },
+ {
+  "at": 1798276234,
+  "agent": "creator",
+  "kind": "done",
+  "text": "Priređeni su novi hookovi za Mire i Ljatif drame i ideje za formate."
  }
 ]
