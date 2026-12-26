@@ -1,5 +1,5 @@
 {
- "updated": 1798287513,
+ "updated": 1798290817,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1073,6 +1073,64 @@
    "duration": 55,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261226122417_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226122417_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226122417_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
+   "made_at": 1798288915,
+   "hook": "Zašto je Mire počeo da vrišti",
+   "title": "Mire ugledao ogromnog medveda u igrici Ranch Simulator",
+   "caption": "Mire se potpuno šokirao kada je ugledao ogromnog medveda usred šume u igrici Ranch Simulator. Da li biste pobegli?",
+   "layout": "split",
+   "duration": null,
+   "said": "jebe. Uzima mesto, uzima mesto. Četiri mesta, kurac, nemojte je jebati. Šta, ti isti kurac ko Jelena. Od medveda. To, to. Medpete je jelan.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Četri → Četiri",
+     "mesa, → mesta",
+     "nemojem → nemojte",
+     "jelana. → Jelena",
+     "međeta. → medveda",
+     "Međete → Medpete"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226122417_01_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226122417_01_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226122417_01_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
+   "made_at": 1798289265,
+   "hook": "Mire doživeo slom usred strima",
+   "title": "Mire izgubio živce u igrici Ranch Simulator",
+   "caption": "Mire je potpuno pobesneo kada je video razbacana drva na sve strane u Ranch Simulatoru. Ko je ovde u pravu?",
+   "layout": "split",
+   "duration": null,
+   "said": "kao, za štalu, razumeš? Ne razumem, ovo je katastrofa, Koji deo ne razumeš? Ovo je ludak iz luatnice uradio što ste u vas stricu uradio. Šarmana, evo me teram ti, Bonsek, gde ćeš? Hoćeš tu da stojiš ti, hoćeš na kamare, gde ćeš ga? Stoj, čekaj, mora da se pokupi, aj, izlazi iz kola, kupi ova drva. Čekaj.",
+   "check": {
+    "ai": true,
+    "fixed": 7,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "kakošinja, → kao",
+     "dio → deo",
+     "ludice → luatnice",
+     "Sarmana, → Šarmana",
+     "gdje → gde",
+     "gdje → gde"
+    ],
+    "rejected": null
+   }
   }
  ]
 }
