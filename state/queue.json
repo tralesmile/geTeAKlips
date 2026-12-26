@@ -1,5 +1,5 @@
 {
- "updated": 1798240197,
+ "updated": 1798245174,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -180,55 +180,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261224114526_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224114526_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224114526_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
-   "made_at": 1798113370,
-   "hook": "Tutz traži sliku njenog novog dečka",
-   "title": "Tutz ocenjuje dečka od gledateljke uživo u programu",
-   "caption": "Tutz zahteva od gledateljke da pošalje sliku svog dečka kako bi lično procenio da li je lepši od njega. Da li biste dali Tutz-u da vas proceni?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224114526_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224114526_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224114526_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
-   "made_at": 1798113546,
-   "hook": "Da li se gledateljka stvarno udala?",
-   "title": "Tutz ne može da veruje kakve vesti stižu iz chata",
-   "caption": "Tutz je ostao zatečen kada je u chatu pročitao vesti da se gledateljka udala i da ima dečka. Kako biste vi reagovali na ove vesti?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [
-     "hook"
-    ],
-    "examples": [
-     "pavetka. → pamet, pamet.",
-     "kuć. → kuću."
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261224123750_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.mp4",
@@ -1436,6 +1387,31 @@
    "duration": 29,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261226001801_00_kaicenat_clip337080511_10.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226001801_00_kaicenat_clip337080511_10.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226001801_00_kaicenat_clip337080511_10.mp4",
+   "made_at": 1798244842,
+   "hook": "Why did Kai Cenat ignore this warning",
+   "title": "Kai Cenat Reads Warning Note After Cannon Blast",
+   "caption": "Kai Cenat reads a crazy warning note after the cannon explodes live on stream. What would you do in this situation?",
+   "layout": "irl",
+   "duration": null,
+   "said": "It says hold the Christmas button for color lighting Important, do not hold for more than 10 seconds or the cannon will self -destruct. Nigga!",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "lightning → lighting",
+     "NIGO! → Nigga!"
+    ],
+    "rejected": null
+   }
   }
  ]
 }
