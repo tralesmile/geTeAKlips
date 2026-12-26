@@ -4,11 +4,12 @@ name: Cartoon dubs (Biciklom YouTube)
 # streamer "crtaci"; the biciklom_crtaci slot posts them. Only clips that pass the funny + Serbian + sync checks.
 on:
   schedule:
-    - cron: "23 3 * * *"        # 04:23 Skopje
+    - cron: "23 3 * * *"        # 04:23 Skopje: top up the queue
+    - cron: "37 18 * * 0"       # Sunday 19:37 Skopje: this week's dubs as one longer YouTube video
   workflow_dispatch:
     inputs:
       mode:
-        description: "queue (top up) or promote (approved files from a branch)"
+        description: "queue (top up), weekly (Sunday video) or promote (approved files from a branch)"
         default: "queue"
       branch:
         description: "for promote: branch holding the approved mp4 + json"
@@ -40,7 +41,7 @@ jobs:
         if: inputs.mode == 'promote'
         run: git fetch origin ${{ inputs.branch }} && git worktree add /tmp/approved FETCH_HEAD
       - name: Voice remover (Demucs, CPU)
-        if: inputs.mode != 'promote'
+        if: inputs.mode != 'promote' && inputs.mode != 'weekly' && github.event.schedule != '37 18 * * 0'
         run: |
           pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
           pip install demucs soundfile
@@ -58,9 +59,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           COUNT: ${{ inputs.count || '2' }}
+          UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+          MODE: ${{ inputs.mode || (github.event.schedule == '37 18 * * 0' && 'weekly') || 'queue' }}
         timeout-minutes: 140
         run: |
-          if [ "${{ inputs.mode }}" = "promote" ]; then python -m clipper.dub promote /tmp/approved; else python -m clipper.dub queue; fi
+          if [ "$MODE" = "promote" ]; then python -m clipper.dub promote /tmp/approved; else python -m clipper.dub "$MODE"; fi
       - name: Save progress
         if: always()
         run: |

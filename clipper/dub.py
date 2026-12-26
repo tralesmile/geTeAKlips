@@ -235,7 +235,7 @@ VIDI (pokreti, udarci, izrazi lica), jer je najsmešnije kad nova priča savrše
 Dobar humor ovde: svakodnevne balkanske situacije koje je svako doživeo — porodica, komšije, muž i žena, svekrva,
 novac, šalter, majstori, dijaspora, kafana, slava. Primeri situacija (ne moraš njih, ali u tom duhu):
 {examples}
-Bez politike, bez vređanja naroda i vere, bez prostih reči.
+{season}{learn}Bez politike, bez vređanja naroda i vere, bez prostih reči.
 
 Odgovori SAMO JSON: {{"ideas": [{{"idea": "priča u 1-2 rečenice", "punchline": "poenta na kraju (obrt)",
 "why_fits": "kako se slaže sa slikom"}}]}}"""
@@ -297,11 +297,46 @@ def who_text(scene, pieces):
                      for i, (s, e, _) in enumerate(pieces))
 
 
+SEASONS = [((12, 15), (12, 31), "Nova godina se bliži: novogodišnja kupovina, slavlje, petarde, dočeci, odluke za novu godinu."),
+           ((1, 1), (1, 14), "Praznici: Božić (7. januar), Badnje veče, česnica, srpska Nova godina, prejedanje."),
+           ((2, 1), (2, 20), "Zima: grejanje, računi, sneg, Dan zaljubljenih se bliži."),
+           ((3, 1), (3, 10), "Osmi mart: muškarci kupuju cveće u poslednjem trenutku."),
+           ((6, 15), (8, 31), "Leto: more u Grčkoj/Crnoj Gori, gužve na granici, dijaspora dolazi kući, svadbe."),
+           ((9, 1), (9, 20), "Početak škole: knjige, roditeljski sastanak, kraj odmora."),
+           ((10, 15), (11, 30), "Jesen: zimnica, ajvar, slave, grejna sezona.")]
+
+
+def season():
+    import datetime
+    d = datetime.date.today()
+    for a, b, text in SEASONS:
+        if (d.month, d.day) >= a and (d.month, d.day) <= b:
+            return f"Aktuelno sada (iskoristi ako se uklapa, to diže preglede): {text}\n"
+    return ""
+
+
+def learned():
+    """Our own results: which dub titles got the most and the fewest views (learn what works)."""
+    try:
+        stats = json.loads((ROOT / "state" / "stats.json").read_text()).get("posts", [])
+        rows = [(sum((v or {}).get("views") or 0 for v in (p.get("per_platform") or {}).values()), p.get("title"))
+                for p in stats if p.get("streamer") == NAME and time.time() - p.get("posted_at", 0) > 2 * 86400]
+        rows = sorted(r for r in rows if r[1])
+        if len(rows) < 4:
+            return ""
+        top = "; ".join(f"{t} ({v})" for v, t in rows[-3:][::-1])
+        low = "; ".join(f"{t} ({v})" for v, t in rows[:3])
+        return f"Naši rezultati — NAJGLEDANIJE: {top}. NAJSLABIJE: {low}. Piši više u stilu najgledanijih.\n"
+    except Exception:
+        return ""
+
+
 def ideas(cfg, title, year, scene, pieces):
     beats = "; ".join(f"{b.get('t')}s {b.get('what')}" for b in scene.get("beats", []))
     ex = "\n".join("- " + p for p in random.sample(bank(), min(14, len(bank()))))
     got = ask(cfg, IDEAS.format(title=title, year=year, d=pieces[-1][1], scene=scene.get("scene", ""),
-                                who=who_text(scene, pieces), beats=beats, examples=ex), 4000).get("ideas", [])
+                                who=who_text(scene, pieces), beats=beats, examples=ex, season=season(),
+                                learn=learned()), 4000).get("ideas", [])
     if not got:
         raise RuntimeError("no story ideas")
     listing = "\n".join(f"{i}: {x.get('idea')} POENTA: {x.get('punchline')}" for i, x in enumerate(got))
@@ -390,12 +425,22 @@ def kind(v):
     return "child" if "child" in v or "kid" in v else "female" if v.startswith(("w", "f")) else "male"
 
 
-def cast(characters, narrator):
-    pool = {k: v[:] for k, v in VOICES.items()}
+def cast(characters, narrator, fixed=None):
+    """One voice per character. Known characters always get THEIR voice (config cartoon_dubs.voices), so
+    Popaj sounds the same in every episode; others get a free voice of the right kind."""
+    fixed = {k.lower(): v for k, v in (fixed or {}).items()}
     out = {"N": NARRATOR["female" if kind(narrator) == "female" else "male"]}
     for c in characters:
+        name = str(c.get("name") or "").lower()
+        hit = next((v for k, v in fixed.items() if k in name), None)
+        if hit and hit not in out.values():
+            out[c["id"]] = hit
+    for c in characters:
+        if c["id"] in out:
+            continue
         g = "child" if c.get("age") == "kid" else kind(c.get("voice"))
-        free = [v for v in pool[g] if v not in out.values()]
+        free = [v for v in VOICES[g] if v not in out.values() and v not in fixed.values()]
+        free = free or [v for v in VOICES[g] if v not in out.values()]
         out[c["id"]] = free[0] if free else random.choice(VOICES[g])
     return out
 
@@ -479,8 +524,9 @@ def render(clip, dur, placed, script, colour, names, credit, out, folder):
             f"Style: Hook,{FONT},62,&H00101010,&H00101010,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,18,0,8,70,70,0,1\n"
             f"Style: Credit,{FONT},30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,3,0,2,40,40,"
             "70,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
-    ev = [f"Dialogue: 2,{ass_time(0)},{ass_time(3.2)},Hook,,0,0,0,,{{\\pos(540,250)\\an8}}{ass_text(script['hook'])}",
-          f"Dialogue: 1,{ass_time(0)},{ass_time(dur)},Credit,,0,0,0,,{ass_text(credit)}"]
+    # no credit / "AI" line on the picture (owner, 26 Dec): the credit and AI note are in the description,
+    # and the platform AI label is set on upload
+    ev = [f"Dialogue: 2,{ass_time(0)},{ass_time(3.2)},Hook,,0,0,0,,{{\\pos(540,250)\\an8}}{ass_text(script['hook'])}"]
     for p in placed:
         c = colour.get(p["speaker"], "&H00FFFFFF")
         who = names.get(p["speaker"], "")
@@ -573,7 +619,7 @@ def make_one(cfg, item, folder, used):
     _, start, end, clip, pieces, scene = best
     script, sl = write(cfg, title, year, scene, pieces, dcfg.get("personas", ""))
     lines = {int(l.get("slot", i)): l for i, l in enumerate(script.get("lines", [])) if l.get("text")}
-    voices = cast(scene.get("characters", []), scene.get("narrator_voice"))
+    voices = cast(scene.get("characters", []), scene.get("narrator_voice"), dcfg.get("voices"))
     colour = {c["id"]: COLOURS[i % len(COLOURS)] for i, c in enumerate(scene.get("characters", []))}
     names, placed = {"N": "", "S": ""}, []
     for x in sl:
@@ -608,6 +654,16 @@ def make_one(cfg, item, folder, used):
                  "seconds": round(dur, 1), "scene": scene, "script": script, "voices": voices, "ok": bool(ok)}
 
 
+def next_episode():
+    try:
+        d = json.loads(STATE.read_text())
+    except (OSError, ValueError):
+        d = {}
+    d["episode"] = int(d.get("episode", 3)) + 1        # the first 3 (26 Dec) were posted without numbers
+    STATE.write_text(json.dumps(d, indent=1))
+    return d["episode"]
+
+
 def load_used():
     try:
         return set(json.loads(STATE.read_text()).get("used", []))
@@ -616,7 +672,12 @@ def load_used():
 
 
 def save_used(used):
-    STATE.write_text(json.dumps({"used": sorted(used)}, indent=1))
+    try:
+        d = json.loads(STATE.read_text())
+    except (OSError, ValueError):
+        d = {}
+    d["used"] = sorted(used)
+    STATE.write_text(json.dumps(d, indent=1))
 
 
 def produce(want, keep_fail=False, each=None):
@@ -662,8 +723,11 @@ def samples():
 def queue_meta(cfg, meta):
     s = meta["script"]
     tags = (cfg.get("cartoon_dubs") or {}).get("hashtags", "#crtani #smesno #balkan #sinhronizacija #shorts")
+    ep = next_episode()
+    title = re.sub(r"\s*#\d+\s*$", "", s.get("title") or s.get("hook", "")).strip()
     return {"streamer": NAME, "credit": f"{meta['cartoon']} ({meta['year']}), javno vlasništvo",
-            "hook": s.get("hook", ""), "title": s.get("title") or s.get("hook", ""),
+            "hook": s.get("hook", ""), "title": f"{title} | Crtani #{ep}"[:90], "episode": ep,
+            "media_type": "REELS",
             "caption": f"{s.get('description', '')} Glasovi su AI.".strip(), "tags": tags,
             "comment": "Koji lik je najsmešniji? 😂 Piši u komentar koji crtać da sledeći sinhronizujemo!",
             "category": "23", "ai_generated": True, "notify": False, "layout": "wide", "cover_ms": 1500,
@@ -707,6 +771,69 @@ def promote(folder):
         print(f"[dub] promoted {mp4.name} -> {base}")
 
 
+def weekly():
+    """Sunday: this week's dubs as one longer YouTube video on Biciklom (owner, 26 Dec)."""
+    import uuid
+    from .compile import POSTED, assets, stamp_of
+    try:
+        d = json.loads(STATE.read_text())
+    except (OSError, ValueError):
+        d = {}
+    week = time.strftime("%Y-%W")
+    if d.get("weekly") == week and os.environ.get("FORCE") != "1":
+        print("[dub weekly] already done this week")
+        return
+    got = {a["name"] for a in assets()}
+    names = sorted(n for n in got if n.endswith(".mp4") and clip_streamer(n) == NAME
+                   and time.time() - stamp_of(n) < 7.5 * 86400 and n[:-4] + ".json" in got)
+    if len(names) < 3:
+        print(f"[dub weekly] only {len(names)} dubs this week; skipping")
+        return
+    folder = WORK / "weekly"
+    folder.mkdir(parents=True, exist_ok=True)
+    metas = []
+    for n in names:
+        for f in (n, n[:-4] + ".json"):
+            run(["gh", "release", "download", POSTED, "-R", REPO, "-p", f, "-D", folder, "--clobber"])
+        metas.append(json.loads((folder / (n[:-4] + ".json")).read_text(encoding="utf-8")))
+    out = folder / f"crtani_nedelje_{week}.mp4"
+    cmd = ["ffmpeg", "-y", "-v", "error"]
+    for n in names:
+        cmd += ["-i", folder / n]
+    parts = "".join(f"[{i}:v]scale=1080:1920,fps=30,setsar=1[v{i}];[{i}:a]aresample=44100[a{i}];"
+                    for i in range(len(names)))
+    cmd += ["-filter_complex", parts + "".join(f"[v{i}][a{i}]" for i in range(len(names))) +
+            f"concat=n={len(names)}:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
+            "-preset", "veryfast", "-crf", "22", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
+    run(cmd, timeout=1800)
+    title = "Najsmešniji crtani nedelje 😂 Popaj, Badža i ekipa na srpskom"
+    lines = "\n".join(f"• {m.get('title')}" for m in metas)
+    credits = "; ".join(sorted({m.get("credit", "") for m in metas}))
+    desc = (f"Sve smešne sinhronizacije ove nedelje u jednom videu:\n{lines}\n\nCrtani: {credits}. "
+            f"Glasovi su AI.\n#crtani #smesno #balkan #sinhronizacija #popaj")
+    if os.environ.get("DRY_RUN") == "1":
+        print(f"[dub weekly] dry run: {out.name}, {len(names)} dubs")
+        return
+    with open(out, "rb") as f:
+        r = requests.post("https://api.upload-post.com/api/upload",
+                          headers={"Authorization": f"Apikey {os.environ['UPLOAD_POST_API_KEY']}",
+                                   "Idempotency-Key": str(uuid.uuid5(uuid.NAMESPACE_URL, f"dub-weekly-{week}"))},
+                          data=[("user", "dom"), ("platform[]", "youtube"), ("title", title),
+                                ("youtube_title", title), ("youtube_description", desc[:4900]),
+                                ("privacyStatus", "public"), ("categoryId", "23"), ("thumb_offset", "1500"),
+                                ("is_ai_generated", "true")],
+                          files={"video": (out.name, f, "video/mp4")}, timeout=1200)
+    print(f"[dub weekly] {r.status_code} {r.text[:300]}")
+    if r.status_code < 300:
+        from .post import log_post
+        log_post(out.name, {"streamer": "crtaci-weekly", "title": title, "hook": title, "layout": "weekly"},
+                 r, ["youtube"])
+        d["weekly"] = week
+        STATE.write_text(json.dumps(d, indent=1))
+    else:
+        log_error("cartoon-dubs", f"weekly video upload failed: {r.text[:200]}")
+
+
 def profile_check():
     """Which platforms are connected on each Upload-Post profile (names only, no secrets)."""
     key = os.environ.get("UPLOAD_POST_API_KEY")
@@ -727,6 +854,8 @@ if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "samples"
     if mode == "queue":
         queue()
+    elif mode == "weekly":
+        weekly()
     elif mode == "promote":
         promote(sys.argv[2])
     else:

@@ -354,6 +354,7 @@ posting:
       platforms: [youtube]
       times: ["17:07"]
       approval: auto
+      mirror: {profile: tips, platforms: [instagram], name: yugoslovenko_crtani}   # 26 Dec (owner): same dub to yugoslovenko IG
     dom:                           # Biciklom: Dom + Clix (83% US viewers)
       # (Lacy removed 2 Dec: his clips got 2-5 views here; TikTok hid them)
       platforms: [tiktok]          # YouTube gets the daily Top 3 instead
@@ -365,6 +366,19 @@ posting:
 # Scooby-Doo or anything still owned. Samples first (workflow dub-samples.yml); not posted yet.
 cartoon_dubs:
   queue_target: 4            # dubs.yml tops the queue up to this many (streamer name "crtaci")
+  voices:                    # 26 Dec (owner): the same character always has the same voice
+    popeye: Fenrir
+    popaj: Fenrir
+    bluto: Algenib
+    sindbad: Algenib
+    badža: Algenib
+    olive: Kore
+    olivija: Kore
+    superman: Orus
+    clark: Orus
+    lois: Leda
+    casper: Puck
+    bugs: Iapetus
   hashtags: "#crtani #smesno #balkan #sinhronizacija #popaj #shorts"
   personas: >-
     Popaj (mornar, jak, spanać, sve rešava pesnicom, ponaša se kao ujak iz Bosne);

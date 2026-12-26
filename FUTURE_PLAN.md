@@ -113,7 +113,7 @@ suggests the step, the owner approves it in Clip Studio.
 | MaliGangster TikTok | `maligangster` | Pinkove Zvezde |
 | Reality YouTube | `yugo_reality` | reality clips |
 | Biciklom TikTok | `dom` | Dom + Clix |
-| Biciklom YouTube | `biciklom_crtaci` | Serbian funny dubs of public-domain cartoons (ORIGINAL, 26 Dec) |
+| Biciklom YouTube | `biciklom_crtaci` | Serbian funny dubs of public-domain cartoons (ORIGINAL, 26 Dec), copy to yugoslovenko IG, weekly compilation |
 
 What makes it messy: @marlog2 and carczarr TikTok both post the **same streamers** (same niche on two accounts);
 carczarr is clips on TikTok but stories/cars on Instagram; the Upload-Post profile names (`tips`, `gta`, `default`)
