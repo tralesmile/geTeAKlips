@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 13,
-   "state": "done",
-   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
-   "job": "brief",
-   "started_at": 1798196945,
+   "state": "working",
+   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+   "job": "plan",
+   "started_at": 1798272565,
    "finished_at": 1798197035,
    "last_ok": 1798197035,
    "summary": "Total 160,985 views across 185 posts in 7 days; GTA drama clips lead performance with a 596 view median."
@@ -109,8 +109,8 @@
    "summary": "checked 2 suggestion(s) and 6 idea(s): 2 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798272563,
+ "current": "orchestrator",
+ "updated": 1798272565,
  "done_today": {
   "2026-12-26": [
    "reporter/snapshot"
