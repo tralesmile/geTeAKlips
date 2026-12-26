@@ -166,6 +166,8 @@ Pravila:
   naroda ili vere. Kratke rečenice. Bez engleskih reči osim ako su deo šale.
 - Emocija za svaku repliku (ljut, uplašen, tužan, oduševljen, zbunjen, ponosan, panika, šapuće, plače od smeha).
 - Najviše reči po mestu je dato u zagradi; bolje manje nego više.
+- Imena: koristi imena iz naše stare sinhronizacije (Popaj, Olivija, Badža) ili date balkanske uloge.
+- Svaka replika MORA da stane u svoje mesto: broj reči NIKAD preko datog maksimuma (inače kasni za ustima).
 - hook: tekst na vrhu ekrana prve 3 sekunde, max 6 reči, da niko ne skroluje dalje.
 {feedback}
 Odgovori SAMO JSON:
@@ -192,6 +194,7 @@ def write(cfg, title, year, scene, pieces, personas):
     slots = "\n".join(f"{i}: govori {who.get(i, {}).get('speaker', '?')}, {e - s:.1f} s "
                       f"(max {max(2, int((e - s) * 2.4))} reči), radi: {who.get(i, {}).get('action', '')}"
                       for i, (s, e, _) in enumerate(pieces))
+    limit = {i: max(2, int((e - s) * 2.4)) for i, (s, e, _) in enumerate(pieces)}
     feedback, best, tries = "", None, []
     for attempt in range(3):
         script = jtext(complete(cfg, WRITE.format(title=title, year=year, scene=scene.get("scene", ""), chars=chars,
@@ -202,6 +205,12 @@ def write(cfg, title, year, scene, pieces, personas):
         grade = jtext(complete(cfg, JUDGE.format(d=pieces[-1][1], scene=scene.get("scene", ""), lines=lines),
                                max_tokens=1500))
         f, s = int(grade.get("funny") or 0), int(grade.get("serbian") or 0)
+        long = [f"replika {l.get('slot')} ima {len(str(l.get('text')).split())} reči, a sme {limit[int(l.get('slot', 0))]}"
+                for l in script.get("lines", []) if int(l.get("slot", 0)) in limit
+                and len(str(l.get("text")).split()) > limit[int(l.get("slot", 0))] + 2]
+        if long:      # too long = can't be spoken in time = out of sync: always a failed try
+            f = min(f, 6)
+            grade["problems"] = "PREDUGAČKE REPLIKE: " + "; ".join(long) + ". " + str(grade.get("problems") or "")
         tries.append({"funny": f, "serbian": s, "problems": grade.get("problems")})
         print(f"[dub] try {attempt + 1}: funny {f}/10, serbian {s}/10: {str(grade.get('problems'))[:300]}")
         if best is None or f + s > best[0]:
@@ -211,6 +220,7 @@ def write(cfg, title, year, scene, pieces, personas):
         feedback = (f"\nPRETHODNA VERZIJA JE ODBIJENA (smešno {f}/10, srpski {s}/10). Urednik kaže: "
                     f"{grade.get('problems')}\nNapiši potpuno bolju verziju.\n")
     script = best[1]
+    script["passed"] = any(t["funny"] >= 7 and t["serbian"] >= 8 for t in tries)
     script = captions.proofread_json(script, cfg, "sr", context=f"smešna sinhronizacija crtaća {title}")
     script["checks"] = tries
     return script
@@ -345,7 +355,7 @@ def make_one(cfg, item, folder, used):
         if not line:
             continue
         who = line.get("speaker") or "A"
-        names.setdefault(who, (line.get("role") or who).split(",")[0][:22])
+        names.setdefault(who, re.sub(r"\s*\(.*", "", (line.get("role") or who)).split(",")[0].strip()[:20])
         f = folder / f"l{i}.mp3"
         d = say(line, voices.get(who, VOICES["male"][0]), line.get("role") or "lik iz crtaća", f)
         slot = max(e - s, 0.8)
@@ -379,6 +389,9 @@ def samples():
             out, meta = make_one(cfg, item, folder, used)
         except Exception as e:
             print(f"[dub] {item['title']}: failed: {e}")
+            continue
+        if not meta["script"].get("passed"):
+            print(f"[dub] {item['title']}: not funny enough after 3 tries, not used: {meta['script'].get('checks')}")
             continue
         k = len(made) // 2 + 1
         mp4, js = WORK / f"crtac_{k}.mp4", WORK / f"crtac_{k}.json"

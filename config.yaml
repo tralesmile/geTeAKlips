@@ -360,14 +360,13 @@ posting:
 cartoon_dubs:
   account: {upload_user: dom, platforms: [youtube]}   # Biciklom YouTube, once the owner approves the samples
   personas: >-
-    Popaj = Ujka Pepi (mornar iz Bosne, jak, voli spanać i kafu, sve rešava pesnicom);
-    Bluto = Komšija Brus (bahat komšija, parkira na tuđe mesto, hvali se Nemačkom);
-    Olivija = Olja (Pepijeva verenica, nervozna, stalno zove mamu);
-    Supermen = Mile Leteći (čovek koji sve popravi, ali kasni jer čeka autobus);
-    Kasper = Duh Kasper (dobri duh koji plaća račune za struju); ostali = svekrva, deda, taksista, kafedžija
+    Popaj (mornar, jak, spanać, sve rešava pesnicom, ponaša se kao ujak iz Bosne);
+    Badža (Bluto: bahat komšija, parkira na tuđe mesto, hvali se Nemačkom i Pasatom);
+    Olivija (Popajeva devojka, nervozna, stalno zove mamu); Supermen (sve popravi, ali kasni jer čeka autobus);
+    Kasper (dobri duh koji plaća tuđe račune za struju); ostali = svekrva, deda, taksista, kafedžija, šef
   cartoons:
     - {title: "Popeye the Sailor Meets Sindbad the Sailor", year: 1936, sample: true}
-    - {title: "Popeye the Sailor Meets Ali Baba's Forty Thieves", year: 1937, search: "Popeye Ali Baba Forty Thieves", sample: true}
+    - {title: "Popeye the Sailor Meets Ali Baba's Forty Thieves", year: 1937, search: "Popeye Ali Baba", sample: true}
     - {title: "Aladdin and His Wonderful Lamp", year: 1939, search: "Popeye Aladdin Wonderful Lamp"}
     - {title: "Parlez Vous Woo", year: 1956, search: "Popeye Parlez Vous Woo", sample: true}
     - {title: "Out to Punch", year: 1956, search: "Popeye Out to Punch", sample: true}
