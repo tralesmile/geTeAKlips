@@ -354,6 +354,33 @@ posting:
       # US prime time: 1pm-9pm New York (Skopje = New York + 6 h)
       times: ["21:07", "01:07"]   # Dom only, 2/day (3pm & 7pm New York; 00:07 was weak)
 
+# Funny Serbian dubs of old PUBLIC-DOMAIN cartoons for Biciklom YouTube (owner, 26 Dec 2026; clipper/dub.py).
+# Only cartoons on the US public-domain lists (copyright not renewed / expired). NEVER Tom & Jerry,
+# Scooby-Doo or anything still owned. Samples first (workflow dub-samples.yml); not posted yet.
+cartoon_dubs:
+  account: {upload_user: dom, platforms: [youtube]}   # Biciklom YouTube, once the owner approves the samples
+  personas: >-
+    Popaj = Ujka Pepi (mornar iz Bosne, jak, voli spanać i kafu, sve rešava pesnicom);
+    Bluto = Komšija Brus (bahat komšija, parkira na tuđe mesto, hvali se Nemačkom);
+    Olivija = Olja (Pepijeva verenica, nervozna, stalno zove mamu);
+    Supermen = Mile Leteći (čovek koji sve popravi, ali kasni jer čeka autobus);
+    Kasper = Duh Kasper (dobri duh koji plaća račune za struju); ostali = svekrva, deda, taksista, kafedžija
+  cartoons:
+    - {title: "Popeye the Sailor Meets Sindbad the Sailor", year: 1936, sample: true}
+    - {title: "Popeye the Sailor Meets Ali Baba's Forty Thieves", year: 1937, search: "Popeye Ali Baba Forty Thieves", sample: true}
+    - {title: "Aladdin and His Wonderful Lamp", year: 1939, search: "Popeye Aladdin Wonderful Lamp"}
+    - {title: "Parlez Vous Woo", year: 1956, search: "Popeye Parlez Vous Woo", sample: true}
+    - {title: "Out to Punch", year: 1956, search: "Popeye Out to Punch", sample: true}
+    - {title: "A Haul in One", year: 1956, search: "Popeye Haul in One"}
+    - {title: "Private Eye Popeye", year: 1954}
+    - {title: "Taxi-Turvy", year: 1954, search: "Popeye Taxi Turvy"}
+    - {title: "I Don't Scare", year: 1956, search: "Popeye Don't Scare"}
+    - {title: "Superman: The Mechanical Monsters", year: 1941, search: "Superman Mechanical Monsters"}
+    - {title: "Superman: Billion Dollar Limited", year: 1942, search: "Superman Billion Dollar Limited"}
+    - {title: "The Friendly Ghost", year: 1945, search: "Casper Friendly Ghost 1945"}
+    - {title: "Falling Hare", year: 1943, search: "Bugs Bunny Falling Hare", sample: true}
+    - {title: "Gulliver's Travels", year: 1939, search: "Gulliver's Travels 1939 Fleischer"}
+
 # Yugoslovenko meme page (profile "tips"): original memes about trending
 # reality-TV news. No TV footage is used; Claude writes the joke, we design it.
 memes:

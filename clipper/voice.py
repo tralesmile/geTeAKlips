@@ -49,12 +49,12 @@ STYLE = {
 }
 
 
-def gemini_speak(text, lang, out, voice_name=None):
+def gemini_speak(text, lang, out, voice_name=None, style=None):
     """Natural speech from Gemini TTS (uses the same free keys). Writes mp3, returns its path."""
     import base64
     from .llm import gemini_request
     voice_name = voice_name or random.choice(GEMINI_VOICES["male"])
-    body = {"contents": [{"parts": [{"text": f"{STYLE[lang]}\n\n{text}"}]}],
+    body = {"contents": [{"parts": [{"text": f"{style or STYLE[lang]}\n\n{text}"}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
                 "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice_name}}}}}
     last = ""
