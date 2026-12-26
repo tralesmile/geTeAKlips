@@ -1,5 +1,5 @@
 {
- "updated": 1798307121,
+ "updated": 1798309601,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -254,36 +254,6 @@
      "Nemo, → Nemoj",
      "močiš → mokriš",
      "moči! → mokri!"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261225074952_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225074952_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "made_at": 1798185702,
-   "hook": "Zašto se Baka i Marko ovako smeju",
-   "title": "Baka Prase i Marko Jack zapalili strim",
-   "caption": "Baka Prase i Marko u svom prepoznatljivom stilu prave potpunu ludnicu na strimu. Koji momenat vam je najsmešniji?",
-   "layout": "wide",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 2,
-    "texts_fixed": [
-     "hook",
-     "title",
-     "caption"
-    ],
-    "examples": [
-     "zanimljen. → zanimljiv",
-     "pitan, → pitanje",
-     "mušiš? → pušiš?"
     ],
     "rejected": null
    }
@@ -688,35 +658,6 @@
    "duration": 29,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261225223149_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
-   "streamer": "lux27",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225223149_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225223149_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
-   "made_at": 1798238776,
-   "hook": "Lux poklanja stan u Dubaiju",
-   "title": "Lux otkrio plan: Poklanja stan u Dubaiju pratocima!",
-   "caption": "Lux najavljuje svoj najveći giveaway do sada i tvrdi da poklanja stan u Dubaiju. Da li mu verujete da će ovo ispuniti?",
-   "layout": "irl",
-   "duration": null,
-   "said": "Sreću da prije poklonimo stan u Dubaiju. Moj najveći projekat i od tad mi je nekako krenuo na izvor da je bio poklon stana na Zlatiboru. Napravio sam neku matematiku i mislim da mogu da izvučem jedno 80 -90 para za mali stan garsonjeru u Dubaiju od sponzora. Dopuniću ću ja ostalo i da poklonim.",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Sveću → Sreću",
-     "Dubaji. → Dubaiju",
-     "izbor → izvor",
-     "grsonjeru → garsonjeru",
-     "Dubaji → Dubaiju",
-     "Dopunit → Dopuniću"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261225225535_00_reality_7723344077550259495_29.mp4",
@@ -1399,6 +1340,70 @@
      "nasim → našem",
      "Ča → Šta",
      "ča → šta"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226181010_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "streamer": "stale",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226181010_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226181010_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "made_at": 1798308935,
+   "hook": "Stale poludeo zbog lažnog hajpa",
+   "title": "Stale poludeo na gosta usred lajva",
+   "caption": "Stale je skroz izgubio živce kad je gost počeo da lupa o sto zbog pregleda na strimu. Ko je ovde u pravu?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Jebem ti, ti jebem. Šta udaraš od sobu, bre, koji kurac? Pa pravimo hype. Kakav hype? Jebo te hype u dupe še. Jebo bi se za hype. Pa hoćeš hype ili da... Neću hype, bre. Da budemo chill.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 1,
+    "texts_fixed": [
+     "hook",
+     "caption"
+    ],
+    "examples": [
+     "sob, → sobu",
+     "koj → koji",
+     "Kaka → Kakav",
+     "dupu → dupe",
+     "loćeš → hoćeš"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226181010_01_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "streamer": "stale",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226181010_01_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226181010_01_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "made_at": 1798309539,
+   "hook": "Kako je Stale ovako ponizio gosta",
+   "title": "Stale brutalno izrešetao Marka Jacka u lajvu",
+   "caption": "Stale je bez filtera izrešetao Marka Jacka i nasmejao ceo lajv svojim forama. Da li je Marko zaslužio ovo?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Nego što mi ni naučiš? Ti si punjač, on je agregator. Ti si utičnica, on je utikač. A štvarno si mi slomio ruku šak. Ti si kip:, on je vršla. Sreća, pa nije pukla. i Magić na vlogu svima više više tebe. Šta, izgorio kad izgubio Delića, jer mu stršljen je lupio kikovao zglob.",
+   "check": {
+    "ai": true,
+    "fixed": 10,
+    "dropped": 0,
+    "texts_fixed": [
+     "title",
+     "caption",
+     "comment"
+    ],
+    "examples": [
+     "sjepo → slomio",
+     "smak. → šak.",
+     "kipo, → kip:",
+     "Sreće, → Sreća",
+     "puka. → pukla.",
+     "blogu → vlogu"
     ],
     "rejected": null
    }

@@ -1,49 +1,5 @@
 [
  {
-  "name": "top3_dom_20261206.mp4",
-  "request_id": "8023cc58a43f486aa828075e9d469b23",
-  "posted_at": 1796588332,
-  "streamer": "top3-dom",
-  "hook": "Top 3 Clix & Dom moments of the day \ud83d\ude02 06.12. #shorts",
-  "title": "Top 3 Clix & Dom moments of the day \ud83d\ude02 06.12. #shorts",
-  "layout": "top3",
-  "source": null,
-  "platforms": [
-   "youtube"
-  ],
-  "links": {
-   "YouTube": "https://www.youtube.com/watch?v=QbuFd5maIvE"
-  }
- },
- {
-  "name": "20261206201209_00_lacy_clip293620771_0.mp4",
-  "request_id": "020c9d7291594d0884239ea391989704",
-  "posted_at": 1796595061,
-  "streamer": "lacy",
-  "hook": "Lacy holds a funeral for a legend",
-  "title": "Lacy Holds a Funeral Live on Stream | GTA 6",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261205181214_02_dom_01a23fc5-a070-772b-8931-29dd231ba74b_15821.mp4",
-  "request_id": "b9365bd1d782411d85b009991355ad1e",
-  "posted_at": 1796595115,
-  "streamer": "dom",
-  "hook": "Dom discovers a secret car feature",
-  "title": "Dom Finds a Hidden Drag Race Option in GTA 6",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261207033955_00_kaicenat_clip4181106509_23.mp4",
   "request_id": "295e4161dc1d4ea7bdc69a29c811eaf8",
   "posted_at": 1796645568,
@@ -7422,6 +7378,80 @@
   "direct": null,
   "links": {},
   "mirror_of": null,
+  "edit_style": false
+ },
+ {
+  "name": "20261225074952_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+  "request_id": "508c63546f7a4fccb4af924f69b17211",
+  "posted_at": 1798308639,
+  "streamer": "bakaprase",
+  "hook": "Za\u0161to se Baka i Marko ovako smeju",
+  "title": "Baka Prase i Marko Jack zapalili strim",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798185702,
+  "check": {
+   "ai": true,
+   "fixed": 3,
+   "dropped": 2
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261225223149_01_lux27_01a2aefc-dd28-7a9b-ab41-6a438949eea8_0.mp4",
+  "request_id": "0bd1023c590d411bacc5f423ac35f673",
+  "posted_at": 1798308704,
+  "streamer": "lux27",
+  "hook": "Lux poklanja stan u Dubaiju",
+  "title": "Lux otkrio plan: Poklanja stan u Dubaiju pratocima!",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798238776,
+  "check": {
+   "ai": true,
+   "fixed": 6,
+   "dropped": 1
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798309597_toon_yugo_toons",
+  "request_id": "4910ca5e916e4049acc986feac805bc9",
+  "posted_at": 1798309597,
+  "streamer": "toon",
+  "hook": "Prazni\u010dni haos i baba sa telefonom",
+  "title": "Prazni\u010dni haos i baba sa telefonom",
+  "layout": "toon",
+  "source": "prica: Balkanski prazni\u010dni haos",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {},
   "edit_style": false
  }
 ]
