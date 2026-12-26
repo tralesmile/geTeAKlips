@@ -1,5 +1,5 @@
 {
- "updated": 1798324270,
+ "updated": 1798326588,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1266,6 +1266,128 @@
    "duration": 60,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261226223006_00_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_00_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_00_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "made_at": 1798324605,
+   "hook": "Baka Prase dobio ponudu od 50000 evra",
+   "title": "Baka Prase otkrio kakvu je ponudu dobio u lajvu",
+   "caption": "Baka Prase je u lajvu ispričao o ponudi od 50.000 evra i svojoj reakciji na te pare. Da li biste vi pristali na ovo?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Zahvijenu i da srećam budu. Ovo, čekaj ripole mi sušajce. Sets. Ajde, Arto, da završimo brevni siost. Ajde, ne, ajde.",
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": true
+   }
+  },
+  {
+   "name": "20261226223006_01_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_01_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_01_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "made_at": 1798325012,
+   "hook": "Baka Prase o ishodu meča veka",
+   "title": "Baka Prase brutalno progovorio o meču veka",
+   "caption": "Baka Prase je bez dlake na jeziku progovorio o meču veka i šta se dešavalo iza scene. Ko je po vama u pravu?",
+   "layout": "split",
+   "duration": null,
+   "said": "Jebi ga, ne odgovara Baki Jebi ga, ne. Druže, to bi bio meč Veka, brate. Mislim, biće i Tony Montana, brate, dobar meč. Koliko sam ih isplanirao do sada?",
+   "check": {
+    "ai": true,
+    "fixed": 8,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "govara → odgovara",
+     "vrede. → brate.",
+     "bit → biće",
+     "vrede, → brate,",
+     "Ko → Koliko",
+     "je → sam"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226223006_02_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_02_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_02_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "made_at": 1798325342,
+   "hook": "Zašto su Baki tražili dokaz u lajvu?",
+   "title": "Tražili Baki Prasetu dokaz dok strimuje",
+   "caption": "Baka Prase nije mogao da veruje kada mu je lik tražio dokaz dok je Baka uveliko išao uživo. Kako biste vi reagovali?",
+   "layout": "split",
+   "duration": null,
+   "said": "",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226223006_03_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_03_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_03_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "made_at": 1798325443,
+   "hook": "Baka Prase podivljao zbog igrice",
+   "title": "Baka Prase besni jer je igrica za matore",
+   "caption": "Baka Prase se brutalno iznervirao u lajvu jer smatra da je igrica napravljena za matore ljude. Slažete li se sa njim?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Samo za ljude, brate. Ovo matoru decu,",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Sama → Samo",
+     "atore → za",
+     "igrivim → matoru",
+     "atori, → decu,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226223006_04_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_04_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_04_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "made_at": 1798325544,
+   "hook": "Zašto je Baka počeo da viče?",
+   "title": "Baka Prase urla u lajvu zbog priznanja",
+   "caption": "Baka Prase je burno reagovao u lajvu nakon neočekivanog priznanja i počeo da viče na sav glas. Šta vi kažete na ovu reakciju?",
+   "layout": "split",
+   "duration": null,
+   "said": "",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
   }
  ]
 }
