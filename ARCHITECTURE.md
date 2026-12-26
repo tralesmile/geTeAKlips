@@ -660,3 +660,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 26 Dec: cartoon dubs live (owner OK'd the first 3): slot `biciklom_crtaci` 17:07 Biciklom YouTube, `dubs.yml`
   daily top-up; much stricter making: speech split into turns, Gemini hears who talks (man/woman/child, narrator),
   6 ideas → best 2 → script, funny 8+ needed, lines shortened to fit the mouth time, final check of the finished dub.
+- 26 Dec: cartoon dubs faster and sturdier: a busy Gemini key is skipped at once for video checks (waiting 35 s per
+  key once took 43 min), AI replies retried when the JSON is broken, talkiest cartoons first, samples uploaded one by one.

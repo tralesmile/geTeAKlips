@@ -15,7 +15,7 @@ permissions:
 jobs:
   dub:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 130
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,5 +42,5 @@ jobs:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
           COUNT: ${{ inputs.count }}
-        timeout-minutes: 75
+        timeout-minutes: 120
         run: python -m clipper.dub

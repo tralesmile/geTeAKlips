@@ -78,16 +78,37 @@ def gemini_video(clip, prompt, tokens=6000):
     body = {"contents": [{"role": "user", "parts": [{"inlineData": {"mimeType": "video/mp4", "data": data}},
                                                     {"text": prompt}]}],
             "generationConfig": {"maxOutputTokens": tokens, "temperature": 0.2}}
+    from . import llm
     last = ""
-    for model in GEMINI_MODELS:
+    for round_ in range(2):
+        before = set(llm._dead_keys)
+        os.environ["GEMINI_NO_WAIT"] = "1"   # a busy key is skipped at once (26 Dec: waiting 35 s per key took 43 min)
         try:
-            r = gemini_request(body, model, timeout=300)
-            if r.status_code < 300:
-                return jtext(reply_text(r.json()))
-            last = f"{model}: {r.status_code} {r.text[:150]}"
-        except Exception as e:
-            last = f"{model}: {e}"
+            for model in GEMINI_MODELS:
+                try:
+                    r = gemini_request(body, model, timeout=240)
+                    if r is not None and r.status_code < 300:
+                        return jtext(reply_text(r.json()))
+                    last = f"{model}: {getattr(r, 'status_code', '')} {getattr(r, 'text', '')[:150]}"
+                except Exception as e:
+                    last = f"{model}: {e}"
+        finally:
+            os.environ.pop("GEMINI_NO_WAIT", None)
+            busy = llm._dead_keys - before          # per-minute limits: these keys are fine again soon
+            llm._dead_keys.difference_update(busy)
+        time.sleep(60)
     raise RuntimeError(f"Gemini video check failed: {last}")
+
+
+def ask(cfg, prompt, tokens):
+    """complete() + JSON, asked twice if the reply is not valid JSON."""
+    for attempt in range(3):
+        try:
+            return jtext(complete(cfg, prompt + ("\n\nVAŽNO: odgovori ISPRAVNIM JSON-om." if attempt else ""),
+                                  max_tokens=tokens))
+        except ValueError as e:
+            err = e
+    raise err
 
 
 # ── 1. find and download ───────────────────────────────────────────────
@@ -246,7 +267,8 @@ Pravila:
 - Uvod odmah u situaciju (bez "zdravo"), zaplet raste, poslednja replika je POENTA koja nasmeje.
 - Prirodan govorni srpski kako se stvarno priča (bre, ajde, ma daj, e pa), latinica sa č ć š ž đ.
   Bez psovki i prostih reči, bez politike, bez vređanja naroda i vere.
-- Imena: Popaj, Olivija, Badža (stara jugoslovenska sinhronizacija) ili date uloge.
+- Imena: Popaj, Olivija, Badža samo u Popaju (stara jugoslovenska sinhronizacija); drugim crtaćima daj
+  balkanska imena po ulozi (Lois = Ljilja novinarka, Supermen = Supermen). Ženski likovi govore u ženskom rodu.
 - Emocija za svaku repliku (ljut, uplašen, tužan, oduševljen, zbunjen, ponosan, panika, šapuće, plače, smeje se).
 - hook: tekst na vrhu ekrana prve 3 sekunde, max 6 reči, da niko ne skroluje (npr. "Kad svekrva dođe nenajavljeno").
 {feedback}
@@ -278,14 +300,13 @@ def who_text(scene, pieces):
 def ideas(cfg, title, year, scene, pieces):
     beats = "; ".join(f"{b.get('t')}s {b.get('what')}" for b in scene.get("beats", []))
     ex = "\n".join("- " + p for p in random.sample(bank(), min(14, len(bank()))))
-    got = jtext(complete(cfg, IDEAS.format(title=title, year=year, d=pieces[-1][1], scene=scene.get("scene", ""),
-                                           who=who_text(scene, pieces), beats=beats, examples=ex),
-                         max_tokens=4000)).get("ideas", [])
+    got = ask(cfg, IDEAS.format(title=title, year=year, d=pieces[-1][1], scene=scene.get("scene", ""),
+                                who=who_text(scene, pieces), beats=beats, examples=ex), 4000).get("ideas", [])
     if not got:
         raise RuntimeError("no story ideas")
     listing = "\n".join(f"{i}: {x.get('idea')} POENTA: {x.get('punchline')}" for i, x in enumerate(got))
     try:
-        pick = jtext(complete(cfg, PICK.format(scene=scene.get("scene", ""), ideas=listing), max_tokens=1500))
+        pick = ask(cfg, PICK.format(scene=scene.get("scene", ""), ideas=listing), 1500)
         order = [int(i) for i in pick.get("best", []) if 0 <= int(i) < len(got)]
     except Exception:
         order = []
@@ -320,10 +341,10 @@ def write(cfg, title, year, scene, pieces, personas):
     for idea in ideas(cfg, title, year, scene, pieces):
         feedback = ""
         for attempt in range(2):
-            script = jtext(complete(cfg, WRITE.format(title=title, year=year, idea=idea.get("idea"),
-                                                      punchline=idea.get("punchline"), scene=scene.get("scene", ""),
-                                                      beats=beats, chars=chars, personas=personas, slots=slot_text,
-                                                      feedback=feedback), max_tokens=4000))
+            script = ask(cfg, WRITE.format(title=title, year=year, idea=idea.get("idea"),
+                                           punchline=idea.get("punchline"), scene=scene.get("scene", ""),
+                                           beats=beats, chars=chars, personas=personas, slots=slot_text,
+                                           feedback=feedback), 4000)
             for l in script.get("lines", []):                 # the speaker comes from watching the mouths
                 k = int(l.get("slot", -1))
                 if 0 <= k < len(sl):
@@ -331,8 +352,8 @@ def write(cfg, title, year, scene, pieces, personas):
             lines = "\n".join(f"{sl[int(l['slot'])]['start']:.1f}s {l.get('role') or l.get('speaker')} "
                               f"({l.get('emotion')}): {l.get('text')}"
                               for l in script.get("lines", []) if 0 <= int(l.get("slot", -1)) < len(sl))
-            grade = jtext(complete(cfg, JUDGE.format(d=pieces[-1][1], scene=scene.get("scene", ""),
-                                                     idea=idea.get("idea"), lines=lines), max_tokens=1500))
+            grade = ask(cfg, JUDGE.format(d=pieces[-1][1], scene=scene.get("scene", ""),
+                                          idea=idea.get("idea"), lines=lines), 1500)
             f, s = int(grade.get("funny") or 0), int(grade.get("serbian") or 0)
             notes = str(grade.get("problems") or "")
             long = [f"replika {l.get('slot')} ima {len(str(l.get('text')).split())} reči, sme {limit[int(l['slot'])]}"
@@ -598,10 +619,11 @@ def save_used(used):
     STATE.write_text(json.dumps({"used": sorted(used)}, indent=1))
 
 
-def produce(want, keep_fail=False):
+def produce(want, keep_fail=False, each=None):
     cfg = load_config()
     items = (cfg.get("cartoon_dubs") or {}).get("cartoons") or []
     random.shuffle(items)
+    items.sort(key=lambda c: not c.get("sample"))     # the talkiest cartoons (sample: true) first
     used, made = load_used(), []
     for n, item in enumerate(items * 2):
         if len(made) >= want:
@@ -619,22 +641,22 @@ def produce(want, keep_fail=False):
                   f"final {meta['script'].get('final')}")
             continue
         made.append((out, meta))
+        if each:
+            each(len(made), out, meta)
     return cfg, made
 
 
 def samples():
-    _, made = produce(int(os.environ.get("COUNT", "3")))
-    files = []
-    for k, (out, meta) in enumerate(made, 1):
+    subprocess.run(["gh", "release", "create", "samples", "-R", REPO, "--title", "Style samples (not posted)",
+                    "--notes", "Review samples. Nothing here is posted."], capture_output=True)
+
+    def upload(k, out, meta):          # each sample goes up as soon as it is made
         mp4, js = WORK / f"crtac_{k}.mp4", WORK / f"crtac_{k}.json"
         out.replace(mp4)
         js.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
-        files += [mp4, js]
-    if files:
-        subprocess.run(["gh", "release", "create", "samples", "-R", REPO, "--title", "Style samples (not posted)",
-                        "--notes", "Review samples. Nothing here is posted."], capture_output=True)
-        run(["gh", "release", "upload", "samples", "-R", REPO, *map(str, files), "--clobber"])
-    print("samples:", [f.name for f in files])
+        run(["gh", "release", "upload", "samples", "-R", REPO, mp4, js, "--clobber"])
+        print(f"samples: crtac_{k}.mp4 uploaded")
+    produce(int(os.environ.get("COUNT", "3")), each=upload)
 
 
 def queue_meta(cfg, meta):

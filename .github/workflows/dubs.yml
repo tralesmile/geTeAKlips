@@ -27,7 +27,7 @@ concurrency:
 jobs:
   dubs:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -58,7 +58,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           COUNT: ${{ inputs.count || '2' }}
-        timeout-minutes: 100
+        timeout-minutes: 140
         run: |
           if [ "${{ inputs.mode }}" = "promote" ]; then python -m clipper.dub promote /tmp/approved; else python -m clipper.dub queue; fi
       - name: Save progress
