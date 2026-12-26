@@ -466,5 +466,21 @@
   "status": "outdated",
   "done_at": 1798219458,
   "result": "already so: on split clips the banner sits at 33%, on the line between camera and game"
+ },
+ {
+  "id": "ops2762133710",
+  "at": 1798276213,
+  "by": "ops",
+  "kind": "idea",
+  "title": "Increase reality streamer queue target to 8 clips",
+  "why": "yugo_reality posts 3 times daily on YouTube Shorts and missed 2 posts in 24h when queue emptied",
+  "patch": null,
+  "measure": {
+   "metric": "errors",
+   "on": [
+    "post/yugo_reality"
+   ]
+  },
+  "status": "checking"
  }
 ]

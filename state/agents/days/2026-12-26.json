@@ -25,5 +25,29 @@
   "at": 1798272639,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
+ },
+ "ops": {
+  "health": "warning",
+  "summary": "yugo_reality missed 2 posts in 24h because the queue ran dry before scheduled slots.",
+  "issues": [
+   {
+    "title": "yugo_reality missed 2 posts due to empty queue",
+    "cause": "Queue had 0 waiting clips at scheduled slot times (15:07, 17:07, 21:07)",
+    "fix": "Refill reality clips queue and increase buffer target",
+    "who": "bot"
+   },
+   {
+    "title": "Streamers genije and stale at 0 queued clips",
+    "cause": "No recent stream clips processed for these streamers",
+    "fix": "Fetch fresh VOD clips for genije and stale to keep gta queue stocked",
+    "who": "bot"
+   }
+  ],
+  "failed_jobs": [],
+  "agent": "ops",
+  "job": "check",
+  "at": 1798276213,
+  "task": "Investigate yugo_reality queue and fix download errors causing missed slots.",
+  "new_proposals": 1
  }
 }

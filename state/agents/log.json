@@ -1534,5 +1534,17 @@
   "agent": "ops",
   "kind": "start",
   "text": "check: Investigate yugo_reality queue and fix download errors causing missed slots."
+ },
+ {
+  "at": 1798276213,
+  "agent": "ops",
+  "kind": "proposal",
+  "text": "1 new suggestion(s) for the Checker"
+ },
+ {
+  "at": 1798276213,
+  "agent": "ops",
+  "kind": "done",
+  "text": "yugo_reality missed 2 posts in 24h because the queue ran dry before scheduled slots."
  }
 ]
