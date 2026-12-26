@@ -544,6 +544,7 @@ reports:
     drop_ratio: 0.5             # median views of the last 3 days below half of the 3 days before
     job_failures: 3             # a job failed this many times in 24 h
     quota_errors: 5             # AI quota errors in 24 h
+    low_queue: 4                # a clip account has fewer than this many clips waiting (0 posts in 24 h also alerts)
   experiments:                  # shown in Reports → Tests; judge_on = when to decide
     - {name: "MaloGaze TikTok: What if…? videos", account: kai/tiktok, slots: [malogaze_whatif],
        start: "2026-12-20", judge_on: "2027-01-02", note: "Original AI videos instead of Kai clips (GROWTH_PLAN 2 Jan review)"}

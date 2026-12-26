@@ -286,7 +286,7 @@ Built 21 Dec 2026. `stats.json` only keeps 7 days, so `clipper/history.py` keeps
   `/uploadposts/audience`; Instagram: follower + engaged demographics, 100+ followers needed; from
   `/analytics/{profile}`), `alerts.json`, `reports/<week-…|month-…>.json` + `reports/index.json`.
 - **Alerts** (phone, each once a day, `reports.alerts`): an account's median views of the last 3 days fell below half
-  of the 3 days before; a clip slot has nothing waiting; a job failed 3× in 24 h; 5+ AI quota errors; an account lost
+  of the 3 days before; a clip slot has nothing waiting or fewer than 4 clips (`low_queue`); any active slot posted 0 in 24 h; a job failed 3× in 24 h; 5+ AI quota errors; an account lost
   followers since yesterday.
 - **Website** (`docs/reports.js`, side menu "Reports", phone: More → Reports), all numbers computed in the browser:
   Growth (followers + views over time), Accounts (scorecards vs the period before: growing/flat/falling), Content (by
@@ -652,3 +652,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 26 Dec: cartoon dubs started (owner): `dub.py` + `dub-samples.yml` make Serbian funny dubs of public-domain cartoons
   (Popeye 1936–57 PD shorts, Fleischer Superman, Casper 1945, Falling Hare) for Biciklom YouTube; samples only,
   nothing posted. Tom & Jerry / Scooby-Doo excluded (still owned). `voice.gemini_speak` takes an acting style.
+- 26 Dec: phone alerts also warn when a clip slot has fewer than 4 clips waiting and when an active slot posted 0 times in 24 h
+  (owner-approved proposal ops9305680441; `history.alerts`, `reports.alerts.low_queue`).

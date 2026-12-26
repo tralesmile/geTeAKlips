@@ -327,6 +327,11 @@ def alerts(cfg, row):
     for slot, s in (dg.get("slots") or {}).items():
         if s.get("kind") == "clips" and not s.get("paused") and s.get("waiting_clips") == 0:
             out.append(("empty:" + slot, f"📭 {slot}: no clips waiting, its next posts will be skipped"))
+        elif (s.get("kind") == "clips" and not s.get("paused")
+              and 0 < s.get("waiting_clips", 99) < int(rules.get("low_queue", 4))):
+            out.append(("low:" + slot, f"🪫 {slot}: only {s['waiting_clips']} clip(s) waiting, the queue is almost empty"))
+        if not s.get("paused") and s.get("posted_24h") == 0 and s.get("times"):
+            out.append(("zero:" + slot, f"🕳️ {slot}: posted 0 times in the last 24 h"))
     # 3. a job failed 3+ times in 24 h
     for name, j in (row.get("jobs") or {}).items():
         if j.get("failed", 0) >= int(rules.get("job_failures", 3)):

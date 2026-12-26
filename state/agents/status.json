@@ -80,13 +80,13 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   },
   "claude_director": {
-   "runs": 5,
-   "state": "working",
+   "runs": 6,
+   "state": "done",
    "task": "Daily check, fixes and approved builds",
    "started_at": 1798281722,
-   "finished_at": 1798195353,
-   "last_ok": 1798195353,
-   "summary": "Checked: post timer OK (hourly runs, agents 08-10 UTC), no failed runs, Genije JSON bug already fixed 24 Dec, Kai yt-dlp timeout was one-off. Built: AI errors now show short real reason."
+   "finished_at": 1798281756,
+   "last_ok": 1798281756,
+   "summary": "Checked runs, errors, queues: yugo_reality queue ran dry (3 clips left), tips posted 0 in 24h; timer OK. Built alert for low queue (<4) and 0 posts in 24h."
   },
   "reporter": {
    "runs": 10,
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "claude_director",
- "updated": 1798281722,
+ "current": null,
+ "updated": 1798281756,
  "done_today": {
   "2026-12-26": [
    "analyst/analyze",

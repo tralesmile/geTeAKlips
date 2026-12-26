@@ -1612,5 +1612,17 @@
   "agent": "claude_director",
   "kind": "start",
   "text": "Daily check, fixes and approved builds"
+ },
+ {
+  "at": 1798281748,
+  "agent": "claude_director",
+  "kind": "done",
+  "text": "built ops9305680441: Alerts now also fire when a clip slot has under 4 clips waiting or an active slot posted 0 in 24 h (history.alerts, low_queue: 4)."
+ },
+ {
+  "at": 1798281756,
+  "agent": "claude_director",
+  "kind": "done",
+  "text": "Checked runs, errors, queues: yugo_reality queue ran dry (3 clips left), tips posted 0 in 24h; timer OK. Built alert for low queue (<4) and 0 posts in 24h."
  }
 ]

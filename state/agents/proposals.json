@@ -228,7 +228,15 @@
   "title": "Alert when a slot posts 0 in 24h or a clip queue drops below 4",
   "why": "tips and gtatips posted 0, Baka has only 7 clips and kai has 4, and the reporter sent 0 alerts.",
   "patch": null,
-  "status": "approved"
+  "status": "done",
+  "done_at": 1798281748,
+  "result": "Alerts now also fire when a clip slot has under 4 clips waiting or an active slot posted 0 in 24 h (history.alerts, low_queue: 4).",
+  "measure": {
+   "metric": "errors",
+   "on": [
+    "post/yugo_reality"
+   ]
+  }
  },
  {
   "id": "res9306089690",
