@@ -1,5 +1,5 @@
 {
- "updated": 1798297980,
+ "updated": 1798301559,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -928,48 +928,6 @@
    }
   },
   {
-   "name": "20261226115851_r_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "streamer": "bakaprase",
-   "thumb": null,
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226115851_r_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "made_at": 1798286332,
-   "hook": "Baka Prase otkrio ishod borbe",
-   "title": "Baka Prase predviđa ishod borbe",
-   "caption": "Baka Prase analizirao borbu i otkrio ko će koga ošuriti u ringu na kondiciju. Ko je vaš favorit u ovom meču?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "neš → nećeš",
-     "moće → moći"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261226120556_00_reality_7723561566230301991_60.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226120556_00_reality_7723561566230301991_60.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226120556_00_reality_7723561566230301991_60.mp4",
-   "made_at": 1798286756,
-   "hook": "Potez koji niko nije očekivao",
-   "title": "Neočekivani trenutak u IDJShow-u! 😅 #idjshow #shorts",
-   "caption": "Ovaj trenutak iz emisije iznenadio je sve gledaoce. Da li ste očekivali ovako nešto od nje?",
-   "layout": "reality",
-   "duration": 60,
-   "said": null,
-   "check": null
-  },
-  {
    "name": "20261226122417_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226122417_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.jpg",
@@ -1052,21 +1010,6 @@
    "hook": "Badža se hvali, pa nadrlja!",
    "title": "Badža se hvali Pasatom, a Popaj donese račun za struju 😂",
    "caption": "Badža se hvali novim Pasatom, ali stiže Popaj sa računom za struju. Glasovi su AI.",
-   "layout": "wide",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261226140223_2_crtaci_PopeyeTheSailorMeetsSindbadTheSailor1936_210.mp4",
-   "streamer": "crtaci",
-   "thumb": null,
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226140223_2_crtaci_PopeyeTheSailorMeetsSindbadTheSailor1936_210.mp4",
-   "made_at": 1798293743,
-   "hook": "Kad braniš među na selu",
-   "title": "Badža brani među od orla i komšije",
-   "caption": "Badža je rešio da zavede red na imanju i naplati prelet pticama, a komšiji Miloradu zapečati kanal. Glasovi su AI.",
    "layout": "wide",
    "duration": null,
    "said": null,
@@ -1230,6 +1173,112 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226143142_07_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_07_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_07_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
+   "made_at": 1798298341,
+   "hook": "Dom checks the leaderboard and gets speechless",
+   "title": "Dom checks the leaderboard and cannot believe it",
+   "caption": "Dom checks the leaderboard and is left completely speechless on stream. Would you be mad?",
+   "layout": "split",
+   "duration": null,
+   "said": "7 .67 million, who lost? Hell nah, nigga, cause I'm getting right back on this bitch and I'm defeating him. It's not happening. I'm at 100Ms, bro. This nigga's not fucking with me, bro.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226153305_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226153305_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226153305_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
+   "made_at": 1798299377,
+   "hook": "Zašto je Delić zanemeo pred svima?",
+   "title": "Delić ostao u šoku kada je video ogromnu donaciju od 500 evra",
+   "caption": "Delić totalno u šoku kad je brat poslao ogromnu donaciju i pokidao na lajvu! Koliko je ovo jako? 🔥 #Delić #donacija #balkan #zanimljivo",
+   "layout": "irl",
+   "duration": null,
+   "said": "the fuck? Šta the fuck? Danijel na 96 2000 kikova.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [
+     "title"
+    ],
+    "examples": [
+     "What → Šta",
+     "Danijer → Danijel"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226153305_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226153305_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226153305_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
+   "made_at": 1798299805,
+   "hook": "Šta je Delić dobio za rođendan?",
+   "title": "Delić otvorio urnebesan poklon i bacio se od smeha na lajvu",
+   "caption": "Delić otvara poklon i ne veruje šta je dobio, reakcija je vrhunska! Ko bi ovo poželeo za rođendan? 💀 #delić #rođendan #smeh #balkan",
+   "layout": "split",
+   "duration": null,
+   "said": "Marka, čeka. Stavi, stavi, stavi, Dino, da vidimo kako mu stoji. Kako mu stoji, kako mu stoji. Uuu, dobar poklon. To je za tebe. To je za tebe. Da spakujem. Pa tebi treba. Da spakujem, ti šećem. Ja šećem lekce. Pa za tebe si, bre, Švarceneger, bre.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "poklop. → poklon",
+     "sisem → ti",
+     "lekce. → šećem",
+     "sisem → šećem",
+     "sem, → si",
+     "Švatsenegjer, → Švarceneger"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226160121_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226160121_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226160121_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.mp4",
+   "made_at": 1798301109,
+   "hook": "Zile beži sa žutim Lambom",
+   "title": "Zile u ludom filmskom bekstvu sa Lambom",
+   "caption": "Zile i ekipa u napetoj bežaniji preko mosta dok ih jure sa svih strana. Da li je ovo najluđi beg ikada?",
+   "layout": "split",
+   "duration": null,
+   "said": "Na mostu. Samo tu stoj, duka. Evo, na mostu stao. Raidali, raidali, raidali. Bravo. Prvo moja kuću, ako ću spawnuje u kuću. idem. Otvaraju me sa strane vrata da je... Ne može, ne može da otvaraju vrata. Aha, me...",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Provo → Prvo",
+     "spavne → spawnuje",
+     "Otvare → Otvaraju",
+     "strana → strane",
+     "otvare → otvaraju"
+    ],
     "rejected": null
    }
   }
