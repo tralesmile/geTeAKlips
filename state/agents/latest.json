@@ -1,19 +1,18 @@
 {
  "orchestrator_plan": {
   "focus": "Keep Mire and Ljatif drama clips flowing on TikTok, restock empty queues, and fix clip download errors.",
-  "why": "The yugo_reality YouTube queue is completely empty (0 clips), causing missed posts, while genije and kaicenat clipping errors block new content.",
+  "why": "Total 7-day views reached 186,893 across 218 posts, with gta/tiktok leading at a 597 median, while yugo_reality sits at 0 waiting clips.",
   "tasks": {
-   "ops": "Fix the JSON parse error in clips/genije, resolve yt-dlp timeout for kaicenat, and restock the empty yugo_reality clip queue.",
-   "analyst": "Compare Mire and Ljatif clip medians on gta/tiktok (median 596) versus balkan2/tiktok (median 307) to see which hooks hit higher views.",
-   "researcher": "Find fresh Balkan streamer drama topics involving Mire, Ljatif, and Genije, plus recent reality moments for yugo_reality.",
-   "creator": "Write 5 hooks in Serbian latinica about Mire and Ljatif money arguments, like 'Ljatif poludeo zbog duga od 500€'.",
-   "designer": "Check hook banner alignment at 22% height on upcoming gta/tiktok and balkan2 clips to ensure streamer webcams remain visible."
+   "ops": "Investigate yugo_reality queue and fix download errors causing missed slots.",
+   "analyst": "Compare TikTok vs Instagram performance on Mire and Ljatif clips.",
+   "creator": "Write Serbian latinica hooks for upcoming Mire and Ljatif drama clips.",
+   "designer": "Check hook placements to keep streamer webcams clear on vertical clips."
   },
-  "summary": "Focusing on restocking empty clip queues (yugo_reality is at 0), fixing 2 code errors, and posting Mire/Ljatif drama clips.",
-  "date": "2026-12-25",
+  "summary": "186k views in 7 days; focus on restocking empty queues and pushing Mire/Ljatif drama.",
+  "date": "2026-12-26",
   "agent": "orchestrator",
   "job": "plan",
-  "at": 1798186213,
+  "at": 1798272639,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
  },
