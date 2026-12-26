@@ -1,5 +1,5 @@
 {
- "updated": 1798312249,
+ "updated": 1798315957,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -135,102 +135,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261220153406_13_pink_videoplayback_4174.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153406_13_pink_videoplayback_4174.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153406_13_pink_videoplayback_4174.mp4",
-   "made_at": 1797780909,
-   "hook": "Kad žiri ocenjuje stajling mentora za pijacu",
-   "title": "Bosanac ide na pijacu",
-   "caption": "Desingerica i Karleuša analiziraju kako se Bosanac oblači kad ide na pijacu! 🥬🧥 #yugoslovenko #desingerica #bosanac",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261225072120_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225072120_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225072120_01_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_3190.mp4",
-   "made_at": 1798183588,
-   "hook": "Zašto su Ljatifu oduzeli pasoš na putu?",
-   "title": "Ljatif otkrio zašto više ne ide u Zagreb",
-   "caption": "Ljatif je na strimu objasnio gledaocima zašto više ne ide u Zagreb i kako su mu oduzeli putovnicu dok je boravio tamo. Da li verujete u ovo?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Zagrebu, → Zagreb,",
-     "ostami → ostavi",
-     "naslop, → naslov"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261225073805_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225073805_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225073805_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.mp4",
-   "made_at": 1798184440,
-   "hook": "Zašto je Zile ovako poddivljao?",
-   "title": "Zile poludeo kad je shvatio gde su pare",
-   "caption": "Zile je skroz poddivljao i počeo da viče kada je shvatio ko mu je uzeo pare. Da li biste vi ovako odreagovali?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 11,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "uzao, → ušao",
-     "Nijem → Nije",
-     "uzao, → ušao",
-     "nade → na",
-     "sponao, → sporedna",
-     "stak, → šta"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261225073805_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225073805_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225073805_01_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_26568.mp4",
-   "made_at": 1798184589,
-   "hook": "Zašto je Zile ovako odreagovao?",
-   "title": "Zile poludeo od šoka na strimu",
-   "caption": "Zile nije mogao da veruje šta se upravo desilo na strimu pa je počeo da urla od šoka. Šta biste vi uradili?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Nemo, → Nemoj",
-     "močiš → mokriš",
-     "moči! → mokri!"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261225124816_00_ljatif_01a2aa90-6ed0-7c2a-ba9a-f44055e97759_0.mp4",
@@ -1096,35 +1000,6 @@
    }
   },
   {
-   "name": "20261226153305_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226153305_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226153305_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
-   "made_at": 1798299805,
-   "hook": "Šta je Delić dobio za rođendan?",
-   "title": "Delić otvorio urnebesan poklon i bacio se od smeha na lajvu",
-   "caption": "Delić otvara poklon i ne veruje šta je dobio, reakcija je vrhunska! Ko bi ovo poželeo za rođendan? 💀 #delić #rođendan #smeh #balkan",
-   "layout": "split",
-   "duration": null,
-   "said": "Marka, čeka. Stavi, stavi, stavi, Dino, da vidimo kako mu stoji. Kako mu stoji, kako mu stoji. Uuu, dobar poklon. To je za tebe. To je za tebe. Da spakujem. Pa tebi treba. Da spakujem, ti šećem. Ja šećem lekce. Pa za tebe si, bre, Švarceneger, bre.",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "poklop. → poklon",
-     "sisem → ti",
-     "lekce. → šećem",
-     "sisem → šećem",
-     "sem, → si",
-     "Švatsenegjer, → Švarceneger"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261226160121_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226160121_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_10368.jpg",
@@ -1191,21 +1066,6 @@
    "hook": "U finalu promenila mišljenje",
    "title": "Da li je ovo šokantan preokret u finalu IDJShow-a?",
    "caption": "Šta misliš zašto je promenila odluku u poslednjem trenutku?",
-   "layout": "reality",
-   "duration": 60,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261226162830_00_reality_7723562793177206055_60.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226162830_00_reality_7723562793177206055_60.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226162830_00_reality_7723562793177206055_60.mp4",
-   "made_at": 1798302510,
-   "hook": "Najluđi trenutak u IDJShow-u",
-   "title": "Najluđi momenti iz IDJShow-a koji su sve nasmejali!",
-   "caption": "Ovo niko nije očekivao da će se desiti u emisiji! Da li biste vi reagovali ovako?",
    "layout": "reality",
    "duration": 60,
    "said": null,
