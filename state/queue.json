@@ -1,5 +1,5 @@
 {
- "updated": 1798245174,
+ "updated": 1798253796,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -180,257 +180,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261224123750_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224123750_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224123750_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_0.mp4",
-   "made_at": 1798116112,
-   "hook": "Zašto Genije psuje gledaoce na strimu",
-   "title": "Genije SOČNO PSOVAO gledaoce u chatu!",
-   "caption": "Genije nije mogao da izdrži pritisak chata koji spama poruke pa je počeo sočno da psuje uživo na strimu. Šta mislite o ovome?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "mater, → materi",
-     "Minute → minut"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224124952_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224124952_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224124952_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_10085.mp4",
-   "made_at": 1798117377,
-   "hook": "Tutz nema pojma šta uopšte igra",
-   "title": "Tutz prvi put igra Skibidi igricu u Robloxu",
-   "caption": "Tutz ušao u Skibidi na Robloxu i nema blage veze šta se dešava ni zašto svi vrište. Jeste igrali ovo?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Vejev, → vejv"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224131039_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224131039_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_3341.mp4",
-   "made_at": 1798118576,
-   "hook": "Baka Prase spaja Bizu i Jacka",
-   "title": "Baka Prase želi meč Bize i Marka Jacka",
-   "caption": "Baka Prase predlaže najluđi spektakl na Balkanu: Biza i Marko Jack u istoj areni. Da li biste gledali ovaj šou?",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 8,
-    "dropped": 3,
-    "texts_fixed": [],
-    "examples": [
-     "šov, → šou",
-     "tukovati. → tučovati",
-     "smišaj, → mešaj",
-     "bif, → beef",
-     "razumšu. → razumeš",
-     "Imaj → Imali"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224142318_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_43353.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224142318_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_43353.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224142318_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_43353.mp4",
-   "made_at": 1798123078,
-   "hook": "Delić ušao u brutalnu svađu",
-   "title": "Marko Jack brutalno zapretio Deliću u uživo prenosu",
-   "caption": "Delić je tokom strima dobio poziv od Marka Jacka i izbila je žestoka svađa. Ko je po vama u pravu?",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "dječka. → dečka"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224142318_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_43353.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224142318_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_43353.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224142318_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_43353.mp4",
-   "made_at": 1798123181,
-   "hook": "Delić poludeo zbog glupog odgovora",
-   "title": "Delić doživeo slom živaca u kvizu",
-   "caption": "Delić je skroz poludeo tokom kviza zbog nerealnog odgovora na pitanje. Da li se i vama ovo dešava?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224145155_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224145155_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224145155_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-   "made_at": 1798124353,
-   "hook": "Baka Prase brutalno o Marku Jacku",
-   "title": "Baka Prase brutalno ocenio Marka Jacka na tier listi",
-   "caption": "Baka Prase brutally rates Marko Jack on his stream tier list. Is Marko Jack really the funniest guest?",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "uvijek → uvek",
-     "poje, → pojavi",
-     "laži → laže"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224145155_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224145155_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224145155_01_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-   "made_at": 1798124527,
-   "hook": "Da li će Baka nokautirati Marka Jacka",
-   "title": "Baka Prase prihvatio meč protiv Marka Jacka za 3700",
-   "caption": "Baka Prase prihvatio meč protiv Marka Jacka za 3700 evra. Ko odnosi pobedu u ringu?",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 1,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "je → se",
-     "usral. → usrao.",
-     "sudje, → sudije,",
-     "otkinućem → otkinuću"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224145155_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224145155_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224145155_02_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-   "made_at": 1798124691,
-   "hook": "Zašto je ekipa izdala Baku u lajvu",
-   "title": "Baka Prase besan jer ekipa neće više da snima Vlogmas",
-   "caption": "Baka Prase gets furious after his whole team votes against filming Vlogmas. Should he cancel it?",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224145155_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224145155_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224145155_03_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-   "made_at": 1798125169,
-   "hook": "Baka Prase pozvao prijatelja usred lajva",
-   "title": "Baka Prase zvao Pinkija usred lajva zbog Vlogmasa",
-   "caption": "Baka Prase calls Pinki live on stream to ask if Vlogmas should return. Are you excited for Vlogmas?",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "vrode. → brate",
-     "Zatimo, → Zato što,"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261224145155_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224145155_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261224145155_04_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_0.mp4",
-   "made_at": 1798125341,
-   "hook": "Baka Prase odbrusio svima koji kukaju",
-   "title": "Baka Prase brutalno odgovorio onima koji traže posao",
-   "caption": "Baka Prase rants live about viewers complaining there are no jobs available. What do you think of his advice?",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "džabu. → džabe.",
-     "Manjimo → Imamo"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261224162508_01_kaicenat_v2967135881_4283.mp4",
@@ -1409,6 +1158,103 @@
     "examples": [
      "lightning → lighting",
      "NIGO! → Nigga!"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226004113_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226004113_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226004113_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
+   "made_at": 1798245801,
+   "hook": "Delić poludeo zbog Marka Jacka",
+   "title": "Delić poludeo na reakciju Marka Jacka u meču",
+   "caption": "Delic was furious watching Marko Jack get dropped in the boxing match and refuse to get up. Was this an embarrassing moment?",
+   "layout": "split",
+   "duration": null,
+   "said": "Nijemo ništa. Glej, nijemo ništa. Ustaj sam. Niti još samoće ništa. I da će ovdje da završi. Ustaj, džeče. Smirite se, ljudi, smirite se, molim vas. Publika je... Da se skoncentrate. Glej, čuči ko pička. Čuči ko pička, brate. Ustaj, džeče. I plaće ko pička. Plaće pičkica, brate. Neće da ustane da se bije ko čovjek. Ustaj.",
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226004113_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226004113_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226004113_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
+   "made_at": 1798245917,
+   "hook": "Delić u šoku šta radi Marko Jack",
+   "title": "Delić u neverici: Marko Jack iskočio iz ringa!",
+   "caption": "Delić could not believe his eyes when Marko Jack leaped out of the ring during the fight. Has this ever happened in boxing?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Znači, brate, od svega što možeš da uradiš čovek je iskočio buraz iz ringa. A Vaso Jack ispada iz ringa. Ali ispada iz ringa, brate. Znači, ovo, znači, u ono, u kečerima.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "čovjek → čovek"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226004533_r_kaicenat_v2967135881_5228.mp4",
+   "streamer": "kaicenat",
+   "thumb": null,
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226004533_r_kaicenat_v2967135881_5228.mp4",
+   "made_at": 1798245934,
+   "hook": "Why was this fan shocked by Kai",
+   "title": "Kai Cenat Meets Fan Who Cannot Believe It Is Him IRL",
+   "caption": "A fan brought his brother over to meet Kai Cenat IRL and he could not believe it was actually him. How would you react?",
+   "layout": "irl",
+   "duration": null,
+   "said": null,
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Denton. → Dennis"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.mp4",
+   "made_at": 1798253379,
+   "hook": "Dom hits a massive win on stream",
+   "title": "Dom hits a crazy multiplier on stream",
+   "caption": "Dom gets way too excited after hitting a massive multiplier live on stream. What's your biggest win ever?",
+   "layout": "wide",
+   "duration": null,
+   "said": "I DO THIS SHIT, NIGGA! I DO THIS SHIT! MERRY FUCKING CHRISTMAS! Yo, bro... EXCLAMATION point, V FUCKING Vader, IN THE FUCKING CHAT, DUDE! WHAT? WHAT? just damn near, yo, on guy, you made half your money back already from... WHAT, BRO? What are we talking about, Splashin'? Bro, that's a fucking sign, nigga. Run it back.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "MARK, → point,",
+     "VADA, → Vader"
     ],
     "rejected": null
    }
