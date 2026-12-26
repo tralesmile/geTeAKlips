@@ -81,9 +81,9 @@
   },
   "claude_director": {
    "runs": 5,
-   "state": "done",
+   "state": "working",
    "task": "Daily check, fixes and approved builds",
-   "started_at": 1798195312,
+   "started_at": 1798281722,
    "finished_at": 1798195353,
    "last_ok": 1798195353,
    "summary": "Checked: post timer OK (hourly runs, agents 08-10 UTC), no failed runs, Genije JSON bug already fixed 24 Dec, Kai yt-dlp timeout was one-off. Built: AI errors now show short real reason."
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798279830,
+ "current": "claude_director",
+ "updated": 1798281722,
  "done_today": {
   "2026-12-26": [
    "analyst/analyze",
