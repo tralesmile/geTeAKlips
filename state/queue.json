@@ -1,5 +1,5 @@
 {
- "updated": 1798290817,
+ "updated": 1798293830,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1131,6 +1131,51 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261226140215_0_crtaci_Popeye-Parlez-Vous-Woo-1956_72.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226140215_0_crtaci_Popeye-Parlez-Vous-Woo-1956_72.mp4",
+   "made_at": 1798293735,
+   "hook": "KAD STIGNE PASAT IZ NEMAČKE!",
+   "title": "Komšija Brus dovezao Pasata iz Nemačke 😂",
+   "caption": "Komšija Brus se hvali dizelašem iz Štutgarta pred komšinicama, dok Olja mašta o gastarbajteru. Pepi opet ostaje bez para i ćevapa! Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261226140221_1_crtaci_kids-klassics-popeye-sindbad_1054.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226140221_1_crtaci_kids-klassics-popeye-sindbad_1054.mp4",
+   "made_at": 1798293741,
+   "hook": "Badža se hvali, pa nadrlja!",
+   "title": "Badža se hvali Pasatom, a Popaj donese račun za struju 😂",
+   "caption": "Badža se hvali novim Pasatom, ali stiže Popaj sa računom za struju. Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261226140223_2_crtaci_PopeyeTheSailorMeetsSindbadTheSailor1936_210.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226140223_2_crtaci_PopeyeTheSailorMeetsSindbadTheSailor1936_210.mp4",
+   "made_at": 1798293743,
+   "hook": "Kad braniš među na selu",
+   "title": "Badža brani među od orla i komšije",
+   "caption": "Badža je rešio da zavede red na imanju i naplati prelet pticama, a komšiji Miloradu zapečati kanal. Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
   }
  ]
 }

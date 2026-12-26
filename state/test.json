@@ -1,134 +1,14 @@
 {
- "at": 1798220058,
+ "at": 1798293830,
  "plan": [
   {
-   "profile": "balkan2",
-   "clip": "20261225161409_00_zile_01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1_15768.mp4",
-   "what": "would post to tiktok",
-   "hook": "Zašto je Zile vrisnuo tokom akcije",
-   "caption": "Zile je za dlaku preživeo eksploziju bombe direktno pod nogama tokom pljačke. Šta vi mislite o ovom momentu?",
-   "platforms": [
-    "tiktok"
-   ]
-  },
-  {
-   "profile": "carczarr_baka",
-   "clip": "20261225074952_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "what": "would post to tiktok",
-   "hook": "Baka Prase sprema haos za konferenciju",
-   "caption": "Baka Prase i Marko Džek pričaju o predstojećoj borbi i face to face konferenciji. Ko nosi pobedu?",
-   "platforms": [
-    "tiktok"
-   ]
-  },
-  {
-   "profile": "yugomemi_baka",
-   "clip": "20261225074952_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "what": "would post to instagram",
-   "hook": "Baka Prase sprema haos za konferenciju",
-   "caption": "Baka Prase i Marko Džek pričaju o predstojećoj borbi i face to face konferenciji. Ko nosi pobedu?",
-   "platforms": [
-    "instagram"
-   ]
-  },
-  {
-   "profile": "kai",
-   "clip": "20261225142048_00_kaicenat_v2967878539_19446.mp4",
+   "profile": "biciklom_crtaci",
+   "clip": "20261226140223_2_crtaci_PopeyeTheSailorMeetsSindbadTheSailor1936_210.mp4",
    "what": "would post to youtube",
-   "hook": "Why did Kai Cenat sing this song?",
-   "caption": "Kai Cenat sings We Wish You A Merry Christmas to end his holiday stream. Are you ready for next year?",
+   "hook": "Kad braniš među na selu",
+   "caption": "Badža je rešio da zavede red na imanju i naplati prelet pticama, a komšiji Miloradu zapečati kanal. Glasovi su AI.",
    "platforms": [
     "youtube"
-   ]
-  },
-  {
-   "profile": "gta",
-   "clip": "20261225065738_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_37953.mp4",
-   "what": "would post to tiktok",
-   "hook": "Delić otkrio šta ako izgubi",
-   "caption": "Delić priznao šta bi se desilo ako izgubi meč od Marka Jacka na Bakinom događaju. Ko pobeđuje u borbi?",
-   "platforms": [
-    "tiktok"
-   ]
-  },
-  {
-   "profile": "tips",
-   "clip": null,
-   "what": "would make and post a new memes image",
-   "hook": null,
-   "caption": null,
-   "platforms": [
-    "instagram"
-   ]
-  },
-  {
-   "profile": "carczarr_story",
-   "clip": null,
-   "what": "would make and post a new toon video",
-   "hook": null,
-   "caption": null,
-   "platforms": [
-    "instagram"
-   ]
-  },
-  {
-   "profile": "carczarr_auto",
-   "clip": null,
-   "what": "would make and post a new toon video",
-   "hook": null,
-   "caption": null,
-   "platforms": [
-    "instagram"
-   ]
-  },
-  {
-   "profile": "yugo_toons",
-   "clip": null,
-   "what": "would make and post a new toon video",
-   "hook": null,
-   "caption": null,
-   "platforms": [
-    "instagram"
-   ]
-  },
-  {
-   "profile": "malogaze_whatif",
-   "clip": null,
-   "what": "would make and post a new toon video",
-   "hook": null,
-   "caption": null,
-   "platforms": [
-    "tiktok"
-   ]
-  },
-  {
-   "profile": "malogaze_wyr",
-   "clip": null,
-   "what": "would make and post a new wyr video",
-   "hook": null,
-   "caption": null,
-   "platforms": [
-    "tiktok"
-   ]
-  },
-  {
-   "profile": "yugo_reality",
-   "clip": "20261225164747_00_reality_7722830171870432545_53.mp4",
-   "what": "would post to youtube",
-   "hook": "Pesma koja pogađa pravo u srce",
-   "caption": "Ovi emotivni stihovi podsećaju na prave vrednosti i mir u domu. Koja pesma u vama uvek probudi najjače emocije?",
-   "platforms": [
-    "youtube"
-   ]
-  },
-  {
-   "profile": "maligangster",
-   "clip": "20261220153650_16_pink_videoplayback_4517.mp4",
-   "what": "would post to tiktok",
-   "hook": "Kad svratiš u takmičenje onako u prolazu",
-   "caption": "Došao iz Nemačke usput pa svratio na Pinkove zvezde! Kakav lik! 😄✈️",
-   "platforms": [
-    "tiktok"
    ]
   }
  ],
