@@ -1,0 +1,168 @@
+{
+ "cartoon": "Popeye the Sailor Meets Ali Baba's Forty Thieves",
+ "year": 1937,
+ "archive_id": "kids-klassics-popeye-sindbad",
+ "start": 1054.3,
+ "seconds": 31.1,
+ "scene": {
+  "characters": [
+   {
+    "id": "A",
+    "name": "Bluto",
+    "gender": "male",
+    "age": "adult",
+    "looks": "Large bearded pirate wearing a red headscarf, white shirt, and gold hoop earrings."
+   },
+   {
+    "id": "B",
+    "name": "Popeye",
+    "gender": "male",
+    "age": "adult",
+    "looks": "One-eyed sailor with a pipe, wearing a sailor hat and black shirt."
+   }
+  ],
+  "speakers": [
+   {
+    "piece": 0,
+    "speaker": "A",
+    "action": "shouting and boasting dramatically inside his cave"
+   },
+   {
+    "piece": 1,
+    "speaker": "A",
+    "action": "continuing his grand operatic song"
+   },
+   {
+    "piece": 2,
+    "speaker": "A",
+    "action": "gesturing boastfully towards a huge green dragon inside the cave"
+   },
+   {
+    "piece": 3,
+    "speaker": "A",
+    "action": "laughing aloud at his own strength"
+   },
+   {
+    "piece": 4,
+    "speaker": "A",
+    "action": "strutting out of the cave while singing"
+   },
+   {
+    "piece": 5,
+    "speaker": "A",
+    "action": "chuckling arrogantly"
+   },
+   {
+    "piece": 6,
+    "speaker": "A",
+    "action": "walking into the open clearing near the rocky cliff"
+   },
+   {
+    "piece": 7,
+    "speaker": "A",
+    "action": "pulling out an expanding spyglass telescope and looking out at the sea"
+   },
+   {
+    "piece": 8,
+    "speaker": "B",
+    "action": "steering his ship's wheel while singing his signature theme song"
+   }
+  ],
+  "scene": "A villainous pirate boasts and sings inside a cave alongside a giant dragon. He walks outside, pulls out an expanding spyglass, and spots Popeye steering his sailboat across the ocean while singing. The scene cuts to Popeye visible through the telescope view.",
+  "talking_score": 8,
+  "funny_potential": 9,
+  "safe": true
+ },
+ "script": {
+  "lines": [
+   {
+    "slot": 0,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "ponosan",
+    "text": "Šuške kaplju iz Nemačke!"
+   },
+   {
+    "slot": 1,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "oduševljen",
+    "text": "Pasat je isplaćen!"
+   },
+   {
+    "slot": 2,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "bahat",
+    "text": "Pogledaj ovu bespravnu vikendicu i šuraka zmaja u podrumu!"
+   },
+   {
+    "slot": 3,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "ljut",
+    "text": "Ha-ha!"
+   },
+   {
+    "slot": 4,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "ponosan",
+    "text": "Ko mi šta može?!"
+   },
+   {
+    "slot": 5,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "bahat",
+    "text": "Idi begaj!"
+   },
+   {
+    "slot": 6,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "ponosan",
+    "text": "Ja gazda u ovom kraju!"
+   },
+   {
+    "slot": 7,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "panika",
+    "text": "Čekaj, ko nam to parkira čamac na privatni posed bez dozvole?"
+   },
+   {
+    "slot": 8,
+    "speaker": "B",
+    "role": "Popaj",
+    "emotion": "uzbuđen",
+    "text": "Ja sam Popaj iz Bosne, doneo sam ti račun za struju!"
+   }
+  ],
+  "hook": "Badža se hvali, pa nadrlja!",
+  "title": "Badža se hvali Pasatom, a Popaj donese račun za struju 😂",
+  "description": "Badža se hvali novim Pasatom, ali stiže Popaj sa računom za struju.",
+  "passed": true,
+  "checks": [
+   {
+    "funny": 3,
+    "serbian": 6,
+    "problems": "Tekst previše liči na suv prevod i fali mu pravi balkanski šmek. Uvodne replike (0-5) su nabacane i gube ritam; Badža zvuči kao knjigovođa koji priča o porezu, a ne kao bahati gusar. Pominjanje 'izvršitelja' i 'pedeset evra' je dobar pokušaj lokalizacije, ali je poenta na kraju mlaka i ne iskoristi potencijal legendarnog lika. Replika 6 kaže 'zbunjeno: Idem da osmotrim more' a odmah zatim u replici 7 'uplašen: Daj taj durbin', što nema nikakvog rediteljskog smisla jer sam sebi daje durbin. Za pravi srpski humor, Badža mora da zvuči više mangupki i opasno, a Popaj da provali sa nekom tipičnom balkanskom pretnjom za dugove."
+   },
+   {
+    "funny": 6,
+    "serbian": 7,
+    "problems": "1. Replika 1: 'Parice' zvuči suviše mekano za siledžiju poput Badže – bolje 'Evri samo pljušte' ili 'Šuške kaplju'. 2. Replika 2: 'Nelegalni objekat' zvuči kao birokratski izveštaj komunalne inspekcije. Badža bi rekao 'divlju gradnju' ili 'bespravnu vikendicu'. 3. Replika 4: 'Ko me sme dirati?' je robotizovan prevod – balkanski inat kaže 'Ko mi šta može?!'. 4. Replika 7: Predugačka je za 2-3 sekunde akcije sa durbinom. 5. Replika 8: Nedopustiva greška u vokativu ('Kuku tebi, Badžo!', a ne 'Badža'). Takođe, ako je Popaj 'ujak iz Bosne', mora da govori ijekavicom ('donio sam ti') i da ima bosanski šmek u izrazu, inače fora pada u vodu."
+   },
+   {
+    "funny": 7,
+    "serbian": 8,
+    "problems": "Replika 5 ('Idi begaj!') zvuči suviše južnjački za opšti srpski kontekst i malo remeti ritam, a bolje bi zvučalo 'Ma daj, bre!' ili 'Svašta!'. Takođe, u replici 8 Popaj koristi 'donio sam' (ijekavica) što je OK za bosanski kontekst, ali bi na ekavici zvučalo 'doneo sam' – mada s obzirom na to da izričito kaže da je 'iz Bosne', to je namerno i pogođeno. Poenta sa računom za struju je odlična balkanska baza."
+   }
+  ]
+ },
+ "voices": {
+  "A": "Fenrir",
+  "B": "Puck"
+ }
+}

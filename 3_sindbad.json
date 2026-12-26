@@ -1,0 +1,102 @@
+{
+ "cartoon": "Popeye the Sailor Meets Sindbad the Sailor",
+ "year": 1936,
+ "archive_id": "PopeyeTheSailorMeetsSindbadTheSailor1936",
+ "start": 210.9,
+ "seconds": 28.4,
+ "scene": {
+  "characters": [
+   {
+    "id": "A",
+    "name": "Sindbad the Sailor",
+    "gender": "male",
+    "age": "adult",
+    "looks": "Muscular bearded sailor wearing a blue vest, red belt, red headband, and blue pants"
+   }
+  ],
+  "speakers": [
+   {
+    "piece": 0,
+    "speaker": "A",
+    "action": "sings and struts in front of a giant cliff while a huge blue bird lands above him"
+   },
+   {
+    "piece": 1,
+    "speaker": "A",
+    "action": "gestures upward toward the giant blue Roc bird spreading its wings"
+   },
+   {
+    "piece": 2,
+    "speaker": "A",
+    "action": "continues singing on the rocky ground below the giant bird"
+   },
+   {
+    "piece": 3,
+    "speaker": "A",
+    "action": "struts back and forth as the bird's head swoops down into the cavern"
+   },
+   {
+    "piece": 4,
+    "speaker": "A",
+    "action": "confronts the giant bird head and then punches a giant green snake that emerges from a hole"
+   }
+  ],
+  "scene": "Sindbad sings boasting about his heroic exploits as a giant blue Roc bird looms over a cliff. The giant bird swoops down to intimidate him, but Sindbad flexes and terrifies the bird. Moments later, a giant green serpent pops out of a cavern entrance, but Sindbad punches it square in the snout and makes it retreat.",
+  "talking_score": 8,
+  "funny_potential": 8,
+  "safe": true
+ },
+ "script": {
+  "hook": "Kad braniš među na selu",
+  "title": "Badža brani među od orla i komšije",
+  "description": "Badža je rešio da zavede red na imanju i naplati prelet pticama, a komšiji Miloradu zapečati kanal.",
+  "lines": [
+   {
+    "slot": 0,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "ponosan",
+    "text": "Ja sam gazda, moja međa se prostire do brda!"
+   },
+   {
+    "slot": 1,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "ljut",
+    "text": "Vidi onog orla, leti preko moje dedovine!"
+   },
+   {
+    "slot": 2,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "bahat",
+    "text": "Ne bacaj senku tuda!"
+   },
+   {
+    "slot": 3,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "ljut",
+    "text": "Šta se bečiš, naplatiću ti prelet!"
+   },
+   {
+    "slot": 4,
+    "speaker": "A",
+    "role": "Badža",
+    "emotion": "besan",
+    "text": "Iš odatle, počupaću ti perje! A ti Milorade što potkopavaš ogradu i viriš... evo ti za među! Nazad u rupu!"
+   }
+  ],
+  "passed": true,
+  "checks": [
+   {
+    "funny": 8,
+    "serbian": 8,
+    "problems": "Fora sa balkančinom koji brani među, naplaćuje prelet ptici i zove džinovsku zmiju 'Milorad' je odlična i proći će super kod domaće publike. Zamerke: 1) Replika 0 zvuči malo knjiški ('prostire se') – prirodnije je 'Moja međa ide sve do brda!'. 2) Replika 4 je predugačka i brbljiva za scenu gde ga udari pesnicom. Izgubiće se ritam udarca. Skrati repliku 4 da udarac legne tačno na psovku/punchline. Predlog: 'Iš, bre! A ti, Milorade, opet potkopavaš ogradu?! Evo ti za među! Nazad u rupu!'"
+   }
+  ]
+ },
+ "voices": {
+  "A": "Fenrir"
+ }
+}

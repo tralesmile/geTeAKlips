@@ -1,0 +1,153 @@
+{
+ "cartoon": "Parlez Vous Woo",
+ "year": 1956,
+ "archive_id": "Popeye_Parlez_Vous_Woo_1956",
+ "start": 72.0,
+ "seconds": 32.1,
+ "scene": {
+  "characters": [
+   {
+    "id": "A",
+    "name": "Popeye",
+    "gender": "male",
+    "age": "adult",
+    "looks": "Sailor with a pipe and white uniform."
+   },
+   {
+    "id": "B",
+    "name": "Bluto",
+    "gender": "male",
+    "age": "adult",
+    "looks": "Strong bearded guy with a captain's hat."
+   },
+   {
+    "id": "C",
+    "name": "Olive Oyl",
+    "gender": "female",
+    "age": "adult",
+    "looks": "Slender woman with black hair in a red dress."
+   }
+  ],
+  "speakers": [
+   {
+    "piece": 0,
+    "speaker": "B",
+    "action": "Bluto looks out of the window."
+   },
+   {
+    "piece": 1,
+    "speaker": "B",
+    "action": "Bluto looks towards the right."
+   },
+   {
+    "piece": 2,
+    "speaker": "B",
+    "action": "Bluto points his finger."
+   },
+   {
+    "piece": 3,
+    "speaker": "B",
+    "action": "Bluto speaks proudly and puts his hand behind his ear."
+   },
+   {
+    "piece": 4,
+    "speaker": "B",
+    "action": "Bluto waits."
+   },
+   {
+    "piece": 5,
+    "speaker": "A",
+    "action": "Popeye invites Olive to go out."
+   },
+   {
+    "piece": 6,
+    "speaker": "C",
+    "action": "Olive refuses."
+   },
+   {
+    "piece": 7,
+    "speaker": "C",
+    "action": "Olive dreams about a date with an international guy."
+   }
+  ],
+  "scene": "Bluto looks out the window, speaking to women inside the room. Olive Oyl watches TV. Popeye tries to invite her to go out. Olive refuses, waiting for someone international.",
+  "talking_score": 8,
+  "funny_potential": 8,
+  "safe": true
+ },
+ "script": {
+  "hook": "KAD STIGNE PASAT IZ NEMAČKE!",
+  "title": "Komšija Brus dovezao Pasata iz Nemačke 😂",
+  "description": "Komšija Brus se hvali dizelašem iz Štutgarta pred komšinicama, dok Olja mašta o gastarbajteru. Pepi opet ostaje bez para i ćevapa!",
+  "lines": [
+   {
+    "slot": 0,
+    "speaker": "B",
+    "role": "Komšija Brus",
+    "emotion": "ponosan",
+    "text": "Alo, komšinice! Stig'o rođak iz Štutgarta, dovez'o pasata!"
+   },
+   {
+    "slot": 1,
+    "speaker": "B",
+    "role": "Komšija Brus",
+    "emotion": "oduševljen",
+    "text": "Ima klimu, grejače sedišta i pun gepek Milka čokolade!"
+   },
+   {
+    "slot": 2,
+    "speaker": "B",
+    "role": "Komšija Brus",
+    "emotion": "ponosan",
+    "text": "Gledaj ovu mašinu!"
+   },
+   {
+    "slot": 3,
+    "speaker": "B",
+    "role": "Komšija Brus",
+    "emotion": "ponosan",
+    "text": "Čuješ li kako prede dizelaš bez plivajućeg, a?"
+   },
+   {
+    "slot": 4,
+    "speaker": "B",
+    "role": "Komšija Brus",
+    "emotion": "zbunjen",
+    "text": "Što bežite, nije vraćena kilometraža!"
+   },
+   {
+    "slot": 5,
+    "speaker": "A",
+    "role": "Ujka Pepi",
+    "emotion": "oduševljen",
+    "text": "Olja, 'oćemo na tople ćevape?"
+   },
+   {
+    "slot": 6,
+    "speaker": "C",
+    "role": "Olja",
+    "emotion": "ljut",
+    "text": "Beži bre, sirotinjo jedna!"
+   },
+   {
+    "slot": 7,
+    "speaker": "C",
+    "role": "Olja",
+    "emotion": "oduševljen",
+    "text": "Ja čekam mog Švabu sa deviznom penzijom!"
+   }
+  ],
+  "checks": [
+   {
+    "funny": 8,
+    "serbian": 9,
+    "problems": "Fora odlično gađa balkanski mentalitet i klišee (Passat, plivajući zamajac, devizna penzija), ali tekstu fali malo prirodnijeg ritma za brzu sinhronizaciju: 1) Replika 1: 'grejače sedišta' zvuči uštogljeno i robotski. Bolje zvuči: 'digitalnu klimu, grejače i pun gepek Milki!'. 2) Replika 5: Pepi zvuči previše generički sa 'tople ćevape'. Mnogo je smešnije i prirodnije: 'Olja, 'oćemo na po deset s lukom?' ili 'na polu-sa-lukom?'. 3) Replika 3: Umesto 'bez plivajućeg, a?' prirodnije je 'nema plivajući, a?'. 4) Sitnica u zagradi: Olja je žensko, pa treba da stoji '(ljuta)', a ne '(ljut)'."
+   }
+  ]
+ },
+ "voices": {
+  "A": "Fenrir",
+  "B": "Puck",
+  "C": "Kore"
+ }
+}
