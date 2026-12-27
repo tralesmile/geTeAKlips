@@ -176,7 +176,7 @@ are in KV `cfg:timer`, shown as `timer` in the API's `/status`.
 | `formats-test.yml` | manual (slot, post, reset_bg) | Renders a quiz/story/wyr video to the `preview` release (or posts it). |
 | `agents.yml` | 4× an hour 09:05–12:50 Skopje + Cloudflare timer 09–12 + manual (`agent`, `job`) | The AI agent team (§4c): runs whatever agent job is due; "Run now" in Clip Studio. One run at a time. |
 | `create.yml` | started by the Create page and the Cloudflare timer (project, step) | One step of a Create project (§4e). Own concurrency group per project, so it never delays posting. |
-| `create-test.yml` | manual (calls) | Tests the Create page's API routes without the website; refuses to post. |
+| `create-test.yml` | manual (calls) | Tests the Create page's API routes without the website. Dry run of posting: plan a post 20+ days ahead with it, run `create.yml` (`post`, `dry_run: 1`), take it back. |
 | `worker.yml` | manual | Deploys the Clip Studio API (see §8.4). |
 | `speech-test.yml` | manual (models, streamer, count) | Compares speech models on waiting clips (`clipper/speechtest.py`); prints only. |
 | `key-check.yml` | manual | Tests every Gemini key (GitHub secret + keys saved in Clip Studio) once and the Claude backup (`clipper/keycheck.py`); prints key numbers only. |

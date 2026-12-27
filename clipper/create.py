@@ -1292,9 +1292,9 @@ Return ONLY JSON: {{"clips": [{{"clip": 1, "accounts": [{{"id": "best account id
 # ── step: post ─────────────────────────────────────────────────────────
 
 def step_post(store, p, cfg, data):
-    due = [x for x in p.get("posts") or [] if x["status"] == "planned" and x["at"] <= time.time() + 90]
+    dry = os.environ.get("DRY_RUN") == "1"         # test: go through every planned post, post nothing, change nothing
+    due = [x for x in p.get("posts") or [] if x["status"] == "planned" and (dry or x["at"] <= time.time() + 90)]
     print(f"[create] {len(due)} posts due")
-    dry = os.environ.get("DRY_RUN") == "1"
     for x in due:
         if not dry and not store.claim(x["key"]):
             continue                             # another run has it, or he took it back
@@ -1307,6 +1307,8 @@ def step_post(store, p, cfg, data):
         except Exception as e:
             traceback.print_exc()
             why = plain(e)
+            if dry:
+                continue
             store.save(post={"key": x["key"], "status": "failed", "error": why, "done": int(time.time())})
             log_error("create/post", f"{p.get('name')} → {x['target']}: {why}")
             from .common import alert
