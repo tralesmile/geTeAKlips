@@ -1,5 +1,5 @@
 {
- "updated": 1798374424,
+ "updated": 1798377532,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -135,103 +135,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261226001801_00_kaicenat_clip337080511_10.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226001801_00_kaicenat_clip337080511_10.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226001801_00_kaicenat_clip337080511_10.mp4",
-   "made_at": 1798244842,
-   "hook": "Why did Kai Cenat ignore this warning",
-   "title": "Kai Cenat Reads Warning Note After Cannon Blast",
-   "caption": "Kai Cenat reads a crazy warning note after the cannon explodes live on stream. What would you do in this situation?",
-   "layout": "irl",
-   "duration": null,
-   "said": "It says hold the Christmas button for color lighting Important, do not hold for more than 10 seconds or the cannon will self -destruct. Nigga!",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "lightning → lighting",
-     "NIGO! → Nigga!"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261226004113_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226004113_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226004113_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
-   "made_at": 1798245801,
-   "hook": "Delić poludeo zbog Marka Jacka",
-   "title": "Delić poludeo na reakciju Marka Jacka u meču",
-   "caption": "Delic was furious watching Marko Jack get dropped in the boxing match and refuse to get up. Was this an embarrassing moment?",
-   "layout": "split",
-   "duration": null,
-   "said": "Nijemo ništa. Glej, nijemo ništa. Ustaj sam. Niti još samoće ništa. I da će ovdje da završi. Ustaj, džeče. Smirite se, ljudi, smirite se, molim vas. Publika je... Da se skoncentrate. Glej, čuči ko pička. Čuči ko pička, brate. Ustaj, džeče. I plaće ko pička. Plaće pičkica, brate. Neće da ustane da se bije ko čovjek. Ustaj.",
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261226004113_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226004113_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226004113_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_27153.mp4",
-   "made_at": 1798245917,
-   "hook": "Delić u šoku šta radi Marko Jack",
-   "title": "Delić u neverici: Marko Jack iskočio iz ringa!",
-   "caption": "Delić could not believe his eyes when Marko Jack leaped out of the ring during the fight. Has this ever happened in boxing?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Znači, brate, od svega što možeš da uradiš čovek je iskočio buraz iz ringa. A Vaso Jack ispada iz ringa. Ali ispada iz ringa, brate. Znači, ovo, znači, u ono, u kečerima.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "čovjek → čovek"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261226004533_r_kaicenat_v2967135881_5228.mp4",
-   "streamer": "kaicenat",
-   "thumb": null,
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226004533_r_kaicenat_v2967135881_5228.mp4",
-   "made_at": 1798245934,
-   "hook": "Why was this fan shocked by Kai",
-   "title": "Kai Cenat Meets Fan Who Cannot Believe It Is Him IRL",
-   "caption": "A fan brought his brother over to meet Kai Cenat IRL and he could not believe it was actually him. How would you react?",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Denton. → Dennis"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.mp4",
@@ -1479,36 +1382,6 @@
    }
   },
   {
-   "name": "20261227104957_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
-   "made_at": 1798369387,
-   "hook": "Da li je tuča Marka Jacka bila nameštena?",
-   "title": "Baka Prase je pozvao Princa i pitao da li je tuča sa Markom fejk?",
-   "caption": "Baka Prase zove Princa od Banice usred strima da proveri da li je tuča sa Markom Jackom fejk. Šta vi mislite?",
-   "layout": "split",
-   "duration": null,
-   "said": "Da je ovaj tvoj upad kod Marka Jacka i ova nabavna tuča, da li je realan ili fejk? Šta je, sve fejk? fejk. Nisam ga nijedan udario, sve je fejk. Je li kao dogovoreno?",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [
-     "hook",
-     "title"
-    ],
-    "examples": [
-     "li → Da",
-     "nabodno → nabavna",
-     "real → realan",
-     "nijedno → nijedan"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261227104957_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.jpg",
@@ -1561,6 +1434,94 @@
    "caption": "David Amaro je iznenadio sve u Zvezdama Granda izvođenjem ove pesme. Da li vam se dopada njegov nastup?",
    "layout": "reality",
    "duration": 60,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261227122629_01_kaicenat_clip3037773908_22.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227122629_01_kaicenat_clip3037773908_22.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227122629_01_kaicenat_clip3037773908_22.mp4",
+   "made_at": 1798374866,
+   "hook": "Kai Cenat reacts to insane Spider-Man haul",
+   "title": "Kai Cenat Reacts to Crazy Spider-Man Haul",
+   "caption": "Kai Cenat cannot believe what he got in this crazy Spider-Man haul. Would you wear this mask?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Wait, no, wait. No, wait. Oh, oh my gosh. He said the legit Spider-Man helmets getting like hockey masks. Yo, he snapped.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Spider → Spider-Man"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227125455_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227125455_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227125455_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.mp4",
+   "made_at": 1798376258,
+   "hook": "Zašto je Ljatif ovo dozvolio?",
+   "title": "Ljatif ostao bez svega usred pljačke",
+   "caption": "Ljatif u šoku nakon što ga je policija uhvatila usred pljačke! Da li je ovo kraj? Ljatif #pljačka #viral",
+   "layout": "split",
+   "duration": null,
+   "said": "Legio, legio, legio. li tre parti, sa polizajci. Ne mogu da vero em, bratje. mogu da vero em, bratje. aj, imali smo li ulici ste ključe, imali doberlo. Guys, pick me up, please?",
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": true
+   }
+  },
+  {
+   "name": "20261227125455_01_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227125455_01_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227125455_01_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.mp4",
+   "made_at": 1798376508,
+   "hook": "Ljatif popio metak ni kriv ni dužan",
+   "title": "Ljatif jedva izvukao živu glavu u akciji",
+   "caption": "Ljatif u panici dok ga rešetaju sa svih strana! Pucnjava koja je zapalila stream. Ljatif #pucnjava #akcija",
+   "layout": "split",
+   "duration": null,
+   "said": "Čekaj, čekaj, čekaj, Puška je pancer, zverko moj. Pomoži njihovoj, da Uzimaj, sve, brate. Čekaj, je pancer, stani. Imaš vode, isto se panceri, pušku i sve.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Puska → Puška",
+     "zvratno → zverko",
+     "njihoj, → njihovoj",
+     "Zimaj, → Uzimaj"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227130911_00_reality_7723399065010048295_21.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227130911_00_reality_7723399065010048295_21.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227130911_00_reality_7723399065010048295_21.mp4",
+   "made_at": 1798376951,
+   "hook": "Seka Aleksić napravila spektakl u Banjaluci",
+   "title": "Seka Aleksić napravila spektakl u Banjaluci!",
+   "caption": "Seka Aleksić je priredila nezaboravno veče i dovela atmosferu do usijanja u Banjaluci. Koju njenu pesmu najviše volite da slušate uživo?",
+   "layout": "reality",
+   "duration": 21,
    "said": null,
    "check": null
   }

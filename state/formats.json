@@ -84,7 +84,7 @@
   "Jugo u Americi",
   "legenda balkanskih puteva"
  ],
- "toon_turn_yugo_toons": 21,
+ "toon_turn_yugo_toons": 22,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -99,7 +99,8 @@
   "autoput",
   "perica-majmun",
   "zena-ne-prica",
-  "perica-znak"
+  "perica-znak",
+  "medved-punica"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
