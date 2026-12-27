@@ -1428,7 +1428,9 @@ def main():
     if not switch("create"):
         store.save(set={"busy": None, "error": {"text": "The Create page is switched off in Control.", "at": int(time.time())}})
         return
-    cfg["llm"] = dict(cfg.get("llm") or {}, gemini_models=["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"])
+    from . import llm, watch
+    llm.GEMINI_MODELS[:] = watch.MODELS                       # the quick model first in every helper (commentator, dub ...)
+    cfg["llm"] = dict(cfg.get("llm") or {}, gemini_models=list(watch.MODELS))
     from .watch import studio_keys
     studio_keys(cfg)
     try:
