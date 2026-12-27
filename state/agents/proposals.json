@@ -279,7 +279,11 @@
   "status": "done",
   "note": "Keep the split-screen banner on the line between camera and game (y=640, 33%); only fix other layouts.",
   "done_at": 1798368151,
-  "result": "Gameplay-layout hook moved up (y 210 to 175) so it stays above the game picture and off the HUD. Split banner untouched. irl/tall/wide hooks unchanged (not enough info on which layouts hid the face/charity bar)."
+  "result": "Gameplay-layout hook moved up (y 210 to 175) so it stays above the game picture and off the HUD. Split banner untouched. irl/tall/wide hooks unchanged (not enough info on which layouts hid the face/charity bar).",
+  "outcome": {
+   "state": "not_measured",
+   "why": "no number to compare for this one"
+  }
  },
  {
   "id": "des9342582111",
@@ -546,12 +550,13 @@
     "balkan2"
    ]
   },
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Supported by analytics on gta median views and drama performance."
-  }
+  },
+  "done_at": 1798391524
  },
  {
   "id": "cre3630935810",
