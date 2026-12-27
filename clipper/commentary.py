@@ -12,6 +12,8 @@ commentary and voiceover on top. So the Instagram copy of a clip gets a funny Se
 The whole video and all of its sound stay. TikTok keeps the normal version, so Instagram never gets the same file.
 
   python -m clipper.commentary samples      # 2 samples from the queue -> release "samples" (komentar_N.mp4)
+  python -m clipper.commentary queue        # make the ".ig" commentator files for queued clips that need one
+                                            # (slots with `commentary: true` and mirrors with `commentary: true`)
 """
 import json
 import os
@@ -114,7 +116,7 @@ def points(clip, total, punch, lang=None):
         said = " ".join(x.word.strip() for x in words[max(0, i - 12): i + 1])
         score = (2 if w.word.strip()[-1:] in ".?!" else 0) + min(nxt - w.end, 1.0)
         cands.append((score, round(t, 2), said))
-    want = 2 if total >= 20 else 1
+    want = 1          # owner, 27 Dec: one pause in the middle + the ending (keeps the clip short)
     out = []
     for score, t, said in sorted(cands, reverse=True):
         if all(abs(t - o[0]) >= 4 for o in out):
@@ -333,6 +335,72 @@ def samples():
         print(f"[komentar] sample {k} from {n}: {c.get('checks')} top: {c.get('top')}")
 
 
+def needed(cfg):
+    """Streamers whose clips go to an Instagram account that wants the commentator version."""
+    from .post import profiles
+    out = set()
+    for acct in profiles(cfg).values():
+        if acct.get("paused"):
+            continue
+        m = acct.get("mirror") or {}
+        if acct.get("commentary") or (m.get("commentary") and not m.get("paused")):
+            out |= set(acct["streamers"])
+    return out
+
+
+def queue():
+    """Newest queued clips of those streamers without a ".ig" file get one (COUNT per run, funny 6+ only)."""
+    cfg = load_config()
+    want = needed(cfg)
+    assets = queue_assets()
+    have = {a["name"] for a in assets}
+    log_path = ROOT / "state" / "komentar.json"
+    try:
+        done = json.loads(log_path.read_text())
+    except (OSError, ValueError):
+        done = {}
+    todo = [n for n in sorted(have, reverse=True) if n.endswith(".mp4") and clip_streamer(n) in want
+            and n[:-4] + ".ig" not in have and n not in done]
+    print(f"[komentar] {len(todo)} clips need a commentator version ({', '.join(sorted(want))})")
+    WORK.mkdir(parents=True, exist_ok=True)
+    made = 0
+    for n in todo:
+        if made >= int(os.environ.get("COUNT", "3")):
+            break
+        for f in (n, n[:-4] + ".json"):
+            run(["gh", "release", "download", "queue", "-R", REPO, "-p", f, "-D", WORK, "--clobber"], check=False)
+        if not (WORK / n).exists():
+            continue
+        meta = {}
+        if (WORK / (n[:-4] + ".json")).exists():
+            meta = json.loads((WORK / (n[:-4] + ".json")).read_text(encoding="utf-8"))
+        meta.setdefault("streamer", clip_streamer(n))
+        out = WORK / (n[:-4] + ".ig.mp4")
+        try:
+            c = make(WORK / n, meta, out, cfg)
+        except Exception as e:
+            print(f"[komentar] {n}: failed: {e}")
+            done[n] = {"failed": str(e)[:200], "at": int(time.time())}
+            continue
+        f = int(c.get("checks", {}).get("funny") or 0)
+        done[n] = {"funny": f, "serbian": c.get("checks", {}).get("serbian"), "top": c.get("top"),
+                   "lines": [l["text"] for l in c.get("lines", [])], "at": int(time.time())}
+        if f < 6:
+            print(f"[komentar] {n}: not funny enough ({f}/10), no Instagram version")
+            continue
+        ig = WORK / (n[:-4] + ".ig")
+        out.replace(ig)
+        run(["gh", "release", "upload", "queue", "-R", REPO, ig, "--clobber"])
+        made += 1
+        print(f"[komentar] {n}: commentator version ready ({f}/10): {c.get('top')}")
+    for k in [k for k, v in done.items() if time.time() - v.get("at", 0) > 14 * 86400]:
+        del done[k]
+    log_path.write_text(json.dumps(done, ensure_ascii=False, indent=1))
+
+
 if __name__ == "__main__":
-    if (sys.argv[1:] or ["samples"])[0] == "samples":
+    mode = (sys.argv[1:] or ["samples"])[0]
+    if mode == "queue":
+        queue()
+    else:
         samples()

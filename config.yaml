@@ -265,6 +265,7 @@ posting:
       platforms: [instagram]
       streamers: [bakaprase]
       times: ["14:07", "17:07", "20:07", "22:07"]
+      commentary: true             # 27 Dec (owner): Instagram gets the commentator version only (clipper/commentary.py)
     kai:                           # Kai Cenat -> MaloGaze YouTube only (+ the daily Top 3)
       # 20 Dec (owner): Kai clips stopped on TikTok (median 227 views); there MaloGaze now makes
       # original English videos: malogaze_whatif, malogaze_aita, malogaze_wyr = 4 a day
@@ -362,7 +363,7 @@ posting:
       times: ["15:07", "18:07", "21:07"]
       approval: auto               # fully automatic (owner, 20 Dec)
       hashtags: "#pinkovezvezde #desingerica #karleusa #balkan #smesno"
-      mirror: {profile: dom, platforms: [instagram], name: plavimikimaus, paused: true}   # 23 Dec: same clip to plavimikimaus IG; 27 Dec (owner): paused, Instagram flagged it "not original" -> commentator version first
+      mirror: {profile: dom, platforms: [instagram], name: plavimikimaus, commentary: true}   # 23 Dec: same clip to plavimikimaus IG; 27 Dec (owner): Instagram flagged it "not original" -> only the commentator version goes there
     biciklom_crtaci:               # 26 Dec (owner): funny Serbian cartoon dubs -> Biciklom YouTube (clipper/dub.py)
       upload_user: dom
       streamers: [crtaci]

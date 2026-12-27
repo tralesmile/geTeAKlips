@@ -37,7 +37,7 @@ def drop_already_posted(assets):
     except (OSError, ValueError):
         return assets
     gone = {a["name"] for a in assets if a["name"].endswith(".mp4") and a["name"] in posted}
-    gone |= {n[:-4] + ext for n in gone for ext in (".json", ".jpg")}
+    gone |= {n[:-4] + ext for n in gone for ext in (".json", ".jpg", ".ig")}
     for a in assets:
         if a["name"] in gone:
             print(f"removing already-posted leftover {a['name']}")
@@ -52,7 +52,7 @@ def drop_stale(assets, cfg):
     for a in assets:
         lim = (cfg.get("pink") or {}).get("max_age_hours", 168) if \
             clip_streamer(a["name"]) == "pink" else limit   # your uploads keep a week
-        if a["name"].endswith((".mp4", ".json", ".jpg")) and clip_age_hours(a["name"]) > lim:
+        if a["name"].endswith((".mp4", ".json", ".jpg", ".ig")) and clip_age_hours(a["name"]) > lim:
             run(["gh", "release", "delete-asset", QUEUE_TAG, a["name"], "-y"], check=False)
             print(f"dropped stale clip file {a['name']}")
         else:
@@ -331,6 +331,8 @@ def profiles(cfg):
                      "language": p.get("language", "sr"), "handle": p.get("handle", ""),
                      "series": p.get("series"),
                      "approval": p.get("approval", "auto"),
+                     "favor": p.get("favor", []),            # @marlog2 winners (25 Dec; was never passed on)
+                     "commentary": p.get("commentary", False),   # Instagram commentator version (27 Dec)
                      "hashtags": p.get("hashtags")}   # replaces the clip's own hashtags on this account
     if not out:  # old single-account config
         out[posting.get("upload_post_user", "default")] = {
@@ -368,6 +370,15 @@ def mirror(name, meta, cfg, spec, source=None):
     and X). Not for campaigns, so no alert; a failure here never blocks anything."""
     if not spec or not spec.get("profile") or spec.get("paused"):
         return
+    logname = name
+    if spec.get("commentary"):     # Instagram copy = the commentator version, never the same file (27 Dec)
+        ig = name[:-4] + ".ig"
+        run(["gh", "release", "download", QUEUE_TAG, "-p", ig, "-D", WORK, "--clobber"], check=False)
+        if not (WORK / ig).exists():
+            print(f"mirror {spec.get('name') or spec['profile']}: no commentator version of {name} yet, skipped")
+            return
+        (WORK / ig).replace(WORK / ("ig_" + name))
+        name = "ig_" + name
     plats = list(spec.get("platforms", []))
     for attempt in (plats, [p for p in plats if p != "x"]):
         if not attempt:
@@ -389,7 +400,7 @@ def mirror(name, meta, cfg, spec, source=None):
             if r.status_code >= 300 or all_failed(r):
                 log_error(f"mirror/{spec['profile']}", f"copy of {name} to {attempt} failed: {r.text[:200]}")
             elif spec.get("name"):       # named copy (e.g. plavimikimaus): track its views as its own account
-                log_post(name, meta, r, attempt, spec["name"], spec["profile"], extra={"mirror_of": source})
+                log_post(logname, meta, r, attempt, spec["name"], spec["profile"], extra={"mirror_of": source})
             return
 
 
@@ -587,6 +598,8 @@ def post_one(profile, acct, cfg, assets, turns):
     if acct.get("approval") == "manual":     # only clips you approved in Clip Studio
         ok = set((cfg.get("studio") or {}).get("approved") or [])
         clips = [c for c in clips if c in ok]
+    if acct.get("commentary"):       # Instagram: only clips with their commentator version (".ig", commentary.py)
+        clips = [c for c in clips if c[:-4] + ".ig" in names]
     name = pick_clip(clips, acct["streamers"], turns.get(profile, {}).get("last"),
                      acct.get("priority", []), acct.get("favor", []))
     wanted = os.environ.get("POST_CLIP", "").strip()   # "Post now" from Clip Studio
@@ -612,6 +625,9 @@ def post_one(profile, acct, cfg, assets, turns):
     meta_name = name[:-4] + ".json"
     WORK.mkdir(exist_ok=True)
     run(["gh", "release", "download", QUEUE_TAG, "-p", name, "-D", WORK, "--clobber"])
+    if acct.get("commentary") and name[:-4] + ".ig" in names:      # post the commentator version instead
+        run(["gh", "release", "download", QUEUE_TAG, "-p", name[:-4] + ".ig", "-D", WORK, "--clobber"])
+        (WORK / (name[:-4] + ".ig")).replace(WORK / name)
     meta = {"caption": "", "title": "", "hook": "", "credit": ""}
     if meta_name in names:
         run(["gh", "release", "download", QUEUE_TAG, "-p", meta_name, "-D", WORK, "--clobber"])
@@ -655,7 +671,7 @@ def post_one(profile, acct, cfg, assets, turns):
         log_post(name, meta, resp, all_platforms, profile, acct.get("upload_user", profile))
         mirror(name, meta, cfg, acct.get("mirror"), profile)
         keep_for_compilation(name, meta_name, meta, cfg)
-        for n in (name, meta_name, name[:-4] + ".jpg"):
+        for n in (name, meta_name, name[:-4] + ".jpg", name[:-4] + ".ig"):
             if n in names:
                 run(["gh", "release", "delete-asset", QUEUE_TAG, n, "-y"], check=False)
         print(f"[{profile}] posted {name} directly: {direct_links}")
@@ -692,9 +708,9 @@ def post_one(profile, acct, cfg, assets, turns):
         notify(meta, final, cfg)
     log_post(name, meta, resp, all_platforms, profile, acct.get("upload_user", profile),
              direct_links)
-    mirror(name, meta, cfg, acct.get("mirror"))
+    mirror(name, meta, cfg, acct.get("mirror"), profile)
     keep_for_compilation(name, meta_name, meta, cfg)
-    for n in (name, meta_name, name[:-4] + ".jpg"):
+    for n in (name, meta_name, name[:-4] + ".jpg", name[:-4] + ".ig"):
         if n in names:
             if run(["gh", "release", "delete-asset", QUEUE_TAG, n, "-y"], check=False):
                 print(f"[{profile}] could not delete {n}; next run removes it")
