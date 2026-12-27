@@ -1,5 +1,5 @@
 {
- "updated": 1798393774,
+ "updated": 1798393852,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1398,6 +1398,37 @@
    "duration": 60,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261227174100_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227174100_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227174100_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.mp4",
+   "made_at": 1798393773,
+   "hook": "Delić poludeo tokom sparing treninga",
+   "title": "Delić totalno izgubio živce na sparing treningu",
+   "caption": "Delić i ekipa ozbiljno shvatili pripreme za meč, ali ovakvu reakciju u ringu niko nije očekivao. Ko ovde izvlači deblji kraj? #delic #sparing #trening #balkanclips",
+   "layout": "split",
+   "duration": null,
+   "said": "me, gdje spremi se već samo apa, apa, apa. Treneru, ja mislim da je to gotovo kraj. Mi nemamo šta tu da tražim. Ljudi moji začepljeno kao u filmovi. Pa da li, pogodim, ti kažeš to svi raskravljeno se zaleti meni u stomak, pa šta da me pukne, evo te, ja moram da se branim, čoveč.",
+   "check": {
+    "ai": true,
+    "fixed": 9,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "nema → nemamo",
+     "što → šta",
+     "pražem. → tražim",
+     "moj → moji",
+     "začestavljeno → začepljeno",
+     "filopiki. → filmovi"
+    ],
+    "rejected": null
+   }
   }
  ]
 }
