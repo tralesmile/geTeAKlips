@@ -1,0 +1,154 @@
+"""Free AI video on Kaggle's free GPU (owner, 27 Dec 2026).
+
+Kaggle gives a phone-verified account ~30 GPU hours a week (2x T4). A GitHub job pushes a small Python script
+to Kaggle as a private "kernel"; it runs headless on the GPU with Wan 2.2 TI2V-5B (open model, Apache 2.0):
+each AI picture becomes a ~5 s moving 480p shot. The job waits, downloads the shots and puts them on the
+GitHub release "kaggle-video" (toons.py / the Create page can then use them instead of a still picture).
+
+Secrets (GitHub): KAGGLE_API_TOKEN (new Kaggle "API token"), or KAGGLE_USERNAME + KAGGLE_KEY (old kaggle.json).
+
+  python -m clipper.kaggle_video test        # 1 AI picture -> 1 moving shot -> release "kaggle-video"
+  python -m clipper.kaggle_video run <jobs.json>   # [{"name", "image_url", "prompt"}] -> shots
+"""
+import json
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+from .common import WORK, log_error, run
+
+REPO = os.environ.get("GITHUB_REPOSITORY", "tralesmile/geTeAKlips")
+TAG = "kaggle-video"
+SLUG = "clipstudio-video"
+
+KERNEL = r'''
+# Clip Studio: image -> short vertical video with Wan 2.2 TI2V-5B on Kaggle's free T4 GPU.
+import json, os, subprocess, sys, time, traceback, urllib.request
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.35", "transformers", "accelerate",
+                "ftfy", "imageio", "imageio-ffmpeg", "sentencepiece"], check=False)
+import torch
+from diffusers import WanImageToVideoPipeline, AutoencoderKLWan
+from diffusers.utils import export_to_video, load_image
+
+JOBS = json.loads(__JOBS__)
+OUT = "/kaggle/working"
+log = {"started": time.time(), "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "none", "shots": []}
+model = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
+vae = AutoencoderKLWan.from_pretrained(model, subfolder="vae", torch_dtype=torch.float32)
+pipe = WanImageToVideoPipeline.from_pretrained(model, vae=vae, torch_dtype=torch.float16)
+pipe.enable_model_cpu_offload()
+try:
+    pipe.vae.enable_tiling()
+except Exception:
+    pass
+W, H, FRAMES = 480, 832, 81           # vertical 480p, ~5 s at 16 fps
+for job in JOBS:
+    t = time.time()
+    try:
+        path = f"{OUT}/in_{job['name']}.jpg"
+        urllib.request.urlretrieve(job["image_url"], path)
+        img = load_image(path).convert("RGB")
+        # fill a vertical frame: crop the middle of the (square) picture
+        s = img.height / H
+        w = int(W * s)
+        img = img.crop(((img.width - w) // 2, 0, (img.width - w) // 2 + w, img.height)).resize((W, H))
+        frames = pipe(image=img, prompt=job["prompt"],
+                      negative_prompt="text, letters, watermark, logo, blurry, distorted face, extra limbs, static",
+                      height=H, width=W, num_frames=FRAMES, num_inference_steps=int(job.get("steps", 30)),
+                      guidance_scale=5.0).frames[0]
+        export_to_video(frames, f"{OUT}/{job['name']}.mp4", fps=16)
+        log["shots"].append({"name": job["name"], "ok": True, "seconds": round(time.time() - t)})
+    except Exception as e:
+        log["shots"].append({"name": job["name"], "ok": False, "error": traceback.format_exc()[-1500:]})
+    torch.cuda.empty_cache()
+    json.dump(log, open(f"{OUT}/log.json", "w"), indent=1)
+log["finished"] = time.time()
+json.dump(log, open(f"{OUT}/log.json", "w"), indent=1)
+'''
+
+
+def env_ok():
+    return bool(os.environ.get("KAGGLE_API_TOKEN") or (os.environ.get("KAGGLE_USERNAME") and os.environ.get("KAGGLE_KEY")))
+
+
+def kaggle(*args, timeout=600, check=True):
+    r = subprocess.run(["kaggle", *args], capture_output=True, text=True, timeout=timeout)
+    if check and r.returncode:
+        raise RuntimeError(f"kaggle {' '.join(args[:2])}: {(r.stderr or r.stdout)[-400:]}")
+    return r.stdout
+
+
+def user():
+    if os.environ.get("KAGGLE_USERNAME"):
+        return os.environ["KAGGLE_USERNAME"]
+    out = kaggle("config", "view", check=False)
+    for line in out.splitlines():
+        if "username" in line.lower():
+            return line.split(":", 1)[1].strip()
+    raise RuntimeError("could not tell the Kaggle user name: add the GitHub secret KAGGLE_USERNAME")
+
+
+def run_jobs(jobs, wait_hours=5.0):
+    """Push the script with `jobs`, wait for Kaggle, download the shots. Returns {name: Path}."""
+    if not env_ok():
+        raise RuntimeError("no Kaggle key: add KAGGLE_API_TOKEN (or KAGGLE_USERNAME + KAGGLE_KEY) to GitHub secrets")
+    folder = WORK / "kaggle"
+    folder.mkdir(parents=True, exist_ok=True)
+    who = user()
+    (folder / "kernel.py").write_text(KERNEL.replace("__JOBS__", repr(json.dumps(jobs))), encoding="utf-8")
+    (folder / "kernel-metadata.json").write_text(json.dumps({
+        "id": f"{who}/{SLUG}", "title": SLUG, "code_file": "kernel.py", "language": "python",
+        "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
+        "dataset_sources": [], "competition_sources": [], "kernel_sources": []}, indent=1))
+    print(kaggle("kernels", "push", "-p", str(folder), "--accelerator", "NvidiaTeslaT4", check=False) or "pushed")
+    start, status = time.time(), ""
+    while time.time() - start < wait_hours * 3600:
+        time.sleep(60)
+        status = kaggle("kernels", "status", f"{who}/{SLUG}", check=False).lower()
+        print(f"[kaggle] {int((time.time() - start) / 60)} min: {status.strip()[-80:]}")
+        if any(w in status for w in ("complete", "error", "cancel")):
+            break
+    out = folder / "out"
+    out.mkdir(exist_ok=True)
+    kaggle("kernels", "output", f"{who}/{SLUG}", "-p", str(out), timeout=1800, check=False)
+    log = {}
+    if (out / "log.json").exists():
+        log = json.loads((out / "log.json").read_text())
+    print(f"[kaggle] status {status.strip()[-60:]}; log: {json.dumps(log)[:1500]}")
+    shots = {j["name"]: out / f"{j['name']}.mp4" for j in jobs if (out / f"{j['name']}.mp4").exists()}
+    if len(shots) < len(jobs):
+        log_error("kaggle-video", f"{len(shots)} of {len(jobs)} moving shots made on Kaggle ({status.strip()[-60:]})")
+    return shots
+
+
+def publish(paths):
+    subprocess.run(["gh", "release", "create", TAG, "-R", REPO, "--title", "Kaggle AI video shots",
+                    "--notes", "Moving shots made on Kaggle's free GPU (clipper/kaggle_video.py)."], capture_output=True)
+    if paths:
+        run(["gh", "release", "upload", TAG, "-R", REPO, *map(str, paths), "--clobber"])
+
+
+def test():
+    """One AI picture (made the normal way) -> one moving shot."""
+    from . import toons
+    WORK.mkdir(parents=True, exist_ok=True)
+    pic = toons.picture("a Balkan grandmother in a cosy village kitchen stirring a big pot of sarma, steam rising",
+                        WORK / "kg_test.jpg", 7, toons.STYLES["toon"])
+    publish([pic])                       # Kaggle downloads the picture from the public release
+    url = f"https://github.com/{REPO}/releases/download/{TAG}/kg_test.jpg"
+    shots = run_jobs([{"name": "kg_test", "image_url": url,
+                       "prompt": "the grandmother stirs the pot and smiles at the camera, steam rising, gentle "
+                                 "camera push in, warm kitchen light, 3D cartoon animation"}])
+    publish(list(shots.values()))
+    print("test shots:", {k: str(v) for k, v in shots.items()})
+
+
+if __name__ == "__main__":
+    mode = (sys.argv[1:] or ["test"])[0]
+    if mode == "run":
+        jobs = json.loads(Path(sys.argv[2]).read_text())
+        publish(list(run_jobs(jobs).values()))
+    else:
+        test()

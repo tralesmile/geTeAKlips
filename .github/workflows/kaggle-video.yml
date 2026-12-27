@@ -1,0 +1,39 @@
+name: Kaggle AI video (free GPU)
+
+# Moving AI shots made on Kaggle's free GPU (clipper/kaggle_video.py). mode=test: 1 picture -> 1 shot.
+# Needs GitHub secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME + KAGGLE_KEY). Results: release "kaggle-video".
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test"
+        default: "test"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kaggle-video
+  cancel-in-progress: false
+
+jobs:
+  kaggle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt "kaggle>=1.8"
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+        timeout-minutes: 320
+        run: python -m clipper.kaggle_video ${{ inputs.mode }}
