@@ -200,3 +200,23 @@ def complete(cfg, prompt, max_tokens=12000, search=0, images=None):
     log_error("ai", "all AI providers failed: " + " | ".join(errors))
     _note_failed_job(prompt)
     raise LLMError("all AI providers failed: " + " | ".join(errors))
+
+
+def search_web(cfg, prompt, max_tokens=3000):
+    """Gemini with live Google search, or "" when search isn't available (the free tier often has none).
+    Quiet on purpose: callers must say that they could not search instead of guessing."""
+    c = dict(cfg, llm=dict(cfg.get("llm") or {}, gemini_models=["gemini-3.6-flash", "gemini-3.5-flash-lite"]))
+    old = os.environ.get("GEMINI_NO_WAIT")
+    os.environ["GEMINI_NO_WAIT"] = "1"
+    before = set(_dead_keys)
+    try:
+        return _gemini(prompt, max_tokens, 1, c)
+    except Exception as e:
+        print(f"[llm] web search not available: {str(e)[:160]}", file=sys.stderr)
+        return ""
+    finally:
+        _dead_keys.clear()
+        _dead_keys.update(before)          # "no search quota" says nothing about the key's normal quota
+        os.environ.pop("GEMINI_NO_WAIT", None)
+        if old:
+            os.environ["GEMINI_NO_WAIT"] = old

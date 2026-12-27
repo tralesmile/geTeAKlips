@@ -1,0 +1,44 @@
+name: Create page test
+
+# Runs calls against the Clip Studio API like the Create page does (same routes, bot secret instead of a login), to
+# test it without the website. calls = JSON list of [method, path, body], e.g.
+#   [["PUT","p/testabc123",{"start":{"text":"..."}}],["POST","p/testabc123/run",{"step":"start"}]]
+# Never use it with "posts": that would really post.
+on:
+  workflow_dispatch:
+    inputs:
+      calls:
+        description: "JSON list of [method, path, body]"
+        required: true
+      upload:
+        description: "Optional: file name to upload a small test video as (cr_<id>_src.mp4)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          CS_SECRET: ${{ secrets.CS_SECRET }}
+          CALLS: ${{ inputs.calls }}
+          UPLOAD: ${{ inputs.upload }}
+        run: |
+          pip install -q requests
+          if [ -n "$UPLOAD" ]; then sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; ffmpeg -v error -f lavfi -i testsrc2=s=1080x1920:d=8 -f lavfi -i sine=d=8 -pix_fmt yuv420p -shortest up.mp4; fi
+          python3 - <<'PY'
+          import json, os, requests
+          api = json.load(open("docs/api.json"))["url"]; h = {"X-Bot-Secret": os.environ["CS_SECRET"]}
+          if os.environ["UPLOAD"]:
+              r = requests.post(f"{api}/bot/create/site/upload/{os.environ['UPLOAD']}", headers=h, data=open("up.mp4", "rb"), timeout=300)
+              print("UPLOAD", r.status_code, r.text[:300])
+          for m, path, *b in json.loads(os.environ["CALLS"]):
+              if "/posts" in path:
+                  raise SystemExit("posting is not allowed here")
+              r = requests.request(m, f"{api}/bot/create/site/{path}", headers=h, json=b[0] if b else None, timeout=60)
+              print("RESULT", m, path, r.status_code, r.text)
+          PY

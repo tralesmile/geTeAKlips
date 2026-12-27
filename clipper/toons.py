@@ -253,7 +253,21 @@ def make(cfg, acct, folder, state):
     lang = SERIES[series][0]
     used = state.setdefault(f"toon_used_{series}", [])
     s = script(cfg, series, used)
+    out, _ = render(cfg, s, lang, SERIES_STYLE.get(series, "toon"), acct.get("handle", ""), folder)
+    used.append(s.get("topic") or s.get("title", ""))
+    comment = {"sr": "Šta vi mislite? 👇", "en": "What do you think? 👇"}[lang]
+    return out, {"title": s.get("title") or series, "hook": s.get("title", ""), "topic": f"{series}: {s.get('topic', '')}",
+                 "caption": f"{s.get('caption', '')}\n{s.get('hashtags', '')}".strip(),
+                 "comment": comment, "category": "2" if series == "auto" else ("28" if series == "whatif" else "23"),
+                 "series": series}
+
+
+def render(cfg, s, lang, look, handle, folder, reuse=None, max_pics=None):
+    """Voice + pictures + captions for a finished script `s` (scenes with text + picture, title). `look` is a
+    key of STYLES. `reuse` = {scene index: picture file} keeps pictures from an earlier version (Create page).
+    Returns (video, {scene index: picture file})."""
     scenes = s["scenes"]
+    reuse, pics = reuse or {}, {}
 
     text = " ".join(x["text"].strip() for x in scenes)
     mp3 = folder / "voice.mp3"
@@ -264,15 +278,17 @@ def make(cfg, acct, folder, state):
     accent = random.choice([(255, 214, 64), (154, 168, 255), (255, 143, 214), (67, 209, 158)])
     seed = random.randint(1, 10 ** 6)
     parts, stills = [], []
-    max_pics = int((cfg.get("formats") or {}).get("pictures_per_video", 4))
+    max_pics = max_pics or int((cfg.get("formats") or {}).get("pictures_per_video", 4))
     # pick which scenes get their own picture (spread out, always first and last); others reuse one
     n = len(scenes)
+    max_pics = min(max_pics, n)
     own = sorted({0, n - 1} | {round(k * (n - 1) / max(max_pics - 1, 1)) for k in range(max_pics)})[:max_pics]
     for i, (sc, (a, b)) in enumerate(zip(scenes, times)):
         still = None
         if i in own:
             try:
-                pic = picture(sc["picture"], folder / f"pic{i}.jpg", seed + i, STYLES[SERIES_STYLE.get(series, "toon")])
+                pic = reuse.get(i) or picture(sc["picture"], folder / f"pic{i}.jpg", seed + i, STYLES[look])
+                pics[i] = pic
                 still = frame(pic, folder / f"still{i}.jpg", accent)
             except Exception as e:
                 if not stills:
@@ -289,16 +305,11 @@ def make(cfg, acct, folder, state):
         timeout=600)
 
     ass = folder / "captions.ass"
-    edit.write_ass(ass, words, s.get("title", ""), acct.get("handle", ""), total, "toon", 3.0)
+    edit.write_ass(ass, words, s.get("title", ""), handle, total, "toon", 3.0)
     out = folder / "toon.mp4"
     run(["ffmpeg", "-y", "-v", "error", "-i", str(silent), "-i", str(mp3), "-filter_complex",
          f"[0:v]subtitles=filename='{ass.resolve()}':fontsdir='{edit.FONT_DIR}'[v];"
          "[1:a]apad,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]",
          "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
          "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", str(out)], timeout=1500)
-    used.append(s.get("topic") or s.get("title", ""))
-    comment = {"sr": "Šta vi mislite? 👇", "en": "What do you think? 👇"}[lang]
-    return out, {"title": s.get("title") or series, "hook": s.get("title", ""), "topic": f"{series}: {s.get('topic', '')}",
-                 "caption": f"{s.get('caption', '')}\n{s.get('hashtags', '')}".strip(),
-                 "comment": comment, "category": "2" if series == "auto" else ("28" if series == "whatif" else "23"),
-                 "series": series}
+    return out, pics

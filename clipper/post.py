@@ -111,7 +111,7 @@ def build_fields(meta, cfg, platforms=None, profile=None):
     credit = meta.get("credit", "")
     paid = bool(streamer.get("paid_partnership"))
     disclosure = "Paid partnership. " if paid else ""
-    caption = f"{disclosure}{meta['caption']} 🎥 {credit}\n{tags}".strip()
+    caption = f"{disclosure}{meta['caption']}{f' 🎥 {credit}' if credit else ''}\n{tags}".strip()
     title = meta["title"] or meta["hook"] or f"{credit} stream moment".strip()
     posting = cfg["posting"]
     fields = [("user", profile or streamer.get("profile") or posting.get("upload_post_user", "default")),
@@ -120,7 +120,7 @@ def build_fields(meta, cfg, platforms=None, profile=None):
               ("tiktok_title", caption[:2200]),
               ("instagram_title", caption[:2200]),
               ("youtube_title", (title[:90] + " #shorts")[:100]),
-              ("youtube_description", f"{meta['caption']}\n\nCredit: {credit}\n{tags}"),
+              ("youtube_description", f"{meta['caption']}\n\n" + (f"Credit: {credit}\n" if credit else "") + tags),
               ("privacyStatus", "public"),
               ("categoryId", str(meta.get("category") or "20"))]  # 20 = Gaming, 24 = Entertainment
     cover = int(meta.get("cover_ms") or 500)          # peak frame as the cover

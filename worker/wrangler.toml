@@ -8,6 +8,7 @@ compatibility_date = "2026-11-01"
 crons = [
   "17 3 * * *",   # daily: refresh Instagram tokens before they expire
   "8 * * * *",    # hourly: posting timer (TIMER_CRON in src/index.js)
+  "*/10 * * * *", # planned posts of the Create page (CREATE_CRON in src/index.js)
 ]
 
 # KV namespace for connected-account tokens; the deploy workflow creates it and fills the id
@@ -23,6 +24,15 @@ class_name = "LiveBoard"
 [[migrations]]
 tag = "v1-live"
 new_sqlite_classes = ["LiveBoard"]
+
+# Create page: video projects (Durable Object, src/create.js)
+[[durable_objects.bindings]]
+name = "CREATE"
+class_name = "CreateStore"
+
+[[migrations]]
+tag = "v2-create"
+new_sqlite_classes = ["CreateStore"]
 
 [[kv_namespaces]]
 binding = "TOKENS"

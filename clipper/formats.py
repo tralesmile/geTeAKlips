@@ -185,14 +185,25 @@ def panel(d, box, fill, radius=34):
     d.rounded_rectangle(box, radius=radius, fill=fill)
 
 
+QUIZ_TEXT = {   # words on the quiz cards; "head" can be replaced per quiz (Create page)
+    "sr": {"head": "POGODI IGRAČA", "intro": ["3 TRAGA", "3 SEKUNDE"], "sub": "Koliko brzo ćeš pogoditi?", "answer": "ODGOVOR",
+           "outro": "Da li si pogodio? Piši u komentar!", "say": "Pogodi igrača iz tri traga. Imaš tri sekunde posle poslednjeg!",
+           "clue": "Trag {n}. {text}", "reveal": "To je {answer}! {fact}"},
+    "en": {"head": "GUESS WHO", "intro": ["3 CLUES", "3 SECONDS"], "sub": "How fast can you get it?", "answer": "ANSWER",
+           "outro": "Did you get it? Comment below!", "say": "Three clues. You have three seconds after the last one!",
+           "clue": "Clue {n}. {text}", "reveal": "It's {answer}! {fact}"},
+}
+
+
 def quiz_card(theme, q, shown, stage, handle, count=None):
     """stage: intro | clue | count | reveal | outro"""
+    txt = q.get("txt") or QUIZ_TEXT["sr"]
     img = pitch(theme)
     d = ImageDraw.Draw(img)
     accent = theme[2]
     panel(d, (140, 170, W - 140, 300), accent)
-    f = font(FONT_HEAVY, 64)
-    centered(d, ["POGODI IGRAČA"], f, 196, (20, 20, 20))
+    f, head = fitted(d, txt["head"], FONT_HEAVY, W - 330, 1, 64, 30)
+    centered(d, head, f, 196 + (64 - f.size) // 2, (20, 20, 20))
     y = 380
     for i, clue in enumerate(q["clues"][:shown]):
         panel(d, (90, y, W - 90, y + 250), (12, 16, 22))
@@ -211,39 +222,39 @@ def quiz_card(theme, q, shown, stage, handle, count=None):
         centered(d, [str(count)], f, 1260, accent, stroke=10)
     if stage == "intro":
         f = font(FONT_HEAVY, 76)
-        centered(d, ["3 TRAGA", "3 SEKUNDE"], f, 820, (255, 255, 255), stroke=6)
+        centered(d, txt["intro"], f, 820, (255, 255, 255), stroke=6)
         f2 = font(FONT_BODY, 46)
-        centered(d, ["Koliko brzo ćeš pogoditi?"], f2, 1050, (230, 230, 230))
+        centered(d, [txt["sub"]], f2, 1050, (230, 230, 230))
     if stage in ("reveal", "outro"):
         panel(d, (70, 1220, W - 70, 1700), (255, 255, 255))
         f2 = font(FONT_BODY, 44)
-        centered(d, ["ODGOVOR"], f2, 1250, (90, 90, 90))
+        centered(d, [txt["answer"]], f2, 1250, (90, 90, 90))
         af, alines = fitted(d, q["answer"].upper(), FONT_HEAVY, W - 200, 2, 104, 60)
         yy = centered(d, alines, af, 1320, (20, 20, 20))
         ff, flines = fitted(d, q.get("fact", ""), FONT_BODY, W - 220, 3, 40, 32)
         centered(d, flines, ff, yy + 20, (60, 60, 60))
     if stage == "outro":
         f = font(FONT_HEAVY, 54)
-        centered(d, ["Da li si pogodio? Piši u komentar!"], font(FONT_HEAVY, 42), 1735, accent, stroke=4)
+        centered(d, [txt["outro"]], font(FONT_HEAVY, 42), 1735, accent, stroke=4)
     if handle:
         centered(d, [handle], font(FONT_BODY, 34), H - 70, (220, 220, 220))
     return img
 
 
-def wyr_card(theme, a, b, rnd, total, count=None, handle=""):
+def wyr_card(theme, a, b, rnd, total, count=None, handle="", lang="en"):
     img = Image.new("RGB", (W, H))
     d = ImageDraw.Draw(img)
     d.rectangle((0, 0, W, H // 2), fill=(214, 48, 64))
     d.rectangle((0, H // 2, W, H), fill=(40, 96, 220))
     tf = font(FONT_HEAVY, 52)
-    centered(d, [f"WOULD YOU RATHER  {rnd}/{total}"], tf, 140, (255, 255, 255), stroke=4)
+    centered(d, [f"{'ŠTA BI RADIJE' if lang == 'sr' else 'WOULD YOU RATHER'}  {rnd}/{total}"], tf, 140, (255, 255, 255), stroke=4)
     for text, (y0, y1) in ((a, (240, H // 2 - 60)), (b, (H // 2 + 60, H - 200))):
         f, lines = fitted(d, text, FONT_HEAVY, W - 160, 4, 92, 50)
         lh = int(f.size * 1.18)
         centered(d, lines, f, y0 + (y1 - y0 - len(lines) * lh) / 2, (255, 255, 255), lh, stroke=5)
     d.ellipse((W // 2 - 95, H // 2 - 95, W // 2 + 95, H // 2 + 95), fill=(255, 255, 255))
     of = font(FONT_HEAVY, 64)
-    centered(d, ["OR" if not count else str(count)], of, H // 2 - 40, (20, 20, 20))
+    centered(d, [("ILI" if lang == "sr" else "OR") if not count else str(count)], of, H // 2 - 40, (20, 20, 20))
     if handle:
         centered(d, [handle], font(FONT_BODY, 34), H - 90, (235, 235, 235))
     return img
@@ -309,25 +320,31 @@ def make_quiz(cfg, acct, folder, state):
         print(f"quiz rejected by fact check: {chk.get('wrong')}")
     else:
         raise RuntimeError("no quiz passed the fact check")
-    theme, handle, parts = random.choice(THEMES), acct.get("handle", ""), []
-    VOICE_OF["sr"] = random.choice(voice.VOICES["sr"])
-    a, d = say("Pogodi igrača iz tri traga. Imaš tri sekunde posle poslednjeg!", "sr", folder, "intro")
-    parts.append(segment(quiz_card(theme, q, 0, "intro", handle), a, d + 0.3, folder / "p0.mp4"))
-    for i, clue in enumerate(q["clues"][:3]):
-        a, d = say(f"Trag {i + 1}. {clue}", "sr", folder, f"c{i}")
-        parts.append(segment(quiz_card(theme, q, i + 1, "clue", handle), a, d + 0.6, folder / f"p{i + 1}.mp4"))
-    t = tick(folder / "tick.wav")
-    for n in (3, 2, 1):
-        parts.append(segment(quiz_card(theme, q, 3, "count", handle, n), t, 1.0, folder / f"n{n}.mp4"))
-    a, d = say(f"To je {q['answer']}! {q.get('fact', '')}", "sr", folder, "reveal")
-    parts.append(segment(quiz_card(theme, q, 3, "reveal", handle), a, d + 0.4, folder / "r.mp4"))
-    a, d = say("Da li si pogodio? Piši u komentar!", "sr", folder, "outro")
-    parts.append(segment(quiz_card(theme, q, 3, "outro", handle), a, d + 0.8, folder / "o.mp4"))
-    out = concat(parts, folder / "quiz.mp4")
+    out = render_quiz(q, "sr", acct.get("handle", ""), folder)
     state.setdefault("quiz_used", []).append(q["answer"])
     title = unique_title(state, q.get("title"), f"Pogodi igrača iz 3 traga #{len(state.get('titles_used', [])) + 1}")
     return out, {"title": title, "caption": f"{q.get('caption', '')}\n{q.get('hashtags', '#fudbal #kviz')}".strip(),
                  "hook": title, "comment": "Koji trag te je odao? 👇", "category": "17", "topic": q["answer"]}
+
+
+def render_quiz(q, lang, handle, folder):
+    """Quiz video from finished texts: q = {clues[3], answer, fact, optional txt (see QUIZ_TEXT)}."""
+    txt = q["txt"] = dict(QUIZ_TEXT[lang], **(q.get("txt") or {}))
+    theme, parts = random.choice(THEMES), []
+    VOICE_OF[lang] = random.choice(voice.VOICES[lang])
+    a, d = say(txt["say"], lang, folder, "intro")
+    parts.append(segment(quiz_card(theme, q, 0, "intro", handle), a, d + 0.3, folder / "p0.mp4"))
+    for i, clue in enumerate(q["clues"][:3]):
+        a, d = say(txt["clue"].format(n=i + 1, text=clue), lang, folder, f"c{i}")
+        parts.append(segment(quiz_card(theme, q, i + 1, "clue", handle), a, d + 0.6, folder / f"p{i + 1}.mp4"))
+    t = tick(folder / "tick.wav")
+    for n in (3, 2, 1):
+        parts.append(segment(quiz_card(theme, q, 3, "count", handle, n), t, 1.0, folder / f"n{n}.mp4"))
+    a, d = say(txt["reveal"].format(answer=q["answer"], fact=q.get("fact", "")), lang, folder, "reveal")
+    parts.append(segment(quiz_card(theme, q, 3, "reveal", handle), a, d + 0.4, folder / "r.mp4"))
+    a, d = say(txt["outro"], lang, folder, "outro")
+    parts.append(segment(quiz_card(theme, q, 3, "outro", handle), a, d + 0.8, folder / "o.mp4"))
+    return concat(parts, folder / "quiz.mp4")
 
 
 def unique_title(state, title, fallback):
@@ -346,18 +363,7 @@ def make_wyr(cfg, acct, folder, state):
     rounds = [r for r in w.get("rounds", []) if isinstance(r, list) and len(r) == 2][:3]
     if len(rounds) < 3:
         raise RuntimeError("would-you-rather reply had fewer than 3 rounds")
-    theme, handle, parts = random.choice(THEMES), acct.get("handle", ""), []
-    VOICE_OF["en"] = random.choice(voice.VOICES["en"])
-    t = tick(folder / "tick.wav")
-    for i, (a_txt, b_txt) in enumerate(rounds):
-        a, d = say(f"Would you rather {a_txt}... or {b_txt}?", "en", folder, f"r{i}", "+4%")
-        parts.append(segment(wyr_card(theme, a_txt, b_txt, i + 1, 3, handle=handle), a, d + 0.3, folder / f"q{i}.mp4"))
-        for n in (3, 2, 1):
-            parts.append(segment(wyr_card(theme, a_txt, b_txt, i + 1, 3, n, handle), t, 0.8, folder / f"q{i}n{n}.mp4"))
-    a, d = say("Comment your three picks. Red or blue?", "en", folder, "outro")
-    parts.append(segment(wyr_card(theme, "Comment your 3 picks", "Red or blue?", 3, 3, handle=handle), a, d + 0.8,
-                         folder / "o.mp4"))
-    out = concat(parts, folder / "wyr.mp4")
+    out = render_wyr(rounds, "en", acct.get("handle", ""), folder)
     state.setdefault("wyr_used", []).extend(f"{x} / {y}" for x, y in rounds)
     title = unique_title(state, w.get("title"), f"Would you rather {rounds[0][0]}?"[:70])
     return out, {"title": title, "caption": f"{w.get('caption', '')}\n{w.get('hashtags', '#wouldyourather')}".strip(),
@@ -365,17 +371,47 @@ def make_wyr(cfg, acct, folder, state):
                  "topic": rounds[0][0]}
 
 
+def render_wyr(rounds, lang, handle, folder):
+    """'Would you rather' video from 3 finished rounds [[A, B], ...]."""
+    theme, parts = random.choice(THEMES), []
+    VOICE_OF[lang] = random.choice(voice.VOICES[lang])
+    line = "Šta bi radije: {a}... ili {b}?" if lang == "sr" else "Would you rather {a}... or {b}?"
+    end = ("Napiši svoja tri izbora. Crveno ili plavo?", "Napiši svoja 3 izbora", "Crveno ili plavo?") if lang == "sr" else \
+        ("Comment your three picks. Red or blue?", "Comment your 3 picks", "Red or blue?")
+    t = tick(folder / "tick.wav")
+    for i, (a_txt, b_txt) in enumerate(rounds):
+        a, d = say(line.format(a=a_txt, b=b_txt), lang, folder, f"r{i}", "+4%")
+        parts.append(segment(wyr_card(theme, a_txt, b_txt, i + 1, 3, handle=handle, lang=lang), a, d + 0.3, folder / f"q{i}.mp4"))
+        for n in (3, 2, 1):
+            parts.append(segment(wyr_card(theme, a_txt, b_txt, i + 1, 3, n, handle, lang), t, 0.8, folder / f"q{i}n{n}.mp4"))
+    a, d = say(end[0], lang, folder, "outro")
+    parts.append(segment(wyr_card(theme, end[1], end[2], 3, 3, handle=handle, lang=lang), a, d + 0.8,
+                         folder / "o.mp4"))
+    return concat(parts, folder / "wyr.mp4")
+
+
 def make_story(cfg, acct, folder, state):
     lang = acct.get("language", "sr")
     used = state.get(f"story_used_{lang}", [])[-40:]
     s = ask(cfg, STORY_PROMPT[lang].format(used="; ".join(used) or "-"))
     text, title = s["story"].strip(), s.get("title", "").strip()
+    out = render_story(text, title, lang, acct.get("handle", ""), folder)
+    state.setdefault(f"story_used_{lang}", []).append(s.get("topic") or title)
+    note = "Izmišljena priča." if lang == "sr" else "Fictional story."
+    return out, {"title": title or ("Priča" if lang == "sr" else "Storytime"),
+                 "caption": f"{s.get('caption', '')} {note}\n{s.get('hashtags', '')}".strip(),
+                 "hook": title, "category": "24", "topic": s.get("topic") or title,
+                 "comment": "Šta biste vi uradili? 👇" if lang == "sr" else "What would you have done? 👇"}
+
+
+def render_story(text, title, lang, handle, folder):
+    """Narrated story over muted gameplay from finished texts."""
     mp3 = folder / "story.mp3"
     words = voice.speak_best(text, lang, str(mp3))
     dur = voice.duration(str(mp3)) + 0.8
     back = bg.pick(folder / "bg.mp4", dur)
     ass = folder / "story.ass"
-    edit.write_ass(ass, words, title, acct.get("handle", ""), dur, "gameplay", 3.2)
+    edit.write_ass(ass, words, title, handle, dur, "gameplay", 3.2)
     out = folder / "story.mp4"
     run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "-1", "-i", str(back), "-i", str(mp3),
          "-filter_complex",
@@ -383,12 +419,7 @@ def make_story(cfg, acct, folder, state):
          "[1:a]apad,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]",
          "-map", "[v]", "-map", "[a]", "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
          "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", str(out)], timeout=1500)
-    state.setdefault(f"story_used_{lang}", []).append(s.get("topic") or title)
-    note = "Izmišljena priča." if lang == "sr" else "Fictional story."
-    return out, {"title": title or ("Priča" if lang == "sr" else "Storytime"),
-                 "caption": f"{s.get('caption', '')} {note}\n{s.get('hashtags', '')}".strip(),
-                 "hook": title, "category": "24", "topic": s.get("topic") or title,
-                 "comment": "Šta biste vi uradili? 👇" if lang == "sr" else "What would you have done? 👇"}
+    return out
 
 
 def make_toon(cfg, acct, folder, state):

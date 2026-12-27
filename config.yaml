@@ -526,6 +526,38 @@ reality:
     # @zvezdegrandaofficial blocks downloads (tested 19 Dec)
     - https://www.tiktok.com/@zvezdegrande1         # Zvezde Granda fan page
 
+# Create page (Clip Studio → Create, clipper/create.py): the owner makes single videos together with the AI.
+# Nothing here posts by itself: only what he taps Post or Schedule on goes out.
+create:
+  keep_days: 21              # preview files are deleted after this (posted videos stay online of course)
+  pictures_per_video: 6      # AI pictures in one cartoon / picture story made here
+  part_minutes: 90           # of a long stream, this much is searched for moments (newest part if no time is given)
+  # Real accounts = "<Upload-Post user>/<platform>". lang + about help the AI choose; every other fact
+  # (connected, paused, posting hours) comes from posting.profiles.
+  accounts:
+    default/tiktok: {name: "carczarr TikTok", lang: sr, about: "Balkan streamer moments, 94% North Macedonian viewers"}
+    default/instagram: {name: "carczarr Instagram", lang: sr, about: "animated Balkan stories and car videos"}
+    default/youtube: {name: "carczarr YouTube", lang: sr, about: "small channel, almost no views so far"}
+    gta/tiktok: {name: "@marlog2 TikTok", lang: sr, about: "main Balkan streamer account, funny moments and rage"}
+    gta/instagram: {name: "@tipsterko Instagram", lang: sr, about: "football tips only", topics: [sports]}
+    tips/instagram: {name: "yugoslovenko Instagram", lang: sr, about: "Balkan memes, vicevi, animated jokes, cartoon dubs"}
+    tips/tiktok: {name: "MaliGangster TikTok", lang: sr, about: "Pinkove Zvezde moments only", topics: [pinkove_zvezde]}
+    tips/youtube: {name: "Reality YouTube", lang: sr, about: "Zadruga, Elita and other reality shows", topics: [reality, pinkove_zvezde]}
+    kai/youtube: {name: "MaloGaze YouTube", lang: en, about: "Kai Cenat and US streamer moments"}
+    kai/tiktok: {name: "MaloGaze TikTok", lang: en, about: "What if videos and would you rather, US viewers"}
+    kai/instagram: {name: "yugomemi Instagram", lang: sr, about: "Baka Prase and Balkan streamer moments"}
+    dom/tiktok: {name: "Biciklom TikTok", lang: en, about: "Dom and US streamer moments, 83% US viewers"}
+    dom/youtube: {name: "Biciklom YouTube", lang: sr, about: "funny Serbian dubs of old cartoons"}
+    dom/instagram: {name: "plavimikimaus Instagram", lang: sr, about: "Pinkove Zvezde with our commentary", topics: [pinkove_zvezde, reality]}
+  # topics = this account is only about these kinds; anything else gets a warning.
+  # Owner's rules (CLAUDE.md): footage of this kind may only go to these accounts. [] = no account yet.
+  only:
+    reality: [tips/instagram, tips/youtube]
+    pinkove_zvezde: [tips/tiktok, dom/instagram, tips/instagram, tips/youtube]
+    film_series: []          # waits for the new film-recap account (FUTURE_PLAN.md step 3.5)
+    owned_cartoon: []        # Tom & Jerry, Disney ...: never
+    old_cartoon: [dom/youtube, tips/instagram]   # public-domain cartoons
+
 # AI agent team (clipper/agents.py, workflow agents.yml), shown in Clip Studio → Agents.
 # Gemini agents run one after another in the morning, before posting starts at 13:07, so they never
 # overlap each other or the posting runs. Times are Skopje. A job that GitHub starts late still runs

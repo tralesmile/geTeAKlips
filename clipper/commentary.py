@@ -58,12 +58,38 @@ Prirodan govorni srpski, latinica sa č ć š ž đ, bez psovki i prostih reči,
 Odgovori SAMO JSON: {{"intro": "...", "jabs": [{{"gap": 0, "text": "..."}}], "verdict": "...", "question": "...",
 "top": "..."}}"""
 
+WRITE_EN = """You are the funniest commentator of short clips (like a sports commentator covering everyday chaos).
+Clip: {what}
+What happens: {story}
+Who is in it: {people}
+The funniest moment is at {punch:.1f}s. Do NOT talk there, let the original play.
+
+Write commentary that adds OUR humour (an opinion, a comparison, a reference); never describe what people already see:
+- intro: voice hook for the first 1-2 seconds, at most {intro_w} words.
+- jabs: at these moments the picture STOPS and you drop a short one-liner (at most 6 words) about what was just said:
+  {gaps}
+- verdict: the final verdict, at most 8 words (e.g. "Genius 1 : Game 0"), and question: a question for the comments,
+  at most 8 words.
+- top: text at the top of the screen for the whole clip, meme style, at most 7 words.
+Natural spoken English, no swearing, no insults about nations or religion, never invent facts about real people (comment
+only on what is visible).
+Reply ONLY with JSON: {{"intro": "...", "jabs": [{{"gap": 0, "text": "..."}}], "verdict": "...", "question": "...",
+"top": "..."}}"""
+
 JUDGE = """Ti si strogi urednik humora. Komentator na klipu ({story}):
 intro: {intro}
 dosetke: {jabs}
 presuda: {verdict} | pitanje: {question} | tekst gore: {top}
 funny 1-10 (da li dodaje pravi humor, a ne opisuje sliku?), serbian 1-10 (prirodan govorni srpski?).
 Odgovori SAMO JSON: {{"funny": 0, "serbian": 0, "problems": "šta popraviti"}}"""
+
+
+JUDGE_EN = """You are a strict comedy editor. Commentator on a clip ({story}):
+intro: {intro}
+one-liners: {jabs}
+verdict: {verdict} | question: {question} | text on top: {top}
+funny 1-10 (does it add real humour instead of describing the picture?), serbian 1-10 (here: natural spoken English?).
+Reply ONLY with JSON: {{"funny": 0, "serbian": 0, "problems": "what to fix"}}"""
 
 
 def points(clip, total, punch):
@@ -93,17 +119,19 @@ def points(clip, total, punch):
     return sorted(out)
 
 
-def write(cfg, what, scene, gaps):
+def write(cfg, what, scene, gaps, lang="sr", wish=""):
+    WRITE_, JUDGE_ = (WRITE, JUDGE) if lang == "sr" else (WRITE_EN, JUDGE_EN)
     story, people = scene.get("what_happens", ""), scene.get("people", "")
     punch = float(scene.get("punch_t") or 0)
     gap_text = "; ".join(f"{i}: u {t:.1f}s, upravo rečeno: \"{said}\"" for i, (t, said) in enumerate(gaps)) \
         or "(nema mesta: jabs prazan, samo intro i presuda)"
     best, notes = None, ""
     for attempt in range(3):
-        c = ask(cfg, WRITE.format(what=what, story=story, people=people, punch=punch, intro_w=5, gaps=gap_text)
+        c = ask(cfg, WRITE_.format(what=what, story=story, people=people, punch=punch, intro_w=5, gaps=gap_text)
+                + (f"\nThe owner's wish for this video (follow it): {wish}\n" if wish else "")
                 + (f"\nPRETHODNA VERZIJA ODBIJENA: {notes}\n" if notes else ""), 2500)
         jabs = "; ".join(f"{j.get('gap')}: {j.get('text')}" for j in c.get("jabs", []) if j.get("text"))
-        g = ask(cfg, JUDGE.format(story=story, intro=c.get("intro"), jabs=jabs, verdict=c.get("verdict"),
+        g = ask(cfg, JUDGE_.format(story=story, intro=c.get("intro"), jabs=jabs, verdict=c.get("verdict"),
                                   question=c.get("question"), top=c.get("top")), 800)
         f, s = int(g.get("funny") or 0), int(g.get("serbian") or 0)
         if re.search(RUDE, json.dumps(c, ensure_ascii=False), re.I):
@@ -114,12 +142,22 @@ def write(cfg, what, scene, gaps):
         if f >= 7 and s >= 8:
             break
         notes = str(g.get("problems"))
-    c = captions.proofread_json(best[1], cfg, "sr", context="smešan komentar na klipu")
+    c = captions.proofread_json(best[1], cfg, lang, context="smešan komentar na klipu")
     c["checks"] = {"funny": best[2], "serbian": best[3]}
     return c
 
 
-def say(text, out, kind="jab"):
+def say(text, out, kind="jab", lang="sr"):
+    if lang != "sr":
+        tone = {"intro": "You are a hilarious commentator, excitedly introducing a clip, fast and lively:",
+                "jab": "You are a funny commentator dropping a quick ironic one-liner:",
+                "verdict": "You are a commentator giving the final verdict, dramatic like a boxing announcer:"}[kind]
+        try:
+            voice.gemini_speak(text, "en", out, VOICE, style=tone + " Say only this:")
+        except Exception as e:
+            print(f"[komentar] gemini voice failed, edge voice: {e}")
+            voice.speak(text, voice.VOICES["en"][0], str(out), "+12%")
+        return voice.duration(str(out))
     style = {"intro": "Ti si zarazno smešan balkanski komentator, uzbuđeno najavljuješ klip, brzo i živo:",
              "jab": "Ti si smešan balkanski komentator, ubaciš kratku dosetku, ironično i živo:",
              "verdict": "Ti si balkanski komentator, izgovaraš presudu dramatično, kao sudija na boksu:"}[kind]
@@ -131,9 +169,9 @@ def say(text, out, kind="jab"):
     return voice.duration(str(out))
 
 
-def fit(cfg, text, room, out, kind):
-    d = say(text, out, kind)
-    if d > room * 1.2:
+def fit(cfg, text, room, out, kind, lang="sr"):
+    d = say(text, out, kind, lang)
+    if d > room * 1.2 and lang == "sr":
         new = shorter(cfg, text, max(2, int(len(text.split()) * room / d)))
         if new != text:
             text, d = new, say(new, out, kind)
@@ -226,8 +264,9 @@ def render(clip, total, c, plan, out, folder):
 TEMPOS = {}
 
 
-def make(clip, meta, out, cfg=None):
-    """Commentator version of `clip` -> `out`. Returns the commentary dict (with checks)."""
+def make(clip, meta, out, cfg=None, lang="sr", wish="", top=""):
+    """Commentator version of `clip` -> `out`. Returns the commentary dict (with checks).
+    Create page: lang "en", the owner's `wish`, and `top` = his own words for the text on top."""
     cfg = cfg or load_config()
     folder = Path(out).with_suffix("")
     folder.mkdir(parents=True, exist_ok=True)
@@ -237,7 +276,9 @@ def make(clip, meta, out, cfg=None):
     punch = scene.get("punch_t")
     punch = float(punch) if isinstance(punch, (int, float)) or str(punch).replace(".", "", 1).isdigit() else None
     gaps = points(clip, total, punch)
-    c = write(cfg, what, scene, gaps)
+    c = write(cfg, what, scene, gaps, lang, wish)
+    if top:
+        c["top"] = top
     jabs = {int(j.get("gap", -1)): j.get("text") for j in c.get("jabs", []) if j.get("text")}
     todo = [(0.0, c.get("intro"), "intro", 2.0)]
     todo += [(t, jabs[i], "jab", 2.0) for i, (t, _) in enumerate(gaps) if jabs.get(i)]
@@ -246,7 +287,7 @@ def make(clip, meta, out, cfg=None):
     for k, (t, text, kind, room) in enumerate(todo):
         if not text:
             continue
-        text, length, tempo = fit(cfg, text, room, folder / f"k{k}.mp3", kind)
+        text, length, tempo = fit(cfg, text, room, folder / f"k{k}.mp3", kind, lang)
         plan.append((t, max(room if kind == "verdict" else 0, length + 0.45), kind, text, str(folder / f"k{k}.mp3"), tempo))
     events = render(clip, total, c, plan, out, folder)
     c.update({"scene": scene, "points": gaps, "lines": [{"at": a, "len": d, "kind": k, "text": t} for a, d, k, t in events]})

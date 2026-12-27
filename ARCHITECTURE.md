@@ -139,6 +139,9 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 | `radar.py` | Trend radar: recent activity of current + candidate streamers, our 7-day performance, suggestions (clip more / pause / add); with switch `radar_auto` it applies them to studio.json. Writes state/radar.json (shown on radar.html). |
 | `analyze_video.py` | "Analyze a video" feature: Gemini watches a YouTube/TikTok/IG link and answers a question → state/analyses/. |
 | `health.py` | Twice-daily health report to the phone (clips made, queue size, failures). |
+| `create.py` | The engine of the Create page (§4e): one step of one video project per run (`start`, `script`, `make`, `render`, `change`, `post`). |
+| `create_rules.py` | Create page: every connected account once (`targets`), the owner's rules for what may go where and the honest platform check (`check`). |
+| `watch.py` | Gemini watches a video link or file and answers in JSON (small copy, Files API for big ones, key rotation); download errors in plain words (`CantOpen`). |
 | `remake.py`, `preview.py` | Re-render queued clips with the current editor; render test clips to the `preview` release. |
 | `digest.py` | Small exact summary of all numbers (accounts 7 d vs the 7 d before, hours, streamers, hook A/B, top posts, errors 24 h, queue per slot, tipsterko record, radar) → state/agents/digest.json, read by every agent. |
 | `captions.py` | Subtitle and text check (owner's rule, 21 Dec): Serbian Cyrillic → latinica, Whisper's made-up lines ("Hvala na gledanju", "Thanks for watching") and stuck repeats removed, then AI proofreading of the subtitle words + hook/title/caption (switch `caption_check`; cheap model `captions.models`; timings never change; a reply that changes >35 % of words is ignored). `proofread_json` checks every text in an AI reply (used by `formats.ask` and memes). |
@@ -172,6 +175,8 @@ are in KV `cfg:timer`, shown as `timer` in the API's `/status`.
 | `ai-check.yml` | manual | Tests Gemini (input `keys: 1` = every key and model, with web search) and prints the ESPN football schedule. |
 | `formats-test.yml` | manual (slot, post, reset_bg) | Renders a quiz/story/wyr video to the `preview` release (or posts it). |
 | `agents.yml` | 4× an hour 09:05–12:50 Skopje + Cloudflare timer 09–12 + manual (`agent`, `job`) | The AI agent team (§4c): runs whatever agent job is due; "Run now" in Clip Studio. One run at a time. |
+| `create.yml` | started by the Create page and the Cloudflare timer (project, step) | One step of a Create project (§4e). Own concurrency group per project, so it never delays posting. |
+| `create-test.yml` | manual (calls) | Tests the Create page's API routes without the website; refuses to post. |
 | `worker.yml` | manual | Deploys the Clip Studio API (see §8.4). |
 | `speech-test.yml` | manual (models, streamer, count) | Compares speech models on waiting clips (`clipper/speechtest.py`); prints only. |
 | `key-check.yml` | manual | Tests every Gemini key (GitHub secret + keys saved in Clip Studio) once and the Claude backup (`clipper/keycheck.py`); prints key numbers only. |
@@ -189,6 +194,7 @@ because several workflows push to `main` at the same time.
 | `pink-inbox` | Owner uploads Pinkove Zvezde episodes here (phone or PC); processed then deleted. |
 | `preview` | Test renders. |
 | `bg` | Gameplay backgrounds for stories (gameplay chapters only). |
+| `create` | Create page: uploads, kept raw pieces, previews and pictures (`cr_<project>_…`), deleted after `create.keep_days` (21). |
 | `media` | Temporary public image links for direct Instagram photo/carousel/Story posts (auto-cleaned after 3 days). |
 
 ---
@@ -300,6 +306,33 @@ Built 21 Dec 2026. `stats.json` only keeps 7 days, so `clipper/history.py` keeps
   Reports (weekly/monthly archive, "make now"). Every table has "Download CSV".
 
 ---
+
+## 4e. Create page (Clip Studio → Create, built 27 Dec 2026)
+
+The owner makes one video together with the AI. **Nothing posts without his tap** on Post or Plan.
+
+- **Flow:** paste a link / write a wish / upload → `start`: AI watches it and answers with a recipe (hook, cuts, text, sound,
+  length, why), a guess where the footage is from, 6 ideas with one favourite → page asks for the footage (link, upload,
+  one of our streamers' newest stream) or an original → idea → one question per screen (AI's pick and his usual pick are
+  marked, own words allowed, "skip the rest") → summary → `make` (clips) or `script` (he reads and edits the text) → `render`
+  → previews → `change` in plain words makes a new version (old one stays) → account + time with a check per account.
+- **Where things live:** projects, answers, saved styles and learned choices in the Durable Object `CreateStore`
+  (`worker/src/create.js`), not in the repo. The website may only write `start`, `draft`, `name`, posts; the bot writes the rest;
+  a result from an older job is refused (`job_at`). Video files are on the public release `create`. Job logs are public too.
+- **AI in the browser:** the box "Ask the AI or tell it what you want" answers at once through `/ai`; it can change answers and add ideas.
+- **`make`:** sources up to 25 min are downloaded whole (up to 20 min the AI watches them), longer ones are searched by transcript,
+  `create.part_minutes` (90) at a time, newest part unless he gives from-to. Each moment is kept as a raw piece with 8 s
+  extra on both sides for later changes. Subtitles are translated when people speak another language than the video's.
+- **`script`/`render`:** cartoon, realistic pictures, story, quiz, would you rather (`toons.render`, `formats.render_*`) and
+  `dub` (`dub.make_one` with his wish; no text step, cannot be changed afterwards).
+- **The pasted link is only for style:** `make` refuses the same video as footage unless he says he filmed it.
+- **Rules + check** (`create_rules.py`, settings in `config.yaml → create`): `only` = kinds of footage bound to accounts
+  (reality, Pinkove Zvezde, film/series = none yet, owned cartoons = never), casino blocked, `topics` = warning when the account is
+  about something else; reposts without our commentary = risky on Instagram and YouTube. Checked again by the bot before posting.
+- **Posting:** `posts` in the project; now = `create.yml` step `post`, planned = Cloudflare timer every 10 min (`createDue`).
+  A post is claimed first, so it can't go out twice. More than 6 h late = not posted, he is told. Logged in posts.json
+  with streamer `create` and a `create` field (make, voice, language ...), which feeds "his earlier videos" in the next prompts.
+- **Switch:** `create` (Control). Phone message when previews are ready (switch `alerts`).
 
 ## 5. How the main flows work
 
@@ -556,6 +589,9 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 21 Dec: Clip Studio "Gemini key" box checks a pasted key with Google instead of requiring it to start with
   "AIza" (Google's newer keys can look different).
 - 21 Dec: fix: the agents' in-between saves now include state/history (they were failing and a run hung ~25 min).
+- 27 Dec: Create page (§4e): make single videos with the AI from a link, a wish or an upload; saved styles, versions, account
+  check, post now or plan. Existing makers got reusable `render` functions (same output as before); commentator also speaks English;
+  posts without a credit no longer end with an empty 🎥.
 - 25 Dec: smarter AI team (owner agreed to all steps): new ✅ Checker, results measured after 7 days, shared memory,
   take back / cancel; Researcher merged into Creator, which may only use real clips (24 invented ideas about real
   streamers removed). New Team page (live office, one screen, swipe), weekly story, clip journey, TV mode. Fixed:

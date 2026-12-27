@@ -290,6 +290,8 @@ def layout_graph(layout, p, sw, sh, src="[vc]", out="[lay]"):
         cx = int(np.clip((x0 + x1) / 2 - cw / 2, 0, sw - cw)) // 2 * 2
         return (f"{src}crop={cw}:{sh}:{cx}:0,split=2[a][b];[a]{blur_bg}[bg];"
                 f"[b]scale={W}:-2[fg];[bg][fg]overlay=0:(H-h)/2{out}")
+    if layout == "tall":                           # already a vertical video (phone, Create page): fill the screen
+        return f"{src}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}{out}"
     if layout == "wide":                           # whole 16:9 picture in the middle, blurred copy behind
         return (f"{src}split=2[a][b];[a]{blur_bg}[bg];"
                 f"[b]scale={W}:-2[fg];[bg][fg]overlay=0:(H-h)/2{out}")
@@ -305,6 +307,7 @@ TEXT_Y = {  # (captions, hook, credit) y positions per layout
     "split": (1185, CAM_H, 1855),
     "irl": (1330, 300, 1855),
     "gameplay": (1160, 210, 1855),
+    "tall": (1330, 300, 1855),
     "wide": (1330, 300, 1855),        # whole wide picture in the middle (AI choice, 23 Dec)
     "toon": (1520, 175, 1860),        # animated videos: picture in the middle, captions under it
 }
@@ -474,7 +477,7 @@ def write_ass(path, words, hook, credit, out_dur, layout, hook_until, style=None
             lines.append(f"Dialogue: 3,{_ts(t0 + 0.25 + i * 0.2)},{_ts(out_dur)},Option,,0,0,0,,"
                          f"{{\\pos(540,{700 + i * 85})\\fad(120,0)}}{i + 1} = {_clean(opt.upper())}")
     karaoke = style_opts.get("karaoke")
-    chunks = _chunks(words)
+    chunks = _chunks(words) if style_opts.get("captions", True) else []     # Create page: subtitles can be off
     for ci, chunk in enumerate(chunks):
         texts = [_clean(w[2]) for w in chunk]
         nxt = chunks[ci + 1][0][0] if ci + 1 < len(chunks) else out_dur
@@ -527,8 +530,16 @@ def render(src, dst, words, hook, credit, peak=None, facecam=None, streamer=None
             t1 = map_time(min(w[1], dur), segments, skip) or t0 + 0.3
             out_words.append((t0, max(t1, t0 + 0.08), w[2], w[3]))
 
-    layout, params = detect_layout(src, facecam, streamer)
-    if safety and safety.get("frame") == "wide" and layout != "split":
+    want = style.get("layout")                      # chosen on the Create page: "wide" or "full"
+    if sw / sh < 0.8:                               # the source is vertical already
+        layout, params = "tall", {}
+    elif sw / sh < 1.3 or want == "wide":           # square-ish pictures never fit a 9:16 crop
+        layout, params = "wide", {}
+    else:
+        layout, params = detect_layout(src, facecam, streamer)
+        if want == "full" and layout == "gameplay":
+            layout, params = "irl", {"x0": 0.5, "x1": 0.5, "cx": 0.5}
+    if safety and safety.get("frame") == "wide" and layout not in ("split", "tall") and want != "full":
         layout, params = "wide", {}    # AI: the point needs the whole wide picture (face cam + game stays split)
     print(f"layout: {layout} {params}")
     ass = dst.with_suffix(".ass")

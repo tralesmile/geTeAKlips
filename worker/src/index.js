@@ -14,6 +14,8 @@
  *  /ai                           Ask AI through the saved Gemini keys (rotates on quota)
  *  /status                       what is configured (booleans, ids, callback URLs, users) — never secret values
  *  /users                        who may sign in (added to ALLOWED_USERS, kept in KV)
+ *  /create/…, /bot/create/…       Create page: video projects, uploads, planned posts (src/create.js)
+ *  (cron, every 10 min)          starts planned posts of the Create page
  *  (cron, hourly at :08)         posting timer: starts post / make-clips / compile on GitHub
  *
  * Full documentation: ARCHITECTURE.md §8 in the repo.
@@ -22,6 +24,9 @@
  *   BOT_SECRET, IG_APP_SECRET, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GEMINI_KEYS
  * Vars (wrangler.toml): REPO, APP_URL, ALLOWED_USERS, IG_APP_ID, IG_CONFIG_ID
  */
+import { CreateStore, createBot, createDue, createSite } from "./create.js";   // Create page (projects, uploads, planned posts)
+export { CreateStore };
+
 const IG_SCOPES = "instagram_business_basic,instagram_business_content_publish,instagram_business_manage_comments";
 const YT_SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube.force-ssl";
 
@@ -231,6 +236,8 @@ async function handle(req, env) {
     if (req.headers.get("X-Bot-Secret") !== env.BOT_SECRET) return json({ error: "forbidden" }, 403);
     if (path === "/bot/accounts") return json(await listAccounts(env));
     if (path === "/bot/keys") return json({ gemini: (await env.TOKENS.get("cfg:gemini", "json")) || [] });   // AI agents use the keys saved in the app
+    if (path === "/bot/create" || path.startsWith("/bot/create/")) return path.startsWith("/bot/create/site/")
+      ? createSite(req, env, "/create/" + path.slice(17), startJob, await ghToken(env)) : createBot(req, env, path);
     if (path === "/bot/image" && req.method === "POST") {      // free AI pictures (Workers AI, FLUX)
       const b = await req.json();
       const model = b.model || "@cf/black-forest-labs/flux-1-schnell";
@@ -381,6 +388,7 @@ async function handle(req, env) {
     await env.TOKENS.put("cfg:chatlog", JSON.stringify(list.slice(-150)));
     return json({ ok: true });
   }
+  if (path === "/create" || path.startsWith("/create/")) return createSite(req, env, path, startJob, await ghToken(env));
   if (path.startsWith("/gh/")) {
     const ghPath = path.slice(4) + url.search;
     if (!ghPath.startsWith(`repos/${env.REPO}/`)) return json({ error: "only this repo" }, 403);
@@ -422,6 +430,7 @@ export class LiveBoard {
  * Runs every hour at :08 and starts the jobs that may be due. The jobs check their own
  * posting times, so an extra start is harmless. Hours are Skopje time (summer time included). */
 const TIMER_CRON = "8 * * * *";           // must match wrangler.toml
+const CREATE_CRON = "*/10 * * * *";       // planned posts of the Create page
 function jobsFor(date) {
   const h = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", hour: "2-digit", hourCycle: "h23" }).format(date));
   const sunday = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", weekday: "short" }).format(date) === "Sun";
@@ -463,6 +472,7 @@ export default {
     catch (e) { return cors(env, json({ error: String(e.message || e) }, 500)); }
   },
   async scheduled(event, env) {
+    if (event.cron === CREATE_CRON) return createDue(env, startJob, await ghToken(env), new Date(event.scheduledTime));
     if (event.cron === TIMER_CRON) return runTimer(env, new Date(event.scheduledTime));
     for (const a of await listAccounts(env)) if (a.platform === "instagram") await freshToken(env, a.id);   // keep Instagram tokens alive
   },

@@ -1,0 +1,100 @@
+name: Create page job
+
+# One step of a video project from Clip Studio → Create (clipper/create.py). Started by the website and, for planned
+# posts, by the Cloudflare timer. The answers and texts are kept in the Clip Studio API, only the project id is here.
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project id"
+        required: true
+      step:
+        description: "start, script, make, render, change or post"
+        required: true
+      dub:
+        description: "1 = also install the voice remover (cartoon dubs)"
+        default: "0"
+      dry_run:
+        description: "1 = with step post: only show what would be posted"
+        default: "0"
+
+run-name: "Create: ${{ inputs.step }}"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: create-${{ inputs.project }}-${{ inputs.step == 'post' && 'post' || 'work' }}
+  cancel-in-progress: false
+
+env:
+  HEAVY: ${{ contains(fromJSON('["make","render","change"]'), inputs.step) }}
+
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: denoland/setup-deno@v2   # YouTube needs a JS runtime for yt-dlp
+        if: inputs.step == 'start' || inputs.step == 'make'
+        with:
+          deno-version: v2.x
+      - name: Tools
+        run: |
+          pip install -q uv
+          if [ "${{ inputs.step }}" != "script" ] && [ "${{ inputs.step }}" != "post" ]; then
+            (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null) & fi
+          if [ "$HEAVY" = "true" ]; then uv pip install --system -q -r requirements.txt
+          else uv pip install --system -q pyyaml requests numpy pillow "yt-dlp[default]"; fi
+          wait
+      - name: Speech models
+        if: env.HEAVY == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/torch
+          key: create-models-${{ inputs.dub == '1' && 'dub' || 'v1' }}
+          restore-keys: create-models-v1
+      - name: Voice remover (cartoon dubs)
+        if: inputs.dub == '1'
+        run: |
+          uv pip install --system -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          uv pip install --system -q demucs soundfile
+      - name: Work
+        timeout-minutes: 88
+        env:
+          PYTHONUNBUFFERED: "1"
+          PROJECT: ${{ inputs.project }}
+          STEP: ${{ inputs.step }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          GH_TOKEN: ${{ github.token }}
+          CS_SECRET: ${{ secrets.CS_SECRET }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
+          UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python -m clipper.create "$PROJECT" "$STEP"
+      - name: Free the project if the job broke
+        if: failure() || cancelled()
+        env:
+          PROJECT: ${{ inputs.project }}
+          STEP: ${{ inputs.step }}
+          CS_SECRET: ${{ secrets.CS_SECRET }}
+        run: python -m clipper.create "$PROJECT" crashed || true
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "clip-bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || (git commit -q -m "Create page: ${{ inputs.step }}" && for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && python -m clipper.mergeposts && git push -q && break; sleep $((i*7)); done)
