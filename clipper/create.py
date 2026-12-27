@@ -243,7 +243,8 @@ HOUSE = """HOUSE RULES (always):
 - No casino or betting videos. No sexual content, real violence, politics or war.
 - Hooks and titles are honest: they say what really happens in the video. NEVER invent an event, call, fight or story about a
   real person or streamer. An idea for clips says what KIND of moment to look for ("moments when chat catches him"), not
-  a thing that supposedly happened. An invented story uses invented people.
+  a thing that supposedly happened. Videos made from scratch (story, cartoon, pictures) use invented people only, never a real
+  streamer or celebrity.
 - Serbian is always written in latinica with č ć š ž đ, natural spoken language."""
 
 IDEA_SHAPE = """{"path": "footage" or "original",
@@ -413,6 +414,13 @@ def step_start(store, p, cfg, data):
             what="what he wants, in 1-2 short sentences",
             path_note="if his wish clearly needs only one path, give up to 5 ideas for that path and 1 for the other;", **fill), 9000)
     brief = tidy_brief(d)
+    real = [n.lower() for s in cfg.get("streamers", []) for n in (s["name"], str(s.get("credit") or "")) if len(n) > 3]
+    keep = [i for i in brief["ideas"] if i["make"] not in ("story", "cartoon", "pictures")
+            or not any(n in f"{i['title']} {i['what']} {i['hook']}".lower() for n in real)]      # no made-up stories about real people
+    if keep and len(keep) < len(brief["ideas"]):
+        brief["ideas"] = keep
+        if brief["favourite"] not in [i["id"] for i in keep]:
+            brief["favourite"] = keep[0]["id"]
     brief["looked_at"] = found
     if meta.get("title"):
         brief["link_title"], brief["link_by"] = meta["title"][:120], meta["by"][:60]
@@ -1420,6 +1428,7 @@ def main():
     if not switch("create"):
         store.save(set={"busy": None, "error": {"text": "The Create page is switched off in Control.", "at": int(time.time())}})
         return
+    cfg["llm"] = dict(cfg.get("llm") or {}, gemini_models=["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"])
     from .watch import studio_keys
     studio_keys(cfg)
     try:

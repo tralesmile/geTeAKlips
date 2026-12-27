@@ -15,7 +15,7 @@ from . import llm
 from .common import run, ytdlp_base
 from .dub import jtext
 
-MODELS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+MODELS = ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"]     # 3.6 first: 3.8 often hangs for minutes
 API = "https://generativelanguage.googleapis.com"
 YOUTUBE = re.compile(r"(youtube\.com|youtu\.be)/")
 
@@ -140,7 +140,7 @@ def ask(source, prompt, seconds=0, tokens=8000):
             if part:
                 for model in MODELS:
                     try:
-                        r = llm.gemini_request(_body(part, prompt, tokens, seconds), model, timeout=180 if seconds <= 240 else 420)
+                        r = llm.gemini_request(_body(part, prompt, tokens, seconds), model, timeout=100 if seconds <= 240 else 300)
                         if r is not None and r.status_code < 300:
                             return jtext(llm.reply_text(r.json()))
                         last = f"{model} {getattr(r, 'status_code', '')}: {getattr(r, 'text', '')[:200]}"
