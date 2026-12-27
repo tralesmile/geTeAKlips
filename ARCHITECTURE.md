@@ -315,7 +315,7 @@ The owner makes one video together with the AI. **Nothing posts without his tap*
   length, why), a guess where the footage is from, 6 ideas with one favourite → page asks for the footage (link, upload,
   one of our streamers' newest stream) or an original → idea → one question per screen (AI's pick and his usual pick are
   marked, own words allowed, "skip the rest") → summary → `make` (clips) or `script` (he reads and edits the text) → `render`
-  → previews → `change` in plain words makes a new version (old one stays) → account + time with a check per account.
+  → previews → `change` in plain words makes a new version (old one stays), misheard subtitle words can be corrected line by line → account + time with a check per account.
 - **Where things live:** projects, answers, saved styles and learned choices in the Durable Object `CreateStore`
   (`worker/src/create.js`), not in the repo. The website may only write `start`, `draft`, `name`, posts; the bot writes the rest;
   a result from an older job is refused (`job_at`). Video files are on the public release `create`. Job logs are public too.

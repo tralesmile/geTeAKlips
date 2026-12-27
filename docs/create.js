@@ -3,7 +3,7 @@
  * Projects live in the Clip Studio API (worker/src/create.js); the heavy work is done by clipper/create.py in
  * GitHub Actions. This file is the guided conversation: start → recipe → footage → idea → one question at a time →
  * summary → (text to approve) → previews → account + time. Nothing is posted without a tap on Post or Plan. */
-const CR = { list: null, styles: [], prefs: {}, p: null, id: "", timer: 0, sig: "", up: null, ai: null, pick: {}, ver: {}, texts: {}, err: "" };
+const CR = { list: null, styles: [], prefs: {}, p: null, id: "", timer: 0, up: null, ai: null, pick: {}, ver: {}, texts: {}, err: "" };
 const CR_MAKE = { clips: ["✂️", "Clips from footage"], cartoon: ["🎨", "Cartoon + narrator"], pictures: ["📷", "Realistic pictures + narrator"], story: ["🎙️", "Story over gameplay"],
   quiz: ["❓", "Quiz"], wyr: ["⚖️", "Would you rather"], dub: ["🗣️", "Cartoon dub"] };
 const CR_LEVEL = { good: ["Good to go", "ok"], ok: ["Fine", "ok"], risky: ["Risky", "warn"], blocked: ["Not allowed", "bad"] };
@@ -28,7 +28,7 @@ async function crLoadList() {
   if (crOn()) render();
 }
 async function crOpen(id) {
-  CR.id = id; CR.p = null; CR.pick = {}; CR.ver = {}; CR.texts = {}; CR.ai = null; CR.sheet = null; CR.sig = "";
+  CR.id = id; CR.p = null; CR.pick = {}; CR.ver = {}; CR.texts = {}; CR.ai = null; CR.sheet = null; CR.subs = {}; CR.subsOpen = 0;
   try { CR.p = await crApi("/p/" + id); if (!CR.list) crLoadList(); } catch (e) { if (CR.id !== id) return; toast(e.message, 5000); location.hash = "#create"; return; }
   if (CR.id === id && crOn()) { render(); crPoll(); }
 }
@@ -272,9 +272,10 @@ const crStep = {
       ${foot ? `<label class="cr-lab">Your own hook <span class="muted">(optional, words on the screen at the start)</span><input id="crhook" maxlength="70" placeholder="${esc(i.hook)}" value="${esc(d.answers.hook || "")}" onchange="crD().answers.hook=this.value.trim();crDraft({})"></label>` : ""}
       <label class="cr-lab">Anything else I should know? <span class="muted">(optional)</span><textarea id="crwish" rows="2" placeholder="For example: only moments where he laughs" onchange="crD().answers.wish=this.value.trim();crDraft({})">${esc(d.answers.wish || "")}</textarea></label>`,
       `<button class="primary cr-big" onclick="crMake()" ${noSrc ? "disabled" : ""}>${foot ? `Make ${crVal(Q.find(q => q.id === "count") || { id: "count", best: 3 })} ${crVal(Q.find(q => q.id === "count") || { id: "count", best: 3 }) === 1 ? "clip" : "clips"}` : i.make === "dub" ? "Make the dub" : "Write the text first"}</button>
-      <p class="muted small">${foot ? "Takes about 10 to 30 minutes, longer for long streams. You can close the page; your phone gets a message." : i.make === "dub" ? "Takes 15 to 40 minutes. Your phone gets a message." : "Takes a minute or two. You read and approve the text before I make the video."}</p>`);
+      <p class="muted small">${foot ? `Takes about ${crMinutes(Q, s)} minutes. You can close the page; your phone gets a message.` : i.make === "dub" ? "Takes 15 to 40 minutes. Your phone gets a message." : "Takes a minute or two. You read and approve the text before I make the video."}</p>`);
   },
 };
+const crMinutes = (Q, s) => { const v = id => crVal(Q.find(q => q.id === id) || { id, best: id === "count" ? 3 : false }), long = s.type === "streamer" || /kick|twitch/.test(s.url || ""), m = 5 + (long ? 10 : 0) + v("count") * (v("voice") ? 7 : 3); return `${Math.round(m * .8 / 5) * 5 || 5} to ${Math.ceil(m * 1.3 / 5) * 5}`; };   // measured 27 Dec
 const crShort = { lang: "Language", length: "Length", voice: "Commentator", captions: "Subtitles", layout: "Picture", edit: "Edit", count: "Clips" };
 const crNote = b => b.gambling ? `<div class="banner">This looks like a casino video. Your rule is no casino clips, so I'd use only the style on another topic.</div>`
   : b.category === "film_series" ? `<div class="banner">This is film or series footage. It can't go on your current accounts (that waits for the new film-recap account). The style still works with other footage or as an original video.</div>`
@@ -392,10 +393,24 @@ function crCard(c) {
     <button class="primary" onclick="crShowPost(${c.n})">${mine.some(x => ["posted", "planned"].includes(x.status)) ? "Post on another account" : "Choose account and post"}</button>
     ${c.make === "dub" ? "" : `<div class="cr-own"><input id="crch${c.n}" placeholder="Change something: “cut the first 3 seconds”" ${busy ? "disabled" : ""} onkeydown="if(event.key==='Enter')crChange(${c.n})"><button onclick="crChange(${c.n})" ${busy ? "disabled" : ""}>Change</button></div>
     <div class="cr-chips">${quick.map((q, k) => `<button class="rpchip" ${busy ? "disabled" : ""} onclick="crChange(${c.n},'${q}')">${q}</button>`).join("")}</div>`}
-    <details class="cr-more"><summary class="small">Title and post text</summary><label class="cr-lab">Title<input value="${esc(t.title ?? c.title)}" oninput="(CR.texts[${c.n}]||={}).title=this.value"></label>
+    ${crSubs(c, v, busy)}<details class="cr-more"><summary class="small">Title and post text</summary><label class="cr-lab">Title<input value="${esc(t.title ?? c.title)}" oninput="(CR.texts[${c.n}]||={}).title=this.value"></label>
       <label class="cr-lab">Text under the post<textarea rows="4" oninput="(CR.texts[${c.n}]||={}).caption=this.value">${esc(t.caption ?? c.caption)}</textarea></label><div class="muted small">${esc(c.tags || "")}</div>
       <a class="btnlink small" href="${esc(v.url)}" target="_blank" rel="noopener">⬇ Open the video file</a></details></div></article>`;
 }
+function crLines(c, v) {                       // the subtitle words of this version in short lines
+  const out = []; let cur = null;
+  (c.words || []).forEach((w, i) => { if (!v.spec || w[0] < v.spec.in - 0.05 || w[0] >= v.spec.out) return;
+    const prev = cur && c.words[cur.b]; if (!cur || cur.b !== i - 1 || i - cur.a >= 7 || w[0] - prev[1] > 0.7 || /[.?!]$/.test(prev[2].trim())) out.push(cur = { a: i, b: i, t: w[0] - v.spec.in, text: w[2].trim() }); else { cur.b = i; cur.text += " " + w[2].trim(); } });
+  return out;
+}
+function crSubs(c, v, busy) {
+  if (c.path !== "footage" || v.spec?.settings?.captions === "off") return "";
+  const L = crLines(c, v), ed = (CR.subs ||= {})[c.n] || {}; if (!L.length) return "";
+  return `<details class="cr-more" ${CR.subsOpen === c.n ? "open" : ""} ontoggle="if(this.open)CR.subsOpen=${c.n};else if(CR.subsOpen===${c.n})CR.subsOpen=0"><summary class="small">Correct the subtitles</summary><p class="muted small" style="margin:8px 0">Fix a misheard word. Empty a line to remove it.</p>
+    <div class="cr-lines">${L.map(l => `<label><span class="muted small">${Math.floor(l.t / 60)}:${String(Math.floor(Math.max(0, l.t) % 60)).padStart(2, "0")}</span><input value="${esc(ed[l.a]?.text ?? l.text)}" oninput="((CR.subs||={})[${c.n}]||={})[${l.a}]={a:${l.a},b:${l.b},text:this.value}"></label>`).join("")}</div>
+    <button class="small primary" ${busy ? "disabled" : ""} onclick="crFixSubs(${c.n})">Save and make a new version</button></details>`;
+}
+window.crFixSubs = n => { const lines = Object.values(CR.subs?.[n] || {}); if (!lines.length) return toast("Change a line first"); CR.subs[n] = {}; CR.subsOpen = 0; crRun("change", { clip: n, v: crVer(crClip(n)).v, set: { lines } }); };
 window.crChange = (n, text) => {
   const t = text || $("#crch" + n).value.trim(); if (!t) return toast("Write what should change");
   crRun("change", { clip: n, v: crVer(crClip(n)).v, text: t });

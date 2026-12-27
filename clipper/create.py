@@ -643,7 +643,7 @@ def save_original(store, p, cfg, n, s, folder, note, reuse=None, old_pics=None):
              "comment": "Šta vi mislite? 👇" if s["lang"] == "sr" else "What do you think? 👇"}
     body = {"n": n, "path": "original", "make": s["make"], "lang": s["lang"], "category": "original", "ai": True,
             "voice": True, "versions": ((clip or {}).get("versions") or []) + [ver], **texts}
-    body["accounts"] = fit(cfg, dict(body, seconds=ver["seconds"]))
+    body["accounts"] = fit(cfg, dict(body, seconds=ver["seconds"]), (clip or {}).get("accounts"))
     store.save(clip=body)
     return body
 
@@ -945,7 +945,7 @@ def find_moments(store, p, cfg, data, src, n, lo, hi, lang, folder):
         title=src["title"], by=f" by {src['by']}" if src.get("by") else "", dur=dur,
         part="" if see else " ([LOUD] marks screaming, laughing or big reactions)",
         versions=f"It is short, so make {n} clearly DIFFERENT versions of it: another start, length and hook. They may overlap."
-        if short else f"Pick the {n} best moments for this idea. They must not overlap.",
+        if short else f"Pick the {n + 2} best moments for this idea. They must not overlap.",
         idea=f"{idea.get('title', '')}: {idea.get('what', '')} (hook idea: {idea.get('hook') or '-'})",
         recipe=json.dumps((p.get("brief") or {}).get("recipe") or data.get("recipe") or {}, ensure_ascii=False),
         wish=wishes(data) + (f"\n- Hook he wrote (use it word for word on the clip where it fits best): {data['answers']['hook']}"
@@ -967,7 +967,7 @@ def find_moments(store, p, cfg, data, src, n, lo, hi, lang, folder):
                 raise
     if not raw:
         raw = json_list(complete(cfg, prompt, 9000))
-    found = parse_moments(raw, lo, hi, dur, n, short)
+    found = parse_moments(raw, lo, hi, dur, n if short else n + 2, short)
     if not found:
         raise CantOpen("I found no good moment for this idea in that part. Try another part or another idea.")
     return latin(found, lang), a
@@ -1025,13 +1025,18 @@ def step_make(store, p, cfg, data):
     n = min(max(int(a.get("count") or 3), 1), 5)
     lo, hi = LENGTHS.get(a.get("length"), LENGTHS["medium"])
     lang = a.get("lang") or (data.get("idea") or {}).get("lang") or "sr"
+    # two spare moments: some are left out later (casino on screen, not safe to post)
     moments, offset = find_moments(store, p, cfg, data, src, n, lo, hi, lang, folder)
     kind = classify(cfg, src, p) if not src["own"] else {"category": "creator", "gambling": False}
     base = max([c["n"] for c in p.get("clips") or []] or [0])
     made, skipped = [], []
-    for k, m in enumerate(moments):
-        num, pct = base + k + 1, 36 + int(58 * k / len(moments))
-        store.say(f"Making clip {k + 1} of {len(moments)}: cutting and writing subtitles", pct)
+    total = min(n, len(moments))
+    for m in moments:
+        k = len(made)
+        if k >= n:
+            break
+        num, pct = base + k + 1, 36 + int(58 * k / total)
+        store.say(f"Making clip {k + 1} of {total}: cutting and writing subtitles", pct)
         try:
             t0 = max(offset + m["start"] - MARGIN, 0)
             t1 = min(offset + m["end"] + MARGIN, src["seconds"])
@@ -1076,7 +1081,7 @@ def step_make(store, p, cfg, data):
                                   "credit": "" if src["own"] else src.get("credit") or "", "safety": safe,
                                   "facecam": st.get("facecam"), "cam_key": st.get("name"), "raw_len": round(raw_len, 2),
                                   "voice_wish": wishes(data)[:600]})
-            store.say(f"Making clip {k + 1} of {len(moments)}: editing{' and recording the commentator' if settings['voice'] else ''}", pct + 8)
+            store.say(f"Making clip {k + 1} of {total}: editing{' and recording the commentator' if settings['voice'] else ''}", pct + 8)
             out = folder / f"cr_{pid}_c{num}_v1.mp4"
             secs, warn = edit_clip(cfg, spec, raw, out, folder, f"c{num}")
             if note:
@@ -1159,6 +1164,27 @@ Return ONLY JSON with the fields that change (leave out the rest):
  "reply": "one short plain ENGLISH sentence: what you changed"}}"""
 
 
+def fix_lines(words, lines):
+    """His corrected subtitles: [{"a": first word, "b": last word, "text"}] replace those words at the same time."""
+    out, last = [], 0
+    for ln in sorted((x for x in lines if isinstance(x, dict)), key=lambda x: int(x.get("a", 0))):
+        a, b = int(ln.get("a", 0)), int(ln.get("b", -1))
+        if a < last or b < a or b >= len(words):
+            continue
+        out += words[last:a]
+        ws, t0, t1 = str(ln.get("text") or "").split(), words[a][0], words[b][1]
+        if len(ws) == b - a + 1:                       # same number of words: every word keeps its own time
+            out += [[w[0], w[1], " " + n] for w, n in zip(words[a:b + 1], ws)]
+        elif ws:
+            total, t = sum(len(w) + 1 for w in ws), t0
+            for w in ws:
+                d = (t1 - t0) * (len(w) + 1) / total
+                out.append([round(t, 2), round(t + d, 2), " " + w])
+                t += d
+        last = b + 1
+    return out + words[last:]
+
+
 def step_change(store, p, cfg, data):
     n = int(data["clip"])
     clip = next((c for c in p.get("clips") or [] if c["n"] == n), None)
@@ -1180,6 +1206,9 @@ def step_change(store, p, cfg, data):
                                    words=" ".join(f"{w[0]:.1f}:{w[2].strip()}" for w in spec["words"])[:9000] or "(nobody talks)"), 2500)
         reply = str(d.pop("reply", "") or reply)[:240]
         exact = {**d, **exact}
+    if isinstance(exact.get("lines"), list):
+        spec["words"] = latin(fix_lines(spec["words"], exact["lines"]), spec["lang"])
+        reply = "Subtitles corrected"
     for k in ("in", "out"):
         if isinstance(exact.get(k), (int, float)):
             spec[k] = round(min(max(float(exact[k]), 0), spec["raw_len"]), 2)
@@ -1213,7 +1242,7 @@ def step_change(store, p, cfg, data):
     thumb = make_thumb(out, spec.get("cover_ms", 800))
     links = upload(out, *([thumb] if thumb else []))
     voice = bool(spec["settings"].get("voice"))
-    body = {"n": n, "voice": voice, "ai": voice, "title": spec["title"], "caption": spec["caption"],
+    body = {"n": n, "voice": voice, "ai": voice, "words": spec["words"], "title": spec["title"], "caption": spec["caption"],
             "versions": clip["versions"] + [version_of(spec, v, links[0], links[1] if thumb else None, out.name, secs, reply, warn)]}
     body["accounts"] = fit(cfg, dict(clip, **body, seconds=secs), clip.get("accounts"))
     store.save(clip=body)

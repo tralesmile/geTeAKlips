@@ -520,3 +520,4 @@ h2.cr-q{font-size:24px;font-weight:800;line-height:1.2;margin:4px 0 0}
 .cr-when input{position:absolute;inset:0;opacity:0;min-height:0}
 @media (min-width:861px){.cr-back{align-items:center}.cr-sheet{border-radius:20px}}
 @media (max-width:860px){.cr-clip{grid-template-columns:1fr}.cr-clip video{max-height:50vh;width:auto;max-width:100%;margin:0 auto}.cr-wiz .cr-big{width:100%}nav.bottom .tab{font-size:10.5px}}
+.cr-lines{display:grid;gap:6px;margin-bottom:10px}.cr-lines label{display:grid;grid-template-columns:38px 1fr;gap:6px;align-items:center}.cr-lines input{font-size:16px;min-height:36px;padding:5px 9px}
