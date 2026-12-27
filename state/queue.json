@@ -1,5 +1,5 @@
 {
- "updated": 1798398659,
+ "updated": 1798402414,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -86,21 +86,6 @@
    "hook": "Kad ti Karleuša smisli novo umetničko ime",
    "title": "Karleuša i Čiko Neš",
    "caption": "Čiko Neš u epizodi života! Karleuša dominira sa nadimcima 👑 #yugoslovenko #karleusa #vicevi #balkan",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261220152911_8_pink_videoplayback_2859.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152911_8_pink_videoplayback_2859.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152911_8_pink_videoplayback_2859.mp4",
-   "made_at": 1797780601,
-   "hook": "Kad iskoristiš TV termin da kupiš auto",
-   "title": "Bosanac kupuje auto",
-   "caption": "Bosanac pozdravlja Mariju i traži auto u programu uživo! Kakav car! 🚗🎶 #yugoslovenko #bosanac #marijaserifovic",
    "layout": "irl",
    "duration": null,
    "said": null,
@@ -1246,33 +1231,6 @@
    "check": null
   },
   {
-   "name": "20261227125455_01_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227125455_01_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227125455_01_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.mp4",
-   "made_at": 1798376508,
-   "hook": "Ljatif popio metak ni kriv ni dužan",
-   "title": "Ljatif jedva izvukao živu glavu u akciji",
-   "caption": "Ljatif u panici dok ga rešetaju sa svih strana! Pucnjava koja je zapalila stream. Ljatif #pucnjava #akcija",
-   "layout": "split",
-   "duration": null,
-   "said": "Čekaj, čekaj, čekaj, Puška je pancer, zverko moj. Pomoži njihovoj, da Uzimaj, sve, brate. Čekaj, je pancer, stani. Imaš vode, isto se panceri, pušku i sve.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Puska → Puška",
-     "zvratno → zverko",
-     "njihoj, → njihovoj",
-     "Zimaj, → Uzimaj"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261227161908_00_kaicenat_clip1344775223_14.mp4",
    "streamer": "kaicenat",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227161908_00_kaicenat_clip1344775223_14.jpg",
@@ -1306,21 +1264,6 @@
    "caption": "Emotivan trenutak u IDJ Show-u koji nikoga nije ostavio ravnodušnim. Da li vas ovakve scene lako dotaknu?",
    "layout": "reality",
    "duration": 55,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261227170522_00_reality_7723948642683456801_60.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227170522_00_reality_7723948642683456801_60.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227170522_00_reality_7723948642683456801_60.mp4",
-   "made_at": 1798391122,
-   "hook": "Trenutak iz emisije koji je nasmejao sve",
-   "title": "IDJShow hit trenutak: Scena o kojoj svi pričaju!",
-   "caption": "Pogledajte hit trenutak iz IDJShow-a koji je nasmejao gledaoce. Kakvo je vaše mišljenje o ovom trenutku?",
-   "layout": "reality",
-   "duration": 60,
    "said": null,
    "check": null
   },
