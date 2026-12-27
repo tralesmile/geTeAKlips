@@ -41,6 +41,9 @@ def plain_reason(url, err):
         return f"{site} says this video is private, so I can't open it. Save it on your phone and upload the file."
     if any(w in e for w in ("login", "logged-in", "cookies", "not a bot", "rate-limit", "empty media", "403", "blocked")):
         return f"{site} doesn't let our server open this link. Save the video on your phone and upload the file here."
+    if site == "YouTube" and ("unavailable" in e or "isn’t available" in e or "isn't available" in e):
+        return ("YouTube doesn't let our server open this video (it blocks us often), or it was removed. Save the video on your "
+                "phone and upload the file here.")
     if "404" in e or "not available" in e or "unavailable" in e or "does not exist" in e:
         return "This video isn't there any more (removed, or the link is wrong). Check the link."
     if "unsupported url" in e or "no video" in e:
