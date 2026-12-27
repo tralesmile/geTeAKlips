@@ -4,16 +4,6 @@
       "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
       "streamer": "genije",
       "window": [
-        70437,
-        75837
-      ],
-      "result": "error:download came back empty after retries",
-      "at": "2026-12-07 14:15"
-    },
-    {
-      "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
-      "streamer": "genije",
-      "window": [
         65037,
         70437
       ],
@@ -1999,6 +1989,16 @@
       ],
       "result": "ok:2",
       "at": "2026-12-27 13:01"
+    },
+    {
+      "id": "01a2b484-c5d0-79d1-8254-f66629f6180a",
+      "streamer": "ljatif",
+      "window": [
+        0,
+        1267
+      ],
+      "result": "error:command failed (1): yt-dlp\n",
+      "at": "2026-12-27 14:10"
     }
   ],
   "progress": {
