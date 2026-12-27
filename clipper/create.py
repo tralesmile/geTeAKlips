@@ -575,7 +575,7 @@ def tags_of(s):
 
 
 def no_quotes(t):
-    return re.sub(r"(?<![\w])['\"„“”‘’«»]+|['\"„“”‘’«»]+(?![\w])", "", t)
+    return re.sub(r"(?<![\w])['\"„“”‘’«»]+|(?<!\bl)['\"„“”‘’«»]+(?![\w])", "", t)
 
 
 def draw(cfg, s, folder, reuse=None):
