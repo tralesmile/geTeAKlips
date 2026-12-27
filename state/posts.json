@@ -1,37 +1,5 @@
 [
  {
-  "name": "top3_kai_20261208.mp4",
-  "request_id": "f13c1c92164f41c2971f55db923a7bc1",
-  "posted_at": 1796760994,
-  "streamer": "top3-kai",
-  "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 08.12. #shorts",
-  "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 08.12. #shorts",
-  "layout": "top3",
-  "source": null,
-  "platforms": [
-   "youtube"
-  ],
-  "links": {
-   "YouTube": "https://www.youtube.com/watch?v=HJuMv41LPX0"
-  }
- },
- {
-  "name": "top3_dom_20261208.mp4",
-  "request_id": "79059f283b37448cb847ef7c10882814",
-  "posted_at": 1796761127,
-  "streamer": "top3-dom",
-  "hook": "Top 3 Clix & Dom moments of the day \ud83d\ude02 08.12. #shorts",
-  "title": "Top 3 Clix & Dom moments of the day \ud83d\ude02 08.12. #shorts",
-  "layout": "top3",
-  "source": null,
-  "platforms": [
-   "youtube"
-  ],
-  "links": {
-   "YouTube": "https://www.youtube.com/watch?v=e_YIwWMqxc8"
-  }
- },
- {
   "name": "20261208194526_00_lacy_clip3535894408_5.mp4",
   "request_id": "0580a63285a44206911df89ae0f35d8d",
   "posted_at": 1796767847,
@@ -7839,5 +7807,57 @@
    "seconds": 57.9
   },
   "edit_style": false
+ },
+ {
+  "name": "20261226223006_01_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+  "request_id": "a5bf5ff7c4ce43f1802f039cf757a320",
+  "posted_at": 1798405870,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase o ishodu me\u010da veka",
+  "title": "Baka Prase brutalno progovorio o me\u010du veka",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798325012,
+  "check": {
+   "ai": true,
+   "fixed": 8,
+   "dropped": 1
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261227174100_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.mp4",
+  "request_id": "d75e7a15e2b04411b32aa7287ec60bed",
+  "posted_at": 1798405943,
+  "streamer": "delic",
+  "hook": "Deli\u0107 poludeo tokom sparing treninga",
+  "title": "Deli\u0107 totalno izgubio \u017eivce na sparing treningu",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798393773,
+  "check": {
+   "ai": true,
+   "fixed": 9,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]

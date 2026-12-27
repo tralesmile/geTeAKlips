@@ -1,5 +1,5 @@
 {
- "updated": 1798402414,
+ "updated": 1798406448,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -699,35 +699,6 @@
    "check": null
   },
   {
-   "name": "20261226223006_01_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_01_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_01_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
-   "made_at": 1798325012,
-   "hook": "Baka Prase o ishodu meča veka",
-   "title": "Baka Prase brutalno progovorio o meču veka",
-   "caption": "Baka Prase je bez dlake na jeziku progovorio o meču veka i šta se dešavalo iza scene. Ko je po vama u pravu?",
-   "layout": "split",
-   "duration": null,
-   "said": "Jebi ga, ne odgovara Baki Jebi ga, ne. Druže, to bi bio meč Veka, brate. Mislim, biće i Tony Montana, brate, dobar meč. Koliko sam ih isplanirao do sada?",
-   "check": {
-    "ai": true,
-    "fixed": 8,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "govara → odgovara",
-     "vrede. → brate.",
-     "bit → biće",
-     "vrede, → brate,",
-     "Ko → Koliko",
-     "je → sam"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261226223006_02_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226223006_02_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.jpg",
@@ -1268,37 +1239,6 @@
    "check": null
   },
   {
-   "name": "20261227174100_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227174100_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227174100_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.mp4",
-   "made_at": 1798393773,
-   "hook": "Delić poludeo tokom sparing treninga",
-   "title": "Delić totalno izgubio živce na sparing treningu",
-   "caption": "Delić i ekipa ozbiljno shvatili pripreme za meč, ali ovakvu reakciju u ringu niko nije očekivao. Ko ovde izvlači deblji kraj? #delic #sparing #trening #balkanclips",
-   "layout": "split",
-   "duration": null,
-   "said": "me, gdje spremi se već samo apa, apa, apa. Treneru, ja mislim da je to gotovo kraj. Mi nemamo šta tu da tražim. Ljudi moji začepljeno kao u filmovi. Pa da li, pogodim, ti kažeš to svi raskravljeno se zaleti meni u stomak, pa šta da me pukne, evo te, ja moram da se branim, čoveč.",
-   "check": {
-    "ai": true,
-    "fixed": 9,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "nema → nemamo",
-     "što → šta",
-     "pražem. → tražim",
-     "moj → moji",
-     "začestavljeno → začepljeno",
-     "filopiki. → filmovi"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261227174100_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.mp4",
    "streamer": "delic",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227174100_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.jpg",
@@ -1364,6 +1304,60 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227202512_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227202512_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227202512_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.mp4",
+   "made_at": 1798403875,
+   "hook": "Zašto je Mire ovako podigao cenu?",
+   "title": "Mire otkrio tajnu kako zarađuje na oružju u GTA 5",
+   "caption": "Mire objašnjava svojoj ekipi kako podešava cene i zarađuje ogromne pare na oružju u GTA 5 RP. Da li je u pravu?",
+   "layout": "split",
+   "duration": null,
+   "said": "Na primer, on je meni prodao 5 komada za 160, drugo me je prodao 5 komada za 140, a meni je prodao za 160 i kaže bit će i više. Ja njemu ne mogu da kažem cenu koju kažem drugim. Logično. Jer on ako hoće više da zaradi na meni, zato što ako uzimaš još veći količinu, ali ne mnogo spustiti.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [
+     "comment"
+    ],
+    "examples": [
+     "Naprimjer, → Na primer",
+     "zaviša → zato što",
+     "uzmaš → uzimaš",
+     "količini, → količinu,",
+     "spuštit. → spustiti"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227202512_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227202512_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227202512_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.mp4",
+   "made_at": 1798404027,
+   "hook": "Zašto je Mire ovako pobesneo na ekipu?",
+   "title": "Mire naređuje napad pa shvati da su pokradeni u GTA 5",
+   "caption": "Mire viče na ekipu da rasteraju sve sa lokacije ali ga sačekuje šok kad shvati da su sve pokupili u GTA 5 RP! Ko je ovde kriv?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Brate, bolje da su pokupili sve ove ovde, ako ima neko kod mene uopšte, nema, razbžali su se. Da su pokupili za talce, brate moj, i onda, onda nema posljednja.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "razbožali → razbžali"
+    ],
     "rejected": null
    }
   }
