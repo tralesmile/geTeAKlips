@@ -4,16 +4,6 @@
       "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
       "streamer": "genije",
       "window": [
-        65037,
-        70437
-      ],
-      "result": "error:download came back empty after retries",
-      "at": "2026-12-07 15:23"
-    },
-    {
-      "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
-      "streamer": "genije",
-      "window": [
         59637,
         65037
       ],
@@ -1999,6 +1989,16 @@
       ],
       "result": "error:command failed (1): yt-dlp\n",
       "at": "2026-12-27 14:10"
+    },
+    {
+      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+      "streamer": "delic",
+      "window": [
+        16353,
+        21753
+      ],
+      "result": "ok:0",
+      "at": "2026-12-27 16:50"
     }
   ],
   "progress": {
@@ -2609,7 +2609,8 @@
     "tw:3806461178",
     "tw:3110291641",
     "tw:470198303",
-    "tw:3037773908"
+    "tw:3037773908",
+    "tw:1344775223"
   ],
   "moment_windows": {
     "v2934866208": [
@@ -5262,6 +5263,12 @@
       [
         0.0,
         60.0
+      ]
+    ],
+    "clip1344775223": [
+      [
+        0.0,
+        59.0
       ]
     ]
   },
