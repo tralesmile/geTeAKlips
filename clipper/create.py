@@ -557,9 +557,22 @@ def write_script(cfg, make, idea, answers, wish, recipe, say=None):
         print(f"[create] review skipped: {e}")
     if make == "quiz" or s.get("factual") is True:
         from .toons import CHECK
-        chk = ask(cfg, CHECK.format(script=json.dumps(s, ensure_ascii=False)), 1500)
-        if chk.get("ok") is not True:
+        for attempt in range(2):                 # a wrong fact is corrected once; what stays doubtful is shown to him
+            chk = ask(cfg, CHECK.format(script=json.dumps(s, ensure_ascii=False)), 1500)
+            s.pop("doubt", None)
+            if chk.get("ok") is True:
+                break
             s["doubt"] = str(chk.get("wrong") or "the AI wasn't sure about a fact")[:250]
+            if attempt == 0:
+                try:
+                    fixed = ask(cfg, f"""This short video text has a wrong fact: {s['doubt']}
+TEXT: {json.dumps(s, ensure_ascii=False)}
+Correct only that (replace the claim by a true one that fits just as well) and keep the language, everything else and the JSON shape.
+Return ONLY JSON: {{"script": {{...}}}}""", 6000)
+                    s = tidy_script(dict(s, **(fixed.get("script") or {})), make)
+                except Exception as e:
+                    print(f"[create] fact fix: {e}")
+                    break
     keep = {k: s.pop(k) for k in ("score", "doubt", "factual") if k in s}
     pics = [x.pop("picture") for x in s["scenes"]] if s.get("scenes") else []
     s = latin(captions.proofread_json(s, cfg, lang, context=f"{MAKES[make]}: {idea['title']}"), lang)
@@ -745,6 +758,18 @@ Keep it as short as the original, natural, the same joke and tone. Same number o
 {json.dumps([''.join(x[2] for x in ln).strip() for ln in lines], ensure_ascii=False)}
 Return ONLY JSON: {{"lines": ["..."]}}""", 4000)
     new = d.get("lines") or []
+    if len(new) == len(lines):                   # second look: a line must be a sentence people really say
+        try:
+            better = ask(cfg, f"""You are a strict {'Serbian language editor (latinica, č ć š ž đ)' if to == 'sr' else 'English editor'}. These subtitle lines were
+translated from speech. Original: {json.dumps([''.join(x[2] for x in ln).strip() for ln in lines], ensure_ascii=False)}
+Translation: {json.dumps(new, ensure_ascii=False)}
+Read them as one conversation. Fix every line that is wrong, half a sentence, word-for-word or not natural spoken language. The speech
+recognizer may have misheard a word: then translate what was clearly meant. Same number of lines, about the same length.
+Return ONLY JSON: {{"lines": ["..."]}}""", 4000).get("lines") or []
+            if len(better) == len(new):
+                new = better
+        except Exception as e:
+            print(f"[create] translation check: {e}")
     if len(new) != len(lines):
         raise RuntimeError("translation has a different number of lines")
     out = []
