@@ -164,14 +164,16 @@ def centered(draw, lines, f, y, fill, line_h=None, stroke=0):
     return y + len(lines) * line_h
 
 
-def pitch(theme):
-    """Dark football-pitch background with faint lines."""
+def pitch(theme, lines=True):
+    """Dark football-pitch background with faint lines (lines=False: only the colours, for other quiz topics)."""
     top, bottom, _ = theme
     img = Image.new("RGB", (W, H))
     d = ImageDraw.Draw(img)
     for y in range(H):
         t = y / H
         d.line([(0, y), (W, y)], fill=tuple(int(top[i] + (bottom[i] - top[i]) * t) for i in range(3)))
+    if not lines:
+        return img
     line = tuple(min(255, c + 28) for c in bottom)
     d.rectangle([60, 120, W - 60, H - 120], outline=line, width=4)
     d.line([(60, H // 2), (W - 60, H // 2)], fill=line, width=4)
@@ -198,7 +200,7 @@ QUIZ_TEXT = {   # words on the quiz cards; "head" can be replaced per quiz (Crea
 def quiz_card(theme, q, shown, stage, handle, count=None):
     """stage: intro | clue | count | reveal | outro"""
     txt = q.get("txt") or QUIZ_TEXT["sr"]
-    img = pitch(theme)
+    img = pitch(theme, not txt.get("plain"))
     d = ImageDraw.Draw(img)
     accent = theme[2]
     panel(d, (140, 170, W - 140, 300), accent)
@@ -210,8 +212,11 @@ def quiz_card(theme, q, shown, stage, handle, count=None):
         d.ellipse((120, y + 30, 200, y + 110), fill=accent)
         num = font(FONT_HEAVY, 52)
         d.text((160 - d.textlength(str(i + 1), font=num) / 2, y + 36), str(i + 1), font=num, fill=(20, 20, 20))
-        cf, lines = fitted(d, clue, FONT_BODY, W - 340, 4, 58, 38)
-        lh = int(cf.size * 1.22)
+        for size in range(58, 33, -4):                # biggest letters that stay inside the box
+            cf, lines = fitted(d, clue, FONT_BODY, W - 340, 5, size, 34)
+            lh = int(cf.size * 1.22)
+            if len(lines) * lh <= 226:
+                break
         ty = y + (250 - len(lines) * lh) / 2
         for l in lines:
             d.text((230, ty), l, font=cf, fill=(245, 245, 245))

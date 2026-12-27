@@ -574,17 +574,22 @@ def tags_of(s):
     return " ".join(re.findall(r"#[\w]+", str(s.get("hashtags") or "")))[:200]
 
 
+def no_quotes(t):
+    return re.sub(r"(?<![\w])['\"„“”‘’«»]+|['\"„“”‘’«»]+(?![\w])", "", t)
+
+
 def draw(cfg, s, folder, reuse=None):
     """Finished script -> (video, pictures)."""
     from . import formats, toons
     make, lang = s["make"], s["lang"]
-    if make in ("cartoon", "pictures"):
+    if make in ("cartoon", "pictures"):       # quotation marks look like mistakes in word-by-word subtitles
+        s = dict(s, scenes=[dict(x, text=no_quotes(x["text"])) for x in s["scenes"]])
         return toons.render(cfg, s, lang, "toon" if make == "cartoon" else "photo", "", folder, reuse,
                             int((cfg.get("create") or {}).get("pictures_per_video", 6)))
     if make == "story":
-        return formats.render_story(s["story"], s.get("title", ""), lang, "", folder), {}
+        return formats.render_story(no_quotes(s["story"]), s.get("title", ""), lang, "", folder), {}
     if make == "quiz":
-        txt = {k: v for k, v in (("head", s.get("head")), ("say", s.get("say"))) if v}
+        txt = {"plain": True} | {k: v for k, v in (("head", s.get("head")), ("say", s.get("say"))) if v}
         return formats.render_quiz(dict(s, txt=txt), lang, "", folder), {}
     if make == "wyr":
         return formats.render_wyr(s["rounds"], lang, "", folder), {}
