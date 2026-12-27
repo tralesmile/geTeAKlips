@@ -200,11 +200,9 @@ def ask(cfg, prompt, tokens=8000):
 
 
 def latin(x, lang):
-    """Serbian is always latinica, everywhere."""
-    if lang != "sr":
-        return x
+    """Serbian is always latinica, everywhere; stray letters of other scripts (small models slip) are dropped."""
     if isinstance(x, str):
-        return captions.to_latin(x)
+        return re.sub(r"[\u0590-\u1FFF\u2E80-\uD7FF\uF900-\uFDFF]+ ?", "", captions.to_latin(x) if lang == "sr" else x)
     if isinstance(x, list):
         return [latin(v, lang) for v in x]
     if isinstance(x, dict):
@@ -239,6 +237,8 @@ def background(cfg, store):
 HOUSE = """HOUSE RULES (always):
 - Platforms limit reposts. Borders, speed changes, watermarks or a credit don't make a clip original; our own
   commentary, story, humour or a new point of view does. Never suggest tricks that hide where a video comes from.
+- Film, series and owned-cartoon footage can't be posted (no account for it). If the video he likes is that, the clip ideas use
+  OTHER footage (streams, his own recordings) in the same style.
 - No casino or betting videos. No sexual content, real violence, politics or war.
 - Hooks and titles are honest: they say what really happens in the video. NEVER invent an event, call, fight or story about a
   real person or streamer. An idea for clips says what KIND of moment to look for ("moments when chat catches him"), not
@@ -321,7 +321,7 @@ def tidy_brief(d):
                        "path": q.get("path") if q.get("path") in ("footage", "original") else "any"})
     src = d.get("source") if isinstance(d.get("source"), dict) else {}
     rec = d.get("recipe") if isinstance(d.get("recipe"), dict) else {}
-    return {"recipe": {k: str(rec.get(k, ""))[:320] for k in ("what", "hook", "cuts", "captions", "sound", "length", "why")},
+    return {"recipe": {k: latin(str(rec.get(k, "")), "en")[:320] for k in ("what", "hook", "cuts", "captions", "sound", "length", "why")},
             "seconds": d.get("seconds") if isinstance(d.get("seconds"), (int, float)) else 0,
             "category": d.get("category") if d.get("category") in rules.FOOTAGE | {"original"} else "other",
             "gambling": bool(d.get("gambling")),
@@ -397,6 +397,8 @@ def step_start(store, p, cfg, data):
             what="what happens, 1-2 short sentences",
             path_note="the footage ideas use OTHER footage of the same kind, cut in this style;", **fill), secs)
         d["seconds"] = secs or d.get("seconds")
+        if secs and isinstance(d.get("recipe"), dict):
+            d["recipe"]["length"] = f"{secs:.0f} seconds" if secs < 100 else f"{int(secs // 60)} min {int(secs % 60)} s"
     else:
         if not text:
             raise CantOpen("Paste a link or write what you want.")
