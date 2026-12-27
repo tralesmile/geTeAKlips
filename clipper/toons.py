@@ -22,7 +22,7 @@ import requests
 from PIL import Image, ImageDraw, ImageFilter
 
 from . import edit, voice
-from .common import ROOT, run
+from .common import ROOT, run, switch
 
 W, H = 1080, 1920
 PIC_Y = 300                     # square picture sits here; captions go under it
@@ -283,6 +283,8 @@ def render(cfg, s, lang, look, handle, folder, reuse=None, max_pics=None):
     n = len(scenes)
     max_pics = min(max_pics, n)
     own = sorted({0, n - 1} | {round(k * (n - 1) / max(max_pics - 1, 1)) for k in range(max_pics)})[:max_pics]
+    deep = switch("depth_motion")       # 3D depth camera moves instead of a flat zoom (owner, 27 Dec)
+    depths, last_pic = {}, None
     for i, (sc, (a, b)) in enumerate(zip(scenes, times)):
         still = None
         if i in own:
@@ -290,6 +292,7 @@ def render(cfg, s, lang, look, handle, folder, reuse=None, max_pics=None):
                 pic = reuse.get(i) or picture(sc["picture"], folder / f"pic{i}.jpg", seed + i, STYLES[look])
                 pics[i] = pic
                 still = frame(pic, folder / f"still{i}.jpg", accent)
+                last_pic = pic
             except Exception as e:
                 if not stills:
                     raise
@@ -297,7 +300,18 @@ def render(cfg, s, lang, look, handle, folder, reuse=None, max_pics=None):
         if still is None:
             still = stills[-1]
         stills.append(still)
-        parts.append(zoom_clip(still, b - a, folder / f"z{i}.mp4", "in" if i % 2 == 0 else "out"))
+        part = None
+        if deep and last_pic:
+            try:
+                from . import depth
+                if last_pic not in depths:
+                    depths[last_pic] = depth.depth_map(Image.open(last_pic).convert("RGB").resize((W - 60, W - 60)))
+                part = depth.clip(last_pic, still, b - a, folder / f"z{i}.mp4", ("in", "right", "out", "left")[i % 4],
+                                  (30, PIC_Y, W - 60), depth=depths[last_pic])
+            except Exception as e:
+                print(f"[toon] depth motion failed, plain zoom: {e}")
+                deep = False
+        parts.append(part or zoom_clip(still, b - a, folder / f"z{i}.mp4", "in" if i % 2 == 0 else "out"))
     lst = folder / "scenes.txt"
     lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
     silent = folder / "silent.mp4"

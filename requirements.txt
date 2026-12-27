@@ -6,3 +6,4 @@ requests
 opencv-python-headless>=4.8,<5
 edge-tts
 pillow
+onnxruntime>=1.17

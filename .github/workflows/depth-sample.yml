@@ -1,0 +1,31 @@
+name: 3D motion sample (review only)
+
+# Three AI pictures with the free 3D depth motion (clipper/depth.py) -> release "samples" (depth_sample.mp4).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt onnxruntime
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: depth-anything-small-v1
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+        timeout-minutes: 25
+        run: python -m clipper.depth
