@@ -239,6 +239,7 @@ HOUSE = """HOUSE RULES (always):
   commentary, story, humour or a new point of view does. Never suggest tricks that hide where a video comes from.
 - Film, series and owned-cartoon footage can't be posted (no account for it). If the video he likes is that, the clip ideas use
   OTHER footage (streams, his own recordings) in the same style.
+- Clean humour: nothing sexual, no private body parts, no toilet jokes, no swearing, no insults of nations or religions.
 - No casino or betting videos. No sexual content, real violence, politics or war.
 - Hooks and titles are honest: they say what really happens in the video. NEVER invent an event, call, fight or story about a
   real person or streamer. An idea for clips says what KIND of moment to look for ("moments when chat catches him"), not
@@ -514,8 +515,10 @@ def tidy_script(s, make):
 
 REVIEW = """You are a strict {who} editor. A short video text, language: {language}:
 {script}
-Check: 1) is the first line strong, 2) is it really {goal}, with a clear ending, 3) does it sound like a person talking (not
-translated, no wrong words or grammar), 4) are the facts right, 5) does it follow the owner's wish: {wish}
+Check: 1) is the first line strong, 2) is it really {goal}, with a clear ending, 3) go sentence by sentence: does it sound like a
+person talking (not translated)? Every idiom must be one people really say (Serbian: "noge su mu se odsekle", never "otkinule"),
+every case ending, tense and gender correct, no mixed Croatian/Serbian forms, 3b) is the humour clean (nothing sexual, no private
+body parts, no toilet jokes), 4) are the facts right, 5) does it follow the owner's wish: {wish}
 Rewrite everything that is weak; keep what is good, the same JSON shape, and the picture descriptions matching the text.
 Return ONLY JSON: {{"score": 1-10 before your changes, "wrong_facts": "what was false or ''", "script": {{...}}}}"""
 
@@ -887,7 +890,8 @@ def find_moments(store, p, cfg, data, src, n, lo, hi, lang, folder):
         from .make import download_audio
         store.say("Downloading the sound to find the best moments", 12)
         audio = download_audio(src["url"], a, b, folder)
-    store.say("Listening to what is said", 18)
+    store.say(f"Listening to {dur / 60:.0f} minutes of talking (takes about {max(1, round(dur / 60 / 9))} min)" if dur > 600
+              else "Listening to what is said", 18)
     heard = ""
     try:
         heard = analyze.build_transcript(audio, dict(cfg, language=(src.get("streamer") or {}).get("language")), 0.0)
