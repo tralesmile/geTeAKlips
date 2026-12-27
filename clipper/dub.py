@@ -81,9 +81,7 @@ def gemini_video(clip, prompt, tokens=6000):
     from . import llm
     last = ""
     for round_ in range(2):
-        before = set(llm._dead_keys)
-        os.environ["GEMINI_NO_WAIT"] = "1"   # a busy key is skipped at once (26 Dec: waiting 35 s per key took 43 min)
-        try:
+        with llm.no_wait():      # a busy key is skipped at once (26 Dec: waiting 35 s per key took 43 min)
             for model in GEMINI_MODELS:
                 try:
                     r = gemini_request(body, model, timeout=240)
@@ -92,10 +90,6 @@ def gemini_video(clip, prompt, tokens=6000):
                     last = f"{model}: {getattr(r, 'status_code', '')} {getattr(r, 'text', '')[:150]}"
                 except Exception as e:
                     last = f"{model}: {e}"
-        finally:
-            os.environ.pop("GEMINI_NO_WAIT", None)
-            busy = llm._dead_keys - before          # per-minute limits: these keys are fine again soon
-            llm._dead_keys.difference_update(busy)
         time.sleep(60)
     raise RuntimeError(f"Gemini video check failed: {last}")
 

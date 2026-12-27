@@ -5,7 +5,6 @@ key that uploaded it, so upload and question use the same key.
 """
 import base64
 import json
-import os
 import re
 import time
 from pathlib import Path
@@ -134,13 +133,11 @@ def ask(source, prompt, seconds=0, tokens=8000):
         if small.stat().st_size < 14_000_000:
             part = {"inline_data": {"mime_type": "video/mp4", "data": base64.b64encode(small.read_bytes()).decode()}}
     for round_ in range(2):
-        before = set(llm._dead_keys)
-        os.environ["GEMINI_NO_WAIT"] = "1"
-        try:
+        with llm.no_wait():
             if part:
                 for model in MODELS:
                     try:
-                        r = llm.gemini_request(_body(part, prompt, tokens, seconds), model, timeout=420)
+                        r = llm.gemini_request(_body(part, prompt, tokens, seconds), model, timeout=180 if seconds <= 240 else 420)
                         if r is not None and r.status_code < 300:
                             return jtext(llm.reply_text(r.json()))
                         last = f"{model} {getattr(r, 'status_code', '')}: {getattr(r, 'text', '')[:200]}"
@@ -166,10 +163,6 @@ def ask(source, prompt, seconds=0, tokens=8000):
                                 continue
                         last = f"{model} {r.status_code}: {r.text[:200]}"
                         print(f"[watch] {last}")
-        finally:
-            os.environ.pop("GEMINI_NO_WAIT", None)
-            busy = llm._dead_keys - before
-            llm._dead_keys.difference_update(busy)
         if round_ == 0:
             time.sleep(60)                       # per-minute limits are fine again after a minute
     if is_yt and ("403" in last or "400" in last):

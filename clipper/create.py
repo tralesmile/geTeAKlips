@@ -109,6 +109,7 @@ class Store:
             self._call("POST", "", {"prefs": p})
 
     def say(self, text, pct):
+        fresh_keys()
         print(f"[create] {pct}% {text}", flush=True)
         step = os.environ.get("CREATE_STEP", "")
         self.save(set={"busy": {"step": step, "since": self.job_at or int(time.time()), "text": text, "pct": pct,
@@ -181,8 +182,20 @@ def cleanup(cfg):
 
 # ── AI helpers ─────────────────────────────────────────────────────────
 
+_tried = [0.0]
+
+
+def fresh_keys():
+    """A key that was busy a minute and a half ago is tried again (free limits are per minute and per day)."""
+    from . import llm
+    if time.time() - _tried[0] > 90:
+        llm._dead_keys.clear()
+        _tried[0] = time.time()
+
+
 def ask(cfg, prompt, tokens=8000):
     from .dub import ask as ask_json
+    fresh_keys()
     return ask_json(cfg, prompt, tokens)
 
 
@@ -227,15 +240,18 @@ HOUSE = """HOUSE RULES (always):
 - Platforms limit reposts. Borders, speed changes, watermarks or a credit don't make a clip original; our own
   commentary, story, humour or a new point of view does. Never suggest tricks that hide where a video comes from.
 - No casino or betting videos. No sexual content, real violence, politics or war.
-- Hooks and titles are honest: they say what really happens in the video. Never invent facts about real people.
+- Hooks and titles are honest: they say what really happens in the video. NEVER invent an event, call, fight or story about a
+  real person or streamer. An idea for clips says what KIND of moment to look for ("moments when chat catches him"), not
+  a thing that supposedly happened. An invented story uses invented people.
 - Serbian is always written in latinica with č ć š ž đ, natural spoken language."""
 
 IDEA_SHAPE = """{"path": "footage" or "original",
   "make": footage -> "clips"; original -> "cartoon" (drawn pictures + narrator), "pictures" (realistic pictures + narrator),
           "story" (told story over gameplay), "quiz" (3 clues, reveal), "wyr" (would you rather, 3 rounds)
           or "dub" (funny Serbian dub of a public-domain cartoon like Popeye),
-  "title": "3-6 words", "what": "what the viewer sees, 1-2 short plain sentences", "why": "why it can work, 1 short sentence",
-  "hook": "words on the screen at the start, max 7 words, in the language of the video", "lang": "sr" or "en",
+  "title": "3-6 words, in ENGLISH", "what": "what the viewer sees, 1-2 short plain ENGLISH sentences", "why": "why it can work, 1 short
+  ENGLISH sentence", "hook": "words on the screen at the start, max 7 words, in the language of the video (lang); for clips a general
+  example that fits any such moment", "lang": "sr" or "en",
   "account": "best account id from the list",
   "look": {"length": "short" (12-20 s), "medium" (20-35 s) or "long" (35-60 s), "captions": "karaoke" (word by word, yellow),
            "classic" or "off", "layout": "auto", "full" (fills the screen) or "wide" (whole picture, blurred edges),
@@ -254,7 +270,7 @@ video are in the video's language.
 Return ONLY JSON:
 {{"name": "project name, 2-5 words",
  "recipe": {{"what": "{what}", "hook": "how the first 2 seconds grab people", "cuts": "pace and camera/edit",
-   "captions": "text on screen", "sound": "voice, music, effects", "length": "how long, in words", "why": "why people watch it"}},
+   "captions": "text on screen", "sound": "voice, music, effects", "length": "for example: about 20 seconds", "why": "why people watch it"}},
  "seconds": length of the video in seconds or 0,
  "category": "streamer" | "reality" (reality TV) | "pinkove_zvezde" | "film_series" | "owned_cartoon" (Disney, Tom & Jerry ...) |
    "old_cartoon" (public domain) | "sports" | "music" | "creator" (someone's own video) | "news" | "meme" | "original" | "other",
@@ -1379,6 +1395,7 @@ def main():
     if not re.fullmatch(r"[a-z0-9]{6,20}", pid) or step not in STEPS:
         raise SystemExit("usage: python -m clipper.create <project> <step>")
     os.environ["CREATE_STEP"] = step
+    os.environ["GEMINI_NO_WAIT"] = "1"           # he is waiting: skip busy keys at once, there are many
     cfg, store = load_config(), Store(pid)
     p = store.get()
     if step == "post":

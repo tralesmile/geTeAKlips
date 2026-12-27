@@ -7,6 +7,7 @@ the next one is tried, so the bot keeps posting when one of them runs out.
 import os
 import sys
 import time
+from contextlib import contextmanager
 
 import requests
 
@@ -33,6 +34,23 @@ def gemini_keys():
     studio = (os.environ.get("GEMINI_STUDIO_KEYS") or "").replace(",", " ").split()
     keys = studio + keys if os.environ.get("GEMINI_PREFER_STUDIO") == "1" else keys + studio
     return list(dict.fromkeys(k for k in keys if k))
+
+
+@contextmanager
+def no_wait(forget=True):
+    """Inside: a busy key is skipped at once instead of waiting 35 s for it (with 30 keys that added up to many
+    minutes). forget: keys that were busy here may be tried again afterwards."""
+    old, before = os.environ.get("GEMINI_NO_WAIT"), set(_dead_keys)
+    os.environ["GEMINI_NO_WAIT"] = "1"
+    try:
+        yield
+    finally:
+        if old is None:
+            os.environ.pop("GEMINI_NO_WAIT", None)
+        else:
+            os.environ["GEMINI_NO_WAIT"] = old
+        if forget:
+            _dead_keys.intersection_update(before)
 
 
 _dead_keys = set()     # (key, model) pairs that hit their daily quota this run
@@ -206,17 +224,9 @@ def search_web(cfg, prompt, max_tokens=3000):
     """Gemini with live Google search, or "" when search isn't available (the free tier often has none).
     Quiet on purpose: callers must say that they could not search instead of guessing."""
     c = dict(cfg, llm=dict(cfg.get("llm") or {}, gemini_models=["gemini-3.6-flash", "gemini-3.5-flash-lite"]))
-    old = os.environ.get("GEMINI_NO_WAIT")
-    os.environ["GEMINI_NO_WAIT"] = "1"
-    before = set(_dead_keys)
     try:
-        return _gemini(prompt, max_tokens, 1, c)
+        with no_wait():                    # "no search quota" says nothing about the key's normal quota
+            return _gemini(prompt, max_tokens, 1, c)
     except Exception as e:
         print(f"[llm] web search not available: {str(e)[:160]}", file=sys.stderr)
         return ""
-    finally:
-        _dead_keys.clear()
-        _dead_keys.update(before)          # "no search quota" says nothing about the key's normal quota
-        os.environ.pop("GEMINI_NO_WAIT", None)
-        if old:
-            os.environ["GEMINI_NO_WAIT"] = old
