@@ -366,7 +366,7 @@ MIN_GAP_MINUTES = 75  # the backup trigger fires right after GitHub's: never pos
 def mirror(name, meta, cfg, spec, source=None):
     """Also post the clip to another profile's accounts (e.g. one shared Instagram
     and X). Not for campaigns, so no alert; a failure here never blocks anything."""
-    if not spec or not spec.get("profile"):
+    if not spec or not spec.get("profile") or spec.get("paused"):
         return
     plats = list(spec.get("platforms", []))
     for attempt in (plats, [p for p in plats if p != "x"]):

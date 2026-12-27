@@ -679,3 +679,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 27 Dec: AI pictures from the Pollinations backup are made 80 px taller and the bottom is cut off: its
   "pollinations.ai" mark (printed even with nologo) made Instagram flag carczarr's own AI videos as not original.
 - 27 Dec: `commentary.py` (Instagram commentator version) built; samples only. carczarr's streamer slot stays paused.
+- 27 Dec: plavimikimaus copy paused (`mirror.paused`), Instagram marked the account "not original"; it restarts with
+  commentator versions once the owner approves the samples.
