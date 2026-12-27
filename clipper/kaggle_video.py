@@ -5,6 +5,9 @@ to Kaggle as a private "kernel"; it runs headless on the GPU with Wan 2.2 TI2V-5
 each AI picture becomes a ~5 s moving 480p shot. The job waits, downloads the shots and puts them on the
 GitHub release "kaggle-video" (toons.py / the Create page can then use them instead of a still picture).
 
+Prompts: describe the motion of what is already in the picture; never "at the camera" (the model then draws a
+camera), add "one continuous shot". First good test (27 Dec): 5 s shot in 831 s on a T4, after ~50 min in Kaggle's queue.
+
 Secrets (GitHub): KAGGLE_API_TOKEN (new Kaggle "API token"), or KAGGLE_USERNAME + KAGGLE_KEY (old kaggle.json).
 
   python -m clipper.kaggle_video test        # 1 AI picture -> 1 moving shot -> release "kaggle-video"
@@ -52,7 +55,10 @@ def embed(text):
     e = torch.cat([e[:, :n], e.new_zeros(1, 512 - n, e.shape[-1])], dim=1)
     return e.to(torch.float16)
 
-NEG = "text, letters, watermark, logo, blurry, distorted face, extra limbs, static, still image"
+# Wan's own recommended negative prompt (Chinese) + ours: the first good test still drew fake letters
+NEG = ("色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，"
+       "残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，"
+       "三条腿，背景人很多，倒着走, text, letters, subtitles, watermark, logo, new objects appearing, scene cut")
 emb = {j["name"]: (embed(j["prompt"]), embed(NEG)) for j in JOBS}
 del te
 vae = AutoencoderKLWan.from_pretrained(model, subfolder="vae", torch_dtype=torch.float32)
@@ -163,8 +169,8 @@ def test():
     publish([pic])                       # Kaggle downloads the picture from the public release
     url = f"https://github.com/{REPO}/releases/download/{TAG}/kg_test.jpg"
     shots = run_jobs([{"name": "kg_test", "image_url": url,
-                       "prompt": "the grandmother stirs the pot and smiles at the camera, steam rising, gentle "
-                                 "camera push in, warm kitchen light, 3D cartoon animation"}])
+                       "prompt": "the grandmother stirs the pot, looks up and smiles warmly, steam rising, slow "
+                                 "push in, warm kitchen light, 3D cartoon animation, one continuous shot"}])
     publish(list(shots.values()))
     print("test shots:", {k: str(v) for k, v in shots.items()})
 
