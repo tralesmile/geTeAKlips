@@ -287,9 +287,10 @@ def make(clip, meta, out, cfg=None, lang="sr", wish="", top=""):
     if top:
         c["top"] = top
     jabs = {int(j.get("gap", -1)): j.get("text") for j in c.get("jabs", []) if j.get("text")}
-    todo = [(0.0, c.get("intro"), "intro", 2.6)]
-    todo += [(t, jabs[i], "jab", 2.6) for i, (t, _) in enumerate(gaps) if jabs.get(i)]
-    todo.append((total, f"{c.get('verdict', '')}! {c.get('question', '')}", "verdict", TAIL))
+    # the picture is frozen while the commentator talks, so a line may take up to 4 s: never cut a joke short
+    todo = [(0.0, c.get("intro"), "intro", 4.0)]
+    todo += [(t, jabs[i], "jab", 4.0) for i, (t, _) in enumerate(gaps) if jabs.get(i)]
+    todo.append((total, f"{c.get('verdict', '')}! {c.get('question', '')}", "verdict", 5.0))
     plan = []
     for k, (t, text, kind, room) in enumerate(todo):
         if not text:
