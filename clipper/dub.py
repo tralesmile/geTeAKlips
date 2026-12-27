@@ -84,7 +84,7 @@ def gemini_video(clip, prompt, tokens=6000):
         with llm.no_wait():      # a busy key is skipped at once (26 Dec: waiting 35 s per key took 43 min)
             for model in GEMINI_MODELS:
                 try:
-                    r = gemini_request(body, model, timeout=240)
+                    r = gemini_request(body, model, timeout=int(os.environ.get("GEMINI_TIMEOUT") or 240))
                     if r is not None and r.status_code < 300:
                         return jtext(reply_text(r.json()))
                     last = f"{model}: {getattr(r, 'status_code', '')} {getattr(r, 'text', '')[:150]}"

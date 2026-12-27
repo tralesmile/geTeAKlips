@@ -7,6 +7,7 @@ en-US-AndrewNeural / en-US-ChristopherNeural / en-US-AvaNeural (English).
 """
 import asyncio
 import json
+import os
 import random
 import re
 import subprocess
@@ -59,7 +60,7 @@ def gemini_speak(text, lang, out, voice_name=None, style=None):
                 "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice_name}}}}}
     last = ""
     for model in GEMINI_TTS_MODELS:
-        r = gemini_request(body, model, timeout=240)
+        r = gemini_request(body, model, timeout=int(os.environ.get("GEMINI_TIMEOUT") or 240))
         if r.status_code >= 300:
             last = f"{model}: {r.status_code} {r.text[:200]}"
             continue
