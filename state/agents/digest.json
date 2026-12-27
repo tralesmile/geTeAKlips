@@ -1,17 +1,17 @@
 {
- "made_at": 1798391267,
- "made_local": "2026-12-27 18:07",
+ "made_at": 1798391547,
+ "made_local": "2026-12-27 18:12",
  "totals": {
-  "views_7d": 207988,
-  "posts_7d": 245,
+  "views_7d": 202196,
+  "posts_7d": 243,
   "posts_24h": 37,
   "queue": 57
  },
  "accounts_7d": {
   "kai/youtube": {
-   "posts": 13,
-   "views": 76626,
-   "median": 1128,
+   "posts": 12,
+   "views": 71022,
+   "median": 1056,
    "best": 31077,
    "best_hook": "Why did this fan confront Kai Cenat?",
    "best_streamer": "kaicenat"
@@ -175,6 +175,16 @@
    "best": 2,
    "best_hook": "Kad braniš među na selu",
    "best_streamer": "crtaci"
+  }
+ },
+ "accounts_prev_7d": {
+  "kai/youtube": {
+   "posts": 1,
+   "views": 5604,
+   "median": 5604,
+   "best": 5604,
+   "best_hook": "Why did Kai Cenat scream like this?",
+   "best_streamer": "kaicenat"
   },
   "kai/tiktok": {
    "posts": 1,
@@ -185,11 +195,10 @@
    "best_streamer": "kaicenat"
   }
  },
- "accounts_prev_7d": {},
  "streamers_7d": {
   "kaicenat/youtube": {
-   "posts": 13,
-   "avg": 5894
+   "posts": 12,
+   "avg": 5918
   },
   "genije/tiktok": {
    "posts": 5,
@@ -278,10 +287,6 @@
   "crtaci/youtube": {
    "posts": 2,
    "avg": 1
-  },
-  "kaicenat/tiktok": {
-   "posts": 1,
-   "avg": 0
   }
  },
  "hours_7d": {
@@ -309,13 +314,13 @@
    "posts": 11,
    "avg": 484
   },
-  "18:00": {
-   "posts": 26,
-   "avg": 436
-  },
   "13:00": {
    "posts": 14,
    "avg": 428
+  },
+  "18:00": {
+   "posts": 24,
+   "avg": 239
   },
   "01:00": {
    "posts": 10,
@@ -340,8 +345,8 @@
  },
  "hook_ab_7d": {
   "hook B/youtube": {
-   "posts": 8,
-   "avg": 8745
+   "posts": 7,
+   "avg": 9194
   },
   "hook A/tiktok": {
    "posts": 26,
@@ -352,8 +357,8 @@
    "avg": 1332
   },
   "hook B/tiktok": {
-   "posts": 38,
-   "avg": 921
+   "posts": 37,
+   "avg": 946
   },
   "hook A/instagram": {
    "posts": 8,
@@ -408,10 +413,10 @@
    "views": 8214
   },
   {
-   "profile": "kai",
-   "streamer": "kaicenat",
-   "hook": "Why did Kai Cenat scream like this?",
-   "views": 5604
+   "profile": "dom",
+   "streamer": "dom",
+   "hook": "How did Dom not guess this?",
+   "views": 4997
   }
  ],
  "errors_24h": {

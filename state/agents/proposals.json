@@ -528,12 +528,13 @@
     "reality"
    ]
   },
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Queue targets match current empty status for Ljatif and low stock for reality."
-  }
+  },
+  "done_at": 1798391709
  },
  {
   "id": "ana3630438460",
