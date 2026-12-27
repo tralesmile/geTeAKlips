@@ -1,63 +1,5 @@
 [
  {
-  "name": "20261207135741_00_ljatif_01a247cc-1da8-7ceb-b17f-ca1bb34d8fb8_0.mp4",
-  "request_id": "a4d82a9b96074db8b1d339166373bb83",
-  "posted_at": 1796681542,
-  "streamer": "ljatif",
-  "hook": "Ljatif oplja\u010dkan 17 dana zaredom",
-  "title": "Ljatif puca od muke: isti kom\u0161ija ga raiduje 17 dana zaredom",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261207171330_00_clix_clip935969942_3.mp4",
-  "request_id": "192b3291e74a41b38ab577484b1ec7a4",
-  "posted_at": 1796681607,
-  "streamer": "clix",
-  "hook": "Clix pays your rent for a year",
-  "title": "Clix Offers To Pay Rent For A Year In GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "top3_dom_20261207.mp4",
-  "request_id": "e6498d8bfe9b4f75975b83406dd1f128",
-  "posted_at": 1796681747,
-  "streamer": "top3-dom",
-  "hook": "Top 3 Clix & Dom moments of the day \ud83d\ude02 07.12. #shorts",
-  "title": "Top 3 Clix & Dom moments of the day \ud83d\ude02 07.12. #shorts",
-  "layout": "top3",
-  "source": null,
-  "platforms": [
-   "youtube"
-  ],
-  "links": {
-   "YouTube": "https://www.youtube.com/watch?v=C_fA4Ek3W1I"
-  }
- },
- {
-  "name": "20261207001913_01_dom_01a24a3c-eec8-7219-9272-09c7d941cef3_4427.mp4",
-  "request_id": "10a41b430585474ea18b279797f45f0b",
-  "posted_at": 1796688696,
-  "streamer": "dom",
-  "hook": "Dom cannot kill this immortal dog",
-  "title": "Dom vs the Immortal Dog in GTA 6",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261208051656_00_kaicenat_clip3581651006_5.mp4",
   "request_id": "4db2d80ad71245e9bde66a7d04250871",
   "posted_at": 1796731920,
@@ -7628,6 +7570,106 @@
   "made_at": null,
   "check": null,
   "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261226122417_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
+  "request_id": "e661477a70a04889b9e4f0f346207a59",
+  "posted_at": 1798380704,
+  "streamer": "mireoriginal",
+  "hook": "Za\u0161to je Mire po\u010deo da vri\u0161ti",
+  "title": "Mire ugledao ogromnog medveda u igrici Ranch Simulator",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798288915,
+  "check": {
+   "ai": true,
+   "fixed": 6,
+   "dropped": 0
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261227122629_01_kaicenat_clip3037773908_22.mp4",
+  "request_id": "c7efbe3bc2c04caa9b4a5c094bd1c1ce",
+  "posted_at": 1798380755,
+  "streamer": "kaicenat",
+  "hook": "Kai Cenat reacts to insane Spider-Man haul",
+  "title": "Kai Cenat Reacts to Crazy Spider-Man Haul",
+  "layout": "irl",
+  "source": "twitch-clip",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798374866,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 1
+  },
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=cq-R0hbN1l0"
+  },
+  "edit_style": true
+ },
+ {
+  "name": "20261227130911_00_reality_7723399065010048295_21.mp4",
+  "request_id": "8596dead110a44659b31985d80c5a323",
+  "posted_at": 1798380803,
+  "streamer": "reality",
+  "hook": "Seka Aleksi\u0107 napravila spektakl u Banjaluci",
+  "title": "Seka Aleksi\u0107 napravila spektakl u Banjaluci!",
+  "layout": "reality",
+  "source": "viktorhrsak1",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798376951,
+  "check": null,
+  "profile": "yugo_reality",
+  "user": "tips",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=EZca3iXX6vc"
+  },
+  "edit_style": false
+ },
+ {
+  "name": "20261220153239_12_pink_videoplayback_4085.mp4",
+  "request_id": "48c154eac2194c1ebdfb7aa8f0a23131",
+  "posted_at": 1798380923,
+  "streamer": "pink",
+  "hook": "Kad Desingerica obja\u0161njava kakav sos ima\u0161 u pevanju",
+  "title": "Desingerica i sos u pevanju",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797780843,
+  "check": null,
+  "profile": "maligangster",
   "user": "tips",
   "direct": null,
   "links": {},

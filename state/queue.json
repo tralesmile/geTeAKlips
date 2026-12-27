@@ -1,5 +1,5 @@
 {
- "updated": 1798377532,
+ "updated": 1798380933,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -122,21 +122,6 @@
    "check": null
   },
   {
-   "name": "20261220153239_12_pink_videoplayback_4085.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153239_12_pink_videoplayback_4085.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153239_12_pink_videoplayback_4085.mp4",
-   "made_at": 1797780843,
-   "hook": "Kad Desingerica objašnjava kakav sos imaš u pevanju",
-   "title": "Desingerica i sos u pevanju",
-   "caption": "Desingerica ubacio majonez i slatki čili u muzičku teoriju! 🌭🤣 #yugoslovenko #desingerica #balkanmemes",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
    "name": "20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.mp4",
    "streamer": "dom",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.jpg",
@@ -214,35 +199,6 @@
      "vastrujicu → vazdušnicu",
      "gdje → gde",
      "gdje → gde"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261226122417_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226122417_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226122417_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
-   "made_at": 1798288915,
-   "hook": "Zašto je Mire počeo da vrišti",
-   "title": "Mire ugledao ogromnog medveda u igrici Ranch Simulator",
-   "caption": "Mire se potpuno šokirao kada je ugledao ogromnog medveda usred šume u igrici Ranch Simulator. Da li biste pobegli?",
-   "layout": "split",
-   "duration": null,
-   "said": "jebe. Uzima mesto, uzima mesto. Četiri mesta, kurac, nemojte je jebati. Šta, ti isti kurac ko Jelena. Od medveda. To, to. Medpete je jelan.",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Četri → Četiri",
-     "mesa, → mesta",
-     "nemojem → nemojte",
-     "jelana. → Jelena",
-     "međeta. → medveda",
-     "Međete → Medpete"
     ],
     "rejected": null
    }
@@ -1438,30 +1394,6 @@
    "check": null
   },
   {
-   "name": "20261227122629_01_kaicenat_clip3037773908_22.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227122629_01_kaicenat_clip3037773908_22.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227122629_01_kaicenat_clip3037773908_22.mp4",
-   "made_at": 1798374866,
-   "hook": "Kai Cenat reacts to insane Spider-Man haul",
-   "title": "Kai Cenat Reacts to Crazy Spider-Man Haul",
-   "caption": "Kai Cenat cannot believe what he got in this crazy Spider-Man haul. Would you wear this mask?",
-   "layout": "irl",
-   "duration": null,
-   "said": "Wait, no, wait. No, wait. Oh, oh my gosh. He said the legit Spider-Man helmets getting like hockey masks. Yo, he snapped.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Spider → Spider-Man"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261227125455_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.mp4",
    "streamer": "ljatif",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227125455_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.jpg",
@@ -1509,21 +1441,6 @@
     ],
     "rejected": null
    }
-  },
-  {
-   "name": "20261227130911_00_reality_7723399065010048295_21.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227130911_00_reality_7723399065010048295_21.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227130911_00_reality_7723399065010048295_21.mp4",
-   "made_at": 1798376951,
-   "hook": "Seka Aleksić napravila spektakl u Banjaluci",
-   "title": "Seka Aleksić napravila spektakl u Banjaluci!",
-   "caption": "Seka Aleksić je priredila nezaboravno veče i dovela atmosferu do usijanja u Banjaluci. Koju njenu pesmu najviše volite da slušate uživo?",
-   "layout": "reality",
-   "duration": 21,
-   "said": null,
-   "check": null
   }
  ]
 }
