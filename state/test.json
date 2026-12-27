@@ -1,14 +1,144 @@
 {
- "at": 1798368934,
+ "at": 1798385562,
  "plan": [
   {
-   "profile": "gta",
-   "clip": "20261226185048_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "profile": "balkan2",
+   "clip": "20261227125455_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.mp4",
    "what": "would post to tiktok",
-   "hook": "Kako je Stale uspeo ovo da uradi?",
-   "caption": "Stale je hteo lagan sparing na lajvu ali je odmah nastradao zglob. Da li je Stale u pravu što kuka?",
+   "hook": "Zašto je Ljatif ovo dozvolio?",
+   "caption": "Ljatif u šoku nakon što ga je policija uhvatila usred pljačke! Da li je ovo kraj? Ljatif #pljačka #viral",
    "platforms": [
     "tiktok"
+   ]
+  },
+  {
+   "profile": "carczarr_baka",
+   "clip": "20261226223006_00_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+   "what": "would post to tiktok",
+   "hook": "Baka Prase dobio ponudu od 50000 evra",
+   "caption": "Baka Prase je u lajvu ispričao o ponudi od 50.000 evra i svojoj reakciji na te pare. Da li biste vi pristali na ovo?",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "yugomemi_baka",
+   "clip": null,
+   "what": "no clip waiting",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "kai",
+   "clip": "20261227091407_00_kaicenat_clip3806461178_21.mp4",
+   "what": "would post to youtube",
+   "hook": "Why did a fan write Kai Cenat this?",
+   "caption": "Kai Cenat opens fan mail and reads a wild note live on stream. What was your honest reaction to this note?",
+   "platforms": [
+    "youtube"
+   ]
+  },
+  {
+   "profile": "gta",
+   "clip": "20261227125455_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.mp4",
+   "what": "would post to tiktok",
+   "hook": "Zašto je Ljatif ovo dozvolio?",
+   "caption": "Ljatif u šoku nakon što ga je policija uhvatila usred pljačke! Da li je ovo kraj? Ljatif #pljačka #viral",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "tips",
+   "clip": null,
+   "what": "would make and post a new memes image",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "carczarr_story",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "carczarr_auto",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "yugo_toons",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "instagram"
+   ]
+  },
+  {
+   "profile": "malogaze_whatif",
+   "clip": null,
+   "what": "would make and post a new toon video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "malogaze_wyr",
+   "clip": null,
+   "what": "would make and post a new wyr video",
+   "hook": null,
+   "caption": null,
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "yugo_reality",
+   "clip": "20261227112157_00_reality_7723726964187499815_60.mp4",
+   "what": "would post to youtube",
+   "hook": "David Amaro peva Titovu pesmu",
+   "caption": "David Amaro je iznenadio sve u Zvezdama Granda izvođenjem ove pesme. Da li vam se dopada njegov nastup?",
+   "platforms": [
+    "youtube"
+   ]
+  },
+  {
+   "profile": "maligangster",
+   "clip": "20261220153141_11_pink_videoplayback_3574.mp4",
+   "what": "would post to tiktok",
+   "hook": "Kad ti tetka pravi plan za udaju i karijeru",
+   "caption": "Karleušin životni plan za takmičarku: prvo zvezda pa deca! 💃👶",
+   "platforms": [
+    "tiktok"
+   ]
+  },
+  {
+   "profile": "biciklom_crtaci",
+   "clip": "20261226140221_1_crtaci_kids-klassics-popeye-sindbad_1054.mp4",
+   "what": "would post to youtube",
+   "hook": "Badža se hvali, pa nadrlja!",
+   "caption": "Badža se hvali novim Pasatom, ali stiže Popaj sa računom za struju. Glasovi su AI.",
+   "platforms": [
+    "youtube"
    ]
   }
  ],
