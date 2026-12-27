@@ -102,13 +102,17 @@ def run_jobs(jobs, wait_hours=5.0):
         "id": f"{who}/{SLUG}", "title": SLUG, "code_file": "kernel.py", "language": "python",
         "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
         "dataset_sources": [], "competition_sources": [], "kernel_sources": []}, indent=1))
-    print(kaggle("kernels", "push", "-p", str(folder), "--accelerator", "NvidiaTeslaT4", check=False) or "pushed")
+    r = subprocess.run(["kaggle", "kernels", "push", "-p", str(folder), "--accelerator", "NvidiaTeslaT4"],
+                       capture_output=True, text=True, timeout=600)
+    print(f"[kaggle] push: {r.returncode} {(r.stdout + r.stderr)[-600:]}", flush=True)
+    if r.returncode or "error" in (r.stdout + r.stderr).lower():
+        raise RuntimeError(f"Kaggle refused the script: {(r.stdout + r.stderr)[-300:]}")
     start, status = time.time(), ""
     while time.time() - start < wait_hours * 3600:
         time.sleep(60)
         status = kaggle("kernels", "status", f"{who}/{SLUG}", check=False).lower()
         print(f"[kaggle] {int((time.time() - start) / 60)} min: {status.strip()[-80:]}")
-        if any(w in status for w in ("complete", "error", "cancel")):
+        if any(w in status for w in ("complete", "error", "cancel", "not found", "404", "401", "403")):
             break
     out = folder / "out"
     out.mkdir(exist_ok=True)

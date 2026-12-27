@@ -36,4 +36,4 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
         timeout-minutes: 320
-        run: python -m clipper.kaggle_video ${{ inputs.mode }}
+        run: python -u -m clipper.kaggle_video ${{ inputs.mode }}
