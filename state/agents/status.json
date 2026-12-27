@@ -22,10 +22,10 @@
   },
   "analyst": {
    "runs": 9,
-   "state": "done",
-   "task": "Compare TikTok vs Instagram performance on Mire and Ljatif clips.",
+   "state": "working",
+   "task": "Compare view performance of Mire and Ljatif clips between gta and balkan2 TikTok accounts to identify top themes.",
    "job": "analyze",
-   "started_at": 1798276215,
+   "started_at": 1798362762,
    "finished_at": 1798276222,
    "last_ok": 1798276222,
    "summary": "Mire and Ljatif clips perform much better on TikTok than Instagram."
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798362760,
+ "current": "analyst",
+ "updated": 1798362762,
  "done_today": {
   "2026-12-27": [
    "ops/check",
