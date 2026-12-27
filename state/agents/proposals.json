@@ -523,5 +523,22 @@
    ]
   },
   "status": "checking"
+ },
+ {
+  "id": "ana3630438460",
+  "at": 1798363043,
+  "by": "analyst",
+  "kind": "idea",
+  "title": "Target voice-chat conflict hooks for Mire and Ljatif",
+  "why": "Hooks focusing on teammate betrayal and rage drive the highest medians (589 on gta) across Balkan slots.",
+  "patch": null,
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "gta",
+    "balkan2"
+   ]
+  },
+  "status": "checking"
  }
 ]

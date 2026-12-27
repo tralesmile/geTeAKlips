@@ -48,36 +48,50 @@
   "new_proposals": 1
  },
  "analyst": {
-  "summary": "Mire and Ljatif clips perform much better on TikTok than Instagram.",
+  "summary": "gta TikTok outperforms balkan2 (589 vs 441 median views); rage and teammate disputes drive top drama performance, but Ljatif queue is empty.",
   "wins": [
-   "TikTok handles Mire/Ljatif drama well via gta and balkan2 accounts"
+   "gta TikTok generated 34,787 views across 28 posts with a 589 median, outperforming balkan2.",
+   "Conflict and freakout hooks ('odlepio usred lajva', 'poludeo jer ga saigrači mutiraju') capture top engagement across Balkan slots."
   ],
   "losses": [
-   "Instagram slots for default clips have zero or very low traction"
+   "balkan2 TikTok lags behind gta with a lower ceiling (best 2,341 views vs 13,512 on gta).",
+   "Ljatif stock is exhausted with 0 clips in queue, stalling daily drama output."
   ],
   "audience": [
    {
-    "account": "gta / balkan2",
-    "who": "Balkan gaming fans",
-    "they_like": "streamer drama and reactions",
-    "avoid": "long-form boring sections"
+    "account": "gta",
+    "who": "Ex-YU teens and young adults into GTA RP and live stream arguments",
+    "they_like": "Loud arguments, trolling teammates, and sudden rage reactions",
+    "avoid": "Calm gameplay without dialogue"
+   },
+   {
+    "account": "balkan2",
+    "who": "Balkan TikTok scrollers looking for quick viral stream moments",
+    "they_like": "Immediate drama hooks questioning streamer sanity or actions",
+    "avoid": "Long setups with delayed payoffs"
    }
   ],
   "best_hours": [
-   "15:00 active window for TikTok drama clips"
+   "16:00: 8 posts averaged 2,106 views, strong post-school commute window",
+   "19:00: 21 posts averaged 1,466 views, prime evening browsing in Skopje/Belgrade timezone"
   ],
   "findings": [
    {
-    "finding": "TikTok drives views for Balkan streamer drama while Instagram sits low",
-    "evidence": "gta/tiktok has median 597 views across 25 posts, while default/instagram is paused or dead",
-    "action": "Focus Mire and Ljatif clips on TikTok slots"
+    "finding": "gta TikTok is the stronger vehicle for Balkan streamer drama than balkan2",
+    "evidence": "gta 7d median is 589 views (best 13,512) vs balkan2 median 441 views (best 2,341)",
+    "action": "Route high-intensity drama clips to gta TikTok first"
+   },
+   {
+    "finding": "Teammate disputes and voice-chat rage are the winning themes for Mire and Ljatif",
+    "evidence": "Top hooks across Balkan stream slots highlight conflict ('odlepio usred lajva', 'mutiraju ga'); streamer-specific view split data between the accounts is thin",
+    "action": "Hook titles around confrontation, muting, and betrayal instead of generic gameplay"
    }
   ],
   "agent": "analyst",
   "job": "analyze",
-  "at": 1798276222,
-  "task": "Compare TikTok vs Instagram performance on Mire and Ljatif clips.",
-  "new_proposals": 0
+  "at": 1798363043,
+  "task": "Compare view performance of Mire and Ljatif clips between gta and balkan2 TikTok accounts to identify top themes.",
+  "new_proposals": 1
  },
  "worker": {
   "summary": "nothing new approved · 0 waiting for your OK",

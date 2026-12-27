@@ -21,14 +21,14 @@
    "summary": "System healthy with 38 posts in 24h, but Ljatif queue is empty (0) and reality (4) / crtaci (2) need restock."
   },
   "analyst": {
-   "runs": 9,
-   "state": "working",
+   "runs": 10,
+   "state": "done",
    "task": "Compare view performance of Mire and Ljatif clips between gta and balkan2 TikTok accounts to identify top themes.",
    "job": "analyze",
    "started_at": 1798362762,
-   "finished_at": 1798276222,
-   "last_ok": 1798276222,
-   "summary": "Mire and Ljatif clips perform much better on TikTok than Instagram."
+   "finished_at": 1798363043,
+   "last_ok": 1798363043,
+   "summary": "gta TikTok outperforms balkan2 (589 vs 441 median views); rage and teammate disputes drive top drama performance, but Ljatif queue is empty."
   },
   "researcher": {
    "runs": 4,
@@ -109,10 +109,11 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "analyst",
- "updated": 1798362762,
+ "current": null,
+ "updated": 1798363043,
  "done_today": {
   "2026-12-27": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
