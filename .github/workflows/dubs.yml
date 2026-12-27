@@ -1,11 +1,9 @@
 name: Cartoon dubs (Biciklom YouTube)
 
 # Makes funny Serbian dubs of public-domain cartoons (clipper/dub.py) and puts them in the clip queue as
-# streamer "crtaci"; the biciklom_crtaci slot posts them. Only clips that pass the funny + Serbian + sync checks.
+# streamer "crtaci"; the biciklom_crtaci slot posts them. Started by the Cloudflare timer (worker jobsFor):
+# daily 10:08 Skopje (after the Gemini quota resets) and Sunday 19:08 with mode=weekly. Only clips that pass the funny + Serbian + sync checks.
 on:
-  schedule:
-    - cron: "23 3 * * *"        # 04:23 Skopje: top up the queue
-    - cron: "37 18 * * 0"       # Sunday 19:37 Skopje: this week's dubs as one longer YouTube video
   workflow_dispatch:
     inputs:
       mode:

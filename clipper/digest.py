@@ -128,6 +128,12 @@ def build():
     for name, p in profs.items():
         kind = p.get("kind", "clips")
         posted_24h = sum(1 for x in posts if x.get("profile") == name and x.get("posted_at", 0) >= now - day)
+        if kind == "memes":      # memes are logged in state/memes.json, not posts.json (27 Dec: false "posted 0" alert)
+            try:
+                memes = json.loads((ROOT / "state" / "memes.json").read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                memes = []
+            posted_24h += sum(1 for x in memes if x.get("posted_at", 0) >= now - day)
         row = {"kind": kind, "times": p.get("times") or [], "platforms": p.get("platforms") or [],
                "paused": bool(p.get("paused")), "posted_24h": posted_24h}
         if kind == "clips":

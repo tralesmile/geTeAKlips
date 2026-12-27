@@ -671,3 +671,7 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   (step 2); if a slot still has no clip, `post.throwback` re-posts the account's best clip from 21+ days ago with a
   new AI title, once per clip (step 3, switch `backup_repost`, `state/throwbacks.json`). Winners (2x the account
   median) stay in the "posted" release 120 days instead of 8. Each backup use shows in Clip Studio Problems.
+- 27 Dec: cartoon dubs are started by the Cloudflare timer (GitHub's cron for `dubs.yml` never fired): daily 10:08
+  Skopje, after the Gemini quota resets (voices ran out of quota late in the day), and Sunday 19:08 `mode=weekly`;
+  the timer can now pass inputs (`file?mode=x`). Daily check counts meme posts from `state/memes.json` (false
+  "tips posted 0 times" alert).

@@ -424,17 +424,21 @@ export class LiveBoard {
 const TIMER_CRON = "8 * * * *";           // must match wrangler.toml
 function jobsFor(date) {
   const h = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", hour: "2-digit", hourCycle: "h23" }).format(date));
-  if (h >= 9 && h <= 12 && date.getUTCMinutes() < 30) return [...(h === 12 ? ["post.yml"] : []), "agents.yml"];   // AI agent team (morning)
+  const sunday = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", weekday: "short" }).format(date) === "Sun";
+  // cartoon dubs at 10:08, after the free Gemini quota resets (~09:00); GitHub's own cron for them never fired (27 Dec)
+  if (h >= 9 && h <= 12 && date.getUTCMinutes() < 30) return [...(h === 12 ? ["post.yml"] : []), ...(h === 10 ? ["dubs.yml"] : []), "agents.yml"];   // AI agent team (morning)
   if (h > 1 && h < 12) return [];                // nothing is posted 02:00-11:59
-  return ["post.yml", ...(h % 2 ? ["make-clips.yml"] : []), ...(h >= 21 ? ["compile.yml"] : [])];
+  return ["post.yml", ...(h % 2 ? ["make-clips.yml"] : []), ...(h >= 21 ? ["compile.yml"] : []),
+          ...(sunday && h === 19 ? ["dubs.yml?mode=weekly"] : [])];   // Sunday: the week's cartoons as one video
 }
-async function startJob(env, token, file) {
+async function startJob(env, token, job) {
+  const [file, query] = job.split("?"), inputs = Object.fromEntries(new URLSearchParams(query || ""));
   let last = "";
   for (let i = 0; i < 2; i++) {
     try {
       const r = await fetch(`https://api.github.com/repos/${env.REPO}/actions/workflows/${file}/dispatches`, { method: "POST",
         headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "User-Agent": "clipstudio", "content-type": "application/json" },
-        body: JSON.stringify({ ref: "main" }) });
+        body: JSON.stringify(Object.keys(inputs).length ? { ref: "main", inputs } : { ref: "main" }) });
       if (r.ok) return "started";
       last = `GitHub ${r.status}: ${(await r.text()).slice(0, 150)}`;
       if (r.status < 500) break;                 // wrong token etc.: trying again won't help
