@@ -1756,5 +1756,11 @@
   "agent": "creator",
   "kind": "done",
   "text": "Nema Mire ili Ljatif klipova u redu za čekanje (Ljatif red je prazan), pa 3 hooka pišem za prave Genije klipove, koji pašu za gta i balkan2. Čim stignu novi Mire i Ljatif klipovi, pišem hookove za njih."
+ },
+ {
+  "at": 1798363096,
+  "agent": "designer",
+  "kind": "start",
+  "text": "design: Inspect upcoming Mire and Ljatif clip thumbnails to ensure facial expressions are visible and text banners stay clear of game HUD elements."
  }
 ]
