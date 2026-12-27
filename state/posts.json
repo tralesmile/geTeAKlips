@@ -1,19 +1,5 @@
 [
  {
-  "name": "20261208051656_00_kaicenat_clip3581651006_5.mp4",
-  "request_id": "4db2d80ad71245e9bde66a7d04250871",
-  "posted_at": 1796731920,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat reveals where we're watching",
-  "title": "Kai Cenat Makes the Big Marvel Announcement Live on Stream",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261207135741_01_ljatif_01a247cc-1da8-7ceb-b17f-ca1bb34d8fb8_0.mp4",
   "request_id": "8ac4d60f34b84b4293ff09002070b24d",
   "posted_at": 1796732062,
@@ -7674,5 +7660,31 @@
   "direct": null,
   "links": {},
   "edit_style": false
+ },
+ {
+  "name": "20261227095634_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
+  "request_id": "ad7ef459f87e415ba60352486592262a",
+  "posted_at": 1798384249,
+  "streamer": "delic",
+  "hook": "Deli\u0107 uni\u0161tio stajling Marka Jacka",
+  "title": "Deli\u0107 brutalno isprozivao Marka Jacka zbog stajlinga",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798365737,
+  "check": {
+   "ai": true,
+   "fixed": 2,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]

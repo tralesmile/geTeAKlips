@@ -1,5 +1,5 @@
 {
- "updated": 1798380933,
+ "updated": 1798385143,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -120,31 +120,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226024639_01_dom_01a2a933-d0b8-7aed-8c18-81829e3f3b88_2432.mp4",
-   "made_at": 1798253379,
-   "hook": "Dom hits a massive win on stream",
-   "title": "Dom hits a crazy multiplier on stream",
-   "caption": "Dom gets way too excited after hitting a massive multiplier live on stream. What's your biggest win ever?",
-   "layout": "wide",
-   "duration": null,
-   "said": "I DO THIS SHIT, NIGGA! I DO THIS SHIT! MERRY FUCKING CHRISTMAS! Yo, bro... EXCLAMATION point, V FUCKING Vader, IN THE FUCKING CHAT, DUDE! WHAT? WHAT? just damn near, yo, on guy, you made half your money back already from... WHAT, BRO? What are we talking about, Splashin'? Bro, that's a fucking sign, nigga. Run it back.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "MARK, → point,",
-     "VADA, → Vader"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261226113501_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
@@ -1125,31 +1100,6 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227095634_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227095634_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227095634_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
-   "made_at": 1798365737,
-   "hook": "Delić uništio stajling Marka Jacka",
-   "title": "Delić brutalno isprozivao Marka Jacka zbog stajlinga",
-   "caption": "Delić bez milosti isprozivao autfit i stajling Marka Jacka na rođendanu. Ko se iz vašeg društva ovako oblači?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Oženjeni stric ili teča od 48 godina, ono, koji muva ribe i u tome fazonu. Znači, ova torbica velika, unutra, ono, brda stvari, ništa upotrebljivo. I ova kožna jakna, ma brate, baš outfit, ono, za rođendan, majke mi. Rođendan, ali kako ti je crkao, predstavno?",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "burz, → brate",
-     "majke. → majke mi"
-    ],
     "rejected": null
    }
   },
