@@ -1397,6 +1397,7 @@ def main():
     if not re.fullmatch(r"[a-z0-9]{6,20}", pid) or step not in STEPS:
         raise SystemExit("usage: python -m clipper.create <project> <step>")
     os.environ["CREATE_STEP"] = step
+    os.environ["GEMINI_TIMEOUT"] = "70"
     os.environ["GEMINI_NO_WAIT"] = "1"           # he is waiting: skip busy keys at once, there are many
     cfg, store = load_config(), Store(pid)
     p = store.get()
