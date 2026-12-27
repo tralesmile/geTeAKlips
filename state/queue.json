@@ -1,5 +1,5 @@
 {
- "updated": 1798410869,
+ "updated": 1798412981,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1358,6 +1358,254 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227222811_01_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_01_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_01_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "made_at": 1798410924,
+   "hook": "Dom notices something wild on live call",
+   "title": "Dom Spots Something Wild On Video Call",
+   "caption": "Streamer Dom spots something hilarious on a live video caller's lip and reacts immediately. Did he go too far?",
+   "layout": "wide",
+   "duration": null,
+   "said": "What is that, fool? What is that? Ain't nothing, just my lips. Yo, you got a herpe on your lip, fool? What the fuck, huh?",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "herpy → herpe"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227222811_02_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_02_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_02_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "made_at": 1798411026,
+   "hook": "Dom gets standardly shocked by guest",
+   "title": "Dom Expresses Complete Relief On Live Stream",
+   "caption": "Dom gets completely shocked by a video guest's explanation on stream. What would you do in this situation?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Young boy is the reason you transitioned. Do you fucking hear yourself, dude? You're mad. That is sad as fuck, bro. You're a sad ass, dude. That's what you mad. You sad as fuck. I'm so happy that I'm not your type. I don't think you understand. Genuinely. Tears of joy, my nigga.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "You's → You're"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227222811_03_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_03_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_03_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "made_at": 1798411105,
+   "hook": "Dom confesses his worst high school secret",
+   "title": "Dom Admits His Most Embarrassing High School Secret",
+   "caption": "Streamer Dom reveals the most embarrassing story from when he was fifteen years old. Can you relate to this?",
+   "layout": "wide",
+   "duration": null,
+   "said": "I would literally go under my blanket and act like I was fucking some shit. You know what I used to do? What? When I used to not, I used to rub it in on my stomach like lotion. That is way fucking worse. That's what I'm saying. I did some worse shit.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "nut, → not,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227222811_04_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_04_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_04_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "made_at": 1798411198,
+   "hook": "Why did Dom cheer on this video call fight?",
+   "title": "Dom Catches Wild Fight On Live Video Call",
+   "caption": "Dom witnesses an actual fight break out during a video call on stream and cannot look away. Would you be hyped too?",
+   "layout": "wide",
+   "duration": null,
+   "said": "man, he got beat up by his brother. Ugly ass, Lil Bill, look at that, nigga. Yeah. Niggah man is fucked. Ah, shit. Ay, bruh, come on.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "fuck. → fucked"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227222811_05_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_05_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_05_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "made_at": 1798411287,
+   "hook": "Dom gives the ultimate haircut roast",
+   "title": "Dom Delivers The Hardest Haircut Roast Ever",
+   "caption": "Dom roasts a caller's haircut with non-stop cartoon character comparisons. What was the funniest roast?",
+   "layout": "wide",
+   "duration": null,
+   "said": "on my fuckin' head, nigga. You like Jimmy Neutron. Like, bro, you got that bullshit on your head, bro. Nigga, you look like the fat nigga off Johnny Test, bro. Lock in, bling, bling, boy. Bro, I ain't takin' shit off, bling, bling, boy. Fuck. Chat.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "comment"
+    ],
+    "examples": [
+     "Tess, → Test,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227222811_06_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_06_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_06_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "made_at": 1798411341,
+   "hook": "Why did Dom say this to AI?",
+   "title": "Dom Tries Flirting With His AI Assistant",
+   "caption": "Streamer Dom offers a drink to AI Claude and takes the conversation in a hilarious direction. Did AI handle that smoothly?",
+   "layout": "split",
+   "duration": null,
+   "said": "Ha, I'm not that easy to open. Mmm. So you like it hard? No, I'm not going there. Your site's still in the works. Cool.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "sight's → site's"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227222811_07_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_07_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_07_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
+   "made_at": 1798411387,
+   "hook": "Dom finds someone playing his song in public",
+   "title": "Dom Catches Someone Playing His Music In Public",
+   "caption": "Dom shares a funny story about recognizing his own music playing in a gym bathroom. Is this the ultimate flex?",
+   "layout": "wide",
+   "duration": null,
+   "said": "My mother's soul. A nigga was playing rockout out while I went to go to the fucking toilet. I swear to God, bro. But the nigga knew, he had to know who I was. Yeah, I talked to him, I was like, yo, that shit's tough.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "rock → rockout"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227224957_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227224957_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227224957_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+   "made_at": 1798411849,
+   "hook": "Zašto je Delić ovako poludio?",
+   "title": "Delić izgubio živce u toku partije",
+   "caption": "Delić skroz izgubio živce tokom igrice i napravio totalni haos u sobi! Da li biste vi izdržali ovo? #delic #srbija #balkan #smijesno",
+   "layout": "split",
+   "duration": null,
+   "said": "ja idem, koliko si prešao? Ja imam 353, o, užas, ja imam po 600. Ti imaš 600. da, da. Ne gubi si. Aj, teraj skrin.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "prešil? → prešao"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227224957_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227224957_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227224957_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+   "made_at": 1798411904,
+   "hook": "Kako je Delić reagovao na ovo?",
+   "title": "Delić se počeo smejati nakon ove prozivke",
+   "caption": "Delić totalno pukao od smeha nakon što je čuo ovo u lajvu! Koja reakcija brate moj. #delić #balkan #smeh #shorts",
+   "layout": "split",
+   "duration": null,
+   "said": "Najjači da je jasno! Dobro, sam, sam, sam, centralno je, centar je... Ja bih stavio, stavio, vredate, trstenik.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "title",
+     "caption"
+    ],
+    "examples": [
+     "Najjakši → Najjači"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227230129_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227230129_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227230129_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
+   "made_at": 1798412631,
+   "hook": "Šta je izbacilo Zileta iz takta?",
+   "title": "Zile izgubio živce u sred lajva i napravio haos",
+   "caption": "Zile skroz izgubio živce usred lajva i nastao je potpuni lom. Ko je ovde pogrešio?",
+   "layout": "split",
+   "duration": null,
+   "said": "Jebem vam, mater, zapisano. Čim vrati se. Oj, strašno. Ma najjače. Najjače. Zakuni se. Znači kako izlače linkovi se. Oj, oj, oj, Dvojka ostala, dvojita, ide.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "jeve → Jebem",
+     "Dvojita → Dvojka"
+    ],
     "rejected": null
    }
   }
