@@ -306,7 +306,7 @@ def layout_graph(layout, p, sw, sh, src="[vc]", out="[lay]"):
 TEXT_Y = {  # (captions, hook, credit) y positions per layout
     "split": (1185, CAM_H, 1855),
     "irl": (1330, 300, 1855),
-    "gameplay": (1160, 210, 1855),
+    "gameplay": (1160, 175, 1855),    # hook box (up to 2 lines, ~190 px) ends above the game picture that starts at y=285 (HUD-safe, Director 27 Dec)
     "tall": (1330, 300, 1855),
     "wide": (1330, 300, 1855),        # whole wide picture in the middle (AI choice, 23 Dec)
     "toon": (1520, 175, 1860),        # animated videos: picture in the middle, captions under it

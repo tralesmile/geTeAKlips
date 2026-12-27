@@ -276,8 +276,10 @@
   "title": "Fixed hook box position, HUD-safe",
   "why": "In 2 of 4 upcoming thumbnails (Delić, Zile) the hook box covers game HUD or a charity bar, and in clip 2 the hook is missing from the first frame.",
   "patch": null,
-  "status": "approved",
-  "note": "Keep the split-screen banner on the line between camera and game (y=640, 33%); only fix other layouts."
+  "status": "done",
+  "note": "Keep the split-screen banner on the line between camera and game (y=640, 33%); only fix other layouts.",
+  "done_at": 1798368151,
+  "result": "Gameplay-layout hook moved up (y 210 to 175) so it stays above the game picture and off the HUD. Split banner untouched. irl/tall/wide hooks unchanged (not enough info on which layouts hid the face/charity bar)."
  },
  {
   "id": "des9342582111",

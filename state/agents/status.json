@@ -80,13 +80,13 @@
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
   },
   "claude_director": {
-   "runs": 6,
-   "state": "working",
+   "runs": 7,
+   "state": "done",
    "task": "Daily check, fixes and approved builds",
    "started_at": 1798368113,
-   "finished_at": 1798281756,
-   "last_ok": 1798281756,
-   "summary": "Checked runs, errors, queues: yugo_reality queue ran dry (3 clips left), tips posted 0 in 24h; timer OK. Built alert for low queue (<4) and 0 posts in 24h."
+   "finished_at": 1798368151,
+   "last_ok": 1798368151,
+   "summary": "Checked: posts and agents ran on time, no errors in 24h; Ljatif queue 0, reality 4, crtaci 2 (bot restock). Built: HUD-safe gameplay hook position (des9342582110)."
   },
   "reporter": {
    "runs": 11,
@@ -109,8 +109,8 @@
    "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "claude_director",
- "updated": 1798368113,
+ "current": null,
+ "updated": 1798368151,
  "done_today": {
   "2026-12-27": [
    "analyst/analyze",
