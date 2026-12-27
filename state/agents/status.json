@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 15,
-   "state": "working",
+   "runs": 16,
+   "state": "done",
    "task": "Read the numbers and set today's focus; give each agent one concrete task.",
    "job": "plan",
    "started_at": 1798358968,
-   "finished_at": 1798283488,
-   "last_ok": 1798283488,
-   "summary": "TikTok drama leads view counts while yugo_reality emptied out and missed scheduled post times."
+   "finished_at": 1798358987,
+   "last_ok": 1798358987,
+   "summary": "Directing team to maintain TikTok drama flow with Mire and Ljatif, fix downloader errors, and fill low queues."
   },
   "ops": {
    "runs": 10,
@@ -109,10 +109,11 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "orchestrator",
- "updated": 1798358968,
+ "current": null,
+ "updated": 1798358987,
  "done_today": {
   "2026-12-27": [
+   "orchestrator/plan",
    "reporter/snapshot"
   ]
  },

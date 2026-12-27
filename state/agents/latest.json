@@ -1,18 +1,18 @@
 {
  "orchestrator_plan": {
-  "focus": "Keep Mire and Ljatif drama clips flowing on TikTok, restock empty queues, and fix clip download errors.",
-  "why": "Total 7-day views reached 186,893 across 218 posts, with gta/tiktok leading at a 597 median, while yugo_reality sits at 0 waiting clips.",
+  "focus": "Keep Mire and Ljatif drama clips flowing on TikTok, restock low queues, and verify clip download reliability.",
+  "why": "TikTok accounts like gta and balkan2 drive high views on drama clips, but small queues like yugo_reality (4 left) and biciklom_crtaci (2 left) need immediate restocking.",
   "tasks": {
-   "ops": "Investigate yugo_reality queue and fix download errors causing missed slots.",
-   "analyst": "Compare TikTok vs Instagram performance on Mire and Ljatif clips.",
-   "creator": "Write Serbian latinica hooks for upcoming Mire and Ljatif drama clips.",
-   "designer": "Check hook placements to keep streamer webcams clear on vertical clips."
+   "ops": "Check downloader logs for any VOD fetch errors and restock low queues for yugo_reality and biciklom_crtaci.",
+   "analyst": "Compare view performance of Mire and Ljatif clips between gta and balkan2 TikTok accounts to identify top themes.",
+   "creator": "Write 3 Serbian latinica hooks for new Mire and Ljatif drama moments ready to edit for balkan2 and gta TikTok.",
+   "designer": "Inspect upcoming Mire and Ljatif clip thumbnails to ensure facial expressions are visible and text banners stay clear of game HUD elements."
   },
-  "summary": "186k views in 7 days; focus on restocking empty queues and pushing Mire/Ljatif drama.",
-  "date": "2026-12-26",
+  "summary": "Directing team to maintain TikTok drama flow with Mire and Ljatif, fix downloader errors, and fill low queues.",
+  "date": "2026-12-27",
   "agent": "orchestrator",
   "job": "plan",
-  "at": 1798272639,
+  "at": 1798358987,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
  },
