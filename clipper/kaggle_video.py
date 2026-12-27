@@ -28,16 +28,36 @@ KERNEL = r'''
 import json, os, subprocess, sys, time, traceback, urllib.request
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.35", "transformers", "accelerate",
                 "ftfy", "imageio", "imageio-ffmpeg", "sentencepiece"], check=False)
+os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
 import torch
 from diffusers import WanImageToVideoPipeline, AutoencoderKLWan
 from diffusers.utils import export_to_video, load_image
+from transformers import AutoTokenizer, UMT5EncoderModel
 
 JOBS = json.loads(__JOBS__)
 OUT = "/kaggle/working"
 log = {"started": time.time(), "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "none", "shots": []}
 model = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
+# 1st try ran out of GPU memory (T4 = 15 GB): the big text encoder now runs on the CPU, once per prompt,
+# and the GPU only holds the video model.
+tok = AutoTokenizer.from_pretrained(model, subfolder="tokenizer")
+te = UMT5EncoderModel.from_pretrained(model, subfolder="text_encoder", torch_dtype=torch.bfloat16)
+
+def embed(text):
+    t = tok([text], padding="max_length", max_length=512, truncation=True, add_special_tokens=True,
+            return_attention_mask=True, return_tensors="pt")
+    with torch.no_grad():
+        e = te(t.input_ids, t.attention_mask).last_hidden_state
+    n = int(t.attention_mask.sum())
+    e = torch.cat([e[:, :n], e.new_zeros(1, 512 - n, e.shape[-1])], dim=1)
+    return e.to(torch.float16)
+
+NEG = "text, letters, watermark, logo, blurry, distorted face, extra limbs, static, still image"
+emb = {j["name"]: (embed(j["prompt"]), embed(NEG)) for j in JOBS}
+del te
 vae = AutoencoderKLWan.from_pretrained(model, subfolder="vae", torch_dtype=torch.float32)
-pipe = WanImageToVideoPipeline.from_pretrained(model, vae=vae, torch_dtype=torch.float16)
+pipe = WanImageToVideoPipeline.from_pretrained(model, vae=vae, text_encoder=None, tokenizer=None,
+                                               torch_dtype=torch.float16)
 pipe.enable_model_cpu_offload()
 try:
     pipe.vae.enable_tiling()
@@ -54,8 +74,8 @@ for job in JOBS:
         s = img.height / H
         w = int(W * s)
         img = img.crop(((img.width - w) // 2, 0, (img.width - w) // 2 + w, img.height)).resize((W, H))
-        frames = pipe(image=img, prompt=job["prompt"],
-                      negative_prompt="text, letters, watermark, logo, blurry, distorted face, extra limbs, static",
+        pe, ne = emb[job["name"]]
+        frames = pipe(image=img, prompt_embeds=pe.to("cuda"), negative_prompt_embeds=ne.to("cuda"),
                       height=H, width=W, num_frames=FRAMES, num_inference_steps=int(job.get("steps", 30)),
                       guidance_scale=5.0).frames[0]
         export_to_video(frames, f"{OUT}/{job['name']}.mp4", fps=16)

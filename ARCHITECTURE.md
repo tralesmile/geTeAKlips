@@ -728,3 +728,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 27 Dec: AI picture videos (cartoon/picture stories, Create page) move with free 3D depth motion (`depth.py`,
   switch `depth_motion`) instead of a flat zoom. Paid real AI video waits for the owner's fal.ai key.
 - 27 Dec: `kaggle_video.py` + `kaggle-video.yml`: free AI moving shots on Kaggle's GPU (waits for the owner's Kaggle key).
+- 27 Dec: Kaggle video: the first test ran out of GPU memory; the text encoder now runs on Kaggle's CPU and the
+  T4 only holds the video model. Kaggle's free GPU queue took ~80 min before the run started.
