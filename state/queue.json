@@ -1,5 +1,5 @@
 {
- "updated": 1798368934,
+ "updated": 1798369824,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -133,21 +133,6 @@
    "caption": "Desingerica ubacio majonez i slatki čili u muzičku teoriju! 🌭🤣 #yugoslovenko #desingerica #balkanmemes",
    "layout": "irl",
    "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261225225535_00_reality_7723344077550259495_29.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225225535_00_reality_7723344077550259495_29.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261225225535_00_reality_7723344077550259495_29.mp4",
-   "made_at": 1798239335,
-   "hook": "Filip Car polio Daču vrelom vodom",
-   "title": "Skandal u rijalitiju: Car polio Daču vrelom vodom!",
-   "caption": "Filip Car je prišao Dači s leđa i polio ga vrelom vodom. Da li je ovim postupkom pređena svaka granica?",
-   "layout": "reality",
-   "duration": 29,
    "said": null,
    "check": null
   },
@@ -1312,28 +1297,6 @@
    }
   },
   {
-   "name": "20261227092713_01_kaicenat_clip3110291641_7.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227092713_01_kaicenat_clip3110291641_7.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227092713_01_kaicenat_clip3110291641_7.mp4",
-   "made_at": 1798364119,
-   "hook": "Kai Cenat shocks Marvel actors live",
-   "title": "Kai Cenat Thanks Marvel Stars on Stream",
-   "caption": "Kai Cenat shows love to Marvel actors live on stream in front of 500k viewers. What is your favorite MCU movie?",
-   "layout": "irl",
-   "duration": null,
-   "said": "First of all, I want to say, with everybody's contribution to everything in the MCU franchise, y 'all are amazing at what y 'all do. And y 'all make people like me in the chat at home so happy. Taking the time to even come here. There's almost half a million people watching right now. What? Yes.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261227095634_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
    "streamer": "delic",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227095634_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.jpg",
@@ -1510,6 +1473,108 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261227104957_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
+   "made_at": 1798369140,
+   "hook": "Zašto Marko Jack viče u uživo strimu?",
+   "title": "Marko Jack urla na telefonu tokom poziva sa Bakom",
+   "caption": "Marko Jack ponavlja reči Bake Praseta i urla na telefonu tokom strima. Šta mislite o ovome?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Smejao sam ti se. Tako je. Smejao sam ti se. Nije, nisi moj nivo. Nisi moj nivo. Udaraš kao žena, kao... Ne, ne, ne, nemoj da staviš da udaraš zato što ti ispada onda da te te udario. Ne stavi, brate, nisi moj nivo i teraj ga u pičku materi. Nije on tvoj nivo, tera. Smejao sam ti se, jer nisi moj nivo. Tako je, nisi moj nivo, burac. Ćao.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook"
+    ],
+    "examples": [
+     "Smeao → Smejao",
+     "Smeao → Smejao",
+     "žen, → žena",
+     "stane → te",
+     "pičkoj → pičku",
+     "Smeao → Smejao"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227104957_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
+   "made_at": 1798369387,
+   "hook": "Da li je tuča Marka Jacka bila nameštena?",
+   "title": "Baka Prase je pozvao Princa i pitao da li je tuča sa Markom fejk?",
+   "caption": "Baka Prase zove Princa od Banice usred strima da proveri da li je tuča sa Markom Jackom fejk. Šta vi mislite?",
+   "layout": "split",
+   "duration": null,
+   "said": "Da je ovaj tvoj upad kod Marka Jacka i ova nabavna tuča, da li je realan ili fejk? Šta je, sve fejk? fejk. Nisam ga nijedan udario, sve je fejk. Je li kao dogovoreno?",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook",
+     "title"
+    ],
+    "examples": [
+     "li → Da",
+     "nabodno → nabavna",
+     "real → realan",
+     "nijedno → nijedan"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227104957_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
+   "made_at": 1798369736,
+   "hook": "Ljatif uništio klip od 15000 evra",
+   "title": "Baka Prase besan na Ljatifa zbog propalog snimanja",
+   "caption": "Baka Prase priča kako mu je kamerman Ljatif upropastio projekat vredan 15 hiljada evra. Ko je ovde u pravu?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Ja uložim 15 .000 evra skoro na klip da poklonim ljudima i treba da snima klip. I on tada stane ovako u mestu i snima. I na šta uradi? Seti se da treba da snima i drugi štand kao dođe između, ali dođe kad su oni već se prodali. Ja ga pitam posle. Ajde, samo reci, brate, samo mi reci.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "snimao → snima",
+     "teda → tada",
+     "štandi → štand"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227110859_r_reality_7722830171870432545_53.mp4",
+   "streamer": "reality",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227110859_r_reality_7722830171870432545_53.mp4",
+   "made_at": 1798369741,
+   "hook": "Pesma koja pogađa pravo u srce",
+   "title": "Pesma koja pogađa pravo u dušu #shorts",
+   "caption": "Ovi emotivni stihovi podsećaju na prave vrednosti i mir u domu. Koja pesma u vama uvek probudi najjače emocije?",
+   "layout": "reality",
+   "duration": 53,
+   "said": null,
+   "check": null
   }
  ]
 }
