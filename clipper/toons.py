@@ -128,10 +128,14 @@ def picture(prompt, out, seed, style=None):
     for attempt in range(4):              # free backup allows about one picture every 15 seconds
         try:
             r = requests.get(f"https://image.pollinations.ai/prompt/{quote(STYLE + prompt)}",
-                             params={"width": 1024, "height": 1024, "nologo": "true", "seed": seed + attempt,
+                             params={"width": 1024, "height": 1104, "nologo": "true", "seed": seed + attempt,
                                      "model": "flux"}, timeout=180)
             if r.ok and r.headers.get("content-type", "").startswith("image"):
-                Path(out).write_bytes(r.content)
+                # Pollinations prints "pollinations.ai" bottom-right even with nologo; a visible watermark makes
+                # Instagram treat our own AI videos as reposts (carczarr flagged, 27 Dec) -> ask 80 px taller, cut it off
+                import io
+                img = Image.open(io.BytesIO(r.content)).convert("RGB")
+                img.crop((0, 0, img.width, img.height - max(80, img.height // 14))).resize((1024, 1024)).save(out, quality=95)
                 return out
             print(f"[toon] backup picture {r.status_code}: {r.text[:120]}")
         except Exception as e:

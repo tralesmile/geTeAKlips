@@ -675,3 +675,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   Skopje, after the Gemini quota resets (voices ran out of quota late in the day), and Sunday 19:08 `mode=weekly`;
   the timer can now pass inputs (`file?mode=x`). Daily check counts meme posts from `state/memes.json` (false
   "tips posted 0 times" alert).
+- 27 Dec: AI pictures from the Pollinations backup are made 80 px taller and the bottom is cut off: its
+  "pollinations.ai" mark (printed even with nologo) made Instagram flag carczarr's own AI videos as not original.
