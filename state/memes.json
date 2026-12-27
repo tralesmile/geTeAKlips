@@ -2958,5 +2958,39 @@
   "direct": null,
   "likes": 0,
   "views": 191
+ },
+ {
+  "format": "chat",
+  "topic": "jeftina struja i pranje veša u ponoć",
+  "label": "PORODICA",
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Da li je neko uključio mašinu za veš? Prošla je ponoć, krenula je jeftina struja."
+   },
+   {
+    "from": "Ja",
+    "text": "Mama, 1 je ujutru, spavamo svi."
+   },
+   {
+    "from": "Mama",
+    "text": "Ustaj i stavljaj beli veš na 90 stepeni, gubimo dinare svakog minuta!"
+   },
+   {
+    "from": "Ćale",
+    "text": "I bojler obavezno uključi! Nemoj posle sutra u podne neko da mi se tušira po najskupljoj tarifi."
+   },
+   {
+    "from": "Baba",
+    "text": "Samo nemoj centrifugu na najjače, skakaće mašina po kupatilu i probudiće komšije."
+   }
+  ],
+  "caption": "Kad prođe ponoć u balkanskoj kući počinje treća smena i borba za svaki dinar ⚡️ Kome mama i dalje šalje podsetnik za jeftinu struju?",
+  "comment": "Da li se i kod vas veš mašina pali samo posle ponoći? 🌙 1️⃣ Naravno, štednja na prvom mestu! 2️⃣ Ne, spavam ko čovek.",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798391648,
+  "request_id": "5d25c62a501b4634a2bca5aeab6dcb69",
+  "direct": null
  }
 ]

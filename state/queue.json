@@ -1,5 +1,5 @@
 {
- "updated": 1798387972,
+ "updated": 1798393774,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -101,21 +101,6 @@
    "hook": "Kad iskoristiš TV termin da kupiš auto",
    "title": "Bosanac kupuje auto",
    "caption": "Bosanac pozdravlja Mariju i traži auto u programu uživo! Kakav car! 🚗🎶 #yugoslovenko #bosanac #marijaserifovic",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261220153141_11_pink_videoplayback_3574.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153141_11_pink_videoplayback_3574.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220153141_11_pink_videoplayback_3574.mp4",
-   "made_at": 1797780757,
-   "hook": "Kad ti tetka pravi plan za udaju i karijeru",
-   "title": "Karleušin životni plan",
-   "caption": "Karleušin životni plan za takmičarku: prvo zvezda pa deca! 💃👶 #yugoslovenko #karleusa #saveti #balkan",
    "layout": "irl",
    "duration": null,
    "said": null,
@@ -1361,6 +1346,58 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261227161908_00_kaicenat_clip1344775223_14.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227161908_00_kaicenat_clip1344775223_14.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227161908_00_kaicenat_clip1344775223_14.mp4",
+   "made_at": 1798388920,
+   "hook": "Why was Kai Cenat sent this?",
+   "title": "Kai Cenat Reacts To A Bizarre Gift Note",
+   "caption": "Kai Cenat reacts in pure confusion after reading a strange gift note on stream. Would you accept a gift like this?",
+   "layout": "irl",
+   "duration": null,
+   "said": "nigga stream. You ask what's the next expensive thing you should buy? Me. There's nothing cheap about my energy, essence, or effort. What is your favorite prize? Can you do something like this again? Yo, yo, what is going on today? No, what, what, what, bro, what has been going on, gang?",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227170351_00_reality_7723935938321304865_55.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227170351_00_reality_7723935938321304865_55.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227170351_00_reality_7723935938321304865_55.mp4",
+   "made_at": 1798391031,
+   "hook": "Farija rasplakala Seku u emisiji",
+   "title": "Farija rasplakala Seku! Emotivan trenutak u IDJ Show-u",
+   "caption": "Emotivan trenutak u IDJ Show-u koji nikoga nije ostavio ravnodušnim. Da li vas ovakve scene lako dotaknu?",
+   "layout": "reality",
+   "duration": 55,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261227170522_00_reality_7723948642683456801_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227170522_00_reality_7723948642683456801_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227170522_00_reality_7723948642683456801_60.mp4",
+   "made_at": 1798391122,
+   "hook": "Trenutak iz emisije koji je nasmejao sve",
+   "title": "IDJShow hit trenutak: Scena o kojoj svi pričaju!",
+   "caption": "Pogledajte hit trenutak iz IDJShow-a koji je nasmejao gledaoce. Kakvo je vaše mišljenje o ovom trenutku?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
   }
  ]
 }
