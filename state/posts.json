@@ -1,35 +1,5 @@
 [
  {
-  "name": "20261207001913_00_dom_01a24a3c-eec8-7219-9272-09c7d941cef3_4427.mp4",
-  "request_id": "9a4bc10d660b489990c7e3938279d24a",
-  "posted_at": 1796674552,
-  "streamer": "dom",
-  "hook": "Dom just learned what a gurney is",
-  "title": "Dom Discovers the Word Gurney Mid-Mission | GTA 6",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "top3_default_20261207.mp4",
-  "request_id": "08b94342b6cf414c93146604be2554f7",
-  "posted_at": 1796674648,
-  "streamer": "top3-default",
-  "hook": "Top 3 Lacy moments of the day \ud83d\ude02 07.12. #shorts",
-  "title": "Top 3 Lacy moments of the day \ud83d\ude02 07.12. #shorts",
-  "layout": "top3",
-  "source": null,
-  "platforms": [
-   "youtube"
-  ],
-  "links": {
-   "YouTube": "https://www.youtube.com/watch?v=DDTKx2mLS5k"
-  }
- },
- {
   "name": "top3_kai_20261207.mp4",
   "request_id": "579d254b6bec4380a9ade7396c295d3d",
   "posted_at": 1796674723,
@@ -7596,5 +7566,53 @@
    "YouTube": "https://www.youtube.com/watch?v=_fMsHkot0bc"
   },
   "edit_style": true
+ },
+ {
+  "name": "20261226185048_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+  "request_id": "19ba6b85ff854f1493036f25ad2360f4",
+  "posted_at": 1798373473,
+  "streamer": "stale",
+  "hook": "Kako je Stale uspeo ovo da uradi?",
+  "title": "Stale do\u017eiveo povredu na lajvu tokom sparinga",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798311317,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798374421_toon_carczarr_story",
+  "request_id": "860074c24e884a4ea2fe13eac9da1c8b",
+  "posted_at": 1798374421,
+  "streamer": "toon",
+  "hook": "Kad punac bane po dug",
+  "title": "Kad punac bane po dug",
+  "layout": "toon",
+  "source": "prica: punac kom\u0161ija beg",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "carczarr_story",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
  }
 ]

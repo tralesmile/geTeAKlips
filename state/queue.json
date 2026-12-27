@@ -1,5 +1,5 @@
 {
- "updated": 1798369824,
+ "updated": 1798374424,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -805,33 +805,6 @@
    }
   },
   {
-   "name": "20261226185048_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
-   "streamer": "stale",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226185048_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226185048_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
-   "made_at": 1798311317,
-   "hook": "Kako je Stale uspeo ovo da uradi?",
-   "title": "Stale doživeo povredu na lajvu tokom sparinga",
-   "caption": "Stale je hteo lagan sparing na lajvu ali je odmah nastradao zglob. Da li je Stale u pravu što kuka?",
-   "layout": "split",
-   "duration": null,
-   "said": "Znači je okej, može? Može. Pa udari mi ruku, jebem u usta, da te jebem. Šta bi? U zglob si mu udario. Jao debil. Majki ti. Jao. Ufff. Ufff. Ufff. Izvini, izvini.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [
-     "title",
-     "caption"
-    ],
-    "examples": [
-     "te → u"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261226185048_01_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
    "streamer": "stale",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226185048_01_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.jpg",
@@ -1573,6 +1546,21 @@
    "caption": "Ovi emotivni stihovi podsećaju na prave vrednosti i mir u domu. Koja pesma u vama uvek probudi najjače emocije?",
    "layout": "reality",
    "duration": 53,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261227112157_00_reality_7723726964187499815_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227112157_00_reality_7723726964187499815_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227112157_00_reality_7723726964187499815_60.mp4",
+   "made_at": 1798370517,
+   "hook": "David Amaro peva Titovu pesmu",
+   "title": "David Amaro peva Druže Tito mi ti se kunemo u Zvezdama Granda",
+   "caption": "David Amaro je iznenadio sve u Zvezdama Granda izvođenjem ove pesme. Da li vam se dopada njegov nastup?",
+   "layout": "reality",
+   "duration": 60,
    "said": null,
    "check": null
   }
