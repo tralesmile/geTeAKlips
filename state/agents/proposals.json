@@ -540,5 +540,30 @@
    ]
   },
   "status": "checking"
+ },
+ {
+  "id": "cre3630935810",
+  "at": 1798363093,
+  "by": "creator",
+  "kind": "settings",
+  "title": "Podigni cilj reda za Ljatifa",
+  "why": "Ops javlja da je Ljatif red prazan (0), a balkan2 i gta ga imaju na listi streamera.",
+  "patch": {
+   "streamers": {
+    "ljatif": {
+     "paused": false,
+     "queue_target": 5
+    }
+   }
+  },
+  "measure": {
+   "metric": "views",
+   "on": [
+    "ljatif",
+    "balkan2",
+    "gta"
+   ]
+  },
+  "status": "checking"
  }
 ]

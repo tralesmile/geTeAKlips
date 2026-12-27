@@ -102,5 +102,142 @@
   "at": 1798363043,
   "task": "Compare view performance of Mire and Ljatif clips between gta and balkan2 TikTok accounts to identify top themes.",
   "new_proposals": 1
+ },
+ "creator": {
+  "summary": "Nema Mire ili Ljatif klipova u redu za čekanje (Ljatif red je prazan), pa 3 hooka pišem za prave Genije klipove, koji pašu za gta i balkan2. Čim stignu novi Mire i Ljatif klipovi, pišem hookove za njih.",
+  "trends": [],
+  "ideas": [
+   {
+    "type": "hook",
+    "clip": "20261227004425_01_genije_01a2b37f-2d10-7f13-9118-b72941a50338_5112.mp4",
+    "account": "genije",
+    "format": "clip",
+    "title": "Genije totalno poludeo na komšiju",
+    "hook": "Komšija rekao „ja ću ti počistiti“. Pogledaj plac",
+    "old_hook": "Zašto je Genije besan na komšiju?",
+    "why": "U klipu Genije kaže da mu je komšija obećao čišćenje, a plac je prljav zbog cisterne. Hook pokazuje obećanje i rezultat u prvoj sekundi. Svađe sa komšijama su tema koja nam radi (gta je najbolji slot, median 589).",
+    "id": "i17983630930",
+    "at": 1798363093,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "hook",
+    "clip": "20261227021515_00_genije_01a2b37f-2d10-7f13-9118-b72941a50338_0.mp4",
+    "account": "genije",
+    "format": "clip",
+    "title": "Genije pobesneo na čat zbog igrice Among Us",
+    "hook": "Čat traži Among Us, Genije: „Pa 2026. je, druže!“",
+    "old_hook": "Zašto Genije odbija ovu igricu?",
+    "why": "Genije to stvarno kaže (\"ste igrali Amongas 2026. godina\"). Hook ima konkretan citat i sukob sa čatom. Analyst kaže da ljutnja na čat i saigrače vuče najviše pregleda.",
+    "id": "i17983630931",
+    "at": 1798363093,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "hook",
+    "clip": "20261227021515_01_genije_01a2b37f-2d10-7f13-9118-b72941a50338_0.mp4",
+    "account": "genije",
+    "format": "clip",
+    "title": "Genije brutalno o Nugatu i strimovanju",
+    "hook": "Genije Nugatu: GTA igraš samo svake prestupne godine?",
+    "old_hook": "Genije brutalno isprozivao Nugata",
+    "why": "U klipu on kaže „uđeš svake prestupne godine i smoriš se“ i pominje GTA. Hook je kratak, ima ime i dobro stoji na gta nalogu. Ne dodaje ništa što se ne čuje.",
+    "id": "i17983630932",
+    "at": 1798363093,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "carczarr_story",
+    "format": "chat",
+    "title": "Momci iz kraja: slava",
+    "hook": "Ko nosi ražanj na slavu?",
+    "script": "Grupa „Momci iz kraja 🍖“. Žare: „Ja organizujem slavu, samo donesite piće.“\nCrni: „Ja nosim led.“\nSvi: „A ko nosi hranu?“\nŽare: „Pa komšinica će valjda doneti.“\nTwist: komšinica piše da je i nju pozvao Žare da donese sve.",
+    "why": "Chat priče imaju visok completion (iz plana), a slava i dogovaranje su poznati svakom na Balkanu. Likovi su izmišljeni.",
+    "id": "i17983630933",
+    "at": 1798363093,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "yugo_toons",
+    "format": "toon",
+    "title": "Perica i mama usred meča",
+    "hook": "Perica ima 1 život u igrici",
+    "script": "Perica je u finalu meča, ostao mu je 1 život.\nMama viče: „Peri, ručak!“\nPerica: „Evo, 2 minuta!“\nMama: „Ohladiće se!“\nTwist: mama ugasi struju, Perica tiho kaže: „Sad mi je ostalo 0.“",
+    "why": "Prepoznatljiva scena „mama i gejmer“ i rage tema koja nam inače dobro ide. Kratko je i ima jasan twist.",
+    "id": "i17983630934",
+    "at": 1798363093,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "malogaze_wyr",
+    "format": "wyr",
+    "title": "Would You Rather: Balkan Edition",
+    "hook": "Would you rather... have a neighbor who never returns tools or one who always borrows your WiFi?",
+    "script": "Pitanje na ekranu, dve opcije A i B.\nA: neighbor keeps your drill forever.\nB: neighbor uses your WiFi and slows your games.\nBrojač 3 sekunde.\nPitanje na kraju: „Comment A or B“.",
+    "why": "Komšijske priče rade kod nas, a WYR format već postoji na nalogu (median 187, mali uzorak od 7 objava). Možemo ga vezati i za gejmersku tematiku.",
+    "id": "i17983630935",
+    "at": 1798363093,
+    "by": "creator",
+    "status": "checking"
+   }
+  ],
+  "dropped": 0,
+  "google_trends": {
+   "RS": [
+    "тренер (100+)",
+    "izlaznost (1000+)",
+    "rts (100+)",
+    "saicic (100+)",
+    "хитна помоћ (1000+)",
+    "алесандро пајола (200+)",
+    "radomir saičić (200+)",
+    "инсајдер (200+)",
+    "glasanje (200+)",
+    "izbori (2000+)"
+   ],
+   "MK": [
+    "newcastle vs man city (500+)",
+    "hull vs liverpool (200+)",
+    "куба (2000+)",
+    "вести (500+)"
+   ],
+   "HR": [
+    "mounsef bakrar (100+)",
+    "dalmacija (200+)",
+    "radomir saičić (100+)",
+    "mirovine (200+)",
+    "vladimir putin (2000+)",
+    "policija (1000+)",
+    "christina zwicker (500+)",
+    "umjetna inteligencija (1000+)",
+    "gnk dinamo zagreb (500+)",
+    "toni fruk (2000+)"
+   ],
+   "US": [
+    "khloe kardashian new kittens (200+)",
+    "nicki minaj (100+)",
+    "pluto tv (200+)",
+    "kanye west (100+)",
+    "zac efron (100+)",
+    "noah jupe (200+)",
+    "ai mathematics (200+)",
+    "countries (200+)",
+    "israeli military (500+)",
+    "criminal minds (100+)"
+   ]
+  },
+  "agent": "creator",
+  "job": "create",
+  "at": 1798363093,
+  "task": "Write 3 Serbian latinica hooks for new Mire and Ljatif drama moments ready to edit for balkan2 and gta TikTok.",
+  "new_proposals": 1
  }
 }
