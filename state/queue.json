@@ -1,5 +1,5 @@
 {
- "updated": 1798406448,
+ "updated": 1798410816,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -191,28 +191,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261226143142_01_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_01_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226143142_01_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
-   "made_at": 1798296565,
-   "hook": "Dom completely loses control on stream",
-   "title": "Dom loses his mind and starts screaming",
-   "caption": "Dom completely loses control and starts screaming on stream. What set him off?",
-   "layout": "split",
-   "duration": null,
-   "said": "You're done! You're done! You're done! Yo, you're done! You're done, faggot! You're done, faggot! You're done, faggot! You're done, faggot! You're done, faggot! You're done, faggot! You're done, I don't care, you're done, you're done, you're done, you're done, you're done, you're done, you're done, you're done. Yeah, I already, I just got one that does the same thing.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
   },
   {
    "name": "20261226143142_02_dom_01a2b0a2-e438-72b7-aed5-60efe801f813_19667.mp4",
