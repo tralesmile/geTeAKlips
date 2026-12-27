@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 16,
-   "state": "done",
-   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
-   "job": "plan",
-   "started_at": 1798358968,
+   "state": "working",
+   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
+   "job": "brief",
+   "started_at": 1798369749,
    "finished_at": 1798358987,
    "last_ok": 1798358987,
    "summary": "Directing team to maintain TikTok drama flow with Mire and Ljatif, fix downloader errors, and fill low queues."
@@ -109,8 +109,8 @@
    "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798368151,
+ "current": "orchestrator",
+ "updated": 1798369749,
  "done_today": {
   "2026-12-27": [
    "analyst/analyze",

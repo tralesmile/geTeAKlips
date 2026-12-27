@@ -1,11 +1,11 @@
 {
- "made_at": 1798366139,
- "made_local": "2026-12-27 11:08",
+ "made_at": 1798369749,
+ "made_local": "2026-12-27 12:09",
  "totals": {
   "views_7d": 206220,
   "posts_7d": 245,
   "posts_24h": 38,
-  "queue": 59
+  "queue": 64
  },
  "accounts_7d": {
   "kai/youtube": {
@@ -474,19 +474,19 @@
  "errors_24h": {},
  "queue_by_streamer": {
   "pink": 9,
-  "tutz": 3,
-  "lux27": 2,
-  "reality": 4,
-  "kaicenat": 3,
-  "delic": 3,
+  "reality": 3,
+  "kaicenat": 5,
+  "delic": 5,
   "dom": 8,
   "mireoriginal": 4,
   "crtaci": 2,
   "zile": 6,
   "stale": 4,
-  "bakaprase": 5,
+  "bakaprase": 6,
   "genije": 6,
-  "ljatif": 0,
+  "tutz": 4,
+  "ljatif": 2,
+  "lux27": 0,
   "galaksy": 0
  },
  "slots": {
@@ -511,7 +511,7 @@
     "genije",
     "lux27"
    ],
-   "waiting_clips": 21
+   "waiting_clips": 23
   },
   "balkan2": {
    "kind": "clips",
@@ -533,7 +533,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 21
+   "waiting_clips": 23
   },
   "carczarr_baka": {
    "kind": "clips",
@@ -549,7 +549,7 @@
    "streamers": [
     "bakaprase"
    ],
-   "waiting_clips": 5
+   "waiting_clips": 6
   },
   "yugomemi_baka": {
    "kind": "clips",
@@ -567,7 +567,7 @@
    "streamers": [
     "bakaprase"
    ],
-   "waiting_clips": 5
+   "waiting_clips": 6
   },
   "kai": {
    "kind": "clips",
@@ -583,7 +583,7 @@
    "streamers": [
     "kaicenat"
    ],
-   "waiting_clips": 3
+   "waiting_clips": 5
   },
   "gta": {
    "kind": "clips",
@@ -609,7 +609,7 @@
     "stale",
     "galaksy"
    ],
-   "waiting_clips": 28
+   "waiting_clips": 31
   },
   "tips": {
    "kind": "memes",
@@ -745,7 +745,7 @@
    "streamers": [
     "reality"
    ],
-   "waiting_clips": 4
+   "waiting_clips": 3
   },
   "pink": {
    "kind": "clips",
@@ -766,7 +766,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 30
+   "waiting_clips": 32
   },
   "maligangster": {
    "kind": "clips",
