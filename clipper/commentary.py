@@ -375,7 +375,7 @@ def queue():
         if (WORK / (n[:-4] + ".json")).exists():
             meta = json.loads((WORK / (n[:-4] + ".json")).read_text(encoding="utf-8"))
         meta.setdefault("streamer", clip_streamer(n))
-        out = WORK / (n[:-4] + ".ig.mp4")
+        out = WORK / (n[:-4] + "_komentar.mp4")      # its work folder must not be named like the .ig file
         try:
             c = make(WORK / n, meta, out, cfg)
         except Exception as e:
