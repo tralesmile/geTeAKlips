@@ -12,10 +12,10 @@
   },
   "ops": {
    "runs": 10,
-   "state": "done",
-   "task": "Investigate yugo_reality queue and fix download errors causing missed slots.",
+   "state": "working",
+   "task": "Check downloader logs for any VOD fetch errors and restock low queues for yugo_reality and biciklom_crtaci.",
    "job": "check",
-   "started_at": 1798276131,
+   "started_at": 1798362537,
    "finished_at": 1798276213,
    "last_ok": 1798276213,
    "summary": "yugo_reality missed 2 posts in 24h because the queue ran dry before scheduled slots."
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798358987,
+ "current": "ops",
+ "updated": 1798362537,
  "done_today": {
   "2026-12-27": [
    "orchestrator/plan",
