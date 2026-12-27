@@ -1,47 +1,5 @@
 [
  {
-  "name": "20261208130456_01_zile_01a251aa-c1f8-774f-a573-897d63125fcd_25614.mp4",
-  "request_id": "5e2461b8554343f8879d58884fe206ce",
-  "posted_at": 1796746348,
-  "streamer": "zile",
-  "hook": "Zile rejdan, lova ode u ku\u0107u",
-  "title": "Zile u panici: cheateri rejdaju ku\u0107u u\u017eivo",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261208151044_00_kaicenat_v2952485563_732.mp4",
-  "request_id": "b93417f9fa624104a6cdab26ebd8ec4c",
-  "posted_at": 1796749913,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat just signed up for 34 hours",
-  "title": "Kai Cenat Announces 34 Hours of Movies Live on Stream",
-  "layout": "irl",
-  "source": "twitch-vod",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261207212335_00_genije_01a24b0f-dae0-7d87-8b36-00e0aa20aa1f_32637.mp4",
-  "request_id": "c9d65986b6a54005ac1cfb04533d9e07",
-  "posted_at": 1796753497,
-  "streamer": "genije",
-  "hook": "Genije se posva\u0111ao oko podele plena",
-  "title": "Genije se sva\u0111a oko podele love posle plja\u010dke sefa",
-  "layout": "gameplay",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261208171045_00_lacy_clip773766260_0.mp4",
   "request_id": "acca99afe1514e4e8611390d927f4bfd",
   "posted_at": 1796757087,
@@ -7735,6 +7693,80 @@
   "made_at": 1797780757,
   "check": null,
   "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261226223006_00_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+  "request_id": "004bf5ff58384efdae7ba104e03b8ff6",
+  "posted_at": 1798395011,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase dobio ponudu od 50000 evra",
+  "title": "Baka Prase otkrio kakvu je ponudu dobio u lajvu",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798324605,
+  "check": {
+   "ai": false,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261227125455_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_1267.mp4",
+  "request_id": "fe9b59330a6e4df9aaa31f82e6e7f1cb",
+  "posted_at": 1798395067,
+  "streamer": "ljatif",
+  "hook": "Za\u0161to je Ljatif ovo dozvolio?",
+  "title": "Ljatif ostao bez svega usred plja\u010dke",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798376258,
+  "check": {
+   "ai": false,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798395971_toon_yugo_toons",
+  "request_id": "6da321767ca542b5bcb34addee030deb",
+  "posted_at": 1798395971,
+  "streamer": "toon",
+  "hook": "Kad Mujo kupi pametni usisiva\u010d!",
+  "title": "Kad Mujo kupi pametni usisiva\u010d!",
+  "layout": "toon",
+  "source": "prica: ta\u0161ta robot usisiva\u010d",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
   "user": "tips",
   "direct": null,
   "links": {},
