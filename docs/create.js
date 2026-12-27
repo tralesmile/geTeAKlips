@@ -326,7 +326,7 @@ IDEAS HE SAW: ${JSON.stringify(p.brief.ideas.map(i => i.title))}
 RULES: other people's footage needs our own commentary or story to be safe on Instagram and YouTube; no casino, politics, violence or sex; never suggest tricks to hide where a video comes from; nobody can promise that a platform won't limit a video; Serbian always in latinica with č ć š ž đ.
 Reply ONLY with JSON: {"reply": "your answer", "set": {question id: allowed value, only if he asks to change it}, "wish": "his wish for the video in one sentence, only if he gave a new one", "ideas": [only if he wants other ideas: 3 new ones in exactly this shape: ${JSON.stringify(ideaShape)}; path "footage" goes with make "clips"; path "original" with cartoon, pictures, story, quiz, wyr or dub]}`;
   try {
-    const r = await cs("/ai", { method: "POST", body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: sys + "\n\nHE SAYS: " + t }] }], generationConfig: { maxOutputTokens: 8192, responseMimeType: "application/json" }, models: ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"] }) });
+    const r = await cs("/ai", { method: "POST", body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: sys + "\n\nHE SAYS: " + t }] }], generationConfig: { maxOutputTokens: 8192, responseMimeType: "application/json" }, models: ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"] }) });
     if (!r.text) throw new Error(r.error || "no answer");
     const j = JSON.parse(r.text.slice(r.text.indexOf("{"), r.text.lastIndexOf("}") + 1));
     if (CR.p?.id !== p.id) return;
