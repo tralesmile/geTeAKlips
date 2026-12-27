@@ -46,9 +46,12 @@ komentariše svakodnevni haos). Klip: {what}
 Ko je u klipu: {people}
 Najsmešniji trenutak je u {punch:.1f}s — tu NE pričaš, pustiš original.
 
-Napiši komentar koji dodaje NAŠ humor (mišljenje, poređenje, balkanska referenca), ne opisuje ono što se vidi:
-- intro: glasovni hook za prve 1-2 sekunde, najviše {intro_w} reči (npr. "Pazi šta radi kad misli da ga niko ne gleda").
-- jabs: na datim mestima slika STANE i ti ubaciš kratku dosetku (najviše 6 reči) na ono što je upravo rečeno:
+Napiši komentar koji dodaje NAŠ humor (mišljenje, poređenje, balkanska referenca), ne opisuje ono što se vidi.
+Svaka replika je CELA, jasna rečenica koju svako odmah razume (ne dve nepovezane reči), sa poređenjem ili obrtom.
+Primeri dobrog tona: "Ovo nije savet za pevanje, ovo je recept za ćevape." / "Dara klima glavom kao da je
+razumela. Nije niko." / "Beležite, biće kontrolni iz sosa." / "Ovako moj ćale objašnjava kako da popravim auto."
+- intro: glasovni hook pre klipa, najviše {intro_w} reči (npr. "Desingerica drži čas pevanja, beležite!").
+- jabs: na datim mestima slika STANE i ti ubaciš dosetku (5-9 reči) na ono što je upravo rečeno ili urađeno:
   {gaps}
 - verdict: presuda na kraju, najviše 8 reči (npr. "Genije 1 : Igrica 0"), i question: pitanje za komentare,
   najviše 8 reči (npr. "Ko je kriv, on ili igrica?").
@@ -80,7 +83,8 @@ JUDGE = """Ti si strogi urednik humora. Komentator na klipu ({story}):
 intro: {intro}
 dosetke: {jabs}
 presuda: {verdict} | pitanje: {question} | tekst gore: {top}
-funny 1-10 (da li dodaje pravi humor, a ne opisuje sliku?), serbian 1-10 (prirodan govorni srpski?).
+funny 1-10 (da li bi se gledalac iz Srbije nasmejao? dodaje li pravi humor, a ne opisuje sliku? kriptične kratke
+fraze od 2 reči koje niko ne razume = najviše 5), serbian 1-10 (prirodan govorni srpski?).
 Odgovori SAMO JSON: {{"funny": 0, "serbian": 0, "problems": "šta popraviti"}}"""
 
 
@@ -92,11 +96,12 @@ funny 1-10 (does it add real humour instead of describing the picture?), serbian
 Reply ONLY with JSON: {{"funny": 0, "serbian": 0, "problems": "what to fix"}}"""
 
 
-def points(clip, total, punch):
+def points(clip, total, punch, lang=None):
     """Where to pause for a jab: sentence ends (a word followed by a 0.25 s+ gap, best after . ? !), 2 s+ from
     the start/end, 2.5 s+ from the punchline, 4 s+ apart. Returns [(time, what was just said)], 1 for short clips."""
     from .analyze import load_audio_16k, whisper_model
-    segs, _ = whisper_model("base").transcribe(load_audio_16k(str(clip)), vad_filter=True, word_timestamps=True)
+    segs, _ = whisper_model("small").transcribe(load_audio_16k(str(clip)), language=lang, vad_filter=True,
+                                                word_timestamps=True)
     words = [w for s in segs for w in (s.words or [])]
     cands = []
     for i, w in enumerate(words):
@@ -127,7 +132,7 @@ def write(cfg, what, scene, gaps, lang="sr", wish=""):
         or "(nema mesta: jabs prazan, samo intro i presuda)"
     best, notes = None, ""
     for attempt in range(3):
-        c = ask(cfg, WRITE_.format(what=what, story=story, people=people, punch=punch, intro_w=5, gaps=gap_text)
+        c = ask(cfg, WRITE_.format(what=what, story=story, people=people, punch=punch, intro_w=7, gaps=gap_text)
                 + (f"\nThe owner's wish for this video (follow it): {wish}\n" if wish else "")
                 + (f"\nPRETHODNA VERZIJA ODBIJENA: {notes}\n" if notes else ""), 2500)
         jabs = "; ".join(f"{j.get('gap')}: {j.get('text')}" for j in c.get("jabs", []) if j.get("text"))
@@ -139,7 +144,7 @@ def write(cfg, what, scene, gaps, lang="sr", wish=""):
         print(f"[komentar] try {attempt + 1}: funny {f}, serbian {s}: {str(g.get('problems'))[:200]}")
         if best is None or f + s > best[0]:
             best = (f + s, c, f, s)
-        if f >= 7 and s >= 8:
+        if f >= 8 and s >= 8:
             break
         notes = str(g.get("problems"))
     c = captions.proofread_json(best[1], cfg, lang, context="smešan komentar na klipu")
@@ -275,13 +280,15 @@ def make(clip, meta, out, cfg=None, lang="sr", wish="", top=""):
     scene = gemini_video(clip, LOOK.format(what=what), 1500)
     punch = scene.get("punch_t")
     punch = float(punch) if isinstance(punch, (int, float)) or str(punch).replace(".", "", 1).isdigit() else None
-    gaps = points(clip, total, punch)
+    st = {s["name"]: s for s in cfg.get("streamers", [])}.get(meta.get("streamer"))
+    lang = "en" if st and st.get("language") != "sr" else "sr"
+    gaps = points(clip, total, punch, lang)
     c = write(cfg, what, scene, gaps, lang, wish)
     if top:
         c["top"] = top
     jabs = {int(j.get("gap", -1)): j.get("text") for j in c.get("jabs", []) if j.get("text")}
-    todo = [(0.0, c.get("intro"), "intro", 2.0)]
-    todo += [(t, jabs[i], "jab", 2.0) for i, (t, _) in enumerate(gaps) if jabs.get(i)]
+    todo = [(0.0, c.get("intro"), "intro", 2.6)]
+    todo += [(t, jabs[i], "jab", 2.6) for i, (t, _) in enumerate(gaps) if jabs.get(i)]
     todo.append((total, f"{c.get('verdict', '')}! {c.get('question', '')}", "verdict", TAIL))
     plan = []
     for k, (t, text, kind, room) in enumerate(todo):
