@@ -58,5 +58,35 @@
   "at": 1798245537,
   "key": "empty:yugo_reality",
   "text": "📭 yugo_reality: no clips waiting, its next posts will be skipped"
+ },
+ {
+  "date": "2026-12-27",
+  "at": 1798329943,
+  "key": "drop:kai/youtube",
+  "text": "📉 MaloGaze YouTube: median views fell from 3,082 to 1,213"
+ },
+ {
+  "date": "2026-12-27",
+  "at": 1798329943,
+  "key": "drop:tips/tiktok",
+  "text": "📉 MaliGangster TikTok: median views fell from 654 to 254"
+ },
+ {
+  "date": "2026-12-27",
+  "at": 1798329943,
+  "key": "low:kai",
+  "text": "🪫 kai: only 3 clip(s) waiting, the queue is almost empty"
+ },
+ {
+  "date": "2026-12-27",
+  "at": 1798329943,
+  "key": "zero:tips",
+  "text": "🕳️ tips: posted 0 times in the last 24 h"
+ },
+ {
+  "date": "2026-12-27",
+  "at": 1798329943,
+  "key": "low:biciklom_crtaci",
+  "text": "🪫 biciklom_crtaci: only 2 clip(s) waiting, the queue is almost empty"
  }
 ]

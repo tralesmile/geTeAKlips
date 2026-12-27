@@ -1,5 +1,5 @@
 {
- "updated": 1798272561,
+ "updated": 1798329941,
  "accounts": {
   "default/instagram": {
    "user": "default",
@@ -128,6 +128,16 @@
    ],
    "paused_slots": [],
    "name": "MaliGangster TikTok",
+   "active": true
+  },
+  "dom/youtube": {
+   "user": "dom",
+   "platform": "youtube",
+   "slots": [
+    "biciklom_crtaci"
+   ],
+   "paused_slots": [],
+   "name": "Biciklom YouTube",
    "active": true
   },
   "dom/tiktok": {
