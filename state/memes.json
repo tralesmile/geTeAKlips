@@ -2328,7 +2328,7 @@
   "request_id": "54dd6151c5cc48d08afb399978be28de",
   "direct": null,
   "likes": 3,
-  "views": 194
+  "views": 195
  },
  {
   "format": "chat",
@@ -2393,7 +2393,7 @@
   "request_id": "81c434b1e69d4f43928c4975e6593993",
   "direct": null,
   "likes": 0,
-  "views": 227
+  "views": 228
  },
  {
   "format": "jokes",
@@ -2417,7 +2417,7 @@
   "request_id": "e9bb70d443ef4b0cab4e87d8353619bd",
   "direct": null,
   "likes": 0,
-  "views": 76
+  "views": 77
  },
  {
   "format": "chat",
@@ -2511,7 +2511,7 @@
   "request_id": "8bfc640cb2f64dbab06b32914f8f26ea",
   "direct": null,
   "likes": 3,
-  "views": 326
+  "views": 327
  },
  {
   "format": "breaking",
@@ -2665,7 +2665,7 @@
   "request_id": "1a1633cc66614155a05736c0e5f1002e",
   "direct": null,
   "likes": 1,
-  "views": 389
+  "views": 395
  },
  {
   "format": "jokes",
@@ -2689,7 +2689,7 @@
   "request_id": "e2725e980d404953a8a38ff1b144186a",
   "direct": null,
   "likes": 0,
-  "views": 79
+  "views": 80
  },
  {
   "format": "chat",
@@ -2734,7 +2734,7 @@
   "request_id": "ea3417b04f4443a4a865ee60f3b5d91d",
   "direct": null,
   "likes": 0,
-  "views": 44
+  "views": 45
  },
  {
   "format": "chat",
@@ -2795,7 +2795,7 @@
   "request_id": "ff8717aa55744fc98b31cfe9a85e2652",
   "direct": null,
   "likes": 0,
-  "views": 214
+  "views": 220
  },
  {
   "format": "jokes",
@@ -2819,7 +2819,7 @@
   "request_id": "4dae217906b543efac2ee8b6547c1b1d",
   "direct": null,
   "likes": 0,
-  "views": 52
+  "views": 57
  },
  {
   "format": "chat",
@@ -2896,7 +2896,7 @@
   "request_id": "bc8004b52efe44ca9c8973a4a1cbf72f",
   "direct": null,
   "likes": 0,
-  "views": 153
+  "views": 154
  },
  {
   "format": "breaking",
@@ -2916,7 +2916,7 @@
   "request_id": "f4cccc1339e947eba93bb3d53900dbac",
   "direct": null,
   "likes": 1,
-  "views": 177
+  "views": 205
  },
  {
   "format": "chat",
@@ -2957,7 +2957,7 @@
   "request_id": "13ff9e2ba2fc4495a7d0fb2482576202",
   "direct": null,
   "likes": 0,
-  "views": 191
+  "views": 200
  },
  {
   "format": "chat",
@@ -2991,6 +2991,8 @@
   "mode": "relatable",
   "posted_at": 1798391648,
   "request_id": "5d25c62a501b4634a2bca5aeab6dcb69",
-  "direct": null
+  "direct": null,
+  "likes": 1,
+  "views": 199
  }
 ]
