@@ -506,5 +506,22 @@
    "note": "yugo_reality missed 2 posts in 24h because the queue of 3 clips ran out for its 3 daily slots."
   },
   "done_at": 1798309682
+ },
+ {
+  "id": "ops3627602690",
+  "at": 1798362760,
+  "by": "ops",
+  "kind": "idea",
+  "title": "Set queue target to 6 for Ljatif and 8 for reality",
+  "why": "Ljatif has 0 queued clips and reality posts 3 times a day with only 4 clips remaining.",
+  "patch": null,
+  "measure": {
+   "metric": "none",
+   "on": [
+    "ljatif",
+    "reality"
+   ]
+  },
+  "status": "checking"
  }
 ]

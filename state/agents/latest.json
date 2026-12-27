@@ -17,27 +17,34 @@
   "new_proposals": 0
  },
  "ops": {
-  "health": "warning",
-  "summary": "yugo_reality missed 2 posts in 24h because the queue ran dry before scheduled slots.",
+  "health": "good",
+  "summary": "System healthy with 38 posts in 24h, but Ljatif queue is empty (0) and reality (4) / crtaci (2) need restock.",
   "issues": [
    {
-    "title": "yugo_reality missed 2 posts due to empty queue",
-    "cause": "Queue had 0 waiting clips at scheduled slot times (15:07, 17:07, 21:07)",
-    "fix": "Refill reality clips queue and increase buffer target",
+    "title": "Ljatif has 0 waiting clips during drama focus",
+    "cause": "No recent clips generated from Ljatif VODs",
+    "fix": "Download and clip latest Ljatif Kick/YouTube VODs",
     "who": "bot"
    },
    {
-    "title": "Streamers genije and stale at 0 queued clips",
-    "cause": "No recent stream clips processed for these streamers",
-    "fix": "Fetch fresh VOD clips for genije and stale to keep gta queue stocked",
+    "title": "yugo_reality and biciklom_crtaci queues low",
+    "cause": "yugo_reality posts 3 times daily with only 4 clips left; crtaci has 2 clips left",
+    "fix": "Fetch next episode clips for reality and cartoon slots",
     "who": "bot"
    }
   ],
-  "failed_jobs": [],
+  "failed_jobs": [
+   {
+    "job": "Cartoon dub samples (review only)",
+    "failed": 1,
+    "of": 1,
+    "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51967060149"
+   }
+  ],
   "agent": "ops",
   "job": "check",
-  "at": 1798276213,
-  "task": "Investigate yugo_reality queue and fix download errors causing missed slots.",
+  "at": 1798362760,
+  "task": "Check downloader logs for any VOD fetch errors and restock low queues for yugo_reality and biciklom_crtaci.",
   "new_proposals": 1
  },
  "analyst": {
