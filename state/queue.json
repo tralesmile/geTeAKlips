@@ -1,5 +1,5 @@
 {
- "updated": 1798395974,
+ "updated": 1798398659,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -1174,37 +1174,6 @@
    }
   },
   {
-   "name": "20261227104957_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
-   "made_at": 1798368817,
-   "hook": "Baka Prase ubedio Marka Jacka",
-   "title": "Baka Prase ubedio Marka Jacka da odustane od tužbe",
-   "caption": "Baka Prase ubeđuje Marka Jacka u uživo prenosu da odustane od tužbe. Da li je u pravu?",
-   "layout": "irl",
-   "duration": null,
-   "said": "mi puni glavu. Pa šta, hoćeš da izgubiš auru zar jebancije? Dobro, brate, neću da ga tužim zbog tebe, samo zbog tebe. Nemoj zbog mene i treba zbog sebe, bre, čoveče. Ma ne, ja volim tebe, mi. Zbog sebe, bre, teore, tebi će ti bolje. Ja idem samo na, ja sam gori od tebe sto puta, ti, brate, i malo i razmišljaš kako...",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 1,
-    "texts_fixed": [
-     "comment"
-    ],
-    "examples": [
-     "za → zar",
-     "jebanci? → jebancije?",
-     "čoveč. → čoveče.",
-     "majke. → mi",
-     "bude → ti",
-     "stuputa, → sto puta,"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261227104957_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227104957_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.jpg",
@@ -1405,6 +1374,53 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": null,
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227183405_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227183405_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227183405_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.mp4",
+   "made_at": 1798396678,
+   "hook": "Mire poludeo zbog ponude auta",
+   "title": "Mire poludeo zbog ponude za auto u GTA RP",
+   "caption": "Mire se bori sa ludom ponudom za automobil u GTA RP i gubi živce. Šta biste vi uradili?",
+   "layout": "split",
+   "duration": null,
+   "said": "Ćeš? Dakle, Cyberine za milion. deda, nema ja te pare. Nemoj, džambe, nemoj se mučiti. A Ferrari? Deda, nemam pare. Ja sam mišio da ti prodam ovaj pa da ti doplatim jedno 200. Neću, neću, deda, hvala ti.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Čeniš? → Ćeš",
+     "kiberina → Cyberine"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227183405_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227183405_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227183405_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.mp4",
+   "made_at": 1798396820,
+   "hook": "Mire shvatio koliko novca ima",
+   "title": "Mire se šokirao kad je proverio pare u GTA RP",
+   "caption": "Mire ne zna kako da proveri koliko tačno novca ima na banci u GTA RP. Da li i vi ovako proveravate pare?",
+   "layout": "split",
+   "duration": null,
+   "said": "Sve što desim, nećemo zajedno. Ili u kazino. Neću to. Ne, nego, kako da znam ovo što imam, koliko imam, brate, nema presa. Jedna novčanica ti je 100 dolara. Koliko imaš novčanica puta stova. Ja, ali imam nešto, brate, i po dolar, i po pet, i po dva dolare. Najbolje...",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
     "rejected": null
    }
   }
