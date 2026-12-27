@@ -96,12 +96,18 @@ def gemini_video(clip, prompt, tokens=6000):
 
 def ask(cfg, prompt, tokens):
     """complete() + JSON, asked twice if the reply is not valid JSON."""
+    from . import llm
     for attempt in range(3):
+        before = set(llm._dead_keys)
+        os.environ["GEMINI_NO_WAIT"] = "1"   # busy Gemini key -> next key / Groq / Claude at once (27 Dec: 30 min waits)
         try:
             return jtext(complete(cfg, prompt + ("\n\nVAŽNO: odgovori ISPRAVNIM JSON-om." if attempt else ""),
                                   max_tokens=tokens))
         except ValueError as e:
             err = e
+        finally:
+            os.environ.pop("GEMINI_NO_WAIT", None)
+            llm._dead_keys.difference_update(llm._dead_keys - before)
     raise err
 
 

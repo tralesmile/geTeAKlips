@@ -721,3 +721,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 27 Dec: commentator versions live (owner agreed): yugomemi slot and the plavimikimaus copy post only the `.ig`
   commentator version (one pause + ending); `komentar.yml` makes them 4×/day. Fixed: the slot setting `favor`
   (@marlog2 winners Ljatif/Genije/Zile) was never passed to posting, so the 3-of-4 rule did not work until now.
+- 27 Dec: cartoon dubs + commentator: AI text calls skip busy Gemini keys at once (then Groq / Claude) instead of
+  waiting 35 s per key; fixed a crash saving the `.ig` file.
