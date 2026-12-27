@@ -89,14 +89,14 @@
    "summary": "Checked runs, errors, queues: yugo_reality queue ran dry (3 clips left), tips posted 0 in 24h; timer OK. Built alert for low queue (<4) and 0 posts in 24h."
   },
   "reporter": {
-   "runs": 10,
-   "state": "working",
+   "runs": 11,
+   "state": "done",
    "task": "Save today's numbers and send alerts.",
    "job": "snapshot",
    "started_at": 1798358935,
-   "finished_at": 1798272563,
-   "last_ok": 1798272563,
-   "summary": "saved today's numbers: 12 accounts, 2,610 followers in total, queue 55; 0 alert(s) sent"
+   "finished_at": 1798358966,
+   "last_ok": 1798358966,
+   "summary": "saved today's numbers: 13 accounts, 2,616 followers in total, queue 59; 0 alert(s) sent"
   },
   "checker": {
    "runs": 2,
@@ -109,22 +109,14 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "reporter",
- "updated": 1798358935,
+ "current": null,
+ "updated": 1798358966,
  "done_today": {
-  "2026-12-26": [
-   "analyst/analyze",
-   "checker/check",
-   "creator/create",
-   "designer/design",
-   "ops/check",
-   "orchestrator/brief",
-   "orchestrator/plan",
-   "reporter/snapshot",
-   "worker/apply"
+  "2026-12-27": [
+   "reporter/snapshot"
   ]
  },
  "fails_today": {
-  "2026-12-26": {}
+  "2026-12-27": {}
  }
 }

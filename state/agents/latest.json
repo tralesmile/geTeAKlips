@@ -85,11 +85,11 @@
  },
  "reporter": {
   "results": [],
-  "summary": "saved today's numbers: 12 accounts, 2,610 followers in total, queue 55; 0 alert(s) sent",
+  "summary": "saved today's numbers: 13 accounts, 2,616 followers in total, queue 59; 0 alert(s) sent",
   "alerts": [],
   "agent": "reporter",
   "job": "snapshot",
-  "at": 1798272563,
+  "at": 1798358966,
   "task": "Save today's numbers and send alerts.",
   "new_proposals": 0
  },
