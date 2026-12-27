@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797800612,
-  "agent": "orchestrator",
-  "kind": "start",
-  "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
- },
- {
   "at": 1797800622,
   "agent": "orchestrator",
   "kind": "handoff",
@@ -1798,5 +1792,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "closed 1 old or duplicate · 2 waiting for your OK"
+ },
+ {
+  "at": 1798368113,
+  "agent": "claude_director",
+  "kind": "start",
+  "text": "Daily check, fixes and approved builds"
  }
 ]
