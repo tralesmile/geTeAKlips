@@ -1,43 +1,41 @@
 {
- "headline": "Balkan drama on TikTok drove 186k 7-day views, but yugo_reality missed 2 posts after running out of clips.",
- "summary": "TikTok drama leads view counts while yugo_reality emptied out and missed scheduled post times.",
+ "headline": "gta TikTok leads performance with 589 median views while Ljatif queue hit zero clips.",
+ "summary": "The system published 38 posts in 24h across 13 accounts, but drama queues are low and need fresh stream clips.",
  "did": [
-  "Found gta/tiktok leading with a 597 median view count across 25 posts while Instagram drama clips stalled",
-  "Discovered yugo_reality missed 2 posts in 24 hours because the queue hit 0 clips",
-  "Noted streamers genije and stale have 0 clips queued",
-  "Spotted thumbnail flaws: a Kai Cenat clip showed an empty room without his face, and Dom lacked a top hook banner",
-  "Wrote new Serbian latinica hooks and scripts for Delić, Lux27, and MaliGangster"
+  "Tracked 13 accounts with 2,616 total followers, 38 posts in 24h, and 206,220 views over 7 days.",
+  "Found gta TikTok generated 34,787 views across 28 posts with a 589 median, beating balkan2 (441 median).",
+  "Identified voice-chat arguments and rage reactions as the highest performing clip themes.",
+  "Found Ljatif queue is empty (0 clips), yugo_reality has 4 clips left, and biciklom_crtaci has 2 clips left.",
+  "Wrote 3 Serbian latinica hooks for Genije clips and 3 script ideas (chat story, cartoon, WYR).",
+  "Inspected 4 clip thumbnails and caught a missing top hook banner on clip #3."
  ],
- "why": "Missed posting slots lose audience momentum, while keeping TikTok fed with Balkan streamer drama yields our highest median views.",
+ "why": "gta TikTok drives our highest view counts, but empty queues like Ljatif stop clip posting and stall view growth.",
  "where": [
-  "yugo_reality",
-  "gta (TikTok)",
-  "balkan2",
-  "delic",
-  "kaicenat",
-  "tips"
+  "gta TikTok account",
+  "balkan2 TikTok account",
+  "yugo_reality and biciklom_crtaci queue slots",
+  "Ljatif stream clip pipeline"
  ],
  "improve": [
-  "Increase the yugo_reality queue buffer target to 8 clips to stop missed upload slots",
-  "Fetch fresh stream VODs for genije and stale to restock the empty gta queue",
-  "Ensure Kai Cenat thumbnails capture his facial reaction instead of empty room furniture"
+  "Download fresh VODs immediately to fill empty Ljatif queue (0 left) and low queues (yugo_reality 4, biciklom_crtaci 2).",
+  "Prioritize sending high-intensity drama clips to gta TikTok first over balkan2 due to higher median views (589 vs 441).",
+  "Write clip hooks focused on confrontation and voice-chat rage rather than passive gameplay setups."
  ],
  "build_next": [
-  "Streamer face detector for Kai Cenat thumbnail extraction so clips never post with empty room frames"
+  "Auto-restock bot logic to fetch VOD clips whenever queue counts drop below 6 for key accounts.",
+  "Renderer fix for missing top hook text banner overlay seen on clip #3."
  ],
  "needs_you": [
-  "Approve proposal ops2762133710: Increase reality streamer queue target to 8 clips",
-  "Approve proposal res1898715230: Prioritize Genije, Mire, and Ljatif drama clips on gta TikTok account",
-  "Approve proposal res1898715241: Restock yugo_reality queue with Supertalent and Pink highlights"
+  "Approve proposal ops3627602690: Set queue target to 6 for Ljatif and 8 for reality.",
+  "Approve proposal ana3630438460: Target voice-chat conflict hooks for Mire and Ljatif."
  ],
  "team": {
-  "ops": "Reported 2 missed posts on yugo_reality and empty queues for streamers genije and stale",
-  "analyst": "Compared TikTok vs Instagram, showing gta/tiktok hits 597 median views on drama",
-  "creator": "Drafted 6 hooks and format concepts for Delić, Lux27, cartoons, and memes",
-  "designer": "Reviewed 4 thumbnails, flagging empty Kai Cenat frame and missing banner on Dom",
-  "checker": "Validated proposal to raise reality queue target to 8 clips and checked 6 ideas",
-  "claude_director": "Built alerts for low queues under 4 clips and zero posts in 24h"
+  "reporter": "Recorded snapshot of 13 accounts, 2,616 total followers, and queue status with 0 alerts sent.",
+  "ops": "Checked system health, reported 38 posts in 24h, 0 clips in Ljatif queue, and 1 failed cartoon sample job.",
+  "analyst": "Compared gta (589 median views) vs balkan2 (441 median views) performance and identified top drama hooks.",
+  "creator": "Wrote 3 Serbian latinica Genije clip hooks and 3 script concepts for chat, toon, and WYR formats.",
+  "designer": "Inspected 4 clip thumbnails for facial expressions, text positioning, and HUD clearance."
  },
- "date": "2026-12-26",
- "pending": 3
+ "date": "2026-12-27",
+ "pending": 2
 }

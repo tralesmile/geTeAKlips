@@ -348,5 +348,51 @@
   "at": 1798366663,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
+ },
+ "orchestrator_brief": {
+  "headline": "gta TikTok leads performance with 589 median views while Ljatif queue hit zero clips.",
+  "summary": "The system published 38 posts in 24h across 13 accounts, but drama queues are low and need fresh stream clips.",
+  "did": [
+   "Tracked 13 accounts with 2,616 total followers, 38 posts in 24h, and 206,220 views over 7 days.",
+   "Found gta TikTok generated 34,787 views across 28 posts with a 589 median, beating balkan2 (441 median).",
+   "Identified voice-chat arguments and rage reactions as the highest performing clip themes.",
+   "Found Ljatif queue is empty (0 clips), yugo_reality has 4 clips left, and biciklom_crtaci has 2 clips left.",
+   "Wrote 3 Serbian latinica hooks for Genije clips and 3 script ideas (chat story, cartoon, WYR).",
+   "Inspected 4 clip thumbnails and caught a missing top hook banner on clip #3."
+  ],
+  "why": "gta TikTok drives our highest view counts, but empty queues like Ljatif stop clip posting and stall view growth.",
+  "where": [
+   "gta TikTok account",
+   "balkan2 TikTok account",
+   "yugo_reality and biciklom_crtaci queue slots",
+   "Ljatif stream clip pipeline"
+  ],
+  "improve": [
+   "Download fresh VODs immediately to fill empty Ljatif queue (0 left) and low queues (yugo_reality 4, biciklom_crtaci 2).",
+   "Prioritize sending high-intensity drama clips to gta TikTok first over balkan2 due to higher median views (589 vs 441).",
+   "Write clip hooks focused on confrontation and voice-chat rage rather than passive gameplay setups."
+  ],
+  "build_next": [
+   "Auto-restock bot logic to fetch VOD clips whenever queue counts drop below 6 for key accounts.",
+   "Renderer fix for missing top hook text banner overlay seen on clip #3."
+  ],
+  "needs_you": [
+   "Approve proposal ops3627602690: Set queue target to 6 for Ljatif and 8 for reality.",
+   "Approve proposal ana3630438460: Target voice-chat conflict hooks for Mire and Ljatif."
+  ],
+  "team": {
+   "reporter": "Recorded snapshot of 13 accounts, 2,616 total followers, and queue status with 0 alerts sent.",
+   "ops": "Checked system health, reported 38 posts in 24h, 0 clips in Ljatif queue, and 1 failed cartoon sample job.",
+   "analyst": "Compared gta (589 median views) vs balkan2 (441 median views) performance and identified top drama hooks.",
+   "creator": "Wrote 3 Serbian latinica Genije clip hooks and 3 script concepts for chat, toon, and WYR formats.",
+   "designer": "Inspected 4 clip thumbnails for facial expressions, text positioning, and HUD clearance."
+  },
+  "date": "2026-12-27",
+  "pending": 2,
+  "agent": "orchestrator",
+  "job": "brief",
+  "at": 1798370069,
+  "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
+  "new_proposals": 0
  }
 }
