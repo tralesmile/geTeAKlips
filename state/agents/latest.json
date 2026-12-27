@@ -466,17 +466,27 @@
   "new_proposals": 1
  },
  "checker": {
-  "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed",
+  "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed",
   "checked": [
    {
-    "title": "Increase reality streamer queue target to 8 clips",
+    "title": "Set queue target to 6 for Ljatif and 8 for reality",
     "result": "passed",
-    "note": "yugo_reality missed 2 posts in 24h because the queue of 3 clips ran out for its 3 daily slots."
+    "note": "Queue targets match current empty status for Ljatif and low stock for reality."
+   },
+   {
+    "title": "Target voice-chat conflict hooks for Mire and Ljatif",
+    "result": "passed",
+    "note": "Supported by analytics on gta median views and drama performance."
+   },
+   {
+    "title": "Podigni cilj reda za Ljatifa",
+    "result": "passed",
+    "note": "Consistent with Ljatif queue restock requirements."
    }
   ],
   "agent": "checker",
   "job": "check",
-  "at": 1798279805,
+  "at": 1798366568,
   "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
   "new_proposals": 0
  }

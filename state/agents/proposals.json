@@ -522,7 +522,12 @@
     "reality"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Queue targets match current empty status for Ljatif and low stock for reality."
+  }
  },
  {
   "id": "ana3630438460",
@@ -539,7 +544,12 @@
     "balkan2"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Supported by analytics on gta median views and drama performance."
+  }
  },
  {
   "id": "cre3630935810",
@@ -564,6 +574,11 @@
     "gta"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Consistent with Ljatif queue restock requirements."
+  }
  }
 ]

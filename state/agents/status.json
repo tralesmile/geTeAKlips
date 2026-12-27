@@ -99,21 +99,22 @@
    "summary": "saved today's numbers: 13 accounts, 2,616 followers in total, queue 59; 0 alert(s) sent"
   },
   "checker": {
-   "runs": 2,
-   "state": "working",
+   "runs": 3,
+   "state": "done",
    "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
    "job": "check",
    "started_at": 1798366139,
-   "finished_at": 1798279805,
-   "last_ok": 1798279805,
-   "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
+   "finished_at": 1798366568,
+   "last_ok": 1798366568,
+   "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "checker",
- "updated": 1798366139,
+ "current": null,
+ "updated": 1798366568,
  "done_today": {
   "2026-12-27": [
    "analyst/analyze",
+   "checker/check",
    "creator/create",
    "designer/design",
    "ops/check",
