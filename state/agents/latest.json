@@ -94,13 +94,13 @@
   "new_proposals": 1
  },
  "worker": {
-  "summary": "nothing new approved · 0 waiting for your OK",
+  "summary": "closed 1 old or duplicate · 2 waiting for your OK",
   "applied": [],
   "handed_to_claude": [],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798309789,
+  "at": 1798366663,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

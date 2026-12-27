@@ -337,5 +337,16 @@
   "at": 1798366568,
   "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
   "new_proposals": 0
+ },
+ "worker": {
+  "summary": "closed 1 old or duplicate · 2 waiting for your OK",
+  "applied": [],
+  "handed_to_claude": [],
+  "rejected": [],
+  "agent": "worker",
+  "job": "apply",
+  "at": 1798366663,
+  "task": "Apply what the owner approved.",
+  "new_proposals": 0
  }
 }

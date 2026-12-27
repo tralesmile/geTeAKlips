@@ -1786,5 +1786,17 @@
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
+ },
+ {
+  "at": 1798366663,
+  "agent": "worker",
+  "kind": "done",
+  "text": "closed 1 old or duplicate suggestion(s)"
+ },
+ {
+  "at": 1798366663,
+  "agent": "worker",
+  "kind": "done",
+  "text": "closed 1 old or duplicate · 2 waiting for your OK"
  }
 ]

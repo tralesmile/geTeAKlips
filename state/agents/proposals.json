@@ -574,11 +574,13 @@
     "gta"
    ]
   },
-  "status": "pending",
+  "status": "outdated",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Consistent with Ljatif queue restock requirements."
-  }
+  },
+  "done_at": 1798366663,
+  "result": "already done: Ljatif queue target is already set to 10 in studio.json."
  }
 ]
