@@ -1794,9 +1794,9 @@
   "text": "apply: Apply what the owner approved."
  },
  {
-  "at": 1798391525,
+  "at": 1798391544,
   "agent": "worker",
-  "kind": "done",
-  "text": "nothing new approved · 1 waiting for your OK"
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
