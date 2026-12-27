@@ -4,11 +4,11 @@ Instagram stops recommending accounts that mostly repost other people's videos w
 ("This content may not be original to you": plavimikimaus, carczarr). What counts as original is our own humour,
 commentary and voiceover on top. So the Instagram copy of a clip gets a funny Serbian commentator:
 
-  1. a 1-2 s voice hook at the start + our meme text at the top for the whole clip;
-  2. short jabs only in the natural pauses (Whisper finds where nobody talks), never over the streamer;
-  3. the funniest second (Gemini watches and hears the clip) is left completely clean: no voice around it;
-  4. while our voice talks the original sound only drops to ~45 %, then comes straight back;
-  5. the last frame freezes ~2.8 s with a verdict card + a question for the comments.
+  1. the first frame is held ~2 s while the commentator says the hook; our meme text stays on top all clip;
+  2. "pause and comment": at 1-2 sentence ends (Whisper word timings) the picture freezes ~2 s for a short jab,
+     then the clip goes on; nobody is ever talked over and no second of the original is cut;
+  3. the funniest second (Gemini watches and hears the clip) is never paused or commented near;
+  4. the last frame freezes ~2.8 s with a verdict card + a question for the comments.
 The whole video and all of its sound stay. TikTok keeps the normal version, so Instagram never gets the same file.
 
   python -m clipper.commentary samples      # 2 samples from the queue -> release "samples" (komentar_N.mp4)
@@ -48,8 +48,8 @@ Najsmešniji trenutak je u {punch:.1f}s — tu NE pričaš, pustiš original.
 
 Napiši komentar koji dodaje NAŠ humor (mišljenje, poređenje, balkanska referenca), ne opisuje ono što se vidi:
 - intro: glasovni hook za prve 1-2 sekunde, najviše {intro_w} reči (npr. "Pazi šta radi kad misli da ga niko ne gleda").
-- jabs: kratke dosetke za pauze, za svaku datu pauzu najviše dati broj reči; slobodno izostavi pauzu ("" ).
-  Pauze: {gaps}
+- jabs: na datim mestima slika STANE i ti ubaciš kratku dosetku (najviše 6 reči) na ono što je upravo rečeno:
+  {gaps}
 - verdict: presuda na kraju, najviše 8 reči (npr. "Genije 1 : Igrica 0"), i question: pitanje za komentare,
   najviše 8 reči (npr. "Ko je kriv, on ili igrica?").
 - top: tekst na vrhu ekrana kroz ceo klip, mem stil, najviše 7 reči (npr. "Kad kažeš mami da si zaradio").
@@ -66,28 +66,38 @@ funny 1-10 (da li dodaje pravi humor, a ne opisuje sliku?), serbian 1-10 (prirod
 Odgovori SAMO JSON: {{"funny": 0, "serbian": 0, "problems": "šta popraviti"}}"""
 
 
-def pauses(clip, total, punch):
-    """Gaps of 0.9 s+ where nobody talks (Whisper words), away from the punchline and the first 2 s."""
+def points(clip, total, punch):
+    """Where to pause for a jab: sentence ends (a word followed by a 0.25 s+ gap, best after . ? !), 2 s+ from
+    the start/end, 2.5 s+ from the punchline, 4 s+ apart. Returns [(time, what was just said)], 1 for short clips."""
     from .analyze import load_audio_16k, whisper_model
     segs, _ = whisper_model("base").transcribe(load_audio_16k(str(clip)), vad_filter=True, word_timestamps=True)
-    words = [(w.start, w.end) for s in segs for w in (s.words or [])]
-    edges = [(0.0, 0.0)] + words + [(total, total)]
+    words = [w for s in segs for w in (s.words or [])]
+    cands = []
+    for i, w in enumerate(words):
+        nxt = words[i + 1].start if i + 1 < len(words) else total
+        t = w.end + 0.05
+        if nxt - w.end < 0.25 or t < 3 or t > total - 2.5:
+            continue
+        if punch is not None and abs(t - punch) < 2.5:
+            continue
+        said = " ".join(x.word.strip() for x in words[max(0, i - 12): i + 1])
+        score = (2 if w.word.strip()[-1:] in ".?!" else 0) + min(nxt - w.end, 1.0)
+        cands.append((score, round(t, 2), said))
+    want = 2 if total >= 20 else 1
     out = []
-    for (_, a), (b, _) in zip(edges, edges[1:]):
-        a, b = a + 0.15, b - 0.15
-        if b - a < 0.9 or a < 2.2:
-            continue
-        if punch is not None and a < punch + 1.6 and b > punch - 1.2:     # keep the punchline clean
-            continue
-        out.append((round(a, 2), round(min(b, a + 3.0), 2)))
-    return out[:5]
+    for score, t, said in sorted(cands, reverse=True):
+        if all(abs(t - o[0]) >= 4 for o in out):
+            out.append((t, said))
+        if len(out) == want:
+            break
+    return sorted(out)
 
 
 def write(cfg, what, scene, gaps):
     story, people = scene.get("what_happens", ""), scene.get("people", "")
     punch = float(scene.get("punch_t") or 0)
-    gap_text = "; ".join(f"{i}: {a:.1f}-{b:.1f}s, max {max(2, int((b - a) * WPS))} reči" for i, (a, b) in enumerate(gaps)) \
-        or "(nema pauza: samo intro i presuda)"
+    gap_text = "; ".join(f"{i}: u {t:.1f}s, upravo rečeno: \"{said}\"" for i, (t, said) in enumerate(gaps)) \
+        or "(nema mesta: jabs prazan, samo intro i presuda)"
     best, notes = None, ""
     for attempt in range(3):
         c = ask(cfg, WRITE.format(what=what, story=story, people=people, punch=punch, intro_w=5, gaps=gap_text)
@@ -139,44 +149,78 @@ def esc(t):
     return str(t).replace("\\", "").replace("{", "(").replace("}", ")").replace("\n", " ")
 
 
-def render(clip, total, c, lines, out, folder):
-    end = total + TAIL
+def render(clip, total, c, plan, out, folder):
+    """plan: [(source_time, freeze_seconds, kind, text, voice_file, tempo)] for intro (t=0), jabs and verdict (t=end).
+    Builds: freeze / play / freeze / play ... with the voice in each freeze."""
+    freezes = sorted(plan, key=lambda p: (p[0], p[2] != "intro"))
+    pieces, cur = [], 0.0
+    for t, d, kind, _, _, _ in freezes:
+        t = min(t, total)
+        if t > cur:
+            pieces.append(("play", cur, t))
+            cur = t
+        pieces.append(("freeze", min(t, total - 0.05), d, kind))
+    if cur < total:
+        pieces.insert(len(pieces) - 1 if freezes and freezes[-1][2] == "verdict" else len(pieces), ("play", cur, total))
+    n = len(pieces)
+    f = [f"[0:v]split={n}" + "".join(f"[sv{k}]" for k in range(n)),
+         f"[0:a]aresample=44100,aformat=channel_layouts=stereo,asplit={n}" + "".join(f"[sa{k}]" for k in range(n))]
+    timeline, at, events, voices = [], 0.0, [], []
+    for k, p in enumerate(pieces):
+        if p[0] == "play":
+            _, a, b = p
+            f.append(f"[sv{k}]trim=start={a:.3f}:end={b:.3f},setpts=PTS-STARTPTS[v{k}]")
+            f.append(f"[sa{k}]atrim=start={a:.3f}:end={b:.3f},asetpts=PTS-STARTPTS[a{k}]")
+            at += b - a
+        else:
+            _, t, d, kind = p
+            f.append(f"[sv{k}]trim=start={t:.3f}:duration=0.04,setpts=PTS-STARTPTS,"
+                     f"tpad=stop_mode=clone:stop_duration={d:.3f},trim=duration={d:.3f}[v{k}]")
+            f.append(f"[sa{k}]atrim=duration=0.01,asetpts=PTS-STARTPTS,apad=whole_dur={d:.3f}[a{k}]")
+            src = next(x for x in freezes if x[2] == kind and abs(min(x[0], total - 0.05) - t) < 0.06)
+            voices.append((at + 0.15, src[4], src[5]))
+            events.append((at, d, kind, src[3]))
+            at += d
+    f.append("".join(f"[v{k}][a{k}]" for k in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac]")
+    end = at
     head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
             "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, "
             "Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, "
             "MarginR, MarginV, Encoding\n"
             f"Style: Top,{FONT},50,&H00101010,&H00101010,&H0000E1FF,&H0000E1FF,0,0,0,0,100,100,0,0,3,14,0,8,60,60,0,1\n"
-            f"Style: Mic,{FONT},40,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,3,10,0,8,60,60,0,1\n"
+            f"Style: Jab,{FONT},64,&H00101010,&H00101010,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,18,0,5,70,70,0,1\n"
             f"Style: Verdict,{FONT},78,&H0000E1FF,&H0000E1FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1\n"
             f"Style: Q,{FONT},54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,5,2,5,70,70,0,1\n\n"
             "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
-    ev = [f"Dialogue: 3,{ass_t(0)},{ass_t(total)},Top,,0,0,0,,{{\\pos(540,70)}}{esc(c.get('top', ''))}"]
-    for at, length, text, kind in lines:
-        if kind != "verdict":
-            ev.append(f"Dialogue: 3,{ass_t(at)},{ass_t(at + length + 0.2)},Mic,,0,0,0,,{{\\pos(540,1640)}}KOMENTATOR: {esc(text)}")
-    ev.append(f"Dialogue: 4,{ass_t(total)},{ass_t(end)},Verdict,,0,0,0,,{{\\pos(540,860)\\fad(150,0)}}{esc(c.get('verdict', ''))}")
-    ev.append(f"Dialogue: 4,{ass_t(total + 0.4)},{ass_t(end)},Q,,0,0,0,,{{\\pos(540,1060)\\fad(200,0)}}{esc(c.get('question', ''))}")
+    ev = [f"Dialogue: 3,{ass_t(0)},{ass_t(end)},Top,,0,0,0,,{{\\pos(540,70)}}{esc(c.get('top', ''))}"]
+    dark = []
+    for a, d, kind, text in events:
+        if kind == "verdict":
+            ev.append(f"Dialogue: 4,{ass_t(a)},{ass_t(a + d)},Verdict,,0,0,0,,{{\\pos(540,860)\\fad(150,0)}}"
+                      f"{esc(c.get('verdict', ''))}")
+            ev.append(f"Dialogue: 4,{ass_t(a + 0.4)},{ass_t(a + d)},Q,,0,0,0,,{{\\pos(540,1060)\\fad(200,0)}}"
+                      f"{esc(c.get('question', ''))}")
+        else:
+            ev.append(f"Dialogue: 4,{ass_t(a)},{ass_t(a + d)},Jab,,0,0,0,,{{\\pos(540,960)\\fad(100,0)}}{esc(text)}")
+        dark.append(f"between(t,{a:.2f},{a + d:.2f})")
     ass = folder / "komentar.ass"
     ass.write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
-    duck = "+".join(f"between(t,{at:.2f},{at + length:.2f})" for at, length, _, k in lines if k != "verdict") or "0"
-    cmd = ["ffmpeg", "-y", "-v", "error", "-i", clip]
-    for i, l in enumerate(lines):
-        cmd += ["-i", folder / f"k{i}.mp3"]
-    mix = [f"[0:a]aresample=44100,volume={DUCK}:enable='{duck}',apad=pad_dur={TAIL}[o]"]
-    for i, (at, length, _, _) in enumerate(lines):
-        tempo = TEMPOS.get(i, 1.0)
-        ms = int(at * 1000)
-        mix.append(f"[{i + 1}:a]{f'atempo={tempo:.3f},' if tempo > 1.01 else ''}aresample=44100,"
-                   f"adelay={ms}|{ms},volume=1.8[c{i}]")
-    mix.append("[o]" + "".join(f"[c{i}]" for i in range(len(lines))) +
-               f"amix=inputs={len(lines) + 1}:normalize=0:duration=first,alimiter=limit=0.95[a]")
-    video = (f"[0:v]tpad=stop_mode=clone:stop_duration={TAIL},"
-             f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.55:t=fill:enable='gte(t,{total:.2f})',"
+    f.append(f"[vc]drawbox=x=0:y=0:w=iw:h=ih:color=black@0.45:t=fill:enable='{'+'.join(dark) or '0'}',"
              f"subtitles=filename='{ass.resolve()}':fontsdir='{FONT_DIR}'[v]")
-    cmd += ["-filter_complex", ";".join([video] + mix), "-map", "[v]", "-map", "[a]", "-t", f"{end:.2f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
-            "-movflags", "+faststart", out]
+    cmd = ["ffmpeg", "-y", "-v", "error", "-i", clip]
+    for _, file, _ in voices:
+        cmd += ["-i", file]
+    for i, (a, _, tempo) in enumerate(voices):
+        ms = int(a * 1000)
+        f.append(f"[{i + 1}:a]{f'atempo={tempo:.3f},' if tempo > 1.01 else ''}aresample=44100,"
+                 f"aformat=channel_layouts=stereo,adelay={ms}|{ms},volume=1.8[c{i}]")
+    f.append("[ac]" + "".join(f"[c{i}]" for i in range(len(voices))) +
+             f"amix=inputs={len(voices) + 1}:normalize=0:duration=first,alimiter=limit=0.95[a]")
+    cmd += ["-filter_complex", ";".join(f), "-map", "[v]", "-map", "[a]", "-t", f"{end:.2f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
     run(cmd)
+    return events
 
 
 TEMPOS = {}
@@ -192,23 +236,20 @@ def make(clip, meta, out, cfg=None):
     scene = gemini_video(clip, LOOK.format(what=what), 1500)
     punch = scene.get("punch_t")
     punch = float(punch) if isinstance(punch, (int, float)) or str(punch).replace(".", "", 1).isdigit() else None
-    gaps = pauses(clip, total, punch)
+    gaps = points(clip, total, punch)
     c = write(cfg, what, scene, gaps)
-    TEMPOS.clear()
-    lines = []
-    plan = [(0.15, 1.9, c.get("intro"), "intro")]
     jabs = {int(j.get("gap", -1)): j.get("text") for j in c.get("jabs", []) if j.get("text")}
-    plan += [(a, b - a, jabs[i], "jab") for i, (a, b) in enumerate(gaps) if jabs.get(i)]
-    plan.append((total + 0.25, TAIL - 0.4, f"{c.get('verdict', '')}! {c.get('question', '')}", "verdict"))
-    for at, room, text, kind in plan:
+    todo = [(0.0, c.get("intro"), "intro", 2.0)]
+    todo += [(t, jabs[i], "jab", 2.0) for i, (t, _) in enumerate(gaps) if jabs.get(i)]
+    todo.append((total, f"{c.get('verdict', '')}! {c.get('question', '')}", "verdict", TAIL))
+    plan = []
+    for k, (t, text, kind, room) in enumerate(todo):
         if not text:
             continue
-        i = len(lines)
-        text, length, tempo = fit(cfg, text, room, folder / f"k{i}.mp3", kind)
-        TEMPOS[i] = tempo
-        lines.append((at, min(length, room + 0.3), text, kind))
-    render(clip, total, c, lines, out, folder)
-    c.update({"scene": scene, "gaps": gaps, "lines": [{"at": a, "len": l, "text": t, "kind": k} for a, l, t, k in lines]})
+        text, length, tempo = fit(cfg, text, room, folder / f"k{k}.mp3", kind)
+        plan.append((t, max(room if kind == "verdict" else 0, length + 0.45), kind, text, str(folder / f"k{k}.mp3"), tempo))
+    events = render(clip, total, c, plan, out, folder)
+    c.update({"scene": scene, "points": gaps, "lines": [{"at": a, "len": d, "kind": k, "text": t} for a, d, k, t in events]})
     return c
 
 
