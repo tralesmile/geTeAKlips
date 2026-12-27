@@ -606,7 +606,7 @@ def draw(cfg, s, folder, reuse=None):
     if make in ("cartoon", "pictures"):       # quotation marks look like mistakes in word-by-word subtitles
         s = dict(s, scenes=[dict(x, text=no_quotes(x["text"])) for x in s["scenes"]])
         return toons.render(cfg, s, lang, "toon" if make == "cartoon" else "photo", "", folder, reuse,
-                            int((cfg.get("create") or {}).get("pictures_per_video", 6)))
+                            int((cfg.get("create") or {}).get("pictures_per_video", 8)))
     if make == "story":
         return formats.render_story(no_quotes(s["story"]), s.get("title", ""), lang, "", folder), {}
     if make == "quiz":
@@ -1157,6 +1157,8 @@ Language of hook, title and caption: {lang}.
 
 Change only what he asks for. Rules: 6 to 90 seconds long; cut at the edge of a sentence; hook max 7 words; honest texts;
 Serbian in latinica. If something can't be done with this footage or these settings, do the closest thing and say so.
+Meaning of "layout": "wide" = the WHOLE picture is visible, blurred edges above and below; "full" = the picture fills the screen and its
+sides are cut off; "auto" = face on top and game below, or it follows the person.
 Return ONLY JSON with the fields that change (leave out the rest):
 {{"in": seconds, "out": seconds, "hook": "", "title": "", "caption": "", "captions": "karaoke|classic|off", "layout": "auto|full|wide",
  "voice": true/false (our commentator), "voice_wish": "what the commentator should do differently",

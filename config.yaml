@@ -530,7 +530,7 @@ reality:
 # Nothing here posts by itself: only what he taps Post or Schedule on goes out.
 create:
   keep_days: 21              # preview files are deleted after this (posted videos stay online of course)
-  pictures_per_video: 6      # AI pictures in one cartoon / picture story made here
+  pictures_per_video: 8      # AI pictures in one cartoon / picture story made here (every scene its own)
   part_minutes: 90           # of a long stream, this much is searched for moments (newest part if no time is given)
   # Real accounts = "<Upload-Post user>/<platform>". lang + about help the AI choose; every other fact
   # (connected, paused, posting hours) comes from posting.profiles.
