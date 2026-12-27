@@ -51,14 +51,14 @@
    "last_ok": 1798363093
   },
   "designer": {
-   "runs": 6,
-   "state": "working",
+   "runs": 7,
+   "state": "done",
    "task": "Inspect upcoming Mire and Ljatif clip thumbnails to ensure facial expressions are visible and text banners stay clear of game HUD elements.",
    "job": "design",
    "started_at": 1798363095,
-   "finished_at": 1798276430,
-   "summary": "Inspected 4 thumbnails: Delić and reality banners sit clear of webcams at the top, but Dom lacks a top hook and Kai frame misses the streamer's reaction.",
-   "last_ok": 1798276430
+   "finished_at": 1798363133,
+   "summary": "Inspected 4 thumbnails: facial expressions are clearly visible in top webcams and text banners stay clear of bottom game HUDs, though clip 3 is missing the top hook banner overlay.",
+   "last_ok": 1798363133
   },
   "worker": {
    "runs": 18,
@@ -109,12 +109,13 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "designer",
- "updated": 1798363095,
+ "current": null,
+ "updated": 1798363133,
  "done_today": {
   "2026-12-27": [
    "analyst/analyze",
    "creator/create",
+   "designer/design",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"

@@ -239,5 +239,78 @@
   "at": 1798363093,
   "task": "Write 3 Serbian latinica hooks for new Mire and Ljatif drama moments ready to edit for balkan2 and gta TikTok.",
   "new_proposals": 1
+ },
+ "designer": {
+  "summary": "Inspected 4 thumbnails: facial expressions are clearly visible in top webcams and text banners stay clear of bottom game HUDs, though clip 3 is missing the top hook banner overlay.",
+  "reviews": [
+   {
+    "n": 1,
+    "clip": "20261227021515_01_genije_01a2b37f-2d10-7f13-9118-b72941a50338_0.mp4",
+    "score": 8,
+    "thumb": "Webcam and face expression clearly visible; top hook banner is bold and clear of HUD elements.",
+    "better_hook": "Zašto je Genije napao Nugata pred svima?"
+   },
+   {
+    "n": 2,
+    "clip": "20261227005812_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_4685.mp4",
+    "score": 7,
+    "thumb": "Tutz webcam clear at top; text banner sits between webcam and tunnel view without touching bottom bike HUD.",
+    "better_hook": "Tutz odlepio na lajvu zbog provokacija"
+   },
+   {
+    "n": 3,
+    "clip": "20261226223006_04_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+    "score": 6,
+    "thumb": "Face expression clear in webcam, but top white hook banner overlay is missing; keep bottom tag clear of WoW damage meter.",
+    "better_hook": "Baka Prase podivljao zbog ovog priznanja"
+   },
+   {
+    "n": 4,
+    "clip": "20261226204527_00_reality_7723614562288782625_60.mp4",
+    "score": 7,
+    "thumb": "Facial expression clear on stage set; hook banner positioned cleanly in upper middle frame.",
+    "better_hook": "Niko u studiju nije očekivao ovakav ispad"
+   }
+  ],
+  "style_rules": [
+   "Place hook text banners in upper third under webcam feed without masking streamer face",
+   "Keep lower streamer tags raised above bottom game HUD elements like WoW damage meters and bike speedometers",
+   "Use punchy action hooks with named conflict rather than passive questions"
+  ],
+  "looked_at": [
+   {
+    "n": 1,
+    "clip": "20261227021515_01_genije_01a2b37f-2d10-7f13-9118-b72941a50338_0.mp4",
+    "streamer": "genije",
+    "hook": "Genije brutalno isprozivao Nugata",
+    "caption": "Genije bez dlake na jeziku isprozivao Nugata zbog igranja Robloxa i retkog strimovanja GTA. Ko je ovde u pravu?"
+   },
+   {
+    "n": 2,
+    "clip": "20261227005812_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_4685.mp4",
+    "streamer": "tutz",
+    "hook": "Kako je Tutz reagovao na ove prozivke?",
+    "caption": "Tutz je totalno izgubio živce tokom igranja i napravio haos u lajvu. Koja je vama bila najjača reakcija? #tutz #roblox #smesno"
+   },
+   {
+    "n": 3,
+    "clip": "20261226223006_04_bakaprase_01a280b4-1800-7494-b4ca-4cae7519f42c_25793.mp4",
+    "streamer": "bakaprase",
+    "hook": "Zašto je Baka počeo da viče?",
+    "caption": "Baka Prase je burno reagovao u lajvu nakon neočekivanog priznanja i počeo da viče na sav glas. Šta vi kažete na ovu reakciju?"
+   },
+   {
+    "n": 4,
+    "clip": "20261226204527_00_reality_7723614562288782625_60.mp4",
+    "streamer": "reality",
+    "hook": "Ovo je bilo baš neprijatno gledati",
+    "caption": "Neki trenuci u emisiji izazovu čist transfer blama. Kako biste vi reagovali na ovu situaciju?"
+   }
+  ],
+  "agent": "designer",
+  "job": "design",
+  "at": 1798363133,
+  "task": "Inspect upcoming Mire and Ljatif clip thumbnails to ensure facial expressions are visible and text banners stay clear of game HUD elements.",
+  "new_proposals": 0
  }
 }
