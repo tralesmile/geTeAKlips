@@ -4,16 +4,6 @@
       "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
       "streamer": "genije",
       "window": [
-        59637,
-        65037
-      ],
-      "result": "error:download came back empty after retries",
-      "at": "2026-12-07 16:44"
-    },
-    {
-      "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
-      "streamer": "genije",
-      "window": [
         54237,
         59637
       ],
@@ -1999,6 +1989,16 @@
       ],
       "result": "ok:2",
       "at": "2026-12-27 17:53"
+    },
+    {
+      "id": "01a2b7fe-19c8-79eb-93c1-6c501c0c8131",
+      "streamer": "mireoriginal",
+      "window": [
+        6761,
+        12161
+      ],
+      "result": "ok:2",
+      "at": "2026-12-27 18:40"
     }
   ],
   "progress": {
@@ -2130,7 +2130,8 @@
     "01a2b37f-2d10-7f13-9118-b72941a50338": 15912.0,
     "01a2b462-8830-7df7-b223-fb296aaea973": 3976.0,
     "01a2b49b-5340-7d1c-8025-d208f90d7d7a": 9070.0,
-    "01a2b484-c5d0-79d1-8254-f66629f6180a": 12067.0
+    "01a2b484-c5d0-79d1-8254-f66629f6180a": 12067.0,
+    "01a2b7fe-19c8-79eb-93c1-6c501c0c8131": 12161.0
   },
   "moments_done": [
     "tw:4107031754",
