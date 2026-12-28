@@ -1,5 +1,5 @@
 {
- "updated": 1798493344,
+ "updated": 1798497072,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -45,34 +45,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261227095634_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227095634_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227095634_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
-   "made_at": 1798365981,
-   "hook": "Delić otkrio traumu od Marka Jacka",
-   "title": "Delić otkrio kako mu je Marko Jack ispio mozak",
-   "caption": "Delić priznao koliko ga je Marko Jack psihički iscrpeo za samo pola sata u kafiću. Ko vas ovako umori pričom?",
-   "layout": "split",
-   "duration": null,
-   "said": "Meni, toliko ispio mozak, da sam ja sutradan, ceo dan, ležao. I ono, oporavljao se. Znači, kao da sam istrčao maraton. Znači, kao da sam sa 115 kila istrčao, ono i ne pola nego maraton. Toliko me lik istroče, znači, zovu me ljudi, aj na piće, ne idem nigde, nigde, ne zovite me, ne javljam se, vlogmas nula.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "poravljao → oporavljao",
-     "istračo → istrčao",
-     "kile → kila",
-     "istračo, → istrčao",
-     "polo → pola"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261227102004_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_6667.mp4",
@@ -325,28 +297,6 @@
     "examples": [
      "razbožali → razbžali"
     ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227222811_00_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_00_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_00_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "made_at": 1798410857,
-   "hook": "Dom roasts video call guest so hard",
-   "title": "Dom Roasts Video Call Guest Beyond Belief",
-   "caption": "Dom roasts a guest on live video call in the funniest way possible. Who expected that comparison?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Bro, somewhere over the rainbow, bro, looking ass monster. Not you, bro, I'm playing Roblox. Hey, baby certified, who you talking to, bro? Alright, that's what the fuck I thought.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
     "rejected": null
    }
   },
@@ -940,6 +890,28 @@
      "družen → druženje",
      "preklivno → preliveno"
     ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261228222356_00_kaicenat_clip840403816_0.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228222356_00_kaicenat_clip840403816_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228222356_00_kaicenat_clip840403816_0.mp4",
+   "made_at": 1798496921,
+   "hook": "Why was Kai Cenat so shocked",
+   "title": "Kai Cenat Secret Santa Shopping Got Serious Real Quick",
+   "caption": "Kai Cenat has a crazy reaction while chain shopping for Secret Santa. Would you wear this jewelry or pass?",
+   "layout": "gameplay",
+   "duration": null,
+   "said": "Let me see. Come on now, chat. God damn.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
     "rejected": null
    }
   }
