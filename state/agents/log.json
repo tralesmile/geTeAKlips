@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797844150,
-  "agent": "ops",
-  "kind": "start",
-  "text": "check: Fix the AI quota failure by adding a second free Gemini key and resolve the empty carczarr_baka slot."
- },
- {
   "at": 1797844163,
   "agent": "ops",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "Ljatif drama clips beat TikTok slot medians with 944 average views, but Kick download errors and empty queue buffers need immediate approval."
+ },
+ {
+  "at": 1798456513,
+  "agent": "reporter",
+  "kind": "start",
+  "text": "weekly: Write last week's report."
  }
 ]
