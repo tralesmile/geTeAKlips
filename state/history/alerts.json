@@ -88,5 +88,47 @@
   "at": 1798329943,
   "key": "low:biciklom_crtaci",
   "text": "🪫 biciklom_crtaci: only 2 clip(s) waiting, the queue is almost empty"
+ },
+ {
+  "date": "2026-12-28",
+  "at": 1798417204,
+  "key": "drop:default/tiktok",
+  "text": "📉 carczarr TikTok: median views fell from 769 to 353"
+ },
+ {
+  "date": "2026-12-28",
+  "at": 1798417204,
+  "key": "drop:gta/tiktok",
+  "text": "📉 @marlog2 TikTok: median views fell from 751 to 219"
+ },
+ {
+  "date": "2026-12-28",
+  "at": 1798417204,
+  "key": "drop:tips/youtube",
+  "text": "📉 Reality YouTube: median views fell from 325 to 141"
+ },
+ {
+  "date": "2026-12-28",
+  "at": 1798417204,
+  "key": "drop:tips/tiktok",
+  "text": "📉 MaliGangster TikTok: median views fell from 625 to 271"
+ },
+ {
+  "date": "2026-12-28",
+  "at": 1798417204,
+  "key": "low:kai",
+  "text": "🪫 kai: only 2 clip(s) waiting, the queue is almost empty"
+ },
+ {
+  "date": "2026-12-28",
+  "at": 1798417204,
+  "key": "low:yugo_reality",
+  "text": "🪫 yugo_reality: only 3 clip(s) waiting, the queue is almost empty"
+ },
+ {
+  "date": "2026-12-28",
+  "at": 1798417204,
+  "key": "low:biciklom_crtaci",
+  "text": "🪫 biciklom_crtaci: only 1 clip(s) waiting, the queue is almost empty"
  }
 ]
