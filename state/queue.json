@@ -1,5 +1,5 @@
 {
- "updated": 1798497072,
+ "updated": 1798499403,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -43,115 +43,6 @@
    "caption": "Bosanac sašio Šabana nasred emisije! Kakav majstor! 🎤🔥 #yugoslovenko #bosanac #sabansaulic #muzika",
    "layout": "irl",
    "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261227102004_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_6667.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227102004_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_6667.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227102004_00_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_6667.mp4",
-   "made_at": 1798367264,
-   "hook": "Ljatif molio za život pa dobio pare",
-   "title": "Ljatif molio za život pa ostao u šoku",
-   "caption": "Ljatif je molio protivnika da ga ne ubije, a onda je usledio šok kada je video lovu! Da li biste ga poštedeli?",
-   "layout": "split",
-   "duration": null,
-   "said": "don't even have a gun bro. Tako bro, tako je, tako Tako, tako bro, tako. Oh, so much money bro! Holy shit man! Thank you! I love you. Thank you brother, thank you.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "me, → je,"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227102004_01_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_6667.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227102004_01_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_6667.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227102004_01_ljatif_01a2b484-c5d0-79d1-8254-f66629f6180a_6667.mp4",
-   "made_at": 1798367484,
-   "hook": "Da li je Ljatif stvarno sve upropastio?",
-   "title": "Ljatif besan na hejtere zbog Vlogmasa",
-   "caption": "Ljatif pobesneo zbog komentara da je uništio ceo Vlogmas pa se obratio hejterima na lajvu! Ko je ovde u pravu?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Sad mi napišite za jednu epizodu, sve si zajebao. Nisam sve zajebao, zajebao sam jednu epizodu. Ljatif, podrška za tebe je strasno gore, kameru gore i samo napred. Hvala ti Miloše, ljubite, brat. Hvala puno, brate. Vratite laj...",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "strnoj → strasno"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227103556_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_0.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227103556_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227103556_00_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_0.mp4",
-   "made_at": 1798367936,
-   "hook": "Tutz brutalno odgovorio na prozivku",
-   "title": "Tutz brutalno odgovorio hejteru na streamu",
-   "caption": "Tutz objasnio hejterima u chatu kako stvari stoje sa zaradom i gledanošću. Da li se slažete sa njim?",
-   "layout": "split",
-   "duration": null,
-   "said": "To što se vi sladite kad neko ima manje gledalca nego pre što je imao, to je vaš obraz i vaš problem, tako da ono. Ja ne verujem i ne opterećujem, jer ja sa mojih 16 gledalca zaradim mnogo više nego što ti roditelji zarade za šest meseci.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "se → ne"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227103556_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_0.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227103556_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227103556_01_tutz_01a2a2f7-1700-77e6-a17f-ee6de8c81c26_0.mp4",
-   "made_at": 1798368101,
-   "hook": "Zašto su iznervirali Tutza na streamu",
-   "title": "Tutz burno reagovao na prozivku iz chata",
-   "caption": "Tutz bez dlake na jeziku odgovorio gledaocu koji ga je pitao šta radi u svojim dvadesetim godinama. Šta vi mislite o ovome?",
-   "layout": "split",
-   "duration": null,
-   "said": "Au, brate, šta ti radiš za dvadeset i nešto godina? Radim šta se meni radi u životu. To problem neki. Imaš problem neki sa tim, ne kapiram.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227110859_r_reality_7722830171870432545_53.mp4",
-   "streamer": "reality",
-   "thumb": null,
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227110859_r_reality_7722830171870432545_53.mp4",
-   "made_at": 1798369741,
-   "hook": "Pesma koja pogađa pravo u srce",
-   "title": "Pesma koja pogađa pravo u dušu #shorts",
-   "caption": "Ovi emotivni stihovi podsećaju na prave vrednosti i mir u domu. Koja pesma u vama uvek probudi najjače emocije?",
-   "layout": "reality",
-   "duration": 53,
    "said": null,
    "check": null
   },
