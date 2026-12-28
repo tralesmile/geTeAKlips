@@ -1,5 +1,5 @@
 {
- "updated": 1798471455,
+ "updated": 1798474322,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -313,21 +313,6 @@
     "examples": [],
     "rejected": null
    }
-  },
-  {
-   "name": "20261227170351_00_reality_7723935938321304865_55.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227170351_00_reality_7723935938321304865_55.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227170351_00_reality_7723935938321304865_55.mp4",
-   "made_at": 1798391031,
-   "hook": "Farija rasplakala Seku u emisiji",
-   "title": "Farija rasplakala Seku! Emotivan trenutak u IDJ Show-u",
-   "caption": "Emotivan trenutak u IDJ Show-u koji nikoga nije ostavio ravnodušnim. Da li vas ovakve scene lako dotaknu?",
-   "layout": "reality",
-   "duration": 55,
-   "said": null,
-   "check": null
   },
   {
    "name": "20261227174100_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.mp4",
@@ -876,32 +861,6 @@
     "examples": [
      "udal → udario",
      "iz → izpod"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228012402_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228012402_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228012402_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "made_at": 1798421253,
-   "hook": "Šta je ovo Baka Prase uradio u lajvu?",
-   "title": "Baka Prase izgoreo od besa i napravio haos u prenosu",
-   "caption": "Baka Prase izgubio živce totalno i napravio totalni haos u lajvu sa ekipom. Šta mislite o ovome? #bakaprase #srbija #vibe",
-   "layout": "split",
-   "duration": null,
-   "said": "Buras, da odeš da ti jebemo majku i da se vrati za četiri sata kad je sva isprska najbolje naopako. Super mulja, brat. znam je, što je prskanje. Sve je lepo.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "naopet. → naopako.",
-     "Sper → Super",
-     "mulje, → mulja,"
     ],
     "rejected": null
    }

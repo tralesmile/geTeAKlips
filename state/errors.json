@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797166448,
-  "source": "clips/ljatif",
-  "message": "stream part: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
-  "run": "49107781689"
- },
- {
   "at": 1797166898,
   "source": "ai",
   "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
@@ -1799,5 +1793,11 @@
   "source": "clips/zile",
   "message": "could not list videos: command failed (1): yt-dlp\nERROR: [kick:videos] zile: Unable to download JSON metadata: HTTPSConnectionPool(host='kick.com', port=443): Read timed out. (read timeout=30.0) (caused by TransportError(\"HTTPSConnectionPool(host='kick.com', port=443): Read timed out. (read timeout=30.0)\"))\n",
   "run": "52181454833"
+ },
+ {
+  "at": 1798474319,
+  "source": "post/biciklom_crtaci",
+  "message": "no clip waiting for this account's slot",
+  "run": "52333367379"
  }
 ]
