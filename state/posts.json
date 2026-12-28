@@ -1,47 +1,5 @@
 [
  {
-  "name": "20261209203322_00_lacy_v2953135566_5100.mp4",
-  "request_id": "2a5e0a234d794b1e8664d349bd76983e",
-  "posted_at": 1796854303,
-  "streamer": "lacy",
-  "hook": "Lacy says prime life is retiring at 35",
-  "title": "Lacy Debates the Perfect Retirement Age on Stream",
-  "layout": "irl",
-  "source": "twitch-vod",
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261209213613_00_zile_01a2565d-2a60-7637-baba-a4a9813a9f81_31946.mp4",
-  "request_id": "da9c86c8dc0f471fabb841841e74c0bd",
-  "posted_at": 1796854358,
-  "streamer": "zile",
-  "hook": "Zile rejdan tri puta, izgubio sve",
-  "title": "Zile pri\u010da kako su ga rejdali tri puta i odnijeli sve | GTA 6",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261209191949_01_dom_01a25922-1aa8-726a-9f23-872069ec5a20_19137.mp4",
-  "request_id": "999775b0b65f4ed29655d216e17b006c",
-  "posted_at": 1796857883,
-  "streamer": "dom",
-  "hook": "Dom watches a car get sent to the ocean",
-  "title": "Dom Watches a Racer Launch Into the Ocean | GTA 6 Street Race",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261209203551_01_kaicenat_clip3714267819_8.mp4",
   "request_id": "2a482ff3df1546f5b8b3aa344a83224c",
   "posted_at": 1796904706,
@@ -8060,6 +8018,80 @@
   "made_at": 1797780448,
   "check": null,
   "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261227104957_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_0.mp4",
+  "request_id": "3dacd475b8a442418e080a538f5b8000",
+  "posted_at": 1798481450,
+  "streamer": "bakaprase",
+  "hook": "Za\u0161to Marko Jack vi\u010de u u\u017eivo strimu?",
+  "title": "Marko Jack urla na telefonu tokom poziva sa Bakom",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798369140,
+  "check": {
+   "ai": true,
+   "fixed": 6,
+   "dropped": 0
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261228073936_00_stale_01a2b8c6-a988-787c-90b6-26adf695c27c_0.mp4",
+  "request_id": "82f41a978c2f4c30a17117727aaef675",
+  "posted_at": 1798481545,
+  "streamer": "stale",
+  "hook": "Strale provalio najve\u0107u prevaru na sceni",
+  "title": "Strale bez dlake na jeziku o drami i prevarama",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798443626,
+  "check": {
+   "ai": true,
+   "fixed": 4,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798482788_toon_yugo_toons",
+  "request_id": "6e75f843778245d8b7953273fb07303e",
+  "posted_at": 1798482788,
+  "streamer": "toon",
+  "hook": "Babina pametna aplikacija napravila haos",
+  "title": "Babina pametna aplikacija napravila haos",
+  "layout": "toon",
+  "source": "prica: balkanski prazni\u010dni haos",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
   "user": "tips",
   "direct": null,
   "links": {},
