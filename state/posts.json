@@ -1,19 +1,5 @@
 [
  {
-  "name": "20261209152055_01_mireoriginal_01a23c9a-1688-702d-9ccb-76c76ad4612a_0.mp4",
-  "request_id": "f3de60b6170a460d9bef27af20316699",
-  "posted_at": 1796915523,
-  "streamer": "mireoriginal",
-  "hook": "Mire \u010duo cenu i ostao u \u0161oku",
-  "title": "Mire ostao u \u0161oku kad je \u010duo cene i brojke | Mire stream",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261210145712_00_kaicenat_v2954217358_25583.mp4",
   "request_id": "8cda7d0d19a846e19d1eba03c962cc26",
   "posted_at": 1796922711,
@@ -8147,5 +8133,31 @@
    "YouTube": "https://www.youtube.com/watch?v=OebiNyf7Vks"
   },
   "edit_style": false
+ },
+ {
+  "name": "20261228071736_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4",
+  "request_id": "f7413b75d7a242dcbcca9303aa77cf19",
+  "posted_at": 1798492243,
+  "streamer": "ljatif",
+  "hook": "Ljatif totalno pukao tokom lajva",
+  "title": "Ljatif totalno pukao tokom lajva",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798442437,
+  "check": {
+   "ai": true,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]

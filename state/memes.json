@@ -3115,6 +3115,53 @@
   "request_id": "8aed535b9d2443068fcd7074af3576e5",
   "direct": null,
   "likes": 0,
-  "views": 236
+  "views": 228
+ },
+ {
+  "format": "chat",
+  "topic": "vraćanje tuđe plastične činije",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Ko je pojeo pitu iz one plave činije?"
+   },
+   {
+    "from": "Ja",
+    "text": "Ja, što?"
+   },
+   {
+    "from": "Mama",
+    "text": "Gde je činija sad?"
+   },
+   {
+    "from": "Ja",
+    "text": "Oprana stoji na sušilici, možeš da je vratiš tetki."
+   },
+   {
+    "from": "Mama",
+    "text": "Jesi ti normalan, ne vraća se tuđa činija prazna! Sad moram u 11 uvece da mesim štrudlu samo da bih joj vratila plastiku od sto dinara."
+   },
+   {
+    "from": "Ćale",
+    "text": "Samo joj sipaj šaku oraha unutra."
+   },
+   {
+    "from": "Mama",
+    "text": "Nismo u šumi odrasli Dragane."
+   }
+  ],
+  "jokes": [],
+  "caption": "Najveći greh na Balkanu je vratiti praznu činiju. Čime vaša mama puni posuđe pre vraćanja? 😂",
+  "comment": "Šta se vraća u tuđoj posudi? 🅰️ Kolači 🅱️ Voće/orasi",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798492821,
+  "request_id": "8170c50eb1a44c25902bf8592e35bcc5",
+  "direct": null
  }
 ]

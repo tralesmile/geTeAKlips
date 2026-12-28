@@ -1,5 +1,5 @@
 {
- "updated": 1798488730,
+ "updated": 1798492824,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -753,28 +753,6 @@
    }
   },
   {
-   "name": "20261228071736_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228071736_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228071736_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4",
-   "made_at": 1798442437,
-   "hook": "Ljatif totalno pukao tokom lajva",
-   "title": "Ljatif totalno pukao tokom lajva",
-   "caption": "Ljatif izgubio živce usred lajva i totalno pukao. Da li biste vi ovo izdržali? #ljatif #lajv #balkan",
-   "layout": "split",
-   "duration": null,
-   "said": "O, rukvaš. Stigo sam, stigo sam, stigo sam, stigo sam.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261228073244_01_zile_01a2b852-2180-7511-92dc-998586891f51_37475.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228073244_01_zile_01a2b852-2180-7511-92dc-998586891f51_37475.jpg",
@@ -927,6 +905,62 @@
     "examples": [
      "stijena, → stena",
      "razvijena. → razbijena"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261228202639_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228202639_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228202639_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+   "made_at": 1798489816,
+   "hook": "Delić pobesneo zbog ovog odgovora",
+   "title": "Delić poludeo zbog odgovora u kvizu Dokle",
+   "caption": "Delić i ekipa igraju kviz Dokle i nastaje totalni haos zbog jednog mesta u Srbiji. Ko je ovde u pravu?",
+   "layout": "split",
+   "duration": null,
+   "said": "Jebem ti sve, ja ću sam sebi da igram, boli me, kurac. A nemoj sam sebi, nije bitno... Nisi mi lepo upisao, brate. A, ne, ove isto ti dobijaš podjednako i kontaš. Evo, odžaci, to je to, Odžaci. Odžaci, Odžaci je napisalo. Dobra, ide. A o, to je to.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "kurec. → kurac",
+     "pojenako → podjednako",
+     "kontaž. → kontaš",
+     "odaci. → Odžaci",
+     "Odaci, → Odžaci",
+     "odaci → Odžaci"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261228202639_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228202639_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228202639_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+   "made_at": 1798490286,
+   "hook": "Zašto je Delić ovoliko pukao?",
+   "title": "Delić izgubio živce u kvizu Dokle",
+   "caption": "Delić se posvađao sa ekipom tokom kviza Dokle dok su pogađali vitamine. Da li ste vi znali tačan odgovor?",
+   "layout": "split",
+   "duration": null,
+   "said": "Piti kurac. Piti ne daješ. Znači vitamin ili mineral. Mrš kurac. Tu tu. Ajmo još jedan dan, ajmo još jedan dan. Ja te ubio Delić. Al da, ti si druženje sto što. Nije odigrano bre, alo, nije odigrano. Ti si imao preliveno s jednom pitanju. Ne, ne, odigrano.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "mineralis. → mineral",
+     "Mršu → Mrš",
+     "družen → druženje",
+     "preklivno → preliveno"
     ],
     "rejected": null
    }
