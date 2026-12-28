@@ -384,13 +384,15 @@
   "new_proposals": 0
  },
  "worker": {
-  "summary": "nothing new approved · 6 waiting for your OK",
+  "summary": "handed to Claude 1: Update yt-dlp and add resilient Kick metadata fetcher · 4 waiting for your OK",
   "applied": [],
-  "handed_to_claude": [],
+  "handed_to_claude": [
+   "Update yt-dlp and add resilient Kick metadata fetcher"
+  ],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798452959,
+  "at": 1798480892,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

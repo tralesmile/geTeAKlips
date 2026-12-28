@@ -690,12 +690,13 @@
   "why": "87k views in 30 days but only 14 subscribers (+10/week). From 1 Feb 2027 YouTube ad money needs 20M Shorts views/90 days (double), out of reach for now; the 500-subscriber tier (memberships, Super Thanks) is unchanged and is the realistic first goal. Add one short line 'Subscribe for daily Kai' to Kai Short titles/descriptions or a pinned comment (caption change = your OK).",
   "patch": null,
   "measure": null,
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Proposal to add subscribe CTA in captions (MaloGaze YouTube has 87.3k 30d views but 14 subs)."
-  }
+  },
+  "done_at": 1798480892
  },
  {
   "id": "ops4492241570",
@@ -712,7 +713,7 @@
     "clips/zile"
    ]
   },
-  "status": "pending",
+  "status": "approved",
   "check": {
    "ok": true,
    "confidence": "high",
