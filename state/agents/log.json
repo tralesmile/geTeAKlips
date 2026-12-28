@@ -3,12 +3,6 @@
   "at": 1797840541,
   "agent": "orchestrator",
   "kind": "handoff",
-  "text": "→ analyst: Review the performance of Ljatif dispute hooks and check why Kai TikTok views dropped to a median of 225."
- },
- {
-  "at": 1797840541,
-  "agent": "orchestrator",
-  "kind": "handoff",
   "text": "→ researcher: Find fresh Balkan streamer drama and dispute keywords for Ljatif and Baka Prase clips."
  },
  {
@@ -1798,5 +1792,11 @@
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
+ },
+ {
+  "at": 1798452960,
+  "agent": "worker",
+  "kind": "done",
+  "text": "nothing new approved · 6 waiting for your OK"
  }
 ]
