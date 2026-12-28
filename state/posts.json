@@ -1,75 +1,5 @@
 [
  {
-  "name": "20261209141040_00_lacy_v2953135566_772.mp4",
-  "request_id": "128f1490f5384acb94b8f3a4adc07df4",
-  "posted_at": 1796832681,
-  "streamer": "lacy",
-  "hook": "Lacy reveals his top 5 streamers",
-  "title": "Lacy Reveals His Top 5 Streamers and Chat Spams W | GTA 6 Stream",
-  "layout": "irl",
-  "source": "twitch-vod",
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261209151234_00_kaicenat_clip801544029_0.mp4",
-  "request_id": "4dad07553fe8462c8dc019f42fef86d6",
-  "posted_at": 1796836331,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat shows off his crazy watch",
-  "title": "Kai Cenat Flexes His Marvel Watch Live on Stream | GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261208192059_00_ljatif_01a242d8-a500-7c68-a8ee-ab4524c4b5bb_786.mp4",
-  "request_id": "167b4eb728484d2390095e55423e2ff0",
-  "posted_at": 1796839907,
-  "streamer": "ljatif",
-  "hook": "Ljatif opet oplja\u010dkan usred strima",
-  "title": "Ljatif oplja\u010dkan usred strima, svi u \u0161oku | GTA RP",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261208192059_01_ljatif_01a242d8-a500-7c68-a8ee-ab4524c4b5bb_786.mp4",
-  "request_id": "870389639f9245c399714b1b5b6b9e8a",
-  "posted_at": 1796839997,
-  "streamer": "ljatif",
-  "hook": "Ljatif potro\u0161io 3 miliona za tren",
-  "title": "Ljatif potro\u0161io 3 miliona u jednom potezu | GTA RP",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261209161234_00_lacy_v2953135566_19331.mp4",
-  "request_id": "2b3a2815e5604f9eb1b8af2e5135c0cd",
-  "posted_at": 1796843458,
-  "streamer": "lacy",
-  "hook": "Lacy crashes again and loses it",
-  "title": "Lacy Crashes Again in GTA 6 and Can't Stop Laughing",
-  "layout": "gameplay",
-  "source": "twitch-vod",
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
   "name": "20261209121700_00_genije_01a25550-7550-7cd1-a275-baf78e0ae937_80804.mp4",
   "request_id": "9c8d82706ec843cdad496b61b703726f",
   "posted_at": 1796843509,
@@ -7956,6 +7886,129 @@
   "user": "tips",
   "direct": null,
   "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261228073244_00_zile_01a2b852-2180-7511-92dc-998586891f51_37475.mp4",
+  "request_id": "df7b63184423402f92b32c8b58d5456a",
+  "posted_at": 1798467119,
+  "streamer": "zile",
+  "hook": "Zile pukao skroz tokom napada",
+  "title": "Zile totalno poludeo tokom \u017eestokog napada u igri",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798443255,
+  "check": {
+   "ai": true,
+   "fixed": 7,
+   "dropped": 0
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261228122235_00_kaicenat_clip3432577228_0.mp4",
+  "request_id": "7b5c634900054a1191e102ae66bc9378",
+  "posted_at": 1798467168,
+  "streamer": "kaicenat",
+  "hook": "Did Kai Cenat play too much GTA",
+  "title": "Kai Cenat Realizes He Played Too Much GTA 6",
+  "layout": "wide",
+  "source": "twitch-clip",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798460914,
+  "check": {
+   "ai": true,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=ZI9O5TFkP28"
+  },
+  "edit_style": true
+ },
+ {
+  "name": "20261227231825_00_reality_7724089035018292513_54.mp4",
+  "request_id": "fbd4ebd149cb48288658ac6d8c999136",
+  "posted_at": 1798467259,
+  "streamer": "reality",
+  "hook": "Jelena Karleu\u0161a otpevala Stojinov poznati hit",
+  "title": "Jelena Karleu\u0161a otpevala Stojinov hit \u201eNe\u0161to mi...\u201d",
+  "layout": "reality",
+  "source": "viktorhrsak1",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798413505,
+  "check": null,
+  "profile": "yugo_reality",
+  "user": "tips",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=wUP-O4t_3BA"
+  },
+  "edit_style": false
+ },
+ {
+  "name": "20261220152813_7_pink_videoplayback_2317.mp4",
+  "request_id": "a8621be0dd154d1697f2cbcb64aaef54",
+  "posted_at": 1798467315,
+  "streamer": "pink",
+  "hook": "Kad ti Karleu\u0161a smisli novo umetni\u010dko ime",
+  "title": "Karleu\u0161a i \u010ciko Ne\u0161",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797780549,
+  "check": null,
+  "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261220152813_7_pink_videoplayback_2317.mp4",
+  "request_id": "f2733cf0fb3d43e8976196cdd99df618",
+  "posted_at": 1798467333,
+  "streamer": "pink",
+  "hook": "Kad ti Karleu\u0161a smisli novo umetni\u010dko ime",
+  "title": "Karleu\u0161a i \u010ciko Ne\u0161",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797780549,
+  "check": null,
+  "profile": "plavimikimaus",
+  "user": "dom",
+  "direct": null,
+  "links": {},
+  "mirror_of": "maligangster",
   "edit_style": false
  }
 ]
