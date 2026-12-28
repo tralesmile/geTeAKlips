@@ -1,5 +1,5 @@
 {
- "updated": 1798485025,
+ "updated": 1798488730,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -41,21 +41,6 @@
    "hook": "Kad Bosanac uzme mikrofon da objasni kako se peva",
    "title": "Bosanac peva Šabana",
    "caption": "Bosanac sašio Šabana nasred emisije! Kakav majstor! 🎤🔥 #yugoslovenko #bosanac #sabansaulic #muzika",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261220152606_4_pink_videoplayback_1762.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152606_4_pink_videoplayback_1762.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152606_4_pink_videoplayback_1762.mp4",
-   "made_at": 1797780400,
-   "hook": "Kad slučajno ugasiš glas rođenom kandidatu",
-   "title": "Zorica sama sebi ugasila glas",
-   "caption": "Zorica Brunclik greškom isključila taster svom kandidatu! Hit reakcija! 🤦‍♀️ neprocenjivo #yugoslovenko #zoricabrunclik",
    "layout": "irl",
    "duration": null,
    "said": null,
@@ -553,32 +538,6 @@
     "texts_fixed": [],
     "examples": [
      "rock → rockout"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227224957_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227224957_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227224957_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
-   "made_at": 1798411849,
-   "hook": "Zašto je Delić ovako poludio?",
-   "title": "Delić izgubio živce u toku partije",
-   "caption": "Delić skroz izgubio živce tokom igrice i napravio totalni haos u sobi! Da li biste vi izdržali ovo? #delic #srbija #balkan #smijesno",
-   "layout": "split",
-   "duration": null,
-   "said": "ja idem, koliko si prešao? Ja imam 353, o, užas, ja imam po 600. Ti imaš 600. da, da. Ne gubi si. Aj, teraj skrin.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "prešil? → prešao"
     ],
     "rejected": null
    }
