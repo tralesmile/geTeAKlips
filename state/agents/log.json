@@ -3,12 +3,6 @@
   "at": 1797840541,
   "agent": "orchestrator",
   "kind": "handoff",
-  "text": "→ researcher: Find fresh Balkan streamer drama and dispute keywords for Ljatif and Baka Prase clips."
- },
- {
-  "at": 1797840541,
-  "agent": "orchestrator",
-  "kind": "handoff",
   "text": "→ creator: Write high-performing dispute hooks in Serbian latinica focusing on Ljatif and Baka Prase drama."
  },
  {
@@ -1798,5 +1792,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "nothing new approved · 6 waiting for your OK"
+ },
+ {
+  "at": 1798454517,
+  "agent": "claude_director",
+  "kind": "start",
+  "text": "Daily check, fixes and approved builds"
  }
 ]
