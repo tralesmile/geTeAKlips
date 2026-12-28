@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797837929,
-  "agent": "claude_strategist",
-  "kind": "done",
-  "text": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
- },
- {
   "at": 1797840534,
   "agent": "orchestrator",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "reviewed 4 queued thumbnails for gta/streamer TikTok, adjusted banner placement to avoid covering speaker faces, and kept hooks punchy in Serbian latinica."
+ },
+ {
+  "at": 1798452534,
+  "agent": "checker",
+  "kind": "start",
+  "text": "check: Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones."
  }
 ]
