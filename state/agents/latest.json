@@ -106,11 +106,13 @@
  },
  "reporter": {
   "results": [],
-  "summary": "saved today's numbers: 13 accounts, 2,616 followers in total, queue 59; 0 alert(s) sent",
-  "alerts": [],
+  "summary": "saved today's numbers: 13 accounts, 2,621 followers in total, queue 67; 1 alert(s) sent",
+  "alerts": [
+   "📭 biciklom_crtaci: no clips waiting, its next posts will be skipped"
+  ],
   "agent": "reporter",
   "job": "snapshot",
-  "at": 1798358966,
+  "at": 1798445370,
   "task": "Save today's numbers and send alerts.",
   "new_proposals": 0
  },

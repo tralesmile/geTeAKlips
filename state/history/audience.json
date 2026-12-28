@@ -109,7 +109,7 @@
     },
     {
      "date": "2026-12-25",
-     "value": 0
+     "value": 6
     },
     {
      "date": "2026-12-26",
@@ -125,7 +125,7 @@
     }
    ]
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "default/instagram": {
   "followers": {
@@ -346,10 +346,6 @@
    "metric": "reach",
    "points": [
     {
-     "date": "2026-11-29",
-     "value": 1520.0
-    },
-    {
      "date": "2026-11-30",
      "value": 1303.0
     },
@@ -459,11 +455,15 @@
     },
     {
      "date": "2026-12-27",
-     "value": 348.0
+     "value": 398.0
+    },
+    {
+     "date": "2026-12-28",
+     "value": 0.0
     }
    ]
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "default/tiktok": {
   "timeseries": {
@@ -879,7 +879,7 @@
    "start_date": "2026-11-28",
    "end_date": "2026-12-27"
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "kai/tiktok": {
   "timeseries": {
@@ -1295,7 +1295,7 @@
    "start_date": "2026-11-28",
    "end_date": "2026-12-27"
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "kai/youtube": {
   "timeseries": {
@@ -1423,16 +1423,12 @@
     }
    ]
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "gta/instagram": {
   "timeseries": {
    "metric": "reach",
    "points": [
-    {
-     "date": "2026-11-29",
-     "value": 7.0
-    },
     {
      "date": "2026-11-30",
      "value": 5.0
@@ -1544,10 +1540,14 @@
     {
      "date": "2026-12-27",
      "value": 0.0
+    },
+    {
+     "date": "2026-12-28",
+     "value": 0.0
     }
    ]
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "gta/tiktok": {
   "timeseries": {
@@ -1963,7 +1963,7 @@
    "start_date": "2026-11-28",
    "end_date": "2026-12-27"
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "tips/tiktok": {
   "timeseries": {
@@ -2379,7 +2379,7 @@
    "start_date": "2026-11-28",
    "end_date": "2026-12-27"
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "tips/instagram": {
   "followers": {
@@ -2575,10 +2575,6 @@
    "metric": "reach",
    "points": [
     {
-     "date": "2026-11-29",
-     "value": 720.0
-    },
-    {
      "date": "2026-11-30",
      "value": 569.0
     },
@@ -2688,11 +2684,15 @@
     },
     {
      "date": "2026-12-27",
-     "value": 1095.0
+     "value": 1127.0
+    },
+    {
+     "date": "2026-12-28",
+     "value": 0.0
     }
    ]
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "tips/youtube": {
   "timeseries": {
@@ -2820,7 +2820,7 @@
     }
    ]
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "dom/tiktok": {
   "timeseries": {
@@ -3236,16 +3236,12 @@
    "start_date": "2026-11-28",
    "end_date": "2026-12-27"
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "kai/instagram": {
   "timeseries": {
    "metric": "reach",
    "points": [
-    {
-     "date": "2026-11-29",
-     "value": 0.0
-    },
     {
      "date": "2026-11-30",
      "value": 0.0
@@ -3357,10 +3353,14 @@
     {
      "date": "2026-12-27",
      "value": 218.0
+    },
+    {
+     "date": "2026-12-28",
+     "value": 0.0
     }
    ]
   },
-  "updated": 1798417200
+  "updated": 1798445365
  },
  "dom/youtube": {
   "timeseries": {
@@ -3488,6 +3488,6 @@
     }
    ]
   },
-  "updated": 1798417200
+  "updated": 1798445365
  }
 }

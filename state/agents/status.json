@@ -89,14 +89,14 @@
    "summary": "Checked: posts and agents ran on time, no errors in 24h; Ljatif queue 0, reality 4, crtaci 2 (bot restock). Built: HUD-safe gameplay hook position (des9342582110)."
   },
   "reporter": {
-   "runs": 11,
-   "state": "working",
+   "runs": 12,
+   "state": "done",
    "task": "Save today's numbers and send alerts.",
    "job": "snapshot",
    "started_at": 1798445333,
-   "finished_at": 1798358966,
-   "last_ok": 1798358966,
-   "summary": "saved today's numbers: 13 accounts, 2,616 followers in total, queue 59; 0 alert(s) sent"
+   "finished_at": 1798445370,
+   "last_ok": 1798445370,
+   "summary": "saved today's numbers: 13 accounts, 2,621 followers in total, queue 67; 1 alert(s) sent"
   },
   "checker": {
    "runs": 3,
@@ -109,22 +109,14 @@
    "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "reporter",
- "updated": 1798445333,
+ "current": null,
+ "updated": 1798445370,
  "done_today": {
-  "2026-12-27": [
-   "analyst/analyze",
-   "checker/check",
-   "creator/create",
-   "designer/design",
-   "ops/check",
-   "orchestrator/brief",
-   "orchestrator/plan",
-   "reporter/snapshot",
-   "worker/apply"
+  "2026-12-28": [
+   "reporter/snapshot"
   ]
  },
  "fails_today": {
-  "2026-12-27": {}
+  "2026-12-28": {}
  }
 }
