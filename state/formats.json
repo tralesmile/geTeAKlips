@@ -94,7 +94,7 @@
   "legenda balkanskih puteva",
   "Opel Kadet Suza"
  ],
- "toon_turn_yugo_toons": 24,
+ "toon_turn_yugo_toons": 25,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -111,7 +111,8 @@
   "zena-ne-prica",
   "perica-znak",
   "medved-punica",
-  "perica-ruke"
+  "perica-ruke",
+  "led-riba"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
