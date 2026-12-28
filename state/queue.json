@@ -1,5 +1,5 @@
 {
- "updated": 1798474322,
+ "updated": 1798479509,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -56,21 +56,6 @@
    "hook": "Kad slučajno ugasiš glas rođenom kandidatu",
    "title": "Zorica sama sebi ugasila glas",
    "caption": "Zorica Brunclik greškom isključila taster svom kandidatu! Hit reakcija! 🤦‍♀️ neprocenjivo #yugoslovenko #zoricabrunclik",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261220152642_5_pink_videoplayback_1806.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152642_5_pink_videoplayback_1806.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152642_5_pink_videoplayback_1806.mp4",
-   "made_at": 1797780448,
-   "hook": "Kad te majka obuče za nastup na TV-u",
-   "title": "Mama sašila odelo",
-   "caption": "Mama sašila odelo i svi ostali bez teksta! Stajling godine! 👔✨ #yugoslovenko #stajling #moda #porodica",
    "layout": "irl",
    "duration": null,
    "said": null,
@@ -1018,6 +1003,30 @@
      "Najži → Najjači",
      "iči. → ići",
      "resite → rešite"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261228162143_00_kaicenat_clip2333702773_1.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228162143_00_kaicenat_clip2333702773_1.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228162143_00_kaicenat_clip2333702773_1.mp4",
+   "made_at": 1798475579,
+   "hook": "What is Kai Cenat buying Agent?",
+   "title": "Kai Cenat Considers Buying Agent A Watch",
+   "caption": "Kai Cenat contemplates buying Agent an expensive watch on stream. Should Kai really get it for him?",
+   "layout": "irl",
+   "duration": null,
+   "said": "I ain't gonna lie but Agent agents don't have is a watch. I think I'ma do it, chat. I think I'ma do it. I think I'ma do it, bro. And I would expect, I would think that agent would be a watch guy. Boy, mom, what the fuck? I get to appreciate it. Thank you so much. Chat, I think I'ma do it, bro.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "what → Agent"
     ],
     "rejected": null
    }
