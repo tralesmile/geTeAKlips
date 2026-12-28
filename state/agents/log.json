@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797837911,
-  "agent": "claude_strategist",
-  "kind": "proposal",
-  "text": "1 new proposal(s) for your OK"
- },
- {
   "at": 1797837929,
   "agent": "claude_strategist",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "designer",
   "kind": "start",
   "text": "design: Check the next queued thumbnails for gta TikTok to ensure hook text banners overlay cleanly without blocking faces."
+ },
+ {
+  "at": 1798449451,
+  "agent": "designer",
+  "kind": "done",
+  "text": "reviewed 4 queued thumbnails for gta/streamer TikTok, adjusted banner placement to avoid covering speaker faces, and kept hooks punchy in Serbian latinica."
  }
 ]

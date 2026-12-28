@@ -270,5 +270,77 @@
   "at": 1798449431,
   "task": "Write 3 drama clip hooks in Serbian latinica targeting voice-chat fights between Mire and Ljatif.",
   "new_proposals": 0
+ },
+ "designer": {
+  "summary": "reviewed 4 queued thumbnails for gta/streamer TikTok, adjusted banner placement to avoid covering speaker faces, and kept hooks punchy in Serbian latinica.",
+  "reviews": [
+   {
+    "n": 1,
+    "clip": "20261228012402_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+    "score": 9,
+    "thumb": "Move hook banner slightly higher near the top border to avoid overlapping Baka's face and headset.",
+    "better_hook": "Baka Prase poludeo u lajvu i napravio haos"
+   },
+   {
+    "n": 2,
+    "clip": "20261228010937_01_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.mp4",
+    "score": 8,
+    "thumb": "Keep hook banner clear of the speaker's head in the top section.",
+    "better_hook": "Stale totalno poludeo usred lajva!"
+   },
+   {
+    "n": 3,
+    "clip": "20261228005437_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
+    "score": 8,
+    "thumb": "Ensure the upper banner box leaves Zile's short-cropped hair and face fully visible.",
+    "better_hook": "Zile načisto pukao kad je ovo video"
+   },
+   {
+    "n": 4,
+    "clip": "20261228003510_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
+    "score": 7,
+    "thumb": "Shift banner upward to avoid overlapping Ljatif's headphones and forehead.",
+    "better_hook": "Ljatif zaspao u lajvu kod Bake Prase?"
+   }
+  ],
+  "style_rules": [
+   "Keep hook text banners positioned cleanly in the top 15% of the frame so they never block streamer faces or expressions.",
+   "Use concise, high-curiosity Serbian latinica hooks as proven by top performers like gta/tiktok and carczarr_baka."
+  ],
+  "looked_at": [
+   {
+    "n": 1,
+    "clip": "20261228012402_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+    "streamer": "bakaprase",
+    "hook": "Šta je ovo Baka Prase uradio u lajvu?",
+    "caption": "Baka Prase izgubio živce totalno i napravio totalni haos u lajvu sa ekipom. Šta mislite o ovome? #bakaprase #srbija #vibe"
+   },
+   {
+    "n": 2,
+    "clip": "20261228010937_01_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.mp4",
+    "streamer": "stale",
+    "hook": "Zašto je Stale odmah morao da beži?",
+    "caption": "Stale totalno poludeo usred lajva i napravio urnebesan haos pred svima! Da li je ovo najjači momenat?"
+   },
+   {
+    "n": 3,
+    "clip": "20261228005437_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
+    "streamer": "zile",
+    "hook": "Kako je Zile reagovao na ovo?",
+    "caption": "Zile je načisto pukao i poludeo usred strima kad je video šta se dešava! Koga vi krivite ovde? #zile #zilezg #balkan #fyp"
+   },
+   {
+    "n": 4,
+    "clip": "20261228003510_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
+    "streamer": "ljatif",
+    "hook": "Kako je Ljatif zaspao na snimanju",
+    "caption": "Ljatif objašnjava šta se desilo kada je zaspao tokom snimanja sa Bakom Prase. Da li je Baka bio previše oštar prema njemu?"
+   }
+  ],
+  "agent": "designer",
+  "job": "design",
+  "at": 1798449451,
+  "task": "Check the next queued thumbnails for gta TikTok to ensure hook text banners overlay cleanly without blocking faces.",
+  "new_proposals": 0
  }
 }

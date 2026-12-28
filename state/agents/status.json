@@ -51,14 +51,14 @@
    "last_ok": 1798449431
   },
   "designer": {
-   "runs": 7,
-   "state": "working",
+   "runs": 8,
+   "state": "done",
    "task": "Check the next queued thumbnails for gta TikTok to ensure hook text banners overlay cleanly without blocking faces.",
    "job": "design",
    "started_at": 1798449433,
-   "finished_at": 1798363133,
-   "summary": "Inspected 4 thumbnails: facial expressions are clearly visible in top webcams and text banners stay clear of bottom game HUDs, though clip 3 is missing the top hook banner overlay.",
-   "last_ok": 1798363133
+   "finished_at": 1798449451,
+   "summary": "reviewed 4 queued thumbnails for gta/streamer TikTok, adjusted banner placement to avoid covering speaker faces, and kept hooks punchy in Serbian latinica.",
+   "last_ok": 1798449451
   },
   "worker": {
    "runs": 21,
@@ -109,12 +109,13 @@
    "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "designer",
- "updated": 1798449433,
+ "current": null,
+ "updated": 1798449451,
  "done_today": {
   "2026-12-28": [
    "analyst/analyze",
    "creator/create",
+   "designer/design",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
