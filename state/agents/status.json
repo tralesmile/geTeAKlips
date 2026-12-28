@@ -80,13 +80,13 @@
    "summary": "Kai YouTube = 35% of 206k weekly views; Baka TikTok test passed; Instagram clips still fail (yugomemi median 8). 5 proposals: Kai queue 6 (settings), Kai 3rd slot, reality queue 8, Baka IG check 3 Jan, subscribe line."
   },
   "claude_director": {
-   "runs": 7,
-   "state": "working",
+   "runs": 8,
+   "state": "done",
    "task": "Daily check, fixes and approved builds",
    "started_at": 1798454517,
-   "finished_at": 1798368151,
-   "last_ok": 1798368151,
-   "summary": "Checked: posts and agents ran on time, no errors in 24h; Ljatif queue 0, reality 4, crtaci 2 (bot restock). Built: HUD-safe gameplay hook position (des9342582110)."
+   "finished_at": 1798454536,
+   "last_ok": 1798454536,
+   "summary": "Checked runs, errors, timer: all fine, only 4 small Kick timeouts and 1 empty Baka Prase slot. No approved builds, no code changes."
   },
   "reporter": {
    "runs": 12,
@@ -109,8 +109,8 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "claude_director",
- "updated": 1798454517,
+ "current": null,
+ "updated": 1798454536,
  "done_today": {
   "2026-12-28": [
    "analyst/analyze",
