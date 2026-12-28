@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 18,
-   "state": "working",
+   "runs": 19,
+   "state": "done",
    "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
    "job": "brief",
    "started_at": 1798456133,
-   "finished_at": 1798445409,
-   "last_ok": 1798445409,
-   "summary": "Focusing today on fixing Kick download errors, restocking empty queues, and pushing Mire and Ljatif drama clips on TikTok."
+   "finished_at": 1798456511,
+   "last_ok": 1798456511,
+   "summary": "Ljatif drama clips beat TikTok slot medians with 944 average views, but Kick download errors and empty queue buffers need immediate approval."
   },
   "ops": {
    "runs": 12,
@@ -109,8 +109,8 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "orchestrator",
- "updated": 1798456133,
+ "current": null,
+ "updated": 1798456511,
  "done_today": {
   "2026-12-28": [
    "analyst/analyze",
@@ -118,6 +118,7 @@
    "creator/create",
    "designer/design",
    "ops/check",
+   "orchestrator/brief",
    "orchestrator/plan",
    "reporter/snapshot",
    "worker/apply"

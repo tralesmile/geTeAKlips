@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797840541,
-  "agent": "orchestrator",
-  "kind": "done",
-  "text": "Focus on Ljatif drama and fix AI quota errors to fill empty posting slots."
- },
- {
   "at": 1797844150,
   "agent": "ops",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
+ },
+ {
+  "at": 1798456511,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "Ljatif drama clips beat TikTok slot medians with 944 average views, but Kick download errors and empty queue buffers need immediate approval."
  }
 ]
