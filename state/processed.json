@@ -1,16 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a242d8-a500-7c68-a8ee-ab4524c4b5bb",
-      "streamer": "ljatif",
-      "window": [
-        786,
-        6186
-      ],
-      "result": "ok:2",
-      "at": "2026-12-08 19:24"
-    },
-    {
       "id": "01a251aa-c1f8-774f-a573-897d63125fcd",
       "streamer": "zile",
       "window": [
@@ -1999,6 +1989,16 @@
       ],
       "result": "ok:2",
       "at": "2026-12-28 14:54"
+    },
+    {
+      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+      "streamer": "delic",
+      "window": [
+        10953,
+        16353
+      ],
+      "result": "ok:2",
+      "at": "2026-12-28 20:38"
     }
   ],
   "progress": {
