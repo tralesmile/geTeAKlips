@@ -72,9 +72,9 @@
   },
   "claude_strategist": {
    "runs": 1,
-   "state": "done",
+   "state": "working",
    "task": "Weekly research and strategy",
-   "started_at": 1797837828,
+   "started_at": 1798442624,
    "finished_at": 1797837929,
    "last_ok": 1797837929,
    "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
@@ -109,8 +109,8 @@
    "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798391709,
+ "current": "claude_strategist",
+ "updated": 1798442624,
  "done_today": {
   "2026-12-27": [
    "analyst/analyze",

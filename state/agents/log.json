@@ -2,12 +2,6 @@
  {
   "at": 1797800667,
   "agent": "ops",
-  "kind": "proposal",
-  "text": "2 new proposal(s) for your OK"
- },
- {
-  "at": 1797800667,
-  "agent": "ops",
   "kind": "done",
   "text": "Kai Cenat downloads timed out at 25 min, biciklom_whatif missed its script, and bakaprase queue is empty."
  },
@@ -1798,5 +1792,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "nothing new approved · 0 waiting for your OK"
+ },
+ {
+  "at": 1798442624,
+  "agent": "claude_strategist",
+  "kind": "start",
+  "text": "Weekly research and strategy"
  }
 ]
