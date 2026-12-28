@@ -611,7 +611,12 @@
     "kai"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Kai YT generates 35% of 7d views (72k/206k); raising queue target to 6 is well supported."
+  }
  },
  {
   "id": "cla4427346840",
@@ -627,7 +632,12 @@
     "kai"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Valid proposal to add a 3rd Kai YouTube slot at 19:07 once queue target is met."
+  }
  },
  {
   "id": "cla4427348870",
@@ -643,7 +653,12 @@
     "yugo_reality"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Reality YouTube posts 3x/day with 5 clips left; raising target to 8 keeps queue safe."
+  }
  },
  {
   "id": "cla4427350890",
@@ -659,7 +674,12 @@
     "yugomemi_baka"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Numbers match: carczarr_baka TikTok has 22.4k views vs yugomemi IG median 8 views."
+  }
  },
  {
   "id": "cla4427352940",
@@ -670,7 +690,12 @@
   "why": "87k views in 30 days but only 14 subscribers (+10/week). From 1 Feb 2027 YouTube ad money needs 20M Shorts views/90 days (double), out of reach for now; the 500-subscriber tier (memberships, Super Thanks) is unchanged and is the realistic first goal. Add one short line 'Subscribe for daily Kai' to Kai Short titles/descriptions or a pinned comment (caption change = your OK).",
   "patch": null,
   "measure": null,
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Proposal to add subscribe CTA in captions (MaloGaze YouTube has 87.3k 30d views but 14 subs)."
+  }
  },
  {
   "id": "ops4492241570",
@@ -687,6 +712,11 @@
     "clips/zile"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Matches 24h logs showing 3 Kick metadata fetch failures on Ljatif and Zile via yt-dlp."
+  }
  }
 ]

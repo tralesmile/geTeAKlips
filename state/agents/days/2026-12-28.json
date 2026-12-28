@@ -342,5 +342,45 @@
   "at": 1798449451,
   "task": "Check the next queued thumbnails for gta TikTok to ensure hook text banners overlay cleanly without blocking faces.",
   "new_proposals": 0
+ },
+ "checker": {
+  "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed",
+  "checked": [
+   {
+    "title": "Kai Cenat: keep 6 clips ready instead of 3",
+    "result": "passed",
+    "note": "Kai YT generates 35% of 7d views (72k/206k); raising queue target to 6 is well supported."
+   },
+   {
+    "title": "Kai YouTube: add a 3rd daily Short at 19:07 (after the queue holds 6)",
+    "result": "passed",
+    "note": "Valid proposal to add a 3rd Kai YouTube slot at 19:07 once queue target is met."
+   },
+   {
+    "title": "Reality YouTube: keep 8 clips ready (now 5) so slots stop going empty",
+    "result": "passed",
+    "note": "Reality YouTube posts 3x/day with 5 clips left; raising target to 8 keeps queue safe."
+   },
+   {
+    "title": "Baka Prase: TikTok test passed, Instagram copy decide on 3 Jan",
+    "result": "passed",
+    "note": "Numbers match: carczarr_baka TikTok has 22.4k views vs yugomemi IG median 8 views."
+   },
+   {
+    "title": "MaloGaze YouTube: ask viewers to subscribe (aim 500 subs)",
+    "result": "passed",
+    "note": "Proposal to add subscribe CTA in captions (MaloGaze YouTube has 87.3k 30d views but 14 subs)."
+   },
+   {
+    "title": "Update yt-dlp and add resilient Kick metadata fetcher",
+    "result": "passed",
+    "note": "Matches 24h logs showing 3 Kick metadata fetch failures on Ljatif and Zile via yt-dlp."
+   }
+  ],
+  "agent": "checker",
+  "job": "check",
+  "at": 1798452641,
+  "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
+  "new_proposals": 0
  }
 }
