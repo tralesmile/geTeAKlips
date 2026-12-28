@@ -1,56 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
-      "streamer": "genije",
-      "window": [
-        43437,
-        48837
-      ],
-      "result": "ok:0",
-      "at": "2026-12-07 19:19"
-    },
-    {
-      "id": "01a246ab-2518-7c01-a2d1-0bcb21844972",
-      "streamer": "mireoriginal",
-      "window": [
-        0,
-        1426
-      ],
-      "result": "ok:2",
-      "at": "2026-12-07 20:17"
-    },
-    {
-      "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
-      "streamer": "genije",
-      "window": [
-        38037,
-        43437
-      ],
-      "result": "ok:0",
-      "at": "2026-12-07 20:19"
-    },
-    {
-      "id": "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f",
-      "streamer": "genije",
-      "window": [
-        32637,
-        38037
-      ],
-      "result": "ok:2",
-      "at": "2026-12-07 21:51"
-    },
-    {
-      "id": "01a24e3d-9f18-716e-8c89-c676f483856f",
-      "streamer": "dom",
-      "window": [
-        28669,
-        39469
-      ],
-      "result": "ok:8",
-      "at": "2026-12-08 12:39"
-    },
-    {
       "id": "01a242d8-a500-7c68-a8ee-ab4524c4b5bb",
       "streamer": "ljatif",
       "window": [
@@ -1999,6 +1949,56 @@
       ],
       "result": "ok:0",
       "at": "2026-12-27 23:35"
+    },
+    {
+      "id": "01a2b980-02c0-7e62-9ec1-184ac25a593a",
+      "streamer": "ljatif",
+      "window": [
+        1346,
+        6746
+      ],
+      "result": "ok:2",
+      "at": "2026-12-28 00:40"
+    },
+    {
+      "id": "01a2b36a-a340-7ba7-981c-3330734ae5ef",
+      "streamer": "zile",
+      "window": [
+        28605,
+        34005
+      ],
+      "result": "ok:2",
+      "at": "2026-12-28 00:59"
+    },
+    {
+      "id": "01a2b93c-9cd8-7d74-ba6a-229a35d8502e",
+      "streamer": "lux27",
+      "window": [
+        0,
+        2867
+      ],
+      "result": "ok:0",
+      "at": "2026-12-28 01:00"
+    },
+    {
+      "id": "01a2b8e3-e9d0-750d-9885-cdcd569f2b12",
+      "streamer": "stale",
+      "window": [
+        0,
+        2551
+      ],
+      "result": "ok:2",
+      "at": "2026-12-28 01:12"
+    },
+    {
+      "id": "01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b",
+      "streamer": "bakaprase",
+      "window": [
+        3485,
+        8885
+      ],
+      "result": "ok:2",
+      "at": "2026-12-28 01:29"
     }
   ],
   "progress": {
@@ -2132,7 +2132,12 @@
     "01a2b49b-5340-7d1c-8025-d208f90d7d7a": 9070.0,
     "01a2b484-c5d0-79d1-8254-f66629f6180a": 12067.0,
     "01a2b7fe-19c8-79eb-93c1-6c501c0c8131": 12161.0,
-    "01a2b96a-57e0-7b0f-b57e-c3eb17edfb76": 1485.0
+    "01a2b96a-57e0-7b0f-b57e-c3eb17edfb76": 1485.0,
+    "01a2b980-02c0-7e62-9ec1-184ac25a593a": 6746.0,
+    "01a2b36a-a340-7ba7-981c-3330734ae5ef": 34005.0,
+    "01a2b93c-9cd8-7d74-ba6a-229a35d8502e": 2867.0,
+    "01a2b8e3-e9d0-750d-9885-cdcd569f2b12": 2551.0,
+    "01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b": 8885.0
   },
   "moments_done": [
     "tw:4107031754",
