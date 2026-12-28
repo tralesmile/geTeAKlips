@@ -1,0 +1,51 @@
+name: Overnight stories with Kaggle moving shots
+
+# Prepares tomorrow's AI stories (clipper/stories.py): scripts + pictures now, the first picture of each story
+# becomes a ~5 s moving shot on Kaggle's free GPU; packages go to the release "stories" for toons.make.
+# Started by the Cloudflare timer at 00:08 Skopje.
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "stories to prepare at most"
+        default: "8"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kaggle-video
+  cancel-in-progress: false
+
+jobs:
+  stories:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt "kaggle>=1.8"
+      - name: Prepare stories
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          MAX_STORIES: ${{ inputs.max || '8' }}
+        timeout-minutes: 330
+        run: python -u -m clipper.stories
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "clip-bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || (git commit -m "Stories prepared overnight" && for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*7)); done)

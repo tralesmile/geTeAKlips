@@ -69,17 +69,14 @@ try:
     pipe.vae.enable_tiling()
 except Exception:
     pass
-W, H, FRAMES = 480, 832, 81           # vertical 480p, ~5 s at 16 fps
+W, H, FRAMES = 624, 624, 81           # square (our story pictures are square), ~5 s at 16 fps
 for job in JOBS:
     t = time.time()
     try:
         path = f"{OUT}/in_{job['name']}.jpg"
         urllib.request.urlretrieve(job["image_url"], path)
         img = load_image(path).convert("RGB")
-        # fill a vertical frame: crop the middle of the (square) picture
-        s = img.height / H
-        w = int(W * s)
-        img = img.crop(((img.width - w) // 2, 0, (img.width - w) // 2 + w, img.height)).resize((W, H))
+        img = img.resize((W, H))
         pe, ne = emb[job["name"]]
         frames = pipe(image=img, prompt_embeds=pe.to("cuda"), negative_prompt_embeds=ne.to("cuda"),
                       height=H, width=W, num_frames=FRAMES, num_inference_steps=int(job.get("steps", 30)),

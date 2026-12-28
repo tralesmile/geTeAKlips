@@ -439,7 +439,8 @@ function jobsFor(date) {
   if (h > 1 && h < 12) return [];                // nothing is posted 02:00-11:59
   return ["post.yml", ...(h % 2 ? ["make-clips.yml"] : []), ...(h >= 21 ? ["compile.yml"] : []),
           ...(sunday && h === 19 ? ["dubs.yml?mode=weekly"] : []),
-          ...([14, 17, 20].includes(h) ? ["komentar.yml"] : [])];   // Instagram commentator versions (27 Dec)   // Sunday: the week's cartoons as one video
+          ...([14, 17, 20].includes(h) ? ["komentar.yml"] : []),
+          ...(h === 0 ? ["stories.yml"] : [])];   // overnight stories with Kaggle moving shots (28 Dec)   // Instagram commentator versions (27 Dec)   // Sunday: the week's cartoons as one video
 }
 async function startJob(env, token, job) {
   const [file, query] = job.split("?"), inputs = Object.fromEntries(new URLSearchParams(query || ""));

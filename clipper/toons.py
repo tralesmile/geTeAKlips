@@ -16,6 +16,7 @@ import json
 import os
 import random
 import re
+import subprocess
 from pathlib import Path
 
 import requests
@@ -243,7 +244,71 @@ def scene_times(scenes, words, total):
     return [(s, max(e, s + 1.0)) for s, e in zip(starts, ends)]
 
 
+STORIES = "stories"           # GitHub release with stories prepared overnight with Kaggle moving shots
+
+
+def take_prepared(slot, folder):
+    """A story prepared overnight for this slot (clipper/stories.py): (package, {scene: picture}, {scene: shot})."""
+    import os
+    repo = os.environ.get("GITHUB_REPOSITORY", "tralesmile/geTeAKlips")
+    try:
+        out = subprocess.run(["gh", "api", f"repos/{repo}/releases/tags/{STORIES}"], capture_output=True, text=True,
+                             timeout=60)
+        names = sorted(a["name"] for a in json.loads(out.stdout).get("assets", []))
+    except Exception:
+        return None
+    pack = next((n for n in names if n.startswith(f"st_{slot}_") and n.endswith(".json")), None)
+    if not pack:
+        return None
+    base = pack[:-5]
+    files = [n for n in names if n.startswith(base)]
+    for n in files:
+        run(["gh", "release", "download", STORIES, "-R", repo, "-p", n, "-D", folder, "--clobber"])
+    p = json.loads((folder / pack).read_text(encoding="utf-8"))
+    pics = {int(k): folder / v for k, v in p.get("pics", {}).items() if (folder / v).exists()}
+    shots = {int(k): folder / v for k, v in p.get("shots", {}).items() if (folder / v).exists()}
+    p["_files"] = files
+    return p, pics, shots
+
+
+def drop_prepared(p):
+    import os
+    repo = os.environ.get("GITHUB_REPOSITORY", "tralesmile/geTeAKlips")
+    for n in p.get("_files", []):
+        subprocess.run(["gh", "release", "delete-asset", STORIES, n, "-R", repo, "-y"], capture_output=True)
+
+
+def shot_clip(shot, still, seconds, out):
+    """A Kaggle moving shot inside the story card (square box), held on its last frame if the scene is longer."""
+    run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(still), "-i", str(shot), "-filter_complex",
+         f"[1:v]scale={W - 60}:{W - 60}:flags=lanczos,fps=30,setsar=1,tpad=stop_mode=clone:stop_duration=60[s];"
+         f"[0:v]fps=30,setsar=1[b];[b][s]overlay=30:{PIC_Y}:shortest=0",
+         "-t", f"{seconds:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+         "-r", "30", str(out)], timeout=600)
+    return out
+
+
 def make(cfg, acct, folder, state):
+    if switch("kaggle_video"):
+        try:
+            got = take_prepared(acct.get("slot", ""), folder)
+        except Exception as e:
+            print(f"[toon] prepared story: {e}")
+            got = None
+        if got:
+            p, pics, shots = got
+            s, series = p["script"], p["series"]
+            lang = SERIES[series][0]
+            print(f"[toon] using the story prepared overnight ({len(shots)} moving shot(s)): {s.get('title')}")
+            out, _ = render(cfg, s, lang, SERIES_STYLE.get(series, "toon"), acct.get("handle", ""), folder,
+                            reuse=pics, shots=shots)
+            drop_prepared(p)
+            comment = {"sr": "Šta vi mislite? 👇", "en": "What do you think? 👇"}[lang]
+            return out, {"title": s.get("title") or series, "hook": s.get("title", ""),
+                         "topic": f"{series}: {s.get('topic', '')}",
+                         "caption": f"{s.get('caption', '')}\n{s.get('hashtags', '')}".strip(), "comment": comment,
+                         "category": "2" if series == "auto" else ("28" if series == "whatif" else "23"),
+                         "series": series}
     series_list = acct.get("series") or ["prica"]
     series_list = series_list if isinstance(series_list, list) else [series_list]
     key = f"toon_turn_{acct.get('slot', '')}"
@@ -262,7 +327,13 @@ def make(cfg, acct, folder, state):
                  "series": series}
 
 
-def render(cfg, s, lang, look, handle, folder, reuse=None, max_pics=None):
+def own_scenes(cfg, n, max_pics=None):
+    """Which scenes get their own picture (spread out, always first and last); others reuse one."""
+    max_pics = min(max_pics or int((cfg.get("formats") or {}).get("pictures_per_video", 4)), n)
+    return sorted({0, n - 1} | {round(k * (n - 1) / max(max_pics - 1, 1)) for k in range(max_pics)})[:max_pics]
+
+
+def render(cfg, s, lang, look, handle, folder, reuse=None, max_pics=None, shots=None):
     """Voice + pictures + captions for a finished script `s` (scenes with text + picture, title). `look` is a
     key of STYLES. `reuse` = {scene index: picture file} keeps pictures from an earlier version (Create page).
     Returns (video, {scene index: picture file})."""
@@ -301,7 +372,12 @@ def render(cfg, s, lang, look, handle, folder, reuse=None, max_pics=None):
             still = stills[-1]
         stills.append(still)
         part = None
-        if deep and last_pic:
+        if shots and i in shots:          # Kaggle moving shot made overnight (clipper/stories.py)
+            try:
+                part = shot_clip(shots[i], still, b - a, folder / f"z{i}.mp4")
+            except Exception as e:
+                print(f"[toon] moving shot failed, still picture: {e}")
+        if part is None and deep and last_pic:
             try:
                 from . import depth
                 if last_pic not in depths:
