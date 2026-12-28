@@ -21,14 +21,14 @@
    "summary": "Kick downloads failing for Ljatif and Zile via yt-dlp; biciklom_crtaci queue is empty."
   },
   "analyst": {
-   "runs": 10,
-   "state": "working",
+   "runs": 11,
+   "state": "done",
    "task": "Compare view and engagement numbers for Mire and Ljatif drama clips across gta and balkan2 TikTok slots.",
    "job": "analyze",
    "started_at": 1798449225,
-   "finished_at": 1798363043,
-   "last_ok": 1798363043,
-   "summary": "gta TikTok outperforms balkan2 (589 vs 441 median views); rage and teammate disputes drive top drama performance, but Ljatif queue is empty."
+   "finished_at": 1798449395,
+   "last_ok": 1798449395,
+   "summary": "gta TikTok outperforms balkan2 by 33% on median views, while Ljatif averages 944 views across TikTok slots despite fresh Kick download errors."
   },
   "researcher": {
    "runs": 4,
@@ -109,10 +109,11 @@
    "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "analyst",
- "updated": 1798449225,
+ "current": null,
+ "updated": 1798449395,
  "done_today": {
   "2026-12-28": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"

@@ -54,50 +54,58 @@
   "new_proposals": 1
  },
  "analyst": {
-  "summary": "gta TikTok outperforms balkan2 (589 vs 441 median views); rage and teammate disputes drive top drama performance, but Ljatif queue is empty.",
+  "summary": "gta TikTok outperforms balkan2 by 33% on median views, while Ljatif averages 944 views across TikTok slots despite fresh Kick download errors.",
   "wins": [
-   "gta TikTok generated 34,787 views across 28 posts with a 589 median, outperforming balkan2.",
-   "Conflict and freakout hooks ('odlepio usred lajva', 'poludeo jer ga saigrači mutiraju') capture top engagement across Balkan slots."
+   "gta/tiktok reached 37,235 views across 28 posts with a strong 628 median",
+   "Ljatif averaged 944 views over 8 TikTok posts, solidly beating both slot medians (628 and 472)",
+   "Balkan drama slots maintain healthy buffers (gta: 37 waiting, balkan2: 28 waiting)"
   ],
   "losses": [
-   "balkan2 TikTok lags behind gta with a lower ceiling (best 2,341 views vs 13,512 on gta).",
-   "Ljatif stock is exhausted with 0 clips in queue, stalling daily drama output."
+   "balkan2/tiktok lags with 472 median and lower ceiling (best 2,361 vs gta's 13,637)",
+   "Kick yt-dlp metadata download errors hit Ljatif twice in 24h, threatening new drama imports",
+   "Mire stream performance data is cut off in logs, making individual Mire metrics thin"
   ],
   "audience": [
    {
-    "account": "gta",
-    "who": "Ex-YU teens and young adults into GTA RP and live stream arguments",
-    "they_like": "Loud arguments, trolling teammates, and sudden rage reactions",
-    "avoid": "Calm gameplay without dialogue"
+    "account": "gta/tiktok",
+    "who": "Balkan youth and GTA RP / Kick stream followers in Serbia, Bosnia, and Croatia",
+    "they_like": "Heated arguments, car flexes, and streamer confrontations (Genije best at 13,637 views)",
+    "avoid": "Long quiet setups without early confrontation hooks"
    },
    {
-    "account": "balkan2",
-    "who": "Balkan TikTok scrollers looking for quick viral stream moments",
-    "they_like": "Immediate drama hooks questioning streamer sanity or actions",
-    "avoid": "Long setups with delayed payoffs"
+    "account": "balkan2/tiktok",
+    "who": "Balkan TikTok viewers seeking Kick live drama highlights",
+    "they_like": "Zile emotional rants and Ljatif shouting matches",
+    "avoid": "Monotone gameplay without streamer facecam reactions"
    }
   ],
   "best_hours": [
-   "16:00: 8 posts averaged 2,106 views, strong post-school commute window",
-   "19:00: 21 posts averaged 1,466 views, prime evening browsing in Skopje/Belgrade timezone"
+   "16:00 (avg 2,436 views across 7 posts: prime afternoon TikTok scrolling in the Balkans)",
+   "19:00 (avg 1,487 views across 21 posts: reliable evening peak engagement)",
+   "15:00 (avg 1,062 views across 31 posts: steady after-school/work traffic)"
   ],
   "findings": [
    {
-    "finding": "gta TikTok is the stronger vehicle for Balkan streamer drama than balkan2",
-    "evidence": "gta 7d median is 589 views (best 13,512) vs balkan2 median 441 views (best 2,341)",
-    "action": "Route high-intensity drama clips to gta TikTok first"
+    "finding": "Ljatif drama performs consistently above account medians on both TikTok slots",
+    "evidence": "Ljatif posts average 944 views (8 posts), above balkan2 median (472) and gta median (628), though behind Zile (1,468 avg) and Genije (3,301 avg)",
+    "action": "Keep Ljatif in rotation on both TikTok slots once ops resolves the Kick metadata download issue"
    },
    {
-    "finding": "Teammate disputes and voice-chat rage are the winning themes for Mire and Ljatif",
-    "evidence": "Top hooks across Balkan stream slots highlight conflict ('odlepio usred lajva', 'mutiraju ga'); streamer-specific view split data between the accounts is thin",
-    "action": "Hook titles around confrontation, muting, and betrayal instead of generic gameplay"
+    "finding": "gta TikTok slot converts drama clips into higher peak virality than balkan2",
+    "evidence": "gta/tiktok achieved 37,235 views with top clip at 13,637; balkan2/tiktok achieved 11,259 views with top clip at 2,361",
+    "action": "Route priority Mire and Ljatif high-tension clips to gta slot first before posting overflow to balkan2"
+   },
+   {
+    "finding": "Individual Mire performance data is thin due to log cutoff",
+    "evidence": "streamers_7d cuts off at mireorigi... while Ljatif shows 8 posts at 944 avg views",
+    "action": "Rely on overall slot metrics (gta 628 median, balkan2 472 median) until full per-streamer log digest refreshes"
    }
   ],
   "agent": "analyst",
   "job": "analyze",
-  "at": 1798363043,
-  "task": "Compare view performance of Mire and Ljatif clips between gta and balkan2 TikTok accounts to identify top themes.",
-  "new_proposals": 1
+  "at": 1798449395,
+  "task": "Compare view and engagement numbers for Mire and Ljatif drama clips across gta and balkan2 TikTok slots.",
+  "new_proposals": 0
  },
  "worker": {
   "summary": "nothing new approved · 0 waiting for your OK",
