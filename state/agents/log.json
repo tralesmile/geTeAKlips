@@ -6,12 +6,6 @@
   "text": "1 new proposal(s) for your OK"
  },
  {
-  "at": 1797837910,
-  "agent": "claude_strategist",
-  "kind": "proposal",
-  "text": "1 new proposal(s) for your OK"
- },
- {
   "at": 1797837911,
   "agent": "claude_strategist",
   "kind": "proposal",
@@ -1798,5 +1792,11 @@
   "agent": "creator",
   "kind": "start",
   "text": "create: Write 3 drama clip hooks in Serbian latinica targeting voice-chat fights between Mire and Ljatif."
+ },
+ {
+  "at": 1798449431,
+  "agent": "creator",
+  "kind": "done",
+  "text": "Prepared 3 Serbian latinica hooks for streamer drama clips and 3 original format ideas."
  }
 ]

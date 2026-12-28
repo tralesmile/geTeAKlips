@@ -118,5 +118,157 @@
   "at": 1798449395,
   "task": "Compare view and engagement numbers for Mire and Ljatif drama clips across gta and balkan2 TikTok slots.",
   "new_proposals": 0
+ },
+ "creator": {
+  "summary": "Prepared 3 Serbian latinica hooks for streamer drama clips and 3 original format ideas.",
+  "trends": [
+   {
+    "trend": "automobil",
+    "region": "RS",
+    "fits_account": "carczarr_auto",
+    "how": "Create car story animations around common repair myths and vehicle costs."
+   },
+   {
+    "trend": "kick",
+    "region": "MK",
+    "fits_account": "gta",
+    "how": "Capitalize on Kick Balkan stream voice-chat arguments for TikTok drama slots."
+   }
+  ],
+  "ideas": [
+   {
+    "type": "hook",
+    "clip": "20261228003510_00_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
+    "account": "ljatif",
+    "format": "clip",
+    "title": "Ljatif se oglasio o drami sa Bakom Prasetom",
+    "hook": "Ljatif priznao na lajvu: Ja sam zasrao",
+    "old_hook": "Zašto svi pišu pravda za Ljatifa",
+    "why": "Directly quotes Ljatif's actual words from the transcript to maximize drama curiosity without inventing facts.",
+    "id": "i17984494310",
+    "at": 1798449431,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "hook",
+    "clip": "20261228003510_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
+    "account": "ljatif",
+    "format": "clip",
+    "title": "Ljatif objasnio zašto je zaspao na snimanju sa Bakom",
+    "hook": "Ljatif otkrio zašto je zaspao tokom snimanja",
+    "old_hook": "Kako je Ljatif zaspao na snimanju",
+    "why": "Accurately reflects his spoken explanation regarding the 40-minute delay during the stream.",
+    "id": "i17984494311",
+    "at": 1798449431,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "hook",
+    "clip": "20261228012402_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+    "account": "bakaprase",
+    "format": "clip",
+    "title": "Baka Prase poludeo na člana tima i isprozivao ga pred svima",
+    "hook": "Baka Prase poludeo na lajvu zbog vlogmasa",
+    "old_hook": "Baka Prase poludeo na člana tima",
+    "why": "Focuses on the core conflict clearly stated in the audio transcript.",
+    "id": "i17984494312",
+    "at": 1798449431,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "carczarr_story",
+    "format": "chat",
+    "title": "Porodična grupa: Račun za struju",
+    "hook": "Otac izbacio sina iz porodične grupe!",
+    "script": "Tata: Ko je ostavio bojler uključen 3 dana?\nSin: Nisam ja, samo sam punio telefon.\nTata: Telefon ne troši 50 evra struje!\nMama: Smirite se pred slavu.\nTata: Od danas svako plaća svoj strujomer!",
+    "why": "Balkan Viber family chat dynamics get high completion rates and comments.",
+    "id": "i17984494313",
+    "at": 1798449431,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "yugo_toons",
+    "format": "chat",
+    "title": "Viber grupa: Majstor i međa",
+    "hook": "Majstor traži duplo više para za rad!",
+    "script": "Komšija: Jesi završio ogradu komšo?\nMajstor: Jesam ali ispali nepredviđeni troškovi.\nKomšija: Kakvi troškovi, dogovor je bio 50€?\nMajstor: Uništeo sam 3 burgije na tvoj beton!\nKomšija: Beton je nov, burgije su ti iz 1988!",
+    "why": "Relatable Ex-YU everyday neighbor argument format drives retention.",
+    "id": "i17984494314",
+    "at": 1798449431,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "malogaze_wyr",
+    "format": "wyr",
+    "title": "Ultimate Gamer Dilemma",
+    "hook": "Would you rather lose all saves or...",
+    "script": "Option 1: Lose all your video game saves forever.\nOption 2: Never be allowed to play on weekends.\nMost people pick option 2 instantly.\nWhich one are you choosing?",
+    "why": "High completion rate for English Gen Z gaming audience on MaloGaze.",
+    "id": "i17984494315",
+    "at": 1798449431,
+    "by": "creator",
+    "status": "checking"
+   }
+  ],
+  "dropped": 0,
+  "google_trends": {
+   "RS": [
+    "нетфликс (100+)",
+    "питање (100+)",
+    "аутомобил (200+)",
+    "cuba (1000+)",
+    "фестивал (100+)",
+    "наменска индустрија (500+)",
+    "radio (100+)",
+    "wetter (200+)",
+    "суд (500+)",
+    "минимални приход (500+)"
+   ],
+   "MK": [
+    "kick (100+)",
+    "palace vs arsenal (500+)",
+    "al-nassr vs al wasl (100+)",
+    "man utd vs nottm forest (2000+)",
+    "централна банка (1000+)",
+    "coventry vs chelsea (200+)"
+   ],
+   "HR": [
+    "sergej lavrov (500+)",
+    "cuba (500+)",
+    "radomir saičić biografija (100+)",
+    "kuba (1000+)",
+    "hnk rijeka (100+)",
+    "zrinka ljutic (200+)",
+    "volodimir zelenski (2000+)",
+    "usklađivanje mirovina (100+)",
+    "bože miličević (500+)",
+    "dion drena beljo (200+)"
+   ],
+   "US": [
+    "brad pitt movies cliff booth (200+)",
+    "sydney fc (100+)",
+    "venezuela (100+)",
+    "lol (100+)",
+    "war (200+)",
+    "微博 (100+)",
+    "politico (100+)",
+    "the guardian (200+)",
+    "ozempic (100+)",
+    "ataque a cuba (500+)"
+   ]
+  },
+  "agent": "creator",
+  "job": "create",
+  "at": 1798449431,
+  "task": "Write 3 drama clip hooks in Serbian latinica targeting voice-chat fights between Mire and Ljatif.",
+  "new_proposals": 0
  }
 }
