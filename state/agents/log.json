@@ -2,12 +2,6 @@
  {
   "at": 1797840541,
   "agent": "orchestrator",
-  "kind": "handoff",
-  "text": "→ designer: Optimize thumbnails and captions for the top-performing TikTok accounts to drive higher engagement."
- },
- {
-  "at": 1797840541,
-  "agent": "orchestrator",
   "kind": "done",
   "text": "Focus on Ljatif drama and fix AI quota errors to fill empty posting slots."
  },
@@ -1798,5 +1792,11 @@
   "agent": "claude_director",
   "kind": "done",
   "text": "Checked runs, errors, timer: all fine, only 4 small Kick timeouts and 1 empty Baka Prase slot. No approved builds, no code changes."
+ },
+ {
+  "at": 1798456133,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]
