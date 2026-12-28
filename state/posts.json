@@ -1,19 +1,5 @@
 [
  {
-  "name": "20261209121700_00_genije_01a25550-7550-7cd1-a275-baf78e0ae937_80804.mp4",
-  "request_id": "9c8d82706ec843cdad496b61b703726f",
-  "posted_at": 1796843509,
-  "streamer": "genije",
-  "hook": "Genije vi\u0161e ne mo\u017ee da vjeruje chatu",
-  "title": "Genije se \u017eali na glupe snimke na streamu",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
   "name": "20261209191050_01_kaicenat_clip1041654038_7.mp4",
   "request_id": "78ec36ea5a49422380fa5ab3e65f16c4",
   "posted_at": 1796847056,
@@ -8010,5 +7996,31 @@
   "links": {},
   "mirror_of": "maligangster",
   "edit_style": false
+ },
+ {
+  "name": "20261228144540_00_zile_01a2b852-2180-7511-92dc-998586891f51_32075.mp4",
+  "request_id": "de3221c1617d4522a6a1860b70e4abaa",
+  "posted_at": 1798470652,
+  "streamer": "zile",
+  "hook": "Zile poludeo zbog nestalog novca",
+  "title": "Zile poludeo kada je video koliko mu para fali",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798469343,
+  "check": {
+   "ai": true,
+   "fixed": 2,
+   "dropped": 1
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]

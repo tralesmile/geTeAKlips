@@ -1,5 +1,5 @@
 {
- "updated": 1798467342,
+ "updated": 1798471455,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -75,54 +75,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261227021515_00_genije_01a2b37f-2d10-7f13-9118-b72941a50338_0.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227021515_00_genije_01a2b37f-2d10-7f13-9118-b72941a50338_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227021515_00_genije_01a2b37f-2d10-7f13-9118-b72941a50338_0.mp4",
-   "made_at": 1798338080,
-   "hook": "Zašto Genije odbija ovu igricu?",
-   "title": "Genije pobesneo na čat zbog igrice Among Us",
-   "caption": "Genije je skroz poludeo na čat kada su mu rekli da upali Among Us na strimu. Da li još neko igra ovu igricu danas?",
-   "layout": "split",
-   "duration": null,
-   "said": "Amongasa. Neću da igram Amongas, druže digitalci, ste igrali Amongas 2026. godina. Bolje uđite, pljačkajte, druže, na revoluciji. Kakav crni Amongas, gde nađe neku igricu normalnu.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "igrati → igrali"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227021515_01_genije_01a2b37f-2d10-7f13-9118-b72941a50338_0.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227021515_01_genije_01a2b37f-2d10-7f13-9118-b72941a50338_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227021515_01_genije_01a2b37f-2d10-7f13-9118-b72941a50338_0.mp4",
-   "made_at": 1798338159,
-   "hook": "Genije brutalno isprozivao Nugata",
-   "title": "Genije brutalno o Nugatu i strimovanju",
-   "caption": "Genije bez dlake na jeziku isprozivao Nugata zbog igranja Robloxa i retkog strimovanja GTA. Ko je ovde u pravu?",
-   "layout": "split",
-   "duration": null,
-   "said": "Zaboravio. Logično, druže, jel igraš GTA? Ne igraš, druže, uđeš svake prestupne godine i smoriš se. Zajačaj malo, zajačaj malo revoluciju. Nu, kak to za streamer, a druže, upalio GTA pet puta.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "presputne → prestupne"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261227091407_00_kaicenat_clip3806461178_21.mp4",
@@ -1058,6 +1010,55 @@
      "s → sa",
      "čovjekom → čovekom",
      "normalni → normalan"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261228142901_00_kaicenat_clip2500288150_19.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228142901_00_kaicenat_clip2500288150_19.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228142901_00_kaicenat_clip2500288150_19.mp4",
+   "made_at": 1798468397,
+   "hook": "Why did Kai Cenat refuse this picture",
+   "title": "Kai Cenat Rejects Fan Photo Stream Moment",
+   "caption": "Kai Cenat gets asked for a photo by a fan and gives a cold answer on stream. Did Kai go too cold here?",
+   "layout": "wide",
+   "duration": null,
+   "said": "I'll take one of you guys, and then you can I'm sure, let's do it. How's it going? And then can you take one with me? Yes, I'll go and take it, yeah. Thank you. Ready? One, two, three. Merry Christmas, guys. Merry Christmas. Welcome. All right. Where's the car at? You got a number?",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261228144540_01_zile_01a2b852-2180-7511-92dc-998586891f51_32075.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228144540_01_zile_01a2b852-2180-7511-92dc-998586891f51_32075.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228144540_01_zile_01a2b852-2180-7511-92dc-998586891f51_32075.mp4",
+   "made_at": 1798469650,
+   "hook": "Zašto je Zile ovako vrištao",
+   "title": "Zile pobesneo na strimu zbog policije",
+   "caption": "Zile se iznervirao zbog policije i napravio potpunu dramu na strimu. Šta vi mislite o ovome?",
+   "layout": "split",
+   "duration": null,
+   "said": "Tamo smjena istekne, brate, joj. Isuse, šta nam je napravio? Idemo ja i on, vi plutamo. Bog te mazo. Ubije nas dva pandura i tamo njima smjena istekne. Ja stao, ja gledam, brko, jel' moguće? Najjači ići. Nije rešite meni?",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "napreć? → napravio",
+     "Najži → Najjači",
+     "iči. → ići",
+     "resite → rešite"
     ],
     "rejected": null
    }
