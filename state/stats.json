@@ -1,130 +1,6 @@
 {
- "updated": 1798492500,
+ "updated": 1798496550,
  "posts": [
-  {
-   "name": "20261221203805_00_stale_01a27f6b-d8c0-7165-aa24-8a7ab239ad7c_0.mp4",
-   "request_id": "1fa2d97e9911495a9375fc91c46361b5",
-   "posted_at": 1797887406,
-   "streamer": "stale",
-   "hook": "Za\u0161to je Stale poludeo na strimu?",
-   "title": "Stale pobesneo na lika koji je prokockao donacije",
-   "layout": "irl",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "hook_style": "B",
-   "recycled_from": null,
-   "profile": "gta",
-   "user": "gta",
-   "direct": null,
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 895,
-     "likes": 2,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 895,
-   "likes": 2,
-   "comments": 1,
-   "shares": 0
-  },
-  {
-   "name": "20261221184431_00_bakaprase_01a285e7-d9b0-7582-b6bf-72df08173d89_14141.mp4",
-   "request_id": "3da3f9c63a644c54910a38976c113eee",
-   "posted_at": 1797891021,
-   "streamer": "bakaprase",
-   "hook": "Za\u0161to Baka Prase toliko mrzi Tviter?",
-   "title": "Baka Prase izvre\u0111ao ljude sa Tvitera",
-   "layout": "split",
-   "source": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "hook_style": "B",
-   "recycled_from": null,
-   "profile": "carczarr_baka",
-   "user": "default",
-   "direct": null,
-   "links": {},
-   "per_platform": {
-    "tiktok": {
-     "views": 643,
-     "likes": 11,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 643,
-   "likes": 11,
-   "comments": 1,
-   "shares": 0
-  },
-  {
-   "name": "1797891391_toon_carczarr_auto",
-   "request_id": "19189731d5814785966f2983ab0ffd4e",
-   "posted_at": 1797891391,
-   "streamer": "toon",
-   "hook": "Nepoderivi kralj balkanskih drumova",
-   "title": "Nepoderivi kralj balkanskih drumova",
-   "layout": "toon",
-   "source": "auto: Legenda Mercedes W124",
-   "platforms": [
-    "instagram"
-   ],
-   "hook_style": null,
-   "recycled_from": null,
-   "profile": "carczarr_auto",
-   "user": "default",
-   "direct": null,
-   "links": {},
-   "per_platform": {
-    "instagram": {
-     "views": 133,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 133,
-   "likes": 0,
-   "comments": 1,
-   "shares": 0
-  },
-  {
-   "name": "1797891453_toon_yugo_toons",
-   "request_id": "3d75b28c0f9a47cb969957fb058f0295",
-   "posted_at": 1797891453,
-   "streamer": "toon",
-   "hook": "Mujo zove vatrogasce!",
-   "title": "Mujo zove vatrogasce!",
-   "layout": "toon",
-   "source": "vic: vatrogasci",
-   "platforms": [
-    "instagram"
-   ],
-   "hook_style": null,
-   "recycled_from": null,
-   "profile": "yugo_toons",
-   "user": "tips",
-   "direct": null,
-   "links": {},
-   "per_platform": {
-    "instagram": {
-     "views": 147,
-     "likes": 0,
-     "comments": 1,
-     "shares": 0
-    }
-   },
-   "views": 147,
-   "likes": 0,
-   "comments": 1,
-   "shares": 0
-  },
   {
    "name": "1797891534_wyr_malogaze_wyr",
    "request_id": "12dec3b0fc894b86b4a7a5521d4d3f16",
@@ -397,14 +273,14 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 1233,
-     "likes": 44,
+     "views": 1312,
+     "likes": 45,
      "comments": 8,
      "shares": 0
     }
    },
-   "views": 1233,
-   "likes": 44,
+   "views": 1312,
+   "likes": 45,
    "comments": 8,
    "shares": 0
   },
@@ -645,13 +521,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 2898,
+     "views": 2902,
      "likes": 16,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 2898,
+   "views": 2902,
    "likes": 16,
    "comments": 1,
    "shares": 1
@@ -1236,13 +1112,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 2383,
+     "views": 2384,
      "likes": 24,
      "comments": 1,
      "shares": 2
     }
    },
-   "views": 2383,
+   "views": 2384,
    "likes": 24,
    "comments": 1,
    "shares": 2
@@ -1302,13 +1178,13 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 10,
+     "views": 11,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -1460,14 +1336,14 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 316,
-     "likes": 17,
+     "views": 347,
+     "likes": 18,
      "comments": 2,
      "shares": 0
     }
    },
-   "views": 316,
-   "likes": 17,
+   "views": 347,
+   "likes": 18,
    "comments": 2,
    "shares": 0
   },
@@ -1553,13 +1429,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 387,
+     "views": 388,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 387,
+   "views": 388,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -2527,13 +2403,13 @@
    },
    "per_platform": {
     "youtube": {
-     "views": 640,
+     "views": 643,
      "likes": 5,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 640,
+   "views": 643,
    "likes": 5,
    "comments": 1,
    "shares": 0
@@ -2714,13 +2590,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 5048,
+     "views": 5070,
      "likes": 57,
      "comments": 2,
      "shares": 1
     }
    },
-   "views": 5048,
+   "views": 5070,
    "likes": 57,
    "comments": 2,
    "shares": 1
@@ -3337,13 +3213,13 @@
    "links": {},
    "per_platform": {
     "tiktok": {
-     "views": 1049,
+     "views": 1052,
      "likes": 10,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1049,
+   "views": 1052,
    "likes": 10,
    "comments": 1,
    "shares": 0
@@ -3696,13 +3572,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 232,
+     "views": 233,
      "likes": 3,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 232,
+   "views": 233,
    "likes": 3,
    "comments": 1,
    "shares": 0
@@ -3806,13 +3682,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 969,
+     "views": 970,
      "likes": 13,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 969,
+   "views": 970,
    "likes": 13,
    "comments": 1,
    "shares": 0
@@ -3876,13 +3752,13 @@
    "edit_style": false,
    "per_platform": {
     "tiktok": {
-     "views": 230,
+     "views": 231,
      "likes": 11,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 230,
+   "views": 231,
    "likes": 11,
    "comments": 1,
    "shares": 0
@@ -4023,13 +3899,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 1950,
+     "views": 1952,
      "likes": 43,
      "comments": 3,
      "shares": 0
     }
    },
-   "views": 1950,
+   "views": 1952,
    "likes": 43,
    "comments": 3,
    "shares": 0
@@ -4095,13 +3971,13 @@
    "edit_style": false,
    "per_platform": {
     "instagram": {
-     "views": 172,
+     "views": 173,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 172,
+   "views": 173,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -4275,13 +4151,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 184,
+     "views": 185,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 184,
+   "views": 185,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -4602,13 +4478,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 688,
+     "views": 690,
      "likes": 10,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 688,
+   "views": 690,
    "likes": 10,
    "comments": 1,
    "shares": 0
@@ -4712,13 +4588,13 @@
    "edit_style": false,
    "per_platform": {
     "youtube": {
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -4780,13 +4656,13 @@
    "edit_style": false,
    "per_platform": {
     "tiktok": {
-     "views": 215,
+     "views": 217,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 215,
+   "views": 217,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -4925,13 +4801,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 219,
+     "views": 220,
      "likes": 3,
      "comments": 3,
      "shares": 0
     }
    },
-   "views": 219,
+   "views": 220,
    "likes": 3,
    "comments": 3,
    "shares": 0
@@ -4959,13 +4835,13 @@
    "edit_style": false,
    "per_platform": {
     "instagram": {
-     "views": 124,
+     "views": 125,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 124,
+   "views": 125,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -5252,13 +5128,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 106,
+     "views": 107,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 106,
+   "views": 107,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -5290,13 +5166,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 225,
+     "views": 240,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 225,
+   "views": 240,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -5426,13 +5302,13 @@
    "edit_style": false,
    "per_platform": {
     "tiktok": {
-     "views": 304,
+     "views": 305,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 304,
+   "views": 305,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -5466,13 +5342,13 @@
    "edit_style": true,
    "per_platform": {
     "youtube": {
-     "views": 1796,
+     "views": 1799,
      "likes": 11,
      "comments": 2,
      "shares": 2
     }
    },
-   "views": 1796,
+   "views": 1799,
    "likes": 11,
    "comments": 2,
    "shares": 2
@@ -5504,13 +5380,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 3033,
+     "views": 3035,
      "likes": 33,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 3033,
+   "views": 3035,
    "likes": 33,
    "comments": 1,
    "shares": 0
@@ -5724,13 +5600,13 @@
    "edit_style": false,
    "per_platform": {
     "youtube": {
-     "views": 428,
+     "views": 477,
      "likes": 3,
      "comments": 1,
      "shares": 6
     }
    },
-   "views": 428,
+   "views": 477,
    "likes": 3,
    "comments": 1,
    "shares": 6
@@ -5796,13 +5672,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 1150,
+     "views": 1159,
      "likes": 20,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 1150,
+   "views": 1159,
    "likes": 20,
    "comments": 1,
    "shares": 0
@@ -5832,14 +5708,14 @@
    "edit_style": false,
    "per_platform": {
     "youtube": {
-     "views": 4339,
-     "likes": 109,
+     "views": 4653,
+     "likes": 117,
      "comments": 10,
      "shares": 6
     }
    },
-   "views": 4339,
-   "likes": 109,
+   "views": 4653,
+   "likes": 117,
    "comments": 10,
    "shares": 6
   },
@@ -6081,13 +5957,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 227,
+     "views": 228,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 227,
+   "views": 228,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -6115,13 +5991,13 @@
    "edit_style": false,
    "per_platform": {
     "instagram": {
-     "views": 130,
+     "views": 132,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 130,
+   "views": 132,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -6347,13 +6223,13 @@
    "edit_style": false,
    "per_platform": {
     "tiktok": {
-     "views": 462,
+     "views": 465,
      "likes": 6,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 462,
+   "views": 465,
    "likes": 6,
    "comments": 1,
    "shares": 0
@@ -6423,13 +6299,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 199,
+     "views": 206,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 199,
+   "views": 206,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -6461,13 +6337,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 89,
+     "views": 90,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 89,
+   "views": 90,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -6529,13 +6405,13 @@
    "edit_style": false,
    "per_platform": {
     "instagram": {
-     "views": 139,
+     "views": 140,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 139,
+   "views": 140,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -6563,13 +6439,13 @@
    "edit_style": false,
    "per_platform": {
     "tiktok": {
-     "views": 103,
+     "views": 105,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 103,
+   "views": 105,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -6597,13 +6473,13 @@
    "edit_style": false,
    "per_platform": {
     "tiktok": {
-     "views": 274,
+     "views": 282,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 274,
+   "views": 282,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -6675,14 +6551,14 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 481,
-     "likes": 5,
+     "views": 814,
+     "likes": 8,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 481,
-   "likes": 5,
+   "views": 814,
+   "likes": 8,
    "comments": 1,
    "shares": 0
   },
@@ -6709,13 +6585,13 @@
    "edit_style": false,
    "per_platform": {
     "instagram": {
-     "views": 42,
+     "views": 46,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 42,
+   "views": 46,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -6781,13 +6657,13 @@
    "edit_style": false,
    "per_platform": {
     "instagram": {
-     "views": 143,
+     "views": 144,
      "likes": 0,
      "comments": 1,
      "shares": 1
     }
    },
-   "views": 143,
+   "views": 144,
    "likes": 0,
    "comments": 1,
    "shares": 1
@@ -6819,13 +6695,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 118,
+     "views": 130,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 118,
+   "views": 130,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -6895,13 +6771,13 @@
    "edit_style": false,
    "per_platform": {
     "youtube": {
-     "views": 78,
+     "views": 93,
      "likes": 2,
      "comments": 1,
      "shares": 6
     }
    },
-   "views": 78,
+   "views": 93,
    "likes": 2,
    "comments": 1,
    "shares": 6
@@ -6929,13 +6805,13 @@
    "edit_style": false,
    "per_platform": {
     "tiktok": {
-     "views": 213,
+     "views": 214,
      "likes": 7,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 213,
+   "views": 214,
    "likes": 7,
    "comments": 1,
    "shares": 0
@@ -7002,13 +6878,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 91,
+     "views": 121,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 91,
+   "views": 121,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -7110,13 +6986,13 @@
    "edit_style": false,
    "per_platform": {
     "instagram": {
-     "views": 11,
+     "views": 13,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 11,
+   "views": 13,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -7144,13 +7020,13 @@
    "edit_style": false,
    "per_platform": {
     "tiktok": {
-     "views": 80,
+     "views": 84,
      "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 80,
+   "views": 84,
    "likes": 1,
    "comments": 1,
    "shares": 0
@@ -7178,14 +7054,14 @@
    "edit_style": false,
    "per_platform": {
     "tiktok": {
-     "views": 260,
-     "likes": 12,
+     "views": 278,
+     "likes": 13,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 260,
-   "likes": 12,
+   "views": 278,
+   "likes": 13,
    "comments": 1,
    "shares": 0
   },
@@ -7216,13 +7092,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 86,
+     "views": 120,
      "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 86,
+   "views": 120,
    "likes": 2,
    "comments": 1,
    "shares": 0
@@ -7254,13 +7130,13 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 83,
+     "views": 122,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 83,
+   "views": 122,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -7288,14 +7164,14 @@
    "edit_style": false,
    "per_platform": {
     "instagram": {
-     "views": 54,
-     "likes": 0,
+     "views": 166,
+     "likes": 1,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 54,
-   "likes": 0,
+   "views": 166,
+   "likes": 1,
    "comments": 1,
    "shares": 0
   },
@@ -7364,14 +7240,14 @@
    "edit_style": true,
    "per_platform": {
     "tiktok": {
-     "views": 34,
-     "likes": 1,
+     "views": 72,
+     "likes": 2,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 34,
-   "likes": 1,
+   "views": 72,
+   "likes": 2,
    "comments": 1,
    "shares": 0
   },
@@ -7398,14 +7274,14 @@
    "edit_style": false,
    "per_platform": {
     "tiktok": {
-     "views": 54,
-     "likes": 5,
+     "views": 234,
+     "likes": 10,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 54,
-   "likes": 5,
+   "views": 234,
+   "likes": 10,
    "comments": 1,
    "shares": 0
   },
@@ -7433,13 +7309,13 @@
    "edit_style": false,
    "per_platform": {
     "instagram": {
-     "views": 39,
+     "views": 51,
      "likes": 0,
      "comments": 1,
      "shares": 0
     }
    },
-   "views": 39,
+   "views": 51,
    "likes": 0,
    "comments": 1,
    "shares": 0
@@ -7479,6 +7355,44 @@
    "likes": 0,
    "comments": 0,
    "shares": 2
+  },
+  {
+   "name": "20261228071736_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4",
+   "request_id": "f7413b75d7a242dcbcca9303aa77cf19",
+   "posted_at": 1798492243,
+   "streamer": "ljatif",
+   "hook": "Ljatif totalno pukao tokom lajva",
+   "title": "Ljatif totalno pukao tokom lajva",
+   "layout": "split",
+   "source": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "hook_style": "A",
+   "recycled_from": null,
+   "made_at": 1798442437,
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0
+   },
+   "profile": "gta",
+   "user": "gta",
+   "direct": null,
+   "links": {},
+   "edit_style": true,
+   "per_platform": {
+    "tiktok": {
+     "views": 61,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    }
+   },
+   "views": 61,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0
   }
  ]
 }
