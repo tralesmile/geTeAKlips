@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797800970,
-  "agent": "creator",
-  "kind": "start",
-  "text": "create: Write 5 punchy Serbian hooks focusing on Ljatif and Baka Prase, plus 2 English text-story outlines for Biciklom."
- },
- {
   "at": 1797800972,
   "agent": "creator",
   "kind": "fail",
@@ -1798,5 +1792,11 @@
   "agent": "claude_strategist",
   "kind": "done",
   "text": "Kai YouTube = 35% of 206k weekly views; Baka TikTok test passed; Instagram clips still fail (yugomemi median 8). 5 proposals: Kai queue 6 (settings), Kai 3rd slot, reality queue 8, Baka IG check 3 Jan, subscribe line."
+ },
+ {
+  "at": 1798445334,
+  "agent": "reporter",
+  "kind": "start",
+  "text": "snapshot: Save today's numbers and send alerts."
  }
 ]

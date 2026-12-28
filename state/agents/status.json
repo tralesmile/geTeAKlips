@@ -90,10 +90,10 @@
   },
   "reporter": {
    "runs": 11,
-   "state": "done",
+   "state": "working",
    "task": "Save today's numbers and send alerts.",
    "job": "snapshot",
-   "started_at": 1798358935,
+   "started_at": 1798445333,
    "finished_at": 1798358966,
    "last_ok": 1798358966,
    "summary": "saved today's numbers: 13 accounts, 2,616 followers in total, queue 59; 0 alert(s) sent"
@@ -109,8 +109,8 @@
    "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798442756,
+ "current": "reporter",
+ "updated": 1798445333,
  "done_today": {
   "2026-12-27": [
    "analyst/analyze",
