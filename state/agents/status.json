@@ -89,14 +89,14 @@
    "summary": "Checked runs, errors, timer: all fine, only 4 small Kick timeouts and 1 empty Baka Prase slot. No approved builds, no code changes."
   },
   "reporter": {
-   "runs": 12,
-   "state": "working",
+   "runs": 13,
+   "state": "done",
    "task": "Write last week's report.",
    "job": "weekly",
    "started_at": 1798456513,
-   "finished_at": 1798445370,
-   "last_ok": 1798445370,
-   "summary": "saved today's numbers: 13 accounts, 2,621 followers in total, queue 67; 1 alert(s) sent"
+   "finished_at": 1798456724,
+   "last_ok": 1798456724,
+   "summary": "Week 52 (21 Dec – 27 Dec 2026) report: 247 posts, 206,688 views (before: 143,263)"
   },
   "checker": {
    "runs": 4,
@@ -109,8 +109,8 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "reporter",
- "updated": 1798456513,
+ "current": null,
+ "updated": 1798456724,
  "done_today": {
   "2026-12-28": [
    "analyst/analyze",
@@ -121,6 +121,7 @@
    "orchestrator/brief",
    "orchestrator/plan",
    "reporter/snapshot",
+   "reporter/weekly",
    "worker/apply"
   ]
  },

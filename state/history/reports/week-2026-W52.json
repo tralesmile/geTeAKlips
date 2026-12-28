@@ -1,0 +1,613 @@
+{
+ "id": "week-2026-W52",
+ "kind": "week",
+ "title": "Week 52 (21 Dec – 27 Dec 2026)",
+ "start": "2026-12-21",
+ "end": "2026-12-28",
+ "made_at": 1798456515,
+ "totals": {
+  "posts": 247,
+  "views": 206688,
+  "prev_posts": 154,
+  "prev_views": 143263,
+  "followers_change": 9
+ },
+ "accounts": {
+  "default/instagram": {
+   "name": "carczarr IG",
+   "posts": 21,
+   "views": 3079,
+   "median": 149,
+   "engagement": 1.72,
+   "best": {
+    "hook": "Ruski tenk za balkanske planine",
+    "views": 206,
+    "slot": "carczarr_auto"
+   },
+   "prev_views": 4086,
+   "prev_median": 161,
+   "followers": {
+    "start": 702,
+    "end": 698,
+    "change": -4
+   },
+   "trend": "flat"
+  },
+  "default/tiktok": {
+   "name": "carczarr TikTok",
+   "posts": 30,
+   "views": 33671,
+   "median": 373,
+   "engagement": 10.02,
+   "best": {
+    "hook": "Baka Prase otkrio ishod borbe",
+    "views": 9890,
+    "slot": "carczarr_baka"
+   },
+   "prev_views": 16811,
+   "prev_median": 627,
+   "followers": {
+    "start": 9,
+    "end": 9,
+    "change": 0
+   },
+   "trend": "down"
+  },
+  "kai/instagram": {
+   "name": "yugomemi IG",
+   "posts": 19,
+   "views": 1989,
+   "median": 8,
+   "engagement": 2.26,
+   "best": {
+    "hook": "Baka Prase otkrio ishod borbe",
+    "views": 473,
+    "slot": "yugomemi_baka"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 12,
+    "end": 12,
+    "change": 0
+   },
+   "trend": "new"
+  },
+  "kai/youtube": {
+   "name": "MaloGaze YouTube",
+   "posts": 12,
+   "views": 72050,
+   "median": 1186,
+   "engagement": 0.57,
+   "best": {
+    "hook": "Why did this fan confront Kai Cenat?",
+    "views": 31080,
+    "slot": "kai"
+   },
+   "prev_views": 14374,
+   "prev_median": 2142,
+   "followers": {
+    "start": 4,
+    "end": 14,
+    "change": 10
+   },
+   "trend": "down"
+  },
+  "gta/tiktok": {
+   "name": "@marlog2 TikTok",
+   "posts": 28,
+   "views": 37235,
+   "median": 628,
+   "engagement": 1.25,
+   "best": {
+    "hook": "Genije kupio Ladu pa se pokajao",
+    "views": 13637,
+    "slot": "gta"
+   },
+   "prev_views": 86572,
+   "prev_median": 923,
+   "followers": {
+    "start": 38,
+    "end": 42,
+    "change": 4
+   },
+   "trend": "down"
+  },
+  "tips/instagram": {
+   "name": "yugoslovenko IG",
+   "posts": 50,
+   "views": 8129,
+   "median": 151,
+   "engagement": 0.62,
+   "best": {
+    "hook": "baba daje pare unuku tajno",
+    "views": 395,
+    "slot": "tips"
+   },
+   "prev_views": 6622,
+   "prev_median": 202,
+   "followers": {
+    "start": 1628,
+    "end": 1624,
+    "change": -4
+   },
+   "trend": "down"
+  },
+  "gta/instagram": {
+   "name": "@tipsterko IG",
+   "posts": 0,
+   "views": 0,
+   "median": 0,
+   "engagement": 0,
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 52,
+    "end": 52,
+    "change": 0
+   },
+   "trend": "new"
+  },
+  "default/youtube": {
+   "name": "carczarr YouTube",
+   "posts": 0,
+   "views": 0,
+   "median": 0,
+   "engagement": 0,
+   "prev_views": 31,
+   "prev_median": 3,
+   "followers": {
+    "start": 85,
+    "end": 85,
+    "change": 0
+   },
+   "trend": "down"
+  },
+  "kai/tiktok": {
+   "name": "MaloGaze TikTok",
+   "posts": 26,
+   "views": 5660,
+   "median": 208,
+   "engagement": 1.22,
+   "best": {
+    "hook": "The Hardest Would You Rather Ever (Gen Z Edition)",
+    "views": 573,
+    "slot": "malogaze_wyr"
+   },
+   "prev_views": 5505,
+   "prev_median": 226,
+   "followers": {
+    "start": 5,
+    "end": 5,
+    "change": 0
+   },
+   "trend": "flat"
+  },
+  "tips/youtube": {
+   "name": "Reality YouTube",
+   "posts": 13,
+   "views": 22215,
+   "median": 220,
+   "engagement": 1.02,
+   "best": {
+    "hook": "Rudolf Mijačević pobednik Supertalenta 2026",
+    "views": 10564,
+    "slot": "yugo_reality"
+   },
+   "prev_views": 19,
+   "prev_median": 9,
+   "followers": {
+    "start": 39,
+    "end": 42,
+    "change": 3
+   },
+   "trend": "up"
+  },
+  "tips/tiktok": {
+   "name": "MaliGangster TikTok",
+   "posts": 21,
+   "views": 11976,
+   "median": 281,
+   "engagement": 2.23,
+   "best": {
+    "hook": "Kad ti Karleuša kaže da si balkanska Britni Spirs",
+    "views": 3408,
+    "slot": "maligangster"
+   },
+   "prev_views": 11,
+   "prev_median": 5,
+   "followers": {
+    "start": 0,
+    "end": 0,
+    "change": 0
+   },
+   "trend": "up"
+  },
+  "dom/youtube": {
+   "name": "Biciklom YouTube",
+   "posts": 2,
+   "views": 2,
+   "median": 1,
+   "engagement": 100.0,
+   "best": {
+    "hook": "Kad braniš među na selu",
+    "views": 2,
+    "slot": "biciklom_crtaci"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 4,
+    "end": 4,
+    "change": 0
+   },
+   "trend": "new"
+  },
+  "dom/tiktok": {
+   "name": "Biciklom TikTok",
+   "posts": 6,
+   "views": 6917,
+   "median": 393,
+   "engagement": 19.79,
+   "best": {
+    "hook": "How did Dom not guess this?",
+    "views": 4997,
+    "slot": "dom"
+   },
+   "prev_views": 3428,
+   "prev_median": 154,
+   "followers": {
+    "start": 29,
+    "end": 29,
+    "change": 0
+   },
+   "trend": "up"
+  }
+ },
+ "kinds": {
+  "clip": {
+   "posts": 151,
+   "views": 189970,
+   "median": 257,
+   "engagement": 3.27,
+   "best": {
+    "hook": "Why did this fan confront Kai Cenat?",
+    "views": 31080
+   }
+  },
+  "meme:breaking": {
+   "posts": 8,
+   "views": 2143,
+   "median": 249,
+   "engagement": 0.14,
+   "best": {
+    "hook": "baba daje pare unuku tajno",
+    "views": 395
+   }
+  },
+  "wyr": {
+   "posts": 7,
+   "views": 1528,
+   "median": 187,
+   "engagement": 1.11,
+   "best": {
+    "hook": "The Hardest Would You Rather Ever (Gen Z Edition)",
+    "views": 573
+   }
+  },
+  "meme:chat": {
+   "posts": 14,
+   "views": 2388,
+   "median": 184,
+   "engagement": 0.34,
+   "best": {
+    "hook": "mama pronalazi izgubljene stvari",
+    "views": 327
+   }
+  },
+  "toon": {
+   "posts": 61,
+   "views": 10220,
+   "median": 149,
+   "engagement": 1.37,
+   "best": {
+    "hook": "What If Earth's Core Froze?",
+    "views": 487
+   }
+  },
+  "meme:jokes": {
+   "posts": 6,
+   "views": 439,
+   "median": 74,
+   "engagement": 0.0,
+   "best": {
+    "hook": "dnevna doza balkanskih viceva",
+    "views": 84
+   }
+  }
+ },
+ "streamers": {
+  "kaicenat": {
+   "posts": 12,
+   "views": 72050,
+   "median": 1186,
+   "engagement": 0.57,
+   "best": {
+    "hook": "Why did this fan confront Kai Cenat?",
+    "views": 31080
+   }
+  },
+  "zile": {
+   "posts": 7,
+   "views": 10277,
+   "median": 969,
+   "engagement": 1.24,
+   "best": {
+    "hook": "Da li Zile ima pevački talenat?",
+    "views": 4846
+   }
+  },
+  "stale": {
+   "posts": 3,
+   "views": 4350,
+   "median": 895,
+   "engagement": 0.99,
+   "best": {
+    "hook": "Kako je Stale uspeo ovo da uradi?",
+    "views": 2679
+   }
+  },
+  "genije": {
+   "posts": 5,
+   "views": 16509,
+   "median": 796,
+   "engagement": 1.27,
+   "best": {
+    "hook": "Genije kupio Ladu pa se pokajao",
+    "views": 13637
+   }
+  },
+  "mireoriginal": {
+   "posts": 6,
+   "views": 4498,
+   "median": 695,
+   "engagement": 2.45,
+   "best": {
+    "hook": "Zašto je Mire izjavio saučešće ortaku?",
+    "views": 1880
+   }
+  },
+  "ljatif": {
+   "posts": 8,
+   "views": 7558,
+   "median": 625,
+   "engagement": 0.71,
+   "best": {
+    "hook": "Zašto je Ljatif ovako poludeo?",
+    "views": 2859
+   }
+  },
+  "delic": {
+   "posts": 8,
+   "views": 3122,
+   "median": 363,
+   "engagement": 0.83,
+   "best": {
+    "hook": "Da li je Delić stvarno dobar?",
+    "views": 756
+   }
+  },
+  "tutz": {
+   "posts": 4,
+   "views": 1448,
+   "median": 324,
+   "engagement": 0.76,
+   "best": {
+    "hook": "Tutz bezi od manijaka koji ga juri",
+    "views": 700
+   }
+  },
+  "top3-kai": {
+   "posts": 7,
+   "views": 2623,
+   "median": 257,
+   "engagement": 1.22,
+   "best": {
+    "hook": "Top 3 Kai Cenat moments of the day 😂 21.12. #shorts",
+    "views": 922
+   }
+  },
+  "pink": {
+   "posts": 33,
+   "views": 13118,
+   "median": 250,
+   "engagement": 2.15,
+   "best": {
+    "hook": "Kad ti Karleuša kaže da si balkanska Britni Spirs",
+    "views": 3408
+   }
+  },
+  "reality": {
+   "posts": 13,
+   "views": 22215,
+   "median": 220,
+   "engagement": 1.02,
+   "best": {
+    "hook": "Rudolf Mijačević pobednik Supertalenta 2026",
+    "views": 10564
+   }
+  },
+  "lux27": {
+   "posts": 3,
+   "views": 732,
+   "median": 212,
+   "engagement": 2.19,
+   "best": {
+    "hook": "Zašto je Lux napao Marka Jacka?",
+    "views": 445
+   }
+  }
+ },
+ "top": [
+  {
+   "hook": "Why did this fan confront Kai Cenat?",
+   "slot": "kai",
+   "kind": "clip",
+   "views": 31080
+  },
+  {
+   "hook": "Why was this fan shocked by Kai",
+   "slot": "kai",
+   "kind": "clip",
+   "views": 29774
+  },
+  {
+   "hook": "Genije kupio Ladu pa se pokajao",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 13637
+  },
+  {
+   "hook": "Rudolf Mijačević pobednik Supertalenta 2026",
+   "slot": "yugo_reality",
+   "kind": "clip",
+   "views": 10564
+  },
+  {
+   "hook": "Baka Prase otkrio ishod borbe",
+   "slot": "carczarr_baka",
+   "kind": "clip",
+   "views": 9890
+  },
+  {
+   "hook": "Baka Prase brutalno o Marku Jacku",
+   "slot": "carczarr_baka",
+   "kind": "clip",
+   "views": 8736
+  },
+  {
+   "hook": "Pesma koja pogađa pravo u srce",
+   "slot": "yugo_reality",
+   "kind": "clip",
+   "views": 8214
+  },
+  {
+   "hook": "How did Dom not guess this?",
+   "slot": "dom",
+   "kind": "clip",
+   "views": 4997
+  },
+  {
+   "hook": "Da li Zile ima pevački talenat?",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 4846
+  },
+  {
+   "hook": "Kad ti Karleuša kaže da si balkanska Britni Spirs",
+   "slot": "maligangster",
+   "kind": "clip",
+   "views": 3408
+  }
+ ],
+ "health": {
+  "jobs": {
+   "AI agents": {
+    "ok": 50,
+    "failed": 0
+   },
+   "Check Gemini keys": {
+    "ok": 5,
+    "failed": 1
+   },
+   "Deploy Clip Studio API": {
+    "ok": 3,
+    "failed": 0
+   },
+   "Post clip": {
+    "ok": 132,
+    "failed": 0
+   },
+   "Make clips": {
+    "ok": 74,
+    "failed": 0
+   },
+   "Health check": {
+    "ok": 14,
+    "failed": 0
+   },
+   "Daily stats": {
+    "ok": 8,
+    "failed": 0
+   },
+   "YouTube Top 3": {
+    "ok": 28,
+    "failed": 0
+   },
+   "Probe sources": {
+    "ok": 2,
+    "failed": 0
+   },
+   "Test a new format": {
+    "ok": 3,
+    "failed": 0
+   },
+   "Test subtitles": {
+    "ok": 1,
+    "failed": 0
+   },
+   "Trend radar": {
+    "ok": 8,
+    "failed": 0
+   },
+   "Pinkove Zvezde now": {
+    "ok": 1,
+    "failed": 0
+   },
+   "Analyze a video": {
+    "ok": 2,
+    "failed": 0
+   },
+   "Fix GTA titles on YouTube": {
+    "ok": 2,
+    "failed": 0
+   },
+   "Style samples (review only)": {
+    "ok": 2,
+    "failed": 0
+   },
+   "Cartoon dub samples (review only)": {
+    "ok": 2,
+    "failed": 2
+   },
+   "Cartoon dubs (Biciklom YouTube)": {
+    "ok": 1,
+    "failed": 0
+   }
+  },
+  "errors": {
+   "ai": 17,
+   "post/yugo_reality": 7,
+   "agents/researcher": 4,
+   "agents/creator": 4,
+   "agents/designer": 3,
+   "agents/orchestrator": 2,
+   "post/maligangster": 1,
+   "post/biciklom_whatif": 1,
+   "post/carczarr_baka": 1,
+   "post/dom": 1,
+   "clips/kaicenat": 1
+  }
+ },
+ "team": {
+  "proposals": 32,
+  "approved": 9,
+  "rejected": 8
+ },
+ "tips": {
+  "settled": 3,
+  "won": 3
+ },
+ "goals": [],
+ "comment": "* Top account & post: MaloGaze YouTube led overall traffic with 72,050 views, driven by the week's best post, \"Why did this fan confront Kai Cenat?\" (31,080 views).\n* Top content type: Clips were the clear winner across all platforms, generating 189,970 of your 206,688 total views.\n* What is weak: yugoslovenko IG required high output (50 posts) for only 8,129 views as its median dropped from 202 to 151, while toon formats generated just 10,220 views across 61 posts.\n* Best next step: Shift output away from low-performing toons and meme formats to produce more clips for high-traction accounts like MaloGaze YouTube.\n* Goals at risk: None—there are no active goals listed for this period."
+}

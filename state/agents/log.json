@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797844163,
-  "agent": "ops",
-  "kind": "done",
-  "text": "AI quota exhausted and carczarr_baka slot empty"
- },
- {
   "at": 1797844165,
   "agent": "analyst",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "reporter",
   "kind": "start",
   "text": "weekly: Write last week's report."
+ },
+ {
+  "at": 1798456725,
+  "agent": "reporter",
+  "kind": "done",
+  "text": "Week 52 (21 Dec – 27 Dec 2026) report: 247 posts, 206,688 views (before: 143,263)"
  }
 ]

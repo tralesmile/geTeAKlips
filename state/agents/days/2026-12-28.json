@@ -443,5 +443,14 @@
   "at": 1798456511,
   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
   "new_proposals": 0
+ },
+ "reporter_weekly": {
+  "summary": "Week 52 (21 Dec – 27 Dec 2026) report: 247 posts, 206,688 views (before: 143,263)",
+  "report": "week-2026-W52",
+  "agent": "reporter",
+  "job": "weekly",
+  "at": 1798456724,
+  "task": "Write last week's report.",
+  "new_proposals": 0
  }
 }
