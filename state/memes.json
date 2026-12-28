@@ -3014,5 +3014,44 @@
   "direct": null,
   "likes": 0,
   "views": 253
+ },
+ {
+  "format": "chat",
+  "topic": "koverta za svadbu i rodbina",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Koliko stavljamo rođaku u kovertu za svadbu u subotu?"
+   },
+   {
+    "from": "Ćale",
+    "text": "100 evra je sasvim dovoljno, nismo rod rođeni."
+   },
+   {
+    "from": "Mama",
+    "text": "Kako 100 kad su oni nama pre tri godine dali 150 i još doneli tortu!"
+   },
+   {
+    "from": "Baba",
+    "text": "Stavi 200 da ne pukne bruka, a bombonjeru od tetke spakujte kao dodatni poklon."
+   },
+   {
+    "from": "Ćale",
+    "text": "Baba, ta bombonjera kruži po rodbini još od 2018. godine..."
+   }
+  ],
+  "jokes": [],
+  "caption": "Pravilo broj jedan na balkanskim svadbama: koverta mora da pokrije stolicu i još malo preko! ✉️ Koji je vaš porodični protokol za svadbe? 👇",
+  "comment": "Koliko je kod vas standard u koverti za rođake? ✉️ 🅰️ 100€ ili 🅱️ 200€?",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798460667,
+  "request_id": "676f356ad18a4a919ae7959ad47ff620",
+  "direct": null
  }
 ]

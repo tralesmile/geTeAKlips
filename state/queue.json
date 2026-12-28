@@ -1,5 +1,5 @@
 {
- "updated": 1798456260,
+ "updated": 1798460761,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -90,66 +90,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261226231536_00_genije_01a2b37f-2d10-7f13-9118-b72941a50338_10512.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226231536_00_genije_01a2b37f-2d10-7f13-9118-b72941a50338_10512.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226231536_00_genije_01a2b37f-2d10-7f13-9118-b72941a50338_10512.mp4",
-   "made_at": 1798327727,
-   "hook": "Genije: komšije i Srbijašume sekli drveće",
-   "title": "Genije otkriva da su mu obeležili drveće za seču na placu",
-   "caption": "Genije priča o drami oko placa: komšije, šuma i drveće obeleženo za seču na njegovom zemljištu. Šta biste vi uradili?",
-   "layout": "wide",
-   "duration": null,
-   "said": "pored moje kuće, razumeš. i tu, i pored njegova i pored moje. I on poseku šumu. Jel, to okej, Burec. I još i obeleži nekoliko drveća direkt uz moj plac za sečenje. Zato što njenom vratu pače... Kome pripada ta šuma? Nikom, gradu, Beogradu, brate. Srbija šume. čemu, Burec? I oni otiđu vrato, nekoga potplatio, razumeš, da mož' dođe obeleži ovo drveće i da poseče. I te, brate, stavio je direkt...",
-   "check": {
-    "ai": true,
-    "fixed": 8,
-    "dropped": 0,
-    "texts_fixed": [
-     "hook"
-    ],
-    "examples": [
-     "posegu → poseku",
-     "šumo. → šumu.",
-     "obeleženeš → obeleži",
-     "njemom → njenom",
-     "vrato → vratu",
-     "otišu → otiđu"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261226231536_01_genije_01a2b37f-2d10-7f13-9118-b72941a50338_10512.mp4",
-   "streamer": "genije",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226231536_01_genije_01a2b37f-2d10-7f13-9118-b72941a50338_10512.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226231536_01_genije_01a2b37f-2d10-7f13-9118-b72941a50338_10512.mp4",
-   "made_at": 1798327901,
-   "hook": "Može li Pinky sad da jede tunu u postu?",
-   "title": "Genije i dilema: pileća supa greškom upala u posni tatar",
-   "caption": "Genije raspravlja o verskoj dilemi: pileća supa greškom završila u posnom tataru. Da li se to računa kao post?",
-   "layout": "split",
-   "duration": null,
-   "said": "tartar. Pa, tatar. E. E. da li to onda znači da Pinkie više ne sme da jede taj tuna tartar, zato što... Ajde, nego još ne lupetajte, previše povodite ovim, niste normalni, prekida se s pile. Ajde, prekinite. Ali, pile, pile nije posno. Pa šta, magijski neki, neki, neki, prosula se supa, ili slučajno. ili se prašta. A može, a može...",
-   "check": {
-    "ai": true,
-    "fixed": 20,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Ta, → Pa,",
-     "smode → sme da",
-     "zašto → zato",
-     "je... → što...",
-     "neko → nego",
-     "ješte → još"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261227004425_00_genije_01a2b37f-2d10-7f13-9118-b72941a50338_5112.mp4",
@@ -1173,30 +1113,6 @@
      "naopet. → naopako.",
      "Sper → Super",
      "mulje, → mulja,"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228071736_00_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228071736_00_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228071736_00_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4",
-   "made_at": 1798442335,
-   "hook": "Zašto je Ljatif ovo izgubio?",
-   "title": "Ljatif ostao bez teksta usred lajva",
-   "caption": "Ljatif doživeo totalni šok u lajvu i ostao bez teksta. Ko je ovo osetio na svojoj koži? #ljatif #balkan #sok",
-   "layout": "split",
-   "duration": null,
-   "said": "Zapevci, spusti prosa, zapenki.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Zapenki, → Zapevci"
     ],
     "rejected": null
    }
