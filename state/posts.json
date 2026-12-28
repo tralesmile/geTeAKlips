@@ -1,47 +1,5 @@
 [
  {
-  "name": "20261210103340_00_lacy_v2954406906_1348.mp4",
-  "request_id": "358bae07ff334d5fad4a0f460b867db0",
-  "posted_at": 1796908318,
-  "streamer": "lacy",
-  "hook": "Lacy cannot believe what Marlon is packing",
-  "title": "Lacy Reacts to Marlon's Calvin Klein Ad Reveal | GTA 6 Stream",
-  "layout": "split",
-  "source": "twitch-vod",
-  "platforms": [
-   "instagram"
-  ],
-  "links": {}
- },
- {
-  "name": "20261209152055_00_mireoriginal_01a23c9a-1688-702d-9ccb-76c76ad4612a_0.mp4",
-  "request_id": "4414e2bd2ce244f3892743cd1bd7a2d8",
-  "posted_at": 1796911897,
-  "streamer": "mireoriginal",
-  "hook": "Mire cenjka 15 stolova, nema milosti",
-  "title": "Mire se cenjka oko 15 stolova i cena samo raste | Mire",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261209181049_00_kaicenat_clip355618626_0.mp4",
-  "request_id": "9f7434819423479fb670388ca4ec0f64",
-  "posted_at": 1796911983,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat announces a Marvel marathon",
-  "title": "Kai Cenat Announces the Marvel Movie Marathon Lineup",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "20261209152055_01_mireoriginal_01a23c9a-1688-702d-9ccb-76c76ad4612a_0.mp4",
   "request_id": "f3de60b6170a460d9bef27af20316699",
   "posted_at": 1796915523,
@@ -8094,6 +8052,77 @@
   "direct": null,
   "links": {},
   "edit_style": true
+ },
+ {
+  "name": "20261227224957_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+  "request_id": "ae337db447bf4b5cb7477534a1878587",
+  "posted_at": 1798488647,
+  "streamer": "delic",
+  "hook": "Za\u0161to je Deli\u0107 ovako poludio?",
+  "title": "Deli\u0107 izgubio \u017eivce u toku partije",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798411849,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 0
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261220152606_4_pink_videoplayback_1762.mp4",
+  "request_id": "8c8b4c8f4b5c4bbcaa125864e5ca17e4",
+  "posted_at": 1798488702,
+  "streamer": "pink",
+  "hook": "Kad slu\u010dajno ugasi\u0161 glas ro\u0111enom kandidatu",
+  "title": "Zorica sama sebi ugasila glas",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797780400,
+  "check": null,
+  "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261220152606_4_pink_videoplayback_1762.mp4",
+  "request_id": "839e450c6a4e4ee694cb26024c5aa034",
+  "posted_at": 1798488722,
+  "streamer": "pink",
+  "hook": "Kad slu\u010dajno ugasi\u0161 glas ro\u0111enom kandidatu",
+  "title": "Zorica sama sebi ugasila glas",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797780400,
+  "check": null,
+  "profile": "plavimikimaus",
+  "user": "dom",
+  "direct": null,
+  "links": {},
+  "mirror_of": "maligangster",
+  "edit_style": false
  },
  {
   "name": "top3_kai_20261228.mp4",
