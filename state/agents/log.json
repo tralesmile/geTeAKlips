@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797801269,
-  "agent": "worker",
-  "kind": "start",
-  "text": "apply: Apply what the owner approved."
- },
- {
   "at": 1797801271,
   "agent": "worker",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "Focusing today on fixing Kick download errors, restocking empty queues, and pushing Mire and Ljatif drama clips on TikTok."
+ },
+ {
+  "at": 1798448932,
+  "agent": "ops",
+  "kind": "start",
+  "text": "check: Investigate Kick download failures for Ljatif and Zile, and ensure restock runs for low queues (biciklom_crtaci, kai, yugo_reality)."
  }
 ]
