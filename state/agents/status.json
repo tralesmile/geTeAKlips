@@ -42,10 +42,10 @@
   },
   "creator": {
    "runs": 7,
-   "state": "done",
-   "task": "Write 3 Serbian latinica hooks for new Mire and Ljatif drama moments ready to edit for balkan2 and gta TikTok.",
+   "state": "working",
+   "task": "Write 3 drama clip hooks in Serbian latinica targeting voice-chat fights between Mire and Ljatif.",
    "job": "create",
-   "started_at": 1798363046,
+   "started_at": 1798449396,
    "finished_at": 1798363093,
    "summary": "Nema Mire ili Ljatif klipova u redu za čekanje (Ljatif red je prazan), pa 3 hooka pišem za prave Genije klipove, koji pašu za gta i balkan2. Čim stignu novi Mire i Ljatif klipovi, pišem hookove za njih.",
    "last_ok": 1798363093
@@ -109,8 +109,8 @@
    "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798449395,
+ "current": "creator",
+ "updated": 1798449396,
  "done_today": {
   "2026-12-28": [
    "analyst/analyze",

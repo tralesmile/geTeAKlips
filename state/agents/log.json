@@ -12,12 +12,6 @@
   "text": "1 new proposal(s) for your OK"
  },
  {
-  "at": 1797837910,
-  "agent": "claude_strategist",
-  "kind": "proposal",
-  "text": "1 new proposal(s) for your OK"
- },
- {
   "at": 1797837911,
   "agent": "claude_strategist",
   "kind": "proposal",
@@ -1798,5 +1792,11 @@
   "agent": "analyst",
   "kind": "done",
   "text": "gta TikTok outperforms balkan2 by 33% on median views, while Ljatif averages 944 views across TikTok slots despite fresh Kick download errors."
+ },
+ {
+  "at": 1798449397,
+  "agent": "creator",
+  "kind": "start",
+  "text": "create: Write 3 drama clip hooks in Serbian latinica targeting voice-chat fights between Mire and Ljatif."
  }
 ]
