@@ -1,5 +1,5 @@
 {
- "updated": 1798412981,
+ "updated": 1798418196,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -90,63 +90,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261226113501_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226113501_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226113501_00_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
-   "made_at": 1798285467,
-   "hook": "Mire pao u dugove zbog imanja",
-   "title": "Mire ostao bez dinara i pao u dugove na strimu",
-   "caption": "Mire je uspeo da ode u debeli minus na strimu dok mu ekipa pravi haos. Da li biste vi oprostili ovoliki dug?",
-   "layout": "split",
-   "duration": null,
-   "said": "vratimo. A živine stoji kako stoji, kokoške smo tek kupili, svinje su se popričale, buraz moj. To se se popričale. Jesu, jesu. A za krave će oteliti. Kako, otkad ne imamo bika, moraš. Košta bik da kupim, mora da idem.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "popricale, → popričale",
-     "popricale. → popričale",
-     "otelita → otkad",
-     "moraz. → moraš",
-     "kupam, → kupim"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261226113501_01_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226113501_01_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261226113501_01_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
-   "made_at": 1798286312,
-   "hook": "Zašto je Mire poddivljao na ekipu",
-   "title": "Mire napravio haos zbog srušene građe na strimu",
-   "caption": "Mire nije mogao da veruje šta su mu saigrači uradili sa drvima na imanju. Kako biste vi reagovali u ovoj situaciji?",
-   "layout": "split",
-   "duration": null,
-   "said": "vinjac, za kokošinjac, za štalu, razumeš? Ne razumem, ovo je katastrofa, brete. Koji deo ne razumeš? Ovo je ludak iz luđake uradio što ste u vazdušnicu uradio. Sarmare, evo me teram ti, Bonsek, gde ćeš? Hoćeš tu da stojiš ti, hoćeš na kamare, gde ćeš ga? Stoj, čekaj, mora da se pokupi, izlazi iz kola, kupi ova drva. Čekaj.",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "bret. → brete",
-     "dio → deo",
-     "ludice → luđake",
-     "vastrujicu → vazdušnicu",
-     "gdje → gde",
-     "gdje → gde"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261226122417_01_mireoriginal_01a2ad74-0e90-7765-a249-5101cdf53c46_28172.mp4",
@@ -1605,6 +1548,45 @@
     "examples": [
      "jeve → Jebem",
      "Dvojita → Dvojka"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261227231825_00_reality_7724089035018292513_54.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227231825_00_reality_7724089035018292513_54.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227231825_00_reality_7724089035018292513_54.mp4",
+   "made_at": 1798413505,
+   "hook": "Jelena Karleuša otpevala Stojinov poznati hit",
+   "title": "Jelena Karleuša otpevala Stojinov hit „Nešto mi...”",
+   "caption": "Jelena Karleuša je na nastupu izvela popularni Stojinov hit „Nešto mi...”. Kako vam se dopada njena verzija ove pesme?",
+   "layout": "reality",
+   "duration": 54,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261227233305_00_kaicenat_clip3516829700_0.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227233305_00_kaicenat_clip3516829700_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227233305_00_kaicenat_clip3516829700_0.mp4",
+   "made_at": 1798414476,
+   "hook": "Kai Cenat takes the $50 dare",
+   "title": "Kai Cenat accepts a crazy water dare on stream",
+   "caption": "Kai Cenat is dared to jump in the water for fifty bucks and actually considers doing it. Would you take the dare?",
+   "layout": "wide",
+   "duration": null,
+   "said": "I'll gift you 50 subs if you jump in that water. and I'll do it. 50. 50, jump in the water. All right, baby, I don't know. 50, 50, jump in the water. Oh, God. Oh, God.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "songs → subs"
     ],
     "rejected": null
    }
