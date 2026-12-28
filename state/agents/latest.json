@@ -17,34 +17,40 @@
   "new_proposals": 0
  },
  "ops": {
-  "health": "good",
-  "summary": "System healthy with 38 posts in 24h, but Ljatif queue is empty (0) and reality (4) / crtaci (2) need restock.",
+  "health": "warning",
+  "summary": "Kick downloads failing for Ljatif and Zile via yt-dlp; biciklom_crtaci queue is empty.",
   "issues": [
    {
-    "title": "Ljatif has 0 waiting clips during drama focus",
-    "cause": "No recent clips generated from Ljatif VODs",
-    "fix": "Download and clip latest Ljatif Kick/YouTube VODs",
+    "title": "Kick scraper metadata failures for Ljatif and Zile",
+    "cause": "yt-dlp fails to fetch Kick JSON metadata over HTTPS (rate limit, anti-bot, or outdated yt-dlp)",
+    "fix": "Update yt-dlp to latest version and add retry/header fallbacks for Kick stream listing",
+    "who": "claude"
+   },
+   {
+    "title": "biciklom_crtaci slot has 0 waiting clips",
+    "cause": "No crtaci clips queued while slot runs daily at 17:07",
+    "fix": "Run crtaci clipper restock workflow",
     "who": "bot"
    },
    {
-    "title": "yugo_reality and biciklom_crtaci queues low",
-    "cause": "yugo_reality posts 3 times daily with only 4 clips left; crtaci has 2 clips left",
-    "fix": "Fetch next episode clips for reality and cartoon slots",
+    "title": "yugomemi_baka missed post due to empty slot queue",
+    "cause": "Slot ran when all ready bakaprase clips were exhausted",
+    "fix": "Restock Baka Prase queue before next scheduled post",
     "who": "bot"
    }
   ],
   "failed_jobs": [
    {
-    "job": "Cartoon dub samples (review only)",
+    "job": "Commentator versions for Instagram",
     "failed": 1,
-    "of": 1,
-    "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/51967060149"
+    "of": 4,
+    "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52130613394"
    }
   ],
   "agent": "ops",
   "job": "check",
-  "at": 1798362760,
-  "task": "Check downloader logs for any VOD fetch errors and restock low queues for yugo_reality and biciklom_crtaci.",
+  "at": 1798449224,
+  "task": "Investigate Kick download failures for Ljatif and Zile, and ensure restock runs for low queues (biciklom_crtaci, kai, yugo_reality).",
   "new_proposals": 1
  },
  "analyst": {

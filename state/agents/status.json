@@ -11,14 +11,14 @@
    "summary": "Focusing today on fixing Kick download errors, restocking empty queues, and pushing Mire and Ljatif drama clips on TikTok."
   },
   "ops": {
-   "runs": 11,
-   "state": "working",
+   "runs": 12,
+   "state": "done",
    "task": "Investigate Kick download failures for Ljatif and Zile, and ensure restock runs for low queues (biciklom_crtaci, kai, yugo_reality).",
    "job": "check",
    "started_at": 1798448931,
-   "finished_at": 1798362760,
-   "last_ok": 1798362760,
-   "summary": "System healthy with 38 posts in 24h, but Ljatif queue is empty (0) and reality (4) / crtaci (2) need restock."
+   "finished_at": 1798449224,
+   "last_ok": 1798449224,
+   "summary": "Kick downloads failing for Ljatif and Zile via yt-dlp; biciklom_crtaci queue is empty."
   },
   "analyst": {
    "runs": 10,
@@ -109,10 +109,11 @@
    "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "ops",
- "updated": 1798448931,
+ "current": null,
+ "updated": 1798449224,
  "done_today": {
   "2026-12-28": [
+   "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
   ]

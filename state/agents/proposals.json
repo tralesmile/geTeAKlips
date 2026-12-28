@@ -671,5 +671,22 @@
   "patch": null,
   "measure": null,
   "status": "checking"
+ },
+ {
+  "id": "ops4492241570",
+  "at": 1798449224,
+  "by": "ops",
+  "kind": "build",
+  "title": "Update yt-dlp and add resilient Kick metadata fetcher",
+  "why": "yt-dlp failed 3 times listing Kick videos for Ljatif and Zile due to HTTPS connection errors.",
+  "patch": null,
+  "measure": {
+   "metric": "errors",
+   "on": [
+    "clips/ljatif",
+    "clips/zile"
+   ]
+  },
+  "status": "checking"
  }
 ]

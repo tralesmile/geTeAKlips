@@ -27,5 +27,42 @@
   "at": 1798445409,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
+ },
+ "ops": {
+  "health": "warning",
+  "summary": "Kick downloads failing for Ljatif and Zile via yt-dlp; biciklom_crtaci queue is empty.",
+  "issues": [
+   {
+    "title": "Kick scraper metadata failures for Ljatif and Zile",
+    "cause": "yt-dlp fails to fetch Kick JSON metadata over HTTPS (rate limit, anti-bot, or outdated yt-dlp)",
+    "fix": "Update yt-dlp to latest version and add retry/header fallbacks for Kick stream listing",
+    "who": "claude"
+   },
+   {
+    "title": "biciklom_crtaci slot has 0 waiting clips",
+    "cause": "No crtaci clips queued while slot runs daily at 17:07",
+    "fix": "Run crtaci clipper restock workflow",
+    "who": "bot"
+   },
+   {
+    "title": "yugomemi_baka missed post due to empty slot queue",
+    "cause": "Slot ran when all ready bakaprase clips were exhausted",
+    "fix": "Restock Baka Prase queue before next scheduled post",
+    "who": "bot"
+   }
+  ],
+  "failed_jobs": [
+   {
+    "job": "Commentator versions for Instagram",
+    "failed": 1,
+    "of": 4,
+    "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52130613394"
+   }
+  ],
+  "agent": "ops",
+  "job": "check",
+  "at": 1798449224,
+  "task": "Investigate Kick download failures for Ljatif and Zile, and ensure restock runs for low queues (biciklom_crtaci, kai, yugo_reality).",
+  "new_proposals": 1
  }
 }

@@ -1,17 +1,5 @@
 [
  {
-  "at": 1797801271,
-  "agent": "worker",
-  "kind": "done",
-  "text": "applied 1: Raise Ljatif clipping target to 10; handed to Claude 1: Fix whatif script generator pipeline · 2 waiting for your OK"
- },
- {
-  "at": 1797801291,
-  "agent": "worker",
-  "kind": "start",
-  "text": "apply: Apply what the owner approved."
- },
- {
   "at": 1797801292,
   "agent": "worker",
   "kind": "done",
@@ -1798,5 +1786,17 @@
   "agent": "ops",
   "kind": "start",
   "text": "check: Investigate Kick download failures for Ljatif and Zile, and ensure restock runs for low queues (biciklom_crtaci, kai, yugo_reality)."
+ },
+ {
+  "at": 1798449224,
+  "agent": "ops",
+  "kind": "proposal",
+  "text": "1 new suggestion(s) for the Checker"
+ },
+ {
+  "at": 1798449224,
+  "agent": "ops",
+  "kind": "done",
+  "text": "Kick downloads failing for Ljatif and Zile via yt-dlp; biciklom_crtaci queue is empty."
  }
 ]
