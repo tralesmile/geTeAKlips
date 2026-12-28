@@ -590,5 +590,86 @@
   },
   "done_at": 1798366663,
   "result": "already done: Ljatif queue target is already set to 10 in studio.json."
+ },
+ {
+  "id": "cla4427344760",
+  "at": 1798442734,
+  "by": "claude_strategist",
+  "kind": "settings",
+  "title": "Kai Cenat: keep 6 clips ready instead of 3",
+  "why": "Kai YouTube made 72k of our 206k views this week (35%) from just 12 posts, avg ~6,000/post (best 31k). Only 4 clips wait for 2 posts a day, and the radar says clip more. Kai teased a 'Mafia reunion' (possible new Mafiathon) — a full queue is ready for it. Free.",
+  "patch": {
+   "streamers": {
+    "kaicenat": {
+     "queue_target": 6
+    }
+   }
+  },
+  "measure": {
+   "metric": "views",
+   "on": [
+    "kai"
+   ]
+  },
+  "status": "checking"
+ },
+ {
+  "id": "cla4427346840",
+  "at": 1798442734,
+  "by": "claude_strategist",
+  "kind": "idea",
+  "title": "Kai YouTube: add a 3rd daily Short at 19:07 (after the queue holds 6)",
+  "why": "Our 12:00 Kai posts averaged 12,685 views (5 posts) — best hour of the week; Kai is the only account with real YouTube reach. 19:00 is our 2nd-best evening hour (1,487 avg, 21 posts). Start once Kai has 6 clips waiting; drop it if the median per post falls under 1,000 in 14 days.",
+  "patch": null,
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "kai"
+   ]
+  },
+  "status": "checking"
+ },
+ {
+  "id": "cla4427348870",
+  "at": 1798442734,
+  "by": "claude_strategist",
+  "kind": "idea",
+  "title": "Reality YouTube: keep 8 clips ready (now 5) so slots stop going empty",
+  "why": "Reality YouTube posts 3x/day but the queue target is 5 and it ran dry on 25-26 Dec (2 missed posts, 0 clips). It already brings 22k views/week (best 10.5k, Supertalent). Change reality.queue_target 5->8 in config.yaml (a 1-line change Claude makes when you agree).",
+  "patch": null,
+  "measure": {
+   "metric": "views",
+   "on": [
+    "yugo_reality"
+   ]
+  },
+  "status": "checking"
+ },
+ {
+  "id": "cla4427350890",
+  "at": 1798442735,
+  "by": "claude_strategist",
+  "kind": "idea",
+  "title": "Baka Prase: TikTok test passed, Instagram copy decide on 3 Jan",
+  "why": "carczarr TikTok Baka: 14 posts, 22.4k views, 2 of our top 6 posts (9.9k, 8.7k) -> keep. yugomemi Instagram Baka: 19 posts, median 8 views. The commentator version started 27 Dec; on 3 Jan, if its median is still under 50, pause yugomemi_baka and keep the clips for TikTok only.",
+  "patch": null,
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "yugomemi_baka"
+   ]
+  },
+  "status": "checking"
+ },
+ {
+  "id": "cla4427352940",
+  "at": 1798442735,
+  "by": "claude_strategist",
+  "kind": "idea",
+  "title": "MaloGaze YouTube: ask viewers to subscribe (aim 500 subs)",
+  "why": "87k views in 30 days but only 14 subscribers (+10/week). From 1 Feb 2027 YouTube ad money needs 20M Shorts views/90 days (double), out of reach for now; the 500-subscriber tier (memberships, Super Thanks) is unchanged and is the realistic first goal. Add one short line 'Subscribe for daily Kai' to Kai Short titles/descriptions or a pinned comment (caption change = your OK).",
+  "patch": null,
+  "measure": null,
+  "status": "checking"
  }
 ]

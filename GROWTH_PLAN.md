@@ -267,3 +267,51 @@ pictures (free allowance, ~40–80/day — watch it), our renderer, captions, po
 | @tipsterko IG | record 33 W / 14 L (70%) | Balkan bettors | keep; results card still to build |
 
 **Decisions for the owner:** approve the AI-key idea (free, 5 minutes) — it unblocks the rest. Then the two builds.
+
+---
+
+## Weekly review — 28 Dec 2026 (Claude Strategist)
+
+**Numbers (7 days):** 246 posts, 206k views (+65% vs 125k last week). Queue 67. AI blackouts are gone (free Groq /
+Cloudflare backups); only 2 Kick timeouts in 24h (Ljatif, Zile — one-off, no action).
+
+**Findings**
+1. **Kai YouTube is now the biggest account:** 12 posts, 72k views (35% of everything), avg ~6,000, best 31k
+   ("Why did this fan confront Kai Cenat?"). The two 12:07 posts are the best hour of the week (12.7k avg). Kai teased
+   a "Mafia reunion" (maybe a new Mafiathon) ([Complex](https://www.complex.com/pop-culture/a/backwoodsaltar/kai-cenat-mafia-reunion-tease)).
+   Only 4 clips wait. Hook B on YouTube 9,204 vs A 1,523 avg, but 7 vs 5 posts and two 30k outliers → not proof.
+2. **YouTube money got harder:** from 1 Feb 2027 ads need 1,000 subs + 20M Shorts views in 90 days (was 10M) or 8,000
+   watch hours; the 500-subscriber fan-funding tier is unchanged
+   ([Notebookcheck](https://www.notebookcheck.net/YouTube-s-8-000-hour-rule-also-has-a-catch-for-existing-channels.1366446.0.html),
+   [Tubefilter](https://www.tubefilter.com/2026/08/10/youtube-partner-program-ad-eligibility-requirements-shorts/)).
+   MaloGaze YT does ~87k views/30 days with 14 subscribers → ads are far away; subscribers are the goal for 2027.
+3. **Balkan TikTok still the growth engine, but flatter:** @marlog2 (`gta`) 28 posts · median 628 (was 905), Genije
+   Lada clip 13.6k. Baka Prase test **passed** on carczarr TikTok (14 posts, 22.4k views, 9.9k + 8.7k hits). Baka is
+   in the press every week (new business, fights, girlfriend) ([Informer](https://informer.rs/dzet-set/estrada/1104512/baka-prase-kula-beograd)).
+4. **Instagram keeps failing with clips:** yugomemi Baka median **8** (19 posts), plavimikimaus Pink median 58,
+   toons/stories ~145. Instagram still ranks originals first and buries aggregators
+   ([Instagram](https://creators.instagram.com/blog/rewarding-original-creators-on-instagram)). The commentator
+   versions (27 Dec) are the test — judge on 3 Jan.
+5. **TikTok targets mass-produced AI spam** (politics, money, health first; still testing)
+   ([Uppbeat](https://uppbeat.io/blog/creator-news/tiktok-cracks-down-on-ai-spam-so-real-creators-can-stand-out-more)).
+   Our what-if / WYR TikToks (median 249 / 187, 6 followers) need visible variety, not templates; judge 2 Jan.
+
+**Accounts (keep / change / stop)**
+
+| Account | 7d posts · median · views | Audience | Verdict |
+|---|---|---|---|
+| MaloGaze YouTube (`kai` + Top 3) | 12 · 1,186 · 72k (+7 Top 3 · 257) | US Gen Z Kai fans | **keep, grow** (more Kai clips) |
+| @marlog2 TikTok (`gta`) | 28 · 628 · 37k | ex-YU teens/20s, GTA RP rage, beef, money | keep — engine |
+| carczarr TikTok (`balkan2` + Baka) | 16 · 472 · 11k + 14 · 273 · 22k | 94% North Macedonia, peak 20–23h | keep both |
+| Reality YouTube (`yugo_reality`) | 13 · 220 · 22k | Balkan reality fans | keep; queue too small |
+| MaliGangster TikTok (Pink) | 21 · 281 · 12k | Balkan reality fans | keep (it got unstuck) |
+| Biciklom TikTok (`dom`) | 5 · 327 · 6.5k | US Dom fans | paused (TikTok restriction) |
+| MaloGaze TikTok (whatif/wyr/aita) | 25 · 124–249 · 5.4k | US, cold start | judge 2 Jan |
+| yugoslovenko IG (toons, crtani) | 22 · 145 · 3.2k | RS/HR/BA, 35–54, 60% M | weak; judge 2 Jan |
+| carczarr IG (story/auto toons) | 21 · ~150 · 3k | US 33%, RS 9%, 18–34 M | weak; judge 2 Jan |
+| yugomemi IG (Baka) / plavimikimaus IG (Pink) | 19 · 8 / 12 · 58 | – | decide 3 Jan |
+| Biciklom YouTube (PD cartoon dubs) | 2 · 1 | – | too early |
+| @tipsterko IG | record 38 W / 15 L (72%) | Balkan bettors | keep |
+
+**Decisions for the owner (Clip Studio → AI team):** approve "Kai Cenat: keep 6 clips ready" (free, settings).
+Then the ideas: Kai 3rd Short at 19:07, Reality queue 8, Baka Instagram check on 3 Jan, subscribe line on Kai Shorts.

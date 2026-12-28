@@ -71,13 +71,13 @@
    "summary": "nothing new approved · 0 waiting for your OK"
   },
   "claude_strategist": {
-   "runs": 1,
-   "state": "working",
+   "runs": 2,
+   "state": "done",
    "task": "Weekly research and strategy",
    "started_at": 1798442624,
-   "finished_at": 1797837929,
-   "last_ok": 1797837929,
-   "summary": "AI quota runs out every afternoon (Claude backup has no credit) - add a 2nd Gemini key. Drama clips win; hook test misread; 4 proposals waiting."
+   "finished_at": 1798442756,
+   "last_ok": 1798442756,
+   "summary": "Kai YouTube = 35% of 206k weekly views; Baka TikTok test passed; Instagram clips still fail (yugomemi median 8). 5 proposals: Kai queue 6 (settings), Kai 3rd slot, reality queue 8, Baka IG check 3 Jan, subscribe line."
   },
   "claude_director": {
    "runs": 7,
@@ -109,8 +109,8 @@
    "summary": "checked 3 suggestion(s) and 6 idea(s): 3 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "claude_strategist",
- "updated": 1798442624,
+ "current": null,
+ "updated": 1798442756,
  "done_today": {
   "2026-12-27": [
    "analyst/analyze",
