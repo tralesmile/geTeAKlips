@@ -1,46 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a242d8-a500-7c68-a8ee-ab4524c4b5bb",
-      "streamer": "ljatif",
-      "window": [
-        6186,
-        11586
-      ],
-      "result": "ok:2",
-      "at": "2026-12-08 12:56"
-    },
-    {
-      "id": "01a251aa-c1f8-774f-a573-897d63125fcd",
-      "streamer": "zile",
-      "window": [
-        25614,
-        31014
-      ],
-      "result": "ok:2",
-      "at": "2026-12-08 13:08"
-    },
-    {
-      "id": "01a251aa-c1f8-774f-a573-897d63125fcd",
-      "streamer": "zile",
-      "window": [
-        20214,
-        25614
-      ],
-      "result": "ok:2",
-      "at": "2026-12-08 17:28"
-    },
-    {
-      "id": "01a1e5f4-3fc0-741a-8561-ee66278a7fc7",
-      "streamer": "delic",
-      "window": [
-        0,
-        4108
-      ],
-      "result": "ok:2",
-      "at": "2026-12-08 19:01"
-    },
-    {
       "id": "01a23c9a-1688-702d-9ccb-76c76ad4612a",
       "streamer": "mireoriginal",
       "window": [
@@ -1999,6 +1959,46 @@
       ],
       "result": "ok:2",
       "at": "2026-12-28 01:29"
+    },
+    {
+      "id": "01a2b980-02c0-7e62-9ec1-184ac25a593a",
+      "streamer": "ljatif",
+      "window": [
+        0,
+        1346
+      ],
+      "result": "ok:2",
+      "at": "2026-12-28 07:20"
+    },
+    {
+      "id": "01a2b852-2180-7511-92dc-998586891f51",
+      "streamer": "zile",
+      "window": [
+        37475,
+        42875
+      ],
+      "result": "ok:2",
+      "at": "2026-12-28 07:35"
+    },
+    {
+      "id": "01a2b8c6-a988-787c-90b6-26adf695c27c",
+      "streamer": "stale",
+      "window": [
+        0,
+        1563
+      ],
+      "result": "ok:2",
+      "at": "2026-12-28 07:42"
+    },
+    {
+      "id": "01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b",
+      "streamer": "bakaprase",
+      "window": [
+        0,
+        3485
+      ],
+      "result": "ok:0",
+      "at": "2026-12-28 07:47"
     }
   ],
   "progress": {
@@ -2137,7 +2137,9 @@
     "01a2b36a-a340-7ba7-981c-3330734ae5ef": 34005.0,
     "01a2b93c-9cd8-7d74-ba6a-229a35d8502e": 2867.0,
     "01a2b8e3-e9d0-750d-9885-cdcd569f2b12": 2551.0,
-    "01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b": 8885.0
+    "01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b": 8885.0,
+    "01a2b852-2180-7511-92dc-998586891f51": 42875.0,
+    "01a2b8c6-a988-787c-90b6-26adf695c27c": 1563.0
   },
   "moments_done": [
     "tw:4107031754",
