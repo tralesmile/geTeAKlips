@@ -1,12 +1,12 @@
 {
- "updated": 1798389773,
- "typical_avg": 911,
+ "updated": 1798489413,
+ "typical_avg": 820,
  "rows": [
   {
    "vods": 12,
    "vods_7d": null,
-   "hours": 48.8,
-   "avg_vod_views": 677802,
+   "hours": 49.3,
+   "avg_vod_views": 678852,
    "last": null,
    "latest_title": "🟨LOSING MY MIND🟨",
    "name": "caseoh_",
@@ -17,30 +17,13 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 13556
-  },
-  {
-   "error": "command failed (1): yt-dlp\nERROR: [youtube:tab] @kaicenat: This channel does not have a streams tab\n",
-   "name": "kaicenat",
-   "credit": "Kai Cenat",
-   "platform": "youtube",
-   "ours": true,
-   "paused": false,
-   "perf": {
-    "posts": 13,
-    "avg": 5894,
-    "best": 31077
-   },
-   "queue_target": null,
-   "suggestion": "Strong: 5894 avg views vs 911 typical → clip more",
-   "action": "boost",
-   "score": 11788
+   "score": 13577
   },
   {
    "vods": 12,
    "vods_7d": null,
    "hours": 80.4,
-   "avg_vod_views": 567237,
+   "avg_vod_views": 568284,
    "last": null,
    "latest_title": "🎄MERRY🎄CHRISTMAS🎄BACK IN THE AGG🎄WHO WANNA GET BLESSED🎄ARLINGTON🎄SOB🎄",
    "name": "jasontheween",
@@ -51,15 +34,32 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 11345
+   "score": 11366
+  },
+  {
+   "error": "command failed (1): yt-dlp\nERROR: [youtube:tab] @kaicenat: This channel does not have a streams tab\n",
+   "name": "kaicenat",
+   "credit": "Kai Cenat",
+   "platform": "youtube",
+   "ours": true,
+   "paused": false,
+   "perf": {
+    "posts": 13,
+    "avg": 5372,
+    "best": 31085
+   },
+   "queue_target": null,
+   "suggestion": "Strong: 5372 avg views vs 820 typical → clip more",
+   "action": "boost",
+   "score": 10744
   },
   {
    "vods": 12,
    "vods_7d": null,
-   "hours": 35.1,
-   "avg_vod_views": 367949,
+   "hours": 25.6,
+   "avg_vod_views": 306760,
    "last": null,
-   "latest_title": "Highlight: [725/730] 🎄 RATING MY VIEWERS CHRISTMAS PRESENTS 🎄",
+   "latest_title": "Highlight: [728/730] ♟️ R6 OPERATOR TIER LIST -> WILL I REACH 200 ELO IN CHESS ♟",
    "name": "jynxzi",
    "credit": "Jynxzi",
    "platform": "twitch",
@@ -68,36 +68,14 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 7359
-  },
-  {
-   "vods": 12,
-   "vods_7d": 1,
-   "hours": 247.1,
-   "avg_vod_views": 2424,
-   "last": 1798307786,
-   "latest_title": "COMEBACK❄️PLJACKE⏱️GTA V🔫REVOLUCIJARP✊",
-   "name": "genije",
-   "credit": "Genije",
-   "platform": "kick",
-   "ours": true,
-   "paused": false,
-   "perf": {
-    "posts": 5,
-    "avg": 3279,
-    "best": 13557
-   },
-   "queue_target": 5,
-   "suggestion": "",
-   "action": null,
-   "score": 6626
+   "score": 6135
   },
   {
    "vods": 12,
    "vods_7d": 3,
    "hours": 18.4,
-   "avg_vod_views": 245633,
-   "last": 1798050698,
+   "avg_vod_views": 255583,
+   "last": 1798397500,
    "latest_title": "cookies",
    "name": "adinross",
    "credit": "Adin Ross",
@@ -107,37 +85,59 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 4973
+   "score": 5172
   },
   {
    "vods": 12,
    "vods_7d": 4,
-   "hours": 46.8,
-   "avg_vod_views": 129081,
-   "last": 1798326408,
-   "latest_title": "VLOGMAS SE PRIBLIZAVA KRAJU... - KOCKMAS 24/31",
+   "hours": 47.5,
+   "avg_vod_views": 128663,
+   "last": 1798410930,
+   "latest_title": "OCE NEKO AJFON ZA 1 DINAR!? - KOCKMAS 27/31",
    "name": "bakaprase",
    "credit": "Baka Prase",
    "platform": "kick",
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 26,
-    "avg": 911,
+    "posts": 32,
+    "avg": 727,
     "best": 9890
    },
    "queue_target": 12,
    "suggestion": "",
    "action": null,
-   "score": 4484
+   "score": 4107
   },
   {
-   "vods": 5,
+   "vods": 4,
+   "vods_7d": 4,
+   "hours": 2.1,
+   "avg_vod_views": 27570,
+   "last": 1798398274,
+   "latest_title": "REUNION SA LOKIJEM",
+   "name": "stale",
+   "credit": "Stale",
+   "platform": "kick",
+   "ours": true,
+   "paused": false,
+   "perf": {
+    "posts": 4,
+    "avg": 1193,
+    "best": 3033
+   },
+   "queue_target": 3,
+   "suggestion": "",
+   "action": null,
+   "score": 3017
+  },
+  {
+   "vods": 8,
    "vods_7d": null,
-   "hours": 14.6,
-   "avg_vod_views": 183595,
+   "hours": 21.9,
+   "avg_vod_views": 143719,
    "last": null,
-   "latest_title": "🎄 STREAM FROM HOME 🎄 FIRST EVER OG SETUP 🎄 HANGING WITH MY BROTHER 🎄 SHORT STREA",
+   "latest_title": "Highlight: 🎄 STREAM FROM HOME 🎄 FIRST EVER OG SETUP 🎄 HANGING WITH MY BROTHER 🎄 ",
    "name": "lacy",
    "credit": "LACY",
    "platform": "twitch",
@@ -147,37 +147,15 @@
    "queue_target": null,
    "suggestion": "",
    "action": null,
-   "score": 3672
-  },
-  {
-   "vods": 2,
-   "vods_7d": 2,
-   "hours": 1.0,
-   "avg_vod_views": 49122,
-   "last": 1798302714,
-   "latest_title": "MARKO JACK I GOST IZNENADJENJA",
-   "name": "stale",
-   "credit": "Stale",
-   "platform": "kick",
-   "ours": true,
-   "paused": false,
-   "perf": {
-    "posts": 3,
-    "avg": 1023,
-    "best": 1399
-   },
-   "queue_target": 3,
-   "suggestion": "",
-   "action": null,
-   "score": 3068
+   "score": 2874
   },
   {
    "vods": 12,
    "vods_7d": 6,
-   "hours": 92.1,
-   "avg_vod_views": 902,
-   "last": 1798388720,
-   "latest_title": "🔥 | Dan 2 wipe-a nista nemamo| 🙏|💥 |🔥 |",
+   "hours": 100.5,
+   "avg_vod_views": 1196,
+   "last": 1798468656,
+   "latest_title": "🔥 | Danas uzimamo auto?| 🙏|💥 |🔥 |",
    "name": "zile",
    "credit": "Zile",
    "platform": "kick",
@@ -185,63 +163,63 @@
    "paused": false,
    "perf": {
     "posts": 7,
-    "avg": 1455,
-    "best": 4770
+    "avg": 1354,
+    "best": 5042
    },
    "queue_target": 5,
    "suggestion": "",
    "action": null,
-   "score": 3048
+   "score": 2852
   },
   {
    "vods": 12,
-   "vods_7d": 5,
-   "hours": 36.4,
-   "avg_vod_views": 1472,
-   "last": 1798324930,
-   "latest_title": "NOVI WIPE ROB RUN! DAN 1",
-   "name": "ljatif",
-   "credit": "Ljatif",
-   "platform": "kick",
-   "ours": true,
-   "paused": false,
-   "perf": {
-    "posts": 7,
-    "avg": 1123,
-    "best": 2838
-   },
-   "queue_target": 10,
-   "suggestion": "",
-   "action": null,
-   "score": 2375
-  },
-  {
-   "vods": 12,
-   "vods_7d": 8,
-   "hours": 73.7,
-   "avg_vod_views": 20393,
-   "last": 1798341727,
-   "latest_title": "got my ig back",
+   "vods_7d": 9,
+   "hours": 66.6,
+   "avg_vod_views": 19532,
+   "last": 1798454737,
+   "latest_title": "we eating some",
    "name": "dom",
    "credit": "Dom",
    "platform": "kick",
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 10,
-    "avg": 756,
+    "posts": 8,
+    "avg": 773,
     "best": 4997
    },
    "queue_target": null,
    "suggestion": "",
    "action": null,
-   "score": 2080
+   "score": 2117
   },
   {
    "vods": 12,
-   "vods_7d": 8,
-   "hours": 69.5,
-   "avg_vod_views": 2486,
+   "vods_7d": 4,
+   "hours": 37.1,
+   "avg_vod_views": 1478,
+   "last": 1798408504,
+   "latest_title": "SUBATHON POSLE VLOGMASA?!",
+   "name": "ljatif",
+   "credit": "Ljatif",
+   "platform": "kick",
+   "ours": true,
+   "paused": false,
+   "perf": {
+    "posts": 8,
+    "avg": 867,
+    "best": 2897
+   },
+   "queue_target": 10,
+   "suggestion": "",
+   "action": null,
+   "score": 1844
+  },
+  {
+   "vods": 12,
+   "vods_7d": 7,
+   "hours": 72.9,
+   "avg_vod_views": 2520,
    "last": 1798383213,
    "latest_title": "Nedelja,deda ceka rate ili rat ? [ BalkanOriginal RP ]",
    "name": "mireoriginal",
@@ -250,22 +228,22 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 8,
-    "avg": 638,
-    "best": 1814
+    "posts": 6,
+    "avg": 764,
+    "best": 1950
    },
    "queue_target": 3,
    "suggestion": "",
    "action": null,
-   "score": 1486
+   "score": 1718
   },
   {
    "vods": 12,
    "vods_7d": null,
-   "hours": 12.6,
-   "avg_vod_views": 62213,
+   "hours": 14.6,
+   "avg_vod_views": 79045,
    "last": null,
-   "latest_title": "Highlight: ☃️ MERRY CHRISTMAS ☃️ FORTNITE GRIND WITH COLD ☃️ SHOW ME UR PRESENTS",
+   "latest_title": "❄️ PRO SCRIMS WITH COLD & RAPID ❄️ LOTS TO TALK ABOUT ❄️ TOKES LATER ❄️ code cli",
    "name": "clix",
    "credit": "Clix",
    "platform": "twitch",
@@ -275,13 +253,13 @@
    "queue_target": null,
    "suggestion": "",
    "action": null,
-   "score": 1244
+   "score": 1581
   },
   {
    "vods": 1,
    "vods_7d": 0,
    "hours": 24.0,
-   "avg_vod_views": 17499,
+   "avg_vod_views": 17645,
    "last": 1797685328,
    "latest_title": "24H HUMANITARNI STREAM ZA POMOC LJUDIMA IZ BARICA - SVE PARE OD KICKA I DONACIJA",
    "name": "delic",
@@ -290,43 +268,43 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 8,
-    "avg": 387,
-    "best": 756
+    "posts": 9,
+    "avg": 471,
+    "best": 1128
    },
    "queue_target": 3,
    "suggestion": "no streams in the last 7 days",
    "action": null,
-   "score": 1124
+   "score": 1295
   },
   {
    "vods": 12,
-   "vods_7d": 4,
-   "hours": 47.5,
-   "avg_vod_views": 4250,
-   "last": 1798206010,
-   "latest_title": "DANAS JOS JACE",
-   "name": "tutz",
-   "credit": "Tutz",
+   "vods_7d": 1,
+   "hours": 247.1,
+   "avg_vod_views": 2450,
+   "last": 1798307786,
+   "latest_title": "COMEBACK❄️PLJACKE⏱️GTA V🔫REVOLUCIJARP✊",
+   "name": "genije",
+   "credit": "Genije",
    "platform": "kick",
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 4,
-    "avg": 361,
-    "best": 699
+    "posts": 3,
+    "avg": 429,
+    "best": 798
    },
-   "queue_target": 3,
+   "queue_target": 5,
    "suggestion": "",
    "action": null,
-   "score": 887
+   "score": 927
   },
   {
    "vods": 12,
-   "vods_7d": 6,
-   "hours": 9.3,
-   "avg_vod_views": 2411,
-   "last": 1798322686,
+   "vods_7d": 8,
+   "hours": 8.4,
+   "avg_vod_views": 2290,
+   "last": 1798407084,
    "latest_title": "DZUDI PREUZIMA SCENU",
    "name": "lux27",
    "credit": "Lux27",
@@ -335,19 +313,76 @@
    "paused": false,
    "perf": {
     "posts": 3,
-    "avg": 243,
-    "best": 444
+    "avg": 249,
+    "best": 448
    },
    "queue_target": 3,
    "suggestion": "",
    "action": null,
-   "score": 654
+   "score": 704
   },
   {
-   "vods": 5,
+   "vods": 12,
+   "vods_7d": 3,
+   "hours": 47.5,
+   "avg_vod_views": 4252,
+   "last": 1798206010,
+   "latest_title": "DANAS JOS JACE",
+   "name": "tutz",
+   "credit": "Tutz",
+   "platform": "kick",
+   "ours": true,
+   "paused": false,
+   "perf": {
+    "posts": 3,
+    "avg": 254,
+    "best": 470
+   },
+   "queue_target": 3,
+   "suggestion": "",
+   "action": null,
+   "score": 653
+  },
+  {
+   "vods": 12,
    "vods_7d": 5,
-   "hours": 124.9,
-   "avg_vod_views": 315,
+   "hours": 70.4,
+   "avg_vod_views": 1186,
+   "last": 1798489116,
+   "latest_title": "❄️🎄Crni upalio live, nesto ce se desiti❄️🎄",
+   "name": "galaksy",
+   "credit": "Galaksy",
+   "platform": "kick",
+   "ours": true,
+   "paused": false,
+   "perf": null,
+   "queue_target": 2,
+   "suggestion": "",
+   "action": null,
+   "score": 124
+  },
+  {
+   "vods": 12,
+   "vods_7d": 5,
+   "hours": 70.4,
+   "avg_vod_views": 1186,
+   "last": 1798489116,
+   "latest_title": "❄️🎄Crni upalio live, nesto ce se desiti❄️🎄",
+   "name": "galaksy",
+   "credit": "Galaksy",
+   "platform": "kick",
+   "ours": false,
+   "group": "balkan",
+   "note": "",
+   "suggestion": "Candidate: active and watched → worth a test",
+   "action": "add",
+   "score": 124
+  },
+  {
+   "vods": 4,
+   "vods_7d": 4,
+   "hours": 122.5,
+   "avg_vod_views": 354,
    "last": 1798377632,
    "latest_title": "NOVOGODIŠNJI HIT MARATON 24/7",
    "name": "lovalova_rs",
@@ -358,48 +393,13 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 106
+   "score": 87
   },
   {
    "vods": 12,
-   "vods_7d": 4,
-   "hours": 73.9,
-   "avg_vod_views": 1132,
-   "last": 1798311530,
-   "latest_title": "🌴 GTA 𝐕𝐈 - DRUGI DAN🌴🍸🦩OVO JE PREDOBRO 🦩🍸 🏝️POLAKO ULAZIMO U PRICU 🏝️",
-   "name": "galaksy",
-   "credit": "Galaksy",
-   "platform": "kick",
-   "ours": true,
-   "paused": false,
-   "perf": null,
-   "queue_target": 2,
-   "suggestion": "",
-   "action": null,
-   "score": 103
-  },
-  {
-   "vods": 12,
-   "vods_7d": 4,
-   "hours": 73.9,
-   "avg_vod_views": 1132,
-   "last": 1798311530,
-   "latest_title": "🌴 GTA 𝐕𝐈 - DRUGI DAN🌴🍸🦩OVO JE PREDOBRO 🦩🍸 🏝️POLAKO ULAZIMO U PRICU 🏝️",
-   "name": "galaksy",
-   "credit": "Galaksy",
-   "platform": "kick",
-   "ours": false,
-   "group": "balkan",
-   "note": "",
-   "suggestion": "Candidate: active and watched → worth a test",
-   "action": "add",
-   "score": 103
-  },
-  {
-   "vods": 12,
-   "vods_7d": 4,
+   "vods_7d": 3,
    "hours": 80.6,
-   "avg_vod_views": 126,
+   "avg_vod_views": 128,
    "last": 1798305515,
    "latest_title": "🔴GURAMO ELOOO JAKO !!! 🔴 <3 SRB/ENG #KICKPARTNER 🔴 <3 #BRICA91 🔴",
    "name": "brica91",
@@ -410,7 +410,7 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 83
+   "score": 63
   },
   {
    "error": "command failed (1): yt-dlp\nERROR: [kick:videos] pedja94: Unable to download JSON metadata: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n",
