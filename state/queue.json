@@ -1,5 +1,5 @@
 {
- "updated": 1798492824,
+ "updated": 1798493344,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -45,28 +45,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261227091407_00_kaicenat_clip3806461178_21.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227091407_00_kaicenat_clip3806461178_21.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227091407_00_kaicenat_clip3806461178_21.mp4",
-   "made_at": 1798363543,
-   "hook": "Why did a fan write Kai Cenat this?",
-   "title": "Kai Cenat Reacts to Wild Fan Note on Stream",
-   "caption": "Kai Cenat opens fan mail and reads a wild note live on stream. What was your honest reaction to this note?",
-   "layout": "irl",
-   "duration": null,
-   "said": "You're the best dressed and most interesting person in the media. I don't care what, I don't care that I'm dick eating because I'll eat your dick all day. Guys, okay, let's, let's, gang, on God it says that, on God it says that, gang. I'll eat your dick.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
   },
   {
    "name": "20261227095634_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_21753.mp4",
