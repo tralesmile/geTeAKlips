@@ -10,5 +10,22 @@
   "at": 1798445370,
   "task": "Save today's numbers and send alerts.",
   "new_proposals": 0
+ },
+ "orchestrator_plan": {
+  "focus": "Keep Mire and Ljatif drama clips flowing on TikTok, restock low queues, and verify clip download reliability.",
+  "why": "Kick downloader errors hit Ljatif and Zile VODs while biciklom_crtaci has 0 clips left and yugo_reality is down to 5.",
+  "tasks": {
+   "ops": "Investigate Kick download failures for Ljatif and Zile, and ensure restock runs for low queues (biciklom_crtaci, kai, yugo_reality).",
+   "analyst": "Compare view and engagement numbers for Mire and Ljatif drama clips across gta and balkan2 TikTok slots.",
+   "creator": "Write 3 drama clip hooks in Serbian latinica targeting voice-chat fights between Mire and Ljatif.",
+   "designer": "Check the next queued thumbnails for gta TikTok to ensure hook text banners overlay cleanly without blocking faces."
+  },
+  "summary": "Focusing today on fixing Kick download errors, restocking empty queues, and pushing Mire and Ljatif drama clips on TikTok.",
+  "date": "2026-12-28",
+  "agent": "orchestrator",
+  "job": "plan",
+  "at": 1798445409,
+  "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+  "new_proposals": 0
  }
 }

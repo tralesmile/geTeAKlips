@@ -1,12 +1,12 @@
 {
  "focus": "Keep Mire and Ljatif drama clips flowing on TikTok, restock low queues, and verify clip download reliability.",
- "why": "TikTok accounts like gta and balkan2 drive high views on drama clips, but small queues like yugo_reality (4 left) and biciklom_crtaci (2 left) need immediate restocking.",
+ "why": "Kick downloader errors hit Ljatif and Zile VODs while biciklom_crtaci has 0 clips left and yugo_reality is down to 5.",
  "tasks": {
-  "ops": "Check downloader logs for any VOD fetch errors and restock low queues for yugo_reality and biciklom_crtaci.",
-  "analyst": "Compare view performance of Mire and Ljatif clips between gta and balkan2 TikTok accounts to identify top themes.",
-  "creator": "Write 3 Serbian latinica hooks for new Mire and Ljatif drama moments ready to edit for balkan2 and gta TikTok.",
-  "designer": "Inspect upcoming Mire and Ljatif clip thumbnails to ensure facial expressions are visible and text banners stay clear of game HUD elements."
+  "ops": "Investigate Kick download failures for Ljatif and Zile, and ensure restock runs for low queues (biciklom_crtaci, kai, yugo_reality).",
+  "analyst": "Compare view and engagement numbers for Mire and Ljatif drama clips across gta and balkan2 TikTok slots.",
+  "creator": "Write 3 drama clip hooks in Serbian latinica targeting voice-chat fights between Mire and Ljatif.",
+  "designer": "Check the next queued thumbnails for gta TikTok to ensure hook text banners overlay cleanly without blocking faces."
  },
- "summary": "Directing team to maintain TikTok drama flow with Mire and Ljatif, fix downloader errors, and fill low queues.",
- "date": "2026-12-27"
+ "summary": "Focusing today on fixing Kick download errors, restocking empty queues, and pushing Mire and Ljatif drama clips on TikTok.",
+ "date": "2026-12-28"
 }
