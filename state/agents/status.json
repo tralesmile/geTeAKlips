@@ -62,10 +62,10 @@
   },
   "worker": {
    "runs": 24,
-   "state": "done",
+   "state": "working",
    "task": "Apply what the owner approved.",
    "job": "apply",
-   "started_at": 1798538952,
+   "started_at": 1798556122,
    "finished_at": 1798539091,
    "last_ok": 1798539091,
    "summary": "nothing new approved · 5 waiting for your OK"
@@ -109,8 +109,8 @@
    "summary": "checked 0 suggestion(s) and 5 idea(s): 0 passed, 0 blocked, 1 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798542549,
+ "current": "worker",
+ "updated": 1798556122,
  "done_today": {
   "2026-12-29": [
    "analyst/analyze",

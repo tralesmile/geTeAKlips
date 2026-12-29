@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797858238,
-  "agent": "reporter",
-  "kind": "start",
-  "text": "weekly: Write last week's report."
- },
- {
   "at": 1797858251,
   "agent": "reporter",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "Viewers watched 182,950 clips this week; today we fix downloaders, refill queues, and keep Mire and Ljatif drama running."
+ },
+ {
+  "at": 1798556122,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
