@@ -1,5 +1,5 @@
 {
- "updated": 1798569976,
+ "updated": 1798571460,
  "clips": [
   {
    "name": "20261228073244_01_zile_01a2b852-2180-7511-92dc-998586891f51_37475.mp4",
@@ -580,32 +580,6 @@
      "grlična → grleći",
      "Našto → Nešto",
      "priopis. → propis"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229120850_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "made_at": 1798547429,
-   "hook": "Kako bi Marko Jack vozio devojku?",
-   "title": "Baka Prase i Marko Jack planiraju piknik",
-   "caption": "Baka Prase detaljno objašnjava Marku Jacku kako treba da vozi devojku na biciklu na piknik. Možete li zamisliti ovu scenu?",
-   "layout": "split",
-   "duration": null,
-   "said": "to bi bilo dobro, pošto da ne. Kao u filmu. Gustavio ti na šipku ili na sedište? Na sedište, biciklu. Znači ti na šipku. Pa to, ajde, pa pogoni, pa teraj. A da možda ima korpu, bajs, ili ima korpa pozadi da sednem? Nema, ima truba.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "-u. → filmu.",
-     "perej, → pogoni,",
-     "pozadne → pozadi"
     ],
     "rejected": null
    }
