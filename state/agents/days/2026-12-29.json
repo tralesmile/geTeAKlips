@@ -223,5 +223,78 @@
   "at": 1798535717,
   "task": "Draft new Serbian latinica hooks for upcoming Mire and Ljatif clips.",
   "new_proposals": 0
+ },
+ "designer": {
+  "summary": "reviewed 4 incoming clips, kept Mire and Ljatif drama focus, suggested tighter hooks and cleaner face placement.",
+  "reviews": [
+   {
+    "n": 1,
+    "clip": "20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
+    "score": 9,
+    "thumb": "Keep Mire's face visible in upper third, move the white banner slightly higher to avoid blocking expressions",
+    "better_hook": "Šta je Mire našao u GTA garaži?!"
+   },
+   {
+    "n": 2,
+    "clip": "20261228222356_00_kaicenat_clip840403816_0.mp4",
+    "score": 8,
+    "thumb": "Center the jewelry clearly in the lower half, keep top banner away from hands",
+    "better_hook": "Why Kai Cenat reacted like this to this chain"
+   },
+   {
+    "n": 3,
+    "clip": "20261228202639_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+    "score": 8,
+    "thumb": "Keep Delić's reaction visible at top, place text banner cleanly above calendar area",
+    "better_hook": "Zašto je Delić poludeo na kvizu?!"
+   },
+   {
+    "n": 4,
+    "clip": "20261228144540_01_zile_01a2b852-2180-7511-92dc-998586891f51_32075.mp4",
+    "score": 9,
+    "thumb": "Keep Zile's smiling face clear in the top frame, game view in the lower half",
+    "better_hook": "Zile zatečen onim što je video u igri!"
+   }
+  ],
+  "style_rules": [
+   "Keep hook text banner entirely in the upper 20-25% zone to leave streamers' faces and game actions fully visible",
+   "Use bold, direct questions in Serbian for Balkan drama clips as proven by top performers",
+   "Maintain high-energy tone matching the best 7-day performers like Kai (31k views) and Baka Prase (9k views)"
+  ],
+  "looked_at": [
+   {
+    "n": 1,
+    "clip": "20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
+    "streamer": "mireoriginal",
+    "hook": "Zašto je Mire ovoliko oduševljen",
+    "caption": "Mire ne može da veruje kako dobro ide novi Lamborghini na GTA RP serveru. Koji vam je omiljeni auto?"
+   },
+   {
+    "n": 2,
+    "clip": "20261228222356_00_kaicenat_clip840403816_0.mp4",
+    "streamer": "kaicenat",
+    "hook": "Why was Kai Cenat so shocked",
+    "caption": "Kai Cenat has a crazy reaction while chain shopping for Secret Santa. Would you wear this jewelry or pass?"
+   },
+   {
+    "n": 3,
+    "clip": "20261228202639_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+    "streamer": "delic",
+    "hook": "Zašto je Delić ovoliko pukao?",
+    "caption": "Delić se posvađao sa ekipom tokom kviza Dokle dok su pogađali vitamine. Da li ste vi znali tačan odgovor?"
+   },
+   {
+    "n": 4,
+    "clip": "20261228144540_01_zile_01a2b852-2180-7511-92dc-998586891f51_32075.mp4",
+    "streamer": "zile",
+    "hook": "Zašto je Zile ovako vrištao",
+    "caption": "Zile se iznervirao zbog policije i napravio potpunu dramu na strimu. Šta vi mislite o ovome?"
+   }
+  ],
+  "agent": "designer",
+  "job": "design",
+  "at": 1798535763,
+  "task": "Check thumbnail text placement on TikTok drama posts to keep streamer faces clear.",
+  "new_proposals": 0
  }
 }

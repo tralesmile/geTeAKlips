@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797851343,
-  "agent": "researcher",
-  "kind": "start",
-  "text": "research: Find fresh Balkan streamer drama and dispute keywords for Ljatif and Baka Prase clips."
- },
- {
   "at": 1797851662,
   "agent": "researcher",
   "kind": "fail",
@@ -1798,5 +1792,11 @@
   "agent": "designer",
   "kind": "start",
   "text": "design: Check thumbnail text placement on TikTok drama posts to keep streamer faces clear."
+ },
+ {
+  "at": 1798535763,
+  "agent": "designer",
+  "kind": "done",
+  "text": "reviewed 4 incoming clips, kept Mire and Ljatif drama focus, suggested tighter hooks and cleaner face placement."
  }
 ]

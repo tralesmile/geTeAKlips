@@ -51,14 +51,14 @@
    "last_ok": 1798535717
   },
   "designer": {
-   "runs": 8,
-   "state": "working",
+   "runs": 9,
+   "state": "done",
    "task": "Check thumbnail text placement on TikTok drama posts to keep streamer faces clear.",
    "job": "design",
    "started_at": 1798535719,
-   "finished_at": 1798449451,
-   "summary": "reviewed 4 queued thumbnails for gta/streamer TikTok, adjusted banner placement to avoid covering speaker faces, and kept hooks punchy in Serbian latinica.",
-   "last_ok": 1798449451
+   "finished_at": 1798535763,
+   "summary": "reviewed 4 incoming clips, kept Mire and Ljatif drama focus, suggested tighter hooks and cleaner face placement.",
+   "last_ok": 1798535763
   },
   "worker": {
    "runs": 23,
@@ -109,12 +109,13 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "designer",
- "updated": 1798535719,
+ "current": null,
+ "updated": 1798535763,
  "done_today": {
   "2026-12-29": [
    "analyst/analyze",
    "creator/create",
+   "designer/design",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"

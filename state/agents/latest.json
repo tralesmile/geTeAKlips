@@ -113,75 +113,76 @@
   "new_proposals": 0
  },
  "designer": {
-  "summary": "reviewed 4 queued thumbnails for gta/streamer TikTok, adjusted banner placement to avoid covering speaker faces, and kept hooks punchy in Serbian latinica.",
+  "summary": "reviewed 4 incoming clips, kept Mire and Ljatif drama focus, suggested tighter hooks and cleaner face placement.",
   "reviews": [
    {
     "n": 1,
-    "clip": "20261228012402_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+    "clip": "20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
     "score": 9,
-    "thumb": "Move hook banner slightly higher near the top border to avoid overlapping Baka's face and headset.",
-    "better_hook": "Baka Prase poludeo u lajvu i napravio haos"
+    "thumb": "Keep Mire's face visible in upper third, move the white banner slightly higher to avoid blocking expressions",
+    "better_hook": "Šta je Mire našao u GTA garaži?!"
    },
    {
     "n": 2,
-    "clip": "20261228010937_01_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.mp4",
+    "clip": "20261228222356_00_kaicenat_clip840403816_0.mp4",
     "score": 8,
-    "thumb": "Keep hook banner clear of the speaker's head in the top section.",
-    "better_hook": "Stale totalno poludeo usred lajva!"
+    "thumb": "Center the jewelry clearly in the lower half, keep top banner away from hands",
+    "better_hook": "Why Kai Cenat reacted like this to this chain"
    },
    {
     "n": 3,
-    "clip": "20261228005437_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
+    "clip": "20261228202639_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
     "score": 8,
-    "thumb": "Ensure the upper banner box leaves Zile's short-cropped hair and face fully visible.",
-    "better_hook": "Zile načisto pukao kad je ovo video"
+    "thumb": "Keep Delić's reaction visible at top, place text banner cleanly above calendar area",
+    "better_hook": "Zašto je Delić poludeo na kvizu?!"
    },
    {
     "n": 4,
-    "clip": "20261228003510_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
-    "score": 7,
-    "thumb": "Shift banner upward to avoid overlapping Ljatif's headphones and forehead.",
-    "better_hook": "Ljatif zaspao u lajvu kod Bake Prase?"
+    "clip": "20261228144540_01_zile_01a2b852-2180-7511-92dc-998586891f51_32075.mp4",
+    "score": 9,
+    "thumb": "Keep Zile's smiling face clear in the top frame, game view in the lower half",
+    "better_hook": "Zile zatečen onim što je video u igri!"
    }
   ],
   "style_rules": [
-   "Keep hook text banners positioned cleanly in the top 15% of the frame so they never block streamer faces or expressions.",
-   "Use concise, high-curiosity Serbian latinica hooks as proven by top performers like gta/tiktok and carczarr_baka."
+   "Keep hook text banner entirely in the upper 20-25% zone to leave streamers' faces and game actions fully visible",
+   "Use bold, direct questions in Serbian for Balkan drama clips as proven by top performers",
+   "Maintain high-energy tone matching the best 7-day performers like Kai (31k views) and Baka Prase (9k views)"
   ],
   "looked_at": [
    {
     "n": 1,
-    "clip": "20261228012402_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-    "streamer": "bakaprase",
-    "hook": "Šta je ovo Baka Prase uradio u lajvu?",
-    "caption": "Baka Prase izgubio živce totalno i napravio totalni haos u lajvu sa ekipom. Šta mislite o ovome? #bakaprase #srbija #vibe"
+    "clip": "20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
+    "streamer": "mireoriginal",
+    "hook": "Zašto je Mire ovoliko oduševljen",
+    "caption": "Mire ne može da veruje kako dobro ide novi Lamborghini na GTA RP serveru. Koji vam je omiljeni auto?"
    },
    {
     "n": 2,
-    "clip": "20261228010937_01_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.mp4",
-    "streamer": "stale",
-    "hook": "Zašto je Stale odmah morao da beži?",
-    "caption": "Stale totalno poludeo usred lajva i napravio urnebesan haos pred svima! Da li je ovo najjači momenat?"
+    "clip": "20261228222356_00_kaicenat_clip840403816_0.mp4",
+    "streamer": "kaicenat",
+    "hook": "Why was Kai Cenat so shocked",
+    "caption": "Kai Cenat has a crazy reaction while chain shopping for Secret Santa. Would you wear this jewelry or pass?"
    },
    {
     "n": 3,
-    "clip": "20261228005437_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
-    "streamer": "zile",
-    "hook": "Kako je Zile reagovao na ovo?",
-    "caption": "Zile je načisto pukao i poludeo usred strima kad je video šta se dešava! Koga vi krivite ovde? #zile #zilezg #balkan #fyp"
+    "clip": "20261228202639_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
+    "streamer": "delic",
+    "hook": "Zašto je Delić ovoliko pukao?",
+    "caption": "Delić se posvađao sa ekipom tokom kviza Dokle dok su pogađali vitamine. Da li ste vi znali tačan odgovor?"
    },
    {
     "n": 4,
-    "clip": "20261228003510_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
-    "streamer": "ljatif",
-    "hook": "Kako je Ljatif zaspao na snimanju",
-    "caption": "Ljatif objašnjava šta se desilo kada je zaspao tokom snimanja sa Bakom Prase. Da li je Baka bio previše oštar prema njemu?"
+    "clip": "20261228144540_01_zile_01a2b852-2180-7511-92dc-998586891f51_32075.mp4",
+    "streamer": "zile",
+    "hook": "Zašto je Zile ovako vrištao",
+    "caption": "Zile se iznervirao zbog policije i napravio potpunu dramu na strimu. Šta vi mislite o ovome?"
    }
   ],
   "agent": "designer",
   "job": "design",
-  "at": 1798449451,
-  "task": "Check the next queued thumbnails for gta TikTok to ensure hook text banners overlay cleanly without blocking faces.",
+  "at": 1798535763,
+  "task": "Check thumbnail text placement on TikTok drama posts to keep streamer faces clear.",
   "new_proposals": 0
  },
  "orchestrator_brief": {
