@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 19,
-   "state": "working",
+   "runs": 20,
+   "state": "done",
    "task": "Read the numbers and set today's focus; give each agent one concrete task.",
    "job": "plan",
    "started_at": 1798531771,
-   "finished_at": 1798456511,
-   "last_ok": 1798456511,
-   "summary": "Ljatif drama clips beat TikTok slot medians with 944 average views, but Kick download errors and empty queue buffers need immediate approval."
+   "finished_at": 1798531889,
+   "last_ok": 1798531889,
+   "summary": "Viewers watched 182,950 clips this week; today we fix downloaders, refill queues, and keep Mire and Ljatif drama running."
   },
   "ops": {
    "runs": 12,
@@ -109,10 +109,11 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "orchestrator",
- "updated": 1798531771,
+ "current": null,
+ "updated": 1798531889,
  "done_today": {
   "2026-12-29": [
+   "orchestrator/plan",
    "reporter/snapshot"
   ]
  },
