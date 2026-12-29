@@ -32,5 +32,29 @@
   "at": 1798531889,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
+ },
+ "ops": {
+  "health": "warning",
+  "summary": "Empty queues on reality, baka, and crtaci slots caused 4 posting errors",
+  "issues": [
+   {
+    "title": "Empty reality queue",
+    "cause": "yugo_reality and biciklom_crtaci have zero waiting clips",
+    "fix": "Verify YouTube downloader stability and trigger reality scraper",
+    "who": "bot"
+   },
+   {
+    "title": "Empty baka queues",
+    "cause": "carczarr_baka and yugomemi_baka queues are dry",
+    "fix": "Check Baka Prase source ingestion and restock queue",
+    "who": "bot"
+   }
+  ],
+  "failed_jobs": [],
+  "agent": "ops",
+  "job": "check",
+  "at": 1798535592,
+  "task": "Verify Kick and YouTube downloader stability to fix empty queues for reality and cartoon slots.",
+  "new_proposals": 0
  }
 }

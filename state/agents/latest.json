@@ -18,40 +18,27 @@
  },
  "ops": {
   "health": "warning",
-  "summary": "Kick downloads failing for Ljatif and Zile via yt-dlp; biciklom_crtaci queue is empty.",
+  "summary": "Empty queues on reality, baka, and crtaci slots caused 4 posting errors",
   "issues": [
    {
-    "title": "Kick scraper metadata failures for Ljatif and Zile",
-    "cause": "yt-dlp fails to fetch Kick JSON metadata over HTTPS (rate limit, anti-bot, or outdated yt-dlp)",
-    "fix": "Update yt-dlp to latest version and add retry/header fallbacks for Kick stream listing",
-    "who": "claude"
-   },
-   {
-    "title": "biciklom_crtaci slot has 0 waiting clips",
-    "cause": "No crtaci clips queued while slot runs daily at 17:07",
-    "fix": "Run crtaci clipper restock workflow",
+    "title": "Empty reality queue",
+    "cause": "yugo_reality and biciklom_crtaci have zero waiting clips",
+    "fix": "Verify YouTube downloader stability and trigger reality scraper",
     "who": "bot"
    },
    {
-    "title": "yugomemi_baka missed post due to empty slot queue",
-    "cause": "Slot ran when all ready bakaprase clips were exhausted",
-    "fix": "Restock Baka Prase queue before next scheduled post",
+    "title": "Empty baka queues",
+    "cause": "carczarr_baka and yugomemi_baka queues are dry",
+    "fix": "Check Baka Prase source ingestion and restock queue",
     "who": "bot"
    }
   ],
-  "failed_jobs": [
-   {
-    "job": "Commentator versions for Instagram",
-    "failed": 1,
-    "of": 4,
-    "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52130613394"
-   }
-  ],
+  "failed_jobs": [],
   "agent": "ops",
   "job": "check",
-  "at": 1798449224,
-  "task": "Investigate Kick download failures for Ljatif and Zile, and ensure restock runs for low queues (biciklom_crtaci, kai, yugo_reality).",
-  "new_proposals": 1
+  "at": 1798535592,
+  "task": "Verify Kick and YouTube downloader stability to fix empty queues for reality and cartoon slots.",
+  "new_proposals": 0
  },
  "analyst": {
   "summary": "gta TikTok outperforms balkan2 by 33% on median views, while Ljatif averages 944 views across TikTok slots despite fresh Kick download errors.",

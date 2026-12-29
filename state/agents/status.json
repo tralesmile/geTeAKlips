@@ -11,14 +11,14 @@
    "summary": "Viewers watched 182,950 clips this week; today we fix downloaders, refill queues, and keep Mire and Ljatif drama running."
   },
   "ops": {
-   "runs": 12,
-   "state": "working",
+   "runs": 13,
+   "state": "done",
    "task": "Verify Kick and YouTube downloader stability to fix empty queues for reality and cartoon slots.",
    "job": "check",
    "started_at": 1798535346,
-   "finished_at": 1798449224,
-   "last_ok": 1798449224,
-   "summary": "Kick downloads failing for Ljatif and Zile via yt-dlp; biciklom_crtaci queue is empty."
+   "finished_at": 1798535592,
+   "last_ok": 1798535592,
+   "summary": "Empty queues on reality, baka, and crtaci slots caused 4 posting errors"
   },
   "analyst": {
    "runs": 11,
@@ -109,10 +109,11 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "ops",
- "updated": 1798535346,
+ "current": null,
+ "updated": 1798535592,
  "done_today": {
   "2026-12-29": [
+   "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
   ]
