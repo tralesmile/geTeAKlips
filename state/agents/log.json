@@ -1797,6 +1797,12 @@
   "at": 1798556180,
   "agent": "worker",
   "kind": "done",
-  "text": "applied 1: Kai Cenat: keep 6 clips ready instead of 3 · 0 waiting for your OK"
+  "text": "applied 1: Undo: Raise Ljatif clipping target to 10 · 3 waiting for your OK"
+ },
+ {
+  "at": 1798556196,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
