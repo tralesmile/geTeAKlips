@@ -1,5 +1,5 @@
 {
- "updated": 1798569192,
+ "updated": 1798569976,
  "clips": [
   {
    "name": "20261228073244_01_zile_01a2b852-2180-7511-92dc-998586891f51_37475.mp4",
@@ -920,6 +920,57 @@
     "texts_fixed": [],
     "examples": [],
     "rejected": null
+   }
+  },
+  {
+   "name": "20261229183217_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229183217_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229183217_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.mp4",
+   "made_at": 1798569690,
+   "hook": "Zašto Zile ovako vrišti na ekipu?",
+   "title": "Zile uleteo u pljačku banke i nastao haos",
+   "caption": "Zile i ekipa usred pljačke banke upali u haos sa bombama i policijom. Kako su uopšte preživeli ovo?",
+   "layout": "split",
+   "duration": null,
+   "said": "može Zile, nemoj žili. Brokan, brokan. Govorim ti, sto put. Nečujem Pavel, nisam te čuo. Tako si se proberao, si si čuo.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "žile, → Zile,",
+     "nemo → nemoj",
+     "Teko → Tako",
+     "probero, → proberao,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229183217_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229183217_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229183217_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.mp4",
+   "made_at": 1798569898,
+   "hook": "Kako je Zile ovo preživeo?",
+   "title": "Zile napravio totalni haos u pucnjavi",
+   "caption": "Zile u brutalnom GTA okršaju skida protivnike jednog po jednog dok beže kolima! Kako je ovo uopšte preživeo?",
+   "layout": "split",
+   "duration": null,
+   "said": "jedan. češko. drugi. drugi. Paš drugi. Lambo, lambo, dole. Lambo, naša. Naša naša.",
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": true
    }
   }
  ]
