@@ -85,6 +85,13 @@ def main():
     make, post = by_name.get("Make clips", {}), by_name.get("Post clip", {})
     lines.append(f"🎬 Clips made: {made}   📦 In queue: {queued}")
     lines.append(f"📤 Posts OK: {post.get('ok', 0)}   🛠 Clip runs OK: {make.get('ok', 0)}")
+    try:                                   # Claude (paid backup) spend, owner 29 Dec
+        from .llm import claude_spent
+        import time as _t
+        yday = _t.strftime("%Y-%m-%d", _t.gmtime(_t.time() + 3600 - 86400))
+        lines.append(f"🧠 Claude (paid backup): ${claude_spent():.2f} today, ${claude_spent(yday):.2f} yesterday")
+    except Exception:
+        pass
     for name, stats in by_name.items():
         for url in stats["failed"]:
             problems.append(f"❌ {name} failed: {url}")

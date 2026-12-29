@@ -474,6 +474,7 @@ youtube_compilations:
 # tier first; then Groq (free, key GROQ_API_KEY, text only); Claude last (paid).
 llm:
   order: [gemini, groq, claude]
+  claude_daily_usd: 0.5        # 29 Dec (owner): Claude (paid) stops for the day after this much (state/claude_usage.json)
   groq_model: openai/gpt-oss-120b
 
 # Re-post winners (clipper/recycle.py, runs with make-clips): a clip with this many

@@ -130,11 +130,54 @@ def _api_error(r):
     return " ".join(r.text.split())[:200]
 
 
+# Claude daily budget (owner, 29 Dec): Claude is the paid last backup; after `llm.claude_daily_usd` (default
+# $0.50) in a day (Skopje time) the bot stops using it and waits for Gemini / Groq. Spend per day in
+# state/claude_usage.json (shown in the daily report). Prices: USD per million tokens (input, output).
+CLAUDE_PRICES = {"haiku": (1.0, 5.0), "sonnet": (2.0, 10.0), "opus": (4.0, 20.0)}
+USAGE_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "claude_usage.json")
+
+
+def _today():
+    return time.strftime("%Y-%m-%d", time.gmtime(time.time() + 3600))
+
+
+def claude_spent(day=None):
+    import json
+    try:
+        with open(USAGE_FILE) as f:
+            return float((json.load(f).get(day or _today()) or {}).get("usd", 0))
+    except (OSError, ValueError):
+        return 0.0
+
+
+def _note_claude(model, usage):
+    import json
+    p = next((v for k, v in CLAUDE_PRICES.items() if k in model), CLAUDE_PRICES["sonnet"])
+    usd = (usage.get("input_tokens", 0) + usage.get("cache_creation_input_tokens", 0)) * p[0] / 1e6 \
+        + usage.get("output_tokens", 0) * p[1] / 1e6 + usage.get("cache_read_input_tokens", 0) * p[0] * 0.1 / 1e6
+    try:
+        with open(USAGE_FILE) as f:
+            d = json.load(f)
+    except (OSError, ValueError):
+        d = {}
+    day = d.setdefault(_today(), {"usd": 0.0, "calls": 0})
+    day["usd"] = round(day["usd"] + usd, 4)
+    day["calls"] += 1
+    for k in sorted(d)[:-40]:                    # keep 40 days
+        del d[k]
+    os.makedirs(os.path.dirname(USAGE_FILE), exist_ok=True)
+    with open(USAGE_FILE, "w") as f:
+        json.dump(d, f, indent=1)
+
+
 def _claude(prompt, max_tokens, search, cfg, images=None):
     import base64
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         raise LLMError("no ANTHROPIC_API_KEY")
+    budget = float((cfg.get("llm") or {}).get("claude_daily_usd", 0.5))
+    if claude_spent() >= budget:
+        raise LLMError(f"Claude daily budget of ${budget:.2f} used up (waiting for Gemini / Groq)")
     content = [{"type": "image", "source": {"type": "base64", "media_type": m, "data": base64.b64encode(b).decode()}}
                for m, b in images or []] + [{"type": "text", "text": prompt}]
     body = {"model": cfg.get("llm_model", "claude-sonnet-5-5"), "max_tokens": max_tokens,
@@ -147,7 +190,12 @@ def _claude(prompt, max_tokens, search, cfg, images=None):
                       json=body, timeout=300)
     if r.status_code >= 400:
         raise LLMError(f"Claude {r.status_code}: {_api_error(r)}")
-    return "".join(b.get("text", "") for b in r.json().get("content", []) if b.get("type") == "text")
+    data = r.json()
+    try:
+        _note_claude(body["model"], data.get("usage") or {})
+    except Exception as e:
+        print(f"[llm] could not note Claude usage: {e}", file=sys.stderr)
+    return "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
 
 
 def _groq(prompt, max_tokens, search, cfg, images=None):

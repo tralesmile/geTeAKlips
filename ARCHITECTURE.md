@@ -745,3 +745,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 29 Dec (owner, option b): casino moments are allowed again when the streamer's reaction / words are the point; the
   safety check blurs the whole casino game area (face cam stays), hooks/captions never mention casino or betting.
   Baka Prase had run out of clips because most of his stream time is casino.
+- 29 Dec: Claude daily budget (owner): `llm._claude` stops for the day after `llm.claude_daily_usd` ($0.50) and the
+  bot waits for Gemini / Groq; spend per day in `state/claude_usage.json`, shown in the twice-daily report.
