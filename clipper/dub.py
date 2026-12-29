@@ -412,7 +412,9 @@ def write(cfg, title, year, scene, pieces, personas):
         if best[0] >= 16 and tries[-1]["funny"] >= 8:
             break
     script, idea = best[1], best[2]
-    script["passed"] = any(t["funny"] >= 8 and t["serbian"] >= 8 for t in tries)
+    # 29 Dec: 8+ was so strict that no dub passed in 2 days and Biciklom missed posts; 7+ is what the owner
+    # approved as "ok to start" on 26 Dec. Writers still aim for 8.
+    script["passed"] = any(t["funny"] >= 7 and t["serbian"] >= 7 for t in tries)
     script = captions.proofread_json(script, cfg, "sr", context=f"smešna sinhronizacija crtaća {title}")
     script["checks"], script["idea"] = tries, idea
     return script, sl
@@ -686,8 +688,12 @@ def produce(want, keep_fail=False, each=None):
     random.shuffle(items)
     items.sort(key=lambda c: not c.get("sample"))     # the talkiest cartoons (sample: true) first
     used, made = load_used(), []
+    started = time.time()
     for n, item in enumerate(items * 2):
         if len(made) >= want:
+            break
+        if time.time() - started > 95 * 60:      # leave time to upload before the job's time limit
+            print("[dub] time budget used, stopping")
             break
         folder = WORK / f"dub{n}"
         folder.mkdir(parents=True, exist_ok=True)

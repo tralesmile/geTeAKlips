@@ -735,3 +735,6 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   steam, smile); fixed afterwards: Wan's own negative prompt against fake letters, no "at the camera" in prompts.
 - 28 Dec: AI stories get free Kaggle moving shots: `stories.py` prepares them overnight, `toons.make` uses them
   (switch `kaggle_video`); Kaggle shots are now square to fit the story card.
+- 29 Dec: cartoon dubs pass at funny 7+ / Serbian 7+ (8+ let none through for 2 days, Biciklom missed posts) and stop
+  starting new cartoons after 95 min; reality reads the upload time from TikTok ids, accepts unknown lengths and
+  logs per source why videos are skipped (it made 0 clips since 28 Dec).

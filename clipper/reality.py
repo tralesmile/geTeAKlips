@@ -49,15 +49,28 @@ def candidates(rc):
             print(f"[reality] {src}: {str(e)[-200:]}")
             continue
         handle = src.rstrip("/").split("/")[-1].lstrip("@")
+        why = {"old": 0, "length": 0, "views": 0, "ok": 0}
         for e in entries:
-            age_h = (now - (e.get("timestamp") or 0)) / 3600
+            ts = e.get("timestamp")
+            if not ts and str(e.get("id", "")).isdigit():       # TikTok ids hold the upload time
+                ts = int(e["id"]) >> 32
+            age_h = (now - (ts or 0)) / 3600
             dur = e.get("duration") or 0
             views = e.get("view_count") or 0
-            if age_h > rc.get("max_age_hours", 72) or not 6 <= dur <= 240 or views < rc.get("min_views", 2000):
+            if age_h > rc.get("max_age_hours", 72):
+                why["old"] += 1
                 continue
+            if dur and not 6 <= dur <= 240:          # 0 = length not in the listing: checked later
+                why["length"] += 1
+                continue
+            if views < rc.get("min_views", 2000):
+                why["views"] += 1
+                continue
+            why["ok"] += 1
             out.append({"id": str(e.get("id")), "url": e.get("url") or e.get("webpage_url"), "views": views,
                         "age_h": age_h, "dur": dur, "title": (e.get("title") or "")[:300], "source": handle,
                         "score": views / math.pow(age_h + 2, 0.8)})
+        print(f"[reality] @{handle}: {len(entries)} videos, {why}")
     return sorted(out, key=lambda c: -c["score"])
 
 
