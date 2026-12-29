@@ -1794,9 +1794,9 @@
   "text": "apply: Apply what the owner approved."
  },
  {
-  "at": 1798556154,
+  "at": 1798556171,
   "agent": "worker",
-  "kind": "done",
-  "text": "applied 1: Undo: Raise Ljatif clipping target to 10 · 3 waiting for your OK"
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
