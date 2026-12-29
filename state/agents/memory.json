@@ -1,5 +1,5 @@
 {
- "updated": 1798481140,
+ "updated": 1798531769,
  "lessons": [
   {
    "id": "n-des1071790170",
@@ -63,6 +63,13 @@
    "text": "The owner said no to: Filter Balkan streams for dispute keywords",
    "at": 1797800719,
    "expires": 1801688719
+  },
+  {
+   "id": "r-ana8007190",
+   "kind": "result",
+   "text": "Raise Ljatif clipping target to 10: HURT (total views in 7 days 42,894 → 8,084)",
+   "at": 1798531769,
+   "expires": 1803715769
   }
  ]
 }

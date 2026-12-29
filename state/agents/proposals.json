@@ -55,12 +55,19 @@
    }
   },
   "outcome": {
-   "state": "measuring",
+   "state": "measured",
    "metric": "views",
    "on": [
     "ljatif"
    ],
-   "until": 1798492453
+   "at": 1798531769,
+   "before": 42894,
+   "after": 8084,
+   "n_before": 7,
+   "n_after": 8,
+   "others": 1.09,
+   "change": -0.91,
+   "verdict": "hurt"
   }
  },
  {
@@ -718,6 +725,28 @@
    "ok": true,
    "confidence": "high",
    "note": "Matches 24h logs showing 3 Kick metadata fetch failures on Ljatif and Zile via yt-dlp."
+  }
+ },
+ {
+  "id": "undana8007190",
+  "at": 1798531769,
+  "by": "reporter",
+  "kind": "settings",
+  "patch": {
+   "streamers": {
+    "ljatif": {
+     "queue_target": 3
+    }
+   }
+  },
+  "title": "Undo: Raise Ljatif clipping target to 10",
+  "status": "pending",
+  "of": "ana8007190",
+  "why": "After this change it went from 42,894 to 8,084 (7 and 8 posts).",
+  "check": {
+   "ok": true,
+   "confidence": "medium",
+   "note": "measured after 7 days"
   }
  }
 ]
