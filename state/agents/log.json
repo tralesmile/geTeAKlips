@@ -3,12 +3,6 @@
   "at": 1797849734,
   "agent": "claude_director",
   "kind": "done",
-  "text": "built ops8006670: Long section downloads time out after 15 min (was 25); short ones stay at 8 min."
- },
- {
-  "at": 1797849734,
-  "agent": "claude_director",
-  "kind": "done",
   "text": "Checked runs, errors, queue: posting works; AI out of quota (Gemini keys used up, Claude API credit empty). Built yt-dlp 15-min timeout; whatif script fix left for tomorrow."
  },
  {
@@ -1798,5 +1792,11 @@
   "agent": "creator",
   "kind": "start",
   "text": "create: Draft new Serbian latinica hooks for upcoming Mire and Ljatif clips."
+ },
+ {
+  "at": 1798535718,
+  "agent": "creator",
+  "kind": "done",
+  "text": "Drafted Serbian hooks matching Mire and Ljatif clips based strictly on actual transcripts, plus chat and toon format ideas for free queues."
  }
 ]

@@ -322,5 +322,72 @@
   "at": 1798449431,
   "by": "creator",
   "status": "ok"
+ },
+ {
+  "type": "hook",
+  "clip": "20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
+  "account": "mireoriginal",
+  "format": "clip",
+  "title": "Mire se oduševio brzinom auta u GTA 5",
+  "hook": "Mire poludeo za ovim auto u GTA",
+  "old_hook": "Zašto je Mire ovoliko oduševljen",
+  "why": "The clip title and transcript show Mire praising the car speed as a 'boleština'.",
+  "id": "i17985357170",
+  "at": 1798535717,
+  "by": "creator",
+  "status": "checking"
+ },
+ {
+  "type": "hook",
+  "clip": "20261229032000_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
+  "account": "mireoriginal",
+  "format": "clip",
+  "title": "Mire ispričao kako se dete uplašilo kad ga je videlo",
+  "hook": "Zašto se mali Matija uplašio Mirea",
+  "old_hook": "Zašto se dete uplašilo od Mirea",
+  "why": "The transcript explicitly tells how Matija started crying when seeing Mire's beard.",
+  "id": "i17985357171",
+  "at": 1798535717,
+  "by": "creator",
+  "status": "checking"
+ },
+ {
+  "type": "format",
+  "account": "carczarr_story",
+  "format": "chat",
+  "title": "Porodična Viber grupa: Kafa i komšiluk",
+  "hook": "Ko je zaboravio ključ u bravi?",
+  "script": "['Keja: Sinko, jesi li pono ključ?', 'Mali: Jesam mama, evo me', 'Keja: Nemoj da zakasniš na ručak', 'Tvisti: A ključ je kod mene u radnji']",
+  "why": "Chats have ~78% completion and reuse our family-chat meme style without pictures.",
+  "id": "i17985357172",
+  "at": 1798535717,
+  "by": "creator",
+  "status": "checking"
+ },
+ {
+  "type": "format",
+  "account": "yugo_toons",
+  "format": "toon",
+  "title": "Babin savet za Novu godinu",
+  "hook": "Kad baka krene da deli savete",
+  "script": "['Baka: Slušaj ovamo, zlato bako', 'Unuk: Reci bako, slušam', 'Baka: Nema zime dok je slanine u špajzu', 'Unuk: E to se traži']",
+  "why": "Balkan audiences love classic grandmother wisdom in short toon episodes.",
+  "id": "i17985357173",
+  "at": 1798535717,
+  "by": "creator",
+  "status": "checking"
+ },
+ {
+  "type": "format",
+  "account": "malogaze_wyr",
+  "format": "wyr",
+  "title": "Would You Rather: Balkan Edition",
+  "hook": "Šta bi pre izabrao?",
+  "script": "['Opcija A: Da uvek imaš brzu internet konekciju', 'Opcija B: Da ti kafana radi i nedeljom', 'Glasaj u komentarima']",
+  "why": "Quick interactive choices drive high engagement and comment counts.",
+  "id": "i17985357174",
+  "at": 1798535717,
+  "by": "creator",
+  "status": "checking"
  }
 ]
