@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797858080,
-  "agent": "reporter",
-  "kind": "done",
-  "text": "saved today's numbers: 11 accounts, 2,591 followers in total, queue 53; 3 alert(s) sent"
- },
- {
   "at": 1797858238,
   "agent": "reporter",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
+ },
+ {
+  "at": 1798542549,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "Viewers watched 182,950 clips this week; today we fix downloaders, refill queues, and keep Mire and Ljatif drama running."
  }
 ]

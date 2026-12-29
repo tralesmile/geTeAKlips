@@ -186,52 +186,54 @@
   "new_proposals": 0
  },
  "orchestrator_brief": {
-  "headline": "We tracked 206,007 weekly views across 246 posts while Kick downloader errors blocked new Ljatif and Zile drama clips.",
-  "summary": "Ljatif drama clips beat TikTok slot medians with 944 average views, but Kick download errors and empty queue buffers need immediate approval.",
+  "headline": "Total views reached 182,950 across 249 posts this week while fixing empty download queues.",
+  "summary": "Viewers watched 182,950 clips this week; today we fix downloaders, refill queues, and keep Mire and Ljatif drama running.",
   "did": [
-   "Analyzed TikTok drama slots: gta hit 628 median views across 28 posts, while balkan2 reached 472 median views.",
-   "Found Ljatif clips averaged 944 views across 8 TikTok posts, outperforming both slot medians.",
-   "Identified Kick metadata download failures blocking Ljatif and Zile VOD imports.",
-   "Wrote 3 drama clip hooks in Serbian latinica and adjusted 4 queued thumbnail overlays for gta TikTok.",
-   "Alerted on empty queues for biciklom_crtaci (0 clips left) and a missed post on yugomemi_baka."
+   "Ops checked Kick and YouTube downloader stability and found empty reality, baka, and crtaci queues causing 4 posting errors.",
+   "Analyst reviewed 7-day numbers, noting Kai/YouTube reached 69,905 views and GTA/tiktok reached 26,446 views.",
+   "Creator drafted Serbian latinica hooks for Mire and Ljatif clips.",
+   "Designer checked thumbnail text placement for TikTok drama posts to keep streamer faces clear."
   ],
-  "why": "Fixing downloader errors and maintaining clip buffers ensures high-performing drama content keeps posting without missed schedules.",
+  "why": "Keeping queues full and downloaders stable prevents posting errors and maintains steady engagement on TikTok and YouTube.",
   "where": [
-   "TikTok accounts: gta, balkan2, yugomemi_baka, biciklom_crtaci",
-   "YouTube accounts: Kai YouTube, Reality YouTube, MaloGaze YouTube",
-   "System: Kick downloader script (yt-dlp)"
+   "gta/tiktok",
+   "kai/youtube",
+   "mireoriginal",
+   "yugo_reality",
+   "biciklom_crtaci"
   ],
   "improve": [
-   "Route high-tension Ljatif and Mire voice-chat clips to gta TikTok first to capitalize on its higher view peaks (top clip 13,637 views).",
-   "Target clip posting around peak engagement hours: 16:00 (2,436 avg views) and 19:00 (1,487 avg views).",
-   "Shift hook text overlays slightly higher on gta TikTok thumbnails to keep streamer faces clear."
+   "Keep reality, baka, and crtaci queues full to avoid posting errors",
+   "Maintain upper-zone banner placement for TikTok drama posts",
+   "Focus clipping targets on high-performing drama formats"
   ],
   "build_next": [
-   "Update yt-dlp and add resilient Kick metadata fetcher to fix Ljatif and Zile stream downloads (proposal ops4492241570).",
-   "Expand Kai Cenat queue to 6 clips and launch a 3rd daily YouTube Short at 19:07 (proposals cla4427344760 and cla4427346840).",
-   "Increase Reality YouTube ready queue target to 8 clips to eliminate empty slots (proposal cla4427348870)."
+   "Kick and YouTube downloader retry mechanisms to prevent empty queues"
   ],
   "needs_you": [
-   "Approve proposal ops4492241570: Update yt-dlp and add resilient Kick metadata fetcher.",
-   "Approve proposal cla4427344760: Kai Cenat: keep 6 clips ready instead of 3.",
-   "Approve proposal cla4427346840: Kai YouTube: add a 3rd daily Short at 19:07 once queue holds 6.",
-   "Approve proposal cla4427348870: Reality YouTube: keep 8 clips ready (now 5).",
-   "Approve proposal cla4427352940: MaloGaze YouTube: ask viewers to subscribe (aim for 500 subs)."
+   "Approve proposal cla4427344760: Kai Cenat: keep 6 clips ready instead of 3",
+   "Approve proposal cla4427346840: Kai YouTube: add a 3rd daily Short at 19:07",
+   "Approve proposal cla4427348870: Reality YouTube: keep 8 clips ready",
+   "Approve proposal cla4427350890: Baka Prase: TikTok test passed, Instagram copy decide on 3 Jan",
+   "Approve proposal undana8007190: Undo: Raise Ljatif clipping target to 10"
   ],
   "team": {
-   "reporter": "Recorded daily stats (206,007 weekly views, 67 queue) and flagged biciklom_crtaci empty queue alert.",
-   "ops": "Investigated Kick yt-dlp download errors for Ljatif/Zile and reported empty queue gaps in biciklom_crtaci and Baka slots.",
-   "analyst": "Evaluated TikTok drama metrics showing Ljatif clips averaged 944 views, beating account medians.",
-   "creator": "Drafted 3 Serbian latinica hooks for Ljatif and Baka Prase drama clips along with 3 new text formats.",
-   "designer": "Reviewed 4 gta TikTok thumbnails and repositioned banners to prevent face obstruction.",
-   "claude_director": "Monitored system execution, confirming overall stability with 4 minor Kick download timeouts.",
-   "claude_strategist": "Delivered weekly strategy report highlighting Kai YouTube generating 35% of all 206k weekly views."
+   "reporter": "Saved today's numbers: 13 accounts, 2,629 followers, queue 35, and sent 4 alerts.",
+   "orchestrator_plan": "Set today's focus on Mire and Ljatif drama and queue restocking.",
+   "ops": "Checked Kick and YouTube downloader stability and identified empty queues causing 4 posting errors.",
+   "analyst": "Reviewed 7-day performance, noting Kai/YouTube reached 69,905 views and GTA/tiktok reached 26,446 views.",
+   "creator": "Drafted Serbian latinica hooks for Mire and Ljatif clips plus free queue formats.",
+   "designer": "Reviewed 4 incoming clips to keep streamer faces clear and text in the upper 20-25% zone.",
+   "checker": "Checked suggestions and ideas against facts.",
+   "worker": "Managed pending items and owner approvals.",
+   "claude_director": "Checked runs and built the approved Kick listing retry.",
+   "claude_strategist": "Researched weekly performance and provided 5 growth proposals."
   },
-  "date": "2026-12-28",
-  "pending": 6,
+  "date": "2026-12-29",
+  "pending": 5,
   "agent": "orchestrator",
   "job": "brief",
-  "at": 1798456511,
+  "at": 1798542549,
   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
   "new_proposals": 0
  },
