@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797858040,
-  "agent": "reporter",
-  "kind": "start",
-  "text": "snapshot: Save today's numbers and send alerts."
- },
- {
   "at": 1797858080,
   "agent": "reporter",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "claude_director",
   "kind": "done",
   "text": "Checked runs (all green), errors (Kick timeouts, empty baka/reality/crtaci queues). Built the approved Kick listing retry."
+ },
+ {
+  "at": 1798542535,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]
