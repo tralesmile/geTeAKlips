@@ -1,5 +1,5 @@
 {
- "updated": 1798553643,
+ "updated": 1798557945,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -240,31 +240,6 @@
      "Mršu → Mrš",
      "družen → druženje",
      "preklivno → preliveno"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
-   "made_at": 1798514882,
-   "hook": "Zašto je Mire ovoliko oduševljen",
-   "title": "Mire se oduševio brzinom auta u GTA 5",
-   "caption": "Mire ne može da veruje kako dobro ide novi Lamborghini na GTA RP serveru. Koji vam je omiljeni auto?",
-   "layout": "split",
-   "duration": null,
-   "said": "Sinoveca vozio, ferarija, ili lamborđinija, joj lamborđinija, sve, a u kako ide ono, brate, ona je boleština, joj, sve, ja mislim da je...",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "svej, → sve",
-     "svej, → sve"
     ],
     "rejected": null
    }
@@ -912,6 +887,166 @@
      "-u → lajvu",
      "čovjek → čovek"
     ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229141956_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+   "made_at": 1798554625,
+   "hook": "Zašto svi pričaju o novom vlogu",
+   "title": "Baka Prase otkrio neverovatne brojke vlogmasa",
+   "caption": "Baka Prase flexes insane Vlogmas view count after Marko Jack clip drops. Are you watching every vlog?",
+   "layout": "irl",
+   "duration": null,
+   "said": "njegovom devojkom, milioni dvesta hiljada pregleda za 24 sata. Marko, Jack i Miki, njegova devojka u klipu, milioni dvesta hiljada pregleda za 24 sata. Klip dizajn kuću od juče, vlogmas.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "milijoni → milioni",
+     "milijoni → milioni",
+     "Dezidan → dizajn"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229141956_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+   "made_at": 1798554912,
+   "hook": "Zašto je Ljatif razbesneo Baku",
+   "title": "Baka Prase brutalno o Ljatifovom potezu",
+   "caption": "Baka Prase gets furious after catching his cameraman on the phone during Vlogmas filming. Who was wrong here?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Gde to ima, buraz, gdje to ima, tera, da se čovjek javlja devojci u sred snimanja, bre, brate, dok drži kameru, jednom rukom, drugom se javlja devojci. Pa zamisite, bra, advokat, brate, ovako, u sudnici, branite i dok te brani, uzme telefon da otvori ono, na jedan pojma, ti...",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Gdje → Gde"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229141956_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+   "made_at": 1798555104,
+   "hook": "Zašto je Baka Prase poludeo",
+   "title": "Baka Prase se oglasio povodom skandala na Avali",
+   "caption": "Baka Prase speaks out about the illegal tree cutting scandal in the national park. Who is responsible?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Neko je posečeno drvo je u nacionalnom parku, u avalskoj šumi, u zaštićenoj zelenoj zoni, gde ne sme ni jedno jedino drvo da se poseče. Nacionalni park, halo, znači nije plac, nije vlasništvo ničije, nego nacionalni park.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "je → drvo",
+     "posečeno → je"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229141956_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+   "made_at": 1798555281,
+   "hook": "Baka Prase se posvađao sa Markom Jackom",
+   "title": "Baka Prase besan zbog neodgovornosti na poslu",
+   "caption": "Baka Prase rants at Marko Jack defending lazy work habits during intense filming. Do you agree with him?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Ne odgovornost, brate, ne možeš ti lajvuješ na TikToku do pet ujutru. To ti pričam! Lik, lajvuje do pet ujutru na TikToku, bre, brate. Kako možeš da lajvuješ do pet ujutru na TikToku i da dođeš na poslu? Danas mi hrče, bre, u kolima jebote, spava, lik. A rekao sam mu, jednom mi zaspao, brate, radim u vlogovima si jebaću ti majku. Druže, ako ja ne spavam dok radimo, a ja spavam manje od tebe, ne možeš, bre, buraziru, da ti spavaš na poslu.",
+   "check": {
+    "ai": true,
+    "fixed": 11,
+    "dropped": 2,
+    "texts_fixed": [
+     "hook",
+     "caption"
+    ],
+    "examples": [
+     "moš → možeš",
+     "lajvati → lajvuješ",
+     "lajvojem → lajvuje",
+     "moš → možeš",
+     "lajvoješ → lajvuješ",
+     "doliš → dođeš"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229141956_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+   "made_at": 1798555817,
+   "hook": "Baka Prase otkrio pod kakvim je pritiskom",
+   "title": "Baka Prase objašnjava koliko je teško voditi tim",
+   "caption": "Baka Prase opens up about the massive stress of managing his crew and directing every vlog. Is he right?",
+   "layout": "split",
+   "duration": null,
+   "said": "Znači, na meni je najveći pritisak ovako, mora da bude dobar kontent, mora da bude dobre fore, mora da bude dobro snimljeno, znači, na meni je sve. I umesto tebra da ja mogu svalim na svoje zaposlene da odrade posao što bolje mogu, ja moram tu da razmišljam o njihovoj poziciji. Znači, ja moram kamermanu da odredim gde će on da stoji da bi uhvatio dobar kadar. Pa koji je to?",
+   "check": {
+    "ai": true,
+    "fixed": 7,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook"
+    ],
+    "examples": [
+     "mene → meni",
+     "najvići → najveći",
+     "osvalim → svalim",
+     "odrede → odrade",
+     "te → tu",
+     "njihovom → njihovoj"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229150538_00_kaicenat_clip2315284938_0.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229150538_00_kaicenat_clip2315284938_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229150538_00_kaicenat_clip2315284938_0.mp4",
+   "made_at": 1798556895,
+   "hook": "Kai Cenat opened the most creative gift",
+   "title": "Kai Cenat Reacts To The Most Creative Gift Ever",
+   "caption": "Kai Cenat opens one of the most creative gifts he has ever seen on stream and gets completely shocked. What would your reaction be?",
+   "layout": "split",
+   "duration": null,
+   "said": "This. This has to be one of the most creative gifts I have ever, ever seen, bro. This is fire, gang. Look at it. That's tough.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
     "rejected": null
    }
   }
