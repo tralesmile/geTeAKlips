@@ -1,62 +1,5 @@
 [
  {
-  "name": "20261213215216_00_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
-  "request_id": "2083038e4c8d40429af37b140d2c7ab8",
-  "posted_at": 1797250377,
-  "streamer": "ljatif",
-  "hook": "Ljatif objasnio dramu oko ba\u010denog telefona",
-  "title": "Ljatif otkrio \u0161ta se stvarno desilo sa telefonom",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261213221150_00_lacy_v2957078609_7256.mp4",
-  "request_id": "1c6083ce7cd5448f893ff1feb9161fae",
-  "posted_at": 1797253897,
-  "streamer": "lacy",
-  "hook": "Lacy just won two thousand dollars",
-  "title": "Lacy Wins 2000 Dollars Out Of Nowhere",
-  "layout": "irl",
-  "source": "twitch-vod",
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "default",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261213215216_01_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
-  "request_id": "67794820f0a64184b2f0adc27b02f952",
-  "posted_at": 1797257540,
-  "streamer": "ljatif",
-  "hook": "Koliko Ljatif duguje Baki za kameru?",
-  "title": "Ljatif otkrio koliko ko\u0161ta Bakina kamera",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261214131656_00_kaicenat_clip1525975261_31.mp4",
   "request_id": "57c659fff687403eb472c69cb1070c67",
   "posted_at": 1797257749,
@@ -8314,6 +8257,80 @@
   "check": null,
   "profile": "malogaze_whatif",
   "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261229141956_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
+  "request_id": "939791cdc47c439ca7f7f37381d05182",
+  "posted_at": 1798567810,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase otkrio pod kakvim je pritiskom",
+  "title": "Baka Prase obja\u0161njava koliko je te\u0161ko voditi tim",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798555817,
+  "check": {
+   "ai": true,
+   "fixed": 7,
+   "dropped": 0
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261229130214_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.mp4",
+  "request_id": "87356970b1b9499793b6a552d0baa03b",
+  "posted_at": 1798567909,
+  "streamer": "zile",
+  "hook": "Zile poludeo zbog 15 miliona",
+  "title": "Zile Pobesneo Zbog Izgubljenih 15 Miliona!",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798550256,
+  "check": {
+   "ai": true,
+   "fixed": 4,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798569190_toon_yugo_toons",
+  "request_id": "ee2d8bddffb04e87aa11e2b23f75817b",
+  "posted_at": 1798569190,
+  "streamer": "toon",
+  "hook": "Najlu\u0111e prazni\u010dno bekstvo ikada!",
+  "title": "Najlu\u0111e prazni\u010dno bekstvo ikada!",
+  "layout": "toon",
+  "source": "prica: Praznici svekrva obrt",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
+  "user": "tips",
   "direct": null,
   "links": {},
   "edit_style": false

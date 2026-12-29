@@ -1,5 +1,5 @@
 {
- "updated": 1798564969,
+ "updated": 1798569192,
  "clips": [
   {
    "name": "20261228073244_01_zile_01a2b852-2180-7511-92dc-998586891f51_37475.mp4",
@@ -638,33 +638,6 @@
    }
   },
   {
-   "name": "20261229130214_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229130214_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229130214_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.mp4",
-   "made_at": 1798550256,
-   "hook": "Zile poludeo zbog 15 miliona",
-   "title": "Zile Pobesneo Zbog Izgubljenih 15 Miliona!",
-   "caption": "Zile nije mogao da se suzdrži tokom žestoke svađe oko loota i 15 miliona. Ko je ovde napravio grešku?",
-   "layout": "split",
-   "duration": null,
-   "said": "Jako, ono malo, bez dobro zna, šta je, nemojte mi jebati. A brate, juče, juče rejdaju čoveka, vi mu kradite stvari. Ja tamo što mi bio, bre. Ja pokušao da defendam čoveka, ja sam pre njega bio na njegovom rejdu. Ja dolazim da mu defendam, bazu vam, brate, gde onda stavim milku i potrave što imam na sebi, brate. Bazu mu rejdu i 15 ljudi, brate, njega boli...",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "staje, → šta je,",
-     "jebaći. → jebati.",
-     "damo → tamo",
-     "prije → pre"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229130214_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229130214_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.jpg",
@@ -923,37 +896,6 @@
      "moš → možeš",
      "lajvoješ → lajvuješ",
      "doliš → dođeš"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229141956_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
-   "made_at": 1798555817,
-   "hook": "Baka Prase otkrio pod kakvim je pritiskom",
-   "title": "Baka Prase objašnjava koliko je teško voditi tim",
-   "caption": "Baka Prase opens up about the massive stress of managing his crew and directing every vlog. Is he right?",
-   "layout": "split",
-   "duration": null,
-   "said": "Znači, na meni je najveći pritisak ovako, mora da bude dobar kontent, mora da bude dobre fore, mora da bude dobro snimljeno, znači, na meni je sve. I umesto tebra da ja mogu svalim na svoje zaposlene da odrade posao što bolje mogu, ja moram tu da razmišljam o njihovoj poziciji. Znači, ja moram kamermanu da odredim gde će on da stoji da bi uhvatio dobar kadar. Pa koji je to?",
-   "check": {
-    "ai": true,
-    "fixed": 7,
-    "dropped": 0,
-    "texts_fixed": [
-     "hook"
-    ],
-    "examples": [
-     "mene → meni",
-     "najvići → najveći",
-     "osvalim → svalim",
-     "odrede → odrade",
-     "te → tu",
-     "njihovom → njihovoj"
     ],
     "rejected": null
    }
