@@ -1,5 +1,5 @@
 {
- "updated": 1798579728,
+ "updated": 1798583802,
  "clips": [
   {
    "name": "20261228142901_00_kaicenat_clip2500288150_19.mp4",
@@ -152,28 +152,6 @@
      "družen → druženje",
      "preklivno → preliveno"
     ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229084822_00_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_00_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_00_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
-   "made_at": 1798534560,
-   "hook": "Dom confronts a troll in chat",
-   "title": "Dom loses his mind at trolls in game",
-   "caption": "Dom completely loses his patience with trolls and goes off on them. Have you ever raged this hard? #dom #gaming #rage",
-   "layout": "split",
-   "duration": null,
-   "said": "I'm on that fucking ass. I'm on that fucking ass, bitch. Yeah, I don't give a fuck, nigga. $5 is totally worth it. Mm -hmm. Eat my ass, pussy. Yeah, nigga. Fuck your mama, nigga.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
     "rejected": null
    }
   },
@@ -970,6 +948,183 @@
    "duration": 14,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261229213827_00_kaicenat_clip2464853347_0.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229213827_00_kaicenat_clip2464853347_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229213827_00_kaicenat_clip2464853347_0.mp4",
+   "made_at": 1798580799,
+   "hook": "Kai Cenat had the wildest sudden reaction",
+   "title": "Kai Cenat Sudden Loud Outburst On Stream",
+   "caption": "Kai Cenat loses his filter on stream with a hilarious loud reaction. What was he even trying to say?",
+   "layout": "irl",
+   "duration": null,
+   "said": "you charge for that? What? Snitch Do I charge? You charge. We're going to pay you to snitch. Silky got weed. Right down, right down. Silky got weed. Silky got weed, Lacy's fat. Keep going. Got weed. Jason, I, is kind of wide. Lacy's.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Lacey's → Lacy's",
+     "Lacey's. → Lacy's"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229220514_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229220514_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229220514_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.mp4",
+   "made_at": 1798582029,
+   "hook": "Zile objasnio pravilo svoje majke",
+   "title": "Zile otkrio šta mu je majka rekla o društvu",
+   "caption": "Zile kroz smeh priča kako bira prijatelje i šta bi mu majka rekla za radno okruženje. Sa kim se vi družite?",
+   "layout": "split",
+   "duration": null,
+   "said": "Ja se družim samo sa narkobosevima. Šta bi tek tvoja mama rekla za moje radno okruženje? Evo. Kolega ne bi ništa rekla. Bio si",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [
+     "Jevo. → Evo."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229220514_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229220514_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229220514_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.mp4",
+   "made_at": 1798582149,
+   "hook": "Kako je Zile preživeo ovo pijanstvo?",
+   "title": "Zile se prisetio najgoreg pijanstva sa rakijom",
+   "caption": "Zile priča kako se urnisao od rakije i zašto se plaši da pogleda u novčanik posle vikenda. Jeste li imali sličnu noć?",
+   "layout": "split",
+   "duration": null,
+   "said": "Brate, ja sam, isto mi je bilo muka, morić kuću. Brate, dvanaest sati sam rakiju pio, pa nije mi dobro bilo. Ajmo, čekajmo. Kao što ti treba da puneš, brate, ja treba da pojedem.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Morič → morić",
+     "dvanec → dvanaest",
+     "čakajmo. → čekajmo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229222321_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "made_at": 1798583254,
+   "hook": "Da li Marko Jack ulazi u trku",
+   "title": "Baka Prase organizuje trku sa Markom Jackom",
+   "caption": "Baka Prase reveals his plan to organize a drag race with YouTube creators including Marko Jack in a Tesla. Who do you think would win?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Andri će da dođe sa ja Tesla izvezam Poršea, Mansorija, Lamba i, kako se zove, Urusa, sve ću disteram, brate.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [
+     "Adri → Andri",
+     "tera → Tesla",
+     "Poršeja, → Poršea,",
+     "Mensorija, → Mansorija,",
+     "distera, → disteram,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229222321_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "made_at": 1798583431,
+   "hook": "Baka Prase otkrio koliko je zaradio",
+   "title": "Baka Prase otkrio svoju mesečnu zaradu",
+   "caption": "Baka Prase opens up about his monthly earnings and explains why Vlogmas costs left him with almost nothing. Are you surprised by this figure?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Ne paničite, imam para i dalje. Mislim, sad ove mesece sam samo zaradio 350 .000 evra, ali jebiga. Preživeće moj mesec nekako, jebiga. Držite mi palčeve da pregura moj mesec. Ali hoću kažem, opet, psihički je sve to naporno. Nikad manja zarada ove godine, a nikad već i trošak.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "mese → mesece"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229222321_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "made_at": 1798583619,
+   "hook": "Zašto je Baka ovoliko poludeo od sreće",
+   "title": "Baka Prase šokiran uspehom novog videa",
+   "caption": "Baka Prase checks his latest Vlogmas video views live on stream and has an incredible reaction to reaching half a million views. Did you watch the video?",
+   "layout": "irl",
+   "duration": null,
+   "said": ".000 pregleda ljudi za večer, brate. Ovo realno, ljudi, evo ja vas pitam. Ovo su nezapamćene cifre ikada, brate. Gledajte ovo. 522 .000, brate mili. Bože, sačuvaj. Još subota. Još subota veče, majko mi.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "pitan. → pitam",
+     "sačuvi. → sačuvaj",
+     "večer, → veče"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229222321_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "made_at": 1798583744,
+   "hook": "Baka Prase brutalno o Marku Jacku",
+   "title": "Baka Prase iskreno o Marku Jacku",
+   "caption": "Baka Prase iskreno o Marku Jacku i zašto voli da snima sa njim. Šta vi mislite o njima?",
+   "layout": "wide",
+   "duration": null,
+   "said": "kurac, šta god, brate, znaš, Marko Jack je ono, priča za sebe, a Buraz, lik je ono, lik i donosi preglede, a i na kraju dana, Buraz, ono, nije frik. Ludak jeste, ali nije frik. Boki 13 je frikčina, Buraz. Boki 13 je baš onako gadan, brate. Gadan, brate.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [],
+    "rejected": null
+   }
   }
  ]
 }

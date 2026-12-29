@@ -32,7 +32,10 @@
   "Your stream never drops viewers / Endless energy during finals week",
   "Duo with any pro streamer once a week / Instant queue times in every online game",
   "Find $100 cash in your pocket every Monday / Get 50% off every single online purchase",
-  "Every meal tastes like a 5-star restaurant / Fall asleep within 30 seconds every night"
+  "Every meal tastes like a 5-star restaurant / Fall asleep within 30 seconds every night",
+  "Play any unreleased game 6 months early / Never run into hackers or cheaters again",
+  "Instantly master any real-world skill / Earn $1 for every single step you take",
+  "Get $5 for every meme you scroll past / Get $100 every time you make someone laugh"
  ],
  "story_used_sr": [
   "punac slava laž"
@@ -91,7 +94,7 @@
   "Balkanski praznični haos",
   "Praznici svekrva obrt"
  ],
- "toon_turn_carczarr_auto": 10,
+ "toon_turn_carczarr_auto": 11,
  "toon_used_auto": [
   "Golf 2 legenda",
   "Legenda Zastava 101",
@@ -102,9 +105,10 @@
   "Jugo u Americi",
   "legenda balkanskih puteva",
   "Opel Kadet Suza",
-  "Legenda Mali div"
+  "Legenda Mali div",
+  "Legenda Fiat Punto"
  ],
- "toon_turn_yugo_toons": 29,
+ "toon_turn_yugo_toons": 30,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -124,7 +128,8 @@
   "perica-ruke",
   "led-riba",
   "kaput",
-  "pun-stomak"
+  "pun-stomak",
+  "svi-ignorisu"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
@@ -146,6 +151,7 @@
   "Gamer vs. Real Life: Ultimate Dilemma",
   "The Ultimate Gen Z Dilemma: Pick Your Poison",
   "Ultimate Gamer & Student Would You Rather! 🎮",
-  "The Hardest 'Would You Rather' Choices Ever"
+  "The Hardest 'Would You Rather' Choices Ever",
+  "Hardest Would You Rather: Gaming & Life Edition"
  ]
 }

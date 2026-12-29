@@ -1,81 +1,5 @@
 [
  {
-  "name": "20261214182320_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_35957.mp4",
-  "request_id": "2522114d748c4b8492ec6b101ee9b400",
-  "posted_at": 1797275470,
-  "streamer": "zile",
-  "hook": "Zile pro\u0161ao neprijatelju ispred nosa",
-  "title": "Zile zamalo uhva\u0107en usred akcije",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "default",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261214182320_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_35957.mp4",
-  "request_id": "f15f6845616d4b6fb313bf658f16fcc3",
-  "posted_at": 1797275526,
-  "streamer": "zile",
-  "hook": "Koliko je Zile ovde zaradio?",
-  "title": "Zile zaradio 2 miliona za minut",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "pink",
-  "user": "tips",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261214192532_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_30557.mp4",
-  "request_id": "fba574b85f494b71922717bc38165a06",
-  "posted_at": 1797279104,
-  "streamer": "zile",
-  "hook": "Kako je Zile pre\u017eiveo ovu pucnjavu",
-  "title": "Zile re\u0161io celu ekipu u sekundi!",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261214171248_00_kaicenat_clip36693781_10.mp4",
-  "request_id": "90f26e5d4aeb44d8a8be2def2b8163c7",
-  "posted_at": 1797279192,
-  "streamer": "kaicenat",
-  "hook": "Why is Pedro's shirt completely destroyed?",
-  "title": "Kai Cenat reacts to Pedro wearing the Dr. Doom mask in GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "kai",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "top3_kai_20261214.mp4",
   "request_id": "415001e9a6eb4213a2d9f4a551412029",
   "posted_at": 1797279194,
@@ -8365,5 +8289,97 @@
   "direct": null,
   "links": {},
   "edit_style": true
+ },
+ {
+  "name": "20261229084822_00_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+  "request_id": "93fe72b223194c3eb5f7a73c5850892b",
+  "posted_at": 1798582366,
+  "streamer": "dom",
+  "hook": "Dom confronts a troll in chat",
+  "title": "Dom loses his mind at trolls in game",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798534560,
+  "check": {
+   "ai": true,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798583641_toon_carczarr_auto",
+  "request_id": "be8a7532dd514684b0b7b168d93e79af",
+  "posted_at": 1798583641,
+  "streamer": "toon",
+  "hook": "Mali Italijan koji je obu\u010dio Balkan",
+  "title": "Mali Italijan koji je obu\u010dio Balkan",
+  "layout": "toon",
+  "source": "auto: Legenda Fiat Punto",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "carczarr_auto",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "1798583725_toon_yugo_toons",
+  "request_id": "cff96c38761f4557bc39e30760dbed6f",
+  "posted_at": 1798583725,
+  "streamer": "toon",
+  "hook": "Svi me ignori\u0161u, doktore!",
+  "title": "Svi me ignori\u0161u, doktore!",
+  "layout": "toon",
+  "source": "vic: svi-ignorisu",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "1798583798_wyr_malogaze_wyr",
+  "request_id": "d6c5c1aef2274139af000d781bb13902",
+  "posted_at": 1798583798,
+  "streamer": "wyr",
+  "hook": "Hardest Would You Rather: Gaming & Life Edition",
+  "title": "Hardest Would You Rather: Gaming & Life Edition",
+  "layout": "wyr",
+  "source": "Play any unreleased game 6 months early",
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "malogaze_wyr",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": false
  }
 ]
