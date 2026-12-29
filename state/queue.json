@@ -1,5 +1,5 @@
 {
- "updated": 1798503903,
+ "updated": 1798517553,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -803,6 +803,60 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229032000_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229032000_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229032000_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
+   "made_at": 1798514664,
+   "hook": "Zašto se dete uplašilo od Mirea",
+   "title": "Mire ispričao kako se dete uplašilo kad ga je videlo",
+   "caption": "Mire je ispričao urnebesnu priču kako se malo dete preplašilo od njegove brade. Da li biste se i vi uplašili?",
+   "layout": "split",
+   "duration": null,
+   "said": "Mali, Matija se preplašio. Plakao je, srčani boj, kod da je đavola video, ne Do duže mi nije znao da sam ja, kada je počeo plače i ono, kad sam skinuo ja buraz moj, kosu i bradu, ja onda je pružio ruku, ja hoće kao mene, i onda je se smirio. Al' uplašio je srčani boj, srčani boj. Pa znate i sami buraz moj, ono, baš mala ta djeca.",
+   "check": {
+    "ai": true,
+    "fixed": 11,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Mraz, → Mali",
+     "preposine. → preplašio.",
+     "Plako → Plakao",
+     "srčoj → srčani",
+     "djavola → đavola",
+     "vidio, → video,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229032000_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
+   "made_at": 1798514882,
+   "hook": "Zašto je Mire ovoliko oduševljen",
+   "title": "Mire se oduševio brzinom auta u GTA 5",
+   "caption": "Mire ne može da veruje kako dobro ide novi Lamborghini na GTA RP serveru. Koji vam je omiljeni auto?",
+   "layout": "split",
+   "duration": null,
+   "said": "Sinoveca vozio, ferarija, ili lamborđinija, joj lamborđinija, sve, a u kako ide ono, brate, ona je boleština, joj, sve, ja mislim da je...",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "svej, → sve",
+     "svej, → sve"
+    ],
     "rejected": null
    }
   }
