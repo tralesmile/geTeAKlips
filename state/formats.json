@@ -103,7 +103,7 @@
   "Opel Kadet Suza",
   "Legenda Mali div"
  ],
- "toon_turn_yugo_toons": 27,
+ "toon_turn_yugo_toons": 28,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -122,7 +122,8 @@
   "medved-punica",
   "perica-ruke",
   "led-riba",
-  "kaput"
+  "kaput",
+  "pun-stomak"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [

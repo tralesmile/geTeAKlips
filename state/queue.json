@@ -1,5 +1,5 @@
 {
- "updated": 1798546631,
+ "updated": 1798550162,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -45,115 +45,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261228003510_00_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228003510_00_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228003510_00_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
-   "made_at": 1798418284,
-   "hook": "Zašto svi pišu pravda za Ljatifa",
-   "title": "Ljatif se oglasio o drami sa Bakom Prasetom",
-   "caption": "Ljatif konačno reaguje na fanove koji spamuju pravdu za njega nakon drame sa Bakom Prasetom. Kakvo je vaše mišljenje o ovoj situaciji?",
-   "layout": "split",
-   "duration": null,
-   "said": "Pa da bude pravda za Ljativa, chill guys, sve okej. Drugo, ja, ja sam zasrao, razumete, samo ljudima, jel ljudi pokušavaju da, da, da,",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 1,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "zasro, → zasrao"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228003510_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228003510_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228003510_01_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
-   "made_at": 1798418409,
-   "hook": "Kako je Ljatif zaspao na snimanju",
-   "title": "Ljatif objasnio zašto je zaspao na snimanju sa Bakom",
-   "caption": "Ljatif objašnjava šta se desilo kada je zaspao tokom snimanja sa Bakom Prase. Da li je Baka bio previše oštar prema njemu?",
-   "layout": "split",
-   "duration": null,
-   "said": "Četras minuta. Gde nema kontenta i ne snimamo ništa, nego samo se vozimo. Razumeš? Aj, jedna vam, imam dva karga. Ne više gde da ih stavljam tamo u bazi.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 3,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "snijemo → snimamo",
-     "provam, → vam",
-     "miše → više"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228005437_00_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228005437_00_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228005437_00_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
-   "made_at": 1798419425,
-   "hook": "Zile ostao bez teksta zbog love",
-   "title": "Zile ostao bez teksta zbog love",
-   "caption": "Zile se totalno izgubio i ostao bez teksta zbog ove situacije s parama! Da li bi vi izdržali ovo? #zile #zilezg #balkan #smijesno",
-   "layout": "split",
-   "duration": null,
-   "said": "Ja bežim kao muva, bez glave, ali me stiže. Tako, ne, uzbuđuje ova cifra, počeću ću zvoniti. A ta jebo te skar, da te jebo ti majku.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 2,
-    "texts_fixed": [],
-    "examples": [
-     "bežem → bežim",
-     "mua, → muva",
-     "abuđe → uzbuđuje",
-     "centa, → cifra",
-     "počet → počeću"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228005437_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228005437_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228005437_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
-   "made_at": 1798419596,
-   "hook": "Kako je Zile reagovao na ovo?",
-   "title": "Zile pukao skroz tokom strima",
-   "caption": "Zile je načisto pukao i poludeo usred strima kad je video šta se dešava! Koga vi krivite ovde? #zile #zilezg #balkan #fyp",
-   "layout": "split",
-   "duration": null,
-   "said": "Jebem vam, mater, zapisano. Čim vratila. Oj, strašno. Ma najjače, najjače, zakuni se. Znači kako izlače linkovi se. Oj, oj, oj, dvojita ostala, dvojita, ide.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "jeve → Jebem",
-     "vratica. → vratila"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261228010937_00_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.mp4",
@@ -846,6 +737,113 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229120850_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "made_at": 1798546957,
+   "hook": "Kako zapravo spavaju Marko i devojka?",
+   "title": "Baka Prase rešeta Marka Jacka o devojci",
+   "caption": "Baka Prase postavlja Marku Jacku najjača pitanja o spavanju sa devojkom, a Markov odgovor je hit. Šta mislite o ovome?",
+   "layout": "irl",
+   "duration": null,
+   "said": "ona nekako spava, ona je kao na stomaku spava, ja je grlim na leđa. Tako Da. Aha, grleći leđa. Da ne pomisliš da smo se ne znam šta, nije ništa. Ne, naravno, ne, ne, ne. Nešto ne interesuje, to je propis. Samo da se mi uklapamo, to je najvažnije. Da je ne znam šta le...",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "stomak → stomaku",
+     "grlična → grleći",
+     "Našto → Nešto",
+     "priopis. → propis"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229120850_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "made_at": 1798547295,
+   "hook": "Baka Prase u šoku zbog Marka",
+   "title": "Baka Prase poludeo na izjavu Marka Jacka",
+   "caption": "Baka Prase se šokirao kada je čuo detalje jutarnjeg buđenja i poljupca Marka Jacka i njegove devojke. Šta vi kažete na ovo?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Šta, pred spavanje, ali kad ste se probudili? A, pa prvo je, pa nije smrdilo. Ma šta ste vi jebote, ono, jedino vama na celo svet smrdeli ste. Nemam pojma, mi je ništa smrdilo, verujte meni, ništa, sve ono.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "sveto → svet",
+     "smrdinu → smrdeli"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229120850_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "made_at": 1798547429,
+   "hook": "Kako bi Marko Jack vozio devojku?",
+   "title": "Baka Prase i Marko Jack planiraju piknik",
+   "caption": "Baka Prase detaljno objašnjava Marku Jacku kako treba da vozi devojku na biciklu na piknik. Možete li zamisliti ovu scenu?",
+   "layout": "split",
+   "duration": null,
+   "said": "to bi bilo dobro, pošto da ne. Kao u filmu. Gustavio ti na šipku ili na sedište? Na sedište, biciklu. Znači ti na šipku. Pa to, ajde, pa pogoni, pa teraj. A da možda ima korpu, bajs, ili ima korpa pozadi da sednem? Nema, ima truba.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "-u. → filmu.",
+     "perej, → pogoni,",
+     "pozadne → pozadi"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229120850_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "made_at": 1798547739,
+   "hook": "Baka Prase sluša Markove ljubavne poruke",
+   "title": "Marko Jack čita ljubavne poruke Baka Prasetu",
+   "caption": "Marko Jack čita najemotivnije ljubavne poruke koje mu šalje devojka dok ga Baka Prase pomno sluša. Kako vam deluje njihova veza?",
+   "layout": "split",
+   "duration": null,
+   "said": "Ljubavi, volim te, ne sekiraj se ništa. Znaš, malo sam mi tužan. Ja ja napisao, volim tebe, ja se sekiram što nisam pored tebe, hoću tebe, ne mogu bez tebe. Ljubavi, stvarno ne mogu. Iskreno. Dobro, dobro, ne? Čekajte, kaže, ljubim te, ne budi tužan, ovo, ono, Miki, jedva čekam da te vidim i poljubim stvarno.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 3,
+    "texts_fixed": [],
+    "examples": [
+     "sekirajmoj → sekiraj",
+     "tužen. → tužan",
+     "je → ja",
+     "Iskri. → Iskreno."
+    ],
     "rejected": null
    }
   }
