@@ -1,36 +1,6 @@
 {
- "updated": 1798557945,
+ "updated": 1798560757,
  "clips": [
-  {
-   "name": "20261220152314_1_pink_videoplayback_1097.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152314_1_pink_videoplayback_1097.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152314_1_pink_videoplayback_1097.mp4",
-   "made_at": 1797780259,
-   "hook": "Kad Karleuša čita tekst narodnjaka u emisiji",
-   "title": "Duboko u grlo tekst",
-   "caption": "Jelena Karleuša zatečena tekstom pesme! Šta vi kažete na ove stihove? 😳🎶 #yugoslovenko #karleusa #show",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261220152421_2_pink_videoplayback_1133.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152421_2_pink_videoplayback_1133.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152421_2_pink_videoplayback_1133.mp4",
-   "made_at": 1797780318,
-   "hook": "Kad te mentor uči da pevaš na picu i pečenje",
-   "title": "Desingerica i pečenje",
-   "caption": "Desingerica i Karleuša u teškom okršaju oko ishrane takmičara! 🍕🤣 #yugoslovenko #desingerica #karleusa",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
   {
    "name": "20261228073244_01_zile_01a2b852-2180-7511-92dc-998586891f51_37475.mp4",
    "streamer": "zile",
@@ -564,21 +534,6 @@
    "check": null
   },
   {
-   "name": "20261229104308_1_crtaci_kids-klassics-popeye-sindbad_1011.mp4",
-   "streamer": "crtaci",
-   "thumb": null,
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229104308_1_crtaci_kids-klassics-popeye-sindbad_1011.mp4",
-   "made_at": 1798540989,
-   "hook": "Kako sam smršao dvadeset kila!",
-   "title": "Popaj drži dijetu a tasta donela sarme | Crtani #5",
-   "caption": "Popaj prepričava ortacima u kafani kako je krenuo na trening, ali ga je tasta sa sarmama potpuno poremetila. Glasovi su AI.",
-   "layout": "wide",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
    "name": "20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
@@ -625,31 +580,6 @@
      "grlična → grleći",
      "Našto → Nešto",
      "priopis. → propis"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229120850_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "made_at": 1798547295,
-   "hook": "Baka Prase u šoku zbog Marka",
-   "title": "Baka Prase poludeo na izjavu Marka Jacka",
-   "caption": "Baka Prase se šokirao kada je čuo detalje jutarnjeg buđenja i poljupca Marka Jacka i njegove devojke. Šta vi kažete na ovo?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Šta, pred spavanje, ali kad ste se probudili? A, pa prvo je, pa nije smrdilo. Ma šta ste vi jebote, ono, jedino vama na celo svet smrdeli ste. Nemam pojma, mi je ništa smrdilo, verujte meni, ništa, sve ono.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "sveto → svet",
-     "smrdinu → smrdeli"
     ],
     "rejected": null
    }
