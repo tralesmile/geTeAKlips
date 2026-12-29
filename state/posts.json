@@ -1,61 +1,5 @@
 [
  {
-  "name": "20261210002430_01_zile_01a2565d-2a60-7637-baba-a4a9813a9f81_26546.mp4",
-  "request_id": "38ab214ed1ac480e8041c14dd49627f8",
-  "posted_at": 1796940706,
-  "streamer": "zile",
-  "hook": "Zile broji lovu i ekipa se hvata za glavu",
-  "title": "Zile i ekipa prebrojavaju lovu, 400 na stolu | GTA 6",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261209191949_03_dom_01a25922-1aa8-726a-9f23-872069ec5a20_19137.mp4",
-  "request_id": "07e7e02a6e8c428b80a193eafcd9081b",
-  "posted_at": 1796944322,
-  "streamer": "dom",
-  "hook": "Dom bets he can fly through this gap",
-  "title": "Dom Tries a Tiny Bridge Gap in a Plane | GTA 6 Fail",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261210150200_00_genije_01a25cd9-3af0-71ae-8a79-3125cb42d9e0_45387.mp4",
-  "request_id": "7a8093c9f79942638b2fc0aeb41a0872",
-  "posted_at": 1796991143,
-  "streamer": "genije",
-  "hook": "Genije \u0161okiran cenom stana u \u010ca\u010dku",
-  "title": "Genije o ceni stanarine u \u010ca\u010dku: 300, 350, pa 400 evra",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
-  "name": "20261210150200_01_genije_01a25cd9-3af0-71ae-8a79-3125cb42d9e0_45387.mp4",
-  "request_id": "1d6ce5c6f4f342b0b0b4f30b18fc1ebe",
-  "posted_at": 1796998407,
-  "streamer": "genije",
-  "hook": "Genije zamalo nastradao pred kamerom",
-  "title": "Genije zamalo nastradao na streamu, pitaju ga jel \u017eiv",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "links": {}
- },
- {
   "name": "top3_default_20261211.mp4",
   "request_id": "abbaf1de808344409274d9010be7b99c",
   "posted_at": 1797020115,
@@ -8240,6 +8184,105 @@
   "user": "tips",
   "direct": null,
   "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261229032000_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
+  "request_id": "f311a782454b40bf9805f4692a9ff39f",
+  "posted_at": 1798553481,
+  "streamer": "mireoriginal",
+  "hook": "Za\u0161to se dete upla\u0161ilo od Mirea",
+  "title": "Mire ispri\u010dao kako se dete upla\u0161ilo kad ga je videlo",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798514664,
+  "check": {
+   "ai": true,
+   "fixed": 11,
+   "dropped": 1
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261229114056_00_kaicenat_clip2315284938_0.mp4",
+  "request_id": "0791d1077f8745998dfcb6cf5e8559b6",
+  "posted_at": 1798553548,
+  "streamer": "kaicenat",
+  "hook": "Kai Cenat did NOT expect this gift",
+  "title": "Kai Cenat Reacts to the Most Creative Gift Ever",
+  "layout": "gameplay",
+  "source": "twitch-clip",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798545229,
+  "check": {
+   "ai": true,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "kai",
+  "user": "kai",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=olv3AMtoI2Q"
+  },
+  "edit_style": true
+ },
+ {
+  "name": "20261220152519_3_pink_videoplayback_1339.mp4",
+  "request_id": "3faf8a1be65c4835bd2d08c29f62bffd",
+  "posted_at": 1798553604,
+  "streamer": "pink",
+  "hook": "Kad Bosanac uzme mikrofon da objasni kako se peva",
+  "title": "Bosanac peva \u0160abana",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797780364,
+  "check": null,
+  "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261220152519_3_pink_videoplayback_1339.mp4",
+  "request_id": "6568629e44db4f6a8d8088a9ba4e0d81",
+  "posted_at": 1798553624,
+  "streamer": "pink",
+  "hook": "Kad Bosanac uzme mikrofon da objasni kako se peva",
+  "title": "Bosanac peva \u0160abana",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1797780364,
+  "check": null,
+  "profile": "plavimikimaus",
+  "user": "dom",
+  "direct": null,
+  "links": {},
+  "mirror_of": "maligangster",
   "edit_style": false
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": 1798550162,
+ "updated": 1798553643,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -30,70 +30,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261220152519_3_pink_videoplayback_1339.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152519_3_pink_videoplayback_1339.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261220152519_3_pink_videoplayback_1339.mp4",
-   "made_at": 1797780364,
-   "hook": "Kad Bosanac uzme mikrofon da objasni kako se peva",
-   "title": "Bosanac peva Šabana",
-   "caption": "Bosanac sašio Šabana nasred emisije! Kakav majstor! 🎤🔥 #yugoslovenko #bosanac #sabansaulic #muzika",
-   "layout": "irl",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261228010937_00_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.mp4",
-   "streamer": "stale",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228010937_00_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228010937_00_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.mp4",
-   "made_at": 1798420256,
-   "hook": "Stale nije očekivao ovakvu prevaru",
-   "title": "Stale ostao u šoku kada je saznao šta mu rade iza leđa",
-   "caption": "Stale saznao brutalan detalj o prevari na lajvu i potpuno poludeo! Ko je ovde koga prevario? Pišite u komentare!",
-   "layout": "split",
-   "duration": null,
-   "said": "Da, da, da. Ceo Slušaj, nama je bila gajba u house, znaš, u Dubaju.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 2,
-    "texts_fixed": [],
-    "examples": [
-     "Tijela → Ceo"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228010937_01_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.mp4",
-   "streamer": "stale",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228010937_01_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228010937_01_stale_01a2b8e3-e9d0-750d-9885-cdcd569f2b12_0.mp4",
-   "made_at": 1798420346,
-   "hook": "Zašto je Stale odmah morao da beži?",
-   "title": "Stale pokazao previše pred kamerama i napravio haos",
-   "caption": "Stale totalno poludeo usred lajva i napravio urnebesan haos pred svima! Da li je ovo najjači momenat?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Kako, znaš, sad sam udario izpod stola ovako, brate. Ko kuca, moja kita, joo.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "udal → udario",
-     "iz → izpod"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261228073244_01_zile_01a2b852-2180-7511-92dc-998586891f51_37475.mp4",
@@ -304,35 +240,6 @@
      "Mršu → Mrš",
      "družen → druženje",
      "preklivno → preliveno"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229032000_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229032000_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229032000_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
-   "made_at": 1798514664,
-   "hook": "Zašto se dete uplašilo od Mirea",
-   "title": "Mire ispričao kako se dete uplašilo kad ga je videlo",
-   "caption": "Mire je ispričao urnebesnu priču kako se malo dete preplašilo od njegove brade. Da li biste se i vi uplašili?",
-   "layout": "split",
-   "duration": null,
-   "said": "Mali, Matija se preplašio. Plakao je, srčani boj, kod da je đavola video, ne Do duže mi nije znao da sam ja, kada je počeo plače i ono, kad sam skinuo ja buraz moj, kosu i bradu, ja onda je pružio ruku, ja hoće kao mene, i onda je se smirio. Al' uplašio je srčani boj, srčani boj. Pa znate i sami buraz moj, ono, baš mala ta djeca.",
-   "check": {
-    "ai": true,
-    "fixed": 11,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Mraz, → Mali",
-     "preposine. → preplašio.",
-     "Plako → Plakao",
-     "srčoj → srčani",
-     "djavola → đavola",
-     "vidio, → video,"
     ],
     "rejected": null
    }
@@ -697,28 +604,6 @@
    "check": null
   },
   {
-   "name": "20261229114056_00_kaicenat_clip2315284938_0.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229114056_00_kaicenat_clip2315284938_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229114056_00_kaicenat_clip2315284938_0.mp4",
-   "made_at": 1798545229,
-   "hook": "Kai Cenat did NOT expect this gift",
-   "title": "Kai Cenat Reacts to the Most Creative Gift Ever",
-   "caption": "Kai Cenat thought he received the most creative gift ever until the surprise went off. How would you react?",
-   "layout": "gameplay",
-   "duration": null,
-   "said": "This. This has to be one of the most creative gifts I have ever, ever seen, bro. This is fire, gang. Look at it. That's tough. What the fuck?",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
@@ -843,6 +728,189 @@
      "tužen. → tužan",
      "je → ja",
      "Iskri. → Iskreno."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229130214_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229130214_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229130214_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.mp4",
+   "made_at": 1798550256,
+   "hook": "Zile poludeo zbog 15 miliona",
+   "title": "Zile Pobesneo Zbog Izgubljenih 15 Miliona!",
+   "caption": "Zile nije mogao da se suzdrži tokom žestoke svađe oko loota i 15 miliona. Ko je ovde napravio grešku?",
+   "layout": "split",
+   "duration": null,
+   "said": "Jako, ono malo, bez dobro zna, šta je, nemojte mi jebati. A brate, juče, juče rejdaju čoveka, vi mu kradite stvari. Ja tamo što mi bio, bre. Ja pokušao da defendam čoveka, ja sam pre njega bio na njegovom rejdu. Ja dolazim da mu defendam, bazu vam, brate, gde onda stavim milku i potrave što imam na sebi, brate. Bazu mu rejdu i 15 ljudi, brate, njega boli...",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "staje, → šta je,",
+     "jebaći. → jebati.",
+     "damo → tamo",
+     "prije → pre"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229130214_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229130214_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229130214_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.mp4",
+   "made_at": 1798550522,
+   "hook": "Zile brutalno iskren u uživo prenosu",
+   "title": "Zile Odbrusio U Uživo Prenosu!",
+   "caption": "Zile je javno rekao šta misli o drami u ekipi i uporedio ponašanje s Baksom. Da li se slažete s njim?",
+   "layout": "split",
+   "duration": null,
+   "said": "Brate, ja od nikoga nisam tražio, a svakome kada mogo sam pomagati. Babi sam svi tražio, brate. Babi sam se svud dalje prodao sve.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "pomogljati. → pomagati",
+     "proda → prodao"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229133748_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "made_at": 1798551707,
+   "hook": "Marko Jack otpevao pesmu iz duše",
+   "title": "Marko Jack zapevao u lajvu i šokirao Baku Praseta",
+   "caption": "Marko Jack je uživo u lajvu otpevao pesmu iz duše, a Baka Prase nije mogao da zadrži reakciju. Kako vam se čini izvođenje?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Izov dan, probudi me, da ga opet pogledam.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "Lidov → Izov"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229133748_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "made_at": 1798552154,
+   "hook": "Zašto se Baka Prase šokirao na strimu",
+   "title": "Marko Jack objasnio Baki Prasetu kako spava sa devojkom",
+   "caption": "Marko Jack je u razgovoru sa Bakom Prasetom objasnio detalje kako on i njegova devojka spavaju u krevetu i nasmejao sve.",
+   "layout": "irl",
+   "duration": null,
+   "said": "Skrivaš Ne, ona nekako spava ona kao na stomak, spava, ja je grlim na leđa. Tako nekako, da. Aha, grliš na leđa. Da ne pomisliš da smo se ne znam šta, nije ništa. Ne, naravno, da ne, da smo mi u tom klinikama. Nas to ne interesuje, to je prijatno. Znam, samo da se mi uklapamo, to je najvažnije. Da je ne znam šta leže grlim na stomak.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Skrviš → Skrivaš",
+     "tomikima. → tom klinikama",
+     "le → leže",
+     "glabi → grlim"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229133748_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_02_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "made_at": 1798552388,
+   "hook": "Zašto Marko Jack planira ženidbu u 27. godini?",
+   "title": "Marko Jack šokirao Baku Praseta planovima za svadbu",
+   "caption": "Marko Jack je otkrio Baki Prasetu tačnu godinu kada planira da se ženi i razlog zašto baš tada pravi svadbu.",
+   "layout": "irl",
+   "duration": null,
+   "said": "za pet godina. što baš u 27 -oj? Pa zbog 4SX7, brate, 27 -a, nešto na taj fazon, pošto sam se, da probam, da probam, da probam, da, da, moj će, ali se oženi u 39 -oj, eto, pravio porodicu. Pa ti treba se oženiš u 67 -u onda.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook"
+    ],
+    "examples": [
+     "-mu? → -oj?",
+     "plazir, → fazon,",
+     "-u, → -oj,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229133748_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_03_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "made_at": 1798552628,
+   "hook": "Šta je Marko Jack dobio u poruci",
+   "title": "Marko Jack pročitao privatne poruke pred Bakom Prasetom",
+   "caption": "Marko Jack je u lajvu pred Bakom Prasetom pročitao emotivne poruke koje razmenjuje sa svojom devojkom.",
+   "layout": "split",
+   "duration": null,
+   "said": "napisao, volim ja tebe, ja se sikiram što nisam pored tebe, hoću tebe, ne mogu bez tebe, ljubav i stvarno ne mogu. Iskreno. Dobro, dobro, ne? Čekajte, kaže, ljubim te, ne budi tužan, ovo, ono, Miki, jedva čekam da te vidim i poljubim stvarno, baš sam se zaljubila u tebe, opasno i...",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229133748_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "made_at": 1798553019,
+   "hook": "Zašto je Baka Prase izgoreo u lajvu",
+   "title": "Baka Prase brutalno odbrusio hejterima u lajvu",
+   "caption": "Baka Prase nije mogao više da trpi negativne komentare pa je u lajvu brutalno odgovorio svima koji ga kritikuju.",
+   "layout": "split",
+   "duration": null,
+   "said": "dan snimam mrtvi vlogmas. Ne svoj život jer snimam mrtvi vlogmas. I onda dođem uveče i upalim jebeni live. I tebra u live lajvu meni retardi objašnjavaju kako ja nisam u pravu da je čovek dobro snimio. Snimio je za kurac, tebro. A ima jedan jedini posao u životu da radi. I on ga naredi kako treba i onda kažu pa ne nije, pa to su bre.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "tebro → tebra",
+     "-u → lajvu",
+     "čovjek → čovek"
     ],
     "rejected": null
    }
