@@ -12,10 +12,10 @@
   },
   "ops": {
    "runs": 12,
-   "state": "done",
-   "task": "Investigate Kick download failures for Ljatif and Zile, and ensure restock runs for low queues (biciklom_crtaci, kai, yugo_reality).",
+   "state": "working",
+   "task": "Verify Kick and YouTube downloader stability to fix empty queues for reality and cartoon slots.",
    "job": "check",
-   "started_at": 1798448931,
+   "started_at": 1798535346,
    "finished_at": 1798449224,
    "last_ok": 1798449224,
    "summary": "Kick downloads failing for Ljatif and Zile via yt-dlp; biciklom_crtaci queue is empty."
@@ -109,8 +109,8 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798531889,
+ "current": "ops",
+ "updated": 1798535346,
  "done_today": {
   "2026-12-29": [
    "orchestrator/plan",
