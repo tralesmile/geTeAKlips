@@ -738,3 +738,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 29 Dec: cartoon dubs pass at funny 7+ / Serbian 7+ (8+ let none through for 2 days, Biciklom missed posts) and stop
   starting new cartoons after 95 min; reality reads the upload time from TikTok ids, accepts unknown lengths and
   logs per source why videos are skipped (it made 0 clips since 28 Dec).
+- 29 Dec: Kick video listing (`make.list_vods`) retries 3 times with a wait (yt-dlp "Read timed out" on Ljatif and
+  Zile no longer costs a whole run); approved agent proposal ops4492241570 closed.

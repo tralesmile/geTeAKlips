@@ -19,8 +19,21 @@ from .common import (log_error, make_thumb, switch, STATE_FILE, WORK, ensure_que
 
 
 def list_vods(url, n):
-    out = run(ytdlp_base() + ["--flat-playlist", "-J", "--playlist-end", n, url],
-              capture=True)
+    # Kick's JSON sometimes times out ("Read timed out"): try again a few times
+    # before giving up, so one slow answer doesn't cost a whole run for the streamer.
+    out, last = None, None
+    for attempt in range(1, 4):
+        try:
+            out = run(ytdlp_base() + ["--extractor-retries", "3", "--flat-playlist", "-J",
+                                      "--playlist-end", n, url], capture=True, timeout=300)
+            break
+        except RuntimeError as e:
+            last = e
+            if attempt < 3:
+                print(f"listing failed (try {attempt}/3), retrying: {str(e)[:120]}", file=sys.stderr)
+                time.sleep(10 * attempt)
+    if out is None:
+        raise last
     entries = json.loads(out).get("entries") or []
     vods = []
     for e in entries:

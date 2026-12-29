@@ -720,12 +720,14 @@
     "clips/zile"
    ]
   },
-  "status": "approved",
+  "status": "done",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Matches 24h logs showing 3 Kick metadata fetch failures on Ljatif and Zile via yt-dlp."
-  }
+  },
+  "done_at": 1798540926,
+  "result": "Kick video listing now retries 3 times (extractor retries + 10s/20s wait, 5 min cap). yt-dlp is already installed fresh each run, so no pin change needed."
  },
  {
   "id": "undana8007190",
