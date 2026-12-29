@@ -1,5 +1,5 @@
 {
- "updated": 1798575040,
+ "updated": 1798579728,
  "clips": [
   {
    "name": "20261228142901_00_kaicenat_clip2500288150_19.mp4",
@@ -681,34 +681,6 @@
    }
   },
   {
-   "name": "20261229133748_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229133748_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "made_at": 1798553019,
-   "hook": "Zašto je Baka Prase izgoreo u lajvu",
-   "title": "Baka Prase brutalno odbrusio hejterima u lajvu",
-   "caption": "Baka Prase nije mogao više da trpi negativne komentare pa je u lajvu brutalno odgovorio svima koji ga kritikuju.",
-   "layout": "split",
-   "duration": null,
-   "said": "dan snimam mrtvi vlogmas. Ne svoj život jer snimam mrtvi vlogmas. I onda dođem uveče i upalim jebeni live. I tebra u live lajvu meni retardi objašnjavaju kako ja nisam u pravu da je čovek dobro snimio. Snimio je za kurac, tebro. A ima jedan jedini posao u životu da radi. I on ga naredi kako treba i onda kažu pa ne nije, pa to su bre.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "tebro → tebra",
-     "-u → lajvu",
-     "čovjek → čovek"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229141956_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.jpg",
@@ -838,28 +810,6 @@
    }
   },
   {
-   "name": "20261229183217_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229183217_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229183217_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.mp4",
-   "made_at": 1798569898,
-   "hook": "Kako je Zile ovo preživeo?",
-   "title": "Zile napravio totalni haos u pucnjavi",
-   "caption": "Zile u brutalnom GTA okršaju skida protivnike jednog po jednog dok beže kolima! Kako je ovo uopšte preživeo?",
-   "layout": "split",
-   "duration": null,
-   "said": "jedan. češko. drugi. drugi. Paš drugi. Lambo, lambo, dole. Lambo, naša. Naša naša.",
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": true
-   }
-  },
-  {
    "name": "20261229192635_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_8062.mp4",
    "streamer": "tutz",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229192635_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_8062.jpg",
@@ -950,6 +900,74 @@
    "caption": "Nenajavljena inspekcija je iznenada ušla na imanje Elite. Šta mislite koji je razlog ove posete?",
    "layout": "reality",
    "duration": 60,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261229202704_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229202704_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229202704_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.mp4",
+   "made_at": 1798576228,
+   "hook": "Zašto je Tutz pobesneo u lajvu",
+   "title": "Tutz poludeo zbog baga u igri",
+   "caption": "Tutz nije mogao da veruje kakav ga je bag snašao tokom lajva. Da li biste vi pobesneli na njegovom mestu?",
+   "layout": "irl",
+   "duration": null,
+   "said": "da bacim vratima. Druže, popravite ovo u vrag. Ja ne znam šta da kažem više, ne znam ti tse. Znači, koja fora vrag. Ušto da bacim vratima, zid ne da vrag. pičku materiju.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "vratama. → vratima.",
+     "vrat. → vrag.",
+     "se. → tse.",
+     "vrat. → vrag.",
+     "vratama, → vratima,",
+     "vrat. → vrag."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229202704_01_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229202704_01_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229202704_01_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.mp4",
+   "made_at": 1798576451,
+   "hook": "Kako je Tutz ovo preživeo",
+   "title": "Tutz neočekivano doživeo poraz",
+   "caption": "Tutz je doživeo potpunu dramu u završnici meča i ostao u šoku. Šta biste vi uradili u ovoj situaciji?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Ljudi.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "guys. → Ljudi"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229204351_00_reality_7724687303523814664_14.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229204351_00_reality_7724687303523814664_14.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229204351_00_reality_7724687303523814664_14.mp4",
+   "made_at": 1798577031,
+   "hook": "Tara Simov ponovo u centru pažnje",
+   "title": "Tara Simov u Zadruzi privukla svu pažnju",
+   "caption": "Tara Simov je svojim ponašanjem ponovo izazvala lavinu reakcija gledalaca. Kako vi komentarišete ovo?",
+   "layout": "reality",
+   "duration": 14,
    "said": null,
    "check": null
   }

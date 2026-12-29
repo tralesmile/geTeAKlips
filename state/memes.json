@@ -3266,5 +3266,44 @@
   "direct": null,
   "likes": 0,
   "views": 10
+ },
+ {
+  "format": "chat",
+  "topic": "zaboravljeno meso u zamrzivaču",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Sine, jesi li izvadio meso iz zamrzivača jutros?"
+   },
+   {
+    "from": "Ja",
+    "text": "Jesam, mama, još jutros, ne brini."
+   },
+   {
+    "from": "Mama",
+    "text": "Evo me, parkiram ispred zgrade, dolazim."
+   },
+   {
+    "from": "Ja",
+    "text": "Topim ga fenom za kosu na najjače pod stresom sam"
+   },
+   {
+    "from": "Ćale",
+    "text": "Sine ja sam se sklonio u garažu drži se"
+   }
+  ],
+  "jokes": [],
+  "caption": "Onaj trenutak kad čuješ ključ u bravi a piletina tvrda kao stena... 💀 Koliko puta vas je ovaj scenario spasao ili koštao života?",
+  "comment": "Koja je vaša taktička metoda za brzo odleđivanje? 😭 🅰️ Vruća voda i fen 🅱️ Molitva pred ulazak",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798579725,
+  "request_id": "e3aed4dfc17147ffa7373ddd9cb7c48c",
+  "direct": null
  }
 ]
