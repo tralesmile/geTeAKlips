@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797851662,
-  "agent": "researcher",
-  "kind": "fail",
-  "text": "Gemini free quota used up for now; I'll try again in the next run. LLMError: all AI providers failed: gemini: Gemini failed: no Gemini key (or all keys out of quota for gemini-3.5-flash-lite) | claude: Claude 400: {\"type\":\"erro"
- },
- {
   "at": 1797851664,
   "agent": "creator",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "reviewed 4 incoming clips, kept Mire and Ljatif drama focus, suggested tighter hooks and cleaner face placement."
+ },
+ {
+  "at": 1798538935,
+  "agent": "checker",
+  "kind": "start",
+  "text": "check: Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones."
  }
 ]
