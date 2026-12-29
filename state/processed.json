@@ -1,5325 +1,5107 @@
 {
-  "processed": [
-    {
-      "id": "01a23c9a-1688-702d-9ccb-76c76ad4612a",
-      "streamer": "mireoriginal",
-      "window": [
-        4525,
-        9925
-      ],
-      "result": "ok:2",
-      "at": "2026-12-09 05:04"
-    },
-    {
-      "id": "01a2503b-20b0-7883-9ec1-9e3012c5a0e2",
-      "streamer": "genije",
-      "window": [
-        63387,
-        68787
-      ],
-      "result": "ok:0",
-      "at": "2026-12-09 05:06"
-    },
-    {
-      "id": "01a25550-7550-7cd1-a275-baf78e0ae937",
-      "streamer": "genije",
-      "window": [
-        80804,
-        86204
-      ],
-      "result": "ok:2",
-      "at": "2026-12-09 12:19"
-    },
-    {
-      "id": "01a23c9a-1688-702d-9ccb-76c76ad4612a",
-      "streamer": "mireoriginal",
-      "window": [
-        0,
-        4525
-      ],
-      "result": "ok:2",
-      "at": "2026-12-09 15:23"
-    },
-    {
-      "id": "01a25922-1aa8-726a-9f23-872069ec5a20",
-      "streamer": "dom",
-      "window": [
-        19137,
-        29937
-      ],
-      "result": "ok:8",
-      "at": "2026-12-09 19:28"
-    },
-    {
-      "id": "01a2565d-2a60-7637-baba-a4a9813a9f81",
-      "streamer": "zile",
-      "window": [
-        31946,
-        37346
-      ],
-      "result": "ok:2",
-      "at": "2026-12-09 21:38"
-    },
-    {
-      "id": "01a2565d-2a60-7637-baba-a4a9813a9f81",
-      "streamer": "zile",
-      "window": [
-        26546,
-        31946
-      ],
-      "result": "ok:2",
-      "at": "2026-12-10 00:28"
-    },
-    {
-      "id": "01a25cea-3e68-7449-8a8a-7959025254b4",
-      "streamer": "ljatif",
-      "window": [
-        3805,
-        9205
-      ],
-      "result": "ok:2",
-      "at": "2026-12-10 01:23"
-    },
-    {
-      "id": "01a25cea-3e68-7449-8a8a-7959025254b4",
-      "streamer": "ljatif",
-      "window": [
-        0,
-        3805
-      ],
-      "result": "ok:2",
-      "at": "2026-12-10 02:18"
-    },
-    {
-      "id": "01a25cd9-3af0-71ae-8a79-3125cb42d9e0",
-      "streamer": "genije",
-      "window": [
-        45387,
-        50787
-      ],
-      "result": "ok:2",
-      "at": "2026-12-10 15:03"
-    },
-    {
-      "id": "01a25aef-c240-7746-895b-d66fb6252b28",
-      "streamer": "zile",
-      "window": [
-        37088,
-        42488
-      ],
-      "result": "error:download came back empty after retries",
-      "at": "2026-12-10 21:20"
-    },
-    {
-      "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
-      "streamer": "genije",
-      "window": [
-        115590,
-        120990
-      ],
-      "result": "error:download came back empty after retries",
-      "at": "2026-12-13 11:51"
-    },
-    {
-      "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
-      "streamer": "genije",
-      "window": [
-        110190,
-        115590
-      ],
-      "result": "error:download came back empty after retries",
-      "at": "2026-12-13 13:04"
-    },
-    {
-      "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
-      "streamer": "genije",
-      "window": [
-        104790,
-        110190
-      ],
-      "result": "error:download came back empty after retries",
-      "at": "2026-12-13 15:07"
-    },
-    {
-      "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
-      "streamer": "genije",
-      "window": [
-        99390,
-        104790
-      ],
-      "result": "error:download came back empty after retries",
-      "at": "2026-12-13 16:07"
-    },
-    {
-      "id": "01a2661a-b8c8-722a-ba26-b5a2d71b3af1",
-      "streamer": "mireoriginal",
-      "window": [
-        13005,
-        18405
-      ],
-      "result": "ok:2",
-      "at": "2026-12-13 21:43"
-    },
-    {
-      "id": "01a2627f-9490-79b8-ac03-9d28faa7e43f",
-      "streamer": "ljatif",
-      "window": [
-        0,
-        5399
-      ],
-      "result": "ok:2",
-      "at": "2026-12-13 21:53"
-    },
-    {
-      "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
-      "streamer": "genije",
-      "window": [
-        93990,
-        99390
-      ],
-      "result": "ok:0",
-      "at": "2026-12-13 21:55"
-    },
-    {
-      "id": "01a2661a-b8c8-722a-ba26-b5a2d71b3af1",
-      "streamer": "mireoriginal",
-      "window": [
-        7605,
-        13005
-      ],
-      "result": "ok:2",
-      "at": "2026-12-13 22:23"
-    },
-    {
-      "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
-      "streamer": "genije",
-      "window": [
-        88590,
-        93990
-      ],
-      "result": "ok:0",
-      "at": "2026-12-13 22:25"
-    },
-    {
-      "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
-      "streamer": "genije",
-      "window": [
-        83190,
-        88590
-      ],
-      "result": "ok:2",
-      "at": "2026-12-13 23:17"
-    },
-    {
-      "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
-      "streamer": "genije",
-      "window": [
-        77790,
-        83190
-      ],
-      "result": "ok:2",
-      "at": "2026-12-14 00:08"
-    },
-    {
-      "id": "01a26fca-0bd0-77cc-ae68-9dc525654819",
-      "streamer": "zile",
-      "window": [
-        41357,
-        46757
-      ],
-      "result": "ok:2",
-      "at": "2026-12-14 17:37"
-    },
-    {
-      "id": "01a26fca-0bd0-77cc-ae68-9dc525654819",
-      "streamer": "zile",
-      "window": [
-        35957,
-        41357
-      ],
-      "result": "ok:2",
-      "at": "2026-12-14 18:25"
-    },
-    {
-      "id": "01a26fca-0bd0-77cc-ae68-9dc525654819",
-      "streamer": "zile",
-      "window": [
-        30557,
-        35957
-      ],
-      "result": "ok:2",
-      "at": "2026-12-14 19:28"
-    },
-    {
-      "id": "01a26fca-0bd0-77cc-ae68-9dc525654819",
-      "streamer": "zile",
-      "window": [
-        25157,
-        30557
-      ],
-      "result": "ok:2",
-      "at": "2026-12-14 20:30"
-    },
-    {
-      "id": "01a27658-e4f8-7cbe-8223-aa147ad0fc72",
-      "streamer": "lux27",
-      "window": [
-        0,
-        3754
-      ],
-      "result": "error:command failed (1): yt-dlp\n",
-      "at": "2026-12-14 22:13"
-    },
-    {
-      "id": "01a25922-1aa8-726a-9f23-872069ec5a20",
-      "streamer": "dom",
-      "window": [
-        8337,
-        19137
-      ],
-      "result": "ok:8",
-      "at": "2026-12-15 11:24"
-    },
-    {
-      "id": "01a2661a-b8c8-722a-ba26-b5a2d71b3af1",
-      "streamer": "mireoriginal",
-      "window": [
-        2205,
-        7605
-      ],
-      "result": "ok:2",
-      "at": "2026-12-15 11:37"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        73571,
-        78971
-      ],
-      "result": "ok:2",
-      "at": "2026-12-15 11:55"
-    },
-    {
-      "id": "01a2661a-b8c8-722a-ba26-b5a2d71b3af1",
-      "streamer": "mireoriginal",
-      "window": [
-        0,
-        2205
-      ],
-      "result": "ok:2",
-      "at": "2026-12-15 12:20"
-    },
-    {
-      "id": "01a27504-5d30-7710-aa19-275ab60b9105",
-      "streamer": "zile",
-      "window": [
-        36536,
-        41936
-      ],
-      "result": "ok:2",
-      "at": "2026-12-15 12:39"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        68171,
-        73571
-      ],
-      "result": "ok:2",
-      "at": "2026-12-15 12:56"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        62771,
-        68171
-      ],
-      "result": "ok:2",
-      "at": "2026-12-15 18:37"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        57371,
-        62771
-      ],
-      "result": "ok:2",
-      "at": "2026-12-15 20:17"
-    },
-    {
-      "id": "01a27504-5d30-7710-aa19-275ab60b9105",
-      "streamer": "zile",
-      "window": [
-        31136,
-        36536
-      ],
-      "result": "ok:2",
-      "at": "2026-12-15 21:34"
-    },
-    {
-      "id": "01a27bb8-b018-7685-8b28-40ed89060629",
-      "streamer": "lux27",
-      "window": [
-        0,
-        3868
-      ],
-      "result": "error:command failed (1): yt-dlp\n",
-      "at": "2026-12-15 23:11"
-    },
-    {
-      "id": "01a27bcb-26a8-795c-8b5d-bd0e87f61349",
-      "streamer": "zile",
-      "window": [
-        7253,
-        12653
-      ],
-      "result": "ok:2",
-      "at": "2026-12-16 02:26"
-    },
-    {
-      "id": "01a27bcb-26a8-795c-8b5d-bd0e87f61349",
-      "streamer": "zile",
-      "window": [
-        1853,
-        7253
-      ],
-      "result": "ok:2",
-      "at": "2026-12-16 07:25"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        54515,
-        59915
-      ],
-      "result": "ok:2",
-      "at": "2026-12-16 14:30"
-    },
-    {
-      "id": "01a27bcb-26a8-795c-8b5d-bd0e87f61349",
-      "streamer": "zile",
-      "window": [
-        0,
-        1853
-      ],
-      "result": "ok:2",
-      "at": "2026-12-16 16:20"
-    },
-    {
-      "id": "01a25922-1aa8-726a-9f23-872069ec5a20",
-      "streamer": "dom",
-      "window": [
-        0,
-        8337
-      ],
-      "result": "ok:8",
-      "at": "2026-12-16 18:30"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        49115,
-        54515
-      ],
-      "result": "ok:2",
-      "at": "2026-12-16 18:44"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        43715,
-        49115
-      ],
-      "result": "ok:2",
-      "at": "2026-12-16 21:29"
-    },
-    {
-      "id": "01a27fc4-4960-7d80-8cb3-66eceed37fb6",
-      "streamer": "mireoriginal",
-      "window": [
-        10749,
-        16149
-      ],
-      "result": "ok:2",
-      "at": "2026-12-16 22:30"
-    },
-    {
-      "id": "01a27fc4-4960-7d80-8cb3-66eceed37fb6",
-      "streamer": "mireoriginal",
-      "window": [
-        5349,
-        10749
-      ],
-      "result": "ok:2",
-      "at": "2026-12-16 23:21"
-    },
-    {
-      "id": "01a280df-8530-7ae6-b7d0-a05ce58e8c8b",
-      "streamer": "lux27",
-      "window": [
-        0,
-        4055
-      ],
-      "result": "error:audio decode failed: ported together with LTP\n    Last message repeated 3 times\n[aac @ 0x563484174580] Reserved bit set.",
-      "at": "2026-12-16 23:22"
-    },
-    {
-      "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
-      "streamer": "zile",
-      "window": [
-        26663,
-        32063
-      ],
-      "result": "ok:2",
-      "at": "2026-12-17 01:27"
-    },
-    {
-      "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
-      "streamer": "zile",
-      "window": [
-        21263,
-        26663
-      ],
-      "result": "ok:2",
-      "at": "2026-12-17 08:56"
-    },
-    {
-      "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
-      "streamer": "zile",
-      "window": [
-        15863,
-        21263
-      ],
-      "result": "ok:2",
-      "at": "2026-12-17 12:31"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        38315,
-        43715
-      ],
-      "result": "ok:2",
-      "at": "2026-12-17 14:33"
-    },
-    {
-      "id": "01a27fc4-4960-7d80-8cb3-66eceed37fb6",
-      "streamer": "mireoriginal",
-      "window": [
-        0,
-        5349
-      ],
-      "result": "ok:2",
-      "at": "2026-12-17 16:59"
-    },
-    {
-      "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
-      "streamer": "zile",
-      "window": [
-        10463,
-        15863
-      ],
-      "result": "ok:2",
-      "at": "2026-12-17 19:43"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        32915,
-        38315
-      ],
-      "result": "ok:2",
-      "at": "2026-12-17 19:57"
-    },
-    {
-      "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
-      "streamer": "zile",
-      "window": [
-        5063,
-        10463
-      ],
-      "result": "ok:2",
-      "at": "2026-12-17 21:21"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        27515,
-        32915
-      ],
-      "result": "ok:2",
-      "at": "2026-12-17 21:33"
-    },
-    {
-      "id": "01a24e3d-9f18-716e-8c89-c676f483856f",
-      "streamer": "dom",
-      "window": [
-        17869,
-        28669
-      ],
-      "result": "ok:8",
-      "at": "2026-12-18 01:30"
-    },
-    {
-      "id": "01a28445-ed68-78cf-9f35-f27e24cc02e0",
-      "streamer": "mireoriginal",
-      "window": [
-        5246,
-        10646
-      ],
-      "result": "ok:2",
-      "at": "2026-12-18 08:58"
-    },
-    {
-      "id": "01a28509-31b0-71c5-acfb-1bd8abcfb6dd",
-      "streamer": "zile",
-      "window": [
-        24930,
-        30330
-      ],
-      "result": "ok:2",
-      "at": "2026-12-18 09:16"
-    },
-    {
-      "id": "01a28445-ed68-78cf-9f35-f27e24cc02e0",
-      "streamer": "mireoriginal",
-      "window": [
-        0,
-        5246
-      ],
-      "result": "ok:2",
-      "at": "2026-12-18 13:41"
-    },
-    {
-      "id": "01a28509-31b0-71c5-acfb-1bd8abcfb6dd",
-      "streamer": "zile",
-      "window": [
-        19530,
-        24930
-      ],
-      "result": "ok:2",
-      "at": "2026-12-18 15:33"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        22115,
-        27515
-      ],
-      "result": "ok:1",
-      "at": "2026-12-18 15:51"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        16715,
-        22115
-      ],
-      "result": "ok:2",
-      "at": "2026-12-18 16:30"
-    },
-    {
-      "id": "01a28509-31b0-71c5-acfb-1bd8abcfb6dd",
-      "streamer": "zile",
-      "window": [
-        14130,
-        19530
-      ],
-      "result": "ok:2",
-      "at": "2026-12-18 20:26"
-    },
-    {
-      "id": "01a28a0e-51e0-76ff-b796-d830c41011f3",
-      "streamer": "mireoriginal",
-      "window": [
-        24020,
-        29420
-      ],
-      "result": "ok:2",
-      "at": "2026-12-19 01:42"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        11315,
-        16715
-      ],
-      "result": "ok:2",
-      "at": "2026-12-19 02:29"
-    },
-    {
-      "id": "01a24e3d-9f18-716e-8c89-c676f483856f",
-      "streamer": "dom",
-      "window": [
-        7069,
-        17869
-      ],
-      "result": "ok:8",
-      "at": "2026-12-19 08:36"
-    },
-    {
-      "id": "01a28509-31b0-71c5-acfb-1bd8abcfb6dd",
-      "streamer": "zile",
-      "window": [
-        8730,
-        14130
-      ],
-      "result": "ok:2",
-      "at": "2026-12-19 08:51"
-    },
-    {
-      "id": "01a28b2e-d158-7a29-aa83-7ad2f3177a1b",
-      "streamer": "lux27",
-      "window": [
-        0,
-        3783
-      ],
-      "result": "ok:0",
-      "at": "2026-12-19 11:04"
-    },
-    {
-      "id": "01a28e36-9700-7c39-b982-c609e40f848c",
-      "streamer": "zile",
-      "window": [
-        0,
-        2897
-      ],
-      "result": "ok:2",
-      "at": "2026-12-19 13:23"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        5915,
-        11315
-      ],
-      "result": "ok:2",
-      "at": "2026-12-19 13:31"
-    },
-    {
-      "id": "01a27937-2d88-760a-87d0-cc13d9928279",
-      "streamer": "genije",
-      "window": [
-        515,
-        5915
-      ],
-      "result": "ok:2",
-      "at": "2026-12-19 15:22"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        51971,
-        57371
-      ],
-      "result": "ok:0",
-      "at": "2026-12-19 18:15"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        46571,
-        51971
-      ],
-      "result": "ok:0",
-      "at": "2026-12-19 19:14"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        41171,
-        46571
-      ],
-      "result": "ok:2",
-      "at": "2026-12-19 20:09"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        35771,
-        41171
-      ],
-      "result": "ok:2",
-      "at": "2026-12-19 21:25"
-    },
-    {
-      "id": "01a28eaf-5910-7300-8d39-2c7840116b91",
-      "streamer": "zile",
-      "window": [
-        23483,
-        28883
-      ],
-      "result": "ok:2",
-      "at": "2026-12-19 23:33"
-    },
-    {
-      "id": "01a29073-9680-7060-bbe0-a6db5e85c093",
-      "streamer": "lux27",
-      "window": [
-        0,
-        4224
-      ],
-      "result": "ok:0",
-      "at": "2026-12-20 00:18"
-    },
-    {
-      "id": "01a2908c-0080-73db-b6e8-407996ae04a4",
-      "streamer": "ljatif",
-      "window": [
-        809,
-        6209
-      ],
-      "result": "ok:2",
-      "at": "2026-12-20 01:35"
-    },
-    {
-      "id": "01a28ee7-4190-7995-9f1f-db811db75d8e",
-      "streamer": "mireoriginal",
-      "window": [
-        26675,
-        32075
-      ],
-      "result": "ok:2",
-      "at": "2026-12-20 11:14"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        30371,
-        35771
-      ],
-      "result": "ok:2",
-      "at": "2026-12-20 13:00"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        81153,
-        86553
-      ],
-      "result": "ok:2",
-      "at": "2026-12-20 14:23"
-    },
-    {
-      "id": "01a28eaf-5910-7300-8d39-2c7840116b91",
-      "streamer": "zile",
-      "window": [
-        18083,
-        23483
-      ],
-      "result": "ok:2",
-      "at": "2026-12-20 14:31"
-    },
-    {
-      "id": "01a24e3d-9f18-716e-8c89-c676f483856f",
-      "streamer": "dom",
-      "window": [
-        0,
-        7069
-      ],
-      "result": "ok:8",
-      "at": "2026-12-20 16:27"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        75753,
-        81153
-      ],
-      "result": "ok:2",
-      "at": "2026-12-20 16:35"
-    },
-    {
-      "id": "01a28ee7-4190-7995-9f1f-db811db75d8e",
-      "streamer": "mireoriginal",
-      "window": [
-        21275,
-        26675
-      ],
-      "result": "ok:2",
-      "at": "2026-12-20 16:46"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        70353,
-        75753
-      ],
-      "result": "ok:2",
-      "at": "2026-12-20 18:22"
-    },
-    {
-      "id": "01a28ee7-4190-7995-9f1f-db811db75d8e",
-      "streamer": "mireoriginal",
-      "window": [
-        15875,
-        21275
-      ],
-      "result": "ok:2",
-      "at": "2026-12-20 20:35"
-    },
-    {
-      "id": "01a29059-c908-72f1-b84a-782c73525fce",
-      "streamer": "bakaprase",
-      "window": [
-        21602,
-        27002
-      ],
-      "result": "ok:0",
-      "at": "2026-12-20 20:22"
-    },
-    {
-      "id": "01a29059-c908-72f1-b84a-782c73525fce",
-      "streamer": "bakaprase",
-      "window": [
-        10800,
-        16200
-      ],
-      "result": "ok:0",
-      "at": "2026-12-20 21:22"
-    },
-    {
-      "id": "01a29059-c908-72f1-b84a-782c73525fce",
-      "streamer": "bakaprase",
-      "window": [
-        16200,
-        21600
-      ],
-      "result": "ok:0",
-      "at": "2026-12-20 22:24"
-    },
-    {
-      "id": "01a29059-c908-72f1-b84a-782c73525fce",
-      "streamer": "bakaprase",
-      "window": [
-        21600,
-        26880
-      ],
-      "result": "ok:0",
-      "at": "2026-12-21 00:00"
-    },
-    {
-      "id": "01a29059-c908-72f1-b84a-782c73525fce",
-      "streamer": "bakaprase",
-      "window": [
-        0,
-        2880
-      ],
-      "result": "ok:0",
-      "at": "2026-12-21 00:17"
-    },
-    {
-      "id": "01a294ce-c6c8-74a6-a70b-00c656ac72af",
-      "streamer": "ljatif",
-      "window": [
-        14962,
-        20362
-      ],
-      "result": "ok:1",
-      "at": "2026-12-21 06:15"
-    },
-    {
-      "id": "01a29394-9530-7eb6-9f12-b928195e81a9",
-      "streamer": "zile",
-      "window": [
-        45348,
-        50748
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 06:37"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        24971,
-        30371
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 06:53"
-    },
-    {
-      "id": "01a29542-1268-784b-9c30-ab706d26fc55",
-      "streamer": "bakaprase",
-      "window": [
-        0,
-        3480
-      ],
-      "result": "ok:0",
-      "at": "2026-12-21 07:13"
-    },
-    {
-      "id": "01a294ce-c6c8-74a6-a70b-00c656ac72af",
-      "streamer": "ljatif",
-      "window": [
-        9562,
-        14962
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 13:24"
-    },
-    {
-      "id": "01a29394-9530-7eb6-9f12-b928195e81a9",
-      "streamer": "zile",
-      "window": [
-        39948,
-        45348
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 13:42"
-    },
-    {
-      "id": "01a29542-1268-784b-9c30-ab706d26fc55",
-      "streamer": "bakaprase",
-      "window": [
-        7656,
-        13056
-      ],
-      "result": "ok:3",
-      "at": "2026-12-21 14:04"
-    },
-    {
-      "id": "01a294ce-c6c8-74a6-a70b-00c656ac72af",
-      "streamer": "ljatif",
-      "window": [
-        4162,
-        9562
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 14:22"
-    },
-    {
-      "id": "01a294ce-c6c8-74a6-a70b-00c656ac72af",
-      "streamer": "ljatif",
-      "window": [
-        0,
-        4162
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 16:51"
-    },
-    {
-      "id": "01a29394-9530-7eb6-9f12-b928195e81a9",
-      "streamer": "zile",
-      "window": [
-        34548,
-        39948
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 17:09"
-    },
-    {
-      "id": "01a2987e-af68-7a98-9cdb-f59faa4d6414",
-      "streamer": "tutz",
-      "window": [
-        6235,
-        11635
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 18:21"
-    },
-    {
-      "id": "01a290b3-c430-7982-bea7-5e4b24198396",
-      "streamer": "stale",
-      "window": [
-        0,
-        3238
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 18:36"
-    },
-    {
-      "id": "01a285e7-d9b0-7582-b6bf-72df08173d89",
-      "streamer": "bakaprase",
-      "window": [
-        14141,
-        19541
-      ],
-      "result": "ok:3",
-      "at": "2026-12-21 18:48"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        19571,
-        24971
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 20:26"
-    },
-    {
-      "id": "01a2987e-af68-7a98-9cdb-f59faa4d6414",
-      "streamer": "tutz",
-      "window": [
-        835,
-        6235
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 20:32"
-    },
-    {
-      "id": "01a27f6b-d8c0-7165-aa24-8a7ab239ad7c",
-      "streamer": "stale",
-      "window": [
-        0,
-        2407
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 20:39"
-    },
-    {
-      "id": "01a29394-9530-7eb6-9f12-b928195e81a9",
-      "streamer": "zile",
-      "window": [
-        29148,
-        34548
-      ],
-      "result": "ok:2",
-      "at": "2026-12-21 22:40"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        64953,
-        70353
-      ],
-      "result": "ok:2",
-      "at": "2026-12-22 00:29"
-    },
-    {
-      "id": "01a29422-13d8-7829-826d-bcf6a136943c",
-      "streamer": "mireoriginal",
-      "window": [
-        19387,
-        24787
-      ],
-      "result": "ok:2",
-      "at": "2026-12-22 07:16"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        59553,
-        64953
-      ],
-      "result": "ok:2",
-      "at": "2026-12-22 14:30"
-    },
-    {
-      "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
-      "streamer": "ljatif",
-      "window": [
-        22401,
-        27801
-      ],
-      "result": "ok:2",
-      "at": "2026-12-22 14:38"
-    },
-    {
-      "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
-      "streamer": "ljatif",
-      "window": [
-        17001,
-        22401
-      ],
-      "result": "ok:2",
-      "at": "2026-12-22 20:27"
-    },
-    {
-      "id": "01a29945-d7c8-7c6b-84d7-8d5be306d430",
-      "streamer": "zile",
-      "window": [
-        37285,
-        42685
-      ],
-      "result": "ok:2",
-      "at": "2026-12-22 20:39"
-    },
-    {
-      "id": "01a29aab-3fe0-7a2c-b552-6e965e0ffb08",
-      "streamer": "bakaprase",
-      "window": [
-        2387,
-        7787
-      ],
-      "result": "ok:3",
-      "at": "2026-12-22 20:53"
-    },
-    {
-      "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
-      "streamer": "ljatif",
-      "window": [
-        11601,
-        17001
-      ],
-      "result": "ok:2",
-      "at": "2026-12-22 21:46"
-    },
-    {
-      "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
-      "streamer": "ljatif",
-      "window": [
-        6201,
-        11601
-      ],
-      "result": "ok:2",
-      "at": "2026-12-22 22:39"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        14171,
-        19571
-      ],
-      "result": "ok:2",
-      "at": "2026-12-22 22:53"
-    },
-    {
-      "id": "01a29aab-3fe0-7a2c-b552-6e965e0ffb08",
-      "streamer": "bakaprase",
-      "window": [
-        0,
-        2387
-      ],
-      "result": "ok:3",
-      "at": "2026-12-22 23:03"
-    },
-    {
-      "id": "01a29e61-8568-7c5f-928f-d2d37efe5f71",
-      "streamer": "mireoriginal",
-      "window": [
-        23476,
-        28876
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 00:31"
-    },
-    {
-      "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
-      "streamer": "ljatif",
-      "window": [
-        801,
-        6201
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 00:52"
-    },
-    {
-      "id": "01a29945-d7c8-7c6b-84d7-8d5be306d430",
-      "streamer": "zile",
-      "window": [
-        31885,
-        37285
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 01:11"
-    },
-    {
-      "id": "01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f",
-      "streamer": "tutz",
-      "window": [
-        9423,
-        14823
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 01:20"
-    },
-    {
-      "id": "01a29f32-b818-7a79-b412-f3ae234b008e",
-      "streamer": "stale",
-      "window": [
-        0,
-        4197
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 01:45"
-    },
-    {
-      "id": "01a29fc9-f2f0-7675-b382-da37794302d1",
-      "streamer": "bakaprase",
-      "window": [
-        3264,
-        8664
-      ],
-      "result": "ok:3",
-      "at": "2026-12-23 01:58"
-    },
-    {
-      "id": "01a29fed-9020-77b8-9878-0909fd54d625",
-      "streamer": "ljatif",
-      "window": [
-        4543,
-        9943
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 03:08"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        8771,
-        14171
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 03:26"
-    },
-    {
-      "id": "01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f",
-      "streamer": "tutz",
-      "window": [
-        4023,
-        9423
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 03:32"
-    },
-    {
-      "id": "01a29fc9-f2f0-7675-b382-da37794302d1",
-      "streamer": "bakaprase",
-      "window": [
-        0,
-        3264
-      ],
-      "result": "ok:5",
-      "at": "2026-12-23 03:52"
-    },
-    {
-      "id": "01a29f3d-6290-7069-8d94-6aaee760eb96",
-      "streamer": "dom",
-      "window": [
-        5014,
-        15814
-      ],
-      "result": "ok:8",
-      "at": "2026-12-23 12:02"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        54153,
-        59553
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 12:12"
-    },
-    {
-      "id": "01a29e90-c710-7f59-b5a0-1b15e12e802d",
-      "streamer": "zile",
-      "window": [
-        28024,
-        33424
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 12:28"
-    },
-    {
-      "id": "01a29e61-8568-7c5f-928f-d2d37efe5f71",
-      "streamer": "mireoriginal",
-      "window": [
-        18076,
-        23476
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 14:22"
-    },
-    {
-      "id": "01a29e90-c710-7f59-b5a0-1b15e12e802d",
-      "streamer": "zile",
-      "window": [
-        22624,
-        28024
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 14:44"
-    },
-    {
-      "id": "01a285e7-d9b0-7582-b6bf-72df08173d89",
-      "streamer": "bakaprase",
-      "window": [
-        8741,
-        14141
-      ],
-      "result": "ok:5",
-      "at": "2026-12-23 18:27"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        48753,
-        54153
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 22:22"
-    },
-    {
-      "id": "01a2a4a1-a250-783e-a549-d895b3205e99",
-      "streamer": "lux27",
-      "window": [
-        0,
-        3570
-      ],
-      "result": "ok:2",
-      "at": "2026-12-23 22:28"
-    },
-    {
-      "id": "01a29fed-9020-77b8-9878-0909fd54d625",
-      "streamer": "ljatif",
-      "window": [
-        0,
-        4543
-      ],
-      "result": "ok:2",
-      "at": "2026-12-24 11:26"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        3371,
-        8771
-      ],
-      "result": "error:Expecting property name enclosed in double quotes: line 12 column 3 (char 460)",
-      "at": "2026-12-24 11:41"
-    },
-    {
-      "id": "01a2a2f7-1700-77e6-a17f-ee6de8c81c26",
-      "streamer": "tutz",
-      "window": [
-        10085,
-        15485
-      ],
-      "result": "ok:2",
-      "at": "2026-12-24 10:47"
-    },
-    {
-      "id": "01a27480-6bd8-792b-98e5-73b522643f61",
-      "streamer": "genije",
-      "window": [
-        0,
-        3371
-      ],
-      "result": "ok:2",
-      "at": "2026-12-24 12:42"
-    },
-    {
-      "id": "01a2a2f7-1700-77e6-a17f-ee6de8c81c26",
-      "streamer": "tutz",
-      "window": [
-        10085,
-        15485
-      ],
-      "result": "ok:2",
-      "at": "2026-12-24 13:02"
-    },
-    {
-      "id": "01a285e7-d9b0-7582-b6bf-72df08173d89",
-      "streamer": "bakaprase",
-      "window": [
-        3341,
-        8741
-      ],
-      "result": "ok:5",
-      "at": "2026-12-24 13:25"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        43353,
-        48753
-      ],
-      "result": "ok:2",
-      "at": "2026-12-24 14:39"
-    },
-    {
-      "id": "01a2a7db-12d0-7d06-8ab1-ccdd58b90078",
-      "streamer": "lux27",
-      "window": [
-        0,
-        3801
-      ],
-      "result": "ok:0",
-      "at": "2026-12-24 14:43"
-    },
-    {
-      "id": "01a285e7-d9b0-7582-b6bf-72df08173d89",
-      "streamer": "bakaprase",
-      "window": [
-        0,
-        3341
-      ],
-      "result": "ok:5",
-      "at": "2026-12-24 15:15"
-    },
-    {
-      "id": "01a2a5da-5518-7506-9dd4-6da571fb1dac",
-      "streamer": "dom",
-      "window": [
-        9258,
-        20058
-      ],
-      "result": "ok:8",
-      "at": "2026-12-24 19:00"
-    },
-    {
-      "id": "01a2a855-6350-7f79-888b-545300dced05",
-      "streamer": "mireoriginal",
-      "window": [
-        20479,
-        25879
-      ],
-      "result": "ok:2",
-      "at": "2026-12-24 23:00"
-    },
-    {
-      "id": "01a2a855-6350-7f79-888b-545300dced05",
-      "streamer": "mireoriginal",
-      "window": [
-        15079,
-        20479
-      ],
-      "result": "ok:2",
-      "at": "2026-12-24 23:32"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        37953,
-        43353
-      ],
-      "result": "ok:2",
-      "at": "2026-12-25 07:09"
-    },
-    {
-      "id": "01a2aa90-6ed0-7c2a-ba9a-f44055e97759",
-      "streamer": "ljatif",
-      "window": [
-        3190,
-        8590
-      ],
-      "result": "ok:2",
-      "at": "2026-12-25 07:26"
-    },
-    {
-      "id": "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1",
-      "streamer": "zile",
-      "window": [
-        26568,
-        31968
-      ],
-      "result": "ok:2",
-      "at": "2026-12-25 07:43"
-    },
-    {
-      "id": "01a2aa51-3f08-7f4c-ae75-0b072b6d9831",
-      "streamer": "bakaprase",
-      "window": [
-        2016,
-        7416
-      ],
-      "result": "ok:5",
-      "at": "2026-12-25 08:01"
-    },
-    {
-      "id": "01a2aa90-6ed0-7c2a-ba9a-f44055e97759",
-      "streamer": "ljatif",
-      "window": [
-        0,
-        3190
-      ],
-      "result": "ok:2",
-      "at": "2026-12-25 12:58"
-    },
-    {
-      "id": "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1",
-      "streamer": "zile",
-      "window": [
-        21168,
-        26568
-      ],
-      "result": "ok:2",
-      "at": "2026-12-25 13:22"
-    },
-    {
-      "id": "01a2aa51-3f08-7f4c-ae75-0b072b6d9831",
-      "streamer": "bakaprase",
-      "window": [
-        0,
-        2016
-      ],
-      "result": "ok:5",
-      "at": "2026-12-25 13:59"
-    },
-    {
-      "id": "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1",
-      "streamer": "zile",
-      "window": [
-        15768,
-        21168
-      ],
-      "result": "ok:2",
-      "at": "2026-12-25 16:28"
-    },
-    {
-      "id": "01a2ad6e-3290-7e27-8f90-4cdf3432142b",
-      "streamer": "tutz",
-      "window": [
-        5754,
-        11154
-      ],
-      "result": "ok:2",
-      "at": "2026-12-25 18:43"
-    },
-    {
-      "id": "01a2ad6e-3290-7e27-8f90-4cdf3432142b",
-      "streamer": "tutz",
-      "window": [
-        354,
-        5754
-      ],
-      "result": "ok:2",
-      "at": "2026-12-25 20:31"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        32553,
-        37953
-      ],
-      "result": "ok:0",
-      "at": "2026-12-25 22:25"
-    },
-    {
-      "id": "01a2aefc-dd28-7a9b-ab41-6a438949eea8",
-      "streamer": "lux27",
-      "window": [
-        0,
-        1479
-      ],
-      "result": "ok:2",
-      "at": "2026-12-25 22:46"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        27153,
-        32553
-      ],
-      "result": "ok:2",
-      "at": "2026-12-26 00:45"
-    },
-    {
-      "id": "01a2a933-d0b8-7aed-8c18-81829e3f3b88",
-      "streamer": "dom",
-      "window": [
-        2432,
-        13232
-      ],
-      "result": "ok:1",
-      "at": "2026-12-26 03:03"
-    },
-    {
-      "id": "01a2ad74-0e90-7765-a249-5101cdf53c46",
-      "streamer": "mireoriginal",
-      "window": [
-        28172,
-        33572
-      ],
-      "result": "ok:2",
-      "at": "2026-12-26 12:48"
-    },
-    {
-      "id": "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1",
-      "streamer": "zile",
-      "window": [
-        10368,
-        15768
-      ],
-      "result": "ok:2",
-      "at": "2026-12-26 17:12"
-    },
-    {
-      "id": "01a2b303-1b58-7bd5-b26e-2fc9151a8a71",
-      "streamer": "stale",
-      "window": [
-        0,
-        2752
-      ],
-      "result": "ok:2",
-      "at": "2026-12-26 18:59"
-    },
-    {
-      "id": "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1",
-      "streamer": "zile",
-      "window": [
-        4968,
-        10368
-      ],
-      "result": "ok:2",
-      "at": "2026-12-26 20:36"
-    },
-    {
-      "id": "01a2b37f-2d10-7f13-9118-b72941a50338",
-      "streamer": "genije",
-      "window": [
-        10512,
-        15912
-      ],
-      "result": "ok:2",
-      "at": "2026-12-26 23:31"
-    },
-    {
-      "id": "01a2b462-8830-7df7-b223-fb296aaea973",
-      "streamer": "lux27",
-      "window": [
-        0,
-        3976
-      ],
-      "result": "ok:0",
-      "at": "2026-12-27 00:24"
-    },
-    {
-      "id": "01a2b37f-2d10-7f13-9118-b72941a50338",
-      "streamer": "genije",
-      "window": [
-        5112,
-        10512
-      ],
-      "result": "ok:2",
-      "at": "2026-12-27 00:51"
-    },
-    {
-      "id": "01a2a2f7-1700-77e6-a17f-ee6de8c81c26",
-      "streamer": "tutz",
-      "window": [
-        4685,
-        10085
-      ],
-      "result": "ok:2",
-      "at": "2026-12-27 01:02"
-    },
-    {
-      "id": "01a2b37f-2d10-7f13-9118-b72941a50338",
-      "streamer": "genije",
-      "window": [
-        0,
-        5112
-      ],
-      "result": "ok:2",
-      "at": "2026-12-27 02:22"
-    },
-    {
-      "id": "01a2b49b-5340-7d1c-8025-d208f90d7d7a",
-      "streamer": "bakaprase",
-      "window": [
-        3670,
-        9070
-      ],
-      "result": "ok:0",
-      "at": "2026-12-27 02:34"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        21753,
-        27153
-      ],
-      "result": "ok:2",
-      "at": "2026-12-27 10:06"
-    },
-    {
-      "id": "01a2b484-c5d0-79d1-8254-f66629f6180a",
-      "streamer": "ljatif",
-      "window": [
-        6667,
-        12067
-      ],
-      "result": "ok:2",
-      "at": "2026-12-27 10:31"
-    },
-    {
-      "id": "01a2a2f7-1700-77e6-a17f-ee6de8c81c26",
-      "streamer": "tutz",
-      "window": [
-        0,
-        4685
-      ],
-      "result": "ok:2",
-      "at": "2026-12-27 10:41"
-    },
-    {
-      "id": "01a2b49b-5340-7d1c-8025-d208f90d7d7a",
-      "streamer": "bakaprase",
-      "window": [
-        0,
-        3670
-      ],
-      "result": "ok:4",
-      "at": "2026-12-27 11:08"
-    },
-    {
-      "id": "01a2b484-c5d0-79d1-8254-f66629f6180a",
-      "streamer": "ljatif",
-      "window": [
-        1267,
-        6667
-      ],
-      "result": "ok:2",
-      "at": "2026-12-27 13:01"
-    },
-    {
-      "id": "01a2b484-c5d0-79d1-8254-f66629f6180a",
-      "streamer": "ljatif",
-      "window": [
-        0,
-        1267
-      ],
-      "result": "error:command failed (1): yt-dlp\n",
-      "at": "2026-12-27 14:10"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        16353,
-        21753
-      ],
-      "result": "ok:2",
-      "at": "2026-12-27 17:53"
-    },
-    {
-      "id": "01a2b7fe-19c8-79eb-93c1-6c501c0c8131",
-      "streamer": "mireoriginal",
-      "window": [
-        6761,
-        12161
-      ],
-      "result": "ok:2",
-      "at": "2026-12-27 18:40"
-    },
-    {
-      "id": "01a2b7fe-19c8-79eb-93c1-6c501c0c8131",
-      "streamer": "mireoriginal",
-      "window": [
-        1361,
-        6761
-      ],
-      "result": "ok:2",
-      "at": "2026-12-27 20:40"
-    },
-    {
-      "id": "01a2b96a-57e0-7b0f-b57e-c3eb17edfb76",
-      "streamer": "lux27",
-      "window": [
-        0,
-        1485
-      ],
-      "result": "ok:0",
-      "at": "2026-12-27 23:35"
-    },
-    {
-      "id": "01a2b980-02c0-7e62-9ec1-184ac25a593a",
-      "streamer": "ljatif",
-      "window": [
-        1346,
-        6746
-      ],
-      "result": "ok:2",
-      "at": "2026-12-28 00:40"
-    },
-    {
-      "id": "01a2b36a-a340-7ba7-981c-3330734ae5ef",
-      "streamer": "zile",
-      "window": [
-        28605,
-        34005
-      ],
-      "result": "ok:2",
-      "at": "2026-12-28 00:59"
-    },
-    {
-      "id": "01a2b93c-9cd8-7d74-ba6a-229a35d8502e",
-      "streamer": "lux27",
-      "window": [
-        0,
-        2867
-      ],
-      "result": "ok:0",
-      "at": "2026-12-28 01:00"
-    },
-    {
-      "id": "01a2b8e3-e9d0-750d-9885-cdcd569f2b12",
-      "streamer": "stale",
-      "window": [
-        0,
-        2551
-      ],
-      "result": "ok:2",
-      "at": "2026-12-28 01:12"
-    },
-    {
-      "id": "01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b",
-      "streamer": "bakaprase",
-      "window": [
-        3485,
-        8885
-      ],
-      "result": "ok:2",
-      "at": "2026-12-28 01:29"
-    },
-    {
-      "id": "01a2b980-02c0-7e62-9ec1-184ac25a593a",
-      "streamer": "ljatif",
-      "window": [
-        0,
-        1346
-      ],
-      "result": "ok:2",
-      "at": "2026-12-28 07:20"
-    },
-    {
-      "id": "01a2b852-2180-7511-92dc-998586891f51",
-      "streamer": "zile",
-      "window": [
-        37475,
-        42875
-      ],
-      "result": "ok:2",
-      "at": "2026-12-28 07:35"
-    },
-    {
-      "id": "01a2b8c6-a988-787c-90b6-26adf695c27c",
-      "streamer": "stale",
-      "window": [
-        0,
-        1563
-      ],
-      "result": "ok:2",
-      "at": "2026-12-28 07:42"
-    },
-    {
-      "id": "01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b",
-      "streamer": "bakaprase",
-      "window": [
-        0,
-        3485
-      ],
-      "result": "ok:0",
-      "at": "2026-12-28 07:47"
-    },
-    {
-      "id": "01a2b852-2180-7511-92dc-998586891f51",
-      "streamer": "zile",
-      "window": [
-        32075,
-        37475
-      ],
-      "result": "ok:2",
-      "at": "2026-12-28 14:54"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        10953,
-        16353
-      ],
-      "result": "ok:2",
-      "at": "2026-12-28 20:38"
-    },
-    {
-      "id": "01a2b7fe-19c8-79eb-93c1-6c501c0c8131",
-      "streamer": "mireoriginal",
-      "window": [
-        0,
-        1361
-      ],
-      "result": "ok:2",
-      "at": "2026-12-29 03:28"
-    },
-    {
-      "id": "01a2bc41-7868-736a-920a-f8324d5edb48",
-      "streamer": "dom",
-      "window": [
-        0,
-        4059
-      ],
-      "result": "ok:8",
-      "at": "2026-12-29 09:35"
-    },
-    {
-      "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
-      "streamer": "delic",
-      "window": [
-        5553,
-        10953
-      ],
-      "result": "ok:2",
-      "at": "2026-12-29 10:03"
-    },
-    {
-      "id": "01a2bd15-db80-7228-a63b-d38b0eed0eac",
-      "streamer": "zile",
-      "window": [
-        34880,
-        40280
-      ],
-      "result": "ok:2",
-      "at": "2026-12-29 10:36"
-    }
-  ],
-  "progress": {
-    "v2935634460": 4221.0,
-    "v2935804701": 1664.0,
-    "01a1fa65-9620-775a-8dc0-b3e82aa77f6c": 24817.0,
-    "v2937946695": 42549.0,
-    "01a1f7ca-9c08-754c-a1c8-8e0ae1d416ba": 6049.0,
-    "01a1f251-0b40-71d3-989b-8dfe35e54e0f": 50566.0,
-    "v2940760392": 1246.0,
-    "v2941986361": 11327.0,
-    "v2941936181": 2166.0,
-    "01a1e5f4-3fc0-741a-8561-ee66278a7fc7": 14908.0,
-    "01a222f4-6238-79d0-b6f3-fc064fff14c5": 21427.0,
-    "01a224d1-4c10-7327-83a7-a14fe39bf861": 26880.0,
-    "01a222cc-e4d8-7405-853f-f8c280ef7c7e": 36952.0,
-    "01a1f46b-05e8-799a-b036-bceafb750f68": 1266.0,
-    "01a221e4-8c60-7b6e-8e3d-a3cd9d2baed5": 49894.0,
-    "01a218b0-06d8-7ef1-b2e4-b416a65bc15f": 8129.0,
-    "01a224e6-7608-771b-bbc5-79a0fc0bf6c3": 35420.0,
-    "01a229b1-5428-7bfb-b658-845e8e90d447": 15236.0,
-    "01a227a0-4a90-7a30-ba9a-c7847136068a": 43728.0,
-    "01a22816-0b18-7b07-ba75-de5c58f434bb": 15087.0,
-    "01a22705-9130-7b29-81dc-2ae7424d261b": 82679.0,
-    "01a22e48-d9c0-72b3-b73b-4393fb607bef": 4484.0,
-    "01a2323c-bcb8-7c1d-aaaa-037a8b96b096": 16596.0,
-    "01a23173-0030-7ca8-a6f7-cf1e807e4f69": 46702.0,
-    "01a22d0e-3eb0-7ed2-96e6-78d74cb433ee": 1811.0,
-    "v2946831045": 0.0,
-    "v2946812994": 984.0,
-    "01a233dc-3418-70bf-b684-cda6e6456c6f": 12212.0,
-    "01a22e5c-2340-75b3-98e4-aef1cb2e427f": 0.0,
-    "v2946556805": 9325.0,
-    "v2945635510": 7899.0,
-    "01a234f0-7aa8-7c8b-a12c-7206138d751a": 30371.0,
-    "01a23270-20f8-73c0-b1fe-1b12522db8fb": 31301.0,
-    "01a22fea-fcb8-72a7-9bb1-4fdc0738f05b": 26924.0,
-    "01a23787-88d8-7020-a973-a46ccb71ee25": 15352.0,
-    "01a2343e-bea8-70fe-98ad-172b0f491802": 35130.0,
-    "01a237f8-8a88-7e66-9fa7-67e5832f9cd1": 25731.0,
-    "01a238f6-5b18-77ce-9c4d-1148ff4af184": 6545.0,
-    "01a2365a-2880-7239-a41d-9de7b4466b70": 86827.0,
-    "01a23c9a-1688-702d-9ccb-76c76ad4612a": 20725.0,
-    "01a23f57-6998-7459-8673-ad0d436f6a7a": 7204.0,
-    "01a23c50-f3e0-76cd-9a7d-02a2916af835": 40566.0,
-    "01a23b89-3af8-7c56-a983-40509527b786": 86850.0,
-    "01a23e3b-56f0-7980-94a6-023c235e96cd": 4261.0,
-    "01a242d8-a500-7c68-a8ee-ab4524c4b5bb": 16986.0,
-    "01a241cb-b170-72b0-97c3-dff44ded1d7b": 37786.0,
-    "01a240b9-a530-722c-b0eb-70d821181152": 85717.0,
-    "01a23fc5-a070-772b-8931-29dd231ba74b": 26621.0,
-    "01a246ab-2518-7c01-a2d1-0bcb21844972": 12226.0,
-    "01a247cc-1da8-7ceb-b17f-ca1bb34d8fb8": 10056.0,
-    "01a246e2-7540-744b-b733-a6101b3b0acb": 36281.0,
-    "01a245d8-8ef0-7d45-b852-0b9dcf406f5b": 87305.0,
-    "01a24a3c-eec8-7219-9272-09c7d941cef3": 15227.0,
-    "01a24ba5-1dd0-7be1-b5ec-880d7bbe9aa8": 41908.0,
-    "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f": 86637.0,
-    "01a24e3d-9f18-716e-8c89-c676f483856f": 39469.0,
-    "01a251aa-c1f8-774f-a573-897d63125fcd": 31014.0,
-    "01a2503b-20b0-7883-9ec1-9e3012c5a0e2": 84987.0,
-    "01a25550-7550-7cd1-a275-baf78e0ae937": 86204.0,
-    "01a25922-1aa8-726a-9f23-872069ec5a20": 29937.0,
-    "01a2565d-2a60-7637-baba-a4a9813a9f81": 37346.0,
-    "01a25cea-3e68-7449-8a8a-7959025254b4": 9205.0,
-    "01a25cd9-3af0-71ae-8a79-3125cb42d9e0": 50787.0,
-    "01a25aef-c240-7746-895b-d66fb6252b28": 42488.0,
-    "01a267e3-9da0-72d3-8868-b9ded55c95c0": 120990.0,
-    "01a2661a-b8c8-722a-ba26-b5a2d71b3af1": 18405.0,
-    "01a2627f-9490-79b8-ac03-9d28faa7e43f": 5399.0,
-    "01a26fca-0bd0-77cc-ae68-9dc525654819": 46757.0,
-    "01a27658-e4f8-7cbe-8223-aa147ad0fc72": 3754.0,
-    "01a27480-6bd8-792b-98e5-73b522643f61": 78971.0,
-    "01a27504-5d30-7710-aa19-275ab60b9105": 41936.0,
-    "01a27bb8-b018-7685-8b28-40ed89060629": 3868.0,
-    "01a27bcb-26a8-795c-8b5d-bd0e87f61349": 12653.0,
-    "01a27937-2d88-760a-87d0-cc13d9928279": 59915.0,
-    "01a27fc4-4960-7d80-8cb3-66eceed37fb6": 16149.0,
-    "01a280df-8530-7ae6-b7d0-a05ce58e8c8b": 4055.0,
-    "01a27f89-20d8-74f3-bbe2-53d81db6d5f4": 32063.0,
-    "01a28445-ed68-78cf-9f35-f27e24cc02e0": 10646.0,
-    "01a28509-31b0-71c5-acfb-1bd8abcfb6dd": 30330.0,
-    "01a28a0e-51e0-76ff-b796-d830c41011f3": 29420.0,
-    "01a28b2e-d158-7a29-aa83-7ad2f3177a1b": 3783.0,
-    "01a28e36-9700-7c39-b982-c609e40f848c": 2897.0,
-    "01a28eaf-5910-7300-8d39-2c7840116b91": 28883.0,
-    "01a29073-9680-7060-bbe0-a6db5e85c093": 4224.0,
-    "01a2908c-0080-73db-b6e8-407996ae04a4": 6209.0,
-    "01a28ee7-4190-7995-9f1f-db811db75d8e": 32075.0,
-    "01a28e65-3880-7864-89f9-68286c4f6bd2": 86553.0,
-    "01a29059-c908-72f1-b84a-782c73525fce": 27002.0,
-    "01a294ce-c6c8-74a6-a70b-00c656ac72af": 20362.0,
-    "01a29394-9530-7eb6-9f12-b928195e81a9": 50748.0,
-    "01a29542-1268-784b-9c30-ab706d26fc55": 13056.0,
-    "01a28b2f-0808-787e-a61a-11475c8bd29a": 22651.0,
-    "01a2987e-af68-7a98-9cdb-f59faa4d6414": 11635.0,
-    "01a290b3-c430-7982-bea7-5e4b24198396": 3238.0,
-    "01a285e7-d9b0-7582-b6bf-72df08173d89": 19541.0,
-    "01a27f6b-d8c0-7165-aa24-8a7ab239ad7c": 2407.0,
-    "01a296d0-3060-7744-ad68-13414869c7c2": 15185.0,
-    "01a29953-5100-7e32-a6ee-c686bc045d87": 19345.0,
-    "01a29422-13d8-7829-826d-bcf6a136943c": 24787.0,
-    "01a299fe-5e10-7061-90bd-b18f4a95759c": 27801.0,
-    "01a29945-d7c8-7c6b-84d7-8d5be306d430": 42685.0,
-    "01a29aab-3fe0-7a2c-b552-6e965e0ffb08": 7787.0,
-    "01a29e61-8568-7c5f-928f-d2d37efe5f71": 28876.0,
-    "01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f": 14823.0,
-    "01a29f32-b818-7a79-b412-f3ae234b008e": 4197.0,
-    "01a29fc9-f2f0-7675-b382-da37794302d1": 8664.0,
-    "01a29fed-9020-77b8-9878-0909fd54d625": 9943.0,
-    "01a29f3d-6290-7069-8d94-6aaee760eb96": 15814.0,
-    "01a29e90-c710-7f59-b5a0-1b15e12e802d": 33424.0,
-    "01a2a4a1-a250-783e-a549-d895b3205e99": 3570.0,
-    "01a2a2fa-3f98-7b81-8f61-7bc9be5c70de": 43394.0,
-    "01a2a3bd-64a0-70b2-9005-95b0b4212fbf": 31881.0,
-    "01a2a2f7-1700-77e6-a17f-ee6de8c81c26": 15485.0,
-    "01a2a7db-12d0-7d06-8ab1-ccdd58b90078": 3801.0,
-    "01a2a5da-5518-7506-9dd4-6da571fb1dac": 20058.0,
-    "01a2a855-6350-7f79-888b-545300dced05": 25879.0,
-    "01a2aa90-6ed0-7c2a-ba9a-f44055e97759": 8590.0,
-    "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1": 31968.0,
-    "01a2aa51-3f08-7f4c-ae75-0b072b6d9831": 7416.0,
-    "01a2ad6e-3290-7e27-8f90-4cdf3432142b": 11154.0,
-    "01a2aefc-dd28-7a9b-ab41-6a438949eea8": 1479.0,
-    "01a2a933-d0b8-7aed-8c18-81829e3f3b88": 13232.0,
-    "01a2ad74-0e90-7765-a249-5101cdf53c46": 33572.0,
-    "01a2b0a2-e438-72b7-aed5-60efe801f813": 30467.0,
-    "01a2b303-1b58-7bd5-b26e-2fc9151a8a71": 2752.0,
-    "01a2b37f-2d10-7f13-9118-b72941a50338": 15912.0,
-    "01a2b462-8830-7df7-b223-fb296aaea973": 3976.0,
-    "01a2b49b-5340-7d1c-8025-d208f90d7d7a": 9070.0,
-    "01a2b484-c5d0-79d1-8254-f66629f6180a": 12067.0,
-    "01a2b7fe-19c8-79eb-93c1-6c501c0c8131": 12161.0,
-    "01a2b96a-57e0-7b0f-b57e-c3eb17edfb76": 1485.0,
-    "01a2b980-02c0-7e62-9ec1-184ac25a593a": 6746.0,
-    "01a2b36a-a340-7ba7-981c-3330734ae5ef": 34005.0,
-    "01a2b93c-9cd8-7d74-ba6a-229a35d8502e": 2867.0,
-    "01a2b8e3-e9d0-750d-9885-cdcd569f2b12": 2551.0,
-    "01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b": 8885.0,
-    "01a2b852-2180-7511-92dc-998586891f51": 42875.0,
-    "01a2b8c6-a988-787c-90b6-26adf695c27c": 1563.0,
-    "01a2bc41-7868-736a-920a-f8324d5edb48": 4059.0,
-    "01a2bd15-db80-7228-a63b-d38b0eed0eac": 40280.0
+ "processed": [
+  {
+   "id": "01a23c9a-1688-702d-9ccb-76c76ad4612a",
+   "streamer": "mireoriginal",
+   "window": [
+    4525,
+    9925
+   ],
+   "result": "ok:2",
+   "at": "2026-12-09 05:04"
   },
-  "moments_done": [
-    "tw:4107031754",
-    "tw:4272312765",
-    "tw:2740183302",
-    "tw:3892653504",
-    "tw:2620725633",
-    "tw:1698893120",
-    "tw:395228640",
-    "tw:1860573091",
-    "tw:1861654067",
-    "tw:382169258",
-    "tw:1749979550",
-    "tw:3584801750",
-    "tw:2089300641",
-    "tw:3786463521",
-    "tw:1956086793",
-    "tw:692015840",
-    "tw:1505894323",
-    "tw:2008626605",
-    "tw:2018629699",
-    "tw:4264715549",
-    "tw:3591111902",
-    "tw:899026078",
-    "tw:2818019548",
-    "tw:2209093167",
-    "tw:1482740979",
-    "tw:454744260",
-    "tw:769059504",
-    "tw:2392892739",
-    "tw:923847244",
-    "tw:4270603003",
-    "tw:1898650756",
-    "tw:1584562585",
-    "tw:1840700348",
-    "tw:692784165",
-    "tw:926662613",
-    "tw:2333120890",
-    "tw:57765767",
-    "tw:3047759775",
-    "tw:2084215982",
-    "tw:3397406642",
-    "tw:3947946236",
-    "tw:2921346833",
-    "tw:4123979898",
-    "tw:2537638811",
-    "tw:2900371300",
-    "tw:3037380536",
-    "tw:1973319648",
-    "tw:1498770453",
-    "tw:2017470941",
-    "tw:1949878792",
-    "tw:3363934047",
-    "tw:2364778508",
-    "tw:2025833403",
-    "tw:395630095",
-    "tw:3744947398",
-    "tw:3892661814",
-    "tw:2171352396",
-    "tw:3215589290",
-    "tw:3407988140",
-    "tw:2994268830",
-    "tw:2057153256",
-    "tw:3595978082",
-    "tw:4018990110",
-    "tw:1033686971",
-    "tw:2274363492",
-    "tw:3970567269",
-    "tw:3467667498",
-    "tw:3987657025",
-    "tw:3723670336",
-    "tw:1351369008",
-    "tw:708100479",
-    "tw:2624568366",
-    "tw:645272416",
-    "tw:1221784031",
-    "tw:1597929943",
-    "tw:2686353722",
-    "tw:3792347180",
-    "tw:2513109174",
-    "tw:3171933161",
-    "tw:1041914207",
-    "tw:4219761943",
-    "tw:3155843433",
-    "tw:4185893835",
-    "tw:1912352959",
-    "tw:3426875813",
-    "tw:3091534339",
-    "tw:1806991454",
-    "tw:644010587",
-    "tw:2734476762",
-    "tw:1232079646",
-    "tw:2568300471",
-    "tw:3619094633",
-    "tw:553483314",
-    "tw:2606624539",
-    "tw:2332830994",
-    "tw:2748315716",
-    "tw:1097331935",
-    "tw:3955045023",
-    "tw:2228902002",
-    "tw:1516777271",
-    "tw:4123697618",
-    "tw:2769605956",
-    "tw:3041437235",
-    "tw:169192966",
-    "tw:2381189584",
-    "tw:2573224441",
-    "tw:2586079378",
-    "tw:892816733",
-    "tw:2380634389",
-    "tw:1118468176",
-    "tw:3270535068",
-    "tw:1963609653",
-    "tw:1266694100",
-    "tw:357640507",
-    "tw:2950475036",
-    "tw:844180535",
-    "tw:3637864631",
-    "tw:2503826511",
-    "tw:1419292857",
-    "tw:2010773925",
-    "tw:836957428",
-    "tw:3737904780",
-    "tw:1747662216",
-    "tw:2357632410",
-    "tw:2121075704",
-    "tw:2863614071",
-    "tw:3507676007",
-    "tw:157162311",
-    "tw:1663639607",
-    "tw:537683135",
-    "tw:2371335336",
-    "tw:1433299446",
-    "tw:1028199853",
-    "tw:3386396493",
-    "tw:15551316",
-    "tw:1489628519",
-    "tw:1365991357",
-    "tw:2095468300",
-    "tw:3753501124",
-    "tw:970346376",
-    "tw:846793586",
-    "tw:3557441642",
-    "tw:3649267989",
-    "tw:2911496737",
-    "tw:4283843643",
-    "tw:2749843911",
-    "tw:2851368240",
-    "tw:1399732105",
-    "tw:1462113443",
-    "tw:3976353546",
-    "tw:1043749681",
-    "tw:1429306369",
-    "tw:87117517",
-    "tw:3745337675",
-    "tw:2746299287",
-    "tw:1484429207",
-    "tw:1148126909",
-    "tw:1494963344",
-    "tw:2282949320",
-    "tw:1400010598",
-    "tw:976922909",
-    "tw:1452031258",
-    "tw:4188410420",
-    "tw:1482593620",
-    "tw:2252860889",
-    "tw:1779467309",
-    "tw:2191856174",
-    "tw:1117486310",
-    "tw:1072907504",
-    "tw:2227148961",
-    "tw:1511337129",
-    "tw:1865017058",
-    "tw:870265819",
-    "tw:2438544663",
-    "tw:638272660",
-    "tw:4233950711",
-    "tw:3701540796",
-    "tw:2206735258",
-    "tw:3044129561",
-    "tw:916139730",
-    "tw:2368652231",
-    "tw:1398196102",
-    "tw:3484008263",
-    "tw:2522446417",
-    "tw:3184632776",
-    "tw:572497766",
-    "tw:95455435",
-    "tw:3530085904",
-    "tw:3867464382",
-    "tw:3167696967",
-    "tw:4106203192",
-    "tw:304466866",
-    "tw:2782398981",
-    "tw:3870067637",
-    "tw:3817042890",
-    "tw:896099017",
-    "tw:2382149009",
-    "tw:1505693390",
-    "tw:3688254832",
-    "tw:3120901720",
-    "tw:744321469",
-    "tw:930318459",
-    "tw:3666952068",
-    "tw:4029728412",
-    "tw:2727149022",
-    "tw:4160670045",
-    "tw:2121124485",
-    "tw:1428541937",
-    "tw:3862996530",
-    "tw:2732388353",
-    "tw:3626334826",
-    "tw:2094542375",
-    "tw:1514499228",
-    "tw:629650479",
-    "tw:598377145",
-    "tw:1574720447",
-    "tw:594995782",
-    "tw:3584890305",
-    "tw:3932477889",
-    "tw:137734600",
-    "tw:2060531465",
-    "tw:1675175718",
-    "tw:422741483",
-    "tw:627754866",
-    "tw:706812785",
-    "tw:402095022",
-    "tw:3605394203",
-    "tw:616715054",
-    "tw:686057503",
-    "tw:2704879127",
-    "tw:3275880815",
-    "tw:3814278022",
-    "tw:4133509506",
-    "tw:1996458811",
-    "tw:1228041484",
-    "tw:851045417",
-    "tw:3951608601",
-    "tw:2027010309",
-    "tw:2935549122",
-    "tw:1451165954",
-    "tw:2741367859",
-    "tw:3191462010",
-    "tw:217053447",
-    "tw:3191482137",
-    "tw:2768673029",
-    "tw:2360928690",
-    "tw:1639045782",
-    "tw:4188560426",
-    "tw:2144148853",
-    "tw:706839386",
-    "tw:1953973407",
-    "tw:3426906601",
-    "tw:5676161",
-    "tw:84959902",
-    "tw:1436928704",
-    "tw:103829609",
-    "tw:2180979075",
-    "tw:3717743825",
-    "tw:105448474",
-    "tw:1025766247",
-    "tw:623932507",
-    "tw:3760635576",
-    "tw:1369298352",
-    "tw:2422679648",
-    "tw:1368783403",
-    "tw:962300518",
-    "tw:3641842172",
-    "tw:2957496535",
-    "tw:3141466758",
-    "tw:1794257704",
-    "tw:281826853",
-    "tw:2341708327",
-    "tw:3775056457",
-    "tw:3124242039",
-    "tw:1803202221",
-    "tw:276814061",
-    "tw:2776138656",
-    "tw:1396308329",
-    "tw:3383309936",
-    "tw:2830764597",
-    "tw:1309123044",
-    "tw:1091834043",
-    "tw:1008083512",
-    "tw:1788857026",
-    "tw:45153494",
-    "tw:3697467421",
-    "tw:1244387056",
-    "tw:2879841150",
-    "tw:1463843535",
-    "tw:4221057292",
-    "tw:1632903392",
-    "tw:865345064",
-    "tw:4173520742",
-    "tw:2147228083",
-    "tw:1299034380",
-    "tw:3375676823",
-    "tw:2200610318",
-    "tw:772594066",
-    "tw:3441508812",
-    "tw:568798077",
-    "tw:1987112764",
-    "tw:886793580",
-    "tw:2671183125",
-    "tw:496722596",
-    "tw:4293390860",
-    "tw:2080029234",
-    "tw:2767721986",
-    "tw:363534157",
-    "tw:1729613564",
-    "tw:1580180115",
-    "tw:3613349431",
-    "tw:1872670874",
-    "tw:3492581410",
-    "tw:3295710884",
-    "tw:1255170660",
-    "tw:37969986",
-    "tw:2191803798",
-    "tw:1984837503",
-    "tw:6507532",
-    "tw:2005206431",
-    "tw:1860661772",
-    "tw:3181524209",
-    "tw:2889047039",
-    "tw:4074914080",
-    "tw:1686467155",
-    "tw:4077147563",
-    "tw:3383837109",
-    "tw:1794912482",
-    "tw:2268714163",
-    "tw:2931230630",
-    "tw:4051745922",
-    "tw:1969332469",
-    "tw:3765976832",
-    "tw:1852857762",
-    "tw:289715810",
-    "tw:861330675",
-    "tw:2178357871",
-    "tw:1541262260",
-    "tw:196961286",
-    "tw:2574212138",
-    "tw:2229257485",
-    "tw:1750262920",
-    "tw:1478747356",
-    "tw:2440209428",
-    "tw:3578266106",
-    "tw:3445456333",
-    "tw:293620771",
-    "tw:3709677886",
-    "tw:3739333007",
-    "tw:939121346",
-    "tw:1204678555",
-    "tw:3756898449",
-    "tw:532437508",
-    "tw:576584322",
-    "tw:4181106509",
-    "tw:2832153335",
-    "tw:2485427882",
-    "tw:276001346",
-    "tw:36968922",
-    "tw:2565054738",
-    "tw:2611696225",
-    "tw:782971073",
-    "tw:935969942",
-    "tw:467433889",
-    "tw:3936169259",
-    "tw:2161615147",
-    "tw:3793371416",
-    "tw:1388551426",
-    "tw:1378646512",
-    "tw:3581651006",
-    "tw:1285451403",
-    "tw:2518815718",
-    "tw:2187163179",
-    "tw:1122772848",
-    "tw:2547361572",
-    "tw:1358800294",
-    "tw:773766260",
-    "tw:2815512534",
-    "tw:2377225276",
-    "tw:3535894408",
-    "tw:3681633329",
-    "tw:3196015315",
-    "tw:1614801767",
-    "tw:3079958896",
-    "tw:692076024",
-    "tw:3554392678",
-    "tw:2627428587",
-    "tw:4260079300",
-    "tw:4027106537",
-    "tw:449165463",
-    "tw:3985026658",
-    "tw:1230335998",
-    "tw:103916790",
-    "tw:801544029",
-    "tw:3864359528",
-    "tw:355618626",
-    "tw:2862530000",
-    "tw:1041654038",
-    "tw:889951690",
-    "tw:2877164216",
-    "tw:3714267819",
-    "tw:2570746409",
-    "tw:222606317",
-    "tw:2110023812",
-    "tw:1571063953",
-    "tw:405391751",
-    "tw:1931210886",
-    "tw:2705355537",
-    "tw:3653674379",
-    "tw:692446220",
-    "tw:4141264707",
-    "tw:4276835429",
-    "tw:1525975261",
-    "tw:3718540870",
-    "tw:36693781",
-    "tw:1869842330",
-    "tw:857834102",
-    "tw:3894003725",
-    "tw:3731829409",
-    "tw:2327190376",
-    "tw:2872586537",
-    "tw:2693682602",
-    "tw:3237748457",
-    "tw:1078068158",
-    "tw:3444075716",
-    "tw:2129054747",
-    "tw:4252233574",
-    "tw:4036364304",
-    "tw:4143923428",
-    "tw:2030731554",
-    "tw:4156862226",
-    "tw:2897244284",
-    "tw:1045309923",
-    "tw:319132716",
-    "tw:3443238362",
-    "tw:45728521",
-    "tw:211722446",
-    "tw:1152695277",
-    "tw:2223975384",
-    "tw:3190927375",
-    "tw:322578217",
-    "tw:2817608405",
-    "tw:1976813342",
-    "tw:755663194",
-    "tw:67981076",
-    "tw:993039170",
-    "tw:1551648500",
-    "tw:2177676527",
-    "tw:918563392",
-    "tw:4154464376",
-    "tw:2750282683",
-    "tw:3235851247",
-    "tw:573193872",
-    "tw:4277463163",
-    "tw:1478895725",
-    "tw:4110370400",
-    "tw:3627586877",
-    "tw:3548734634",
-    "tw:1981132797",
-    "tw:3437925309",
-    "tw:2101682521",
-    "tw:1305666821",
-    "tw:2024652301",
-    "tw:3493712082",
-    "tw:3438260678",
-    "tw:3238025763",
-    "tw:239513382",
-    "tw:792651077",
-    "tw:4012867341",
-    "tw:3658739126",
-    "tw:337080511",
-    "tw:2692085809",
-    "tw:1189825495",
-    "tw:3806461178",
-    "tw:3110291641",
-    "tw:470198303",
-    "tw:3037773908",
-    "tw:1344775223",
-    "tw:3516829700",
-    "tw:3432577228",
-    "tw:2500288150",
-    "tw:2333702773",
-    "tw:840403816"
-  ],
-  "moment_windows": {
-    "v2934866208": [
-      [
-        41025.0,
-        41130.0
-      ],
-      [
-        40901.0,
-        41006.0
-      ]
-    ],
-    "v2935613960": [
-      [
-        14733.0,
-        14829.0
-      ],
-      [
-        25080.0,
-        25185.0
-      ],
-      [
-        25095.0,
-        25200.0
-      ]
-    ],
-    "clip1698893120": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "v2936683310": [
-      [
-        7479.0,
-        7584.0
-      ],
-      [
-        7542.5,
-        7652.0
-      ],
-      [
-        6493.0,
-        6598.0
-      ],
-      [
-        7206.0,
-        7311.0
-      ]
-    ],
-    "clip1749979550": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3584801750": [
-      [
-        0.0,
-        42.0
-      ]
-    ],
-    "clip2089300641": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3786463521": [
-      [
-        0.0,
-        25.0
-      ]
-    ],
-    "clip1956086793": [
-      [
-        0.0,
-        13.0
-      ]
-    ],
-    "clip692015840": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2937465519": [
-      [
-        5102.0,
-        5207.0
-      ]
-    ],
-    "clip2008626605": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip2018629699": [
-      [
-        0.0,
-        55.0
-      ]
-    ],
-    "clip4264715549": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3591111902": [
-      [
-        0.0,
-        22.0
-      ]
-    ],
-    "v2937813388": [
-      [
-        17.0,
-        124.0
-      ],
-      [
-        357.0,
-        477.0
-      ]
-    ],
-    "clip2818019548": [
-      [
-        0.0,
-        21.0
-      ]
-    ],
-    "clip2209093167": [
-      [
-        0.0,
-        44.0
-      ]
-    ],
-    "v2933798318": [
-      [
-        3061.0,
-        3157.0
-      ]
-    ],
-    "clip454744260": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip769059504": [
-      [
-        0.0,
-        22.0
-      ]
-    ],
-    "clip2392892739": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip923847244": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip4270603003": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2936874294": [
-      [
-        1995.5,
-        2107.0
-      ]
-    ],
-    "clip1584562585": [
-      [
-        0.0,
-        59.0
-      ]
-    ],
-    "clip1840700348": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip692784165": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2937998841": [
-      [
-        7316.5,
-        7431.0
-      ]
-    ],
-    "clip57765767": [
-      [
-        0.0,
-        20.0
-      ]
-    ],
-    "v2935679784": [
-      [
-        3611.0,
-        3716.0
-      ],
-      [
-        27084.0,
-        27179.0
-      ]
-    ],
-    "v2938831385": [
-      [
-        471.0,
-        591.0
-      ],
-      [
-        771.0,
-        891.0
-      ],
-      [
-        845.0,
-        965.0
-      ],
-      [
-        1454.0,
-        1574.0
-      ]
-    ],
-    "clip3947946236": [
-      [
-        0.0,
-        23.0
-      ]
-    ],
-    "clip2921346833": [
-      [
-        0.0,
-        27.0
-      ]
-    ],
-    "clip4123979898": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2537638811": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2900371300": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1973319648": [
-      [
-        0.0,
-        28.0
-      ]
-    ],
-    "clip1498770453": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2939638120": [
-      [
-        7160.0,
-        7268.0
-      ]
-    ],
-    "clip1949878792": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3363934047": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip2025833403": [
-      [
-        0.0,
-        49.0
-      ]
-    ],
-    "v2939504732": [
-      [
-        10790.5,
-        10890.0
-      ],
-      [
-        17370.0,
-        17480.0
-      ],
-      [
-        1635.0,
-        1740.0
-      ],
-      [
-        2497.5,
-        2603.0
-      ],
-      [
-        1746.0,
-        1851.0
-      ]
-    ],
-    "v2939983603": [
-      [
-        5451.5,
-        5551.0
-      ],
-      [
-        8334.0,
-        8446.0
-      ],
-      [
-        9522.0,
-        9616.0
-      ]
-    ],
-    "clip3215589290": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "v2939886474": [
-      [
-        1623.0,
-        1728.0
-      ]
-    ],
-    "clip2057153256": [
-      [
-        0.0,
-        11.0
-      ]
-    ],
-    "clip3595978082": [
-      [
-        0.0,
-        6.0
-      ]
-    ],
-    "clip4018990110": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1033686971": [
-      [
-        0.0,
-        16.0
-      ]
-    ],
-    "clip2274363492": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3970567269": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2939935182": [
-      [
-        1.0,
-        121.0
-      ]
-    ],
-    "clip1351369008": [
-      [
-        0.0,
-        15.0
-      ]
-    ],
-    "clip708100479": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip2624568366": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip645272416": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1221784031": [
-      [
-        0.0,
-        32.0
-      ]
-    ],
-    "clip1597929943": [
-      [
-        0.0,
-        24.0
-      ]
-    ],
-    "clip2686353722": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3792347180": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2513109174": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3171933161": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1041914207": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip4219761943": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3155843433": [
-      [
-        0.0,
-        37.0
-      ]
-    ],
-    "clip4185893835": [
-      [
-        0.0,
-        5.0
-      ]
-    ],
-    "clip1912352959": [
-      [
-        0.0,
-        5.0
-      ]
-    ],
-    "clip3426875813": [
-      [
-        0.0,
-        52.0
-      ]
-    ],
-    "clip3091534339": [
-      [
-        0.0,
-        10.0
-      ]
-    ],
-    "clip1806991454": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip644010587": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2941037224": [
-      [
-        11147.0,
-        11249.0
-      ]
-    ],
-    "clip1232079646": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2568300471": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3619094633": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip553483314": [
-      [
-        0.0,
-        25.0
-      ]
-    ],
-    "clip2606624539": [
-      [
-        0.0,
-        21.0
-      ]
-    ],
-    "clip2332830994": [
-      [
-        0.0,
-        23.0
-      ]
-    ],
-    "clip2748315716": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1097331935": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3955045023": [
-      [
-        0.0,
-        27.0
-      ]
-    ],
-    "clip2228902002": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1516777271": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip4123697618": [
-      [
-        0.0,
-        45.0
-      ]
-    ],
-    "clip2769605956": [
-      [
-        0.0,
-        33.0
-      ]
-    ],
-    "clip3041437235": [
-      [
-        0.0,
-        17.0
-      ]
-    ],
-    "clip169192966": [
-      [
-        0.0,
-        36.0
-      ]
-    ],
-    "v2941789896": [
-      [
-        1652.0,
-        1751.0
-      ],
-      [
-        4198.0,
-        4318.0
-      ],
-      [
-        2025.0,
-        2121.0
-      ],
-      [
-        889.5,
-        986.0
-      ]
-    ],
-    "clip2586079378": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip892816733": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2380634389": [
-      [
-        0.0,
-        47.0
-      ]
-    ],
-    "clip1118468176": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3270535068": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1963609653": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1266694100": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip357640507": [
-      [
-        0.0,
-        35.0
-      ]
-    ],
-    "clip2950475036": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip844180535": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3637864631": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2503826511": [
-      [
-        0.0,
-        58.0
-      ]
-    ],
-    "clip1419292857": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip836957428": [
-      [
-        0.0,
-        10.0
-      ]
-    ],
-    "clip3737904780": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1747662216": [
-      [
-        0.0,
-        59.0
-      ]
-    ],
-    "clip2121075704": [
-      [
-        0.0,
-        29.0
-      ]
-    ],
-    "v2942722041": [
-      [
-        8055.5,
-        8156.0
-      ],
-      [
-        2134.5,
-        2246.0
-      ],
-      [
-        217.0,
-        322.0
-      ],
-      [
-        293.0,
-        398.0
-      ]
-    ],
-    "clip3507676007": [
-      [
-        0.0,
-        12.0
-      ]
-    ],
-    "clip157162311": [
-      [
-        0.0,
-        41.0
-      ]
-    ],
-    "v2942754066": [
-      [
-        457.5,
-        568.0
-      ],
-      [
-        1562.0,
-        1682.0
-      ],
-      [
-        816.0,
-        930.0
-      ],
-      [
-        5980.0,
-        6085.0
-      ],
-      [
-        6037.0,
-        6157.0
-      ]
-    ],
-    "clip2371335336": [
-      [
-        0.0,
-        49.0
-      ]
-    ],
-    "clip1028199853": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3386396493": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1365991357": [
-      [
-        0.0,
-        29.0
-      ]
-    ],
-    "clip2095468300": [
-      [
-        0.0,
-        51.0
-      ]
-    ],
-    "clip846793586": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip2911496737": [
-      [
-        0.0,
-        27.0
-      ]
-    ],
-    "clip4283843643": [
-      [
-        0.0,
-        20.0
-      ]
-    ],
-    "clip2749843911": [
-      [
-        0.0,
-        10.0
-      ]
-    ],
-    "clip2851368240": [
-      [
-        0.0,
-        18.0
-      ]
-    ],
-    "v2943708948": [
-      [
-        935.5,
-        1028.0
-      ],
-      [
-        2376.0,
-        2496.0
-      ],
-      [
-        2529.0,
-        2649.0
-      ]
-    ],
-    "v2943681257": [
-      [
-        5189.5,
-        5291.0
-      ],
-      [
-        13743.0,
-        13846.0
-      ],
-      [
-        6005.0,
-        6110.0
-      ],
-      [
-        6492.5,
-        6610.0
-      ],
-      [
-        7270.5,
-        7374.0
-      ],
-      [
-        13841.0,
-        13959.0
-      ]
-    ],
-    "clip1429306369": [
-      [
-        0.0,
-        43.0
-      ]
-    ],
-    "clip87117517": [
-      [
-        0.0,
-        27.0
-      ]
-    ],
-    "clip3745337675": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1148126909": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2282949320": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1400010598": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip4188410420": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1482593620": [
-      [
-        0.0,
-        41.0
-      ]
-    ],
-    "v2944697080": [
-      [
-        12002.0,
-        12109.0
-      ],
-      [
-        3836.0,
-        3942.0
-      ],
-      [
-        18076.5,
-        18177.0
-      ],
-      [
-        13909.5,
-        14016.0
-      ],
-      [
-        11536.5,
-        11655.0
-      ],
-      [
-        22151.0,
-        22256.0
-      ],
-      [
-        21020.0,
-        21115.0
-      ]
-    ],
-    "clip2191856174": [
-      [
-        0.0,
-        32.0
-      ]
-    ],
-    "clip1117486310": [
-      [
-        0.0,
-        13.0
-      ]
-    ],
-    "clip1072907504": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip2227148961": [
-      [
-        0.0,
-        24.0
-      ]
-    ],
-    "clip1511337129": [
-      [
-        0.0,
-        48.0
-      ]
-    ],
-    "clip2438544663": [
-      [
-        0.0,
-        43.0
-      ]
-    ],
-    "clip4233950711": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3701540796": [
-      [
-        0.0,
-        37.0
-      ]
-    ],
-    "clip2206735258": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2368652231": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "v2945762113": [
-      [
-        1446.0,
-        1546.0
-      ],
-      [
-        5467.5,
-        5582.0
-      ],
-      [
-        1021.0,
-        1126.0
-      ],
-      [
-        5092.5,
-        5193.0
-      ]
-    ],
-    "clip2522446417": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3184632776": [
-      [
-        0.0,
-        26.0
-      ]
-    ],
-    "clip95455435": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3867464382": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3167696967": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2945635510": [
-      [
-        146.0,
-        266.0
-      ],
-      [
-        277.0,
-        397.0
-      ],
-      [
-        900.0,
-        1020.0
-      ]
-    ],
-    "v2946439768": [
-      [
-        659.0,
-        764.0
-      ],
-      [
-        15981.0,
-        16086.0
-      ]
-    ],
-    "clip3817042890": [
-      [
-        0.0,
-        40.0
-      ]
-    ],
-    "v2946556805": [
-      [
-        2077.0,
-        2182.0
-      ],
-      [
-        2962.5,
-        3077.0
-      ],
-      [
-        14035.0,
-        14136.0
-      ],
-      [
-        12400.0,
-        12505.0
-      ],
-      [
-        852.0,
-        957.0
-      ],
-      [
-        3380.5,
-        3488.0
-      ],
-      [
-        16312.0,
-        16417.0
-      ],
-      [
-        11138.5,
-        11241.0
-      ],
-      [
-        551.0,
-        656.0
-      ],
-      [
-        271.0,
-        391.0
-      ],
-      [
-        2510.0,
-        2615.0
-      ]
-    ],
-    "clip1505693390": [
-      [
-        0.0,
-        59.0
-      ]
-    ],
-    "clip3688254832": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3120901720": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip744321469": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip930318459": [
-      [
-        0.0,
-        45.0
-      ]
-    ],
-    "clip3666952068": [
-      [
-        0.0,
-        20.0
-      ]
-    ],
-    "clip4029728412": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2727149022": [
-      [
-        0.0,
-        42.0
-      ]
-    ],
-    "clip4160670045": [
-      [
-        0.0,
-        55.0
-      ]
-    ],
-    "clip2121124485": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1428541937": [
-      [
-        0.0,
-        21.0
-      ]
-    ],
-    "clip3862996530": [
-      [
-        0.0,
-        7.0
-      ]
-    ],
-    "clip2732388353": [
-      [
-        0.0,
-        45.0
-      ]
-    ],
-    "clip3626334826": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2094542375": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1514499228": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip629650479": [
-      [
-        0.0,
-        23.0
-      ]
-    ],
-    "clip598377145": [
-      [
-        0.0,
-        21.0
-      ]
-    ],
-    "clip1574720447": [
-      [
-        0.0,
-        41.0
-      ]
-    ],
-    "clip594995782": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3584890305": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3932477889": [
-      [
-        0.0,
-        52.0
-      ]
-    ],
-    "clip137734600": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2060531465": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1675175718": [
-      [
-        0.0,
-        42.0
-      ]
-    ],
-    "clip422741483": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip627754866": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip706812785": [
-      [
-        0.0,
-        58.0
-      ]
-    ],
-    "clip402095022": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3605394203": [
-      [
-        0.0,
-        15.0
-      ]
-    ],
-    "clip616715054": [
-      [
-        0.0,
-        42.0
-      ]
-    ],
-    "v2946477868": [
-      [
-        416.0,
-        496.0
-      ],
-      [
-        201.5,
-        321.0
-      ]
-    ],
-    "clip2704879127": [
-      [
-        0.0,
-        11.0
-      ]
-    ],
-    "clip3275880815": [
-      [
-        0.0,
-        17.0
-      ]
-    ],
-    "clip3814278022": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip4133509506": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1996458811": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1228041484": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip851045417": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3951608601": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2935549122": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1451165954": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip2741367859": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3191462010": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip217053447": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3191482137": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2768673029": [
-      [
-        0.0,
-        42.0
-      ]
-    ],
-    "clip2360928690": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip706839386": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3426906601": [
-      [
-        0.0,
-        9.0
-      ]
-    ],
-    "clip5676161": [
-      [
-        0.0,
-        26.0
-      ]
-    ],
-    "clip84959902": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1436928704": [
-      [
-        0.0,
-        19.0
-      ]
-    ],
-    "clip103829609": [
-      [
-        0.0,
-        15.0
-      ]
-    ],
-    "clip2180979075": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3717743825": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip105448474": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1025766247": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip962300518": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3641842172": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2957496535": [
-      [
-        0.0,
-        41.0
-      ]
-    ],
-    "clip3141466758": [
-      [
-        0.0,
-        51.0
-      ]
-    ],
-    "clip1794257704": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip281826853": [
-      [
-        0.0,
-        14.0
-      ]
-    ],
-    "clip2341708327": [
-      [
-        0.0,
-        45.0
-      ]
-    ],
-    "clip3775056457": [
-      [
-        0.0,
-        59.0
-      ]
-    ],
-    "clip276814061": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip2776138656": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1396308329": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2947333708": [
-      [
-        7840.0,
-        7960.0
-      ],
-      [
-        7914.0,
-        8034.0
-      ],
-      [
-        431.0,
-        551.0
-      ],
-      [
-        8050.0,
-        8160.0
-      ]
-    ],
-    "v2947446390": [
-      [
-        6089.0,
-        6209.0
-      ],
-      [
-        614.0,
-        719.0
-      ],
-      [
-        4101.0,
-        4204.0
-      ]
-    ],
-    "clip1309123044": [
-      [
-        0.0,
-        41.0
-      ]
-    ],
-    "clip1008083512": [
-      [
-        0.0,
-        39.0
-      ]
-    ],
-    "clip3697467421": [
-      [
-        0.0,
-        49.0
-      ]
-    ],
-    "clip1244387056": [
-      [
-        0.0,
-        51.0
-      ]
-    ],
-    "clip2879841150": [
-      [
-        0.0,
-        13.0
-      ]
-    ],
-    "clip1463843535": [
-      [
-        0.0,
-        38.0
-      ]
-    ],
-    "v2947662625": [
-      [
-        0.0,
-        63.0
-      ]
-    ],
-    "clip865345064": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "v2948245361": [
-      [
-        4737.0,
-        4842.0
-      ]
-    ],
-    "clip1299034380": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3375676823": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2200610318": [
-      [
-        0.0,
-        42.0
-      ]
-    ],
-    "v2948439384": [
-      [
-        111.0,
-        231.0
-      ]
-    ],
-    "clip3441508812": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip568798077": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1987112764": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip886793580": [
-      [
-        0.0,
-        6.0
-      ]
-    ],
-    "clip2671183125": [
-      [
-        0.0,
-        26.0
-      ]
-    ],
-    "clip496722596": [
-      [
-        0.0,
-        41.0
-      ]
-    ],
-    "clip4293390860": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2080029234": [
-      [
-        0.0,
-        15.0
-      ]
-    ],
-    "clip2767721986": [
-      [
-        0.0,
-        5.0
-      ]
-    ],
-    "v2948675739": [
-      [
-        3689.0,
-        3791.0
-      ]
-    ],
-    "clip1729613564": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1580180115": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3613349431": [
-      [
-        0.0,
-        35.0
-      ]
-    ],
-    "clip1872670874": [
-      [
-        0.0,
-        28.0
-      ]
-    ],
-    "clip3492581410": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3295710884": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1255170660": [
-      [
-        0.0,
-        46.0
-      ]
-    ],
-    "clip37969986": [
-      [
-        0.0,
-        33.0
-      ]
-    ],
-    "v2949268813": [
-      [
-        772.5,
-        876.0
-      ]
-    ],
-    "clip1984837503": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "v2949545691": [
-      [
-        928.0,
-        1037.0
-      ],
-      [
-        2059.0,
-        2173.0
-      ],
-      [
-        2169.5,
-        2281.0
-      ]
-    ],
-    "clip2005206431": [
-      [
-        0.0,
-        46.0
-      ]
-    ],
-    "clip1860661772": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3181524209": [
-      [
-        0.0,
-        41.0
-      ]
-    ],
-    "clip2889047039": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip4074914080": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3383837109": [
-      [
-        0.0,
-        52.0
-      ]
-    ],
-    "clip1794912482": [
-      [
-        0.0,
-        10.0
-      ]
-    ],
-    "clip2268714163": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip2931230630": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip4051745922": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2949876699": [
-      [
-        15414.0,
-        15513.0
-      ]
-    ],
-    "clip3765976832": [
-      [
-        0.0,
-        48.0
-      ]
-    ],
-    "clip1852857762": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2950170688": [
-      [
-        13553.0,
-        13673.0
-      ]
-    ],
-    "clip861330675": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2178357871": [
-      [
-        0.0,
-        49.0
-      ]
-    ],
-    "clip1541262260": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip196961286": [
-      [
-        0.0,
-        34.0
-      ]
-    ],
-    "clip2574212138": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2229257485": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "v2950148853": [
-      [
-        2824.0,
-        2944.0
-      ],
-      [
-        996.0,
-        1101.0
-      ],
-      [
-        3904.0,
-        4009.0
-      ]
-    ],
-    "clip2440209428": [
-      [
-        0.0,
-        21.0
-      ]
-    ],
-    "clip3578266106": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip293620771": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3709677886": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3739333007": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip939121346": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1204678555": [
-      [
-        0.0,
-        17.0
-      ]
-    ],
-    "clip3756898449": [
-      [
-        0.0,
-        16.0
-      ]
-    ],
-    "clip532437508": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip576584322": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip4181106509": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip2832153335": [
-      [
-        0.0,
-        15.0
-      ]
-    ],
-    "clip2485427882": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip276001346": [
-      [
-        0.0,
-        19.0
-      ]
-    ],
-    "clip36968922": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip2565054738": [
-      [
-        0.0,
-        51.0
-      ]
-    ],
-    "clip2611696225": [
-      [
-        0.0,
-        10.0
-      ]
-    ],
-    "v2951707494": [
-      [
-        1996.5,
-        2095.0
-      ]
-    ],
-    "clip935969942": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip467433889": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3936169259": [
-      [
-        0.0,
-        38.0
-      ]
-    ],
-    "clip2161615147": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3793371416": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1388551426": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2952629697": [
-      [
-        396.0,
-        501.0
-      ],
-      [
-        605.0,
-        710.0
-      ],
-      [
-        1041.0,
-        1147.0
-      ]
-    ],
-    "clip3581651006": [
-      [
-        0.0,
-        29.0
-      ]
-    ],
-    "v2952351504": [
-      [
-        1582.0,
-        1702.0
-      ],
-      [
-        4337.0,
-        4442.0
-      ],
-      [
-        598.0,
-        703.0
-      ],
-      [
-        1497.0,
-        1602.0
-      ],
-      [
-        12724.0,
-        12844.0
-      ]
-    ],
-    "v2952485563": [
-      [
-        1029.0,
-        1134.0
-      ],
-      [
-        958.0,
-        1063.0
-      ],
-      [
-        631.5,
-        751.0
-      ],
-      [
-        1524.5,
-        1644.0
-      ]
-    ],
-    "clip773766260": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2377225276": [
-      [
-        0.0,
-        59.0
-      ]
-    ],
-    "clip3535894408": [
-      [
-        0.0,
-        36.0
-      ]
-    ],
-    "clip3079958896": [
-      [
-        0.0,
-        39.0
-      ]
-    ],
-    "v2953404643": [
-      [
-        3141.0,
-        3246.0
-      ],
-      [
-        3482.0,
-        3578.0
-      ]
-    ],
-    "clip4260079300": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2953135566": [
-      [
-        19015.5,
-        19116.0
-      ],
-      [
-        734.5,
-        842.0
-      ],
-      [
-        19319.5,
-        19417.0
-      ],
-      [
-        5075.0,
-        5180.0
-      ],
-      [
-        19550.0,
-        19655.0
-      ]
-    ],
-    "v2953249371": [
-      [
-        391.0,
-        497.0
-      ]
-    ],
-    "clip3985026658": [
-      [
-        0.0,
-        5.0
-      ]
-    ],
-    "clip1230335998": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip801544029": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip355618626": [
-      [
-        0.0,
-        40.0
-      ]
-    ],
-    "clip2862530000": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1041654038": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2877164216": [
-      [
-        0.0,
-        5.0
-      ]
-    ],
-    "clip3714267819": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2954406906": [
-      [
-        1307.0,
-        1412.0
-      ]
-    ],
-    "v2954217358": [
-      [
-        25573.0,
-        25689.0
-      ]
-    ],
-    "v2957078609": [
-      [
-        0.0,
-        73.0
-      ],
-      [
-        4435.5,
-        4535.0
-      ],
-      [
-        7173.0,
-        7278.0
-      ]
-    ],
-    "clip405391751": [
-      [
-        0.0,
-        13.0
-      ]
-    ],
-    "clip2705355537": [
-      [
-        0.0,
-        43.0
-      ]
-    ],
-    "clip3653674379": [
-      [
-        0.0,
-        31.0
-      ]
-    ],
-    "clip692446220": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "v2958185384": [
-      [
-        1624.0,
-        1744.0
-      ]
-    ],
-    "clip1525975261": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3718540870": [
-      [
-        0.0,
-        29.0
-      ]
-    ],
-    "clip36693781": [
-      [
-        0.0,
-        39.0
-      ]
-    ],
-    "clip1869842330": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip857834102": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3894003725": [
-      [
-        0.0,
-        42.0
-      ]
-    ],
-    "clip3731829409": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2327190376": [
-      [
-        0.0,
-        22.0
-      ]
-    ],
-    "clip2872586537": [
-      [
-        0.0,
-        29.0
-      ]
-    ],
-    "clip2693682602": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip3237748457": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip1078068158": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2959980078": [
-      [
-        1435.0,
-        1540.0
-      ],
-      [
-        552.5,
-        657.0
-      ],
-      [
-        16412.5,
-        16532.0
-      ],
-      [
-        1143.5,
-        1248.0
-      ],
-      [
-        1040.0,
-        1155.0
-      ],
-      [
-        12870.0,
-        12982.0
-      ]
-    ],
-    "clip4156862226": [
-      [
-        0.0,
-        29.0
-      ]
-    ],
-    "clip2897244284": [
-      [
-        0.0,
-        48.0
-      ]
-    ],
-    "clip1045309923": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip319132716": [
-      [
-        0.0,
-        45.0
-      ]
-    ],
-    "clip3443238362": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip45728521": [
-      [
-        0.0,
-        51.0
-      ]
-    ],
-    "clip211722446": [
-      [
-        0.0,
-        29.0
-      ]
-    ],
-    "clip1152695277": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2223975384": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "v2962301983": [
-      [
-        267.0,
-        372.0
-      ],
-      [
-        1991.0,
-        2089.0
-      ],
-      [
-        6614.5,
-        6716.0
-      ],
-      [
-        5999.5,
-        6104.0
-      ],
-      [
-        2262.0,
-        2361.0
-      ],
-      [
-        4189.0,
-        4294.0
-      ],
-      [
-        10268.0,
-        10373.0
-      ]
-    ],
-    "v2963591977": [
-      [
-        9724.5,
-        9826.0
-      ],
-      [
-        9866.0,
-        9961.0
-      ],
-      [
-        1510.5,
-        1630.0
-      ]
-    ],
-    "v2963722820": [
-      [
-        937.0,
-        1039.0
-      ]
-    ],
-    "clip2750282683": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip3235851247": [
-      [
-        0.0,
-        37.0
-      ]
-    ],
-    "clip573193872": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "v2964358650": [
-      [
-        6901.0,
-        7006.0
-      ],
-      [
-        6752.0,
-        6860.0
-      ],
-      [
-        6982.5,
-        7087.0
-      ]
-    ],
-    "v2965099067": [
-      [
-        14494.5,
-        14590.0
-      ]
-    ],
-    "clip3548734634": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "v2966107028": [
-      [
-        9094.0,
-        9199.0
-      ],
-      [
-        5246.0,
-        5355.0
-      ],
-      [
-        19213.5,
-        19321.0
-      ]
-    ],
-    "v2967135881": [
-      [
-        5139.0,
-        5259.0
-      ],
-      [
-        6057.5,
-        6163.0
-      ],
-      [
-        9417.5,
-        9523.0
-      ],
-      [
-        4230.0,
-        4346.0
-      ]
-    ],
-    "v2967878539": [
-      [
-        585.0,
-        690.0
-      ],
-      [
-        2396.5,
-        2501.0
-      ],
-      [
-        8065.0,
-        8170.0
-      ],
-      [
-        19394.0,
-        19467.0
-      ]
-    ],
-    "v2967962797": [
-      [
-        797.5,
-        909.0
-      ]
-    ],
-    "clip337080511": [
-      [
-        0.0,
-        59.0
-      ]
-    ],
-    "clip2692085809": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1189825495": [
-      [
-        0.0,
-        29.0
-      ]
-    ],
-    "clip3806461178": [
-      [
-        0.0,
-        57.0
-      ]
-    ],
-    "clip3110291641": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip470198303": [
-      [
-        0.0,
-        5.0
-      ]
-    ],
-    "clip3037773908": [
-      [
-        0.0,
-        60.0
-      ]
-    ],
-    "clip1344775223": [
-      [
-        0.0,
-        59.0
-      ]
-    ],
-    "clip3516829700": [
-      [
-        0.0,
-        25.0
-      ]
-    ],
-    "clip3432577228": [
-      [
-        0.0,
-        30.0
-      ]
-    ],
-    "clip2500288150": [
-      [
-        0.0,
-        57.0
-      ]
-    ],
-    "clip2333702773": [
-      [
-        0.0,
-        29.0
-      ]
-    ],
-    "clip840403816": [
-      [
-        0.0,
-        30.0
-      ]
-    ]
+  {
+   "id": "01a2503b-20b0-7883-9ec1-9e3012c5a0e2",
+   "streamer": "genije",
+   "window": [
+    63387,
+    68787
+   ],
+   "result": "ok:0",
+   "at": "2026-12-09 05:06"
   },
-  "clean_parts": {
-    "01a29059-c908-72f1-b84a-782c73525fce": [],
-    "01a29542-1268-784b-9c30-ab706d26fc55": []
+  {
+   "id": "01a25550-7550-7cd1-a275-baf78e0ae937",
+   "streamer": "genije",
+   "window": [
+    80804,
+    86204
+   ],
+   "result": "ok:2",
+   "at": "2026-12-09 12:19"
+  },
+  {
+   "id": "01a23c9a-1688-702d-9ccb-76c76ad4612a",
+   "streamer": "mireoriginal",
+   "window": [
+    0,
+    4525
+   ],
+   "result": "ok:2",
+   "at": "2026-12-09 15:23"
+  },
+  {
+   "id": "01a25922-1aa8-726a-9f23-872069ec5a20",
+   "streamer": "dom",
+   "window": [
+    19137,
+    29937
+   ],
+   "result": "ok:8",
+   "at": "2026-12-09 19:28"
+  },
+  {
+   "id": "01a2565d-2a60-7637-baba-a4a9813a9f81",
+   "streamer": "zile",
+   "window": [
+    31946,
+    37346
+   ],
+   "result": "ok:2",
+   "at": "2026-12-09 21:38"
+  },
+  {
+   "id": "01a2565d-2a60-7637-baba-a4a9813a9f81",
+   "streamer": "zile",
+   "window": [
+    26546,
+    31946
+   ],
+   "result": "ok:2",
+   "at": "2026-12-10 00:28"
+  },
+  {
+   "id": "01a25cea-3e68-7449-8a8a-7959025254b4",
+   "streamer": "ljatif",
+   "window": [
+    3805,
+    9205
+   ],
+   "result": "ok:2",
+   "at": "2026-12-10 01:23"
+  },
+  {
+   "id": "01a25cea-3e68-7449-8a8a-7959025254b4",
+   "streamer": "ljatif",
+   "window": [
+    0,
+    3805
+   ],
+   "result": "ok:2",
+   "at": "2026-12-10 02:18"
+  },
+  {
+   "id": "01a25cd9-3af0-71ae-8a79-3125cb42d9e0",
+   "streamer": "genije",
+   "window": [
+    45387,
+    50787
+   ],
+   "result": "ok:2",
+   "at": "2026-12-10 15:03"
+  },
+  {
+   "id": "01a25aef-c240-7746-895b-d66fb6252b28",
+   "streamer": "zile",
+   "window": [
+    37088,
+    42488
+   ],
+   "result": "error:download came back empty after retries",
+   "at": "2026-12-10 21:20"
+  },
+  {
+   "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
+   "streamer": "genije",
+   "window": [
+    115590,
+    120990
+   ],
+   "result": "error:download came back empty after retries",
+   "at": "2026-12-13 11:51"
+  },
+  {
+   "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
+   "streamer": "genije",
+   "window": [
+    110190,
+    115590
+   ],
+   "result": "error:download came back empty after retries",
+   "at": "2026-12-13 13:04"
+  },
+  {
+   "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
+   "streamer": "genije",
+   "window": [
+    104790,
+    110190
+   ],
+   "result": "error:download came back empty after retries",
+   "at": "2026-12-13 15:07"
+  },
+  {
+   "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
+   "streamer": "genije",
+   "window": [
+    99390,
+    104790
+   ],
+   "result": "error:download came back empty after retries",
+   "at": "2026-12-13 16:07"
+  },
+  {
+   "id": "01a2661a-b8c8-722a-ba26-b5a2d71b3af1",
+   "streamer": "mireoriginal",
+   "window": [
+    13005,
+    18405
+   ],
+   "result": "ok:2",
+   "at": "2026-12-13 21:43"
+  },
+  {
+   "id": "01a2627f-9490-79b8-ac03-9d28faa7e43f",
+   "streamer": "ljatif",
+   "window": [
+    0,
+    5399
+   ],
+   "result": "ok:2",
+   "at": "2026-12-13 21:53"
+  },
+  {
+   "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
+   "streamer": "genije",
+   "window": [
+    93990,
+    99390
+   ],
+   "result": "ok:0",
+   "at": "2026-12-13 21:55"
+  },
+  {
+   "id": "01a2661a-b8c8-722a-ba26-b5a2d71b3af1",
+   "streamer": "mireoriginal",
+   "window": [
+    7605,
+    13005
+   ],
+   "result": "ok:2",
+   "at": "2026-12-13 22:23"
+  },
+  {
+   "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
+   "streamer": "genije",
+   "window": [
+    88590,
+    93990
+   ],
+   "result": "ok:0",
+   "at": "2026-12-13 22:25"
+  },
+  {
+   "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
+   "streamer": "genije",
+   "window": [
+    83190,
+    88590
+   ],
+   "result": "ok:2",
+   "at": "2026-12-13 23:17"
+  },
+  {
+   "id": "01a267e3-9da0-72d3-8868-b9ded55c95c0",
+   "streamer": "genije",
+   "window": [
+    77790,
+    83190
+   ],
+   "result": "ok:2",
+   "at": "2026-12-14 00:08"
+  },
+  {
+   "id": "01a26fca-0bd0-77cc-ae68-9dc525654819",
+   "streamer": "zile",
+   "window": [
+    41357,
+    46757
+   ],
+   "result": "ok:2",
+   "at": "2026-12-14 17:37"
+  },
+  {
+   "id": "01a26fca-0bd0-77cc-ae68-9dc525654819",
+   "streamer": "zile",
+   "window": [
+    35957,
+    41357
+   ],
+   "result": "ok:2",
+   "at": "2026-12-14 18:25"
+  },
+  {
+   "id": "01a26fca-0bd0-77cc-ae68-9dc525654819",
+   "streamer": "zile",
+   "window": [
+    30557,
+    35957
+   ],
+   "result": "ok:2",
+   "at": "2026-12-14 19:28"
+  },
+  {
+   "id": "01a26fca-0bd0-77cc-ae68-9dc525654819",
+   "streamer": "zile",
+   "window": [
+    25157,
+    30557
+   ],
+   "result": "ok:2",
+   "at": "2026-12-14 20:30"
+  },
+  {
+   "id": "01a27658-e4f8-7cbe-8223-aa147ad0fc72",
+   "streamer": "lux27",
+   "window": [
+    0,
+    3754
+   ],
+   "result": "error:command failed (1): yt-dlp\n",
+   "at": "2026-12-14 22:13"
+  },
+  {
+   "id": "01a25922-1aa8-726a-9f23-872069ec5a20",
+   "streamer": "dom",
+   "window": [
+    8337,
+    19137
+   ],
+   "result": "ok:8",
+   "at": "2026-12-15 11:24"
+  },
+  {
+   "id": "01a2661a-b8c8-722a-ba26-b5a2d71b3af1",
+   "streamer": "mireoriginal",
+   "window": [
+    2205,
+    7605
+   ],
+   "result": "ok:2",
+   "at": "2026-12-15 11:37"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    73571,
+    78971
+   ],
+   "result": "ok:2",
+   "at": "2026-12-15 11:55"
+  },
+  {
+   "id": "01a2661a-b8c8-722a-ba26-b5a2d71b3af1",
+   "streamer": "mireoriginal",
+   "window": [
+    0,
+    2205
+   ],
+   "result": "ok:2",
+   "at": "2026-12-15 12:20"
+  },
+  {
+   "id": "01a27504-5d30-7710-aa19-275ab60b9105",
+   "streamer": "zile",
+   "window": [
+    36536,
+    41936
+   ],
+   "result": "ok:2",
+   "at": "2026-12-15 12:39"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    68171,
+    73571
+   ],
+   "result": "ok:2",
+   "at": "2026-12-15 12:56"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    62771,
+    68171
+   ],
+   "result": "ok:2",
+   "at": "2026-12-15 18:37"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    57371,
+    62771
+   ],
+   "result": "ok:2",
+   "at": "2026-12-15 20:17"
+  },
+  {
+   "id": "01a27504-5d30-7710-aa19-275ab60b9105",
+   "streamer": "zile",
+   "window": [
+    31136,
+    36536
+   ],
+   "result": "ok:2",
+   "at": "2026-12-15 21:34"
+  },
+  {
+   "id": "01a27bb8-b018-7685-8b28-40ed89060629",
+   "streamer": "lux27",
+   "window": [
+    0,
+    3868
+   ],
+   "result": "error:command failed (1): yt-dlp\n",
+   "at": "2026-12-15 23:11"
+  },
+  {
+   "id": "01a27bcb-26a8-795c-8b5d-bd0e87f61349",
+   "streamer": "zile",
+   "window": [
+    7253,
+    12653
+   ],
+   "result": "ok:2",
+   "at": "2026-12-16 02:26"
+  },
+  {
+   "id": "01a27bcb-26a8-795c-8b5d-bd0e87f61349",
+   "streamer": "zile",
+   "window": [
+    1853,
+    7253
+   ],
+   "result": "ok:2",
+   "at": "2026-12-16 07:25"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    54515,
+    59915
+   ],
+   "result": "ok:2",
+   "at": "2026-12-16 14:30"
+  },
+  {
+   "id": "01a27bcb-26a8-795c-8b5d-bd0e87f61349",
+   "streamer": "zile",
+   "window": [
+    0,
+    1853
+   ],
+   "result": "ok:2",
+   "at": "2026-12-16 16:20"
+  },
+  {
+   "id": "01a25922-1aa8-726a-9f23-872069ec5a20",
+   "streamer": "dom",
+   "window": [
+    0,
+    8337
+   ],
+   "result": "ok:8",
+   "at": "2026-12-16 18:30"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    49115,
+    54515
+   ],
+   "result": "ok:2",
+   "at": "2026-12-16 18:44"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    43715,
+    49115
+   ],
+   "result": "ok:2",
+   "at": "2026-12-16 21:29"
+  },
+  {
+   "id": "01a27fc4-4960-7d80-8cb3-66eceed37fb6",
+   "streamer": "mireoriginal",
+   "window": [
+    10749,
+    16149
+   ],
+   "result": "ok:2",
+   "at": "2026-12-16 22:30"
+  },
+  {
+   "id": "01a27fc4-4960-7d80-8cb3-66eceed37fb6",
+   "streamer": "mireoriginal",
+   "window": [
+    5349,
+    10749
+   ],
+   "result": "ok:2",
+   "at": "2026-12-16 23:21"
+  },
+  {
+   "id": "01a280df-8530-7ae6-b7d0-a05ce58e8c8b",
+   "streamer": "lux27",
+   "window": [
+    0,
+    4055
+   ],
+   "result": "error:audio decode failed: ported together with LTP\n    Last message repeated 3 times\n[aac @ 0x563484174580] Reserved bit set.",
+   "at": "2026-12-16 23:22"
+  },
+  {
+   "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
+   "streamer": "zile",
+   "window": [
+    26663,
+    32063
+   ],
+   "result": "ok:2",
+   "at": "2026-12-17 01:27"
+  },
+  {
+   "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
+   "streamer": "zile",
+   "window": [
+    21263,
+    26663
+   ],
+   "result": "ok:2",
+   "at": "2026-12-17 08:56"
+  },
+  {
+   "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
+   "streamer": "zile",
+   "window": [
+    15863,
+    21263
+   ],
+   "result": "ok:2",
+   "at": "2026-12-17 12:31"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    38315,
+    43715
+   ],
+   "result": "ok:2",
+   "at": "2026-12-17 14:33"
+  },
+  {
+   "id": "01a27fc4-4960-7d80-8cb3-66eceed37fb6",
+   "streamer": "mireoriginal",
+   "window": [
+    0,
+    5349
+   ],
+   "result": "ok:2",
+   "at": "2026-12-17 16:59"
+  },
+  {
+   "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
+   "streamer": "zile",
+   "window": [
+    10463,
+    15863
+   ],
+   "result": "ok:2",
+   "at": "2026-12-17 19:43"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    32915,
+    38315
+   ],
+   "result": "ok:2",
+   "at": "2026-12-17 19:57"
+  },
+  {
+   "id": "01a27f89-20d8-74f3-bbe2-53d81db6d5f4",
+   "streamer": "zile",
+   "window": [
+    5063,
+    10463
+   ],
+   "result": "ok:2",
+   "at": "2026-12-17 21:21"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    27515,
+    32915
+   ],
+   "result": "ok:2",
+   "at": "2026-12-17 21:33"
+  },
+  {
+   "id": "01a24e3d-9f18-716e-8c89-c676f483856f",
+   "streamer": "dom",
+   "window": [
+    17869,
+    28669
+   ],
+   "result": "ok:8",
+   "at": "2026-12-18 01:30"
+  },
+  {
+   "id": "01a28445-ed68-78cf-9f35-f27e24cc02e0",
+   "streamer": "mireoriginal",
+   "window": [
+    5246,
+    10646
+   ],
+   "result": "ok:2",
+   "at": "2026-12-18 08:58"
+  },
+  {
+   "id": "01a28509-31b0-71c5-acfb-1bd8abcfb6dd",
+   "streamer": "zile",
+   "window": [
+    24930,
+    30330
+   ],
+   "result": "ok:2",
+   "at": "2026-12-18 09:16"
+  },
+  {
+   "id": "01a28445-ed68-78cf-9f35-f27e24cc02e0",
+   "streamer": "mireoriginal",
+   "window": [
+    0,
+    5246
+   ],
+   "result": "ok:2",
+   "at": "2026-12-18 13:41"
+  },
+  {
+   "id": "01a28509-31b0-71c5-acfb-1bd8abcfb6dd",
+   "streamer": "zile",
+   "window": [
+    19530,
+    24930
+   ],
+   "result": "ok:2",
+   "at": "2026-12-18 15:33"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    22115,
+    27515
+   ],
+   "result": "ok:1",
+   "at": "2026-12-18 15:51"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    16715,
+    22115
+   ],
+   "result": "ok:2",
+   "at": "2026-12-18 16:30"
+  },
+  {
+   "id": "01a28509-31b0-71c5-acfb-1bd8abcfb6dd",
+   "streamer": "zile",
+   "window": [
+    14130,
+    19530
+   ],
+   "result": "ok:2",
+   "at": "2026-12-18 20:26"
+  },
+  {
+   "id": "01a28a0e-51e0-76ff-b796-d830c41011f3",
+   "streamer": "mireoriginal",
+   "window": [
+    24020,
+    29420
+   ],
+   "result": "ok:2",
+   "at": "2026-12-19 01:42"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    11315,
+    16715
+   ],
+   "result": "ok:2",
+   "at": "2026-12-19 02:29"
+  },
+  {
+   "id": "01a24e3d-9f18-716e-8c89-c676f483856f",
+   "streamer": "dom",
+   "window": [
+    7069,
+    17869
+   ],
+   "result": "ok:8",
+   "at": "2026-12-19 08:36"
+  },
+  {
+   "id": "01a28509-31b0-71c5-acfb-1bd8abcfb6dd",
+   "streamer": "zile",
+   "window": [
+    8730,
+    14130
+   ],
+   "result": "ok:2",
+   "at": "2026-12-19 08:51"
+  },
+  {
+   "id": "01a28b2e-d158-7a29-aa83-7ad2f3177a1b",
+   "streamer": "lux27",
+   "window": [
+    0,
+    3783
+   ],
+   "result": "ok:0",
+   "at": "2026-12-19 11:04"
+  },
+  {
+   "id": "01a28e36-9700-7c39-b982-c609e40f848c",
+   "streamer": "zile",
+   "window": [
+    0,
+    2897
+   ],
+   "result": "ok:2",
+   "at": "2026-12-19 13:23"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    5915,
+    11315
+   ],
+   "result": "ok:2",
+   "at": "2026-12-19 13:31"
+  },
+  {
+   "id": "01a27937-2d88-760a-87d0-cc13d9928279",
+   "streamer": "genije",
+   "window": [
+    515,
+    5915
+   ],
+   "result": "ok:2",
+   "at": "2026-12-19 15:22"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    51971,
+    57371
+   ],
+   "result": "ok:0",
+   "at": "2026-12-19 18:15"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    46571,
+    51971
+   ],
+   "result": "ok:0",
+   "at": "2026-12-19 19:14"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    41171,
+    46571
+   ],
+   "result": "ok:2",
+   "at": "2026-12-19 20:09"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    35771,
+    41171
+   ],
+   "result": "ok:2",
+   "at": "2026-12-19 21:25"
+  },
+  {
+   "id": "01a28eaf-5910-7300-8d39-2c7840116b91",
+   "streamer": "zile",
+   "window": [
+    23483,
+    28883
+   ],
+   "result": "ok:2",
+   "at": "2026-12-19 23:33"
+  },
+  {
+   "id": "01a29073-9680-7060-bbe0-a6db5e85c093",
+   "streamer": "lux27",
+   "window": [
+    0,
+    4224
+   ],
+   "result": "ok:0",
+   "at": "2026-12-20 00:18"
+  },
+  {
+   "id": "01a2908c-0080-73db-b6e8-407996ae04a4",
+   "streamer": "ljatif",
+   "window": [
+    809,
+    6209
+   ],
+   "result": "ok:2",
+   "at": "2026-12-20 01:35"
+  },
+  {
+   "id": "01a28ee7-4190-7995-9f1f-db811db75d8e",
+   "streamer": "mireoriginal",
+   "window": [
+    26675,
+    32075
+   ],
+   "result": "ok:2",
+   "at": "2026-12-20 11:14"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    30371,
+    35771
+   ],
+   "result": "ok:2",
+   "at": "2026-12-20 13:00"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    81153,
+    86553
+   ],
+   "result": "ok:2",
+   "at": "2026-12-20 14:23"
+  },
+  {
+   "id": "01a28eaf-5910-7300-8d39-2c7840116b91",
+   "streamer": "zile",
+   "window": [
+    18083,
+    23483
+   ],
+   "result": "ok:2",
+   "at": "2026-12-20 14:31"
+  },
+  {
+   "id": "01a24e3d-9f18-716e-8c89-c676f483856f",
+   "streamer": "dom",
+   "window": [
+    0,
+    7069
+   ],
+   "result": "ok:8",
+   "at": "2026-12-20 16:27"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    75753,
+    81153
+   ],
+   "result": "ok:2",
+   "at": "2026-12-20 16:35"
+  },
+  {
+   "id": "01a28ee7-4190-7995-9f1f-db811db75d8e",
+   "streamer": "mireoriginal",
+   "window": [
+    21275,
+    26675
+   ],
+   "result": "ok:2",
+   "at": "2026-12-20 16:46"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    70353,
+    75753
+   ],
+   "result": "ok:2",
+   "at": "2026-12-20 18:22"
+  },
+  {
+   "id": "01a28ee7-4190-7995-9f1f-db811db75d8e",
+   "streamer": "mireoriginal",
+   "window": [
+    15875,
+    21275
+   ],
+   "result": "ok:2",
+   "at": "2026-12-20 20:35"
+  },
+  {
+   "id": "01a294ce-c6c8-74a6-a70b-00c656ac72af",
+   "streamer": "ljatif",
+   "window": [
+    14962,
+    20362
+   ],
+   "result": "ok:1",
+   "at": "2026-12-21 06:15"
+  },
+  {
+   "id": "01a29394-9530-7eb6-9f12-b928195e81a9",
+   "streamer": "zile",
+   "window": [
+    45348,
+    50748
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 06:37"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    24971,
+    30371
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 06:53"
+  },
+  {
+   "id": "01a294ce-c6c8-74a6-a70b-00c656ac72af",
+   "streamer": "ljatif",
+   "window": [
+    9562,
+    14962
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 13:24"
+  },
+  {
+   "id": "01a29394-9530-7eb6-9f12-b928195e81a9",
+   "streamer": "zile",
+   "window": [
+    39948,
+    45348
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 13:42"
+  },
+  {
+   "id": "01a294ce-c6c8-74a6-a70b-00c656ac72af",
+   "streamer": "ljatif",
+   "window": [
+    4162,
+    9562
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 14:22"
+  },
+  {
+   "id": "01a294ce-c6c8-74a6-a70b-00c656ac72af",
+   "streamer": "ljatif",
+   "window": [
+    0,
+    4162
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 16:51"
+  },
+  {
+   "id": "01a29394-9530-7eb6-9f12-b928195e81a9",
+   "streamer": "zile",
+   "window": [
+    34548,
+    39948
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 17:09"
+  },
+  {
+   "id": "01a2987e-af68-7a98-9cdb-f59faa4d6414",
+   "streamer": "tutz",
+   "window": [
+    6235,
+    11635
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 18:21"
+  },
+  {
+   "id": "01a290b3-c430-7982-bea7-5e4b24198396",
+   "streamer": "stale",
+   "window": [
+    0,
+    3238
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 18:36"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    19571,
+    24971
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 20:26"
+  },
+  {
+   "id": "01a2987e-af68-7a98-9cdb-f59faa4d6414",
+   "streamer": "tutz",
+   "window": [
+    835,
+    6235
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 20:32"
+  },
+  {
+   "id": "01a27f6b-d8c0-7165-aa24-8a7ab239ad7c",
+   "streamer": "stale",
+   "window": [
+    0,
+    2407
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 20:39"
+  },
+  {
+   "id": "01a29394-9530-7eb6-9f12-b928195e81a9",
+   "streamer": "zile",
+   "window": [
+    29148,
+    34548
+   ],
+   "result": "ok:2",
+   "at": "2026-12-21 22:40"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    64953,
+    70353
+   ],
+   "result": "ok:2",
+   "at": "2026-12-22 00:29"
+  },
+  {
+   "id": "01a29422-13d8-7829-826d-bcf6a136943c",
+   "streamer": "mireoriginal",
+   "window": [
+    19387,
+    24787
+   ],
+   "result": "ok:2",
+   "at": "2026-12-22 07:16"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    59553,
+    64953
+   ],
+   "result": "ok:2",
+   "at": "2026-12-22 14:30"
+  },
+  {
+   "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
+   "streamer": "ljatif",
+   "window": [
+    22401,
+    27801
+   ],
+   "result": "ok:2",
+   "at": "2026-12-22 14:38"
+  },
+  {
+   "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
+   "streamer": "ljatif",
+   "window": [
+    17001,
+    22401
+   ],
+   "result": "ok:2",
+   "at": "2026-12-22 20:27"
+  },
+  {
+   "id": "01a29945-d7c8-7c6b-84d7-8d5be306d430",
+   "streamer": "zile",
+   "window": [
+    37285,
+    42685
+   ],
+   "result": "ok:2",
+   "at": "2026-12-22 20:39"
+  },
+  {
+   "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
+   "streamer": "ljatif",
+   "window": [
+    11601,
+    17001
+   ],
+   "result": "ok:2",
+   "at": "2026-12-22 21:46"
+  },
+  {
+   "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
+   "streamer": "ljatif",
+   "window": [
+    6201,
+    11601
+   ],
+   "result": "ok:2",
+   "at": "2026-12-22 22:39"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    14171,
+    19571
+   ],
+   "result": "ok:2",
+   "at": "2026-12-22 22:53"
+  },
+  {
+   "id": "01a29e61-8568-7c5f-928f-d2d37efe5f71",
+   "streamer": "mireoriginal",
+   "window": [
+    23476,
+    28876
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 00:31"
+  },
+  {
+   "id": "01a299fe-5e10-7061-90bd-b18f4a95759c",
+   "streamer": "ljatif",
+   "window": [
+    801,
+    6201
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 00:52"
+  },
+  {
+   "id": "01a29945-d7c8-7c6b-84d7-8d5be306d430",
+   "streamer": "zile",
+   "window": [
+    31885,
+    37285
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 01:11"
+  },
+  {
+   "id": "01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f",
+   "streamer": "tutz",
+   "window": [
+    9423,
+    14823
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 01:20"
+  },
+  {
+   "id": "01a29f32-b818-7a79-b412-f3ae234b008e",
+   "streamer": "stale",
+   "window": [
+    0,
+    4197
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 01:45"
+  },
+  {
+   "id": "01a29fed-9020-77b8-9878-0909fd54d625",
+   "streamer": "ljatif",
+   "window": [
+    4543,
+    9943
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 03:08"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    8771,
+    14171
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 03:26"
+  },
+  {
+   "id": "01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f",
+   "streamer": "tutz",
+   "window": [
+    4023,
+    9423
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 03:32"
+  },
+  {
+   "id": "01a29f3d-6290-7069-8d94-6aaee760eb96",
+   "streamer": "dom",
+   "window": [
+    5014,
+    15814
+   ],
+   "result": "ok:8",
+   "at": "2026-12-23 12:02"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    54153,
+    59553
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 12:12"
+  },
+  {
+   "id": "01a29e90-c710-7f59-b5a0-1b15e12e802d",
+   "streamer": "zile",
+   "window": [
+    28024,
+    33424
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 12:28"
+  },
+  {
+   "id": "01a29e61-8568-7c5f-928f-d2d37efe5f71",
+   "streamer": "mireoriginal",
+   "window": [
+    18076,
+    23476
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 14:22"
+  },
+  {
+   "id": "01a29e90-c710-7f59-b5a0-1b15e12e802d",
+   "streamer": "zile",
+   "window": [
+    22624,
+    28024
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 14:44"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    48753,
+    54153
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 22:22"
+  },
+  {
+   "id": "01a2a4a1-a250-783e-a549-d895b3205e99",
+   "streamer": "lux27",
+   "window": [
+    0,
+    3570
+   ],
+   "result": "ok:2",
+   "at": "2026-12-23 22:28"
+  },
+  {
+   "id": "01a29fed-9020-77b8-9878-0909fd54d625",
+   "streamer": "ljatif",
+   "window": [
+    0,
+    4543
+   ],
+   "result": "ok:2",
+   "at": "2026-12-24 11:26"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    3371,
+    8771
+   ],
+   "result": "error:Expecting property name enclosed in double quotes: line 12 column 3 (char 460)",
+   "at": "2026-12-24 11:41"
+  },
+  {
+   "id": "01a2a2f7-1700-77e6-a17f-ee6de8c81c26",
+   "streamer": "tutz",
+   "window": [
+    10085,
+    15485
+   ],
+   "result": "ok:2",
+   "at": "2026-12-24 10:47"
+  },
+  {
+   "id": "01a27480-6bd8-792b-98e5-73b522643f61",
+   "streamer": "genije",
+   "window": [
+    0,
+    3371
+   ],
+   "result": "ok:2",
+   "at": "2026-12-24 12:42"
+  },
+  {
+   "id": "01a2a2f7-1700-77e6-a17f-ee6de8c81c26",
+   "streamer": "tutz",
+   "window": [
+    10085,
+    15485
+   ],
+   "result": "ok:2",
+   "at": "2026-12-24 13:02"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    43353,
+    48753
+   ],
+   "result": "ok:2",
+   "at": "2026-12-24 14:39"
+  },
+  {
+   "id": "01a2a7db-12d0-7d06-8ab1-ccdd58b90078",
+   "streamer": "lux27",
+   "window": [
+    0,
+    3801
+   ],
+   "result": "ok:0",
+   "at": "2026-12-24 14:43"
+  },
+  {
+   "id": "01a2a5da-5518-7506-9dd4-6da571fb1dac",
+   "streamer": "dom",
+   "window": [
+    9258,
+    20058
+   ],
+   "result": "ok:8",
+   "at": "2026-12-24 19:00"
+  },
+  {
+   "id": "01a2a855-6350-7f79-888b-545300dced05",
+   "streamer": "mireoriginal",
+   "window": [
+    20479,
+    25879
+   ],
+   "result": "ok:2",
+   "at": "2026-12-24 23:00"
+  },
+  {
+   "id": "01a2a855-6350-7f79-888b-545300dced05",
+   "streamer": "mireoriginal",
+   "window": [
+    15079,
+    20479
+   ],
+   "result": "ok:2",
+   "at": "2026-12-24 23:32"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    37953,
+    43353
+   ],
+   "result": "ok:2",
+   "at": "2026-12-25 07:09"
+  },
+  {
+   "id": "01a2aa90-6ed0-7c2a-ba9a-f44055e97759",
+   "streamer": "ljatif",
+   "window": [
+    3190,
+    8590
+   ],
+   "result": "ok:2",
+   "at": "2026-12-25 07:26"
+  },
+  {
+   "id": "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1",
+   "streamer": "zile",
+   "window": [
+    26568,
+    31968
+   ],
+   "result": "ok:2",
+   "at": "2026-12-25 07:43"
+  },
+  {
+   "id": "01a2aa90-6ed0-7c2a-ba9a-f44055e97759",
+   "streamer": "ljatif",
+   "window": [
+    0,
+    3190
+   ],
+   "result": "ok:2",
+   "at": "2026-12-25 12:58"
+  },
+  {
+   "id": "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1",
+   "streamer": "zile",
+   "window": [
+    21168,
+    26568
+   ],
+   "result": "ok:2",
+   "at": "2026-12-25 13:22"
+  },
+  {
+   "id": "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1",
+   "streamer": "zile",
+   "window": [
+    15768,
+    21168
+   ],
+   "result": "ok:2",
+   "at": "2026-12-25 16:28"
+  },
+  {
+   "id": "01a2ad6e-3290-7e27-8f90-4cdf3432142b",
+   "streamer": "tutz",
+   "window": [
+    5754,
+    11154
+   ],
+   "result": "ok:2",
+   "at": "2026-12-25 18:43"
+  },
+  {
+   "id": "01a2ad6e-3290-7e27-8f90-4cdf3432142b",
+   "streamer": "tutz",
+   "window": [
+    354,
+    5754
+   ],
+   "result": "ok:2",
+   "at": "2026-12-25 20:31"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    32553,
+    37953
+   ],
+   "result": "ok:0",
+   "at": "2026-12-25 22:25"
+  },
+  {
+   "id": "01a2aefc-dd28-7a9b-ab41-6a438949eea8",
+   "streamer": "lux27",
+   "window": [
+    0,
+    1479
+   ],
+   "result": "ok:2",
+   "at": "2026-12-25 22:46"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    27153,
+    32553
+   ],
+   "result": "ok:2",
+   "at": "2026-12-26 00:45"
+  },
+  {
+   "id": "01a2a933-d0b8-7aed-8c18-81829e3f3b88",
+   "streamer": "dom",
+   "window": [
+    2432,
+    13232
+   ],
+   "result": "ok:1",
+   "at": "2026-12-26 03:03"
+  },
+  {
+   "id": "01a2ad74-0e90-7765-a249-5101cdf53c46",
+   "streamer": "mireoriginal",
+   "window": [
+    28172,
+    33572
+   ],
+   "result": "ok:2",
+   "at": "2026-12-26 12:48"
+  },
+  {
+   "id": "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1",
+   "streamer": "zile",
+   "window": [
+    10368,
+    15768
+   ],
+   "result": "ok:2",
+   "at": "2026-12-26 17:12"
+  },
+  {
+   "id": "01a2b303-1b58-7bd5-b26e-2fc9151a8a71",
+   "streamer": "stale",
+   "window": [
+    0,
+    2752
+   ],
+   "result": "ok:2",
+   "at": "2026-12-26 18:59"
+  },
+  {
+   "id": "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1",
+   "streamer": "zile",
+   "window": [
+    4968,
+    10368
+   ],
+   "result": "ok:2",
+   "at": "2026-12-26 20:36"
+  },
+  {
+   "id": "01a2b37f-2d10-7f13-9118-b72941a50338",
+   "streamer": "genije",
+   "window": [
+    10512,
+    15912
+   ],
+   "result": "ok:2",
+   "at": "2026-12-26 23:31"
+  },
+  {
+   "id": "01a2b462-8830-7df7-b223-fb296aaea973",
+   "streamer": "lux27",
+   "window": [
+    0,
+    3976
+   ],
+   "result": "ok:0",
+   "at": "2026-12-27 00:24"
+  },
+  {
+   "id": "01a2b37f-2d10-7f13-9118-b72941a50338",
+   "streamer": "genije",
+   "window": [
+    5112,
+    10512
+   ],
+   "result": "ok:2",
+   "at": "2026-12-27 00:51"
+  },
+  {
+   "id": "01a2a2f7-1700-77e6-a17f-ee6de8c81c26",
+   "streamer": "tutz",
+   "window": [
+    4685,
+    10085
+   ],
+   "result": "ok:2",
+   "at": "2026-12-27 01:02"
+  },
+  {
+   "id": "01a2b37f-2d10-7f13-9118-b72941a50338",
+   "streamer": "genije",
+   "window": [
+    0,
+    5112
+   ],
+   "result": "ok:2",
+   "at": "2026-12-27 02:22"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    21753,
+    27153
+   ],
+   "result": "ok:2",
+   "at": "2026-12-27 10:06"
+  },
+  {
+   "id": "01a2b484-c5d0-79d1-8254-f66629f6180a",
+   "streamer": "ljatif",
+   "window": [
+    6667,
+    12067
+   ],
+   "result": "ok:2",
+   "at": "2026-12-27 10:31"
+  },
+  {
+   "id": "01a2a2f7-1700-77e6-a17f-ee6de8c81c26",
+   "streamer": "tutz",
+   "window": [
+    0,
+    4685
+   ],
+   "result": "ok:2",
+   "at": "2026-12-27 10:41"
+  },
+  {
+   "id": "01a2b484-c5d0-79d1-8254-f66629f6180a",
+   "streamer": "ljatif",
+   "window": [
+    1267,
+    6667
+   ],
+   "result": "ok:2",
+   "at": "2026-12-27 13:01"
+  },
+  {
+   "id": "01a2b484-c5d0-79d1-8254-f66629f6180a",
+   "streamer": "ljatif",
+   "window": [
+    0,
+    1267
+   ],
+   "result": "error:command failed (1): yt-dlp\n",
+   "at": "2026-12-27 14:10"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    16353,
+    21753
+   ],
+   "result": "ok:2",
+   "at": "2026-12-27 17:53"
+  },
+  {
+   "id": "01a2b7fe-19c8-79eb-93c1-6c501c0c8131",
+   "streamer": "mireoriginal",
+   "window": [
+    6761,
+    12161
+   ],
+   "result": "ok:2",
+   "at": "2026-12-27 18:40"
+  },
+  {
+   "id": "01a2b7fe-19c8-79eb-93c1-6c501c0c8131",
+   "streamer": "mireoriginal",
+   "window": [
+    1361,
+    6761
+   ],
+   "result": "ok:2",
+   "at": "2026-12-27 20:40"
+  },
+  {
+   "id": "01a2b96a-57e0-7b0f-b57e-c3eb17edfb76",
+   "streamer": "lux27",
+   "window": [
+    0,
+    1485
+   ],
+   "result": "ok:0",
+   "at": "2026-12-27 23:35"
+  },
+  {
+   "id": "01a2b980-02c0-7e62-9ec1-184ac25a593a",
+   "streamer": "ljatif",
+   "window": [
+    1346,
+    6746
+   ],
+   "result": "ok:2",
+   "at": "2026-12-28 00:40"
+  },
+  {
+   "id": "01a2b36a-a340-7ba7-981c-3330734ae5ef",
+   "streamer": "zile",
+   "window": [
+    28605,
+    34005
+   ],
+   "result": "ok:2",
+   "at": "2026-12-28 00:59"
+  },
+  {
+   "id": "01a2b93c-9cd8-7d74-ba6a-229a35d8502e",
+   "streamer": "lux27",
+   "window": [
+    0,
+    2867
+   ],
+   "result": "ok:0",
+   "at": "2026-12-28 01:00"
+  },
+  {
+   "id": "01a2b8e3-e9d0-750d-9885-cdcd569f2b12",
+   "streamer": "stale",
+   "window": [
+    0,
+    2551
+   ],
+   "result": "ok:2",
+   "at": "2026-12-28 01:12"
+  },
+  {
+   "id": "01a2b980-02c0-7e62-9ec1-184ac25a593a",
+   "streamer": "ljatif",
+   "window": [
+    0,
+    1346
+   ],
+   "result": "ok:2",
+   "at": "2026-12-28 07:20"
+  },
+  {
+   "id": "01a2b852-2180-7511-92dc-998586891f51",
+   "streamer": "zile",
+   "window": [
+    37475,
+    42875
+   ],
+   "result": "ok:2",
+   "at": "2026-12-28 07:35"
+  },
+  {
+   "id": "01a2b8c6-a988-787c-90b6-26adf695c27c",
+   "streamer": "stale",
+   "window": [
+    0,
+    1563
+   ],
+   "result": "ok:2",
+   "at": "2026-12-28 07:42"
+  },
+  {
+   "id": "01a2b852-2180-7511-92dc-998586891f51",
+   "streamer": "zile",
+   "window": [
+    32075,
+    37475
+   ],
+   "result": "ok:2",
+   "at": "2026-12-28 14:54"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    10953,
+    16353
+   ],
+   "result": "ok:2",
+   "at": "2026-12-28 20:38"
+  },
+  {
+   "id": "01a2b7fe-19c8-79eb-93c1-6c501c0c8131",
+   "streamer": "mireoriginal",
+   "window": [
+    0,
+    1361
+   ],
+   "result": "ok:2",
+   "at": "2026-12-29 03:28"
+  },
+  {
+   "id": "01a2bc41-7868-736a-920a-f8324d5edb48",
+   "streamer": "dom",
+   "window": [
+    0,
+    4059
+   ],
+   "result": "ok:8",
+   "at": "2026-12-29 09:35"
+  },
+  {
+   "id": "01a28e65-3880-7864-89f9-68286c4f6bd2",
+   "streamer": "delic",
+   "window": [
+    5553,
+    10953
+   ],
+   "result": "ok:2",
+   "at": "2026-12-29 10:03"
+  },
+  {
+   "id": "01a2bd15-db80-7228-a63b-d38b0eed0eac",
+   "streamer": "zile",
+   "window": [
+    34880,
+    40280
+   ],
+   "result": "ok:2",
+   "at": "2026-12-29 10:36"
   }
+ ],
+ "progress": {
+  "v2935634460": 4221.0,
+  "v2935804701": 1664.0,
+  "01a1fa65-9620-775a-8dc0-b3e82aa77f6c": 24817.0,
+  "v2937946695": 42549.0,
+  "01a1f7ca-9c08-754c-a1c8-8e0ae1d416ba": 6049.0,
+  "01a1f251-0b40-71d3-989b-8dfe35e54e0f": 50566.0,
+  "v2940760392": 1246.0,
+  "v2941986361": 11327.0,
+  "v2941936181": 2166.0,
+  "01a1e5f4-3fc0-741a-8561-ee66278a7fc7": 14908.0,
+  "01a222f4-6238-79d0-b6f3-fc064fff14c5": 21427.0,
+  "01a224d1-4c10-7327-83a7-a14fe39bf861": 26880.0,
+  "01a222cc-e4d8-7405-853f-f8c280ef7c7e": 36952.0,
+  "01a1f46b-05e8-799a-b036-bceafb750f68": 1266.0,
+  "01a221e4-8c60-7b6e-8e3d-a3cd9d2baed5": 49894.0,
+  "01a218b0-06d8-7ef1-b2e4-b416a65bc15f": 8129.0,
+  "01a224e6-7608-771b-bbc5-79a0fc0bf6c3": 35420.0,
+  "01a229b1-5428-7bfb-b658-845e8e90d447": 15236.0,
+  "01a227a0-4a90-7a30-ba9a-c7847136068a": 43728.0,
+  "01a22816-0b18-7b07-ba75-de5c58f434bb": 15087.0,
+  "01a22705-9130-7b29-81dc-2ae7424d261b": 82679.0,
+  "01a22e48-d9c0-72b3-b73b-4393fb607bef": 4484.0,
+  "01a2323c-bcb8-7c1d-aaaa-037a8b96b096": 16596.0,
+  "01a23173-0030-7ca8-a6f7-cf1e807e4f69": 46702.0,
+  "01a22d0e-3eb0-7ed2-96e6-78d74cb433ee": 1811.0,
+  "v2946831045": 0.0,
+  "v2946812994": 984.0,
+  "01a233dc-3418-70bf-b684-cda6e6456c6f": 12212.0,
+  "01a22e5c-2340-75b3-98e4-aef1cb2e427f": 0.0,
+  "v2946556805": 9325.0,
+  "v2945635510": 7899.0,
+  "01a234f0-7aa8-7c8b-a12c-7206138d751a": 30371.0,
+  "01a23270-20f8-73c0-b1fe-1b12522db8fb": 31301.0,
+  "01a22fea-fcb8-72a7-9bb1-4fdc0738f05b": 26924.0,
+  "01a23787-88d8-7020-a973-a46ccb71ee25": 15352.0,
+  "01a2343e-bea8-70fe-98ad-172b0f491802": 35130.0,
+  "01a237f8-8a88-7e66-9fa7-67e5832f9cd1": 25731.0,
+  "01a238f6-5b18-77ce-9c4d-1148ff4af184": 6545.0,
+  "01a2365a-2880-7239-a41d-9de7b4466b70": 86827.0,
+  "01a23c9a-1688-702d-9ccb-76c76ad4612a": 20725.0,
+  "01a23f57-6998-7459-8673-ad0d436f6a7a": 7204.0,
+  "01a23c50-f3e0-76cd-9a7d-02a2916af835": 40566.0,
+  "01a23b89-3af8-7c56-a983-40509527b786": 86850.0,
+  "01a23e3b-56f0-7980-94a6-023c235e96cd": 4261.0,
+  "01a242d8-a500-7c68-a8ee-ab4524c4b5bb": 16986.0,
+  "01a241cb-b170-72b0-97c3-dff44ded1d7b": 37786.0,
+  "01a240b9-a530-722c-b0eb-70d821181152": 85717.0,
+  "01a23fc5-a070-772b-8931-29dd231ba74b": 26621.0,
+  "01a246ab-2518-7c01-a2d1-0bcb21844972": 12226.0,
+  "01a247cc-1da8-7ceb-b17f-ca1bb34d8fb8": 10056.0,
+  "01a246e2-7540-744b-b733-a6101b3b0acb": 36281.0,
+  "01a245d8-8ef0-7d45-b852-0b9dcf406f5b": 87305.0,
+  "01a24a3c-eec8-7219-9272-09c7d941cef3": 15227.0,
+  "01a24ba5-1dd0-7be1-b5ec-880d7bbe9aa8": 41908.0,
+  "01a24b0f-dae0-7d87-8b36-00e0aa20aa1f": 86637.0,
+  "01a24e3d-9f18-716e-8c89-c676f483856f": 39469.0,
+  "01a251aa-c1f8-774f-a573-897d63125fcd": 31014.0,
+  "01a2503b-20b0-7883-9ec1-9e3012c5a0e2": 84987.0,
+  "01a25550-7550-7cd1-a275-baf78e0ae937": 86204.0,
+  "01a25922-1aa8-726a-9f23-872069ec5a20": 29937.0,
+  "01a2565d-2a60-7637-baba-a4a9813a9f81": 37346.0,
+  "01a25cea-3e68-7449-8a8a-7959025254b4": 9205.0,
+  "01a25cd9-3af0-71ae-8a79-3125cb42d9e0": 50787.0,
+  "01a25aef-c240-7746-895b-d66fb6252b28": 42488.0,
+  "01a267e3-9da0-72d3-8868-b9ded55c95c0": 120990.0,
+  "01a2661a-b8c8-722a-ba26-b5a2d71b3af1": 18405.0,
+  "01a2627f-9490-79b8-ac03-9d28faa7e43f": 5399.0,
+  "01a26fca-0bd0-77cc-ae68-9dc525654819": 46757.0,
+  "01a27658-e4f8-7cbe-8223-aa147ad0fc72": 3754.0,
+  "01a27480-6bd8-792b-98e5-73b522643f61": 78971.0,
+  "01a27504-5d30-7710-aa19-275ab60b9105": 41936.0,
+  "01a27bb8-b018-7685-8b28-40ed89060629": 3868.0,
+  "01a27bcb-26a8-795c-8b5d-bd0e87f61349": 12653.0,
+  "01a27937-2d88-760a-87d0-cc13d9928279": 59915.0,
+  "01a27fc4-4960-7d80-8cb3-66eceed37fb6": 16149.0,
+  "01a280df-8530-7ae6-b7d0-a05ce58e8c8b": 4055.0,
+  "01a27f89-20d8-74f3-bbe2-53d81db6d5f4": 32063.0,
+  "01a28445-ed68-78cf-9f35-f27e24cc02e0": 10646.0,
+  "01a28509-31b0-71c5-acfb-1bd8abcfb6dd": 30330.0,
+  "01a28a0e-51e0-76ff-b796-d830c41011f3": 29420.0,
+  "01a28b2e-d158-7a29-aa83-7ad2f3177a1b": 3783.0,
+  "01a28e36-9700-7c39-b982-c609e40f848c": 2897.0,
+  "01a28eaf-5910-7300-8d39-2c7840116b91": 28883.0,
+  "01a29073-9680-7060-bbe0-a6db5e85c093": 4224.0,
+  "01a2908c-0080-73db-b6e8-407996ae04a4": 6209.0,
+  "01a28ee7-4190-7995-9f1f-db811db75d8e": 32075.0,
+  "01a28e65-3880-7864-89f9-68286c4f6bd2": 86553.0,
+  "01a294ce-c6c8-74a6-a70b-00c656ac72af": 20362.0,
+  "01a29394-9530-7eb6-9f12-b928195e81a9": 50748.0,
+  "01a28b2f-0808-787e-a61a-11475c8bd29a": 22651.0,
+  "01a2987e-af68-7a98-9cdb-f59faa4d6414": 11635.0,
+  "01a290b3-c430-7982-bea7-5e4b24198396": 3238.0,
+  "01a27f6b-d8c0-7165-aa24-8a7ab239ad7c": 2407.0,
+  "01a296d0-3060-7744-ad68-13414869c7c2": 15185.0,
+  "01a29953-5100-7e32-a6ee-c686bc045d87": 19345.0,
+  "01a29422-13d8-7829-826d-bcf6a136943c": 24787.0,
+  "01a299fe-5e10-7061-90bd-b18f4a95759c": 27801.0,
+  "01a29945-d7c8-7c6b-84d7-8d5be306d430": 42685.0,
+  "01a29e61-8568-7c5f-928f-d2d37efe5f71": 28876.0,
+  "01a29dc3-e1f0-7cb0-bfa6-96c8de86ba2f": 14823.0,
+  "01a29f32-b818-7a79-b412-f3ae234b008e": 4197.0,
+  "01a29fed-9020-77b8-9878-0909fd54d625": 9943.0,
+  "01a29f3d-6290-7069-8d94-6aaee760eb96": 15814.0,
+  "01a29e90-c710-7f59-b5a0-1b15e12e802d": 33424.0,
+  "01a2a4a1-a250-783e-a549-d895b3205e99": 3570.0,
+  "01a2a2fa-3f98-7b81-8f61-7bc9be5c70de": 43394.0,
+  "01a2a3bd-64a0-70b2-9005-95b0b4212fbf": 31881.0,
+  "01a2a2f7-1700-77e6-a17f-ee6de8c81c26": 15485.0,
+  "01a2a7db-12d0-7d06-8ab1-ccdd58b90078": 3801.0,
+  "01a2a5da-5518-7506-9dd4-6da571fb1dac": 20058.0,
+  "01a2a855-6350-7f79-888b-545300dced05": 25879.0,
+  "01a2aa90-6ed0-7c2a-ba9a-f44055e97759": 8590.0,
+  "01a2a8e3-4b70-75b9-8c23-7b8dab50c0b1": 31968.0,
+  "01a2ad6e-3290-7e27-8f90-4cdf3432142b": 11154.0,
+  "01a2aefc-dd28-7a9b-ab41-6a438949eea8": 1479.0,
+  "01a2a933-d0b8-7aed-8c18-81829e3f3b88": 13232.0,
+  "01a2ad74-0e90-7765-a249-5101cdf53c46": 33572.0,
+  "01a2b0a2-e438-72b7-aed5-60efe801f813": 30467.0,
+  "01a2b303-1b58-7bd5-b26e-2fc9151a8a71": 2752.0,
+  "01a2b37f-2d10-7f13-9118-b72941a50338": 15912.0,
+  "01a2b462-8830-7df7-b223-fb296aaea973": 3976.0,
+  "01a2b484-c5d0-79d1-8254-f66629f6180a": 12067.0,
+  "01a2b7fe-19c8-79eb-93c1-6c501c0c8131": 12161.0,
+  "01a2b96a-57e0-7b0f-b57e-c3eb17edfb76": 1485.0,
+  "01a2b980-02c0-7e62-9ec1-184ac25a593a": 6746.0,
+  "01a2b36a-a340-7ba7-981c-3330734ae5ef": 34005.0,
+  "01a2b93c-9cd8-7d74-ba6a-229a35d8502e": 2867.0,
+  "01a2b8e3-e9d0-750d-9885-cdcd569f2b12": 2551.0,
+  "01a2b852-2180-7511-92dc-998586891f51": 42875.0,
+  "01a2b8c6-a988-787c-90b6-26adf695c27c": 1563.0,
+  "01a2bc41-7868-736a-920a-f8324d5edb48": 4059.0,
+  "01a2bd15-db80-7228-a63b-d38b0eed0eac": 40280.0
+ },
+ "moments_done": [
+  "tw:4107031754",
+  "tw:4272312765",
+  "tw:2740183302",
+  "tw:3892653504",
+  "tw:2620725633",
+  "tw:1698893120",
+  "tw:395228640",
+  "tw:1860573091",
+  "tw:1861654067",
+  "tw:382169258",
+  "tw:1749979550",
+  "tw:3584801750",
+  "tw:2089300641",
+  "tw:3786463521",
+  "tw:1956086793",
+  "tw:692015840",
+  "tw:1505894323",
+  "tw:2008626605",
+  "tw:2018629699",
+  "tw:4264715549",
+  "tw:3591111902",
+  "tw:899026078",
+  "tw:2818019548",
+  "tw:2209093167",
+  "tw:1482740979",
+  "tw:454744260",
+  "tw:769059504",
+  "tw:2392892739",
+  "tw:923847244",
+  "tw:4270603003",
+  "tw:1898650756",
+  "tw:1584562585",
+  "tw:1840700348",
+  "tw:692784165",
+  "tw:926662613",
+  "tw:2333120890",
+  "tw:57765767",
+  "tw:3047759775",
+  "tw:2084215982",
+  "tw:3397406642",
+  "tw:3947946236",
+  "tw:2921346833",
+  "tw:4123979898",
+  "tw:2537638811",
+  "tw:2900371300",
+  "tw:3037380536",
+  "tw:1973319648",
+  "tw:1498770453",
+  "tw:2017470941",
+  "tw:1949878792",
+  "tw:3363934047",
+  "tw:2364778508",
+  "tw:2025833403",
+  "tw:395630095",
+  "tw:3744947398",
+  "tw:3892661814",
+  "tw:2171352396",
+  "tw:3215589290",
+  "tw:3407988140",
+  "tw:2994268830",
+  "tw:2057153256",
+  "tw:3595978082",
+  "tw:4018990110",
+  "tw:1033686971",
+  "tw:2274363492",
+  "tw:3970567269",
+  "tw:3467667498",
+  "tw:3987657025",
+  "tw:3723670336",
+  "tw:1351369008",
+  "tw:708100479",
+  "tw:2624568366",
+  "tw:645272416",
+  "tw:1221784031",
+  "tw:1597929943",
+  "tw:2686353722",
+  "tw:3792347180",
+  "tw:2513109174",
+  "tw:3171933161",
+  "tw:1041914207",
+  "tw:4219761943",
+  "tw:3155843433",
+  "tw:4185893835",
+  "tw:1912352959",
+  "tw:3426875813",
+  "tw:3091534339",
+  "tw:1806991454",
+  "tw:644010587",
+  "tw:2734476762",
+  "tw:1232079646",
+  "tw:2568300471",
+  "tw:3619094633",
+  "tw:553483314",
+  "tw:2606624539",
+  "tw:2332830994",
+  "tw:2748315716",
+  "tw:1097331935",
+  "tw:3955045023",
+  "tw:2228902002",
+  "tw:1516777271",
+  "tw:4123697618",
+  "tw:2769605956",
+  "tw:3041437235",
+  "tw:169192966",
+  "tw:2381189584",
+  "tw:2573224441",
+  "tw:2586079378",
+  "tw:892816733",
+  "tw:2380634389",
+  "tw:1118468176",
+  "tw:3270535068",
+  "tw:1963609653",
+  "tw:1266694100",
+  "tw:357640507",
+  "tw:2950475036",
+  "tw:844180535",
+  "tw:3637864631",
+  "tw:2503826511",
+  "tw:1419292857",
+  "tw:2010773925",
+  "tw:836957428",
+  "tw:3737904780",
+  "tw:1747662216",
+  "tw:2357632410",
+  "tw:2121075704",
+  "tw:2863614071",
+  "tw:3507676007",
+  "tw:157162311",
+  "tw:1663639607",
+  "tw:537683135",
+  "tw:2371335336",
+  "tw:1433299446",
+  "tw:1028199853",
+  "tw:3386396493",
+  "tw:15551316",
+  "tw:1489628519",
+  "tw:1365991357",
+  "tw:2095468300",
+  "tw:3753501124",
+  "tw:970346376",
+  "tw:846793586",
+  "tw:3557441642",
+  "tw:3649267989",
+  "tw:2911496737",
+  "tw:4283843643",
+  "tw:2749843911",
+  "tw:2851368240",
+  "tw:1399732105",
+  "tw:1462113443",
+  "tw:3976353546",
+  "tw:1043749681",
+  "tw:1429306369",
+  "tw:87117517",
+  "tw:3745337675",
+  "tw:2746299287",
+  "tw:1484429207",
+  "tw:1148126909",
+  "tw:1494963344",
+  "tw:2282949320",
+  "tw:1400010598",
+  "tw:976922909",
+  "tw:1452031258",
+  "tw:4188410420",
+  "tw:1482593620",
+  "tw:2252860889",
+  "tw:1779467309",
+  "tw:2191856174",
+  "tw:1117486310",
+  "tw:1072907504",
+  "tw:2227148961",
+  "tw:1511337129",
+  "tw:1865017058",
+  "tw:870265819",
+  "tw:2438544663",
+  "tw:638272660",
+  "tw:4233950711",
+  "tw:3701540796",
+  "tw:2206735258",
+  "tw:3044129561",
+  "tw:916139730",
+  "tw:2368652231",
+  "tw:1398196102",
+  "tw:3484008263",
+  "tw:2522446417",
+  "tw:3184632776",
+  "tw:572497766",
+  "tw:95455435",
+  "tw:3530085904",
+  "tw:3867464382",
+  "tw:3167696967",
+  "tw:4106203192",
+  "tw:304466866",
+  "tw:2782398981",
+  "tw:3870067637",
+  "tw:3817042890",
+  "tw:896099017",
+  "tw:2382149009",
+  "tw:1505693390",
+  "tw:3688254832",
+  "tw:3120901720",
+  "tw:744321469",
+  "tw:930318459",
+  "tw:3666952068",
+  "tw:4029728412",
+  "tw:2727149022",
+  "tw:4160670045",
+  "tw:2121124485",
+  "tw:1428541937",
+  "tw:3862996530",
+  "tw:2732388353",
+  "tw:3626334826",
+  "tw:2094542375",
+  "tw:1514499228",
+  "tw:629650479",
+  "tw:598377145",
+  "tw:1574720447",
+  "tw:594995782",
+  "tw:3584890305",
+  "tw:3932477889",
+  "tw:137734600",
+  "tw:2060531465",
+  "tw:1675175718",
+  "tw:422741483",
+  "tw:627754866",
+  "tw:706812785",
+  "tw:402095022",
+  "tw:3605394203",
+  "tw:616715054",
+  "tw:686057503",
+  "tw:2704879127",
+  "tw:3275880815",
+  "tw:3814278022",
+  "tw:4133509506",
+  "tw:1996458811",
+  "tw:1228041484",
+  "tw:851045417",
+  "tw:3951608601",
+  "tw:2027010309",
+  "tw:2935549122",
+  "tw:1451165954",
+  "tw:2741367859",
+  "tw:3191462010",
+  "tw:217053447",
+  "tw:3191482137",
+  "tw:2768673029",
+  "tw:2360928690",
+  "tw:1639045782",
+  "tw:4188560426",
+  "tw:2144148853",
+  "tw:706839386",
+  "tw:1953973407",
+  "tw:3426906601",
+  "tw:5676161",
+  "tw:84959902",
+  "tw:1436928704",
+  "tw:103829609",
+  "tw:2180979075",
+  "tw:3717743825",
+  "tw:105448474",
+  "tw:1025766247",
+  "tw:623932507",
+  "tw:3760635576",
+  "tw:1369298352",
+  "tw:2422679648",
+  "tw:1368783403",
+  "tw:962300518",
+  "tw:3641842172",
+  "tw:2957496535",
+  "tw:3141466758",
+  "tw:1794257704",
+  "tw:281826853",
+  "tw:2341708327",
+  "tw:3775056457",
+  "tw:3124242039",
+  "tw:1803202221",
+  "tw:276814061",
+  "tw:2776138656",
+  "tw:1396308329",
+  "tw:3383309936",
+  "tw:2830764597",
+  "tw:1309123044",
+  "tw:1091834043",
+  "tw:1008083512",
+  "tw:1788857026",
+  "tw:45153494",
+  "tw:3697467421",
+  "tw:1244387056",
+  "tw:2879841150",
+  "tw:1463843535",
+  "tw:4221057292",
+  "tw:1632903392",
+  "tw:865345064",
+  "tw:4173520742",
+  "tw:2147228083",
+  "tw:1299034380",
+  "tw:3375676823",
+  "tw:2200610318",
+  "tw:772594066",
+  "tw:3441508812",
+  "tw:568798077",
+  "tw:1987112764",
+  "tw:886793580",
+  "tw:2671183125",
+  "tw:496722596",
+  "tw:4293390860",
+  "tw:2080029234",
+  "tw:2767721986",
+  "tw:363534157",
+  "tw:1729613564",
+  "tw:1580180115",
+  "tw:3613349431",
+  "tw:1872670874",
+  "tw:3492581410",
+  "tw:3295710884",
+  "tw:1255170660",
+  "tw:37969986",
+  "tw:2191803798",
+  "tw:1984837503",
+  "tw:6507532",
+  "tw:2005206431",
+  "tw:1860661772",
+  "tw:3181524209",
+  "tw:2889047039",
+  "tw:4074914080",
+  "tw:1686467155",
+  "tw:4077147563",
+  "tw:3383837109",
+  "tw:1794912482",
+  "tw:2268714163",
+  "tw:2931230630",
+  "tw:4051745922",
+  "tw:1969332469",
+  "tw:3765976832",
+  "tw:1852857762",
+  "tw:289715810",
+  "tw:861330675",
+  "tw:2178357871",
+  "tw:1541262260",
+  "tw:196961286",
+  "tw:2574212138",
+  "tw:2229257485",
+  "tw:1750262920",
+  "tw:1478747356",
+  "tw:2440209428",
+  "tw:3578266106",
+  "tw:3445456333",
+  "tw:293620771",
+  "tw:3709677886",
+  "tw:3739333007",
+  "tw:939121346",
+  "tw:1204678555",
+  "tw:3756898449",
+  "tw:532437508",
+  "tw:576584322",
+  "tw:4181106509",
+  "tw:2832153335",
+  "tw:2485427882",
+  "tw:276001346",
+  "tw:36968922",
+  "tw:2565054738",
+  "tw:2611696225",
+  "tw:782971073",
+  "tw:935969942",
+  "tw:467433889",
+  "tw:3936169259",
+  "tw:2161615147",
+  "tw:3793371416",
+  "tw:1388551426",
+  "tw:1378646512",
+  "tw:3581651006",
+  "tw:1285451403",
+  "tw:2518815718",
+  "tw:2187163179",
+  "tw:1122772848",
+  "tw:2547361572",
+  "tw:1358800294",
+  "tw:773766260",
+  "tw:2815512534",
+  "tw:2377225276",
+  "tw:3535894408",
+  "tw:3681633329",
+  "tw:3196015315",
+  "tw:1614801767",
+  "tw:3079958896",
+  "tw:692076024",
+  "tw:3554392678",
+  "tw:2627428587",
+  "tw:4260079300",
+  "tw:4027106537",
+  "tw:449165463",
+  "tw:3985026658",
+  "tw:1230335998",
+  "tw:103916790",
+  "tw:801544029",
+  "tw:3864359528",
+  "tw:355618626",
+  "tw:2862530000",
+  "tw:1041654038",
+  "tw:889951690",
+  "tw:2877164216",
+  "tw:3714267819",
+  "tw:2570746409",
+  "tw:222606317",
+  "tw:2110023812",
+  "tw:1571063953",
+  "tw:405391751",
+  "tw:1931210886",
+  "tw:2705355537",
+  "tw:3653674379",
+  "tw:692446220",
+  "tw:4141264707",
+  "tw:4276835429",
+  "tw:1525975261",
+  "tw:3718540870",
+  "tw:36693781",
+  "tw:1869842330",
+  "tw:857834102",
+  "tw:3894003725",
+  "tw:3731829409",
+  "tw:2327190376",
+  "tw:2872586537",
+  "tw:2693682602",
+  "tw:3237748457",
+  "tw:1078068158",
+  "tw:3444075716",
+  "tw:2129054747",
+  "tw:4252233574",
+  "tw:4036364304",
+  "tw:4143923428",
+  "tw:2030731554",
+  "tw:4156862226",
+  "tw:2897244284",
+  "tw:1045309923",
+  "tw:319132716",
+  "tw:3443238362",
+  "tw:45728521",
+  "tw:211722446",
+  "tw:1152695277",
+  "tw:2223975384",
+  "tw:3190927375",
+  "tw:322578217",
+  "tw:2817608405",
+  "tw:1976813342",
+  "tw:755663194",
+  "tw:67981076",
+  "tw:993039170",
+  "tw:1551648500",
+  "tw:2177676527",
+  "tw:918563392",
+  "tw:4154464376",
+  "tw:2750282683",
+  "tw:3235851247",
+  "tw:573193872",
+  "tw:4277463163",
+  "tw:1478895725",
+  "tw:4110370400",
+  "tw:3627586877",
+  "tw:3548734634",
+  "tw:1981132797",
+  "tw:3437925309",
+  "tw:2101682521",
+  "tw:1305666821",
+  "tw:2024652301",
+  "tw:3493712082",
+  "tw:3438260678",
+  "tw:3238025763",
+  "tw:239513382",
+  "tw:792651077",
+  "tw:4012867341",
+  "tw:3658739126",
+  "tw:337080511",
+  "tw:2692085809",
+  "tw:1189825495",
+  "tw:3806461178",
+  "tw:3110291641",
+  "tw:470198303",
+  "tw:3037773908",
+  "tw:1344775223",
+  "tw:3516829700",
+  "tw:3432577228",
+  "tw:2500288150",
+  "tw:2333702773",
+  "tw:840403816"
+ ],
+ "moment_windows": {
+  "v2934866208": [
+   [
+    41025.0,
+    41130.0
+   ],
+   [
+    40901.0,
+    41006.0
+   ]
+  ],
+  "v2935613960": [
+   [
+    14733.0,
+    14829.0
+   ],
+   [
+    25080.0,
+    25185.0
+   ],
+   [
+    25095.0,
+    25200.0
+   ]
+  ],
+  "clip1698893120": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "v2936683310": [
+   [
+    7479.0,
+    7584.0
+   ],
+   [
+    7542.5,
+    7652.0
+   ],
+   [
+    6493.0,
+    6598.0
+   ],
+   [
+    7206.0,
+    7311.0
+   ]
+  ],
+  "clip1749979550": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3584801750": [
+   [
+    0.0,
+    42.0
+   ]
+  ],
+  "clip2089300641": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3786463521": [
+   [
+    0.0,
+    25.0
+   ]
+  ],
+  "clip1956086793": [
+   [
+    0.0,
+    13.0
+   ]
+  ],
+  "clip692015840": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2937465519": [
+   [
+    5102.0,
+    5207.0
+   ]
+  ],
+  "clip2008626605": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip2018629699": [
+   [
+    0.0,
+    55.0
+   ]
+  ],
+  "clip4264715549": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3591111902": [
+   [
+    0.0,
+    22.0
+   ]
+  ],
+  "v2937813388": [
+   [
+    17.0,
+    124.0
+   ],
+   [
+    357.0,
+    477.0
+   ]
+  ],
+  "clip2818019548": [
+   [
+    0.0,
+    21.0
+   ]
+  ],
+  "clip2209093167": [
+   [
+    0.0,
+    44.0
+   ]
+  ],
+  "v2933798318": [
+   [
+    3061.0,
+    3157.0
+   ]
+  ],
+  "clip454744260": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip769059504": [
+   [
+    0.0,
+    22.0
+   ]
+  ],
+  "clip2392892739": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip923847244": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip4270603003": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2936874294": [
+   [
+    1995.5,
+    2107.0
+   ]
+  ],
+  "clip1584562585": [
+   [
+    0.0,
+    59.0
+   ]
+  ],
+  "clip1840700348": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip692784165": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2937998841": [
+   [
+    7316.5,
+    7431.0
+   ]
+  ],
+  "clip57765767": [
+   [
+    0.0,
+    20.0
+   ]
+  ],
+  "v2935679784": [
+   [
+    3611.0,
+    3716.0
+   ],
+   [
+    27084.0,
+    27179.0
+   ]
+  ],
+  "v2938831385": [
+   [
+    471.0,
+    591.0
+   ],
+   [
+    771.0,
+    891.0
+   ],
+   [
+    845.0,
+    965.0
+   ],
+   [
+    1454.0,
+    1574.0
+   ]
+  ],
+  "clip3947946236": [
+   [
+    0.0,
+    23.0
+   ]
+  ],
+  "clip2921346833": [
+   [
+    0.0,
+    27.0
+   ]
+  ],
+  "clip4123979898": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2537638811": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2900371300": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1973319648": [
+   [
+    0.0,
+    28.0
+   ]
+  ],
+  "clip1498770453": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2939638120": [
+   [
+    7160.0,
+    7268.0
+   ]
+  ],
+  "clip1949878792": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3363934047": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip2025833403": [
+   [
+    0.0,
+    49.0
+   ]
+  ],
+  "v2939504732": [
+   [
+    10790.5,
+    10890.0
+   ],
+   [
+    17370.0,
+    17480.0
+   ],
+   [
+    1635.0,
+    1740.0
+   ],
+   [
+    2497.5,
+    2603.0
+   ],
+   [
+    1746.0,
+    1851.0
+   ]
+  ],
+  "v2939983603": [
+   [
+    5451.5,
+    5551.0
+   ],
+   [
+    8334.0,
+    8446.0
+   ],
+   [
+    9522.0,
+    9616.0
+   ]
+  ],
+  "clip3215589290": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "v2939886474": [
+   [
+    1623.0,
+    1728.0
+   ]
+  ],
+  "clip2057153256": [
+   [
+    0.0,
+    11.0
+   ]
+  ],
+  "clip3595978082": [
+   [
+    0.0,
+    6.0
+   ]
+  ],
+  "clip4018990110": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1033686971": [
+   [
+    0.0,
+    16.0
+   ]
+  ],
+  "clip2274363492": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3970567269": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2939935182": [
+   [
+    1.0,
+    121.0
+   ]
+  ],
+  "clip1351369008": [
+   [
+    0.0,
+    15.0
+   ]
+  ],
+  "clip708100479": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip2624568366": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip645272416": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1221784031": [
+   [
+    0.0,
+    32.0
+   ]
+  ],
+  "clip1597929943": [
+   [
+    0.0,
+    24.0
+   ]
+  ],
+  "clip2686353722": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3792347180": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2513109174": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3171933161": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1041914207": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip4219761943": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3155843433": [
+   [
+    0.0,
+    37.0
+   ]
+  ],
+  "clip4185893835": [
+   [
+    0.0,
+    5.0
+   ]
+  ],
+  "clip1912352959": [
+   [
+    0.0,
+    5.0
+   ]
+  ],
+  "clip3426875813": [
+   [
+    0.0,
+    52.0
+   ]
+  ],
+  "clip3091534339": [
+   [
+    0.0,
+    10.0
+   ]
+  ],
+  "clip1806991454": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip644010587": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2941037224": [
+   [
+    11147.0,
+    11249.0
+   ]
+  ],
+  "clip1232079646": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2568300471": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3619094633": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip553483314": [
+   [
+    0.0,
+    25.0
+   ]
+  ],
+  "clip2606624539": [
+   [
+    0.0,
+    21.0
+   ]
+  ],
+  "clip2332830994": [
+   [
+    0.0,
+    23.0
+   ]
+  ],
+  "clip2748315716": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1097331935": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3955045023": [
+   [
+    0.0,
+    27.0
+   ]
+  ],
+  "clip2228902002": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1516777271": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip4123697618": [
+   [
+    0.0,
+    45.0
+   ]
+  ],
+  "clip2769605956": [
+   [
+    0.0,
+    33.0
+   ]
+  ],
+  "clip3041437235": [
+   [
+    0.0,
+    17.0
+   ]
+  ],
+  "clip169192966": [
+   [
+    0.0,
+    36.0
+   ]
+  ],
+  "v2941789896": [
+   [
+    1652.0,
+    1751.0
+   ],
+   [
+    4198.0,
+    4318.0
+   ],
+   [
+    2025.0,
+    2121.0
+   ],
+   [
+    889.5,
+    986.0
+   ]
+  ],
+  "clip2586079378": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip892816733": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2380634389": [
+   [
+    0.0,
+    47.0
+   ]
+  ],
+  "clip1118468176": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3270535068": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1963609653": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1266694100": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip357640507": [
+   [
+    0.0,
+    35.0
+   ]
+  ],
+  "clip2950475036": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip844180535": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3637864631": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2503826511": [
+   [
+    0.0,
+    58.0
+   ]
+  ],
+  "clip1419292857": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip836957428": [
+   [
+    0.0,
+    10.0
+   ]
+  ],
+  "clip3737904780": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1747662216": [
+   [
+    0.0,
+    59.0
+   ]
+  ],
+  "clip2121075704": [
+   [
+    0.0,
+    29.0
+   ]
+  ],
+  "v2942722041": [
+   [
+    8055.5,
+    8156.0
+   ],
+   [
+    2134.5,
+    2246.0
+   ],
+   [
+    217.0,
+    322.0
+   ],
+   [
+    293.0,
+    398.0
+   ]
+  ],
+  "clip3507676007": [
+   [
+    0.0,
+    12.0
+   ]
+  ],
+  "clip157162311": [
+   [
+    0.0,
+    41.0
+   ]
+  ],
+  "v2942754066": [
+   [
+    457.5,
+    568.0
+   ],
+   [
+    1562.0,
+    1682.0
+   ],
+   [
+    816.0,
+    930.0
+   ],
+   [
+    5980.0,
+    6085.0
+   ],
+   [
+    6037.0,
+    6157.0
+   ]
+  ],
+  "clip2371335336": [
+   [
+    0.0,
+    49.0
+   ]
+  ],
+  "clip1028199853": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3386396493": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1365991357": [
+   [
+    0.0,
+    29.0
+   ]
+  ],
+  "clip2095468300": [
+   [
+    0.0,
+    51.0
+   ]
+  ],
+  "clip846793586": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip2911496737": [
+   [
+    0.0,
+    27.0
+   ]
+  ],
+  "clip4283843643": [
+   [
+    0.0,
+    20.0
+   ]
+  ],
+  "clip2749843911": [
+   [
+    0.0,
+    10.0
+   ]
+  ],
+  "clip2851368240": [
+   [
+    0.0,
+    18.0
+   ]
+  ],
+  "v2943708948": [
+   [
+    935.5,
+    1028.0
+   ],
+   [
+    2376.0,
+    2496.0
+   ],
+   [
+    2529.0,
+    2649.0
+   ]
+  ],
+  "v2943681257": [
+   [
+    5189.5,
+    5291.0
+   ],
+   [
+    13743.0,
+    13846.0
+   ],
+   [
+    6005.0,
+    6110.0
+   ],
+   [
+    6492.5,
+    6610.0
+   ],
+   [
+    7270.5,
+    7374.0
+   ],
+   [
+    13841.0,
+    13959.0
+   ]
+  ],
+  "clip1429306369": [
+   [
+    0.0,
+    43.0
+   ]
+  ],
+  "clip87117517": [
+   [
+    0.0,
+    27.0
+   ]
+  ],
+  "clip3745337675": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1148126909": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2282949320": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1400010598": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip4188410420": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1482593620": [
+   [
+    0.0,
+    41.0
+   ]
+  ],
+  "v2944697080": [
+   [
+    12002.0,
+    12109.0
+   ],
+   [
+    3836.0,
+    3942.0
+   ],
+   [
+    18076.5,
+    18177.0
+   ],
+   [
+    13909.5,
+    14016.0
+   ],
+   [
+    11536.5,
+    11655.0
+   ],
+   [
+    22151.0,
+    22256.0
+   ],
+   [
+    21020.0,
+    21115.0
+   ]
+  ],
+  "clip2191856174": [
+   [
+    0.0,
+    32.0
+   ]
+  ],
+  "clip1117486310": [
+   [
+    0.0,
+    13.0
+   ]
+  ],
+  "clip1072907504": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip2227148961": [
+   [
+    0.0,
+    24.0
+   ]
+  ],
+  "clip1511337129": [
+   [
+    0.0,
+    48.0
+   ]
+  ],
+  "clip2438544663": [
+   [
+    0.0,
+    43.0
+   ]
+  ],
+  "clip4233950711": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3701540796": [
+   [
+    0.0,
+    37.0
+   ]
+  ],
+  "clip2206735258": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2368652231": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "v2945762113": [
+   [
+    1446.0,
+    1546.0
+   ],
+   [
+    5467.5,
+    5582.0
+   ],
+   [
+    1021.0,
+    1126.0
+   ],
+   [
+    5092.5,
+    5193.0
+   ]
+  ],
+  "clip2522446417": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3184632776": [
+   [
+    0.0,
+    26.0
+   ]
+  ],
+  "clip95455435": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3867464382": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3167696967": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2945635510": [
+   [
+    146.0,
+    266.0
+   ],
+   [
+    277.0,
+    397.0
+   ],
+   [
+    900.0,
+    1020.0
+   ]
+  ],
+  "v2946439768": [
+   [
+    659.0,
+    764.0
+   ],
+   [
+    15981.0,
+    16086.0
+   ]
+  ],
+  "clip3817042890": [
+   [
+    0.0,
+    40.0
+   ]
+  ],
+  "v2946556805": [
+   [
+    2077.0,
+    2182.0
+   ],
+   [
+    2962.5,
+    3077.0
+   ],
+   [
+    14035.0,
+    14136.0
+   ],
+   [
+    12400.0,
+    12505.0
+   ],
+   [
+    852.0,
+    957.0
+   ],
+   [
+    3380.5,
+    3488.0
+   ],
+   [
+    16312.0,
+    16417.0
+   ],
+   [
+    11138.5,
+    11241.0
+   ],
+   [
+    551.0,
+    656.0
+   ],
+   [
+    271.0,
+    391.0
+   ],
+   [
+    2510.0,
+    2615.0
+   ]
+  ],
+  "clip1505693390": [
+   [
+    0.0,
+    59.0
+   ]
+  ],
+  "clip3688254832": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3120901720": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip744321469": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip930318459": [
+   [
+    0.0,
+    45.0
+   ]
+  ],
+  "clip3666952068": [
+   [
+    0.0,
+    20.0
+   ]
+  ],
+  "clip4029728412": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2727149022": [
+   [
+    0.0,
+    42.0
+   ]
+  ],
+  "clip4160670045": [
+   [
+    0.0,
+    55.0
+   ]
+  ],
+  "clip2121124485": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1428541937": [
+   [
+    0.0,
+    21.0
+   ]
+  ],
+  "clip3862996530": [
+   [
+    0.0,
+    7.0
+   ]
+  ],
+  "clip2732388353": [
+   [
+    0.0,
+    45.0
+   ]
+  ],
+  "clip3626334826": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2094542375": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1514499228": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip629650479": [
+   [
+    0.0,
+    23.0
+   ]
+  ],
+  "clip598377145": [
+   [
+    0.0,
+    21.0
+   ]
+  ],
+  "clip1574720447": [
+   [
+    0.0,
+    41.0
+   ]
+  ],
+  "clip594995782": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3584890305": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3932477889": [
+   [
+    0.0,
+    52.0
+   ]
+  ],
+  "clip137734600": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2060531465": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1675175718": [
+   [
+    0.0,
+    42.0
+   ]
+  ],
+  "clip422741483": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip627754866": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip706812785": [
+   [
+    0.0,
+    58.0
+   ]
+  ],
+  "clip402095022": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3605394203": [
+   [
+    0.0,
+    15.0
+   ]
+  ],
+  "clip616715054": [
+   [
+    0.0,
+    42.0
+   ]
+  ],
+  "v2946477868": [
+   [
+    416.0,
+    496.0
+   ],
+   [
+    201.5,
+    321.0
+   ]
+  ],
+  "clip2704879127": [
+   [
+    0.0,
+    11.0
+   ]
+  ],
+  "clip3275880815": [
+   [
+    0.0,
+    17.0
+   ]
+  ],
+  "clip3814278022": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip4133509506": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1996458811": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1228041484": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip851045417": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3951608601": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2935549122": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1451165954": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip2741367859": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3191462010": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip217053447": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3191482137": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2768673029": [
+   [
+    0.0,
+    42.0
+   ]
+  ],
+  "clip2360928690": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip706839386": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3426906601": [
+   [
+    0.0,
+    9.0
+   ]
+  ],
+  "clip5676161": [
+   [
+    0.0,
+    26.0
+   ]
+  ],
+  "clip84959902": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1436928704": [
+   [
+    0.0,
+    19.0
+   ]
+  ],
+  "clip103829609": [
+   [
+    0.0,
+    15.0
+   ]
+  ],
+  "clip2180979075": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3717743825": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip105448474": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1025766247": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip962300518": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3641842172": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2957496535": [
+   [
+    0.0,
+    41.0
+   ]
+  ],
+  "clip3141466758": [
+   [
+    0.0,
+    51.0
+   ]
+  ],
+  "clip1794257704": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip281826853": [
+   [
+    0.0,
+    14.0
+   ]
+  ],
+  "clip2341708327": [
+   [
+    0.0,
+    45.0
+   ]
+  ],
+  "clip3775056457": [
+   [
+    0.0,
+    59.0
+   ]
+  ],
+  "clip276814061": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip2776138656": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1396308329": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2947333708": [
+   [
+    7840.0,
+    7960.0
+   ],
+   [
+    7914.0,
+    8034.0
+   ],
+   [
+    431.0,
+    551.0
+   ],
+   [
+    8050.0,
+    8160.0
+   ]
+  ],
+  "v2947446390": [
+   [
+    6089.0,
+    6209.0
+   ],
+   [
+    614.0,
+    719.0
+   ],
+   [
+    4101.0,
+    4204.0
+   ]
+  ],
+  "clip1309123044": [
+   [
+    0.0,
+    41.0
+   ]
+  ],
+  "clip1008083512": [
+   [
+    0.0,
+    39.0
+   ]
+  ],
+  "clip3697467421": [
+   [
+    0.0,
+    49.0
+   ]
+  ],
+  "clip1244387056": [
+   [
+    0.0,
+    51.0
+   ]
+  ],
+  "clip2879841150": [
+   [
+    0.0,
+    13.0
+   ]
+  ],
+  "clip1463843535": [
+   [
+    0.0,
+    38.0
+   ]
+  ],
+  "v2947662625": [
+   [
+    0.0,
+    63.0
+   ]
+  ],
+  "clip865345064": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "v2948245361": [
+   [
+    4737.0,
+    4842.0
+   ]
+  ],
+  "clip1299034380": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3375676823": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2200610318": [
+   [
+    0.0,
+    42.0
+   ]
+  ],
+  "v2948439384": [
+   [
+    111.0,
+    231.0
+   ]
+  ],
+  "clip3441508812": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip568798077": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1987112764": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip886793580": [
+   [
+    0.0,
+    6.0
+   ]
+  ],
+  "clip2671183125": [
+   [
+    0.0,
+    26.0
+   ]
+  ],
+  "clip496722596": [
+   [
+    0.0,
+    41.0
+   ]
+  ],
+  "clip4293390860": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2080029234": [
+   [
+    0.0,
+    15.0
+   ]
+  ],
+  "clip2767721986": [
+   [
+    0.0,
+    5.0
+   ]
+  ],
+  "v2948675739": [
+   [
+    3689.0,
+    3791.0
+   ]
+  ],
+  "clip1729613564": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1580180115": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3613349431": [
+   [
+    0.0,
+    35.0
+   ]
+  ],
+  "clip1872670874": [
+   [
+    0.0,
+    28.0
+   ]
+  ],
+  "clip3492581410": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3295710884": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1255170660": [
+   [
+    0.0,
+    46.0
+   ]
+  ],
+  "clip37969986": [
+   [
+    0.0,
+    33.0
+   ]
+  ],
+  "v2949268813": [
+   [
+    772.5,
+    876.0
+   ]
+  ],
+  "clip1984837503": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "v2949545691": [
+   [
+    928.0,
+    1037.0
+   ],
+   [
+    2059.0,
+    2173.0
+   ],
+   [
+    2169.5,
+    2281.0
+   ]
+  ],
+  "clip2005206431": [
+   [
+    0.0,
+    46.0
+   ]
+  ],
+  "clip1860661772": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3181524209": [
+   [
+    0.0,
+    41.0
+   ]
+  ],
+  "clip2889047039": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip4074914080": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3383837109": [
+   [
+    0.0,
+    52.0
+   ]
+  ],
+  "clip1794912482": [
+   [
+    0.0,
+    10.0
+   ]
+  ],
+  "clip2268714163": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip2931230630": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip4051745922": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2949876699": [
+   [
+    15414.0,
+    15513.0
+   ]
+  ],
+  "clip3765976832": [
+   [
+    0.0,
+    48.0
+   ]
+  ],
+  "clip1852857762": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2950170688": [
+   [
+    13553.0,
+    13673.0
+   ]
+  ],
+  "clip861330675": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2178357871": [
+   [
+    0.0,
+    49.0
+   ]
+  ],
+  "clip1541262260": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip196961286": [
+   [
+    0.0,
+    34.0
+   ]
+  ],
+  "clip2574212138": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2229257485": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "v2950148853": [
+   [
+    2824.0,
+    2944.0
+   ],
+   [
+    996.0,
+    1101.0
+   ],
+   [
+    3904.0,
+    4009.0
+   ]
+  ],
+  "clip2440209428": [
+   [
+    0.0,
+    21.0
+   ]
+  ],
+  "clip3578266106": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip293620771": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3709677886": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3739333007": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip939121346": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1204678555": [
+   [
+    0.0,
+    17.0
+   ]
+  ],
+  "clip3756898449": [
+   [
+    0.0,
+    16.0
+   ]
+  ],
+  "clip532437508": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip576584322": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip4181106509": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip2832153335": [
+   [
+    0.0,
+    15.0
+   ]
+  ],
+  "clip2485427882": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip276001346": [
+   [
+    0.0,
+    19.0
+   ]
+  ],
+  "clip36968922": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip2565054738": [
+   [
+    0.0,
+    51.0
+   ]
+  ],
+  "clip2611696225": [
+   [
+    0.0,
+    10.0
+   ]
+  ],
+  "v2951707494": [
+   [
+    1996.5,
+    2095.0
+   ]
+  ],
+  "clip935969942": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip467433889": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3936169259": [
+   [
+    0.0,
+    38.0
+   ]
+  ],
+  "clip2161615147": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3793371416": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1388551426": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2952629697": [
+   [
+    396.0,
+    501.0
+   ],
+   [
+    605.0,
+    710.0
+   ],
+   [
+    1041.0,
+    1147.0
+   ]
+  ],
+  "clip3581651006": [
+   [
+    0.0,
+    29.0
+   ]
+  ],
+  "v2952351504": [
+   [
+    1582.0,
+    1702.0
+   ],
+   [
+    4337.0,
+    4442.0
+   ],
+   [
+    598.0,
+    703.0
+   ],
+   [
+    1497.0,
+    1602.0
+   ],
+   [
+    12724.0,
+    12844.0
+   ]
+  ],
+  "v2952485563": [
+   [
+    1029.0,
+    1134.0
+   ],
+   [
+    958.0,
+    1063.0
+   ],
+   [
+    631.5,
+    751.0
+   ],
+   [
+    1524.5,
+    1644.0
+   ]
+  ],
+  "clip773766260": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2377225276": [
+   [
+    0.0,
+    59.0
+   ]
+  ],
+  "clip3535894408": [
+   [
+    0.0,
+    36.0
+   ]
+  ],
+  "clip3079958896": [
+   [
+    0.0,
+    39.0
+   ]
+  ],
+  "v2953404643": [
+   [
+    3141.0,
+    3246.0
+   ],
+   [
+    3482.0,
+    3578.0
+   ]
+  ],
+  "clip4260079300": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2953135566": [
+   [
+    19015.5,
+    19116.0
+   ],
+   [
+    734.5,
+    842.0
+   ],
+   [
+    19319.5,
+    19417.0
+   ],
+   [
+    5075.0,
+    5180.0
+   ],
+   [
+    19550.0,
+    19655.0
+   ]
+  ],
+  "v2953249371": [
+   [
+    391.0,
+    497.0
+   ]
+  ],
+  "clip3985026658": [
+   [
+    0.0,
+    5.0
+   ]
+  ],
+  "clip1230335998": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip801544029": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip355618626": [
+   [
+    0.0,
+    40.0
+   ]
+  ],
+  "clip2862530000": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1041654038": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2877164216": [
+   [
+    0.0,
+    5.0
+   ]
+  ],
+  "clip3714267819": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2954406906": [
+   [
+    1307.0,
+    1412.0
+   ]
+  ],
+  "v2954217358": [
+   [
+    25573.0,
+    25689.0
+   ]
+  ],
+  "v2957078609": [
+   [
+    0.0,
+    73.0
+   ],
+   [
+    4435.5,
+    4535.0
+   ],
+   [
+    7173.0,
+    7278.0
+   ]
+  ],
+  "clip405391751": [
+   [
+    0.0,
+    13.0
+   ]
+  ],
+  "clip2705355537": [
+   [
+    0.0,
+    43.0
+   ]
+  ],
+  "clip3653674379": [
+   [
+    0.0,
+    31.0
+   ]
+  ],
+  "clip692446220": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "v2958185384": [
+   [
+    1624.0,
+    1744.0
+   ]
+  ],
+  "clip1525975261": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3718540870": [
+   [
+    0.0,
+    29.0
+   ]
+  ],
+  "clip36693781": [
+   [
+    0.0,
+    39.0
+   ]
+  ],
+  "clip1869842330": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip857834102": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3894003725": [
+   [
+    0.0,
+    42.0
+   ]
+  ],
+  "clip3731829409": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2327190376": [
+   [
+    0.0,
+    22.0
+   ]
+  ],
+  "clip2872586537": [
+   [
+    0.0,
+    29.0
+   ]
+  ],
+  "clip2693682602": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip3237748457": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip1078068158": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2959980078": [
+   [
+    1435.0,
+    1540.0
+   ],
+   [
+    552.5,
+    657.0
+   ],
+   [
+    16412.5,
+    16532.0
+   ],
+   [
+    1143.5,
+    1248.0
+   ],
+   [
+    1040.0,
+    1155.0
+   ],
+   [
+    12870.0,
+    12982.0
+   ]
+  ],
+  "clip4156862226": [
+   [
+    0.0,
+    29.0
+   ]
+  ],
+  "clip2897244284": [
+   [
+    0.0,
+    48.0
+   ]
+  ],
+  "clip1045309923": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip319132716": [
+   [
+    0.0,
+    45.0
+   ]
+  ],
+  "clip3443238362": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip45728521": [
+   [
+    0.0,
+    51.0
+   ]
+  ],
+  "clip211722446": [
+   [
+    0.0,
+    29.0
+   ]
+  ],
+  "clip1152695277": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2223975384": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "v2962301983": [
+   [
+    267.0,
+    372.0
+   ],
+   [
+    1991.0,
+    2089.0
+   ],
+   [
+    6614.5,
+    6716.0
+   ],
+   [
+    5999.5,
+    6104.0
+   ],
+   [
+    2262.0,
+    2361.0
+   ],
+   [
+    4189.0,
+    4294.0
+   ],
+   [
+    10268.0,
+    10373.0
+   ]
+  ],
+  "v2963591977": [
+   [
+    9724.5,
+    9826.0
+   ],
+   [
+    9866.0,
+    9961.0
+   ],
+   [
+    1510.5,
+    1630.0
+   ]
+  ],
+  "v2963722820": [
+   [
+    937.0,
+    1039.0
+   ]
+  ],
+  "clip2750282683": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip3235851247": [
+   [
+    0.0,
+    37.0
+   ]
+  ],
+  "clip573193872": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "v2964358650": [
+   [
+    6901.0,
+    7006.0
+   ],
+   [
+    6752.0,
+    6860.0
+   ],
+   [
+    6982.5,
+    7087.0
+   ]
+  ],
+  "v2965099067": [
+   [
+    14494.5,
+    14590.0
+   ]
+  ],
+  "clip3548734634": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "v2966107028": [
+   [
+    9094.0,
+    9199.0
+   ],
+   [
+    5246.0,
+    5355.0
+   ],
+   [
+    19213.5,
+    19321.0
+   ]
+  ],
+  "v2967135881": [
+   [
+    5139.0,
+    5259.0
+   ],
+   [
+    6057.5,
+    6163.0
+   ],
+   [
+    9417.5,
+    9523.0
+   ],
+   [
+    4230.0,
+    4346.0
+   ]
+  ],
+  "v2967878539": [
+   [
+    585.0,
+    690.0
+   ],
+   [
+    2396.5,
+    2501.0
+   ],
+   [
+    8065.0,
+    8170.0
+   ],
+   [
+    19394.0,
+    19467.0
+   ]
+  ],
+  "v2967962797": [
+   [
+    797.5,
+    909.0
+   ]
+  ],
+  "clip337080511": [
+   [
+    0.0,
+    59.0
+   ]
+  ],
+  "clip2692085809": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1189825495": [
+   [
+    0.0,
+    29.0
+   ]
+  ],
+  "clip3806461178": [
+   [
+    0.0,
+    57.0
+   ]
+  ],
+  "clip3110291641": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip470198303": [
+   [
+    0.0,
+    5.0
+   ]
+  ],
+  "clip3037773908": [
+   [
+    0.0,
+    60.0
+   ]
+  ],
+  "clip1344775223": [
+   [
+    0.0,
+    59.0
+   ]
+  ],
+  "clip3516829700": [
+   [
+    0.0,
+    25.0
+   ]
+  ],
+  "clip3432577228": [
+   [
+    0.0,
+    30.0
+   ]
+  ],
+  "clip2500288150": [
+   [
+    0.0,
+    57.0
+   ]
+  ],
+  "clip2333702773": [
+   [
+    0.0,
+    29.0
+   ]
+  ],
+  "clip840403816": [
+   [
+    0.0,
+    30.0
+   ]
+  ]
+ },
+ "clean_parts": {
+  "01a29059-c908-72f1-b84a-782c73525fce": [],
+  "01a29542-1268-784b-9c30-ab706d26fc55": []
+ }
 }
