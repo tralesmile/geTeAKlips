@@ -527,12 +527,12 @@ reality:
     - https://www.tiktok.com/@pinkove.zvezde        # Pinkove Zvezde
     # @zvezdegrandaofficial blocks downloads (tested 19 Dec)
     - https://www.tiktok.com/@zvezdegrande1         # Zvezde Granda fan page
-    # 29 Dec (owner: "find new fan pages"): hashtag feeds = many fan pages at once; each clip credits its uploader
-    - https://www.tiktok.com/tag/elita10
-    - https://www.tiktok.com/tag/elita
-    - https://www.tiktok.com/tag/zadruga
-    - https://www.tiktok.com/tag/pinkovezvezde
-    - https://www.tiktok.com/tag/zvezdegranda
+    # 29 Dec (owner: "find new fan pages"; hashtag feeds failed in yt-dlp, so these 5 Elita 10 clip pages)
+    - https://www.tiktok.com/@elita_klipovi         # Elita 10 clips
+    - https://www.tiktok.com/@republika.rijaliti    # Elita 10 moments, daily
+    - https://www.tiktok.com/@elita10_uzivo         # Elita 10 live clips
+    - https://www.tiktok.com/@zadrugari9            # Zadruga uživo clips
+    - https://www.tiktok.com/@light..or..dark       # Elita fan page
 
 # Create page (Clip Studio → Create, clipper/create.py): the owner makes single videos together with the AI.
 # Nothing here posts by itself: only what he taps Post or Schedule on goes out.

@@ -69,8 +69,7 @@ def candidates(rc):
             why["ok"] += 1
             out.append({"id": str(e.get("id")), "url": e.get("url") or e.get("webpage_url"), "views": views,
                         "age_h": age_h, "dur": dur, "title": (e.get("title") or "")[:300],
-                        # hashtag feeds (tiktok.com/tag/...) hold many pages: credit the real uploader
-                        "source": (e.get("uploader") or e.get("channel") or handle) if "/tag/" in src else handle,
+                        "source": handle,
                         "score": views / math.pow(age_h + 2, 0.8)})
         print(f"[reality] @{handle}: {len(entries)} videos, {why}")
     return sorted(out, key=lambda c: -c["score"])

@@ -747,6 +747,6 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   Baka Prase had run out of clips because most of his stream time is casino.
 - 29 Dec: Claude daily budget (owner): `llm._claude` stops for the day after `llm.claude_daily_usd` ($0.50) and the
   bot waits for Gemini / Groq; spend per day in `state/claude_usage.json`, shown in the twice-daily report.
-- 29 Dec (owner): reality gets 5 TikTok hashtag feeds as sources (#elita10 #elita #zadruga #pinkovezvezde
-  #zvezdegranda; credit = each video's uploader) because its 6 fan pages were used up; @carczarr (balkan2) times
+- 29 Dec (owner): reality gets 5 new TikTok fan pages (@elita_klipovi @republika.rijaliti @elita10_uzivo
+  @zadrugari9 @light..or..dark; hashtag feeds were tried first but yt-dlp can't read them) because its 6 fan pages were used up; @carczarr (balkan2) times
   14:07 16:07 21:07 (15:07 + 16:07 were too close for the 75-min rule, so 16:07 never posted).
