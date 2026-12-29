@@ -1,5 +1,5 @@
 {
- "updated": 1798542690,
+ "updated": 1798546631,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -737,35 +737,6 @@
    }
   },
   {
-   "name": "20261229103118_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103118_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103118_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
-   "made_at": 1798540439,
-   "hook": "Zile poludeo zbog datuma vajpa",
-   "title": "Zile pobesneo tokom rasprave o Rust vajpu",
-   "caption": "Zile se posvađao sa saigračima oko datuma novog vajpa u Rustu i potpuno poludeo. Kad vi krećete novi vajp?",
-   "layout": "split",
-   "duration": null,
-   "said": "Pa, znači si ti da ću vajpovati kući i igrati Vajp, Buraz. Kako 31. vajp šta pričaš ti? Jesi ti, dečko, retardiran, ja kažem u subotu. Ne, ti, mi pričamo za Rust, izvini, želim, mi pričamo za Rustov game. Kako si utripovao, sam si rekao da je vajp, Buraz tamo nekog posle. Sve nam je otišlo.",
-   "check": {
-    "ai": true,
-    "fixed": 11,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "bledjeti → vajpovati",
-     "Vibe, → Vajp",
-     "Vibe → vajp",
-     "Esi → Jesi",
-     "rasti, → Rust",
-     "zvini, → izvini"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229103118_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103118_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.jpg",
@@ -833,6 +804,50 @@
    "duration": null,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261229114056_00_kaicenat_clip2315284938_0.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229114056_00_kaicenat_clip2315284938_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229114056_00_kaicenat_clip2315284938_0.mp4",
+   "made_at": 1798545229,
+   "hook": "Kai Cenat did NOT expect this gift",
+   "title": "Kai Cenat Reacts to the Most Creative Gift Ever",
+   "caption": "Kai Cenat thought he received the most creative gift ever until the surprise went off. How would you react?",
+   "layout": "gameplay",
+   "duration": null,
+   "said": "This. This has to be one of the most creative gifts I have ever, ever seen, bro. This is fire, gang. Look at it. That's tough. What the fuck?",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+   "made_at": 1798546366,
+   "hook": "Kako Marko Jack peva ovu pesmu?",
+   "title": "Marko Jack zapevao za Baka Praseta i devojku",
+   "caption": "Baka Prase u neverici sluša Marka Jacka kako peva emotivnu pesmu za Josipu. Kako vam zvuči ovo izvođenje?",
+   "layout": "irl",
+   "duration": null,
+   "said": "usne te, sne ne budi, ne zaboravi. Ime moje kada krene da, da te ljubi, klas je moje, ne spavaj. Njega ljubi, mene uspavaj.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
   }
  ]
 }

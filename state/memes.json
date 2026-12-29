@@ -3165,5 +3165,39 @@
   "direct": null,
   "likes": 3,
   "views": 320
+ },
+ {
+  "format": "chat",
+  "topic": "porodična plata i slava",
+  "label": "PORODICA",
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Devojke, plata je ušla! Šta prvo radimo?"
+   },
+   {
+    "from": "Ćale",
+    "text": "Prvo proverimo da li je struja još uvek uključena, da ne bi pečenje zagorelo."
+   },
+   {
+    "from": "Baba",
+    "text": "Ja ću sakriti sve pare ispod dušeka, da Deda ne vidi da smo kupili novi TV."
+   },
+   {
+    "from": "Ja",
+    "text": "Ajde, da odmah pravimo štrudlu za slavu, a onda sve to pojedemo uz rakiju."
+   },
+   {
+    "from": "Komšinica",
+    "text": "Čujem da ste vi jedini koji još uvek plaćaju vodu po sat, ja sam već prebacila na bunar!"
+   }
+  ],
+  "caption": "Kad plata stigne, porodica već planira kako da je „rasporedi“. Kako vi obično trošite prvi novac? 🤔",
+  "comment": "Koja je vaša najčudnija tradicija kad primite platu? 🅰️ Štrudla 🅱️ Rakija 🅾️ Komšija",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798546532,
+  "request_id": "bd31a53737a542e1840a43e3fb414bcc",
+  "direct": null
  }
 ]
