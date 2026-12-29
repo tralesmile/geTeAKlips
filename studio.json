@@ -45,6 +45,9 @@
   "streamers": {
     "ljatif": {
       "queue_target": 3
+    },
+    "kaicenat": {
+      "queue_target": 6
     }
   },
   "agents": {

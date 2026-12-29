@@ -618,11 +618,21 @@
     "kai"
    ]
   },
-  "status": "pending",
+  "status": "applied",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Kai YT generates 35% of 7d views (72k/206k); raising queue target to 6 is well supported."
+  },
+  "undo": null,
+  "done_at": 1798556179,
+  "outcome": {
+   "state": "measuring",
+   "metric": "views",
+   "on": [
+    "kaicenat"
+   ],
+   "until": 1799247379
   }
  },
  {
@@ -639,12 +649,13 @@
     "kai"
    ]
   },
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Valid proposal to add a 3rd Kai YouTube slot at 19:07 once queue target is met."
-  }
+  },
+  "done_at": 1798556179
  },
  {
   "id": "cla4427348870",
@@ -660,12 +671,13 @@
     "yugo_reality"
    ]
   },
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Reality YouTube posts 3x/day with 5 clips left; raising target to 8 keeps queue safe."
-  }
+  },
+  "done_at": 1798556179
  },
  {
   "id": "cla4427350890",

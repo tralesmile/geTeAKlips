@@ -61,14 +61,14 @@
    "last_ok": 1798535763
   },
   "worker": {
-   "runs": 25,
+   "runs": 26,
    "state": "done",
    "task": "Apply what the owner approved.",
    "job": "apply",
    "started_at": 1798556171,
-   "finished_at": 1798539091,
-   "last_ok": 1798539091,
-   "summary": "nothing new approved · 5 waiting for your OK"
+   "finished_at": 1798556179,
+   "last_ok": 1798556179,
+   "summary": "applied 1: Kai Cenat: keep 6 clips ready instead of 3 · 0 waiting for your OK"
   },
   "claude_strategist": {
    "runs": 2,
@@ -109,8 +109,8 @@
    "summary": "checked 0 suggestion(s) and 5 idea(s): 0 passed, 0 blocked, 1 idea(s) removed"
   }
  },
- "current": "worker",
- "updated": 1798556171,
+ "current": null,
+ "updated": 1798556179,
  "done_today": {
   "2026-12-29": [
    "analyst/analyze",

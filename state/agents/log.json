@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797858301,
-  "agent": "reporter",
-  "kind": "start",
-  "text": "weekly: Write last week's report."
- },
- {
   "at": 1797858311,
   "agent": "reporter",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
+ },
+ {
+  "at": 1798556180,
+  "agent": "worker",
+  "kind": "done",
+  "text": "applied 1: Kai Cenat: keep 6 clips ready instead of 3 · 0 waiting for your OK"
  }
 ]
