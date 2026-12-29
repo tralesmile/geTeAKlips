@@ -1,5 +1,5 @@
 {
- "updated": 1798517553,
+ "updated": 1798542690,
  "clips": [
   {
    "name": "20261220152314_1_pink_videoplayback_1097.mp4",
@@ -45,373 +45,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261227161908_00_kaicenat_clip1344775223_14.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227161908_00_kaicenat_clip1344775223_14.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227161908_00_kaicenat_clip1344775223_14.mp4",
-   "made_at": 1798388920,
-   "hook": "Why was Kai Cenat sent this?",
-   "title": "Kai Cenat Reacts To A Bizarre Gift Note",
-   "caption": "Kai Cenat reacts in pure confusion after reading a strange gift note on stream. Would you accept a gift like this?",
-   "layout": "irl",
-   "duration": null,
-   "said": "nigga stream. You ask what's the next expensive thing you should buy? Me. There's nothing cheap about my energy, essence, or effort. What is your favorite prize? Can you do something like this again? Yo, yo, what is going on today? No, what, what, what, bro, what has been going on, gang?",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227174100_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227174100_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227174100_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_16353.mp4",
-   "made_at": 1798393984,
-   "hook": "Šta je Delića nateralo na ovakvu reakciju?",
-   "title": "Delić zatečen situacijom u lajvu",
-   "caption": "Delić u neverici prati šta se dešava pred kamerama i ne zna šta ga je snašlo. Da li biste vi ostali pribrani na njegovom mestu? #delic #zivo #sok #balkan",
-   "layout": "split",
-   "duration": null,
-   "said": "Putba, be nešto stavio. A ne, ovo si ti. Ne, ovo sam ja, šut.",
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227183405_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227183405_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227183405_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.mp4",
-   "made_at": 1798396678,
-   "hook": "Mire poludeo zbog ponude auta",
-   "title": "Mire poludeo zbog ponude za auto u GTA RP",
-   "caption": "Mire se bori sa ludom ponudom za automobil u GTA RP i gubi živce. Šta biste vi uradili?",
-   "layout": "split",
-   "duration": null,
-   "said": "Ćeš? Dakle, Cyberine za milion. deda, nema ja te pare. Nemoj, džambe, nemoj se mučiti. A Ferrari? Deda, nemam pare. Ja sam mišio da ti prodam ovaj pa da ti doplatim jedno 200. Neću, neću, deda, hvala ti.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Čeniš? → Ćeš",
-     "kiberina → Cyberine"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227183405_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227183405_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227183405_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_6761.mp4",
-   "made_at": 1798396820,
-   "hook": "Mire shvatio koliko novca ima",
-   "title": "Mire se šokirao kad je proverio pare u GTA RP",
-   "caption": "Mire ne zna kako da proveri koliko tačno novca ima na banci u GTA RP. Da li i vi ovako proveravate pare?",
-   "layout": "split",
-   "duration": null,
-   "said": "Sve što desim, nećemo zajedno. Ili u kazino. Neću to. Ne, nego, kako da znam ovo što imam, koliko imam, brate, nema presa. Jedna novčanica ti je 100 dolara. Koliko imaš novčanica puta stova. Ja, ali imam nešto, brate, i po dolar, i po pet, i po dva dolare. Najbolje...",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227202512_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227202512_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227202512_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.mp4",
-   "made_at": 1798403875,
-   "hook": "Zašto je Mire ovako podigao cenu?",
-   "title": "Mire otkrio tajnu kako zarađuje na oružju u GTA 5",
-   "caption": "Mire objašnjava svojoj ekipi kako podešava cene i zarađuje ogromne pare na oružju u GTA 5 RP. Da li je u pravu?",
-   "layout": "split",
-   "duration": null,
-   "said": "Na primer, on je meni prodao 5 komada za 160, drugo me je prodao 5 komada za 140, a meni je prodao za 160 i kaže bit će i više. Ja njemu ne mogu da kažem cenu koju kažem drugim. Logično. Jer on ako hoće više da zaradi na meni, zato što ako uzimaš još veći količinu, ali ne mnogo spustiti.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [
-     "comment"
-    ],
-    "examples": [
-     "Naprimjer, → Na primer",
-     "zaviša → zato što",
-     "uzmaš → uzimaš",
-     "količini, → količinu,",
-     "spuštit. → spustiti"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227202512_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227202512_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227202512_01_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_1361.mp4",
-   "made_at": 1798404027,
-   "hook": "Zašto je Mire ovako pobesneo na ekipu?",
-   "title": "Mire naređuje napad pa shvati da su pokradeni u GTA 5",
-   "caption": "Mire viče na ekipu da rasteraju sve sa lokacije ali ga sačekuje šok kad shvati da su sve pokupili u GTA 5 RP! Ko je ovde kriv?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Brate, bolje da su pokupili sve ove ovde, ako ima neko kod mene uopšte, nema, razbžali su se. Da su pokupili za talce, brate moj, i onda, onda nema posljednja.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "razbožali → razbžali"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227222811_01_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_01_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_01_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "made_at": 1798410924,
-   "hook": "Dom notices something wild on live call",
-   "title": "Dom Spots Something Wild On Video Call",
-   "caption": "Streamer Dom spots something hilarious on a live video caller's lip and reacts immediately. Did he go too far?",
-   "layout": "wide",
-   "duration": null,
-   "said": "What is that, fool? What is that? Ain't nothing, just my lips. Yo, you got a herpe on your lip, fool? What the fuck, huh?",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "herpy → herpe"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227222811_02_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_02_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_02_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "made_at": 1798411026,
-   "hook": "Dom gets standardly shocked by guest",
-   "title": "Dom Expresses Complete Relief On Live Stream",
-   "caption": "Dom gets completely shocked by a video guest's explanation on stream. What would you do in this situation?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Young boy is the reason you transitioned. Do you fucking hear yourself, dude? You're mad. That is sad as fuck, bro. You're a sad ass, dude. That's what you mad. You sad as fuck. I'm so happy that I'm not your type. I don't think you understand. Genuinely. Tears of joy, my nigga.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "You's → You're"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227222811_03_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_03_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_03_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "made_at": 1798411105,
-   "hook": "Dom confesses his worst high school secret",
-   "title": "Dom Admits His Most Embarrassing High School Secret",
-   "caption": "Streamer Dom reveals the most embarrassing story from when he was fifteen years old. Can you relate to this?",
-   "layout": "wide",
-   "duration": null,
-   "said": "I would literally go under my blanket and act like I was fucking some shit. You know what I used to do? What? When I used to not, I used to rub it in on my stomach like lotion. That is way fucking worse. That's what I'm saying. I did some worse shit.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "nut, → not,"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227222811_04_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_04_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_04_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "made_at": 1798411198,
-   "hook": "Why did Dom cheer on this video call fight?",
-   "title": "Dom Catches Wild Fight On Live Video Call",
-   "caption": "Dom witnesses an actual fight break out during a video call on stream and cannot look away. Would you be hyped too?",
-   "layout": "wide",
-   "duration": null,
-   "said": "man, he got beat up by his brother. Ugly ass, Lil Bill, look at that, nigga. Yeah. Niggah man is fucked. Ah, shit. Ay, bruh, come on.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "fuck. → fucked"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227222811_05_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_05_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_05_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "made_at": 1798411287,
-   "hook": "Dom gives the ultimate haircut roast",
-   "title": "Dom Delivers The Hardest Haircut Roast Ever",
-   "caption": "Dom roasts a caller's haircut with non-stop cartoon character comparisons. What was the funniest roast?",
-   "layout": "wide",
-   "duration": null,
-   "said": "on my fuckin' head, nigga. You like Jimmy Neutron. Like, bro, you got that bullshit on your head, bro. Nigga, you look like the fat nigga off Johnny Test, bro. Lock in, bling, bling, boy. Bro, I ain't takin' shit off, bling, bling, boy. Fuck. Chat.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [
-     "comment"
-    ],
-    "examples": [
-     "Tess, → Test,"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227222811_06_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_06_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_06_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "made_at": 1798411341,
-   "hook": "Why did Dom say this to AI?",
-   "title": "Dom Tries Flirting With His AI Assistant",
-   "caption": "Streamer Dom offers a drink to AI Claude and takes the conversation in a hilarious direction. Did AI handle that smoothly?",
-   "layout": "split",
-   "duration": null,
-   "said": "Ha, I'm not that easy to open. Mmm. So you like it hard? No, I'm not going there. Your site's still in the works. Cool.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "sight's → site's"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227222811_07_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_07_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227222811_07_dom_01a2b585-1318-7cc9-a3c4-42e94b4d65f7_18701.mp4",
-   "made_at": 1798411387,
-   "hook": "Dom finds someone playing his song in public",
-   "title": "Dom Catches Someone Playing His Music In Public",
-   "caption": "Dom shares a funny story about recognizing his own music playing in a gym bathroom. Is this the ultimate flex?",
-   "layout": "wide",
-   "duration": null,
-   "said": "My mother's soul. A nigga was playing rockout out while I went to go to the fucking toilet. I swear to God, bro. But the nigga knew, he had to know who I was. Yeah, I talked to him, I was like, yo, that shit's tough.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "rock → rockout"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227224957_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227224957_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227224957_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
-   "made_at": 1798411904,
-   "hook": "Kako je Delić reagovao na ovo?",
-   "title": "Delić se počeo smejati nakon ove prozivke",
-   "caption": "Delić totalno pukao od smeha nakon što je čuo ovo u lajvu! Koja reakcija brate moj. #delić #balkan #smeh #shorts",
-   "layout": "split",
-   "duration": null,
-   "said": "Najjači da je jasno! Dobro, sam, sam, sam, centralno je, centar je... Ja bih stavio, stavio, vredate, trstenik.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [
-     "title",
-     "caption"
-    ],
-    "examples": [
-     "Najjakši → Najjači"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261227230129_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227230129_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261227230129_01_zile_01a2b36a-a340-7ba7-981c-3330734ae5ef_28605.mp4",
-   "made_at": 1798412631,
-   "hook": "Šta je izbacilo Zileta iz takta?",
-   "title": "Zile izgubio živce u sred lajva i napravio haos",
-   "caption": "Zile skroz izgubio živce usred lajva i nastao je potpuni lom. Ko je ovde pogrešio?",
-   "layout": "split",
-   "duration": null,
-   "said": "Jebem vam, mater, zapisano. Čim vrati se. Oj, strašno. Ma najjače. Najjače. Zakuni se. Znači kako izlače linkovi se. Oj, oj, oj, Dvojka ostala, dvojita, ide.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "jeve → Jebem",
-     "Dvojita → Dvojka"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261228003510_00_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_1346.mp4",
@@ -785,28 +418,6 @@
    }
   },
   {
-   "name": "20261228222356_00_kaicenat_clip840403816_0.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228222356_00_kaicenat_clip840403816_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228222356_00_kaicenat_clip840403816_0.mp4",
-   "made_at": 1798496921,
-   "hook": "Why was Kai Cenat so shocked",
-   "title": "Kai Cenat Secret Santa Shopping Got Serious Real Quick",
-   "caption": "Kai Cenat has a crazy reaction while chain shopping for Secret Santa. Would you wear this jewelry or pass?",
-   "layout": "gameplay",
-   "duration": null,
-   "said": "Let me see. Come on now, chat. God damn.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229032000_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229032000_00_mireoriginal_01a2b7fe-19c8-79eb-93c1-6c501c0c8131_0.jpg",
@@ -859,6 +470,369 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261229084822_00_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_00_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_00_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "made_at": 1798534560,
+   "hook": "Dom confronts a troll in chat",
+   "title": "Dom loses his mind at trolls in game",
+   "caption": "Dom completely loses his patience with trolls and goes off on them. Have you ever raged this hard? #dom #gaming #rage",
+   "layout": "split",
+   "duration": null,
+   "said": "I'm on that fucking ass. I'm on that fucking ass, bitch. Yeah, I don't give a fuck, nigga. $5 is totally worth it. Mm -hmm. Eat my ass, pussy. Yeah, nigga. Fuck your mama, nigga.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "made_at": 1798534694,
+   "hook": "Dom launches a surprise nuke",
+   "title": "Dom retaliates with a massive nuke",
+   "caption": "Dom had enough and decided to nuke everything in sight. Would you do the same? #dom #gaming #streamer",
+   "layout": "split",
+   "duration": null,
+   "said": "Ain't no destroying my shit pussy. Launch a nuke. I just fucked an nigga in his butt. Right in his butt. I'm launching nukes on a fuck nigga. And he has air defense. I'm gonna literally hit his air defense. I'm literally playing.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229084822_02_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_02_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_02_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "made_at": 1798535064,
+   "hook": "Did Dom's defense actually work?",
+   "title": "Dom gets saved by his defense towers",
+   "caption": "Dom watches in disbelief as his defense towers finally pull through in the nick of time. #dom #gaming #clutch",
+   "layout": "split",
+   "duration": null,
+   "said": "Nigga, my defense is fucking poo, nigga. Finally, it does something.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229084822_03_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_03_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_03_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "made_at": 1798535535,
+   "hook": "Why is Dom running down the lobby?",
+   "title": "Dom goes on a wild chase",
+   "caption": "Dom turns the tables and starts chasing everyone across the map. Who's next on his list? #dom #gaming #funny",
+   "layout": "split",
+   "duration": null,
+   "said": "You're to pay -to -play player, nigga. Yeah, run, nigga, run, nigga, run. Run, nigga. Fuck outta here with that shit.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "You → You're"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229084822_04_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_04_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_04_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "made_at": 1798535944,
+   "hook": "Was this the best $5 ever spent?",
+   "title": "Dom reacts to his $5 purchase",
+   "caption": "Dom claims this was the best five dollars he ever spent on a game. Would you pay to win? #dom #gaming #paytowin",
+   "layout": "split",
+   "duration": null,
+   "said": "Yeah, fuck out of here. Eat my ass. Yeah, boom. All destroyed. Don't care. Oh yeah, planets is fucking destroyed. Losers. Fucking A. That was great. Greatest $5 I ever spent in my fucking life. Yep, I'm a pay -to -play ass nigga.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229084822_05_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_05_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_05_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "made_at": 1798536563,
+   "hook": "Dom pulls off a successful plunder",
+   "title": "Dom successfully plunders enemy coins",
+   "caption": "Dom and his team execute a perfect plunder and make it home safe. #dom #gaming #heist",
+   "layout": "split",
+   "duration": null,
+   "said": "Steal his money, steal his money, steal his money before he kills us. Right here, right here, right here. Run, run, run, Plunder the nigga, I got low health, you gotta kill him. Plunder the nigga. Yep. Nice. Nice. Destroy his bombs. Alright, we stole his plunder. This is our planet. Go back home, return home.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229084822_06_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_06_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_06_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "made_at": 1798536817,
+   "hook": "Why did Dom panic right here?",
+   "title": "Dom panics when his stream crashes",
+   "caption": "Dom panics when his stream unexpectedly cuts out while he's doing great. #dom #streamer #fail",
+   "layout": "split",
+   "duration": null,
+   "said": "Nah, it's because my fucking stream ended. I ain't gonna lie, I was so fucking like, bro, I was doing so good in my fucking stream ended. I don't even know where my fucking life's at.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [
+     "land's → life's"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229084822_07_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_07_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229084822_07_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "made_at": 1798536942,
+   "hook": "Dom gets completely cooked on stream",
+   "title": "Dom gets completely cooked",
+   "caption": "Dom realizes he's getting completely cooked by incoming nukes. #dom #gaming #loss",
+   "layout": "split",
+   "duration": null,
+   "said": "Damn, they fucking my shit up. I'm getting cooked.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229094805_0_crtaci_kids-klassics-popeye-sindbad_1039.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229094805_0_crtaci_kids-klassics-popeye-sindbad_1039.mp4",
+   "made_at": 1798537685,
+   "hook": "Kad muž krene u novogodišnju nabavku",
+   "title": "Badža u novogodišnjoj nabavci protiv tašte | Crtani #4",
+   "caption": "Mislio je da je nepobedivi kralj supermarketa 31. decembra, sve dok u daljini nije spazio nju. Taštin spisak ne prašta! Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261229094809_1_crtaci_1936-11-27-popeye-the-sailor-meets-sindb_280.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229094809_1_crtaci_1936-11-27-popeye-the-sailor-meets-sindb_280.mp4",
+   "made_at": 1798537689,
+   "hook": "Kad majstor obeća da stiže u osam!",
+   "title": "Majstor stiže u osam ujutru (garantovano) | Crtani #5",
+   "caption": "Nema grejanja, ali zato majstor ima punu kontrolu nad vremenom. Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261229095245_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_5553.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229095245_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_5553.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229095245_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_5553.mp4",
+   "made_at": 1798538304,
+   "hook": "Delić pobesneo tokom igrice",
+   "title": "Delić izgubio živce tokom meča i počeo da preti",
+   "caption": "Delić totalno poludeo tokom meča i zapretio svima! Kakav lom u lajvu. Ko je u pravu? #delic #srbija #balkan #drama",
+   "layout": "split",
+   "duration": null,
+   "said": "Kako? Nije, nema se. Jebaću ti sve češću. Jebaću ti sve češću. Šta je ovo, kume, šta si ovo stavio, burazere? Nisam ovo ja stavljao, ovo je random. A ovo je teško, iskreno, ovo nema nigde. Nemoj pogađa od te zveze, nemoj lupaš. Neću da lupam, brate, nego šta si stavio, sred livade, burazere, ovde nema živog sveta, brate.",
+   "check": {
+    "ai": true,
+    "fixed": 9,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "nima → nema",
+     "sene. → se",
+     "česu. → češću",
+     "česu. → češću",
+     "burazne? → burazere",
+     "nigdje. → nigde"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229095245_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_5553.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229095245_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_5553.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229095245_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_5553.mp4",
+   "made_at": 1798538603,
+   "hook": "Delić ostao u šoku zbog donacije",
+   "title": "Luda reakcija Delića na ogromnu donaciju u lajvu",
+   "caption": "Delić nije mogao da veruje svojim očima kada je video ovu sumu! Kakav kralj i ljudina. #delic #donacija #stream #balkan",
+   "layout": "irl",
+   "duration": null,
+   "said": "U koje pare, u koje pare pričamo danas u 12, ja rekao, Česo imam 300 dinara kod sebe, može da nam kupiš igrice, Česo zove Aroma da pozovi mi 50 eur. Brze, nemamo dinara. Čao. Jezivo, braćo. Idemo, hvala puno, inače, preskočili smo, da se zahvalimo, Lazar Du, i Lazar Du je donirao 2000 kikova, i onda samo Lazar...",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "pozvi → pozovi"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229103118_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103118_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103118_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
+   "made_at": 1798540439,
+   "hook": "Zile poludeo zbog datuma vajpa",
+   "title": "Zile pobesneo tokom rasprave o Rust vajpu",
+   "caption": "Zile se posvađao sa saigračima oko datuma novog vajpa u Rustu i potpuno poludeo. Kad vi krećete novi vajp?",
+   "layout": "split",
+   "duration": null,
+   "said": "Pa, znači si ti da ću vajpovati kući i igrati Vajp, Buraz. Kako 31. vajp šta pričaš ti? Jesi ti, dečko, retardiran, ja kažem u subotu. Ne, ti, mi pričamo za Rust, izvini, želim, mi pričamo za Rustov game. Kako si utripovao, sam si rekao da je vajp, Buraz tamo nekog posle. Sve nam je otišlo.",
+   "check": {
+    "ai": true,
+    "fixed": 11,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "bledjeti → vajpovati",
+     "Vibe, → Vajp",
+     "Vibe → vajp",
+     "Esi → Jesi",
+     "rasti, → Rust",
+     "zvini, → izvini"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229103118_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103118_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103118_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
+   "made_at": 1798540611,
+   "hook": "Da li bi Zile prodao sve?",
+   "title": "Zile o parama i kupovini helikoptera za ortake",
+   "caption": "Zile se raspričao o parama i kupovini helikoptera za prijatelje u svom prepoznatljivom stilu. Šta biste vi kupili ekipi?",
+   "layout": "split",
+   "duration": null,
+   "said": "bi sad išao, prodao sve i bi kupio Heli svom prijatelju i rekao, evo, evo da vidiš da smo mi. Mate, Mate, ovi te baš smatraju kao nekog plaćenika. Da mi je rod rođeni ne bi to odradio. Filip, ne bi majci rođenoj kupio, a ne... Da ću da mi li rođeni ne bi to odradio.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "smatraj → smatraju"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229103656_r_reality_7723726964187499815_60.mp4",
+   "streamer": "reality",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103656_r_reality_7723726964187499815_60.mp4",
+   "made_at": 1798540619,
+   "hook": "David Amaro peva Titovu pesmu",
+   "title": "David Amaro peva Druže Tito mi ti se kunemo u Zvezdama Granda",
+   "caption": "David Amaro je iznenadio sve u Zvezdama Granda izvođenjem ove pesme. Da li vam se dopada njegov nastup?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261229104307_0_crtaci_Popeye-Parlez-Vous-Woo-1956_171.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229104307_0_crtaci_Popeye-Parlez-Vous-Woo-1956_171.mp4",
+   "made_at": 1798540987,
+   "hook": "Kad uštediš sto evra na majstoru",
+   "title": "Popaj sam svoj majstor | Balkanska Sinhronizacija | Crtani #4",
+   "caption": "Popaj je hteo da uštedi na popravci starog kauča, ali komšija Badža rešava feder po kratkom postupku. Sad gipsar uzima dvesta evra za plafon! Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261229104308_1_crtaci_kids-klassics-popeye-sindbad_1011.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229104308_1_crtaci_kids-klassics-popeye-sindbad_1011.mp4",
+   "made_at": 1798540989,
+   "hook": "Kako sam smršao dvadeset kila!",
+   "title": "Popaj drži dijetu a tasta donela sarme | Crtani #5",
+   "caption": "Popaj prepričava ortacima u kafani kako je krenuo na trening, ali ga je tasta sa sarmama potpuno poremetila. Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
   }
  ]
 }
