@@ -56,5 +56,40 @@
   "at": 1798535592,
   "task": "Verify Kick and YouTube downloader stability to fix empty queues for reality and cartoon slots.",
   "new_proposals": 0
+ },
+ "analyst": {
+  "summary": "Mire and Ljatif drama clips on TikTok maintain steady engagement, while overall queue health requires attention after recent cartoon and reality fixes.",
+  "wins": [
+   "kai/youtube reached 69,905 views with a best of 31,087",
+   "gta/tiktok remains solid with 26,446 views across 28 posts"
+  ],
+  "losses": [
+   "Empty queues on reality, baka, and crtaci slots caused 4 posting errors in 24 hours",
+   "Ljatif performance remains low following previous clipping target changes"
+  ],
+  "audience": [
+   {
+    "account": "gta/tiktok",
+    "who": "Balkan TikTok users",
+    "they_like": "Zile and local streamer drama",
+    "avoid": "low quality hooks"
+   }
+  ],
+  "best_hours": [
+   "12:00 ... avg 10,615 views across 6 posts",
+   "19:00 ... avg 1,477 views across 21 posts"
+  ],
+  "findings": [
+   {
+    "finding": "Empty queues caused 4 errors in 24h",
+    "evidence": "errors_24h showed no clip waiting for yugomemi_baka, biciklom_crtaci, and yugo_reality",
+    "action": "Refill queues for affected slots"
+   }
+  ],
+  "agent": "analyst",
+  "job": "analyze",
+  "at": 1798535601,
+  "task": "Review the 7-day performance numbers for Mire and Ljatif drama clips on TikTok.",
+  "new_proposals": 0
  }
 }
