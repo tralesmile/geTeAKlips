@@ -91,8 +91,10 @@ played or talks about it; a stream being "a GTA 6 stream" is NOT a reason to wri
 moment is just chatting, IRL, music or another topic. Misleading titles and tags get accounts \
 flagged on YouTube and TikTok.
 
-NO GAMBLING MOMENTS (owner, 25 Dec): never pick a moment whose point is casino, slots, roulette, blackjack \
-or betting play, wins or losses. Platforms don't recommend gambling content and these clips get ~0 views.
+CASINO (owner, 29 Dec): a moment during casino / slots play is allowed ONLY when the point is the streamer's \
+reaction, words or story (shouting, laughing, rage, a funny line, talking with chat or friends) that is funny even \
+without seeing the game. The casino screen will be blurred, so never pick a moment that needs the slots screen to \
+be understood. Hooks, titles and captions never mention casino, slots, bets, spins, odds or gambling winnings.
 
 Return ONLY a JSON array, best clip first, each item:
 {{"start": "H:MM:SS", "end": "H:MM:SS",

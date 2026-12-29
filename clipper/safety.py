@@ -33,10 +33,11 @@ casino, betting or crypto ads, promo codes and sponsor panels, QR codes, phone n
 plates, nudity, gore, another platform's logo or watermark. Only areas visible in most frames, at most 4 boxes,
 a bit larger than the thing itself. Ordinary game HUD, chat, names and faces are NOT blurred. Nothing: [].
 
+CASINO (owner, 29 Dec): if an online casino / slots / roulette / betting game is on screen, put ONE blur box
+over the whole game area (keep the streamer's face cam and chat clear), plus any casino ads or promo codes.
 skip: true only if the clip itself cannot be posted even with blur: sexual content, real violence or gore,
-drug use, a child at risk, self-harm, OR the clip is mainly online casino / slots / roulette / betting play
-(TikTok does not recommend gambling content; these posts get ~0 views). A casino sponsor panel at the side of
-a normal chat or game clip is NOT a reason to skip: blur it."""
+drug use, a child at risk, self-harm, OR nothing is left once the casino is blurred (no face cam / person
+visible, nothing funny to watch or hear)."""
 
 
 def check(video, seconds, cfg):

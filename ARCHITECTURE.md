@@ -742,3 +742,6 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   Zile no longer costs a whole run); approved agent proposal ops4492241570 closed.
 - 29 Dec: reality takes fan-page videos up to 7 days old (was 3): over the holidays 66 of 84 listed videos were older
   than 3 days and the rest were already used.
+- 29 Dec (owner, option b): casino moments are allowed again when the streamer's reaction / words are the point; the
+  safety check blurs the whole casino game area (face cam stays), hooks/captions never mention casino or betting.
+  Baka Prase had run out of clips because most of his stream time is casino.

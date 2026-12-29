@@ -180,8 +180,8 @@ streamers:
     queue_target: 12           # 23 Dec: Baka now feeds carczarr TikTok (2/day) + yugomemi Instagram (4/day)
     clips_per_vod: 5
     look_back_vods: 5
-    skip_gambling: false       # 21 Dec: casino allowed; 25 Dec (owner): no casino-centred clips (AI prompt + safety skip), sponsor panel blurred. true = no casino clips (gambling.py)
-    focus: "(any part: just chatting, IRL, stories, arguments, money stories and reactions; NO casino/slots play (owner, 25 Dec). STRONGLY
+    skip_gambling: false       # 21 Dec: casino allowed; 25 Dec: no casino clips; 29 Dec (owner): casino moments OK when his reaction is the point, the casino screen is blurred. true = no casino clips (gambling.py)
+    focus: "(any part: just chatting, IRL, stories, arguments, money stories and reactions; during casino/slots only his big reactions and funny lines, the game screen gets blurred (owner, 29 Dec). STRONGLY
       prefer moments with Marko Jack in the room or talking, the owner's favourite)"
     tag: ""
     tags: "#bakaprase #balkan #srbija #kick #smesno"
