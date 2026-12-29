@@ -1,65 +1,6 @@
 {
- "updated": 1798571460,
+ "updated": 1798575040,
  "clips": [
-  {
-   "name": "20261228073244_01_zile_01a2b852-2180-7511-92dc-998586891f51_37475.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228073244_01_zile_01a2b852-2180-7511-92dc-998586891f51_37475.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228073244_01_zile_01a2b852-2180-7511-92dc-998586891f51_37475.mp4",
-   "made_at": 1798443331,
-   "hook": "Zile ostao bez teksta zbog love",
-   "title": "Zile poludeo kad je video koliko je para pukao",
-   "caption": "Zile načisto poludeo kad je video kolika je šteta i koliko para je otišlo! Biće suza posle ovoga 😭",
-   "layout": "split",
-   "duration": null,
-   "said": "Ja nisam shvatio, njih 30, majku, ti jebem, na server možda uđe 10, ušlo 30 ljudi. Stoji mene 10 miliona, rekao, ide lagout, ide o lagout. Većetke, nemoj kupi fizove, kao rejdače te. Rekao, neće, neće.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Jata → Ja",
-     "sjatil, → shvatio,",
-     "lampot, → lagout,",
-     "lampot. → lagout.",
-     "večete, → Većetke,"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228073936_01_stale_01a2b8c6-a988-787c-90b6-26adf695c27c_0.mp4",
-   "streamer": "stale",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228073936_01_stale_01a2b8c6-a988-787c-90b6-26adf695c27c_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228073936_01_stale_01a2b8c6-a988-787c-90b6-26adf695c27c_0.mp4",
-   "made_at": 1798443729,
-   "hook": "Strale pukao skroz na lajvu",
-   "title": "Strale izgubio živce i isprovocirao sve redom",
-   "caption": "Strale više nije mogao da ćuti pa je sve istresao pred svima i poludeo skroz. Koga vi podržavate u ovoj priči?",
-   "layout": "irl",
-   "duration": null,
-   "said": "koji se 30 i nešto godina botoksira, brate, nadalo se ko jebeni. Ajmo dalje. A ne znam što me dira, brate, dira me i onda, brate, evo, ja ću uvek da mu vratim Hteo sam da budem normalan dobar. Šta sam? Hteo! Hteo da budem sa čovekom normalan dobar. Kako lizanje je kako šlitanje. Hteo sam da budem dobar. Da mu se izvinim za milenu, što je ono bilo neprijetno. Dira mi prvi ja se da mu se izvinim za milenu. Hteo sam da izgledim odnos. Hteo sam da budem dobro, nikako šlitanje, nikako Jednostavno sam hteo da budem ok slikom",
-   "check": {
-    "ai": true,
-    "fixed": 10,
-    "dropped": 6,
-    "texts_fixed": [
-     "title"
-    ],
-    "examples": [
-     "uvijek → uvek",
-     "normalni → normalan",
-     "Štao → Šta",
-     "s → sa",
-     "čovjekom → čovekom",
-     "normalni → normalan"
-    ],
-    "rejected": null
-   }
-  },
   {
    "name": "20261228142901_00_kaicenat_clip2500288150_19.mp4",
    "streamer": "kaicenat",
@@ -897,35 +838,6 @@
    }
   },
   {
-   "name": "20261229183217_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229183217_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229183217_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.mp4",
-   "made_at": 1798569690,
-   "hook": "Zašto Zile ovako vrišti na ekipu?",
-   "title": "Zile uleteo u pljačku banke i nastao haos",
-   "caption": "Zile i ekipa usred pljačke banke upali u haos sa bombama i policijom. Kako su uopšte preživeli ovo?",
-   "layout": "split",
-   "duration": null,
-   "said": "može Zile, nemoj žili. Brokan, brokan. Govorim ti, sto put. Nečujem Pavel, nisam te čuo. Tako si se proberao, si si čuo.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "žile, → Zile,",
-     "nemo → nemoj",
-     "Teko → Tako",
-     "probero, → proberao,"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229183217_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229183217_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.jpg",
@@ -946,6 +858,100 @@
     "examples": null,
     "rejected": true
    }
+  },
+  {
+   "name": "20261229192635_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_8062.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229192635_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_8062.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229192635_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_8062.mp4",
+   "made_at": 1798572768,
+   "hook": "Zašto se Tutz ovako izderao?",
+   "title": "Tutz skroz poludeo usred streama i počeo da viče",
+   "caption": "Tutz skroz poludeo i izgorio tokom streama! Da li biste i vi ovako reagovali? #tutz #srbija #balkan #smijesno",
+   "layout": "split",
+   "duration": null,
+   "said": "Dođi, ajmo, bre, ajmo, sad. Placi, sad, ajde. Ajde, bre, placi, bre. Placi, bre, sad.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "title",
+     "caption"
+    ],
+    "examples": [
+     "doci, → Dođi"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229192635_01_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_8062.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229192635_01_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_8062.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229192635_01_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_8062.mp4",
+   "made_at": 1798572931,
+   "hook": "Kako je Tutz ovo uspio da izvede?",
+   "title": "Tutz ostao u šoku nakon neočekivanog momenta",
+   "caption": "Tutz nije mogao da vjeruje šta se upravo desilo pred svima. Koje je vaše mišljenje? #tutz #balkan #balkantiktok",
+   "layout": "split",
+   "duration": null,
+   "said": "okay. Smiling friends, fair enough. Yeah. Nice. Let's clap. Let's clap.",
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": true
+   }
+  },
+  {
+   "name": "20261229194852_00_reality_7723653976838688008_45.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229194852_00_reality_7723653976838688008_45.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229194852_00_reality_7723653976838688008_45.mp4",
+   "made_at": 1798573732,
+   "hook": "Maja i Asmin otputovali na Zlatibor",
+   "title": "Maja Marinković i Asmin Durdžić zajedno na Zlatiboru",
+   "caption": "Maja Marinković i Asmin Durdžić uživaju na Zlatiboru u društvu psa Lea. Šta mislite o ovom spoju?",
+   "layout": "reality",
+   "duration": 45,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261229194958_00_reality_7722522296199433511_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229194958_00_reality_7722522296199433511_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229194958_00_reality_7722522296199433511_60.mp4",
+   "made_at": 1798573798,
+   "hook": "Aneli dobila poruku od Slađane Mandić",
+   "title": "Aneli dobila poruku od bratove žene Slađane Mandić",
+   "caption": "Aneli je u Eliti dobila poruku od bratove žene Slađane Mandić. Kako komentarišete ovu situaciju?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261229195440_00_reality_7722522810257542439_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229195440_00_reality_7722522810257542439_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229195440_00_reality_7722522810257542439_60.mp4",
+   "made_at": 1798574080,
+   "hook": "Neočekivana inspekcija stigla u Elitu",
+   "title": "Nenajavljena inspekcija u Eliti | Zadruga uživo",
+   "caption": "Nenajavljena inspekcija je iznenada ušla na imanje Elite. Šta mislite koji je razlog ove posete?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
   }
  ]
 }

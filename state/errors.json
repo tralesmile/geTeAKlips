@@ -1,17 +1,5 @@
 [
  {
-  "at": 1797171164,
-  "source": "clips/lacy",
-  "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
-  "run": "49119687155"
- },
- {
-  "at": 1797171167,
-  "source": "ai",
-  "message": "all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
-  "run": "49119687155"
- },
- {
   "at": 1797171167,
   "source": "clips/lacy",
   "message": "moment: all AI providers failed: gemini: no Gemini key (or all keys out of quota) | claude: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"",
@@ -1800,5 +1788,17 @@
   "source": "post/maligangster",
   "message": "no clip waiting for this account's slot",
   "run": "52571352788"
+ },
+ {
+  "at": 1798575036,
+  "source": "post/yugo_reality",
+  "message": "upload failed, clip kept for the next slot: YouTube daily upload limit of Upload-Post was reached (their side); try again after 09:00",
+  "run": "52603680232"
+ },
+ {
+  "at": 1798575037,
+  "source": "post/maligangster",
+  "message": "no clip waiting for this account's slot",
+  "run": "52603680232"
  }
 ]
