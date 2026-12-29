@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797844492,
-  "agent": "creator",
-  "kind": "start",
-  "text": "create: Write high-performing dispute hooks in Serbian latinica focusing on Ljatif and Baka Prase drama."
- },
- {
   "at": 1797844493,
   "agent": "creator",
   "kind": "fail",
@@ -1798,5 +1792,11 @@
   "agent": "reporter",
   "kind": "done",
   "text": "saved today's numbers: 13 accounts, 2,629 followers in total, queue 35; 4 alert(s) sent"
+ },
+ {
+  "at": 1798531771,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
  }
 ]
