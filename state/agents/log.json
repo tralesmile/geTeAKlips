@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797851667,
-  "agent": "designer",
-  "kind": "start",
-  "text": "design: Optimize thumbnails and captions for the top-performing TikTok accounts to drive higher engagement."
- },
- {
   "at": 1797851674,
   "agent": "designer",
   "kind": "fail",
@@ -1798,5 +1792,11 @@
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
+ },
+ {
+  "at": 1798539091,
+  "agent": "worker",
+  "kind": "done",
+  "text": "nothing new approved · 5 waiting for your OK"
  }
 ]
