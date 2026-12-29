@@ -81,9 +81,9 @@
   },
   "claude_director": {
    "runs": 8,
-   "state": "done",
+   "state": "working",
    "task": "Daily check, fixes and approved builds",
-   "started_at": 1798454517,
+   "started_at": 1798540911,
    "finished_at": 1798454536,
    "last_ok": 1798454536,
    "summary": "Checked runs, errors, timer: all fine, only 4 small Kick timeouts and 1 empty Baka Prase slot. No approved builds, no code changes."
@@ -109,8 +109,8 @@
    "summary": "checked 0 suggestion(s) and 5 idea(s): 0 passed, 0 blocked, 1 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798539091,
+ "current": "claude_director",
+ "updated": 1798540911,
  "done_today": {
   "2026-12-29": [
    "analyst/analyze",
