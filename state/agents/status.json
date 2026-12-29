@@ -42,10 +42,10 @@
   },
   "creator": {
    "runs": 8,
-   "state": "done",
-   "task": "Write 3 drama clip hooks in Serbian latinica targeting voice-chat fights between Mire and Ljatif.",
+   "state": "working",
+   "task": "Draft new Serbian latinica hooks for upcoming Mire and Ljatif clips.",
    "job": "create",
-   "started_at": 1798449396,
+   "started_at": 1798535603,
    "finished_at": 1798449431,
    "summary": "Prepared 3 Serbian latinica hooks for streamer drama clips and 3 original format ideas.",
    "last_ok": 1798449431
@@ -109,8 +109,8 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798535601,
+ "current": "creator",
+ "updated": 1798535603,
  "done_today": {
   "2026-12-29": [
    "analyst/analyze",
