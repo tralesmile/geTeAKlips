@@ -514,7 +514,7 @@ formats:
 reality:
   queue_target: 5
   per_run: 3
-  max_age_hours: 72
+  max_age_hours: 168          # 29 Dec: 72 h found nothing over the holidays (fan pages post less); a week is still fresh for YouTube
   min_views: 2000
   max_seconds: 60
   hashtags: "#zadruga #elita #pinkovezvezde #zvezdegranda #balkan #rijaliti"

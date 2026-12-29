@@ -740,3 +740,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   logs per source why videos are skipped (it made 0 clips since 28 Dec).
 - 29 Dec: Kick video listing (`make.list_vods`) retries 3 times with a wait (yt-dlp "Read timed out" on Ljatif and
   Zile no longer costs a whole run); approved agent proposal ops4492241570 closed.
+- 29 Dec: reality takes fan-page videos up to 7 days old (was 3): over the holidays 66 of 84 listed videos were older
+  than 3 days and the rest were already used.
