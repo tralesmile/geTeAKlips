@@ -681,12 +681,13 @@
     "yugomemi_baka"
    ]
   },
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Numbers match: carczarr_baka TikTok has 22.4k views vs yugomemi IG median 8 views."
-  }
+  },
+  "done_at": 1798556154
  },
  {
   "id": "cla4427352940",
@@ -727,7 +728,16 @@
    "note": "Matches 24h logs showing 3 Kick metadata fetch failures on Ljatif and Zile via yt-dlp."
   },
   "done_at": 1798540926,
-  "result": "Kick video listing now retries 3 times (extractor retries + 10s/20s wait, 5 min cap). yt-dlp is already installed fresh each run, so no pin change needed."
+  "result": "Kick video listing now retries 3 times (extractor retries + 10s/20s wait, 5 min cap). yt-dlp is already installed fresh each run, so no pin change needed.",
+  "outcome": {
+   "state": "measuring",
+   "metric": "errors",
+   "on": [
+    "clips/ljatif",
+    "clips/zile"
+   ],
+   "until": 1799232126
+  }
  },
  {
   "id": "undana8007190",
@@ -742,13 +752,29 @@
    }
   },
   "title": "Undo: Raise Ljatif clipping target to 10",
-  "status": "pending",
+  "status": "applied",
   "of": "ana8007190",
   "why": "After this change it went from 42,894 to 8,084 (7 and 8 posts).",
   "check": {
    "ok": true,
    "confidence": "medium",
    "note": "measured after 7 days"
+  },
+  "undo": {
+   "streamers": {
+    "ljatif": {
+     "queue_target": 10
+    }
+   }
+  },
+  "done_at": 1798556154,
+  "outcome": {
+   "state": "measuring",
+   "metric": "views",
+   "on": [
+    "ljatif"
+   ],
+   "until": 1799247354
   }
  }
 ]

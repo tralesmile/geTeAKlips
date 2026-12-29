@@ -76,13 +76,15 @@
   "new_proposals": 0
  },
  "worker": {
-  "summary": "nothing new approved · 5 waiting for your OK",
-  "applied": [],
+  "summary": "applied 1: Undo: Raise Ljatif clipping target to 10 · 3 waiting for your OK",
+  "applied": [
+   "Undo: Raise Ljatif clipping target to 10"
+  ],
   "handed_to_claude": [],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798539091,
+  "at": 1798556154,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

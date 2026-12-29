@@ -44,7 +44,7 @@
   },
   "streamers": {
     "ljatif": {
-      "queue_target": 10
+      "queue_target": 3
     }
   },
   "agents": {
