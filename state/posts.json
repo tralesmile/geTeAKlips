@@ -8324,29 +8324,25 @@
   "edit_style": true
  },
  {
-  "name": "20261229183217_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_24080.mp4",
-  "request_id": "3547067c35c546419d614d0a4e0a378f",
-  "posted_at": 1798575020,
-  "streamer": "zile",
-  "hook": "Za\u0161to Zile ovako vri\u0161ti na ekipu?",
-  "title": "Zile uleteo u plja\u010dku banke i nastao haos",
-  "layout": "split",
+  "name": "top3_kai_20261229.mp4",
+  "request_id": "7bfac95579d345c98c208715ec9508e2",
+  "posted_at": 1798575400,
+  "streamer": "top3-kai",
+  "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 29.12. #shorts",
+  "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 29.12. #shorts",
+  "layout": "top3",
   "source": null,
   "platforms": [
-   "tiktok"
+   "youtube"
   ],
-  "hook_style": "B",
+  "hook_style": null,
   "recycled_from": null,
-  "made_at": 1798569690,
-  "check": {
-   "ai": true,
-   "fixed": 4,
-   "dropped": 0
-  },
-  "profile": "balkan2",
-  "user": "default",
+  "made_at": null,
+  "check": null,
+  "profile": null,
+  "user": null,
   "direct": null,
   "links": {},
-  "edit_style": true
+  "edit_style": false
  }
 ]
