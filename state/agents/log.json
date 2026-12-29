@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797849734,
-  "agent": "claude_director",
-  "kind": "done",
-  "text": "Checked runs, errors, queue: posting works; AI out of quota (Gemini keys used up, Claude API credit empty). Built yt-dlp 15-min timeout; whatif script fix left for tomorrow."
- },
- {
   "at": 1797851343,
   "agent": "researcher",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "creator",
   "kind": "done",
   "text": "Drafted Serbian hooks matching Mire and Ljatif clips based strictly on actual transcripts, plus chat and toon format ideas for free queues."
+ },
+ {
+  "at": 1798535719,
+  "agent": "designer",
+  "kind": "start",
+  "text": "design: Check thumbnail text placement on TikTok drama posts to keep streamer faces clear."
  }
 ]
