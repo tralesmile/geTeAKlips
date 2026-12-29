@@ -1924,7 +1924,7 @@
   },
   "made": {},
   "totals": {
-   "posts": 1,
+   "posts": 34,
    "queue": 67,
    "followers": 2621,
    "errors": 4,
@@ -2184,6 +2184,295 @@
      "at": "2026-12-27T08:44:58Z",
      "result": "success",
      "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52083291941"
+    }
+   }
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "updated": 1798514306,
+  "accounts": {
+   "default/tiktok": {
+    "followers": 9,
+    "views": 7427,
+    "reach": 4511,
+    "profile_views": 213,
+    "likes": 1697,
+    "comments": 20,
+    "shares": 0
+   },
+   "default/instagram": {
+    "followers": 699,
+    "views": 25732,
+    "reach": 18338,
+    "profile_views": 100,
+    "likes": 99,
+    "comments": 186,
+    "shares": 10,
+    "saves": 9
+   },
+   "default/youtube": {
+    "followers": 85,
+    "views": 97,
+    "reach": 0,
+    "profile_views": 0,
+    "likes": -1,
+    "comments": 23,
+    "shares": 2,
+    "saves": 0,
+    "watch_min": 2,
+    "avg_view_s": 1
+   },
+   "kai/tiktok": {
+    "followers": 6,
+    "views": 4420,
+    "reach": 2562,
+    "profile_views": 119,
+    "likes": 580,
+    "comments": 20,
+    "shares": 0
+   },
+   "kai/instagram": {
+    "followers": 12,
+    "views": 1044,
+    "reach": 784,
+    "profile_views": 5,
+    "likes": 4,
+    "comments": 22,
+    "shares": 0,
+    "saves": 0
+   },
+   "kai/youtube": {
+    "followers": 15,
+    "views": 98100,
+    "reach": 0,
+    "profile_views": 0,
+    "likes": 527,
+    "comments": 30,
+    "shares": 2,
+    "saves": 0,
+    "watch_min": 14628,
+    "avg_view_s": 9
+   },
+   "gta/tiktok": {
+    "followers": 46,
+    "views": 19409,
+    "reach": 9311,
+    "profile_views": 2693,
+    "likes": 5065,
+    "comments": 25,
+    "shares": 1
+   },
+   "gta/instagram": {
+    "followers": 52,
+    "views": 306,
+    "reach": 93,
+    "profile_views": 1,
+    "likes": 0,
+    "comments": 41,
+    "shares": 0,
+    "saves": 0
+   },
+   "tips/tiktok": {
+    "followers": 0,
+    "views": 9922,
+    "reach": 8071,
+    "profile_views": 50,
+    "likes": 277,
+    "comments": 18,
+    "shares": 4
+   },
+   "tips/instagram": {
+    "followers": 1623,
+    "views": 40457,
+    "reach": 23410,
+    "profile_views": 221,
+    "likes": 174,
+    "comments": 152,
+    "shares": 123,
+    "saves": 15
+   },
+   "tips/youtube": {
+    "followers": 49,
+    "views": 11124,
+    "reach": 0,
+    "profile_views": 0,
+    "likes": 53,
+    "comments": 18,
+    "shares": 6,
+    "saves": 0,
+    "watch_min": 1204,
+    "avg_view_s": 6
+   },
+   "dom/tiktok": {
+    "followers": 29,
+    "views": 5448,
+    "reach": 4991,
+    "profile_views": 69,
+    "likes": 1271,
+    "comments": 21,
+    "shares": 0
+   },
+   "dom/youtube": {
+    "followers": 4,
+    "views": 59,
+    "reach": 0,
+    "profile_views": 0,
+    "likes": 1,
+    "comments": 18,
+    "shares": 0,
+    "saves": 0,
+    "watch_min": 6,
+    "avg_view_s": 6
+   }
+  },
+  "made": {
+   "kai/tiktok": {
+    "posts": 1,
+    "views": 84
+   }
+  },
+  "totals": {
+   "posts": 1,
+   "queue": 33,
+   "followers": 2629,
+   "errors": 4,
+   "ai_quota_errors": 0
+  },
+  "errors": {
+   "post/biciklom_crtaci": 1,
+   "post/yugo_reality": 1,
+   "post/yugomemi_baka": 2
+  },
+  "jobs": {
+   "Daily stats": {
+    "ok": 0,
+    "failed": 0,
+    "other": 1,
+    "last": {
+     "at": "2026-12-29T03:12:08Z",
+     "result": "in_progress",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52439069466"
+    }
+   },
+   "pages build and deployment": {
+    "ok": 51,
+    "failed": 0,
+    "other": 17,
+    "last": {
+     "at": "2026-12-29T03:06:45Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52438364983"
+    }
+   },
+   "Make clips": {
+    "ok": 9,
+    "failed": 0,
+    "other": 1,
+    "last": {
+     "at": "2026-12-29T03:04:07Z",
+     "result": "in_progress",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52438004607"
+    }
+   },
+   "YouTube Top 3": {
+    "ok": 4,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-29T02:59:29Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52437372377"
+    }
+   },
+   "Post clip": {
+    "ok": 15,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-29T00:08:40Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52414331050"
+    }
+   },
+   "Overnight stories with Kaggle moving shots": {
+    "ok": 2,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-28T23:08:41Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52405482833"
+    }
+   },
+   "Health check": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-28T21:11:26Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52386464351"
+    }
+   },
+   "Trend radar": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-28T20:17:29Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52377308766"
+    }
+   },
+   "Commentator versions for Instagram": {
+    "ok": 4,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-28T19:08:41Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52365309983"
+    }
+   },
+   "AI agents": {
+    "ok": 7,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-28T18:19:45Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52356711458"
+    }
+   },
+   "AI report": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-28T17:40:49Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52349879633"
+    }
+   },
+   "Cartoon dubs (Biciklom YouTube)": {
+    "ok": 0,
+    "failed": 1,
+    "other": 0,
+    "last": {
+     "at": "2026-12-28T09:08:39Z",
+     "result": "failure",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52263023891"
+    }
+   },
+   "Deploy Clip Studio API": {
+    "ok": 1,
+    "failed": 0,
+    "other": 0,
+    "last": {
+     "at": "2026-12-28T04:24:10Z",
+     "result": "success",
+     "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52223871943"
     }
    }
   }

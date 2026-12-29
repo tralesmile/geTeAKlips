@@ -136,5 +136,53 @@
   "at": 1798445369,
   "key": "empty:biciklom_crtaci",
   "text": "📭 biciklom_crtaci: no clips waiting, its next posts will be skipped"
+ },
+ {
+  "date": "2026-12-29",
+  "at": 1798514308,
+  "key": "drop:gta/tiktok",
+  "text": "📉 @marlog2 TikTok: median views fell from 757 to 235"
+ },
+ {
+  "date": "2026-12-29",
+  "at": 1798514308,
+  "key": "drop:tips/youtube",
+  "text": "📉 Reality YouTube: median views fell from 376 to 22"
+ },
+ {
+  "date": "2026-12-29",
+  "at": 1798514308,
+  "key": "drop:tips/tiktok",
+  "text": "📉 MaliGangster TikTok: median views fell from 555 to 261"
+ },
+ {
+  "date": "2026-12-29",
+  "at": 1798514308,
+  "key": "low:carczarr_baka",
+  "text": "🪫 carczarr_baka: only 2 clip(s) waiting, the queue is almost empty"
+ },
+ {
+  "date": "2026-12-29",
+  "at": 1798514308,
+  "key": "low:yugomemi_baka",
+  "text": "🪫 yugomemi_baka: only 2 clip(s) waiting, the queue is almost empty"
+ },
+ {
+  "date": "2026-12-29",
+  "at": 1798514308,
+  "key": "low:yugo_reality",
+  "text": "🪫 yugo_reality: only 1 clip(s) waiting, the queue is almost empty"
+ },
+ {
+  "date": "2026-12-29",
+  "at": 1798514308,
+  "key": "empty:biciklom_crtaci",
+  "text": "📭 biciklom_crtaci: no clips waiting, its next posts will be skipped"
+ },
+ {
+  "date": "2026-12-29",
+  "at": 1798514308,
+  "key": "zero:biciklom_crtaci",
+  "text": "🕳️ biciklom_crtaci: posted 0 times in the last 24 h"
  }
 ]
