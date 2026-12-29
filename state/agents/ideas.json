@@ -335,7 +335,7 @@
   "id": "i17985357170",
   "at": 1798535717,
   "by": "creator",
-  "status": "checking"
+  "status": "ok"
  },
  {
   "type": "hook",
@@ -349,20 +349,7 @@
   "id": "i17985357171",
   "at": 1798535717,
   "by": "creator",
-  "status": "checking"
- },
- {
-  "type": "format",
-  "account": "carczarr_story",
-  "format": "chat",
-  "title": "Porodična Viber grupa: Kafa i komšiluk",
-  "hook": "Ko je zaboravio ključ u bravi?",
-  "script": "['Keja: Sinko, jesi li pono ključ?', 'Mali: Jesam mama, evo me', 'Keja: Nemoj da zakasniš na ručak', 'Tvisti: A ključ je kod mene u radnji']",
-  "why": "Chats have ~78% completion and reuse our family-chat meme style without pictures.",
-  "id": "i17985357172",
-  "at": 1798535717,
-  "by": "creator",
-  "status": "checking"
+  "status": "ok"
  },
  {
   "type": "format",
@@ -375,7 +362,7 @@
   "id": "i17985357173",
   "at": 1798535717,
   "by": "creator",
-  "status": "checking"
+  "status": "ok"
  },
  {
   "type": "format",
@@ -388,6 +375,6 @@
   "id": "i17985357174",
   "at": 1798535717,
   "by": "creator",
-  "status": "checking"
+  "status": "ok"
  }
 ]
