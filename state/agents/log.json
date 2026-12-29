@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797848063,
-  "agent": "worker",
-  "kind": "start",
-  "text": "apply: Apply what the owner approved."
- },
- {
   "at": 1797848064,
   "agent": "worker",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "ops",
   "kind": "done",
   "text": "Empty queues on reality, baka, and crtaci slots caused 4 posting errors"
+ },
+ {
+  "at": 1798535594,
+  "agent": "analyst",
+  "kind": "start",
+  "text": "analyze: Review the 7-day performance numbers for Mire and Ljatif drama clips on TikTok."
  }
 ]
