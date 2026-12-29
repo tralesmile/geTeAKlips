@@ -307,15 +307,13 @@
   "new_proposals": 0
  },
  "worker": {
-  "summary": "applied 1: Kai Cenat: keep 6 clips ready instead of 3 · 0 waiting for your OK",
-  "applied": [
-   "Kai Cenat: keep 6 clips ready instead of 3"
-  ],
+  "summary": "nothing new approved · 0 waiting for your OK",
+  "applied": [],
   "handed_to_claude": [],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798556179,
+  "at": 1798556200,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

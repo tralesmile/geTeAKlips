@@ -1,17 +1,5 @@
 [
  {
-  "at": 1797858311,
-  "agent": "reporter",
-  "kind": "done",
-  "text": "Week 51 (14 Dec – 20 Dec 2026) report: 154 posts, 129,323 views (before: 1,682)"
- },
- {
-  "at": 1797859201,
-  "agent": "reporter",
-  "kind": "start",
-  "text": "snapshot: Save today's numbers and send alerts."
- },
- {
   "at": 1797859233,
   "agent": "reporter",
   "kind": "done",
@@ -1804,5 +1792,11 @@
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
+ },
+ {
+  "at": 1798556200,
+  "agent": "worker",
+  "kind": "done",
+  "text": "nothing new approved · 0 waiting for your OK"
  }
 ]

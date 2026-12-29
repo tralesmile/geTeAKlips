@@ -61,14 +61,14 @@
    "last_ok": 1798535763
   },
   "worker": {
-   "runs": 25,
-   "state": "working",
+   "runs": 26,
+   "state": "done",
    "task": "Apply what the owner approved.",
    "job": "apply",
    "started_at": 1798556195,
-   "finished_at": 1798556154,
-   "last_ok": 1798556154,
-   "summary": "applied 1: Undo: Raise Ljatif clipping target to 10 · 3 waiting for your OK"
+   "finished_at": 1798556200,
+   "last_ok": 1798556200,
+   "summary": "nothing new approved · 0 waiting for your OK"
   },
   "claude_strategist": {
    "runs": 2,
@@ -109,8 +109,8 @@
    "summary": "checked 0 suggestion(s) and 5 idea(s): 0 passed, 0 blocked, 1 idea(s) removed"
   }
  },
- "current": "worker",
- "updated": 1798556195,
+ "current": null,
+ "updated": 1798556200,
  "done_today": {
   "2026-12-29": [
    "analyst/analyze",
