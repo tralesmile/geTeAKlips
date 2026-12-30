@@ -1,5 +1,5 @@
 {
- "updated": 1798636377,
+ "updated": 1798639988,
  "clips": [
   {
    "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
@@ -754,21 +754,6 @@
    }
   },
   {
-   "name": "20261229204351_00_reality_7724687303523814664_14.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229204351_00_reality_7724687303523814664_14.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229204351_00_reality_7724687303523814664_14.mp4",
-   "made_at": 1798577031,
-   "hook": "Tara Simov ponovo u centru pažnje",
-   "title": "Tara Simov u Zadruzi privukla svu pažnju",
-   "caption": "Tara Simov je svojim ponašanjem ponovo izazvala lavinu reakcija gledalaca. Kako vi komentarišete ovo?",
-   "layout": "reality",
-   "duration": 14,
-   "said": null,
-   "check": null
-  },
-  {
    "name": "20261229213827_00_kaicenat_clip2464853347_0.mp4",
    "streamer": "kaicenat",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229213827_00_kaicenat_clip2464853347_0.jpg",
@@ -1026,37 +1011,6 @@
    }
   },
   {
-   "name": "20261229233155_3_pink_videoplayback_7999.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233155_3_pink_videoplayback_7999.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233155_3_pink_videoplayback_7999.mp4",
-   "made_at": 1798587221,
-   "hook": "Da li je starija gospođica ili raspuštenica?",
-   "title": "Gospođica ili...",
-   "caption": "Kad debata u žiriju ode u pogrešnom pravcu pa se vade na gramatiku. 📚 Ko je ovo smislio? 👇",
-   "layout": "wide",
-   "duration": null,
-   "said": "Ne, ne, ne, gospođica. Samo da kažu, a nisu udate s one i dalje. Gospođica, onda si gospodjica. Kad si udata, onda si gospođa. Udata, onda si gospođa. Ali kad imaš 150 godina i dalje, si gospodjica. Ako nisi, ako si je razvedena ili sama, normalno si... Opet si gospodjica. Starija gospodjica. Starija gospodjica. Nije, ona je raspuštenica, nemojte da... Ne, nećemo tako, kakva raspuštenica. Nešto bi to ružno zvuči raspuštenica. Nije raspuštenica. razvedenuša nekako ne ide kada je",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 11,
-    "texts_fixed": [
-     "hook"
-    ],
-    "examples": [
-     "gospodjica. → gospođica.",
-     "Gospodjica, → Gospođica,",
-     "udana, → udata,",
-     "gospodjica. → gospođa.",
-     "Udana, → Udata,",
-     "gospodjica. → gospođa."
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229233343_4_pink_videoplayback_11819.mp4",
    "streamer": "pink",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233343_4_pink_videoplayback_11819.jpg",
@@ -1197,32 +1151,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261230120808_00_kaicenat_clip3945150003_13.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230120808_00_kaicenat_clip3945150003_13.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230120808_00_kaicenat_clip3945150003_13.mp4",
-   "made_at": 1798633086,
-   "hook": "Kai Cenat solved the hardest riddle",
-   "title": "Kai Cenat Solves Impossible Car Riddle",
-   "caption": "Kai Cenat tries to solve a three-letter riddle and goes crazy when he gets it right. Did you guess it before him?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Three letter word that starts G, gas. It's three letters but it starts G, G. A three letter word. Wait, wait, car, car, car. Yes! Yes! Car! Oh my god. Bang!",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "with → G,",
-     "with → G,",
-     "gas. → G."
-    ],
-    "rejected": null
-   }
   }
  ]
 }
