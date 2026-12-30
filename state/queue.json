@@ -1,5 +1,5 @@
 {
- "updated": 1798654720,
+ "updated": 1798655135,
  "clips": [
   {
    "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
@@ -1509,6 +1509,28 @@
    "layout": "gameplay",
    "duration": null,
    "said": "",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230181243_00_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_00_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_00_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798654898,
+   "hook": "Why can't Dom move his character",
+   "title": "Dom CANNOT MOVE in this broken custom game",
+   "caption": "Dom gets completely stuck in a custom fighting game during his stream. Will he break his controller? Tell us in the comments!",
+   "layout": "split",
+   "duration": null,
+   "said": "you, fuck you, Fuck you, bitch. What the fuck type of comeback? Yo, yo, thank you, Fenito. Thank you, Fenito. Left trigger and triangle. Try that. Yo, he's so good. He's so gay. Okay. You can't move either, nigga, right? You can't move either, right? Wait, is that move, like, unstoppable?",
    "check": {
     "ai": true,
     "fixed": 0,
