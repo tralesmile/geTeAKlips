@@ -52,10 +52,10 @@
   },
   "designer": {
    "runs": 9,
-   "state": "done",
-   "task": "Check thumbnail text placement on TikTok drama posts to keep streamer faces clear.",
+   "state": "working",
+   "task": "Check upper-zone banner text placement on upcoming Mire and Ljatif clip frames to keep streamer faces completely clear.",
    "job": "design",
-   "started_at": 1798535719,
+   "started_at": 1798621903,
    "finished_at": 1798535763,
    "summary": "reviewed 4 incoming clips, kept Mire and Ljatif drama focus, suggested tighter hooks and cleaner face placement.",
    "last_ok": 1798535763
@@ -109,8 +109,8 @@
    "summary": "checked 0 suggestion(s) and 5 idea(s): 0 passed, 0 blocked, 1 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798621901,
+ "current": "designer",
+ "updated": 1798621903,
  "done_today": {
   "2026-12-30": [
    "analyst/analyze",
