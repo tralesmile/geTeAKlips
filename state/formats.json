@@ -60,9 +60,10 @@
   "Second moon Earth",
   "friction disappearing hypothetical",
   "Instant ice melting",
-  "Earth orbit physics"
+  "doubled gravity earth",
+  "talking trees science"
  ],
- "toon_turn_carczarr_story": 20,
+ "toon_turn_carczarr_story": 22,
  "toon_used_prica": [
   "zima yugo slava",
   "Baba i tehnologija",
@@ -93,9 +94,12 @@
   "balkanski praznični haos",
   "Balkanska trgovina autom",
   "Balkanski praznični haos",
-  "Praznici svekrva obrt"
+  "Praznici svekrva obrt",
+  "poklon od punca",
+  "balkanska podrumska nezgoda",
+  "slava, punac, struja"
  ],
- "toon_turn_carczarr_auto": 11,
+ "toon_turn_carczarr_auto": 12,
  "toon_used_auto": [
   "Golf 2 legenda",
   "Legenda Zastava 101",
@@ -107,9 +111,10 @@
   "legenda balkanskih puteva",
   "Opel Kadet Suza",
   "Legenda Mali div",
-  "Legenda Fiat Punto"
+  "Legenda Fiat Punto",
+  "Renault 4 istorija"
  ],
- "toon_turn_yugo_toons": 30,
+ "toon_turn_yugo_toons": 33,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -130,7 +135,9 @@
   "led-riba",
   "kaput",
   "pun-stomak",
-  "svi-ignorisu"
+  "svi-ignorisu",
+  "dve-case",
+  "pecanje i šala"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
@@ -147,7 +154,7 @@
   "Family wedding drama",
   "Neighbor Money Revenge"
  ],
- "toon_turn_malogaze_whatif": 18,
+ "toon_turn_malogaze_whatif": 19,
  "titles_used": [
   "Gamer vs. Real Life: Ultimate Dilemma",
   "The Ultimate Gen Z Dilemma: Pick Your Poison",
