@@ -1,5 +1,5 @@
 {
- "updated": 1798645078,
+ "updated": 1798647169,
  "clips": [
   {
    "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
@@ -474,32 +474,6 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229141956_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229141956_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_0.mp4",
-   "made_at": 1798554625,
-   "hook": "Zašto svi pričaju o novom vlogu",
-   "title": "Baka Prase otkrio neverovatne brojke vlogmasa",
-   "caption": "Baka Prase flexes insane Vlogmas view count after Marko Jack clip drops. Are you watching every vlog?",
-   "layout": "irl",
-   "duration": null,
-   "said": "njegovom devojkom, milioni dvesta hiljada pregleda za 24 sata. Marko, Jack i Miki, njegova devojka u klipu, milioni dvesta hiljada pregleda za 24 sata. Klip dizajn kuću od juče, vlogmas.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "milijoni → milioni",
-     "milijoni → milioni",
-     "Dezidan → dizajn"
-    ],
     "rejected": null
    }
   },
@@ -1088,19 +1062,31 @@
    }
   },
   {
-   "name": "20261230101329_0_crtaci_PopeyeTheSailorMeetsSindbadTheSailor_726.mp4",
-   "streamer": "crtaci",
-   "thumb": null,
+   "name": "20261230155629_0_pink_videoplayback_802.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230155629_0_pink_videoplayback_802.jpg",
    "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230101329_0_crtaci_PopeyeTheSailorMeetsSindbadTheSailor_726.mp4",
-   "made_at": 1798625609,
-   "hook": "Kad brat objašnjava rusku salatu",
-   "title": "Priprema ruske salate na balkanski način | Crtani #6",
-   "caption": "Rasprava oko seckanja sastojaka za rusku salatu eskalira, dok zet Popaj vreba praseće pečenje. Glasovi su AI.",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230155629_0_pink_videoplayback_802.mp4",
+   "made_at": 1798647160,
+   "hook": "Kad u školi optuže tebe a stvarno nisi ti",
+   "title": "Žvaka na stolici",
+   "caption": "Zorici zalepili žvaku na stolicu, osumnjičeni odmah pronađen 😂 Ko je po vama krivac ovde?",
    "layout": "wide",
    "duration": null,
-   "said": null,
-   "check": null
+   "said": "je stavio žvaku na moje zelene? Izvini, molim. je tvoja? Mislim da je Despić mi to je tvoja, okej. A nisam ja. Jesi to ti? Da, da, nisam ja, nisam ja. Despiće, Despiće. Despiće, Kako si video, ba, to meni čudno. To i mi žvaka na zelene. Da ne može da pritisne. Ja sam očekivao da da se zalepim, da, dobro, okej. Eto, vidite čime moramo da se bavimo ovde, okej. Kao u vrtiću. Bukvalno. To su novi.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "pritisme. → pritisne",
+     "očekio → očekivao",
+     "Ete, → Eto",
+     "Bukvalo. → Bukvalno"
+    ],
+    "rejected": null
+   }
   }
  ]
 }
