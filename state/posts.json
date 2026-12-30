@@ -1,82 +1,5 @@
 [
  {
-  "name": "20261216072305_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
-  "request_id": "efa8a07edeab4c3c8d71a514e456ad3b",
-  "posted_at": 1797433887,
-  "streamer": "zile",
-  "hook": "Zile uleteo u zasedu sa Lambom",
-  "title": "Zile uleteo pravo u zasedu na strimu",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261216072305_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
-  "request_id": "76fb3e9476d14503baa3842e4580e0ee",
-  "posted_at": 1797437493,
-  "streamer": "zile",
-  "hook": "Koliko je novca Zile upravo uzeo",
-  "title": "Zile podelio plen od 2 miliona",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram",
-   "youtube"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "default",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261216011156_r_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
-  "request_id": "0f8e079c14bc4b36b57b1eabbb576b90",
-  "posted_at": 1797437579,
-  "streamer": "ljatif",
-  "hook": "Ljatif objasnio dramu oko ba\u010denog telefona",
-  "title": "Ljatif otkrio \u0161ta se stvarno desilo sa telefonom",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": "20261213215216_00_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261216151347_00_kaicenat_v2959980078_16449.mp4",
-  "request_id": "83b13d0708e0471f93b819ac5a1d36fa",
-  "posted_at": 1797441212,
-  "streamer": "kaicenat",
-  "hook": "Ray surprised Kai Cenat with this gift",
-  "title": "Kai Cenat Reacts To Ray's Insane Birthday Gift",
-  "layout": "irl",
-  "source": "twitch-vod",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "kai",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261216142808_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_54515.mp4",
   "request_id": "ac71a76e22124dc7aa28fd0ed3c1dddc",
   "posted_at": 1797444706,
@@ -8548,5 +8471,97 @@
   "direct": null,
   "links": {},
   "edit_style": true
+ },
+ {
+  "name": "20261230181243_00_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+  "request_id": "e4c5ce7757964fb48dbf5690db144cad",
+  "posted_at": 1798668678,
+  "streamer": "dom",
+  "hook": "Why can't Dom move his character",
+  "title": "Dom CANNOT MOVE in this broken custom game",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798654898,
+  "check": {
+   "ai": true,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798669123_toon_carczarr_auto",
+  "request_id": "1c2eabff5a4a4448ab8cced950600bbf",
+  "posted_at": 1798669123,
+  "streamer": "toon",
+  "hook": "Renault 4: Francuz sa du\u0161om",
+  "title": "Renault 4: Francuz sa du\u0161om",
+  "layout": "toon",
+  "source": "auto: Renault 4 istorija",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "carczarr_auto",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "1798669201_toon_yugo_toons",
+  "request_id": "d0a2e0336cba45aa80f1084400246157",
+  "posted_at": 1798669201,
+  "streamer": "toon",
+  "hook": "Mujo na pecanju",
+  "title": "Mujo na pecanju",
+  "layout": "toon",
+  "source": "vic: pecanje i \u0161ala",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "1798670009_wyr_malogaze_wyr",
+  "request_id": "28343e68c64c4ce6b7a7de97bc536047",
+  "posted_at": 1798670009,
+  "streamer": "wyr",
+  "hook": "The Ultimate Everyday Life & Gaming Would You Rather!",
+  "title": "The Ultimate Everyday Life & Gaming Would You Rather!",
+  "layout": "wyr",
+  "source": "Get $100 every time you win a ranked match",
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "malogaze_wyr",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": false
  }
 ]
