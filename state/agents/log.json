@@ -3,12 +3,6 @@
   "at": 1797860447,
   "agent": "orchestrator",
   "kind": "handoff",
-  "text": "→ researcher: Run after the Gemini quota resets, not in the afternoon. Find 5 current Balkan streamer disputes (not reality-show footage) that fit our 'tangible argument' pattern. Also find 2 Baka Prase angles, since that account has no clips. Give a source for each and mark anything you could not verify."
- },
- {
-  "at": 1797860447,
-  "agent": "orchestrator",
-  "kind": "handoff",
   "text": "→ creator: Write 6 hooks in Serbian latinica for the next Mire and Ljatif clips, each built on a concrete dispute (object, money or accusation). Follow the style of 'Da li Mire stvarno botuje preglede?' and 'Koliko Ljatif duguje Baki za kameru?'. Add 3 short hook ideas for carczarr_baka. Keep them short and plain."
  },
  {
@@ -1798,5 +1792,11 @@
   "agent": "checker",
   "kind": "done",
   "text": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
+ },
+ {
+  "at": 1798625397,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
