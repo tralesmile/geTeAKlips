@@ -1,44 +1,5 @@
 [
  {
-  "name": "20261215183445_01_genije_01a27480-6bd8-792b-98e5-73b522643f61_62771.mp4",
-  "request_id": "6670210c0aca439a86d3eb91657839e6",
-  "posted_at": 1797430344,
-  "streamer": "genije",
-  "hook": "Genije shvatio kakvu je gre\u0161ku napravio",
-  "title": "Genije uni\u0161tio auto zbog ogromne gre\u0161ke na RP",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261215211518_01_kaicenat_clip1078068158_0.mp4",
-  "request_id": "926b03d30190430791a7d717dfff0ec4",
-  "posted_at": 1797430431,
-  "streamer": "kaicenat",
-  "hook": "Why did Kai Cenat say that",
-  "title": "Kai Cenat on dangerous potential in GTA 6",
-  "layout": "split",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "kai",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261216072305_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_1853.mp4",
   "request_id": "efa8a07edeab4c3c8d71a514e456ad3b",
   "posted_at": 1797433887,
@@ -8535,5 +8496,57 @@
   "direct": null,
   "links": {},
   "edit_style": false
+ },
+ {
+  "name": "20261229222321_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+  "request_id": "2103b1473afa4d8897e7149103ac2b17",
+  "posted_at": 1798665043,
+  "streamer": "bakaprase",
+  "hook": "Za\u0161to je Baka ovoliko poludeo od sre\u0107e",
+  "title": "Baka Prase \u0161okiran uspehom novog videa",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798583619,
+  "check": {
+   "ai": true,
+   "fixed": 3,
+   "dropped": 0
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261230203054_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_28903.mp4",
+  "request_id": "fdc8757aea134ad9b8df96c83fd3497e",
+  "posted_at": 1798665103,
+  "streamer": "zile",
+  "hook": "Zile ostao u \u0161oku nakon ovoga",
+  "title": "Zile totalno izgubio kontrolu tokom me\u010da",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798663373,
+  "check": {
+   "ai": true,
+   "fixed": 7,
+   "dropped": 5
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]

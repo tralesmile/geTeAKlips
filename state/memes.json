@@ -3386,6 +3386,41 @@
   "request_id": "1971b1b763994e92b65e6654f21dc096",
   "direct": null,
   "likes": 0,
-  "views": 154
+  "views": 152
+ },
+ {
+  "format": "chat",
+  "topic": "daljinski baterije i karton",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ćale",
+    "text": "Ne radi daljinski, opet si nešto pritiskao pre nego što si otišao"
+   },
+   {
+    "from": "Ja",
+    "text": "Nisam ništa dirao, verovatno su se samo istrošile baterije, kupiću nove danas kad krenem kući"
+   },
+   {
+    "from": "Mama",
+    "text": "Nemoj da bacas pare, resio je tata vec"
+   },
+   {
+    "from": "Ćale",
+    "text": "Izgrizao sam ih malo i podbacio parče kartona od šibica, radi odlično samo mora da se stane na metar od televizora"
+   }
+  ],
+  "jokes": [],
+  "caption": "Balkanski servis bele tehnike ne priznaje kupovinu novih baterija dok se stare ne izujedaju bar tri puta. 😂 Da li i vaš ćale ima ovaj patent u kući?",
+  "comment": "Koliko daljinskih u kući vam trenutno radi na foru 'udari ga malo o dlan'? 😭👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798665652,
+  "request_id": "8b61c36f926f48cfb2f261716af596f2",
+  "direct": null
  }
 ]
