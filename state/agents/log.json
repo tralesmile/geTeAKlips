@@ -2,12 +2,6 @@
  {
   "at": 1797860447,
   "agent": "orchestrator",
-  "kind": "handoff",
-  "text": "→ designer: Review the captions and first-frame text for the next 3 gta and balkan2 posts and make each one clearer and punchier. Write any caption-style change as a PROPOSAL for the owner. Do not change live posts."
- },
- {
-  "at": 1797860447,
-  "agent": "orchestrator",
   "kind": "done",
   "text": "Drama clips are our engine, but AI quota is out and Baka Prase has no clips. Ops is checking both today. Please OK the free 2nd Gemini key idea and the 6 items waiting for you."
  },
@@ -1798,5 +1792,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "nothing new approved · 1 waiting for your OK"
+ },
+ {
+  "at": 1798627308,
+  "agent": "claude_director",
+  "kind": "start",
+  "text": "Daily check, fixes and approved builds"
  }
 ]

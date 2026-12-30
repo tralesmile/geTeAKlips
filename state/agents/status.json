@@ -81,9 +81,9 @@
   },
   "claude_director": {
    "runs": 9,
-   "state": "done",
+   "state": "working",
    "task": "Daily check, fixes and approved builds",
-   "started_at": 1798540911,
+   "started_at": 1798627308,
    "finished_at": 1798540938,
    "last_ok": 1798540938,
    "summary": "Checked runs (all green), errors (Kick timeouts, empty baka/reality/crtaci queues). Built the approved Kick listing retry."
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798625404,
+ "current": "claude_director",
+ "updated": 1798627308,
  "done_today": {
   "2026-12-30": [
    "analyst/analyze",
