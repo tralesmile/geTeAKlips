@@ -1,5 +1,5 @@
 {
- "updated": 1798632853,
+ "updated": 1798636377,
  "clips": [
   {
    "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
@@ -345,33 +345,6 @@
      "grlična → grleći",
      "Našto → Nešto",
      "priopis. → propis"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229120850_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "made_at": 1798547739,
-   "hook": "Baka Prase sluša Markove ljubavne poruke",
-   "title": "Marko Jack čita ljubavne poruke Baka Prasetu",
-   "caption": "Marko Jack čita najemotivnije ljubavne poruke koje mu šalje devojka dok ga Baka Prase pomno sluša. Kako vam deluje njihova veza?",
-   "layout": "split",
-   "duration": null,
-   "said": "Ljubavi, volim te, ne sekiraj se ništa. Znaš, malo sam mi tužan. Ja ja napisao, volim tebe, ja se sekiram što nisam pored tebe, hoću tebe, ne mogu bez tebe. Ljubavi, stvarno ne mogu. Iskreno. Dobro, dobro, ne? Čekajte, kaže, ljubim te, ne budi tužan, ovo, ono, Miki, jedva čekam da te vidim i poljubim stvarno.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 3,
-    "texts_fixed": [],
-    "examples": [
-     "sekirajmoj → sekiraj",
-     "tužen. → tužan",
-     "je → ja",
-     "Iskri. → Iskreno."
     ],
     "rejected": null
    }
@@ -1113,33 +1086,6 @@
    }
   },
   {
-   "name": "20261229235603_00_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
-   "streamer": "lux27",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229235603_00_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229235603_00_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
-   "made_at": 1798588651,
-   "hook": "Lux27 progovorio o ratu sa Markom Jackom",
-   "title": "Lux27 otkrio celu istinu o sukobu sa Markom Jackom",
-   "caption": "Lux27 je konačno otkrio šta se dešavalo iza kulisa i zašto ga je Marko Jack blokirao na Instagramu. Ko je ovde u pravu? #lux27 #markojack #balkan #drama #smesno",
-   "layout": "irl",
-   "duration": null,
-   "said": "Reaguj na princ Marko Jack Tuča. Neću da reagujem, zvao me je danas Marko Jack na telefon da mi kaže da me je blokirao. Ja pričao sa Judijem, ja mu se nisam javio, dodao sam ga u poziv sa Judijem. Judy nije moco da veruje šta je slušao. Zove me Marko Jack, kaže, brate, reci princu da me više ne dira, a ja ću tebe da odblokiram. Jer ako molim, ja nisam ne zna da me je blokirao. Kaže, da, da, reci.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Judyem, → Judijem,",
-     "Judyem. → Judijem.",
-     "mogo → moco",
-     "vjeruje → veruje"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
    "streamer": "lux27",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.jpg",
@@ -1251,6 +1197,32 @@
    "duration": null,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261230120808_00_kaicenat_clip3945150003_13.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230120808_00_kaicenat_clip3945150003_13.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230120808_00_kaicenat_clip3945150003_13.mp4",
+   "made_at": 1798633086,
+   "hook": "Kai Cenat solved the hardest riddle",
+   "title": "Kai Cenat Solves Impossible Car Riddle",
+   "caption": "Kai Cenat tries to solve a three-letter riddle and goes crazy when he gets it right. Did you guess it before him?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Three letter word that starts G, gas. It's three letters but it starts G, G. A three letter word. Wait, wait, car, car, car. Yes! Yes! Car! Oh my god. Bang!",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "with → G,",
+     "with → G,",
+     "gas. → G."
+    ],
+    "rejected": null
+   }
   }
  ]
 }

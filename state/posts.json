@@ -1,62 +1,5 @@
 [
  {
-  "name": "20261213203318_02_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
-  "request_id": "8a6da0f1e6a94a1a96d3da2a77cebbbd",
-  "posted_at": 1797293455,
-  "streamer": "dom",
-  "hook": "Why did Dom violate his furniture?",
-  "title": "Dom Destroys A Viewer Over Their 20K Cabinet",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "dom",
-  "user": "dom",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261215110425_02_kaicenat_clip3731829409_17.mp4",
-  "request_id": "9f80f3d783db4dad9adaa95752f3ee96",
-  "posted_at": 1797336690,
-  "streamer": "kaicenat",
-  "hook": "Why did Kai Cenat say that",
-  "title": "Kai Cenat Messes With GTA 6 NPC",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "kai",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261214202716_00_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_25157.mp4",
-  "request_id": "19df13abc44344d8b3e5797c3700012e",
-  "posted_at": 1797336809,
-  "streamer": "zile",
-  "hook": "Za\u0161to Zile snima vlog iz zatvora?",
-  "title": "Zile zavr\u0161io u zatvoru pa snimio room tour",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261215121810_00_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_0.mp4",
   "request_id": "7f09765dd1e54049bdf935a5b41721f9",
   "posted_at": 1797340283,
@@ -8398,6 +8341,80 @@
   "check": null,
   "profile": "carczarr_story",
   "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261229235603_00_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
+  "request_id": "5f7798c8e45b447a900da091ce81399f",
+  "posted_at": 1798636211,
+  "streamer": "lux27",
+  "hook": "Lux27 progovorio o ratu sa Markom Jackom",
+  "title": "Lux27 otkrio celu istinu o sukobu sa Markom Jackom",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798588651,
+  "check": {
+   "ai": true,
+   "fixed": 4,
+   "dropped": 0
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261229120850_04_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
+  "request_id": "16198f1a01cd47648bea1e1223756bce",
+  "posted_at": 1798636301,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase slu\u0161a Markove ljubavne poruke",
+  "title": "Marko Jack \u010dita ljubavne poruke Baka Prasetu",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798547739,
+  "check": {
+   "ai": true,
+   "fixed": 4,
+   "dropped": 3
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798636373_toon_yugo_toons",
+  "request_id": "ed13e63b3e2b48ba8832b21a9b4ea9a5",
+  "posted_at": 1798636373,
+  "streamer": "toon",
+  "hook": "Mujo zna \u0161ta radi no\u0107u",
+  "title": "Mujo zna \u0161ta radi no\u0107u",
+  "layout": "toon",
+  "source": "vic: dve-case",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
+  "user": "tips",
   "direct": null,
   "links": {},
   "edit_style": false
