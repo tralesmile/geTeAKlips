@@ -3343,8 +3343,45 @@
   "mode": "vicevi",
   "posted_at": 1798645073,
   "request_id": "cc62023445974b52939670156ec1a7dc",
-  "direct": null,
-  "likes": 0,
-  "views": 35
+  "direct": null
+ },
+ {
+  "format": "chat",
+  "topic": "gašenje bojlera pre kupanja",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Idem da se istuširam"
+   },
+   {
+    "from": "Mama",
+    "text": "JESI UGASIO BOJLER?!"
+   },
+   {
+    "from": "Ja",
+    "text": "Jesam mama, ugasio sam"
+   },
+   {
+    "from": "Ćale",
+    "text": "Proveri opet! Komšija Rade zamalo poginuo 1997. jer je ostavio bojler dok se brijao."
+   },
+   {
+    "from": "Mama",
+    "text": "I obuj gumene papuče za svaki slučaj!"
+   }
+  ],
+  "jokes": [],
+  "caption": "Najveći strah svakog balkanskog roditelja čim neko kroči u kupatilo 😂 Koliko puta vam ponove za bojler pre nego što pustite vodu? 👇",
+  "comment": "Da li i vi obavezno gasite bojler ili živite na ivici? ⚡️",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798651391,
+  "request_id": "1971b1b763994e92b65e6654f21dc096",
+  "direct": null
  }
 ]

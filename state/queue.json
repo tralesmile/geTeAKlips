@@ -1,5 +1,5 @@
 {
- "updated": 1798647169,
+ "updated": 1798651698,
  "clips": [
   {
    "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
@@ -1084,6 +1084,355 @@
      "očekio → očekivao",
      "Ete, → Eto",
      "Bukvalo. → Bukvalno"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230161243_1_pink_videoplayback_1379.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230161243_1_pink_videoplayback_1379.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230161243_1_pink_videoplayback_1379.mp4",
+   "made_at": 1798647368,
+   "hook": "Karleuša kad nekome treba da ulepša dan",
+   "title": "Plastična jabuka",
+   "caption": "Karleuša nema filter kad ocenjuje takmičare 🍏 Da li je bila previše surova ili je u pravu?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Pa makar i falš, da bi neko obratio pažnju u šou biznisu na tebe. Lepa, mlada, lepo pevaš, ali kao jedna lepa, plastična jabuka koja sem tog prvog izgleda, tako da kažem, nema ni miris, ni ukus. Od sada bit ću rigorozno...",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "šov → šou"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230161612_2_pink_videoplayback_1692.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230161612_2_pink_videoplayback_1692.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230161612_2_pink_videoplayback_1692.mp4",
+   "made_at": 1798647758,
+   "hook": "Kad ubeđuješ društvo da si u pravu",
+   "title": "Komarac energija",
+   "caption": "Komarac koji želi da nas pojede kao definicija scenske energije 😂 Ko ovde ima jače argumente?",
+   "layout": "irl",
+   "duration": null,
+   "said": "je imala i tek kakvu energiju u samom vokalu. I kao energični komarac koji želi da nas ujede. Ma koji je energični komarac, Jelena Karleuša, trebala preskače ovde ispod gimnastika? Ja bih joj dao Vijaču da preskače i da peva. ako uhvatite ova, dok sam jela moj, ovo, visine, čula sam. Po mom mišljenju, pevački u samom pevanju je imala i nerv, i drive, i sve, sve.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "tekakvu → tek kakvu",
+     "Breštaja, → Karleuša,",
+     "ispičku → ispod",
+     "bi → bih",
+     "uvete → uhvatite",
+     "moj → mom"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230162241_3_pink_videoplayback_1768.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230162241_3_pink_videoplayback_1768.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230162241_3_pink_videoplayback_1768.mp4",
+   "made_at": 1798647827,
+   "hook": "Profesori kad vide da popuštaš sa ocenama",
+   "title": "Dve vaspitne",
+   "caption": "Dve vaspitne i odmah ide pevanje kako treba 💀 Kako vi rešavate iznenadni pad motivacije?",
+   "layout": "split",
+   "duration": null,
+   "said": "Nije pomoć to što vi mislite. Ispljuni kandidata, opleti ga i ja ili sam mu pomogao. Bože, začuvaj. Trgni ga i šamaraj ga ako treba. Trgni se, budalo, trgni se. Čega da se trgne, pevački je bila odlična. niko neće biti vesna.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Ispljuji → Ispljuni",
+     "li → ili",
+     "palabra, → budalo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230162402_4_pink_videoplayback_1959.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230162402_4_pink_videoplayback_1959.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230162402_4_pink_videoplayback_1959.mp4",
+   "made_at": 1798648063,
+   "hook": "Desingerica opisuje prosečnu srpsku svadbu",
+   "title": "Sarma kupus pečenje",
+   "caption": "Ide sarma bajo, ide kupus, ide pečenje 😂 Da li je Desingerica ubo tačan opis naših veselja?",
+   "layout": "irl",
+   "duration": null,
+   "said": "ne samo cupka nje, ostavljena ja nemam. ide, ide, ide, sarma, ide kupus s pečenje, to ti je to i pič i to svira, razumeš? Tako da očekujem da se nešto desi, ne moraš ti da imaš koreografiju, ali da imaš neki kontakt s publikom i sa nama da se nešto tu desi, da nas pokreneš da to što slušaš.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "kupu → kupus",
+     "očekam → očekujem",
+     "coreografiju, → koreografiju",
+     "slušao. → slušaš"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230162746_5_pink_videoplayback_2422.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230162746_5_pink_videoplayback_2422.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230162746_5_pink_videoplayback_2422.mp4",
+   "made_at": 1798648145,
+   "hook": "Desingerica kad pokušava da te uteši",
+   "title": "Skrhana do gola",
+   "caption": "Skrhana do gola u prajmtajmu na televiziji 💀 Kako biste vi reagovali na ovakvu podršku mentora?",
+   "layout": "irl",
+   "duration": null,
+   "said": "li ona plače zato što je sreća, ne skrhana. Nema veze. Skrhana ja tu dolazim. Kako skrhana? Skrhana. Skrhana. dramaturgiji. Ja onda uskačem i kažem. Pokvarili ste, devojci, i dalje plače ti priče.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [
+     "title",
+     "caption",
+     "comment"
+    ],
+    "examples": [
+     "skrkana. → skrhana.",
+     "Skrkana → Skrhana",
+     "skrkana? → skrhana?",
+     "Skrkana. → Skrhana.",
+     "Skrkana. → Skrhana."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230162909_6_pink_videoplayback_2692.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230162909_6_pink_videoplayback_2692.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230162909_6_pink_videoplayback_2692.mp4",
+   "made_at": 1798648474,
+   "hook": "Kad ćale prvi put čuje moderne pesme",
+   "title": "Šta znači lomefobija",
+   "caption": "Bosanac zbunjen modernim tekstovima i terminologijom 😂 Da li i vi razumete reči današnjih pesama?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Ja ništa nisam, ali jedno mi je zaparalo uši, izvinjavam se na svojoj neukosti. Šta znači lomefobija? Lomefobije, strahovi, strahovi. to su dve reči. Ja sam ostao zapanjen da li je moguće da ja stvarno toliko ne znam šta je. Tako je original, Pa popravite malo original za takmičare.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "izvinjam → izvinjavam",
+     "ošto → ostao",
+     "takviće. → takmičare"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230163437_7_pink_videoplayback_4262.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230163437_7_pink_videoplayback_4262.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230163437_7_pink_videoplayback_4262.mp4",
+   "made_at": 1798648724,
+   "hook": "Desingerica kad sazna za svoje korene",
+   "title": "Desingerica Rumun",
+   "caption": "Desingerica priča tečni rumunski pred celom nacijom 🇷🇴 Da li ste znali za ovaj njegov skriveni talenat?",
+   "layout": "gameplay",
+   "duration": null,
+   "said": "Cefal, buketerije, kartofilje. Ne, ne, ne, govoriš rumunski. E, majče moja, ja govorim rumunski, ti ne govoriš. Pa nauči ga. Ti se oblačiš rumunski. Pa nema veze, ni ja ne govorim slovenački. Ja sam vrede, Desingerica, rumun. Rumunjesku. Kako kaže naš rumun? Rumunjesče. Kakva je?",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "čefač, → Cefal",
+     "buketarije, → buketerije",
+     "kartofile. → kartofilje",
+     "bajče → majče"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230163847_8_pink_videoplayback_5690.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230163847_8_pink_videoplayback_5690.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230163847_8_pink_videoplayback_5690.mp4",
+   "made_at": 1798649234,
+   "hook": "Kad sam sebe bodriš jer niko drugi neće",
+   "title": "Sam sebi aplauz",
+   "caption": "Ko će kome ako ne sam sebi aplauz bajo 😂 Koliko često sami sebe pohvalite u toku dana?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Ispić sam sebi uvek na kraju svog izlaganja da aplaudiram. Pa ostao je željan pažnje. Ostao je sebi dam aplauz. Pa ko će ako neće sam? Ko će kome ako ne sam sebi? Pa jeste. Da, i verovatno sam aplaudiram. Ovo je fejk pa da. Ali ti sam sebi aplaudiš. liče, ne razumeš. Toliko se ne voli da ne mogu da opišem. Mora da",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Jespić → Ispić",
+     "aplauzim. → aplaudiram.",
+     "želja → željan",
+     "da → dam",
+     "aplauzim. → aplauz.",
+     "opiče. → opišem."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230164729_9_pink_videoplayback_5892.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230164729_9_pink_videoplayback_5892.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230164729_9_pink_videoplayback_5892.mp4",
+   "made_at": 1798649711,
+   "hook": "Bosanac objašnjava pevanje preko teretane",
+   "title": "Pevački tegovi",
+   "caption": "Kad muzički producent pređe na fitnes terminologiju 💪 Da li vam ima smisla Bosančeva teorija tegova?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Učeš sa glisom, nego direktno pa, a zašto? To je kad diže onaj tegove, pa ovako uradi, a kad diže ovako, teško ide. Znači direktno gađaš na ton, čim ga takneš, bataljuj. Bravo, bravo. Znači kad dižeš tegove, nemoj da dižeš tegove pa, nego ne.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230165514_10_pink_videoplayback_6617.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230165514_10_pink_videoplayback_6617.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230165514_10_pink_videoplayback_6617.mp4",
+   "made_at": 1798650264,
+   "hook": "Bosanac opisuje idealno pevanje u pola 5",
+   "title": "U pola pet u kafani",
+   "caption": "Kafana pred zatvaranje, Bosanac podnapit vadi pare 💸 Da li je ovo najveći kompliment u narodnoj muzici?",
+   "layout": "irl",
+   "duration": null,
+   "said": "znaš kako pevao? Mora, fakturišemo to. Tačno si pevao kao kad bi kafana radila do šest, a ti u pola pet, onako ja podnapit, i ti pratiš moje onako pokrete, i tako izgovaraš tekst i pogađaš, a ja vadim i dajem. Znači tako ideš u kafanu, Bosanać, jel'? Prema tome, molim. Podnapit ideš u kafanu do šest, jel'? se u kafani... Pa znaš kako to izgleda, vidim ja.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "pjevao? → pevao?",
+     "pjevao → pevao",
+     "Gosanać, → Bosanać,",
+     "jeli? → jel'?",
+     "Ponapit → Podnapit",
+     "jeli? → jel'?"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230170827_12_pink_videoplayback_7999.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230170827_12_pink_videoplayback_7999.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230170827_12_pink_videoplayback_7999.mp4",
+   "made_at": 1798650629,
+   "hook": "Tetke na slavi kad raspravljaju o braku",
+   "title": "Gospođica ili raspuštenica",
+   "caption": "Razlika između gospođice, gospođe i raspuštenice po žiriju 💀 Kako vi zovete neudate posle tridesete?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Ne, ne, ne, gospođica. Samo da kažu, kad su žena u nekim godinama je s one i dalje, a nisu udate s one i dalje, gospođice. Gospođica, onda si gospođica. Ako je razvedena, onda si gospođica. Udata, onda si gospođica. Ali kad imaš 150 godina i dalje, si gospođica. Ako nisi, ako si je razvedena ili sama, normalno si starija gospođica. Nije, ona je raspuštenica, nemojte da prepravljate. Ne, nećemo tako, kakva raspuštenica?",
+   "check": {
+    "ai": true,
+    "fixed": 10,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "gospodjica. → gospođica.",
+     "gospodjice. → gospođice.",
+     "Gospodjica, → Gospođica,",
+     "gospodjica. → gospođica.",
+     "gospodjica. → gospođica.",
+     "Udana, → Udata,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230171031_13_pink_videoplayback_8482.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230171031_13_pink_videoplayback_8482.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230171031_13_pink_videoplayback_8482.mp4",
+   "made_at": 1798651179,
+   "hook": "Kad drug krene da peva svoju omiljenu pesmu",
+   "title": "Gađao bih te nečim",
+   "caption": "Toliko loša druga pesma da bi je gađao nečim samo da stane 😂 Da li vam se ikad desilo ovo u društvu?",
+   "layout": "irl",
+   "duration": null,
+   "said": "druga, kad je krenulo, tu si ušla, kako mi je bilo krivo gađao bi te nečim i samo prekineš, razumeš? Baš mi je bilo krivo. Ja moram zvanično da kažem, ovo je od ovog momenta, omiljeni komentar, ikada ljubim te. Šta? Gađao bi te. Jel mogu ja da kažem neka to?",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "neče → nečim",
+     "izvanično → zvanično"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230171946_14_pink_videoplayback_8765.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230171946_14_pink_videoplayback_8765.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230171946_14_pink_videoplayback_8765.mp4",
+   "made_at": 1798651443,
+   "hook": "Kad se roditelji svađaju oko gluposti",
+   "title": "Ja čujem što ti ne čuješ",
+   "caption": "Bosanac i Viki u večnoj borbi ko bolje čuje falš 👂 Kome vi više verujete u žiriju, Viki ili Bosancu?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Ako kažem strofu, početka do refrena, od početka do refrena, znaš šta je pevala. Ja znam šta je pevala i znam šta sam slušao, ono što, uopšte, to mi je, i relevantno je da ja moram znati pesmu, ja sam čuo ono što ti nećeš čuti, nije tačka, druga pesma.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "pjesma. → pesma"
     ],
     "rejected": null
    }
