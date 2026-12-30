@@ -1,5 +1,5 @@
 {
- "updated": 1798657862,
+ "updated": 1798661643,
  "clips": [
   {
    "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
@@ -1446,33 +1446,6 @@
    }
   },
   {
-   "name": "20261230173816_18_pink_videoplayback_12359.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230173816_18_pink_videoplayback_12359.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230173816_18_pink_videoplayback_12359.mp4",
-   "made_at": 1798652558,
-   "hook": "Drugarice kad te vide posle glou-apa",
-   "title": "Kao iz manastira",
-   "caption": "Iz manastira direktno u ribu za samo jedan krug 👗 Da li je promena stajlinga zaista toliko pomogla?",
-   "layout": "split",
-   "duration": null,
-   "said": "I mogu ti reći da ako je ona uticala na tvoj stajling, ti sad izgledaš malo kao riba. Mislim, nisi više kao ona, kako beše, što radi u opštini ili tako. Čuvarka zatvora je bila. Tako je. Tako žensko. I iz manastira. A i opštinu su spominjali, sve institucije. Sve institucije državne. A što, fali tim ljudima što rade tamo ništa.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "styling, → stajling,",
-     "veše, → beše,",
-     "Čumarka → Čuvarka",
-     "bjela. → bila."
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261230175806_00_kaicenat_clip768065849_10.mp4",
    "streamer": "kaicenat",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230175806_00_kaicenat_clip768065849_10.jpg",
@@ -1683,6 +1656,174 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261230191803_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_28903.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230191803_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_28903.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230191803_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_28903.mp4",
+   "made_at": 1798659092,
+   "hook": "Zile poludeo i uništio sve pred sobom",
+   "title": "Zile poludeo i uništio sve pred sobom",
+   "caption": "Zile se iznervirao i napravio urnebesan haos u ljudima usred streama, urnebesne scene. Da li biste i vi ovako reagovali?",
+   "layout": "split",
+   "duration": null,
+   "said": "Vektore, Vigri je vektore, a se maći pušku. Dobra je na blizinu. Za ovako nešto što smo ja ti sad uradili je...",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "Vehtore. → Vektore,",
+     "vehtore, → vektore,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230193846_00_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_00_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_00_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
+   "made_at": 1798659732,
+   "hook": "Baka Prase otkrio kako je dobio ožiljak",
+   "title": "Baka Prase se borio za fokaču i trenirao Krav Magu 6 godina",
+   "caption": "Baka Prase objašnjava kako je dobio doživotni ožiljak u borbi za fokaču i koliko je trenirao Krav Magu. Da li biste verovali ovoj priči?",
+   "layout": "irl",
+   "duration": null,
+   "said": "sam se s Pinkiem, brate, za poslednje parče fokače, brate. I, brate, pobedio sam. I bila fokačica. Pobedio sam, brate, uzeo sam fokačicu, ali sam dobio doživotni ožiljak, brate. Ali takav je dogovor bio, brate, ne ljutim se ja, ne ljutim se on, brate. Taki sam ti ja. Malo mu smeta što je izgubio, ali, brate, jebi ga, ipak sam ja trenirao krav maga šest godina.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "posljednje → poslednje",
+     "uzio → uzeo",
+     "trenirio → trenirao"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230193846_01_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_01_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_01_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
+   "made_at": 1798659899,
+   "hook": "Baka Prase neočekivano spomenuo Vučića",
+   "title": "Baka Prase poludeo dok je pričao o šahu",
+   "caption": "Baka Prase pokušava da se seti poznatog šahiste pa odjednom kreće da viče usred strima. Kako reagujete na ovo?",
+   "layout": "irl",
+   "duration": null,
+   "said": "on mi je omiljenik da ga gledam, jao. Setite, se naš želudac da bude padala iPhone dana. Gde ja sam, ono to i mislim. Kako se zove šahista, on je Kasparov, brate. Pa Kasparov. Kako se zove, to mu je prezime, brate. da je. Setite mi na kvarove, na vuče.",
+   "check": {
+    "ai": true,
+    "fixed": 10,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "omljenik → omiljenik",
+     "Peti, → Setite",
+     "si → se",
+     "želak → želudac",
+     "podala → padala",
+     "-a. → dana"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230193846_02_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_02_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_02_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
+   "made_at": 1798660045,
+   "hook": "Baka Prase objasnio problem sa telefonom",
+   "title": "Baka Prase brutalno o telefonima koji koče",
+   "caption": "Baka Prase iskreno i kroz smeh objašnjava zašto je bolje da telefon malo zakoči nego da ima druge probleme.",
+   "layout": "wide",
+   "duration": null,
+   "said": "šta, koči, nemam lovce da kupi hit, no mi trebaju. Šta sve hit, pa meni treba. Uf, brate. Šta, ne, tek, Brate, boli je iPhone da koči nego čuka, brate. Urazi. lepo Odmah ti kažem, brate. Nekom koči čuka, odem. Da, da, meni. A nekom iPhone? Nekom prednjačenju. Nek meni, brate, čuka.",
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230193846_03_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_03_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_03_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
+   "made_at": 1798660244,
+   "hook": "Baka Prase poslao lud rejd na strim",
+   "title": "Baka Prase poslao brutalni rejd i najavio BMW",
+   "caption": "Baka Prase u svom prepoznatljivom stilu šalje masovan rejd na drugi strim i viče svima da uzmu iPhone i BMW.",
+   "layout": "irl",
+   "duration": null,
+   "said": "braćo, reodujemo vavadu akaunt na Kiku, idite tamo, tamo je giveaway, šaljemo vas tamo za iPhone i za BMW, srećno i svi da se vratite s iPhone -om i sa BMW -om, pišite baka raid i brate, sa srećom.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [
+     "braće, → braćo,",
+     "oredujemo → reodujemo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230193846_04_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_04_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_04_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
+   "made_at": 1798660493,
+   "hook": "Šta morate napisati Baki za besplatan duks",
+   "title": "Baka Prase deli svoju odeću uživo na strimu",
+   "caption": "Baka Prase poklanja dukseve i odeću gledaocima u DM-u ali pod jednim veoma čudnim uslovom koji je nasmejao sve.",
+   "layout": "irl",
+   "duration": null,
+   "said": "neko nam je rekao da si izošao, brate. Brate, ocenite, brate, Duxić, brate. A? Pragmatiko priča, neka dog house, nebitno, brate. Mega već. Ko će Dux, nek mi se javi u DM sa porukom, brate, bole, si sa kurec. Delimo, brate, 2 -3 XL Duxa i jedan... 2 XL.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Pragmatik → Pragmatiko"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230200813_00_reality_7724375636399181074_29.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230200813_00_reality_7724375636399181074_29.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230200813_00_reality_7724375636399181074_29.mp4",
+   "made_at": 1798661293,
+   "hook": "Sanja Grujić u akciji!",
+   "title": "Sanja Grujić – Šokantan trenutak koji će vas nasmejati | #sanjagrujic",
+   "caption": "Sanja Grujić pravi šokantan potez, šta vi mislite?",
+   "layout": "reality",
+   "duration": 29,
+   "said": null,
+   "check": null
   }
  ]
 }
