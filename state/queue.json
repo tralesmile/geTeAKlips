@@ -1,5 +1,5 @@
 {
- "updated": 1798585767,
+ "updated": 1798590704,
  "clips": [
   {
    "name": "20261228142901_00_kaicenat_clip2500288150_19.mp4",
@@ -1123,6 +1123,221 @@
      "caption"
     ],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229232152_0_pink_videoplayback_803.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229232152_0_pink_videoplayback_803.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229232152_0_pink_videoplayback_803.mp4",
+   "made_at": 1798586907,
+   "hook": "Ko je stavio žvaku na moje zeleno?!",
+   "title": "Žvaka misterija",
+   "caption": "Kad krenu teorije zavere na prvom stejdžu u bekstejdžu! 💀 Ko je ovde u pravu? 👇",
+   "layout": "wide",
+   "duration": null,
+   "said": "Žvaku na moje zelene. Izvini, molim. je tvoja. Mislim da je Despić života mi, to je tvoja. A nisam ja. Jesi to ti? Da, da, nisam ja. Despić je, Despić je. Despić je, Despić je. Kada si video, to meni čudno. To je mi žvaka na zeleno. Ja sam očekivao da ćeš samo da se zalepiš. Dobro, okej. Eto, vidite čime moramo da se bavimo ovde, okej. Kao u vrtiću. Bukvalo. To su novine. Ono što bih rekla, Ivan...",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "zelene. → zeleno.",
+     "očekirao → očekivao",
+     "zalepim. → zalepiš"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229232830_1_pink_videoplayback_2699.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229232830_1_pink_videoplayback_2699.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229232830_1_pink_videoplayback_2699.mp4",
+   "made_at": 1798587005,
+   "hook": "Lomefobija - strahovija!",
+   "title": "Lomefobija",
+   "caption": "Kad naučno objašnjenje pesme ode u totalni rikverc. 😭 Da li ste vi čuli za ovo? 👇",
+   "layout": "irl",
+   "duration": null,
+   "said": "znači lomefobija. Lomefobije, strahovi, strahovi. A to su dve reči. Ja sam ostro zapanjen da li je moguće da ja stvarno toliko ne znam šta je. Tako je original, Bosandžija. Pa popravite malo original za takmičare. Ide lomefobije. Kako, kako? Ajde, ajde, otpevaj. Zato što ste mi ne siđa da kaže lome pa zarez fobije, nego se je vezano. Zarez treba da se čuje iako je vezana melodija. Ne može lomefobije.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "ošto → ostro",
+     "bosanac. → Bosandžija",
+     "takviće. → takmičare"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229233008_2_pink_videoplayback_5709.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233008_2_pink_videoplayback_5709.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233008_2_pink_videoplayback_5709.mp4",
+   "made_at": 1798587100,
+   "hook": "Kad sam sebi tapšeš jer te niko drugi neće",
+   "title": "Svoj najveći fan",
+   "caption": "Realnost kad uradiš nešto dobro, ali ekipa bojkotuje. 🤝 Ko se ovako teši? 👇",
+   "layout": "wide",
+   "duration": null,
+   "said": "Ovo je fejk, pa da. Ali ti si sebi aplaudirajte. liče, ne razumeš. Toliko se voli da ne mogu da opiče. Ja moram da uvedem, što kažem, ja ću sam sebi da opalim aplauz. Jelena, razlika je, super, super, super. Ali ti kada aplaudiraš, niko ne, kada Bosanica aplaudira, niko ne. A kada ja aplaudiram, ide aplauza, naravno.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "sam → si",
+     "nikona → niko",
+     "aplaudira, → ne",
+     "nikona → niko",
+     "aplaudira. → ne"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229233155_3_pink_videoplayback_7999.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233155_3_pink_videoplayback_7999.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233155_3_pink_videoplayback_7999.mp4",
+   "made_at": 1798587221,
+   "hook": "Da li je starija gospođica ili raspuštenica?",
+   "title": "Gospođica ili...",
+   "caption": "Kad debata u žiriju ode u pogrešnom pravcu pa se vade na gramatiku. 📚 Ko je ovo smislio? 👇",
+   "layout": "wide",
+   "duration": null,
+   "said": "Ne, ne, ne, gospođica. Samo da kažu, a nisu udate s one i dalje. Gospođica, onda si gospodjica. Kad si udata, onda si gospođa. Udata, onda si gospođa. Ali kad imaš 150 godina i dalje, si gospodjica. Ako nisi, ako si je razvedena ili sama, normalno si... Opet si gospodjica. Starija gospodjica. Starija gospodjica. Nije, ona je raspuštenica, nemojte da... Ne, nećemo tako, kakva raspuštenica. Nešto bi to ružno zvuči raspuštenica. Nije raspuštenica. razvedenuša nekako ne ide kada je",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 11,
+    "texts_fixed": [
+     "hook"
+    ],
+    "examples": [
+     "gospodjica. → gospođica.",
+     "Gospodjica, → Gospođica,",
+     "udana, → udata,",
+     "gospodjica. → gospođa.",
+     "Udana, → Udata,",
+     "gospodjica. → gospođa."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229233343_4_pink_videoplayback_11819.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233343_4_pink_videoplayback_11819.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233343_4_pink_videoplayback_11819.mp4",
+   "made_at": 1798587341,
+   "hook": "Izveo sam ga u studio i udario ga daskom",
+   "title": "Metoda sa daskom",
+   "caption": "Kad mentori počnu da dele pedagoške mere iz prošlog veka. 🪵 Da li biste izdržali ove treninge? 👇",
+   "layout": "irl",
+   "duration": null,
+   "said": "Pravu donio jednu daščicu i stavio mu ovako, kaže šta će ti daska, preko da je bar udario na dasku, taj falš naviše, jer toliko je bilo. A što lažeš da se to desilo, Vasanac? A koga lažeš? Donosi dasku. Jesam. U studiju 5 je bilo. I šta si rekao? Analogija je bila. I šta si rekao? Rekao sam, stavi ovu dasku, možda će udari, da neće otok skoro. Reći ćeš mi koji, ko je bio, neću naglasak. Ko? Pa kaži, pa nema veze.",
+   "check": {
+    "ai": true,
+    "fixed": 7,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Praju → Pravu",
+     "Vazanac? → Vasanac?",
+     "udarit, → udari",
+     "otik → otok",
+     "skoraj. → skoro",
+     "rećiš → Reći ćeš"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229234904_00_kaicenat_clip2464853347_0.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229234904_00_kaicenat_clip2464853347_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229234904_00_kaicenat_clip2464853347_0.mp4",
+   "made_at": 1798588369,
+   "hook": "Kai Cenat caught off guard completely",
+   "title": "Kai Cenat's Sudden Switch Up Is Hilarious",
+   "caption": "Kai Cenat was talking until he got called out and switched up instantly. Did you see his reaction?",
+   "layout": "wide",
+   "duration": null,
+   "said": "you charge for that? What? Snitch Do I charge? You charge. We're going to pay you to snitch. Silky got weed. Right down, right down. Silky got weed. Silky got weed, Lacy's fat. Keep going. Got weed. Jason, I, is kind of wide. Lacey's.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Lacey's → Lacy's"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229235603_00_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
+   "streamer": "lux27",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229235603_00_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229235603_00_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
+   "made_at": 1798588651,
+   "hook": "Lux27 progovorio o ratu sa Markom Jackom",
+   "title": "Lux27 otkrio celu istinu o sukobu sa Markom Jackom",
+   "caption": "Lux27 je konačno otkrio šta se dešavalo iza kulisa i zašto ga je Marko Jack blokirao na Instagramu. Ko je ovde u pravu? #lux27 #markojack #balkan #drama #smesno",
+   "layout": "irl",
+   "duration": null,
+   "said": "Reaguj na princ Marko Jack Tuča. Neću da reagujem, zvao me je danas Marko Jack na telefon da mi kaže da me je blokirao. Ja pričao sa Judijem, ja mu se nisam javio, dodao sam ga u poziv sa Judijem. Judy nije moco da veruje šta je slušao. Zove me Marko Jack, kaže, brate, reci princu da me više ne dira, a ja ću tebe da odblokiram. Jer ako molim, ja nisam ne zna da me je blokirao. Kaže, da, da, reci.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Judyem, → Judijem,",
+     "Judyem. → Judijem.",
+     "mogo → moco",
+     "vjeruje → veruje"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
+   "streamer": "lux27",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
+   "made_at": 1798588728,
+   "hook": "Zašto je Meridian otkazao sponzorstvo Luxu?",
+   "title": "Lux27 iskreno o otkazu sponzorstva i novoj direktorki",
+   "caption": "Lux27 otkriva detalje oko otkaza sponzorstva i nove direktorke koja pojma nema o kazino industriji. Šta vi mislite o ovome? #lux27 #meridian #zanimljivo #balkan",
+   "layout": "irl",
+   "duration": null,
+   "said": "Da, Meridian mi je otkazao sponsorstvo. Nemam ništa protiv toga, osim što se u Meridianu promenila direktorka. Ta direktorka je došla, brate, iz neke desete firme. Nema pojma kako se radi kazino industrija.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "promijenila → promenila"
+    ],
     "rejected": null
    }
   }
