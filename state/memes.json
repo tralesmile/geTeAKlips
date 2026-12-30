@@ -3320,5 +3320,27 @@
   "posted_at": 1798632757,
   "request_id": "bfde0733edce404f85ea58b554a83390",
   "direct": null
+ },
+ {
+  "format": "jokes",
+  "topic": "balkanski vicevi i humor",
+  "label": "VICEVI",
+  "text": "",
+  "title": "4 viceva za danas, treći me ubio",
+  "items": [],
+  "slides": [],
+  "chat": [],
+  "jokes": [
+   "Učiteljica pita Pericu:\n- Perice, gde se nalazi Tihookeanski okean?\nPerica:\n- Ne znam nastavnice, u našoj kući se gleda samo Pink!",
+   "Unuk pokazuje babi pametni sat:\n- Baba, ovaj sat meri korake, pritisak i kvalitet sna!\nBaba:\n- A je l' meri koliko sam se napatila dok sam vas sve podigla?",
+   "Zaustavlja policajac vozača u dva ujutru:\n- Gospodine, gde ste krenuli u ovo doba?\n- Na predavanje o štetnosti alkohola i noćnog izlaska.\n- Ko drži to predavanje sad?!\n- Moja žena, čim uđem u kuću!",
+   "Žali se komšija doktoru:\n- Doktore, kad god pijem kafu, peče me desno oko.\nDoktor ga pogleda pa kaže:\n- Sledeći put probaj da izvadiš kašičicu iz šoljice."
+  ],
+  "caption": "Malo dobrog starog humora da nam ulepša dan! ⬇️ Prevuci i javi koji te je najviše nasmejao.",
+  "comment": "Koji vic je pobedio: 1, 2, 3 ili 4? 👇",
+  "mode": "vicevi",
+  "posted_at": 1798645073,
+  "request_id": "cc62023445974b52939670156ec1a7dc",
+  "direct": null
  }
 ]

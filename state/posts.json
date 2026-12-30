@@ -1,44 +1,5 @@
 [
  {
-  "name": "20261215115437_00_genije_01a27480-6bd8-792b-98e5-73b522643f61_73571.mp4",
-  "request_id": "40f17f76f1c04a72ac8eaf31efe22510",
-  "posted_at": 1797351044,
-  "streamer": "genije",
-  "hook": "Za\u0161to Genije ne veruje ovom glumcu?",
-  "title": "Genije ne veruje ko se vratio da glumi",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram",
-   "youtube"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "default",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261215113520_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_2205.mp4",
-  "request_id": "55ab2dcf3d474711a8930241fc3e9abe",
-  "posted_at": 1797351256,
-  "streamer": "mireoriginal",
-  "hook": "Za\u0161to je Mire ovoliko poludeo",
-  "title": "Mire pobesneo na saigra\u010da zbog gre\u0161ke u akciji",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261215125729_00_kaicenat_clip2327190376_5.mp4",
   "request_id": "c48f5f25f8f442778ed7d8afbfeffd4a",
   "posted_at": 1797354698,
@@ -8446,5 +8407,57 @@
   "links": {},
   "mirror_of": "maligangster",
   "edit_style": false
+ },
+ {
+  "name": "20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
+  "request_id": "e2fcf85eaa7243dc848a9fa8693179be",
+  "posted_at": 1798644391,
+  "streamer": "delic",
+  "hook": "Deli\u0107 poludeo kad je video cifru",
+  "title": "Deli\u0107 pobesneo i napravio haos zbog donacija",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798600519,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 0
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261229202704_01_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.mp4",
+  "request_id": "420299a8104d4890b420689b26600ccb",
+  "posted_at": 1798644511,
+  "streamer": "tutz",
+  "hook": "Kako je Tutz ovo pre\u017eiveo",
+  "title": "Tutz neo\u010dekivano do\u017eiveo poraz",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798576451,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]

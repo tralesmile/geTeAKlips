@@ -1,5 +1,5 @@
 {
- "updated": 1798639988,
+ "updated": 1798645078,
  "clips": [
   {
    "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
@@ -730,30 +730,6 @@
    }
   },
   {
-   "name": "20261229202704_01_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229202704_01_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229202704_01_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.mp4",
-   "made_at": 1798576451,
-   "hook": "Kako je Tutz ovo preživeo",
-   "title": "Tutz neočekivano doživeo poraz",
-   "caption": "Tutz je doživeo potpunu dramu u završnici meča i ostao u šoku. Šta biste vi uradili u ovoj situaciji?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Ljudi.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "guys. → Ljudi"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229213827_00_kaicenat_clip2464853347_0.mp4",
    "streamer": "kaicenat",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229213827_00_kaicenat_clip2464853347_0.jpg",
@@ -1085,32 +1061,6 @@
     ],
     "examples": [
      "srgani → Organi"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
-   "made_at": 1798600519,
-   "hook": "Delić poludeo kad je video cifru",
-   "title": "Delić pobesneo i napravio haos zbog donacija",
-   "caption": "Delić se totalno zapalio kad je video koliko se para skupilo za Barič! Brat ne veruje šta se dešava. Ko je kralj lajva? #delić #akcija #balkan",
-   "layout": "wide",
-   "duration": null,
-   "said": "Hvala puno, krle, klisa. Ide novi sad jako, ide novi sad jako. Hvala puno na 100 eura za barić. Inače vidim da je Miki u četu. Miki, kako je Zoki kockarčina smrdljiva. Ne, a što to, brate? Znači, što to? Ne moraš baš kad je humanitarni live to, brate. Znači, nemojte u donacijama ružne stvari praviti smo live za neko...",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "napravili → praviti"
     ],
     "rejected": null
    }
