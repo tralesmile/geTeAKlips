@@ -1,43 +1,5 @@
 [
  {
-  "name": "20261213211017_00_ljatif_01a2627f-9490-79b8-ac03-9d28faa7e43f_0.mp4",
-  "request_id": "56e1b22968eb46bba7d012f4a87eebe6",
-  "posted_at": 1797282658,
-  "streamer": "ljatif",
-  "hook": "Za\u0161to Ljatif krije cenu ove kamere",
-  "title": "Ljatif otkrio cenu Bakine kamere od 3000 evra",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "default",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261213222100_01_mireoriginal_01a2661a-b8c8-722a-ba26-b5a2d71b3af1_7605.mp4",
-  "request_id": "55f303a09418422ebc3da995064e0b0d",
-  "posted_at": 1797282745,
-  "streamer": "mireoriginal",
-  "hook": "Za\u0161to Mire misli da su mrtvi?",
-  "title": "Mire u totalnoj panici u GTA RP",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261213203318_02_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
   "request_id": "8a6da0f1e6a94a1a96d3da2a77cebbbd",
   "posted_at": 1797293455,
@@ -8391,5 +8353,53 @@
    "YouTube": "https://www.youtube.com/watch?v=MxjiACJpqm4"
   },
   "edit_style": true
+ },
+ {
+  "name": "20261230032827_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
+  "request_id": "071595841bd04d5880193f0aa88bbef4",
+  "posted_at": 1798632622,
+  "streamer": "zile",
+  "hook": "Koliko miliona je Zile upravo \u010duo?",
+  "title": "Zile i pregovori o milionima: nije mogao da veruje",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798601477,
+  "check": {
+   "ai": true,
+   "fixed": 3,
+   "dropped": 5
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798632850_toon_carczarr_story",
+  "request_id": "d49fa77e6a9c4fdcbd230a671cf87bd5",
+  "posted_at": 1798632850,
+  "streamer": "toon",
+  "hook": "Kako je Mujo dobio limuzinu",
+  "title": "Kako je Mujo dobio limuzinu",
+  "layout": "toon",
+  "source": "prica: poklon od punca",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "carczarr_story",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
  }
 ]
