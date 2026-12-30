@@ -261,5 +261,78 @@
   "at": 1798621901,
   "task": "Draft energetic Serbian latinica hooks for newly clipped Mire and Ljatif drama moments ready for TikTok.",
   "new_proposals": 0
+ },
+ "designer": {
+  "summary": "Upper banner text on Balkan clips cleanly clears streamer faces and webcams, while Kai question hooks continue driving top engagement.",
+  "reviews": [
+   {
+    "n": 1,
+    "clip": "20261230032827_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
+    "score": 7,
+    "thumb": "Webcam is safe in top left corner without banner obstruction, but mid-screen subtitle sits close to crate items; keep subtitles slightly lower.",
+    "better_hook": "Zašto je Zile odjednom vrisnuo na lajvu?"
+   },
+   {
+    "n": 2,
+    "clip": "20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
+    "score": 8,
+    "thumb": "Top banner is well-spaced above Delić's head and avoids both the IRL camera and bottom-left PiP box; layout is clean and readable.",
+    "better_hook": "Delić zanemeo kad je video donaciju za Barič"
+   },
+   {
+    "n": 3,
+    "clip": "20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
+    "score": 8,
+    "thumb": "Top black bar leaves Lux's head fully visible, with subtitle centered on chest level above the microphone.",
+    "better_hook": "Lux27 otkrio zašto je Meridian pukao s njim"
+   },
+   {
+    "n": 4,
+    "clip": "20261229234904_00_kaicenat_clip2464853347_0.mp4",
+    "score": 8,
+    "thumb": "Good framing with fan leaning in; lower-third subtitles do not block either Kai's face or the visitor's gesture.",
+    "better_hook": "Why did this guy corner Kai at his desk?"
+   }
+  ],
+  "style_rules": [
+   "Specific conflict and question hooks ('Why did this fan...') deliver the best Kai views (up to 31,091 views vs 1,182 median).",
+   "Top banner cards must sit in the top 15% margin so streamer head and webcam boxes remain completely uncovered.",
+   "Center-screen subtitles should align across upper chest level to avoid covering facial reactions and bottom platform controls."
+  ],
+  "looked_at": [
+   {
+    "n": 1,
+    "clip": "20261230032827_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
+    "streamer": "zile",
+    "hook": "Šta je Zile upravo čuo?",
+    "caption": "Zile prvo mirno priča, a onda mu sve pukne i krene da viče \"ne ne ne\". Reakcija koju morate da vidite. Šta mislite, šta ga je tako izbacilo iz takta?"
+   },
+   {
+    "n": 2,
+    "clip": "20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
+    "streamer": "delic",
+    "hook": "Delić poludeo kad je video cifru",
+    "caption": "Delić se totalno zapalio kad je video koliko se para skupilo za Barič! Brat ne veruje šta se dešava. Ko je kralj lajva? #delić #akcija #balkan"
+   },
+   {
+    "n": 3,
+    "clip": "20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
+    "streamer": "lux27",
+    "hook": "Zašto je Meridian otkazao sponzorstvo Luxu?",
+    "caption": "Lux27 otkriva detalje oko otkaza sponzorstva i nove direktorke koja pojma nema o kazino industriji. Šta vi mislite o ovome? #lux27 #meridian #zanimljivo #balkan"
+   },
+   {
+    "n": 4,
+    "clip": "20261229234904_00_kaicenat_clip2464853347_0.mp4",
+    "streamer": "kaicenat",
+    "hook": "Kai Cenat caught off guard completely",
+    "caption": "Kai Cenat was talking until he got called out and switched up instantly. Did you see his reaction?"
+   }
+  ],
+  "agent": "designer",
+  "job": "design",
+  "at": 1798621926,
+  "task": "Check upper-zone banner text placement on upcoming Mire and Ljatif clip frames to keep streamer faces completely clear.",
+  "new_proposals": 0
  }
 }
