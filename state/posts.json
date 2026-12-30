@@ -1,24 +1,5 @@
 [
  {
-  "name": "20261214202716_01_zile_01a26fca-0bd0-77cc-ae68-9dc525654819_25157.mp4",
-  "request_id": "a5c1112922a04bd0b5b52c8d56d0cafe",
-  "posted_at": 1797369145,
-  "streamer": "zile",
-  "hook": "Koliko je plena Zile upravo ukrao?",
-  "title": "Zile ukrao sav plen i 800 hiljada ke\u0161a",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261215111844_01_dom_01a25922-1aa8-726a-9f23-872069ec5a20_8337.mp4",
   "request_id": "1baf12a0da6f4302a5d543a4b77fec4e",
   "posted_at": 1797379872,
@@ -8503,5 +8484,31 @@
   "direct": null,
   "links": {},
   "edit_style": false
+ },
+ {
+  "name": "20261229222321_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+  "request_id": "c31a39e5b20246ad9a367d6d80b1a5fe",
+  "posted_at": 1798657837,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase otkrio koliko je zaradio",
+  "title": "Baka Prase otkrio svoju mese\u010dnu zaradu",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798583431,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 0
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]

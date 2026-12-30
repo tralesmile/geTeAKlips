@@ -1,5 +1,5 @@
 {
- "updated": 1798655135,
+ "updated": 1798657862,
  "clips": [
   {
    "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
@@ -807,30 +807,6 @@
    }
   },
   {
-   "name": "20261229222321_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "made_at": 1798583431,
-   "hook": "Baka Prase otkrio koliko je zaradio",
-   "title": "Baka Prase otkrio svoju mesečnu zaradu",
-   "caption": "Baka Prase opens up about his monthly earnings and explains why Vlogmas costs left him with almost nothing. Are you surprised by this figure?",
-   "layout": "irl",
-   "duration": null,
-   "said": "Ne paničite, imam para i dalje. Mislim, sad ove mesece sam samo zaradio 350 .000 evra, ali jebiga. Preživeće moj mesec nekako, jebiga. Držite mi palčeve da pregura moj mesec. Ali hoću kažem, opet, psihički je sve to naporno. Nikad manja zarada ove godine, a nikad već i trošak.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "mese → mesece"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229222321_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
@@ -1537,6 +1513,174 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230181243_01_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_01_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_01_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798655259,
+   "hook": "Dom finds an infinite combo cheat",
+   "title": "Dom DISCOVERS an infinite cheat live on stream",
+   "caption": "Dom and his friends test a fan-made fighting game and immediately discover a broken infinite attack cheat. What would you do?",
+   "layout": "split",
+   "duration": null,
+   "said": "He's got to be spamming LB right now. He needs to be spamming LB. that's it. left. You need to be spamming L1 during that, Kai. Yo, Dom, you got your first LTB, LTB, LTB, Gassos. Left trigger.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Kari. → Kai"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230181243_02_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_02_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_02_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798655566,
+   "hook": "Why did Dom threaten to quit stream",
+   "title": "Dom completely RAGES over bad game controls",
+   "caption": "Dom loses his mind after the camera angle ruins his fight in a custom stream game. Drop a comment if you would rage too!",
+   "layout": "split",
+   "duration": null,
+   "said": "Losing this shit ass. Nigga just woke up and just became ass. What you good at, nigga? Bro, get on my hair, bro. Don't ask me to play that shit. Back on my other game, I was doing the fuck I got off that shit for no reason. Alright, the next one I'm gonna make for Kai, bro, is gonna be basketball. That's all that nigga good at.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Kari, → Kai"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230181243_03_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_03_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_03_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798655823,
+   "hook": "Dom LOSES IT over lobby code fail",
+   "title": "Dom can't believe his friend failed a lobby code",
+   "caption": "Dom gets insanely frustrated when his friend fails to type in a 4-letter match code on stream. Are you putting up with this?",
+   "layout": "split",
+   "duration": null,
+   "said": "Solz, how dumb are you? There you go. Bang. Oh, yeah, Solz, let's see you go to work, LaDadi. All right, you're playing guys Meowser, you're going to get fucking killed. I was I was...",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 4,
+    "texts_fixed": [],
+    "examples": [
+     "LaDaddy. → LaDadi."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230181243_04_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_04_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_04_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798656153,
+   "hook": "Dom SHOCKED by overpowered one hit move",
+   "title": "Dom gets INSTANTLY deleted by overpowered move",
+   "caption": "Dom cannot believe his eyes when a player executes an overpowered secret attack that instant kills. Is this character broken?",
+   "layout": "split",
+   "duration": null,
+   "said": "Make a football game or something. Backyard football or something. Wrestling. Wrestling or something. Ooh, wrestling MVP.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230181243_05_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_05_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_05_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798656373,
+   "hook": "What happens when Dom activates his ultimate",
+   "title": "Dom unleashes an UNSTOPPABLE ultimate attack",
+   "caption": "Dom activates his character's custom ultimate ability while chanting on stream and wipes out his opponent. Did you expect that ending?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Fanboy power, fanboy power. Damn, I was not expecting souls to kill this nigga.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230181243_06_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_06_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_06_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798656629,
+   "hook": "Why did Dom expose his friend live",
+   "title": "Dom brutally ROASTS his friend on stream",
+   "caption": "Dom and his chat start cooking their friend about working at Planet Fitness and living in his car. Did Dom go too far?",
+   "layout": "split",
+   "duration": null,
+   "said": "I gotta take, I gotta take a shower at the gym Fuck outta here, nigga. Fuck outta here, nigga. You washin' in a fucking",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "goals → gym"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230181243_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798657168,
+   "hook": "Why did Dom butcher this username so badly?",
+   "title": "Dom DYING of laughter over misspelled username",
+   "caption": "Dom tries to read a username on stream and butchers it so badly that the entire call bursts into laughter. Can you pronounce it correctly?",
+   "layout": "split",
+   "duration": null,
+   "said": "Yo, what the fuck? just started bashing the net on a Fortniggle. Yo shit's echoing when I turn that sound on. That shit weird. Let's go, let's go, Flake.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook"
+    ],
+    "examples": [
+     "shit → shit's",
+     "echo → echoing",
+     "weed. → weird"
+    ],
     "rejected": null
    }
   }
