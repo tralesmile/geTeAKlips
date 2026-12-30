@@ -1,104 +1,6 @@
 {
- "updated": 1798590753,
+ "updated": 1798617113,
  "clips": [
-  {
-   "name": "20261228142901_00_kaicenat_clip2500288150_19.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228142901_00_kaicenat_clip2500288150_19.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228142901_00_kaicenat_clip2500288150_19.mp4",
-   "made_at": 1798468397,
-   "hook": "Why did Kai Cenat refuse this picture",
-   "title": "Kai Cenat Rejects Fan Photo Stream Moment",
-   "caption": "Kai Cenat gets asked for a photo by a fan and gives a cold answer on stream. Did Kai go too cold here?",
-   "layout": "wide",
-   "duration": null,
-   "said": "I'll take one of you guys, and then you can I'm sure, let's do it. How's it going? And then can you take one with me? Yes, I'll go and take it, yeah. Thank you. Ready? One, two, three. Merry Christmas, guys. Merry Christmas. Welcome. All right. Where's the car at? You got a number?",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228144540_01_zile_01a2b852-2180-7511-92dc-998586891f51_32075.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228144540_01_zile_01a2b852-2180-7511-92dc-998586891f51_32075.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228144540_01_zile_01a2b852-2180-7511-92dc-998586891f51_32075.mp4",
-   "made_at": 1798469650,
-   "hook": "Zašto je Zile ovako vrištao",
-   "title": "Zile pobesneo na strimu zbog policije",
-   "caption": "Zile se iznervirao zbog policije i napravio potpunu dramu na strimu. Šta vi mislite o ovome?",
-   "layout": "split",
-   "duration": null,
-   "said": "Tamo smjena istekne, brate, joj. Isuse, šta nam je napravio? Idemo ja i on, vi plutamo. Bog te mazo. Ubije nas dva pandura i tamo njima smjena istekne. Ja stao, ja gledam, brko, jel' moguće? Najjači ići. Nije rešite meni?",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "napreć? → napravio",
-     "Najži → Najjači",
-     "iči. → ići",
-     "resite → rešite"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228162143_00_kaicenat_clip2333702773_1.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228162143_00_kaicenat_clip2333702773_1.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228162143_00_kaicenat_clip2333702773_1.mp4",
-   "made_at": 1798475579,
-   "hook": "What is Kai Cenat buying Agent?",
-   "title": "Kai Cenat Considers Buying Agent A Watch",
-   "caption": "Kai Cenat contemplates buying Agent an expensive watch on stream. Should Kai really get it for him?",
-   "layout": "irl",
-   "duration": null,
-   "said": "I ain't gonna lie but Agent agents don't have is a watch. I think I'ma do it, chat. I think I'ma do it. I think I'ma do it, bro. And I would expect, I would think that agent would be a watch guy. Boy, mom, what the fuck? I get to appreciate it. Thank you so much. Chat, I think I'ma do it, bro.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "what → Agent"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228181528_r_zile_01a2a3bd-64a0-70b2-9005-95b0b4212fbf_26481.mp4",
-   "streamer": "zile",
-   "thumb": null,
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228181528_r_zile_01a2a3bd-64a0-70b2-9005-95b0b4212fbf_26481.mp4",
-   "made_at": 1798481730,
-   "hook": "Da li Zile ima pevački talenat?",
-   "title": "Zile zapevao čuveni narodnjak na lajvu",
-   "caption": "Zile pao u sevdah usred lajva i zapevao veliki kafanski hit. Kako ocenjujete njegovo pevanje od 1 do 10?",
-   "layout": "split",
-   "duration": null,
-   "said": null,
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "stijena, → stena",
-     "razvijena. → razbijena"
-    ],
-    "rejected": null
-   }
-  },
   {
    "name": "20261228202639_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
    "streamer": "delic",
@@ -1339,6 +1241,106 @@
      "promijenila → promenila"
     ],
     "rejected": null
+   }
+  },
+  {
+   "name": "20261230031143_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230031143_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230031143_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
+   "made_at": 1798600413,
+   "hook": "Delić ostao bez teksta zbog donacije",
+   "title": "Delić ostao u šoku nakon ogromne donacije u lajvu",
+   "caption": "Delić totalno šokiran kad je vidio koliku donaciju je čovjek uvalio za humanitarni lajv! Da li ste ovo očekivali? #delić #humanitarno #sok",
+   "layout": "irl",
+   "duration": null,
+   "said": "Organi se spriš, nema vezi, ajde, laga mi.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "srgani → Organi"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
+   "streamer": "delic",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
+   "made_at": 1798600519,
+   "hook": "Delić poludeo kad je video cifru",
+   "title": "Delić pobesneo i napravio haos zbog donacija",
+   "caption": "Delić se totalno zapalio kad je video koliko se para skupilo za Barič! Brat ne veruje šta se dešava. Ko je kralj lajva? #delić #akcija #balkan",
+   "layout": "wide",
+   "duration": null,
+   "said": "Hvala puno, krle, klisa. Ide novi sad jako, ide novi sad jako. Hvala puno na 100 eura za barić. Inače vidim da je Miki u četu. Miki, kako je Zoki kockarčina smrdljiva. Ne, a što to, brate? Znači, što to? Ne moraš baš kad je humanitarni live to, brate. Znači, nemojte u donacijama ružne stvari praviti smo live za neko...",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "napravili → praviti"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230032827_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230032827_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230032827_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
+   "made_at": 1798601477,
+   "hook": "Koliko miliona je Zile upravo čuo?",
+   "title": "Zile i pregovori o milionima: nije mogao da veruje",
+   "caption": "Zile čuje cifre od više miliona i počinje da urla od šoka. Brojke lete na sve strane, a reakcija je pravo blago. Šta bi ti uradio?",
+   "layout": "split",
+   "duration": null,
+   "said": "Stvar treba rumi trave. Ja nisam gledam, ja sam bezobrazan. Nervoza. treba meni gleda. Reci, Neške, reci. Čekaj, čekaj. Čekaj brzo.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 5,
+    "texts_fixed": [],
+    "examples": [
+     "Svar → Stvar",
+     "gledan, → gledam,",
+     "bezobrazdan. → bezobrazan."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230032827_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230032827_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230032827_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
+   "made_at": 1798601555,
+   "hook": "Šta je Zile upravo čuo?",
+   "title": "Zile eksplodira od reakcije usred streama",
+   "caption": "Zile prvo mirno priča, a onda mu sve pukne i krene da viče \"ne ne ne\". Reakcija koju morate da vidite. Šta mislite, šta ga je tako izbacilo iz takta?",
+   "layout": "split",
+   "duration": null,
+   "said": "ukabaks, od morda. toži tog. Še, kot šo. Teres būtas, svegani. Ale vrovatno strig.",
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": true
    }
   }
  ]
