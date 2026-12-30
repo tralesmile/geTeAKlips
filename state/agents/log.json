@@ -3,12 +3,6 @@
   "at": 1797860447,
   "agent": "orchestrator",
   "kind": "handoff",
-  "text": "→ ops: List the 17 failed AI jobs and mark which can safely retry after the quota resets. Find out why carczarr_baka has 0 clips and why tips and gtatips posted 0 in 24h. Check the maligangster 'no clip waiting' error, since it shows 27 waiting clips. Do not delete any queued clips, and do not unpause any slot. Report to the owner in 5 lines."
- },
- {
-  "at": 1797860447,
-  "agent": "orchestrator",
-  "kind": "handoff",
   "text": "→ analyst: Compare Mire vs Ljatif using the median and post count per streamer on gta and balkan2 TikTok, not just the best clip. Best clips so far: Mire 10,732, Ljatif 6,441, and Ljatif 34,540 last week. Say clearly that the data is thin. Then judge the pending idea 'filter Balkan streams for dispute keywords' (telefon, duguje, kamera) and give a yes/no recommendation."
  },
  {
@@ -1798,5 +1792,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "Upper banner text on Balkan clips cleanly clears streamer faces and webcams, while Kai question hooks continue driving top engagement."
+ },
+ {
+  "at": 1798625359,
+  "agent": "checker",
+  "kind": "start",
+  "text": "check: Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones."
  }
 ]
