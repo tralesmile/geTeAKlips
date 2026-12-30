@@ -324,6 +324,24 @@ def alerts(cfg, row):
                 out.append(("drop:" + key, f"📉 {a['name']}: median views fell from {int(mb):,} to {int(ml):,}"))
     # 2. a clip account has nothing to post
     dg = jload(ROOT / "state" / "agents" / "digest.json", {})
+    # 30 Dec: digest.json can be many hours old (made by the agents run), which gave false "only 2 waiting" and
+    # "posted 0" alerts. Recount the queue and the last 24 h of posts right now.
+    try:
+        from .common import clip_streamer
+        from .health import queue_assets
+        names = [x["name"] for x in queue_assets() if x["name"].endswith(".mp4")]
+        live = {slot: sum(1 for n in names if clip_streamer(n) in (s.get("streamers") or []))
+                for slot, s in (dg.get("slots") or {}).items() if s.get("streamers")}
+    except Exception:
+        live = {}
+    plog = jload(ROOT / "state" / "posts.json", [])
+    plog = plog if isinstance(plog, list) else plog.get("posts", [])
+    for slot, s in (dg.get("slots") or {}).items():
+        if slot in live:
+            s["waiting_clips"] = live[slot]
+        fresh = sum(1 for x in plog if x.get("profile") == slot and x.get("posted_at", 0) >= now - 86400)
+        if fresh:
+            s["posted_24h"] = fresh
     for slot, s in (dg.get("slots") or {}).items():
         if s.get("kind") == "clips" and not s.get("paused") and s.get("waiting_clips") == 0:
             out.append(("empty:" + slot, f"📭 {slot}: no clips waiting, its next posts will be skipped"))

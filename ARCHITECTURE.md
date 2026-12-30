@@ -750,3 +750,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 29 Dec (owner): reality gets 5 new TikTok fan pages (@republika.rijaliti @zadrugari9 @light..or..dark
   @mambasanja @lena_elita7; @elita_klipovi and @elita10_uzivo were unreadable; hashtag feeds were tried first but yt-dlp can't read them) because its 6 fan pages were used up; @carczarr (balkan2) times
   14:07 16:07 21:07 (15:07 + 16:07 were too close for the 75-min rule, so 16:07 never posted).
+- 30 Dec: morning alerts ("only N clips waiting", "posted 0 times") recount the queue and posts.json live instead of
+  trusting digest.json, which can be ~13 h old (gave false alerts for kai, yugo_reality, maligangster, biciklom_crtaci).
