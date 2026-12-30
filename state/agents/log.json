@@ -2,12 +2,6 @@
  {
   "at": 1797860460,
   "agent": "ops",
-  "kind": "proposal",
-  "text": "1 new proposal(s) for your OK"
- },
- {
-  "at": 1797860460,
-  "agent": "ops",
   "kind": "done",
   "text": "17 jobs failed due to AI quota exhaustion, blocking carczarr_baka and maligangster clip publishing."
  },
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
+ },
+ {
+  "at": 1798629144,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "We checked daily account numbers, analyzed streamer clip performance, and verified text layouts on upcoming drama clips."
  }
 ]

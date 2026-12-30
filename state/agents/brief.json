@@ -1,47 +1,38 @@
 {
- "headline": "Total views reached 182,950 across 249 posts this week while fixing empty download queues.",
- "summary": "Viewers watched 182,950 clips this week; today we fix downloaders, refill queues, and keep Mire and Ljatif drama running.",
+ "headline": "Focus on restocking empty clip queues and pushing top-performing streamers like Zile.",
+ "summary": "We checked daily account numbers, analyzed streamer clip performance, and verified text layouts on upcoming drama clips.",
  "did": [
-  "Ops checked Kick and YouTube downloader stability and found empty reality, baka, and crtaci queues causing 4 posting errors.",
-  "Analyst reviewed 7-day numbers, noting Kai/YouTube reached 69,905 views and GTA/tiktok reached 26,446 views.",
-  "Creator drafted Serbian latinica hooks for Mire and Ljatif clips.",
-  "Designer checked thumbnail text placement for TikTok drama posts to keep streamer faces clear."
+  "Saved account snapshot: 13 accounts, 2,636 followers, 56 queued clips, and 31 posts in the last 24 hours.",
+  "Analyzed streamer views: Zile led with 1,437 avg views, Ljatif got 1,011 avg views, and Mire underperformed at 582 avg views.",
+  "Found ops issues: Mire and Ljatif queues hit 0 clips, yugo_reality missed 3 YouTube uploads due to platform daily limits, and maligangster missed 2 slots.",
+  "Drafted new Serbian latinica hooks for Delić and Lux27 clips and checked banner text framing over streamer faces."
  ],
- "why": "Keeping queues full and downloaders stable prevents posting errors and maintains steady engagement on TikTok and YouTube.",
+ "why": "Refilling empty queues prevents skipped posting slots, while focusing on higher-view streamers like Zile increases total reach.",
  "where": [
   "gta/tiktok",
-  "kai/youtube",
-  "mireoriginal",
+  "balkan2/tiktok",
   "yugo_reality",
+  "maligangster",
   "biciklom_crtaci"
  ],
  "improve": [
-  "Keep reality, baka, and crtaci queues full to avoid posting errors",
-  "Maintain upper-zone banner placement for TikTok drama posts",
-  "Focus clipping targets on high-performing drama formats"
+  "Prioritize Zile clips over lower-performing streamers like Mire to boost view medians on Balkan TikTok accounts.",
+  "Run automated clip ingestions for Mire and Ljatif on Kick to restock their 0-clip queues.",
+  "Monitor the 15:07 upload slot for yugo_reality after the YouTube limit resets at 09:00."
  ],
  "build_next": [
-  "Kick and YouTube downloader retry mechanisms to prevent empty queues"
+  "Automate queue refill triggers for Pink clips on maligangster to run before slots go empty."
  ],
  "needs_you": [
-  "Approve proposal cla4427344760: Kai Cenat: keep 6 clips ready instead of 3",
-  "Approve proposal cla4427346840: Kai YouTube: add a 3rd daily Short at 19:07",
-  "Approve proposal cla4427348870: Reality YouTube: keep 8 clips ready",
-  "Approve proposal cla4427350890: Baka Prase: TikTok test passed, Instagram copy decide on 3 Jan",
-  "Approve proposal undana8007190: Undo: Raise Ljatif clipping target to 10"
+  "Approve proposal ana6218580200: Prioritize Zile and Ljatif over Mire when restocking TikTok queues."
  ],
  "team": {
-  "reporter": "Saved today's numbers: 13 accounts, 2,629 followers, queue 35, and sent 4 alerts.",
-  "orchestrator_plan": "Set today's focus on Mire and Ljatif drama and queue restocking.",
-  "ops": "Checked Kick and YouTube downloader stability and identified empty queues causing 4 posting errors.",
-  "analyst": "Reviewed 7-day performance, noting Kai/YouTube reached 69,905 views and GTA/tiktok reached 26,446 views.",
-  "creator": "Drafted Serbian latinica hooks for Mire and Ljatif clips plus free queue formats.",
-  "designer": "Reviewed 4 incoming clips to keep streamer faces clear and text in the upper 20-25% zone.",
-  "checker": "Checked suggestions and ideas against facts.",
-  "worker": "Managed pending items and owner approvals.",
-  "claude_director": "Checked runs and built the approved Kick listing retry.",
-  "claude_strategist": "Researched weekly performance and provided 5 growth proposals."
+  "reporter": "Tracked stats (13 accounts, 2,636 followers, 56 queue) and flagged empty queues for yugo_reality and biciklom_crtaci.",
+  "ops": "Checked downloaders, identified 0-clip queues for Mire/Ljatif, and tracked YouTube daily limit errors.",
+  "analyst": "Compared streamer view averages (Zile 1,437 vs Mire 582) and submitted 1 proposal on queue priority.",
+  "creator": "Drafted energetic Serbian latinica hooks for Delić and Lux27 clips, plus story script ideas.",
+  "designer": "Reviewed clip frames to ensure upper banner text leaves streamer faces clear."
  },
- "date": "2026-12-29",
- "pending": 5
+ "date": "2026-12-30",
+ "pending": 1
 }
