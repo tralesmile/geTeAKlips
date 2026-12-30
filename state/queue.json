@@ -1,62 +1,6 @@
 {
- "updated": 1798617113,
+ "updated": 1798629027,
  "clips": [
-  {
-   "name": "20261228202639_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228202639_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228202639_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
-   "made_at": 1798489816,
-   "hook": "Delić pobesneo zbog ovog odgovora",
-   "title": "Delić poludeo zbog odgovora u kvizu Dokle",
-   "caption": "Delić i ekipa igraju kviz Dokle i nastaje totalni haos zbog jednog mesta u Srbiji. Ko je ovde u pravu?",
-   "layout": "split",
-   "duration": null,
-   "said": "Jebem ti sve, ja ću sam sebi da igram, boli me, kurac. A nemoj sam sebi, nije bitno... Nisi mi lepo upisao, brate. A, ne, ove isto ti dobijaš podjednako i kontaš. Evo, odžaci, to je to, Odžaci. Odžaci, Odžaci je napisalo. Dobra, ide. A o, to je to.",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "kurec. → kurac",
-     "pojenako → podjednako",
-     "kontaž. → kontaš",
-     "odaci. → Odžaci",
-     "Odaci, → Odžaci",
-     "odaci → Odžaci"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261228202639_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228202639_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261228202639_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_10953.mp4",
-   "made_at": 1798490286,
-   "hook": "Zašto je Delić ovoliko pukao?",
-   "title": "Delić izgubio živce u kvizu Dokle",
-   "caption": "Delić se posvađao sa ekipom tokom kviza Dokle dok su pogađali vitamine. Da li ste vi znali tačan odgovor?",
-   "layout": "split",
-   "duration": null,
-   "said": "Piti kurac. Piti ne daješ. Znači vitamin ili mineral. Mrš kurac. Tu tu. Ajmo još jedan dan, ajmo još jedan dan. Ja te ubio Delić. Al da, ti si druženje sto što. Nije odigrano bre, alo, nije odigrano. Ti si imao preliveno s jednom pitanju. Ne, ne, odigrano.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "mineralis. → mineral",
-     "Mršu → Mrš",
-     "družen → druženje",
-     "preklivno → preliveno"
-    ],
-    "rejected": null
-   }
-  },
   {
    "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
    "streamer": "dom",
@@ -1169,30 +1113,6 @@
    }
   },
   {
-   "name": "20261229234904_00_kaicenat_clip2464853347_0.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229234904_00_kaicenat_clip2464853347_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229234904_00_kaicenat_clip2464853347_0.mp4",
-   "made_at": 1798588369,
-   "hook": "Kai Cenat caught off guard completely",
-   "title": "Kai Cenat's Sudden Switch Up Is Hilarious",
-   "caption": "Kai Cenat was talking until he got called out and switched up instantly. Did you see his reaction?",
-   "layout": "wide",
-   "duration": null,
-   "said": "you charge for that? What? Snitch Do I charge? You charge. We're going to pay you to snitch. Silky got weed. Right down, right down. Silky got weed. Silky got weed, Lacy's fat. Keep going. Got weed. Jason, I, is kind of wide. Lacey's.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Lacey's → Lacy's"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229235603_00_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
    "streamer": "lux27",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229235603_00_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.jpg",
@@ -1342,6 +1262,21 @@
     "examples": null,
     "rejected": true
    }
+  },
+  {
+   "name": "20261230101329_0_crtaci_PopeyeTheSailorMeetsSindbadTheSailor_726.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230101329_0_crtaci_PopeyeTheSailorMeetsSindbadTheSailor_726.mp4",
+   "made_at": 1798625609,
+   "hook": "Kad brat objašnjava rusku salatu",
+   "title": "Priprema ruske salate na balkanski način | Crtani #6",
+   "caption": "Rasprava oko seckanja sastojaka za rusku salatu eskalira, dok zet Popaj vreba praseće pečenje. Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
   }
  ]
 }
