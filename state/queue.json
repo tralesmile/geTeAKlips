@@ -1,5 +1,5 @@
 {
- "updated": 1798651698,
+ "updated": 1798654720,
  "clips": [
   {
    "name": "20261229084822_01_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
@@ -857,30 +857,6 @@
    }
   },
   {
-   "name": "20261229222321_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "made_at": 1798583744,
-   "hook": "Baka Prase brutalno o Marku Jacku",
-   "title": "Baka Prase iskreno o Marku Jacku",
-   "caption": "Baka Prase iskreno o Marku Jacku i zašto voli da snima sa njim. Šta vi mislite o njima?",
-   "layout": "wide",
-   "duration": null,
-   "said": "kurac, šta god, brate, znaš, Marko Jack je ono, priča za sebe, a Buraz, lik je ono, lik i donosi preglede, a i na kraju dana, Buraz, ono, nije frik. Ludak jeste, ali nije frik. Boki 13 je frikčina, Buraz. Boki 13 je baš onako gadan, brate. Gadan, brate.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
    "streamer": "pink",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229232152_0_pink_videoplayback_803.jpg",
@@ -1037,28 +1013,6 @@
      "srgani → Organi"
     ],
     "rejected": null
-   }
-  },
-  {
-   "name": "20261230032827_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230032827_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230032827_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
-   "made_at": 1798601555,
-   "hook": "Šta je Zile upravo čuo?",
-   "title": "Zile eksplodira od reakcije usred streama",
-   "caption": "Zile prvo mirno priča, a onda mu sve pukne i krene da viče \"ne ne ne\". Reakcija koju morate da vidite. Šta mislite, šta ga je tako izbacilo iz takta?",
-   "layout": "split",
-   "duration": null,
-   "said": "ukabaks, od morda. toži tog. Še, kot šo. Teres būtas, svegani. Ale vrovatno strig.",
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": true
    }
   },
   {
@@ -1434,6 +1388,133 @@
     "examples": [
      "pjesma. → pesma"
     ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230172406_15_pink_videoplayback_11196.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230172406_15_pink_videoplayback_11196.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230172406_15_pink_videoplayback_11196.mp4",
+   "made_at": 1798651784,
+   "hook": "Bosanac kad čuje vibrato koji mu smeta",
+   "title": "Jareći vibrato",
+   "caption": "Sitni jareći vibrato koji upropasti ceo nastup 🐐 Da li ste nekad čuli bolji muzički izraz od ovog?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Nema načina, vidi ovaj, imaš jedan mali problem koji moraš rešavati pod hitno ako prođeš, ja mislim da ćeš ići, jer si stvarno ovo što Zorica kaže, jedinstveno u ovom takmičenju i pojavom i glasom i dobra ti je boja glasa. imaš problem jednog sitnog jarećeg vibrata ozbiljno i to te zbunjuje, bolje ga nemoj korist",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "način, → načina,",
+     "zbulje, → zbunjuje,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230172948_16_pink_videoplayback_11720.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230172948_16_pink_videoplayback_11720.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230172948_16_pink_videoplayback_11720.mp4",
+   "made_at": 1798651992,
+   "hook": "Desingerica kad pokuša da priča strano",
+   "title": "Tutti frutti",
+   "caption": "Tutti frutti ili frutti tutti, večita dilema 🍓 Da li su Desingerica i Viki najjači tandem u žiriju?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Jednojajčani blizanac. Vidiš kako kaže, Desingericu. Ajde, dobri smo ljudi, Vikice. Desingericu, kako ti kažeš, ko se ljuti, tuti, fruti. To je poznato u gradu. Vi čujete Vikicu, ko se ljuti, tuti, fruti. Ko se ljuti, fruti, tuti. Jao, pa fantastično. Šta kažete vas dvoje?",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "blizan. → blizanac.",
+     "Despericu. → Desingericu.",
+     "dobi → dobri",
+     "Despericu, → Desingericu,",
+     "gadu. → gradu.",
+     "je → pa"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230173315_17_pink_videoplayback_11817.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230173315_17_pink_videoplayback_11817.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230173315_17_pink_videoplayback_11817.mp4",
+   "made_at": 1798652291,
+   "hook": "Kad deda krene da priča priče iz mladosti",
+   "title": "Daska za falš",
+   "caption": "Bosanac stavljao dasku pevaču iznad glave da ne ide u falš 🪵 Verujete li u ove Bosančeve legende?",
+   "layout": "wide",
+   "duration": null,
+   "said": "studiju, ja sam onda na kraju doneo jednu daščicu i stavio mu ovako, kaže šta će ti daska, preko da je bar udario na dasku, taj falš naviše, jer toliko je bilo. A što lažeš da se to desilo, Bozanac? Donosi dasku. Jesam. U studiju pet. U studiju pet je bilo. I šta si rekao? Analogija je bila. I šta si rekao? Rekao sam stavi ovu dasku, možda će udariti, da neće otik",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "donio → doneo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230173816_18_pink_videoplayback_12359.mp4",
+   "streamer": "pink",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230173816_18_pink_videoplayback_12359.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230173816_18_pink_videoplayback_12359.mp4",
+   "made_at": 1798652558,
+   "hook": "Drugarice kad te vide posle glou-apa",
+   "title": "Kao iz manastira",
+   "caption": "Iz manastira direktno u ribu za samo jedan krug 👗 Da li je promena stajlinga zaista toliko pomogla?",
+   "layout": "split",
+   "duration": null,
+   "said": "I mogu ti reći da ako je ona uticala na tvoj stajling, ti sad izgledaš malo kao riba. Mislim, nisi više kao ona, kako beše, što radi u opštini ili tako. Čuvarka zatvora je bila. Tako je. Tako žensko. I iz manastira. A i opštinu su spominjali, sve institucije. Sve institucije državne. A što, fali tim ljudima što rade tamo ništa.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "styling, → stajling,",
+     "veše, → beše,",
+     "Čumarka → Čuvarka",
+     "bjela. → bila."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230175806_00_kaicenat_clip768065849_10.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230175806_00_kaicenat_clip768065849_10.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230175806_00_kaicenat_clip768065849_10.mp4",
+   "made_at": 1798653853,
+   "hook": "Why was Kai Cenat shocked",
+   "title": "Kai Cenat Gets Shocked By What Chat Wrote",
+   "caption": "Kai Cenat gets completely shocked by what his chat wrote during the stream. What would you have written?",
+   "layout": "gameplay",
+   "duration": null,
+   "said": "",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
     "rejected": null
    }
   }
