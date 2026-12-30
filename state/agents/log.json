@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797859576,
-  "agent": "ops",
-  "kind": "done",
-  "text": "AI quota exhausted blocking 17 jobs; carczarr_baka queue empty."
- },
- {
   "at": 1797859651,
   "agent": "analyst",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "ops",
   "kind": "done",
   "text": "Mire and Ljatif queues are empty (0 clips), and yugo_reality missed 3 uploads due to Upload-Post YouTube limits."
+ },
+ {
+  "at": 1798621764,
+  "agent": "analyst",
+  "kind": "start",
+  "text": "analyze: Compare view medians and 7-day totals for Mire and Ljatif drama clips on gta/tiktok and balkan2/tiktok against other Balkan streamers."
  }
 ]

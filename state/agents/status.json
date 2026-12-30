@@ -22,10 +22,10 @@
   },
   "analyst": {
    "runs": 12,
-   "state": "done",
-   "task": "Review the 7-day performance numbers for Mire and Ljatif drama clips on TikTok.",
+   "state": "working",
+   "task": "Compare view medians and 7-day totals for Mire and Ljatif drama clips on gta/tiktok and balkan2/tiktok against other Balkan streamers.",
    "job": "analyze",
-   "started_at": 1798535594,
+   "started_at": 1798621763,
    "finished_at": 1798535601,
    "last_ok": 1798535601,
    "summary": "Mire and Ljatif drama clips on TikTok maintain steady engagement, while overall queue health requires attention after recent cartoon and reality fixes."
@@ -109,8 +109,8 @@
    "summary": "checked 0 suggestion(s) and 5 idea(s): 0 passed, 0 blocked, 1 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798621761,
+ "current": "analyst",
+ "updated": 1798621763,
  "done_today": {
   "2026-12-30": [
    "ops/check",
