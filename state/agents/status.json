@@ -21,14 +21,14 @@
    "summary": "Mire and Ljatif queues are empty (0 clips), and yugo_reality missed 3 uploads due to Upload-Post YouTube limits."
   },
   "analyst": {
-   "runs": 12,
-   "state": "working",
+   "runs": 13,
+   "state": "done",
    "task": "Compare view medians and 7-day totals for Mire and Ljatif drama clips on gta/tiktok and balkan2/tiktok against other Balkan streamers.",
    "job": "analyze",
    "started_at": 1798621763,
-   "finished_at": 1798535601,
-   "last_ok": 1798535601,
-   "summary": "Mire and Ljatif drama clips on TikTok maintain steady engagement, while overall queue health requires attention after recent cartoon and reality fixes."
+   "finished_at": 1798621858,
+   "last_ok": 1798621858,
+   "summary": "Ljatif (1,011 avg) holds solid mid-tier views while Mire (582 avg) underperforms Zile (1,437 avg), who drove top clips on both gta and balkan2."
   },
   "researcher": {
    "runs": 4,
@@ -109,10 +109,11 @@
    "summary": "checked 0 suggestion(s) and 5 idea(s): 0 passed, 0 blocked, 1 idea(s) removed"
   }
  },
- "current": "analyst",
- "updated": 1798621763,
+ "current": null,
+ "updated": 1798621858,
  "done_today": {
   "2026-12-30": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"

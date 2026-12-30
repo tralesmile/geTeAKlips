@@ -788,5 +788,22 @@
    ],
    "until": 1799247354
   }
+ },
+ {
+  "id": "ana6218580200",
+  "at": 1798621858,
+  "by": "analyst",
+  "kind": "idea",
+  "title": "Prioritize Zile and Ljatif over Mire when restocking TikTok queues",
+  "why": "Zile (1,437 avg) and Ljatif (1,011 avg) generate nearly 2x to 2.5x more views than Mire (582 avg).",
+  "patch": null,
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "gta",
+    "balkan2"
+   ]
+  },
+  "status": "checking"
  }
 ]

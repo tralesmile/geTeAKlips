@@ -1,17 +1,5 @@
 [
  {
-  "at": 1797859651,
-  "agent": "analyst",
-  "kind": "start",
-  "text": "analyze: Compare viewer retention on Mire botting clips versus Ljatif debt drama to isolate our strongest controversy angle."
- },
- {
-  "at": 1797859736,
-  "agent": "analyst",
-  "kind": "done",
-  "text": "Mire botting drama heavily outperforms Ljatif debt drama on TikTok, while AI quota errors block 17 jobs."
- },
- {
   "at": 1797859811,
   "agent": "researcher",
   "kind": "start",
@@ -1798,5 +1786,17 @@
   "agent": "analyst",
   "kind": "start",
   "text": "analyze: Compare view medians and 7-day totals for Mire and Ljatif drama clips on gta/tiktok and balkan2/tiktok against other Balkan streamers."
+ },
+ {
+  "at": 1798621858,
+  "agent": "analyst",
+  "kind": "proposal",
+  "text": "1 new suggestion(s) for the Checker"
+ },
+ {
+  "at": 1798621858,
+  "agent": "analyst",
+  "kind": "done",
+  "text": "Ljatif (1,011 avg) holds solid mid-tier views while Mire (582 avg) underperforms Zile (1,437 avg), who drove top clips on both gta and balkan2."
  }
 ]
