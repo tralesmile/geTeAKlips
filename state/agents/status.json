@@ -61,14 +61,14 @@
    "last_ok": 1798621926
   },
   "worker": {
-   "runs": 26,
-   "state": "working",
+   "runs": 27,
+   "state": "done",
    "task": "Apply what the owner approved.",
    "job": "apply",
    "started_at": 1798625397,
-   "finished_at": 1798556200,
-   "last_ok": 1798556200,
-   "summary": "nothing new approved · 0 waiting for your OK"
+   "finished_at": 1798625404,
+   "last_ok": 1798625404,
+   "summary": "nothing new approved · 1 waiting for your OK"
   },
   "claude_strategist": {
    "runs": 2,
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "worker",
- "updated": 1798625397,
+ "current": null,
+ "updated": 1798625404,
  "done_today": {
   "2026-12-30": [
    "analyst/analyze",
@@ -119,7 +119,8 @@
    "designer/design",
    "ops/check",
    "orchestrator/plan",
-   "reporter/snapshot"
+   "reporter/snapshot",
+   "worker/apply"
   ]
  },
  "fails_today": {
