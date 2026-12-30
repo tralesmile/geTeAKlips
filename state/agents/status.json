@@ -11,14 +11,14 @@
    "summary": "Focusing on restocking low queues, checking download reliability, and keeping Mire and Ljatif drama clips moving on TikTok."
   },
   "ops": {
-   "runs": 13,
-   "state": "working",
+   "runs": 14,
+   "state": "done",
    "task": "Monitor clip downloaders for Kick and YouTube and verify automated refills for low queues like maligangster, yugo_reality, and kai.",
    "job": "check",
    "started_at": 1798621733,
-   "finished_at": 1798535592,
-   "last_ok": 1798535592,
-   "summary": "Empty queues on reality, baka, and crtaci slots caused 4 posting errors"
+   "finished_at": 1798621761,
+   "last_ok": 1798621761,
+   "summary": "Mire and Ljatif queues are empty (0 clips), and yugo_reality missed 3 uploads due to Upload-Post YouTube limits."
   },
   "analyst": {
    "runs": 12,
@@ -109,10 +109,11 @@
    "summary": "checked 0 suggestion(s) and 5 idea(s): 0 passed, 0 blocked, 1 idea(s) removed"
   }
  },
- "current": "ops",
- "updated": 1798621733,
+ "current": null,
+ "updated": 1798621761,
  "done_today": {
   "2026-12-30": [
+   "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
   ]

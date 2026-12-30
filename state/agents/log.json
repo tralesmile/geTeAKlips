@@ -2,12 +2,6 @@
  {
   "at": 1797859576,
   "agent": "ops",
-  "kind": "proposal",
-  "text": "1 new proposal(s) for your OK"
- },
- {
-  "at": 1797859576,
-  "agent": "ops",
   "kind": "done",
   "text": "AI quota exhausted blocking 17 jobs; carczarr_baka queue empty."
  },
@@ -1798,5 +1792,11 @@
   "agent": "ops",
   "kind": "start",
   "text": "check: Monitor clip downloaders for Kick and YouTube and verify automated refills for low queues like maligangster, yugo_reality, and kai."
+ },
+ {
+  "at": 1798621761,
+  "agent": "ops",
+  "kind": "done",
+  "text": "Mire and Ljatif queues are empty (0 clips), and yugo_reality missed 3 uploads due to Upload-Post YouTube limits."
  }
 ]
