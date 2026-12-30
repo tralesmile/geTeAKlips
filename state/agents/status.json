@@ -89,14 +89,14 @@
    "summary": "Checked runs (all green), errors (Kick timeouts, empty baka/reality/crtaci queues). Built the approved Kick listing retry."
   },
   "reporter": {
-   "runs": 14,
-   "state": "working",
+   "runs": 15,
+   "state": "done",
    "task": "Save today's numbers and send alerts.",
    "job": "snapshot",
    "started_at": 1798618134,
-   "finished_at": 1798531769,
-   "last_ok": 1798531769,
-   "summary": "saved today's numbers: 13 accounts, 2,629 followers in total, queue 35; 4 alert(s) sent"
+   "finished_at": 1798618165,
+   "last_ok": 1798618165,
+   "summary": "saved today's numbers: 13 accounts, 2,636 followers in total, queue 56; 2 alert(s) sent"
   },
   "checker": {
    "runs": 5,
@@ -109,22 +109,14 @@
    "summary": "checked 0 suggestion(s) and 5 idea(s): 0 passed, 0 blocked, 1 idea(s) removed"
   }
  },
- "current": "reporter",
- "updated": 1798618134,
+ "current": null,
+ "updated": 1798618165,
  "done_today": {
-  "2026-12-29": [
-   "analyst/analyze",
-   "checker/check",
-   "creator/create",
-   "designer/design",
-   "ops/check",
-   "orchestrator/brief",
-   "orchestrator/plan",
-   "reporter/snapshot",
-   "worker/apply"
+  "2026-12-30": [
+   "reporter/snapshot"
   ]
  },
  "fails_today": {
-  "2026-12-29": {}
+  "2026-12-30": {}
  }
 }

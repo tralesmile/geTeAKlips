@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797859308,
-  "agent": "orchestrator",
-  "kind": "start",
-  "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
- },
- {
   "at": 1797859417,
   "agent": "orchestrator",
   "kind": "handoff",
@@ -1798,5 +1792,11 @@
   "agent": "reporter",
   "kind": "start",
   "text": "snapshot: Save today's numbers and send alerts."
+ },
+ {
+  "at": 1798618165,
+  "agent": "reporter",
+  "kind": "done",
+  "text": "saved today's numbers: 13 accounts, 2,636 followers in total, queue 56; 2 alert(s) sent"
  }
 ]

@@ -1,0 +1,15 @@
+{
+ "reporter": {
+  "results": [],
+  "summary": "saved today's numbers: 13 accounts, 2,636 followers in total, queue 56; 2 alert(s) sent",
+  "alerts": [
+   "🕳️ yugo_reality: posted 0 times in the last 24 h",
+   "🪫 biciklom_crtaci: only 3 clip(s) waiting, the queue is almost empty"
+  ],
+  "agent": "reporter",
+  "job": "snapshot",
+  "at": 1798618165,
+  "task": "Save today's numbers and send alerts.",
+  "new_proposals": 0
+ }
+}

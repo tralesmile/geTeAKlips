@@ -87,19 +87,15 @@
   "new_proposals": 0
  },
  "reporter": {
-  "results": [
-   "Raise Ljatif clipping target to 10: HURT (total views in 7 days 42,894 → 8,084)"
-  ],
-  "summary": "saved today's numbers: 13 accounts, 2,629 followers in total, queue 35; 4 alert(s) sent",
+  "results": [],
+  "summary": "saved today's numbers: 13 accounts, 2,636 followers in total, queue 56; 2 alert(s) sent",
   "alerts": [
-   "📭 carczarr_baka: no clips waiting, its next posts will be skipped",
-   "📭 yugomemi_baka: no clips waiting, its next posts will be skipped",
-   "📭 yugo_reality: no clips waiting, its next posts will be skipped",
-   "🪫 maligangster: only 3 clip(s) waiting, the queue is almost empty"
+   "🕳️ yugo_reality: posted 0 times in the last 24 h",
+   "🪫 biciklom_crtaci: only 3 clip(s) waiting, the queue is almost empty"
   ],
   "agent": "reporter",
   "job": "snapshot",
-  "at": 1798531769,
+  "at": 1798618165,
   "task": "Save today's numbers and send alerts.",
   "new_proposals": 0
  },
