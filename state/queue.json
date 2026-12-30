@@ -1,60 +1,6 @@
 {
- "updated": 1798670013,
+ "updated": 1798672214,
  "clips": [
-  {
-   "name": "20261229103118_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103118_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103118_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
-   "made_at": 1798540611,
-   "hook": "Da li bi Zile prodao sve?",
-   "title": "Zile o parama i kupovini helikoptera za ortake",
-   "caption": "Zile se raspričao o parama i kupovini helikoptera za prijatelje u svom prepoznatljivom stilu. Šta biste vi kupili ekipi?",
-   "layout": "split",
-   "duration": null,
-   "said": "bi sad išao, prodao sve i bi kupio Heli svom prijatelju i rekao, evo, evo da vidiš da smo mi. Mate, Mate, ovi te baš smatraju kao nekog plaćenika. Da mi je rod rođeni ne bi to odradio. Filip, ne bi majci rođenoj kupio, a ne... Da ću da mi li rođeni ne bi to odradio.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "smatraj → smatraju"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229103656_r_reality_7723726964187499815_60.mp4",
-   "streamer": "reality",
-   "thumb": null,
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229103656_r_reality_7723726964187499815_60.mp4",
-   "made_at": 1798540619,
-   "hook": "David Amaro peva Titovu pesmu",
-   "title": "David Amaro peva Druže Tito mi ti se kunemo u Zvezdama Granda",
-   "caption": "David Amaro je iznenadio sve u Zvezdama Granda izvođenjem ove pesme. Da li vam se dopada njegov nastup?",
-   "layout": "reality",
-   "duration": 60,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261229104307_0_crtaci_Popeye-Parlez-Vous-Woo-1956_171.mp4",
-   "streamer": "crtaci",
-   "thumb": null,
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229104307_0_crtaci_Popeye-Parlez-Vous-Woo-1956_171.mp4",
-   "made_at": 1798540987,
-   "hook": "Kad uštediš sto evra na majstoru",
-   "title": "Popaj sam svoj majstor | Balkanska Sinhronizacija | Crtani #4",
-   "caption": "Popaj je hteo da uštedi na popravci starog kauča, ali komšija Badža rešava feder po kratkom postupku. Sad gipsar uzima dvesta evra za plafon! Glasovi su AI.",
-   "layout": "wide",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
   {
    "name": "20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
    "streamer": "bakaprase",
@@ -1938,6 +1884,64 @@
      "mogo → mogao",
      "Išteno. → Iskreno.",
      "Mogo → Mogao"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230225858_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230225858_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230225858_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
+   "made_at": 1798671670,
+   "hook": "Mire podivljao usred rasprave",
+   "title": "Mire podivljao usred žestoke rasprave",
+   "caption": "Mire je potpuno izgubio živce tokom žestoke rasprave i svađe na serveru. Da li je u pravu?",
+   "layout": "split",
+   "duration": null,
+   "said": "stani, stani, stani. Gale, se žališ na zlija ili se ne žališ na zlija? Žalim se na zlija. Žalim se. E, to. Ne može od tebe da me ubija ikad, brajko. Kako auto ubijen kada me juriš tim? A kakve je veze ima što ti jurim, staneš pitaš bato šta ti treba? Da, to ne funkcioniše. Kako je veze ima? I kako ti vidiš dalje naš petoro u autu? Da li nije neko bio u drugu izletiti? Hoćemo se gale, hoćemo se derati, ovačićemo rat. Da",
+   "check": {
+    "ai": true,
+    "fixed": 12,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [
+     "ikte, → ikad,",
+     "bra. → brajko.",
+     "kak → kakve",
+     "vezi → veze",
+     "funkcioniš. → funkcioniše.",
+     "vezi → veze"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
+   "made_at": 1798671746,
+   "hook": "Mire napokon otvorio dušu",
+   "title": "Mire brutalno odbrusio nakon optužbi",
+   "caption": "Mire nije više mogao da ćuti dok ga optužuju pa je svima odbrusio na streamu. Šta vi mislite?",
+   "layout": "split",
+   "duration": null,
+   "said": "dva, tri sata, nijednu potčinjavu nemam od kada sam ušao na server, već tri meseca nisam upalio jedan metak, evo, ako nađeš jedan metak u logovima, banuj me sad evo, jedan metak ako nađeš u logovima, jedan metak, samo jedan nađi metak u logovima i banuj me se server odmah, ako sam upalio jedan metak bilo gde. Dobro, sad šta za ispod sa galeta? Zato što me prateš, šta moraš, si u krugu me prateš. Šta ne pobediš.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "potičnjavu → potčinjavu",
+     "nevam → nemam",
+     "Dobre, → Dobro,",
+     "ispud → ispod",
+     "mraim, → moraš",
+     "povedneš. → pobediš"
     ],
     "rejected": null
    }
