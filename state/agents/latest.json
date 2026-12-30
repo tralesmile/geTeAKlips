@@ -1,18 +1,18 @@
 {
  "orchestrator_plan": {
   "focus": "Keep Mire and Ljatif drama clips flowing on TikTok, restock low queues, and verify clip download reliability.",
-  "why": "Total views reached 182,950 across 249 posts with 35 items in queue, while empty queues caused posting errors.",
+  "why": "Refilling empty clip queues prevents failed posts while drama clips maintain steady engagement across Balkan TikTok accounts.",
   "tasks": {
-   "ops": "Verify Kick and YouTube downloader stability to fix empty queues for reality and cartoon slots.",
-   "analyst": "Review the 7-day performance numbers for Mire and Ljatif drama clips on TikTok.",
-   "creator": "Draft new Serbian latinica hooks for upcoming Mire and Ljatif clips.",
-   "designer": "Check thumbnail text placement on TikTok drama posts to keep streamer faces clear."
+   "ops": "Monitor clip downloaders for Kick and YouTube and verify automated refills for low queues like maligangster, yugo_reality, and kai.",
+   "analyst": "Compare view medians and 7-day totals for Mire and Ljatif drama clips on gta/tiktok and balkan2/tiktok against other Balkan streamers.",
+   "creator": "Draft energetic Serbian latinica hooks for newly clipped Mire and Ljatif drama moments ready for TikTok.",
+   "designer": "Check upper-zone banner text placement on upcoming Mire and Ljatif clip frames to keep streamer faces completely clear."
   },
-  "summary": "Viewers watched 182,950 clips this week; today we fix downloaders, refill queues, and keep Mire and Ljatif drama running.",
-  "date": "2026-12-29",
+  "summary": "Focusing on restocking low queues, checking download reliability, and keeping Mire and Ljatif drama clips moving on TikTok.",
+  "date": "2026-12-30",
   "agent": "orchestrator",
   "job": "plan",
-  "at": 1798531889,
+  "at": 1798618193,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
  },

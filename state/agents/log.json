@@ -1,35 +1,5 @@
 [
  {
-  "at": 1797859417,
-  "agent": "orchestrator",
-  "kind": "handoff",
-  "text": "→ analyst: Compare viewer retention on Mire botting clips versus Ljatif debt drama to isolate our strongest controversy angle."
- },
- {
-  "at": 1797859417,
-  "agent": "orchestrator",
-  "kind": "handoff",
-  "text": "→ researcher: Find 3 fresh dispute moments from recent Baka Prase and Ljatif VODs to replenish empty Balkan clip slots."
- },
- {
-  "at": 1797859417,
-  "agent": "orchestrator",
-  "kind": "handoff",
-  "text": "→ creator: Draft 5 punchy Serbian drama hooks focused on money and equipment disputes for upcoming Ljatif and Mire clips."
- },
- {
-  "at": 1797859417,
-  "agent": "orchestrator",
-  "kind": "handoff",
-  "text": "→ designer: Audit visual hook text and framing on the 6 pending approval clips before they enter the queue."
- },
- {
-  "at": 1797859417,
-  "agent": "orchestrator",
-  "kind": "done",
-  "text": "Balkan drama is driving our views; we are clearing empty slots and replenishing clips while managing AI quota limits."
- },
- {
   "at": 1797859492,
   "agent": "ops",
   "kind": "start",
@@ -1798,5 +1768,35 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
+ },
+ {
+  "at": 1798618193,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ ops: Monitor clip downloaders for Kick and YouTube and verify automated refills for low queues like maligangster, yugo_reality, and kai."
+ },
+ {
+  "at": 1798618193,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ analyst: Compare view medians and 7-day totals for Mire and Ljatif drama clips on gta/tiktok and balkan2/tiktok against other Balkan streamers."
+ },
+ {
+  "at": 1798618193,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ creator: Draft energetic Serbian latinica hooks for newly clipped Mire and Ljatif drama moments ready for TikTok."
+ },
+ {
+  "at": 1798618193,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ designer: Check upper-zone banner text placement on upcoming Mire and Ljatif clip frames to keep streamer faces completely clear."
+ },
+ {
+  "at": 1798618194,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "Focusing on restocking low queues, checking download reliability, and keeping Mire and Ljatif drama clips moving on TikTok."
  }
 ]
