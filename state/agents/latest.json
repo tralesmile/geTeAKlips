@@ -492,11 +492,17 @@
   "new_proposals": 0
  },
  "checker": {
-  "summary": "checked 0 suggestion(s) and 5 idea(s): 0 passed, 0 blocked, 1 idea(s) removed",
-  "checked": [],
+  "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed",
+  "checked": [
+   {
+    "title": "Prioritize Zile and Ljatif over Mire when restocking TikTok queues",
+    "result": "passed",
+    "note": "Numbers back Zile (1,437 avg) and Ljatif (1,011 avg) beating Mire (582 avg), though sample size is under 10 posts for Ljatif and Mire."
+   }
+  ],
   "agent": "checker",
   "job": "check",
-  "at": 1798538950,
+  "at": 1798625395,
   "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
   "new_proposals": 0
  }
