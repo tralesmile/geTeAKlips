@@ -1,5 +1,5 @@
 {
- "updated": 1798756314,
+ "updated": 1798758561,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1490,6 +1490,57 @@
    "duration": 9,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261231223211_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231223211_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231223211_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.mp4",
+   "made_at": 1798756460,
+   "hook": "Zašto Mire ovoliko vrišti na radiju?",
+   "title": "Mire u totalnoj panici zbog policije",
+   "caption": "Mire u totalnom haosu tokom potere sa policijom u GTA RP, inspektor im napravio zasedu! Kako biste vi pobegli?",
+   "layout": "split",
+   "duration": null,
+   "said": "Daj, samo reci gde, ko je zaustavio. Kod ovog otpada, u u šendiju, gde je ona pumpa. Svima da uđeš gore, ona prodavnica i ona. Idi, Nikola, nestaj. Samo gde je pumpa ta, posjeti me, brate. Aha, znam. Da.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "gdje, → gde",
+     "zaustavlje. → zaustavio",
+     "sendiju, → u šendiju",
+     "gdje → gde",
+     "Niki, → Nikola",
+     "gdje → gde"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231223211_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231223211_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231223211_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.mp4",
+   "made_at": 1798756693,
+   "hook": "Kako je Mire izgubio celu turu?",
+   "title": "Mire poludeo kad je shvatio šta fali",
+   "caption": "Mire shvatio da je pala cela tura i da fali roba tokom posla u GTA RP, totalni šok! Ko je ovde kriv za pad?",
+   "layout": "split",
+   "duration": null,
+   "said": "pune, palo se. O, vrat. Kako pada toliko u pičku. Ajde, ovako, ajde, ajde, ostavite, ako ima neko slučajno oružje kod sebe, ostavite svo oružje i startajte površi jednu turu. Znači, pala su na minimum dva kamione.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
   }
  ]
 }
