@@ -1,5 +1,5 @@
 {
- "updated": 1798742356,
+ "updated": 1798744251,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1175,34 +1175,6 @@
    }
   },
   {
-   "name": "20261230222052_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230222052_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230222052_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "made_at": 1798669641,
-   "hook": "Baka Prase o ženi koja traži pare",
-   "title": "Baka Prase o ženi koja je tražila pomoć za kuću",
-   "caption": "Baka Prase priča o ženi koja je tražila pomoć za renoviranje kuće i zašto ne može svima da da novac. Šta bi ti uradio?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Želela da je pomogne još da je renoviram kuću, jel tako? Ja sam mogao to da sečem, jel tako? Iskreno. Mogao se da sečem. Brate, nisam isekao, zato što, brate, šta je meni hiljada i hiljada i pol evra? Ništa. Realno. Mislim, ne mogu svima da dam hiljada i pol evra jer bih bankrotirao, logično. Ali meni nije toliko stvar hiljada i pol evra, a buraz, ako to i ženi...",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Žela → Želela",
-     "renoveram → renoviram",
-     "mogo → mogao",
-     "Išteno. → Iskreno.",
-     "Mogo → Mogao"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.jpg",
@@ -1621,6 +1593,32 @@
      "bit → biće",
      "ja → jak",
      "tače → tačno"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231182520_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "made_at": 1798742707,
+   "hook": "Zašto je Baka Prase pobesneo na čet?",
+   "title": "Baka Prase brutalno spustio lika u četu",
+   "caption": "Baka Prase je potpuno izgubio živce zbog glupog komentara u četu i očitao brutalnu lekciju. Da li je Baka ovde u pravu?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Nešto dade, bre, šta dade, bre, jes ti? Pa nije ni čudo što si toliko minus od kocke kad si glupko kurac, brate. Lik ode u kladionicu sa hiljadu dinara, izađe sa pete i kaže bar nešto dade, e. Ere, to se kaže bar nešto ostane.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "šo → što",
+     "izeđe → izađe",
+     "peste → pete"
     ],
     "rejected": null
    }
