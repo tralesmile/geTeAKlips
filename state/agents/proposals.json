@@ -901,5 +901,21 @@
    ]
   },
   "status": "checking"
+ },
+ {
+  "id": "des7085472220",
+  "at": 1798708547,
+  "by": "designer",
+  "kind": "idea",
+  "title": "Drop secondary summary banner under hook",
+  "why": "Stacked summary boxes on clips like Zile obscure streamer facial reactions that drive watch time.",
+  "patch": null,
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "gta"
+   ]
+  },
+  "status": "checking"
  }
 ]

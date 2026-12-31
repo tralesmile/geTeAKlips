@@ -51,14 +51,14 @@
    "last_ok": 1798708383
   },
   "designer": {
-   "runs": 10,
-   "state": "working",
+   "runs": 11,
+   "state": "done",
    "task": "Audit hook banners and subtitle styling on queued Mire and Ljatif clips to confirm text is readable and does not cover streamer reactions.",
    "job": "design",
    "started_at": 1798708384,
-   "finished_at": 1798621926,
-   "summary": "Upper banner text on Balkan clips cleanly clears streamer faces and webcams, while Kai question hooks continue driving top engagement.",
-   "last_ok": 1798621926
+   "finished_at": 1798708547,
+   "summary": "Audited queued clips: Zile's facecam is crowded by stacked text boxes, while Mire's thumbnail lacks a readable hook banner and contrasts poorly with dark foliage.",
+   "last_ok": 1798708547
   },
   "worker": {
    "runs": 27,
@@ -109,12 +109,13 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "designer",
- "updated": 1798708384,
+ "current": null,
+ "updated": 1798708547,
  "done_today": {
   "2026-12-31": [
    "analyst/analyze",
    "creator/create",
+   "designer/design",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"

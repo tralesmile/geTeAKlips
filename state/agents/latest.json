@@ -136,77 +136,77 @@
   "new_proposals": 0
  },
  "designer": {
-  "summary": "Upper banner text on Balkan clips cleanly clears streamer faces and webcams, while Kai question hooks continue driving top engagement.",
+  "summary": "Audited queued clips: Zile's facecam is crowded by stacked text boxes, while Mire's thumbnail lacks a readable hook banner and contrasts poorly with dark foliage.",
   "reviews": [
    {
     "n": 1,
-    "clip": "20261230032827_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
+    "clip": "20261231003342_00_reality_7724493696967773447_14.mp4",
     "score": 7,
-    "thumb": "Webcam is safe in top left corner without banner obstruction, but mid-screen subtitle sits close to crate items; keep subtitles slightly lower.",
-    "better_hook": "Zašto je Zile odjednom vrisnuo na lajvu?"
+    "thumb": "Top white banner is well placed above the face, but secondary subtitle below clutters the chest area.",
+    "better_hook": "Kako je Sanja Grujić ućutkala ceo sto?"
    },
    {
     "n": 2,
-    "clip": "20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
-    "score": 8,
-    "thumb": "Top banner is well-spaced above Delić's head and avoids both the IRL camera and bottom-left PiP box; layout is clean and readable.",
-    "better_hook": "Delić zanemeo kad je video donaciju za Barič"
+    "clip": "20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
+    "score": 4,
+    "thumb": "No hook banner visible at top; yellow text blends into dark leaves and streamer reaction is completely missing.",
+    "better_hook": "Mire otkrio zašto više neće da ćuti"
    },
    {
     "n": 3,
-    "clip": "20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
-    "score": 8,
-    "thumb": "Top black bar leaves Lux's head fully visible, with subtitle centered on chest level above the microphone.",
-    "better_hook": "Lux27 otkrio zašto je Meridian pukao s njim"
+    "clip": "20261230222052_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+    "score": 6,
+    "thumb": "Slot machine graphics dominate while Baka's facecam is tiny in the corner; needs a clear top hook box.",
+    "better_hook": "Baka Prase odbio da joj plati stan?"
    },
    {
     "n": 4,
-    "clip": "20261229234904_00_kaicenat_clip2464853347_0.mp4",
-    "score": 8,
-    "thumb": "Good framing with fan leaning in; lower-third subtitles do not block either Kai's face or the visitor's gesture.",
-    "better_hook": "Why did this guy corner Kai at his desk?"
+    "clip": "20261230220804_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
+    "score": 5,
+    "thumb": "Two stacked banners cover Zile's chin, neck, and mic; remove the black summary box so the streamer reaction stays open.",
+    "better_hook": "Zile shvatio ko mu je upao u bazu"
    }
   ],
   "style_rules": [
-   "Specific conflict and question hooks ('Why did this fan...') deliver the best Kai views (up to 31,091 views vs 1,182 median).",
-   "Top banner cards must sit in the top 15% margin so streamer head and webcam boxes remain completely uncovered.",
-   "Center-screen subtitles should align across upper chest level to avoid covering facial reactions and bottom platform controls."
+   "Keep only one top hook banner per clip; secondary explanatory boxes crowd streamer facecams.",
+   "Subtitle text over dark GTA foliage requires a solid or semi-transparent backplate for legibility.",
+   "Framing questions with specific conflict ('Kako je...', 'Zašto...') beats generic statements."
   ],
   "looked_at": [
    {
     "n": 1,
-    "clip": "20261230032827_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_34303.mp4",
-    "streamer": "zile",
-    "hook": "Šta je Zile upravo čuo?",
-    "caption": "Zile prvo mirno priča, a onda mu sve pukne i krene da viče \"ne ne ne\". Reakcija koju morate da vidite. Šta mislite, šta ga je tako izbacilo iz takta?"
+    "clip": "20261231003342_00_reality_7724493696967773447_14.mp4",
+    "streamer": "reality",
+    "hook": "Kad Sanja Grujić probija sve prepreke",
+    "caption": "Sanja je uspela da pređe najteži izazov, šta vi mislite da je sledeće?"
    },
    {
     "n": 2,
-    "clip": "20261230031143_01_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
-    "streamer": "delic",
-    "hook": "Delić poludeo kad je video cifru",
-    "caption": "Delić se totalno zapalio kad je video koliko se para skupilo za Barič! Brat ne veruje šta se dešava. Ko je kralj lajva? #delić #akcija #balkan"
+    "clip": "20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
+    "streamer": "mireoriginal",
+    "hook": "Mire napokon otvorio dušu",
+    "caption": "Mire nije više mogao da ćuti dok ga optužuju pa je svima odbrusio na streamu. Šta vi mislite?"
    },
    {
     "n": 3,
-    "clip": "20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
-    "streamer": "lux27",
-    "hook": "Zašto je Meridian otkazao sponzorstvo Luxu?",
-    "caption": "Lux27 otkriva detalje oko otkaza sponzorstva i nove direktorke koja pojma nema o kazino industriji. Šta vi mislite o ovome? #lux27 #meridian #zanimljivo #balkan"
+    "clip": "20261230222052_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+    "streamer": "bakaprase",
+    "hook": "Baka Prase o ženi koja traži pare",
+    "caption": "Baka Prase priča o ženi koja je tražila pomoć za renoviranje kuće i zašto ne može svima da da novac. Šta bi ti uradio?"
    },
    {
     "n": 4,
-    "clip": "20261229234904_00_kaicenat_clip2464853347_0.mp4",
-    "streamer": "kaicenat",
-    "hook": "Kai Cenat caught off guard completely",
-    "caption": "Kai Cenat was talking until he got called out and switched up instantly. Did you see his reaction?"
+    "clip": "20261230220804_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
+    "streamer": "zile",
+    "hook": "Zašto je Zile odjednom paničio",
+    "caption": "Zile u potpunom šoku shvata da kola oko njih ne pripadaju njegovoj ekipi! Kakva panika usred gejma!"
    }
   ],
   "agent": "designer",
   "job": "design",
-  "at": 1798621926,
-  "task": "Check upper-zone banner text placement on upcoming Mire and Ljatif clip frames to keep streamer faces completely clear.",
-  "new_proposals": 0
+  "at": 1798708547,
+  "task": "Audit hook banners and subtitle styling on queued Mire and Ljatif clips to confirm text is readable and does not cover streamer reactions.",
+  "new_proposals": 1
  },
  "orchestrator_brief": {
   "headline": "Focus on restocking empty clip queues and pushing top-performing streamers like Zile.",
