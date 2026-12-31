@@ -1,138 +1,6 @@
 {
- "updated": 1798703746,
+ "updated": 1798715433,
  "clips": [
-  {
-   "name": "20261229202704_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229202704_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229202704_00_tutz_01a2c26d-b378-7c9b-be34-984446987ed9_2662.mp4",
-   "made_at": 1798576228,
-   "hook": "Zašto je Tutz pobesneo u lajvu",
-   "title": "Tutz poludeo zbog baga u igri",
-   "caption": "Tutz nije mogao da veruje kakav ga je bag snašao tokom lajva. Da li biste vi pobesneli na njegovom mestu?",
-   "layout": "irl",
-   "duration": null,
-   "said": "da bacim vratima. Druže, popravite ovo u vrag. Ja ne znam šta da kažem više, ne znam ti tse. Znači, koja fora vrag. Ušto da bacim vratima, zid ne da vrag. pičku materiju.",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "vratama. → vratima.",
-     "vrat. → vrag.",
-     "se. → tse.",
-     "vrat. → vrag.",
-     "vratama, → vratima,",
-     "vrat. → vrag."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229213827_00_kaicenat_clip2464853347_0.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229213827_00_kaicenat_clip2464853347_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229213827_00_kaicenat_clip2464853347_0.mp4",
-   "made_at": 1798580799,
-   "hook": "Kai Cenat had the wildest sudden reaction",
-   "title": "Kai Cenat Sudden Loud Outburst On Stream",
-   "caption": "Kai Cenat loses his filter on stream with a hilarious loud reaction. What was he even trying to say?",
-   "layout": "irl",
-   "duration": null,
-   "said": "you charge for that? What? Snitch Do I charge? You charge. We're going to pay you to snitch. Silky got weed. Right down, right down. Silky got weed. Silky got weed, Lacy's fat. Keep going. Got weed. Jason, I, is kind of wide. Lacy's.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Lacey's → Lacy's",
-     "Lacey's. → Lacy's"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229220514_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229220514_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229220514_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.mp4",
-   "made_at": 1798582029,
-   "hook": "Zile objasnio pravilo svoje majke",
-   "title": "Zile otkrio šta mu je majka rekla o društvu",
-   "caption": "Zile kroz smeh priča kako bira prijatelje i šta bi mu majka rekla za radno okruženje. Sa kim se vi družite?",
-   "layout": "split",
-   "duration": null,
-   "said": "Ja se družim samo sa narkobosevima. Šta bi tek tvoja mama rekla za moje radno okruženje? Evo. Kolega ne bi ništa rekla. Bio si",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 2,
-    "texts_fixed": [],
-    "examples": [
-     "Jevo. → Evo."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229220514_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229220514_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229220514_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_18680.mp4",
-   "made_at": 1798582149,
-   "hook": "Kako je Zile preživeo ovo pijanstvo?",
-   "title": "Zile se prisetio najgoreg pijanstva sa rakijom",
-   "caption": "Zile priča kako se urnisao od rakije i zašto se plaši da pogleda u novčanik posle vikenda. Jeste li imali sličnu noć?",
-   "layout": "split",
-   "duration": null,
-   "said": "Brate, ja sam, isto mi je bilo muka, morić kuću. Brate, dvanaest sati sam rakiju pio, pa nije mi dobro bilo. Ajmo, čekajmo. Kao što ti treba da puneš, brate, ja treba da pojedem.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Morič → morić",
-     "dvanec → dvanaest",
-     "čakajmo. → čekajmo"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229222321_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229222321_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "made_at": 1798583254,
-   "hook": "Da li Marko Jack ulazi u trku",
-   "title": "Baka Prase organizuje trku sa Markom Jackom",
-   "caption": "Baka Prase reveals his plan to organize a drag race with YouTube creators including Marko Jack in a Tesla. Who do you think would win?",
-   "layout": "irl",
-   "duration": null,
-   "said": "Andri će da dođe sa ja Tesla izvezam Poršea, Mansorija, Lamba i, kako se zove, Urusa, sve ću disteram, brate.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 2,
-    "texts_fixed": [],
-    "examples": [
-     "Adri → Andri",
-     "tera → Tesla",
-     "Poršeja, → Poršea,",
-     "Mensorija, → Mansorija,",
-     "distera, → disteram,"
-    ],
-    "rejected": null
-   }
-  },
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
    "streamer": "pink",
@@ -1582,6 +1450,281 @@
    "caption": "Sanja je uspela da pređe najteži izazov, šta vi mislite da je sledeće?",
    "layout": "reality",
    "duration": 14,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261231080717_0_crtaci_kids-klassics-popeye-sindbad_928.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231080717_0_crtaci_kids-klassics-popeye-sindbad_928.mp4",
+   "made_at": 1798704437,
+   "hook": "Kad penzija legne pred Novu godinu",
+   "title": "Stampedo u marketu: Badža osvaja pečenje! | Crtani #7",
+   "caption": "Badža prvi probija stampedo u supermarketu i osvaja najjeftinije novogodišnje prase. Niko ne sme da mu pipne sočnu plećku! Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261231080733_1_crtaci_Popeye-Parlez-Vous-Woo-1956_57.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231080733_1_crtaci_Popeye-Parlez-Vous-Woo-1956_57.mp4",
+   "made_at": 1798704453,
+   "hook": "Baka izbacila dedu zbog Slagalice!",
+   "title": "Baka gleda Slagalicu, a deda se smrzava | Crtani #8",
+   "caption": "Kada baka otera dedu na terasu da gleda kviz na miru. Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261231095250_0_crtaci_49-popeye-the-sailor-meets-sindbad-the-s_232.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231095250_0_crtaci_49-popeye-the-sailor-meets-sindbad-the-s_232.mp4",
+   "made_at": 1798710770,
+   "hook": "Kad sam popravljaš auto na klocnama",
+   "title": "Kad majstor štedi na servisu 🚗🔧 | Crtani #9",
+   "caption": "Zašto plaćati servis kad rođak može da se podvuče pod auto? Najbitnije je sačuvati novu farbu na Pasatu. Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261231095252_1_crtaci_kids-klassics-popeye-sindbad_1538.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231095252_1_crtaci_kids-klassics-popeye-sindbad_1538.mp4",
+   "made_at": 1798710772,
+   "hook": "Priprema za slavu u minut do 12",
+   "title": "Kad braća spremaju slavu u zadnji čas | Crtani #10",
+   "caption": "Olivija je u totalnoj panici jer gosti samo što nisu stigli, dok se braća svađaju oko majoneza u ruskoj salati. Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261231100343_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231100343_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231100343_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.mp4",
+   "made_at": 1798711806,
+   "hook": "Zašto je Ljatif pobesneo na igru",
+   "title": "Ljatif poludeo kad je izgubio pola miliona",
+   "caption": "Ljatif je doživeo potpuni slom kada je ostao bez pola miliona u kargo sefu. Kako biste vi reagovali na ovo?",
+   "layout": "split",
+   "duration": null,
+   "said": "Je kako igrica. Kako si uvek raspoložen? Pa moraš biti, brate. Smehom kroz život. A u pola miliona, brate, i cargo sef.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook"
+    ],
+    "examples": [
+     "Jekako → Je",
+     "gadna → kako",
+     "uvijek → uvek"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231100343_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231100343_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231100343_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.mp4",
+   "made_at": 1798711924,
+   "hook": "Ljatif moli za život u igri",
+   "title": "Ljatif vrišti i moli igrače da ga ne ubiju",
+   "caption": "Ljatif se našao bez opreme pa je morao da moli druge igrače da ga ne ubiju! Da li bi ga vi poštedeli?",
+   "layout": "wide",
+   "duration": null,
+   "said": "por! Aj, por! por! Don't kill me! mi justa. Treba sem a popo, ne oscargo, mi, chao.",
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": true
+   }
+  },
+  {
+   "name": "20261231102427_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231102427_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231102427_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
+   "made_at": 1798712803,
+   "hook": "Zile shvatio da mu nema Lamboa",
+   "title": "Ziletu nestao Lambo usred akcije",
+   "caption": "Zile je u sekundi shvatio da mu je nestao Lambo usred najvece frke. Da li bi i vi ovako reagovali na njegovom mestu?",
+   "layout": "split",
+   "duration": null,
+   "said": "Gde je moj lambonest? Moj lambonest. kako su legli pedari. Oče slikam. Čemo tripli krmače radijan.",
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": true
+   }
+  },
+  {
+   "name": "20261231102427_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231102427_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231102427_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
+   "made_at": 1798713082,
+   "hook": "Zašto Zile ovoliko vrišti na Marea?",
+   "title": "Zile doživeo potpuni slom usred gejma",
+   "caption": "Zile je doživeo totalni napad panike i počeo da vrišti na sav glas usred partije. Kako vi reagujete kad krene haos u igri?",
+   "layout": "split",
+   "duration": null,
+   "said": "Viče umro je. čuda, misli. Evo ti poheng tu, ovde isto, evo ti nadovi, evo ti bombe, evo ti čet. Stav, stav, stav, Gde ste pošta mi reči? Uuuu.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 1,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "Gdje → Gde",
+     "pojta → pošta"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231104017_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_5917.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231104017_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_5917.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231104017_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_5917.mp4",
+   "made_at": 1798713868,
+   "hook": "Zašto Tutz ovoliko besni na igru",
+   "title": "Tutz pobesneo zbog baga u igrici",
+   "caption": "Tutz je totalno izgubio strpljenje zbog bagova u igri Deadlock dok je igrao meč. Dešava li se i vama?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Perijam, ovaj neće da se perija niko, vrate, ovaj i jedan i drugi, i Tutz i ovaj pokušali udare, vrate, nikog nije perijala, četi nije u redu, vre. Šta ti u redu, vre. fucking shit game have bugs.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Turret → Tutz"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231104017_01_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_5917.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231104017_01_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_5917.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231104017_01_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_5917.mp4",
+   "made_at": 1798714151,
+   "hook": "Tutz izgubio živce zbog botova",
+   "title": "Tutz urniše saigrače nakon poraza",
+   "caption": "Tutz više nije mogao da trpi poteze svojih saigrača u Deadlocku pa im je rekao sve u lice. Ko je ovde kriv?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Naravno da će izgubiti game kad njih petoro mrtvo, vas petoro živo, ja kažem, idite, mid boss, ne, oni hoće kao nešto push vamo tamo, nešto rade, kao oni su IQ, oni su pametni. bote, naravno da ćete izgubiti, brate.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "izgubiš → izgubiti",
+     "izgubite, → izgubiti"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231104923_r_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "streamer": "dom",
+   "thumb": null,
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231104923_r_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+   "made_at": 1798714165,
+   "hook": "Dom confronts a troll in chat",
+   "title": "Dom loses his mind at trolls in game",
+   "caption": "Dom completely loses his patience with trolls and goes off on them. Have you ever raged this hard? #dom #gaming #rage",
+   "layout": "split",
+   "duration": null,
+   "said": "I'm on that fucking ass. I'm on that fucking ass, bitch. Yeah, I don't give a fuck, nigga. $5 is totally worth it. Mm -hmm. Eat my ass, pussy. Yeah, nigga. Fuck your mama, nigga.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231105045_00_reality_7722828986958630177_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231105045_00_reality_7722828986958630177_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231105045_00_reality_7722828986958630177_60.mp4",
+   "made_at": 1798714245,
+   "hook": "Prvo obraćanje Dalile Dragojević u Eliti 10",
+   "title": "Prvo obraćanje Dalile Dragojević u Eliti 10",
+   "caption": "Dalila Dragojević se oglasila i iznenadila mnoge svojom porukom. Šta vi mislite o njenom povratku?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261231105352_00_reality_7723325912955014408_48.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231105352_00_reality_7723325912955014408_48.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231105352_00_reality_7723325912955014408_48.mp4",
+   "made_at": 1798714432,
+   "hook": "Milena Kačavenda i Kemal oči u oči",
+   "title": "Milena Kačavenda i Kemal Salihović u Eliti",
+   "caption": "Milena Kačavenda i Kemal ponovo privlače pažnju javnosti u rijalitiju Elita. Na čijoj ste vi strani?",
+   "layout": "reality",
+   "duration": 48,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20261231105507_00_reality_7722913535574953224_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231105507_00_reality_7722913535574953224_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231105507_00_reality_7722913535574953224_60.mp4",
+   "made_at": 1798714507,
+   "hook": "Šta se ovo dešava u Eliti?",
+   "title": "Šokantne scene u Eliti iznenadile sve gledaoce!",
+   "caption": "Učesnici Elite su još jednom šokirali gledaoce svojim ponašanjem. Koga vi podržavate od njih?",
+   "layout": "reality",
+   "duration": 60,
    "said": null,
    "check": null
   }
