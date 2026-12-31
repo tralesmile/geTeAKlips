@@ -1,5 +1,5 @@
 {
- "updated": 1798737959,
+ "updated": 1798740780,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1175,34 +1175,6 @@
    }
   },
   {
-   "name": "20261230222052_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230222052_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230222052_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "made_at": 1798669548,
-   "hook": "Šta je Marko Jack uradio Baki?",
-   "title": "Baka Prase otkriva šta ga je iznerviralo kod Marka Jacka",
-   "caption": "Baka Prase priča kako ga je Marko Jack iznervirao kad je na live pokazao kuću. Da li je Baka bio u pravu?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Likovao kuću, jer, Buraz, imao sam probleme tad, imao sam neprijatelje tad, morao sam te, brate, držim što više stvari u tajnosti, on mental upalio live i pokazao kuću. Razumeš? I to je ono što je mene iznerviralo, a stvarno sam ljudi imao baš onako zajebanu situaciju, tamo je zapaljen brabus, bio itd., itd., razumeš? Nije bila situacija za zajebanciju. I to je mene iznervirovalo.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "neprijeditelje → neprijatelje",
-     "brada, → brate",
-     "upavio → upalio",
-     "iznervirovalo, → iznerviralo",
-     "tam → tamo"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261230222052_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230222052_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
@@ -1468,30 +1440,6 @@
    "duration": 48,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
-   "made_at": 1798720391,
-   "hook": "Ljatif u šoku zbog Marka Džepka",
-   "title": "Ljatif otkrio haos sa Markom Džepkom i Bakom",
-   "caption": "Ljatif prepričava haos oko buđenja Bake Praseta na vlogmasu i šta je Marko Džepak radio. Da li bi vi smeli ovo da uradite?",
-   "layout": "split",
-   "duration": null,
-   "said": "Činjenica, da je lakše bilo ubediti, to je, reći Krofni ni šta da uradi, nego Marko Jacku. Jer Marko Jack, mi mu pričamo, a sada što nam kaže. A, da skočeš na baku. I mi kao, ne, Marko, ne radimo to, nego radimo nešto drugo. A, da skočeš na baku. Ne, Marko, ne skačeš na baku, nego radimo...",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Krof → Krofni"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261231123134_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",

@@ -1,62 +1,5 @@
 [
  {
-  "name": "20261217143008_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.mp4",
-  "request_id": "e8e5aa2be321411096765b7509336e95",
-  "posted_at": 1797534781,
-  "streamer": "genije",
-  "hook": "Kako je Genije uspeo ovo da napravi?",
-  "title": "Genije napravio op\u0161ti haos sa automobilima!",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "pink",
-  "user": "tips",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261217194105_00_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_10463.mp4",
-  "request_id": "4adaf7b27c67439a946e902dbe22b7cc",
-  "posted_at": 1797538243,
-  "streamer": "zile",
-  "hook": "Zile pogodio nulu za 40 miliona",
-  "title": "Zile pogodio nulu i uzeo 40 miliona!",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261217171348_00_kaicenat_clip1045309923_6.mp4",
-  "request_id": "778a5efa2fc24ebca6f590a4305e3ab7",
-  "posted_at": 1797538331,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat reacts to Ray's insane gift",
-  "title": "Kai Cenat Shocked By Ray's Insane Gift on GTA 6 Stream",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "kai",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261216182531_06_dom_01a25922-1aa8-726a-9f23-872069ec5a20_0.mp4",
   "request_id": "60ceef03542346ce814c23ad8a686a07",
   "posted_at": 1797538392,
@@ -8682,6 +8625,80 @@
   "direct": null,
   "links": {},
   "mirror_of": "maligangster",
+  "edit_style": false
+ },
+ {
+  "name": "20261230222052_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+  "request_id": "994fb92604c6426b8de791de6d1e9415",
+  "posted_at": 1798740633,
+  "streamer": "bakaprase",
+  "hook": "\u0160ta je Marko Jack uradio Baki?",
+  "title": "Baka Prase otkriva \u0161ta ga je iznerviralo kod Marka Jacka",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798669548,
+  "check": {
+   "ai": true,
+   "fixed": 5,
+   "dropped": 0
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+  "request_id": "3e937fdb7e6245079a4fe33fd0d7d114",
+  "posted_at": 1798740688,
+  "streamer": "ljatif",
+  "hook": "Ljatif u \u0161oku zbog Marka D\u017eepka",
+  "title": "Ljatif otkrio haos sa Markom D\u017eepkom i Bakom",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798720391,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798740776_toon_yugo_toons",
+  "request_id": "03b11da1e6944c4da2515dd6ace01018",
+  "posted_at": 1798740776,
+  "streamer": "toon",
+  "hook": "Kad ta\u0161ta zavede kom\u0161iju iz dijaspore",
+  "title": "Kad ta\u0161ta zavede kom\u0161iju iz dijaspore",
+  "layout": "toon",
+  "source": "prica: porodi\u010dne zgode na slavi",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {},
   "edit_style": false
  }
 ]
