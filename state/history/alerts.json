@@ -250,5 +250,11 @@
   "at": 1798618164,
   "key": "low:biciklom_crtaci",
   "text": "🪫 biciklom_crtaci: only 3 clip(s) waiting, the queue is almost empty"
+ },
+ {
+  "date": "2026-12-31",
+  "at": 1798680336,
+  "key": "empty:biciklom_crtaci",
+  "text": "📭 biciklom_crtaci: no clips waiting, its next posts will be skipped"
  }
 ]
