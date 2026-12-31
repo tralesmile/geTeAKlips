@@ -823,7 +823,12 @@
    "metric": "none",
    "on": []
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "medium",
+   "note": "Useful preventative check, though no download failures are recorded today."
+  }
  },
  {
   "id": "ops7081454401",
@@ -837,7 +842,12 @@
    "metric": "none",
    "on": []
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "low",
+   "note": "Queue is at 0, but biciklom_crtaci has very thin performance data (4 posts, 14 views)."
+  }
  },
  {
   "id": "ops7081454412",
@@ -853,7 +863,12 @@
     "yugo_reality"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Directly addresses 2 logged YouTube upload-limit errors on yugo_reality."
+  }
  },
  {
   "id": "ana7082113420",
@@ -883,7 +898,12 @@
     "balkan2"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Backed by 7d numbers: 18:00 averages 694 views (23 posts) vs 144 views at 14:00 (14 posts)."
+  }
  },
  {
   "id": "ana7082113421",
@@ -900,7 +920,12 @@
     "gta"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Duration and retention metrics are currently missing from the performance reports."
+  }
  },
  {
   "id": "des7085472220",
@@ -916,6 +941,11 @@
     "gta"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "medium",
+   "note": "Reduces text clutter over facecams on streamer clips like Zile."
+  }
  }
 ]

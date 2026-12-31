@@ -495,17 +495,42 @@
   "new_proposals": 0
  },
  "checker": {
-  "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed",
+  "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed",
   "checked": [
    {
-    "title": "Prioritize Zile and Ljatif over Mire when restocking TikTok queues",
+    "title": "Downloader health‑check job",
     "result": "passed",
-    "note": "Numbers back Zile (1,437 avg) and Ljatif (1,011 avg) beating Mire (582 avg), though sample size is under 10 posts for Ljatif and Mire."
+    "note": "Useful preventative check, though no download failures are recorded today."
+   },
+   {
+    "title": "Auto‑restock biciklom_crtaci queue",
+    "result": "passed",
+    "note": "Queue is at 0, but biciklom_crtaci has very thin performance data (4 posts, 14 views)."
+   },
+   {
+    "title": "Add limit‑guard switch for yugo_reality",
+    "result": "passed",
+    "note": "Directly addresses 2 logged YouTube upload-limit errors on yugo_reality."
+   },
+   {
+    "title": "Move balkan2 14:07 slot to 18:07",
+    "result": "passed",
+    "note": "Backed by 7d numbers: 18:00 averages 694 views (23 posts) vs 144 views at 14:00 (14 posts)."
+   },
+   {
+    "title": "Log clip duration in performance reports",
+    "result": "passed",
+    "note": "Duration and retention metrics are currently missing from the performance reports."
+   },
+   {
+    "title": "Drop secondary summary banner under hook",
+    "result": "passed",
+    "note": "Reduces text clutter over facecams on streamer clips like Zile."
    }
   ],
   "agent": "checker",
   "job": "check",
-  "at": 1798625395,
+  "at": 1798711772,
   "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
   "new_proposals": 0
  }
