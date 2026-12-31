@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797888500,
-  "agent": "claude_strategist",
-  "kind": "proposal",
-  "text": "1 new proposal(s) for your OK"
- },
- {
   "at": 1797926936,
   "agent": "reporter",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "analyst",
   "kind": "done",
   "text": "Ljatif outperforms Mire on TikTok (1,042 vs 783 avg views), but retention and duration data are currently missing from metrics."
+ },
+ {
+  "at": 1798708213,
+  "agent": "creator",
+  "kind": "start",
+  "text": "create: Draft 6 punchy Serbian latinica hooks focused on confrontation and drama for upcoming Mire and Ljatif TikTok clips."
  }
 ]
