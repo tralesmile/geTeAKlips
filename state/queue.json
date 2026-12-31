@@ -1,5 +1,5 @@
 {
- "updated": 1798751984,
+ "updated": 1798756314,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -501,30 +501,6 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230181243_01_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_01_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_01_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "made_at": 1798655259,
-   "hook": "Dom finds an infinite combo cheat",
-   "title": "Dom DISCOVERS an infinite cheat live on stream",
-   "caption": "Dom and his friends test a fan-made fighting game and immediately discover a broken infinite attack cheat. What would you do?",
-   "layout": "split",
-   "duration": null,
-   "said": "He's got to be spamming LB right now. He needs to be spamming LB. that's it. left. You need to be spamming L1 during that, Kai. Yo, Dom, you got your first LTB, LTB, LTB, Gassos. Left trigger.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Kari. → Kai"
-    ],
     "rejected": null
    }
   },

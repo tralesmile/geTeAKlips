@@ -1,82 +1,5 @@
 [
  {
-  "name": "20261218085628_01_mireoriginal_01a28445-ed68-78cf-9f35-f27e24cc02e0_5246.mp4",
-  "request_id": "fc928daaa44747a993dca90824ccca3e",
-  "posted_at": 1797599537,
-  "streamer": "mireoriginal",
-  "hook": "Da li je Mire stvarno varao",
-  "title": "Mire optu\u017een za komande usred 1v1 pucanja u GTA",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "default",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261217213134_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_27515.mp4",
-  "request_id": "29689b2ddcce4c2fa47c9a1d3d33924c",
-  "posted_at": 1797603128,
-  "streamer": "genije",
-  "hook": "Koliko para duguju Geniju za platu",
-  "title": "Genije otkrio koliko mu para duguju za platu",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261218121554_00_kaicenat_clip211722446_11.mp4",
-  "request_id": "54f7f6b575b54ad39f595789b3aa8698",
-  "posted_at": 1797603217,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat cannot believe this gift",
-  "title": "Kai Cenat Unboxes An Insane Birthday Gift",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok",
-   "youtube"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "kai",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261218091315_00_zile_01a28509-31b0-71c5-acfb-1bd8abcfb6dd_24930.mp4",
-  "request_id": "a270338134d34eb0911db7382246a9e7",
-  "posted_at": 1797606730,
-  "streamer": "zile",
-  "hook": "Zile ponovo brani svoj auto",
-  "title": "Zile pobesneo na strimu zbog auta",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261218154946_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_22115.mp4",
   "request_id": "923120cd9d83476f9a5eb53b8a352b7a",
   "posted_at": 1797610260,
@@ -8743,5 +8666,97 @@
   "direct": null,
   "links": {},
   "edit_style": true
+ },
+ {
+  "name": "20261230181243_01_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+  "request_id": "396147027ee14892ae5ac22b97a0d5c8",
+  "posted_at": 1798755034,
+  "streamer": "dom",
+  "hook": "Dom finds an infinite combo cheat",
+  "title": "Dom DISCOVERS an infinite cheat live on stream",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798655259,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 0
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798755455_toon_carczarr_auto",
+  "request_id": "53a2ac8f95b34e03b4aa82c3d4c891a8",
+  "posted_at": 1798755455,
+  "streamer": "toon",
+  "hook": "Lada Niva: Nepobedivi ruski tenk!",
+  "title": "Lada Niva: Nepobedivi ruski tenk!",
+  "layout": "toon",
+  "source": "auto: legenda balkanskih puteva",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "carczarr_auto",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "1798755512_toon_yugo_toons",
+  "request_id": "37a000d5048845fe83f8675887c73d97",
+  "posted_at": 1798755512,
+  "streamer": "toon",
+  "hook": "Mujo kupuje pametni sat",
+  "title": "Mujo kupuje pametni sat",
+  "layout": "toon",
+  "source": "vic: mujo haso sat",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "1798756311_wyr_malogaze_wyr",
+  "request_id": "c3b16176602b425c908a8d995a35775a",
+  "posted_at": 1798756311,
+  "streamer": "wyr",
+  "hook": "The Ultimate Would You Rather (Gamer & IRL Edition)",
+  "title": "The Ultimate Would You Rather (Gamer & IRL Edition)",
+  "layout": "wyr",
+  "source": "Never miss a skill shot or parry again",
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "malogaze_wyr",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": false
  }
 ]
