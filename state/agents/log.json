@@ -2,12 +2,6 @@
  {
   "at": 1797926983,
   "agent": "orchestrator",
-  "kind": "handoff",
-  "text": "→ designer: Review screen text overlay and hook placement on upcoming GTA TikTok clips."
- },
- {
-  "at": 1797926983,
-  "agent": "orchestrator",
   "kind": "done",
   "text": "GTA TikTok hit 53k views led by Mire drama; today we keep clips moving and resolve AI quota blocks."
  },
@@ -1798,5 +1792,11 @@
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
+ },
+ {
+  "at": 1798711786,
+  "agent": "worker",
+  "kind": "done",
+  "text": "nothing new approved · 7 waiting for your OK"
  }
 ]
