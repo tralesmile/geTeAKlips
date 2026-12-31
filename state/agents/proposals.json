@@ -863,12 +863,13 @@
     "yugo_reality"
    ]
   },
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Directly addresses 2 logged YouTube upload-limit errors on yugo_reality."
-  }
+  },
+  "done_at": 1798714339
  },
  {
   "id": "ana7082113420",
@@ -898,11 +899,35 @@
     "balkan2"
    ]
   },
-  "status": "pending",
+  "status": "applied",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Backed by 7d numbers: 18:00 averages 694 views (23 posts) vs 144 views at 14:00 (14 posts)."
+  },
+  "undo": {
+   "profiles": {
+    "balkan2": {
+     "times": [
+      "14:07",
+      "16:07",
+      "21:07"
+     ],
+     "platforms": [
+      "tiktok"
+     ],
+     "paused": false
+    }
+   }
+  },
+  "done_at": 1798714339,
+  "outcome": {
+   "state": "measuring",
+   "metric": "median_views",
+   "on": [
+    "balkan2"
+   ],
+   "until": 1799405539
   }
  },
  {

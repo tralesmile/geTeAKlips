@@ -27,10 +27,14 @@
   "profiles": {
     "balkan2": {
       "times": [
-        "14:07",
         "16:07",
+        "18:07",
         "21:07"
-      ]
+      ],
+      "platforms": [
+        "tiktok"
+      ],
+      "paused": false
     },
     "dom": {
       "paused": true
