@@ -1,5 +1,5 @@
 {
- "updated": 1798722727,
+ "updated": 1798726448,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -562,30 +562,6 @@
      "Despericu, → Desingericu,",
      "gadu. → gradu.",
      "je → pa"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230173315_17_pink_videoplayback_11817.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230173315_17_pink_videoplayback_11817.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230173315_17_pink_videoplayback_11817.mp4",
-   "made_at": 1798652291,
-   "hook": "Kad deda krene da priča priče iz mladosti",
-   "title": "Daska za falš",
-   "caption": "Bosanac stavljao dasku pevaču iznad glave da ne ide u falš 🪵 Verujete li u ove Bosančeve legende?",
-   "layout": "wide",
-   "duration": null,
-   "said": "studiju, ja sam onda na kraju doneo jednu daščicu i stavio mu ovako, kaže šta će ti daska, preko da je bar udario na dasku, taj falš naviše, jer toliko je bilo. A što lažeš da se to desilo, Bozanac? Donosi dasku. Jesam. U studiju pet. U studiju pet je bilo. I šta si rekao? Analogija je bila. I šta si rekao? Rekao sam stavi ovu dasku, možda će udariti, da neće otik",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "donio → doneo"
     ],
     "rejected": null
    }
@@ -1635,43 +1611,6 @@
    "duration": 48,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261231105507_00_reality_7722913535574953224_60.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231105507_00_reality_7722913535574953224_60.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231105507_00_reality_7722913535574953224_60.mp4",
-   "made_at": 1798714507,
-   "hook": "Šta se ovo dešava u Eliti?",
-   "title": "Šokantne scene u Eliti iznenadile sve gledaoce!",
-   "caption": "Učesnici Elite su još jednom šokirali gledaoce svojim ponašanjem. Koga vi podržavate od njih?",
-   "layout": "reality",
-   "duration": 60,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261231121438_00_kaicenat_clip1597072952_1.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231121438_00_kaicenat_clip1597072952_1.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231121438_00_kaicenat_clip1597072952_1.mp4",
-   "made_at": 1798719666,
-   "hook": "Why did Kai react like this?",
-   "title": "Kai Cenat's hilarious sudden reaction on stream",
-   "caption": "Kai Cenat completely loses his patience and has a massive reaction live on stream. What made him this mad? Let us know below!",
-   "layout": "gameplay",
-   "duration": null,
-   "said": "Oh, hell no. I'm not doing this no more, bro. What the fuck was that? Bro, what the fuck was that?",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
   },
   {
    "name": "20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
