@@ -1,57 +1,6 @@
 {
- "updated": 1798672214,
+ "updated": 1798676239,
  "clips": [
-  {
-   "name": "20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_00_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "made_at": 1798546366,
-   "hook": "Kako Marko Jack peva ovu pesmu?",
-   "title": "Marko Jack zapevao za Baka Praseta i devojku",
-   "caption": "Baka Prase u neverici sluša Marka Jacka kako peva emotivnu pesmu za Josipu. Kako vam zvuči ovo izvođenje?",
-   "layout": "irl",
-   "duration": null,
-   "said": "usne te, sne ne budi, ne zaboravi. Ime moje kada krene da, da te ljubi, klas je moje, ne spavaj. Njega ljubi, mene uspavaj.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229120850_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229120850_01_bakaprase_01a2b9a5-0750-7d0f-bb5c-e390f77a7f6b_3485.mp4",
-   "made_at": 1798546957,
-   "hook": "Kako zapravo spavaju Marko i devojka?",
-   "title": "Baka Prase rešeta Marka Jacka o devojci",
-   "caption": "Baka Prase postavlja Marku Jacku najjača pitanja o spavanju sa devojkom, a Markov odgovor je hit. Šta mislite o ovome?",
-   "layout": "irl",
-   "duration": null,
-   "said": "ona nekako spava, ona je kao na stomaku spava, ja je grlim na leđa. Tako Da. Aha, grleći leđa. Da ne pomisliš da smo se ne znam šta, nije ništa. Ne, naravno, ne, ne, ne. Nešto ne interesuje, to je propis. Samo da se mi uklapamo, to je najvažnije. Da je ne znam šta le...",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 1,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "stomak → stomaku",
-     "grlična → grleći",
-     "Našto → Nešto",
-     "priopis. → propis"
-    ],
-    "rejected": null
-   }
-  },
   {
    "name": "20261229130214_01_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_29480.mp4",
    "streamer": "zile",
