@@ -52,10 +52,10 @@
   },
   "designer": {
    "runs": 10,
-   "state": "done",
-   "task": "Check upper-zone banner text placement on upcoming Mire and Ljatif clip frames to keep streamer faces completely clear.",
+   "state": "working",
+   "task": "Audit hook banners and subtitle styling on queued Mire and Ljatif clips to confirm text is readable and does not cover streamer reactions.",
    "job": "design",
-   "started_at": 1798621903,
+   "started_at": 1798708384,
    "finished_at": 1798621926,
    "summary": "Upper banner text on Balkan clips cleanly clears streamer faces and webcams, while Kai question hooks continue driving top engagement.",
    "last_ok": 1798621926
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798708383,
+ "current": "designer",
+ "updated": 1798708384,
  "done_today": {
   "2026-12-31": [
    "analyst/analyze",
