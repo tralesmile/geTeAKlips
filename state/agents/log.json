@@ -1794,9 +1794,9 @@
   "text": "apply: Apply what the owner approved."
  },
  {
-  "at": 1798714218,
+  "at": 1798714232,
   "agent": "worker",
-  "kind": "done",
-  "text": "handed to Claude 1: Log clip duration in performance reports · 5 waiting for your OK"
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
