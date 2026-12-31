@@ -1,5 +1,5 @@
 {
- "updated": 1798740780,
+ "updated": 1798742356,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1547,6 +1547,83 @@
    "duration": 43,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261231182520_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "made_at": 1798741886,
+   "hook": "Baka Prase otkrio kako ga Jack izdao",
+   "title": "Baka Prase otkrio zašto je poludeo na Marka Jacka",
+   "caption": "Baka Prase je ispričao kako ga je Marko Jack jednom iznervirao kada mu je likovao kuću usred lajva. Da li biste mu oprostili ovo?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Imao sam neprijatelje tad. Morao sam tebra da držim što više stvari u tajnosti. On mentalno upalio live i pokazao kuću. Razumeš? I to je ono što je mene iznerviralo. A stvarno sam ljudi imao baš onako zajebanu situaciju. Tamo je zapaljen brabus bio itd. itd. Razumeš? Nije bila situacija za zajebanciju. I to je mene iznerviralo. Ali inače ovako, on mene iznervira i ovako nešto. Burazeru.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "neprijeditelje → neprijatelje",
+     "mental → mentalno",
+     "upavio → upalio",
+     "iznervirovalo. → iznerviralo",
+     "Tam → Tamo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231182520_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "made_at": 1798742034,
+   "hook": "Baka Prase otkrio istinu o Jacku",
+   "title": "Baka Prase iskreno o Marku Jacku",
+   "caption": "Baka Prase je bez dlake na jeziku objasnio kakav je zapravo Marko Jack i zašto ga gotivi. Šta vi mislite o Marku Jacku?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Znaš, Marko Jack je ono, priča za sebe, ali Buraz, lik je ono, lik i donosi preglede, a i na kraju dana Buraz, ono, nije frik. Ludak jeste, ali nije frik. Boki 13 je frikčina Buraz. Boki 13 je baš onako gadan, brate. Gadan, brate. Pa znate da je Boki 13 imao onu emisiju Tebra neki...",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231182520_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+   "made_at": 1798742341,
+   "hook": "Koliko košta novi Ferari Bake Praseta?",
+   "title": "Baka Prase otkrio koliko je platio Ferari",
+   "caption": "Baka Prase je šokirao gledaoce kada je otkrio koliko tačno košta njegov novi Ferari. Da li vredi dati ovolike pare za auto?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Tako da, tako da, dragi moji gledaoci, biće će to jak klip, ali, znači šta je fora što ne žurim nigde i mogao sam da moći ću tačno danas da spavam, ono, do.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "gledovci, → gledaoci",
+     "bit → biće",
+     "ja → jak",
+     "tače → tačno"
+    ],
+    "rejected": null
+   }
   }
  ]
 }
