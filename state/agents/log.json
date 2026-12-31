@@ -3,12 +3,6 @@
   "at": 1797926983,
   "agent": "orchestrator",
   "kind": "handoff",
-  "text": "→ analyst: Compare performance between Mire (862 median on GTA) and Ljatif clips on TikTok."
- },
- {
-  "at": 1797926983,
-  "agent": "orchestrator",
-  "kind": "handoff",
   "text": "→ researcher: Find current live drama topics across Balkan streamers to guide new clips."
  },
  {
@@ -1798,5 +1792,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "Audited queued clips: Zile's facecam is crowded by stacked text boxes, while Mire's thumbnail lacks a readable hook banner and contrasts poorly with dark foliage."
+ },
+ {
+  "at": 1798711734,
+  "agent": "checker",
+  "kind": "start",
+  "text": "check: Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones."
  }
 ]
