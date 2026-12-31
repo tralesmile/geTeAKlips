@@ -1,5 +1,5 @@
 {
- "updated": 1798747964,
+ "updated": 1798751984,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1146,35 +1146,6 @@
    }
   },
   {
-   "name": "20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
-   "made_at": 1798671746,
-   "hook": "Mire napokon otvorio dušu",
-   "title": "Mire brutalno odbrusio nakon optužbi",
-   "caption": "Mire nije više mogao da ćuti dok ga optužuju pa je svima odbrusio na streamu. Šta vi mislite?",
-   "layout": "split",
-   "duration": null,
-   "said": "dva, tri sata, nijednu potčinjavu nemam od kada sam ušao na server, već tri meseca nisam upalio jedan metak, evo, ako nađeš jedan metak u logovima, banuj me sad evo, jedan metak ako nađeš u logovima, jedan metak, samo jedan nađi metak u logovima i banuj me se server odmah, ako sam upalio jedan metak bilo gde. Dobro, sad šta za ispod sa galeta? Zato što me prateš, šta moraš, si u krugu me prateš. Šta ne pobediš.",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "potičnjavu → potčinjavu",
-     "nevam → nemam",
-     "Dobre, → Dobro,",
-     "ispud → ispod",
-     "mraim, → moraš",
-     "povedneš. → pobediš"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261231003342_00_reality_7724493696967773447_14.mp4",
    "streamer": "reality",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231003342_00_reality_7724493696967773447_14.jpg",
@@ -1530,30 +1501,19 @@
    }
   },
   {
-   "name": "20261231182520_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "made_at": 1798742707,
-   "hook": "Zašto je Baka Prase pobesneo na čet?",
-   "title": "Baka Prase brutalno spustio lika u četu",
-   "caption": "Baka Prase je potpuno izgubio živce zbog glupog komentara u četu i očitao brutalnu lekciju. Da li je Baka ovde u pravu?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Nešto dade, bre, šta dade, bre, jes ti? Pa nije ni čudo što si toliko minus od kocke kad si glupko kurac, brate. Lik ode u kladionicu sa hiljadu dinara, izađe sa pete i kaže bar nešto dade, e. Ere, to se kaže bar nešto ostane.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "šo → što",
-     "izeđe → izađe",
-     "peste → pete"
-    ],
-    "rejected": null
-   }
+   "name": "20261231203204_00_reality_7725549974343257350_9.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231203204_00_reality_7725549974343257350_9.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231203204_00_reality_7725549974343257350_9.mp4",
+   "made_at": 1798749124,
+   "hook": "Đukićev otac odbio rukovanje sa Laurom",
+   "title": "Đukićev otac odbio da pruži ruku Lauri",
+   "caption": "Tokom susreta u rijalitiju, Đukićev otac je odlučio da ne pruži ruku Lauri. Da li opravdavate ovakav njegov postupak?",
+   "layout": "reality",
+   "duration": 9,
+   "said": null,
+   "check": null
   }
  ]
 }
