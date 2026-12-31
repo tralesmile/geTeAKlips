@@ -80,13 +80,13 @@
    "summary": "Kai YouTube = 35% of 206k weekly views; Baka TikTok test passed; Instagram clips still fail (yugomemi median 8). 5 proposals: Kai queue 6 (settings), Kai 3rd slot, reality queue 8, Baka IG check 3 Jan, subscribe line."
   },
   "claude_director": {
-   "runs": 10,
-   "state": "working",
+   "runs": 11,
+   "state": "done",
    "task": "Daily check, fixes and approved builds",
    "started_at": 1798713711,
-   "finished_at": 1798627320,
-   "last_ok": 1798627320,
-   "summary": "Checked workflows (no failures), timer alive (agents hourly 08:08-10:08), errors: empty queues and Upload-Post YouTube limit. No approved build proposals; no code changes."
+   "finished_at": 1798713728,
+   "last_ok": 1798713728,
+   "summary": "Checked 24h runs: timer OK (16 post runs, 4 agent runs), 1 commentator job timed out yesterday (next run fine). No approved builds, no code fixes needed."
   },
   "reporter": {
    "runs": 16,
@@ -109,8 +109,8 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "claude_director",
- "updated": 1798713711,
+ "current": null,
+ "updated": 1798713728,
  "done_today": {
   "2026-12-31": [
    "analyst/analyze",
