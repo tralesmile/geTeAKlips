@@ -752,3 +752,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   14:07 16:07 21:07 (15:07 + 16:07 were too close for the 75-min rule, so 16:07 never posted).
 - 30 Dec: morning alerts ("only N clips waiting", "posted 0 times") recount the queue and posts.json live instead of
   trusting digest.json, which can be ~13 h old (gave false alerts for kai, yugo_reality, maligangster, biciklom_crtaci).
+- 31 Dec: cartoon dubs (crtaci) stay in the queue up to 30 days (`cartoon_dubs.max_age_hours`, 720) instead of the
+  36 h stale rule for stream clips; 3 finished dubs had been thrown away, leaving Biciklom with 0.
