@@ -11,14 +11,14 @@
    "summary": "We are restocking low clip queues, monitoring YouTube upload limits, and preparing fresh Mire and Ljatif drama clips for TikTok."
   },
   "ops": {
-   "runs": 14,
-   "state": "working",
+   "runs": 15,
+   "state": "done",
    "task": "Verify downloader reliability for Kick and Twitch streams, restock the empty biciklom_crtaci queue, and verify yugo_reality posts properly after the 09:00 YouTube limit reset.",
    "job": "check",
    "started_at": 1798708132,
-   "finished_at": 1798621761,
-   "last_ok": 1798621761,
-   "summary": "Mire and Ljatif queues are empty (0 clips), and yugo_reality missed 3 uploads due to Upload-Post YouTube limits."
+   "finished_at": 1798708145,
+   "last_ok": 1798708145,
+   "summary": "Empty biciklom_crtaci queue, recent YouTube upload‑limit errors for yugo_reality, downloader reliability not confirmed"
   },
   "analyst": {
    "runs": 13,
@@ -109,10 +109,11 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "ops",
- "updated": 1798708132,
+ "current": null,
+ "updated": 1798708145,
  "done_today": {
   "2026-12-31": [
+   "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
   ]

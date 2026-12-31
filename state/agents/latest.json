@@ -18,33 +18,40 @@
  },
  "ops": {
   "health": "warning",
-  "summary": "Mire and Ljatif queues are empty (0 clips), and yugo_reality missed 3 uploads due to Upload-Post YouTube limits.",
+  "summary": "Empty biciklom_crtaci queue, recent YouTube upload‑limit errors for yugo_reality, downloader reliability not confirmed",
   "issues": [
    {
-    "title": "Mire and Ljatif queues empty",
-    "cause": "No waiting clips in queue for mireoriginal and ljatif despite drama focus on TikTok slots (balkan2, gta)",
-    "fix": "Run clip ingestion/downloader for Mire and Ljatif Kick streams",
+    "title": "biciklom_crtaci queue empty",
+    "cause": "No clips have been generated for the crtaci streamer",
+    "fix": "Run the clip generator for ‘crtaci’ and enqueue at least 5 new clips",
     "who": "bot"
    },
    {
-    "title": "yugo_reality hit Upload-Post YouTube daily limit",
-    "cause": "Upload-Post hit third-party daily upload limit for YouTube across yesterday's slots (3 errors)",
-    "fix": "Slots resume after 09:00 reset; monitor the 15:07 slot to confirm clips upload",
+    "title": "yugo_reality upload failures",
+    "cause": "YouTube daily upload limit reached; slot still tries to post",
+    "fix": "Add a guard that pauses the yugo_reality slot when the daily limit is hit and resumes after 09:00",
     "who": "bot"
    },
    {
-    "title": "maligangster missed 2 slots in 24h",
-    "cause": "Queue ran empty before 5 new Pink clips were added",
-    "fix": "Ensure Pink automated refill runs ahead of the 15:07 slot",
+    "title": "Kick/Twitch downloader reliability unknown",
+    "cause": "No recent success/failure logs for these sources",
+    "fix": "Schedule a quick download test for a known Kick and Twitch stream and log the result",
     "who": "bot"
    }
   ],
-  "failed_jobs": [],
+  "failed_jobs": [
+   {
+    "job": "Commentator versions for Instagram",
+    "failed": 1,
+    "of": 4,
+    "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52756548003"
+   }
+  ],
   "agent": "ops",
   "job": "check",
-  "at": 1798621761,
-  "task": "Monitor clip downloaders for Kick and YouTube and verify automated refills for low queues like maligangster, yugo_reality, and kai.",
-  "new_proposals": 0
+  "at": 1798708145,
+  "task": "Verify downloader reliability for Kick and Twitch streams, restock the empty biciklom_crtaci queue, and verify yugo_reality posts properly after the 09:00 YouTube limit reset.",
+  "new_proposals": 3
  },
  "analyst": {
   "summary": "Ljatif (1,011 avg) holds solid mid-tier views while Mire (582 avg) underperforms Zile (1,437 avg), who drove top clips on both gta and balkan2.",

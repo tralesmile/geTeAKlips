@@ -1,17 +1,5 @@
 [
  {
-  "at": 1797865307,
-  "agent": "ops",
-  "kind": "start",
-  "text": "check: List the 17 failed AI jobs and mark which can safely retry after the quota resets. Find out why carczarr_baka has 0 clips and why tips and gtatips posted 0 in 24h. Check the maligangster 'no clip waiting' error, since it shows 27 waiting clips. Do not delete any queued clips, and do not unpause any slot. Report to the owner in 5 lines."
- },
- {
-  "at": 1797865348,
-  "agent": "ops",
-  "kind": "proposal",
-  "text": "2 new proposal(s) for your OK"
- },
- {
   "at": 1797865348,
   "agent": "ops",
   "kind": "done",
@@ -1798,5 +1786,17 @@
   "agent": "ops",
   "kind": "start",
   "text": "check: Verify downloader reliability for Kick and Twitch streams, restock the empty biciklom_crtaci queue, and verify yugo_reality posts properly after the 09:00 YouTube limit reset."
+ },
+ {
+  "at": 1798708145,
+  "agent": "ops",
+  "kind": "proposal",
+  "text": "3 new suggestion(s) for the Checker"
+ },
+ {
+  "at": 1798708145,
+  "agent": "ops",
+  "kind": "done",
+  "text": "Empty biciklom_crtaci queue, recent YouTube upload‑limit errors for yugo_reality, downloader reliability not confirmed"
  }
 ]

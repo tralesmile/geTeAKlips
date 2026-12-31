@@ -810,5 +810,49 @@
    "confidence": "medium",
    "note": "Numbers back Zile (1,437 avg) and Ljatif (1,011 avg) beating Mire (582 avg), though sample size is under 10 posts for Ljatif and Mire."
   }
+ },
+ {
+  "id": "ops7081454400",
+  "at": 1798708145,
+  "by": "ops",
+  "kind": "build",
+  "title": "Downloader health‑check job",
+  "why": "No errors logged but we have no proof the Kick/Twitch downloaders are still working",
+  "patch": null,
+  "measure": {
+   "metric": "none",
+   "on": []
+  },
+  "status": "checking"
+ },
+ {
+  "id": "ops7081454401",
+  "at": 1798708145,
+  "by": "ops",
+  "kind": "idea",
+  "title": "Auto‑restock biciklom_crtaci queue",
+  "why": "Queue is 0; without clips the 17:07 YouTube slot will be idle",
+  "patch": null,
+  "measure": {
+   "metric": "none",
+   "on": []
+  },
+  "status": "checking"
+ },
+ {
+  "id": "ops7081454412",
+  "at": 1798708145,
+  "by": "ops",
+  "kind": "idea",
+  "title": "Add limit‑guard switch for yugo_reality",
+  "why": "Prevents repeat upload‑limit errors after the 09:00 reset",
+  "patch": null,
+  "measure": {
+   "metric": "errors",
+   "on": [
+    "yugo_reality"
+   ]
+  },
+  "status": "checking"
  }
 ]
