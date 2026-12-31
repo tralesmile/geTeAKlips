@@ -1,43 +1,5 @@
 [
  {
-  "name": "20261216161817_00_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_0.mp4",
-  "request_id": "816ab768c988498eb6c42e1d36750c38",
-  "posted_at": 1797449467,
-  "streamer": "zile",
-  "hook": "Kako je Zile pre\u017eiveo ovu pucnjavu?",
-  "title": "Zile sam re\u0161io celu ekipu u sekundi",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "pink",
-  "user": "tips",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261216161817_01_zile_01a27bcb-26a8-795c-8b5d-bd0e87f61349_0.mp4",
-  "request_id": "721e84c778af46ddb38875b5e31d8200",
-  "posted_at": 1797451866,
-  "streamer": "zile",
-  "hook": "Zile uleteo u haos sa Lambom",
-  "title": "Zile izgubio \u017eivce zbog auta i haosa",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261216171423_00_kaicenat_v2959980078_1184.mp4",
   "request_id": "20f799db46e0406a97dd6d9f550ae2fa",
   "posted_at": 1797451924,
@@ -8575,5 +8537,53 @@
    "YouTube": "https://www.youtube.com/watch?v=z5vPxwf9W80"
   },
   "edit_style": true
+ },
+ {
+  "name": "20261231100343_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.mp4",
+  "request_id": "458d38ac033947eeadf63c70b4295b41",
+  "posted_at": 1798719047,
+  "streamer": "ljatif",
+  "hook": "Za\u0161to je Ljatif pobesneo na igru",
+  "title": "Ljatif poludeo kad je izgubio pola miliona",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798711806,
+  "check": {
+   "ai": true,
+   "fixed": 3,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798719473_toon_carczarr_story",
+  "request_id": "d3ab009fc1b84524849c282a20a2ec52",
+  "posted_at": 1798719473,
+  "streamer": "toon",
+  "hook": "Bekstvo od ta\u0161te za Novu godinu",
+  "title": "Bekstvo od ta\u0161te za Novu godinu",
+  "layout": "toon",
+  "source": "prica: bekstvo od ta\u0161te",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "carczarr_story",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
  }
 ]

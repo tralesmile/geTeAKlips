@@ -1,5 +1,5 @@
 {
- "updated": 1798715433,
+ "updated": 1798719479,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -106,30 +106,6 @@
      "otik → otok",
      "skoraj. → skoro",
      "rećiš → Reći ćeš"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
-   "streamer": "lux27",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229235603_01_lux27_01a2c3ec-aa88-7686-ad58-fd8ad11c91e4_0.mp4",
-   "made_at": 1798588728,
-   "hook": "Zašto je Meridian otkazao sponzorstvo Luxu?",
-   "title": "Lux27 iskreno o otkazu sponzorstva i novoj direktorki",
-   "caption": "Lux27 otkriva detalje oko otkaza sponzorstva i nove direktorke koja pojma nema o kazino industriji. Šta vi mislite o ovome? #lux27 #meridian #zanimljivo #balkan",
-   "layout": "irl",
-   "duration": null,
-   "said": "Da, Meridian mi je otkazao sponsorstvo. Nemam ništa protiv toga, osim što se u Meridianu promenila direktorka. Ta direktorka je došla, brate, iz neke desete firme. Nema pojma kako se radi kazino industrija.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "promijenila → promenila"
     ],
     "rejected": null
    }
@@ -1512,34 +1488,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261231100343_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231100343_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231100343_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.mp4",
-   "made_at": 1798711806,
-   "hook": "Zašto je Ljatif pobesneo na igru",
-   "title": "Ljatif poludeo kad je izgubio pola miliona",
-   "caption": "Ljatif je doživeo potpuni slom kada je ostao bez pola miliona u kargo sefu. Kako biste vi reagovali na ovo?",
-   "layout": "split",
-   "duration": null,
-   "said": "Je kako igrica. Kako si uvek raspoložen? Pa moraš biti, brate. Smehom kroz život. A u pola miliona, brate, i cargo sef.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [
-     "hook"
-    ],
-    "examples": [
-     "Jekako → Je",
-     "gadna → kako",
-     "uvijek → uvek"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261231100343_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.mp4",
