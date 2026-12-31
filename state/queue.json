@@ -1,5 +1,5 @@
 {
- "updated": 1798744251,
+ "updated": 1798747964,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -404,35 +404,6 @@
      "jeli? → jel'?",
      "Ponapit → Podnapit",
      "jeli? → jel'?"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230170827_12_pink_videoplayback_7999.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230170827_12_pink_videoplayback_7999.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230170827_12_pink_videoplayback_7999.mp4",
-   "made_at": 1798650629,
-   "hook": "Tetke na slavi kad raspravljaju o braku",
-   "title": "Gospođica ili raspuštenica",
-   "caption": "Razlika između gospođice, gospođe i raspuštenice po žiriju 💀 Kako vi zovete neudate posle tridesete?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Ne, ne, ne, gospođica. Samo da kažu, kad su žena u nekim godinama je s one i dalje, a nisu udate s one i dalje, gospođice. Gospođica, onda si gospođica. Ako je razvedena, onda si gospođica. Udata, onda si gospođica. Ali kad imaš 150 godina i dalje, si gospođica. Ako nisi, ako si je razvedena ili sama, normalno si starija gospođica. Nije, ona je raspuštenica, nemojte da prepravljate. Ne, nećemo tako, kakva raspuštenica?",
-   "check": {
-    "ai": true,
-    "fixed": 10,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "gospodjica. → gospođica.",
-     "gospodjice. → gospođice.",
-     "Gospodjica, → Gospođica,",
-     "gospodjica. → gospođica.",
-     "gospodjica. → gospođica.",
-     "Udana, → Udata,"
     ],
     "rejected": null
    }
@@ -1414,30 +1385,6 @@
    "check": null
   },
   {
-   "name": "20261231123134_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231123134_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231123134_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
-   "made_at": 1798720606,
-   "hook": "Ljatif video klinca na autoputu",
-   "title": "Ljatif ne veruje šta je klinac radio na autoputu",
-   "caption": "Ljatif opisuje ludaka koji je vozio trotinet 80 na sat po autoputu i pratio ih. Šta biste vi uradili u ovoj situaciji?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Mi izlazimo na autoput, onda si dalje prati na trotinetu. Retard, mi, tip 80 na sat, 100 na autoputu, on je iza nas na trotinetu. Dečko, retard, vozi 80, 100 na sat, na trotinetu, na autoputu. Pa srba, brate, brate, brate, šta radiš, brate? Šta radiš? Pa druže, pokupiće ćete neki auto, neko će da ti, brate,",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "pokupit → pokupiće"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261231124551_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.mp4",
    "streamer": "tutz",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231124551_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.jpg",
@@ -1504,21 +1451,6 @@
     "examples": [],
     "rejected": null
    }
-  },
-  {
-   "name": "20261231162240_00_reality_7724336748989304082_43.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231162240_00_reality_7724336748989304082_43.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231162240_00_reality_7724336748989304082_43.mp4",
-   "made_at": 1798734160,
-   "hook": "Ivan, Filip i Anđela u centru pažnje",
-   "title": "Ivan Marinković, Filip Đukić i Anđela Đuričić u centru pažnje",
-   "caption": "Ivan Marinković, Filip Đukić i Anđela Đuričić ponovo privlače pažnju rijaliti publike. Šta vi mislite o celoj situaciji?",
-   "layout": "reality",
-   "duration": 43,
-   "said": null,
-   "check": null
   },
   {
    "name": "20261231182520_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",

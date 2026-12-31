@@ -1,64 +1,5 @@
 [
  {
-  "name": "top3_kai_20261217.mp4",
-  "request_id": "832dbb0d1a434f879b94b20334ada355",
-  "posted_at": 1797538448,
-  "streamer": "top3-kai",
-  "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 17.12. #shorts",
-  "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 17.12. #shorts",
-  "layout": "top3",
-  "source": null,
-  "platforms": [
-   "youtube"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": null,
-  "user": null,
-  "direct": null,
-  "links": {
-   "YouTube": "https://www.youtube.com/watch?v=ndvA0F6gzx8"
-  }
- },
- {
-  "name": "20261217194105_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_10463.mp4",
-  "request_id": "6b284c6fde37496e864a86dc8b7d468d",
-  "posted_at": 1797541909,
-  "streamer": "zile",
-  "hook": "Zile opet uzeo milione na ruletu",
-  "title": "Zile opet uzeo milione za stolom!",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "default",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261217195401_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_32915.mp4",
-  "request_id": "6092b0af29074008b09631a0ae808dcb",
-  "posted_at": 1797541996,
-  "streamer": "genije",
-  "hook": "Za\u0161to Genije preti likovanjem u\u017eivo?",
-  "title": "Genije preti likovanjem zbog donacije na strimu",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261216182531_00_dom_01a25922-1aa8-726a-9f23-872069ec5a20_0.mp4",
   "request_id": "f70edd59b7ae4712bf3c93489b6c9259",
   "posted_at": 1797552723,
@@ -8707,5 +8648,81 @@
   "direct": null,
   "links": {},
   "edit_style": true
+ },
+ {
+  "name": "20261231123134_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+  "request_id": "57fa1610a53242fe85d12038dbc85c71",
+  "posted_at": 1798747838,
+  "streamer": "ljatif",
+  "hook": "Ljatif video klinca na autoputu",
+  "title": "Ljatif ne veruje \u0161ta je klinac radio na autoputu",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798720606,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 1
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20261231162240_00_reality_7724336748989304082_43.mp4",
+  "request_id": "50e6e75755ba4bcf869af1c7d011e9b8",
+  "posted_at": 1798747885,
+  "streamer": "reality",
+  "hook": "Ivan, Filip i An\u0111ela u centru pa\u017enje",
+  "title": "Ivan Marinkovi\u0107, Filip \u0110uki\u0107 i An\u0111ela \u0110uri\u010di\u0107 u centru pa\u017enje",
+  "layout": "reality",
+  "source": "republika.rijaliti",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798734160,
+  "check": null,
+  "profile": "yugo_reality",
+  "user": "tips",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=J5Slz8v6Vwc"
+  },
+  "edit_style": false
+ },
+ {
+  "name": "20261230170827_12_pink_videoplayback_7999.mp4",
+  "request_id": "d0655e9b98b74da5a7e01dca4dd1df6e",
+  "posted_at": 1798747941,
+  "streamer": "pink",
+  "hook": "Tetke na slavi kad raspravljaju o braku",
+  "title": "Gospo\u0111ica ili raspu\u0161tenica",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798650629,
+  "check": {
+   "ai": true,
+   "fixed": 10,
+   "dropped": 0
+  },
+  "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
  }
 ]
