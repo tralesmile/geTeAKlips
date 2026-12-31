@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 23,
-   "state": "done",
-   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
-   "job": "brief",
-   "started_at": 1798628937,
+   "state": "working",
+   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+   "job": "plan",
+   "started_at": 1798704571,
    "finished_at": 1798629144,
    "last_ok": 1798629144,
    "summary": "We checked daily account numbers, analyzed streamer clip performance, and verified text layouts on upcoming drama clips."
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798704569,
+ "current": "orchestrator",
+ "updated": 1798704571,
  "done_today": {
   "2026-12-31": [
    "reporter/snapshot"
