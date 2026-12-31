@@ -1,5 +1,5 @@
 {
- "updated": 1798726448,
+ "updated": 1798730196,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -106,32 +106,6 @@
      "otik → otok",
      "skoraj. → skoro",
      "rećiš → Reći ćeš"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230031143_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
-   "streamer": "delic",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230031143_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230031143_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_153.mp4",
-   "made_at": 1798600413,
-   "hook": "Delić ostao bez teksta zbog donacije",
-   "title": "Delić ostao u šoku nakon ogromne donacije u lajvu",
-   "caption": "Delić totalno šokiran kad je vidio koliku donaciju je čovjek uvalio za humanitarni lajv! Da li ste ovo očekivali? #delić #humanitarno #sok",
-   "layout": "irl",
-   "duration": null,
-   "said": "Organi se spriš, nema vezi, ajde, laga mi.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "srgani → Organi"
     ],
     "rejected": null
    }
@@ -1463,28 +1437,6 @@
    }
   },
   {
-   "name": "20261231102427_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231102427_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231102427_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
-   "made_at": 1798712803,
-   "hook": "Zile shvatio da mu nema Lamboa",
-   "title": "Ziletu nestao Lambo usred akcije",
-   "caption": "Zile je u sekundi shvatio da mu je nestao Lambo usred najvece frke. Da li bi i vi ovako reagovali na njegovom mestu?",
-   "layout": "split",
-   "duration": null,
-   "said": "Gde je moj lambonest? Moj lambonest. kako su legli pedari. Oče slikam. Čemo tripli krmače radijan.",
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": true
-   }
-  },
-  {
    "name": "20261231102427_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231102427_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.jpg",
@@ -1705,6 +1657,43 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20261231141645_00_kaicenat_clip905163824_1.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231141645_00_kaicenat_clip905163824_1.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231141645_00_kaicenat_clip905163824_1.mp4",
+   "made_at": 1798726696,
+   "hook": "Kai Cenat gets pressed at Popeyes",
+   "title": "Kai Cenat Getting Food With Agent In The Van",
+   "caption": "Kai Cenat and Agent get into a funny situation while ordering food in the van. What would you order?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Medium sweet tea. That might be a small in Popeye's world. Okay, a sweet tea. Alright, dude. We might have to rotate seats, bro. Yeah, we will. She's pulling up right now. She on your ass because you said something about her smile. She can say about her smile, dude.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231142920_00_reality_7725463760642641170_40.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231142920_00_reality_7725463760642641170_40.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231142920_00_reality_7725463760642641170_40.mp4",
+   "made_at": 1798727360,
+   "hook": "Stanija napravila pravu pometnju u Eliti",
+   "title": "Stanija Dobrojević napravila pometnju u Eliti",
+   "caption": "Stanija Dobrojević svojim potezima u Eliti ponovo privlači veliku pažnju gledalaca. Kako komentarišete njeno ponašanje?",
+   "layout": "reality",
+   "duration": 40,
+   "said": null,
+   "check": null
   }
  ]
 }
