@@ -1,101 +1,5 @@
 [
  {
-  "name": "20261216231958_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_5349.mp4",
-  "request_id": "460348ce02334404b1bd5407b11c2cfb",
-  "posted_at": 1797523916,
-  "streamer": "mireoriginal",
-  "hook": "Mire u sva\u0111i oko skupog auta",
-  "title": "Mire odbija da vozi besnu ma\u0161inu u gara\u017eu",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram",
-   "youtube"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "default",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261216222833_00_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_10749.mp4",
-  "request_id": "9b21843a45ea44e58d3303f6ea084590",
-  "posted_at": 1797524004,
-  "streamer": "mireoriginal",
-  "hook": "Za\u0161to svi optu\u017euju Mireta za snajp?",
-  "title": "Mire poludeo na streamu zbog optu\u017ebi za snajp",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261217141705_00_kaicenat_clip2897244284_18.mp4",
-  "request_id": "5dcd98e66a66467dbbfbd0bf5f736588",
-  "posted_at": 1797527456,
-  "streamer": "kaicenat",
-  "hook": "Kai Cenat was NOT expecting this",
-  "title": "Kai Cenat Loses His Mind Playing GTA 6",
-  "layout": "irl",
-  "source": "twitch-clip",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "kai",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261217122745_01_zile_01a27f89-20d8-74f3-bbe2-53d81db6d5f4_15863.mp4",
-  "request_id": "af064bd66ace47d9a15d1e0481b3af69",
-  "posted_at": 1797531131,
-  "streamer": "zile",
-  "hook": "Zile se surovo osvetio za pljacku",
-  "title": "Zile se brutalno osvetio celom klanu",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261217143008_00_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.mp4",
-  "request_id": "54c89197a3a1469398d3944de24027f3",
-  "posted_at": 1797534719,
-  "streamer": "genije",
-  "hook": "Za\u0161to Genije preti izbacivanjem novog videa?",
-  "title": "Genije pobesneo na strimu i postavio ultimatum!",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "default",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261217143008_01_genije_01a27937-2d88-760a-87d0-cc13d9928279_38315.mp4",
   "request_id": "e8e5aa2be321411096765b7509336e95",
   "posted_at": 1797534781,
@@ -8655,6 +8559,129 @@
   "direct": null,
   "links": {},
   "mirror_of": "biciklom_crtaci",
+  "edit_style": false
+ },
+ {
+  "name": "20261230225858_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
+  "request_id": "60a747ee65434ae5b813c9f0acc0160c",
+  "posted_at": 1798737093,
+  "streamer": "mireoriginal",
+  "hook": "Mire podivljao usred rasprave",
+  "title": "Mire podivljao usred \u017eestoke rasprave",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798671670,
+  "check": {
+   "ai": true,
+   "fixed": 12,
+   "dropped": 2
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798737746_toon_carczarr_story",
+  "request_id": "72d612caba56419d87e066f0da913d3a",
+  "posted_at": 1798737746,
+  "streamer": "toon",
+  "hook": "Savr\u0161en beg za Novu godinu",
+  "title": "Savr\u0161en beg za Novu godinu",
+  "layout": "toon",
+  "source": "prica: Do\u010dek Nove godine",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "carczarr_story",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "1798737838_toon_malogaze_whatif",
+  "request_id": "fa900bc4b647430c944ef33cffe7078c",
+  "posted_at": 1798737839,
+  "streamer": "toon",
+  "hook": "What if you stopped blinking?",
+  "title": "What if you stopped blinking?",
+  "layout": "toon",
+  "source": "whatif: human body reflex",
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "malogaze_whatif",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261230172948_16_pink_videoplayback_11720.mp4",
+  "request_id": "c01824497673468d98e29ad232721970",
+  "posted_at": 1798737929,
+  "streamer": "pink",
+  "hook": "Desingerica kad poku\u0161a da pri\u010da strano",
+  "title": "Tutti frutti",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798651992,
+  "check": {
+   "ai": true,
+   "fixed": 6,
+   "dropped": 1
+  },
+  "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261230172948_16_pink_videoplayback_11720.mp4",
+  "request_id": "8b51dc0f59b64bcc9e4c9ab36d0714b1",
+  "posted_at": 1798737949,
+  "streamer": "pink",
+  "hook": "Desingerica kad poku\u0161a da pri\u010da strano",
+  "title": "Tutti frutti",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798651992,
+  "check": {
+   "ai": true,
+   "fixed": 6,
+   "dropped": 1
+  },
+  "profile": "plavimikimaus",
+  "user": "dom",
+  "direct": null,
+  "links": {},
+  "mirror_of": "maligangster",
   "edit_style": false
  }
 ]

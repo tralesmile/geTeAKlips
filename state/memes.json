@@ -3444,5 +3444,48 @@
   "direct": null,
   "likes": 1,
   "views": 182
+ },
+ {
+  "format": "chat",
+  "topic": "javljanje mami kad stignes",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Jesi stigao?"
+   },
+   {
+    "from": "Ja",
+    "text": "Evo parkirao se pre minut."
+   },
+   {
+    "from": "Mama",
+    "text": "Što se ne javiš odmah, ćale je već hteo da zove policiju i bolnice"
+   },
+   {
+    "from": "Ćale",
+    "text": "Nemoj mene da mešaš, ti plačeš pored prozora otkako je prošao naplatnu rampu"
+   },
+   {
+    "from": "Mama",
+    "text": "Rekla sam lepo samo pusti jedno zvonce da ne trosis kredit"
+   },
+   {
+    "from": "Baba",
+    "text": "Samo nemoj suvo jesti, uzmi nesto na kasiku"
+   }
+  ],
+  "jokes": [],
+  "caption": "Balkanski satelit i pracenje kretanja rade bolje nego bilo koji GPS. Koliko puta vas zovu dok ste na putu? 🚗👇",
+  "comment": "Da li vam i dalje govore 'samo pusti jedno zvonce da znam da si ziv'? 😂",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798737594,
+  "request_id": "9d2cc0681ee3427492d610bcb9cd219a",
+  "direct": null
  }
 ]

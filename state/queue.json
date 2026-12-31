@@ -1,5 +1,5 @@
 {
- "updated": 1798733627,
+ "updated": 1798737959,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -507,35 +507,6 @@
     "examples": [
      "način, → načina,",
      "zbulje, → zbunjuje,"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230172948_16_pink_videoplayback_11720.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230172948_16_pink_videoplayback_11720.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230172948_16_pink_videoplayback_11720.mp4",
-   "made_at": 1798651992,
-   "hook": "Desingerica kad pokuša da priča strano",
-   "title": "Tutti frutti",
-   "caption": "Tutti frutti ili frutti tutti, večita dilema 🍓 Da li su Desingerica i Viki najjači tandem u žiriju?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Jednojajčani blizanac. Vidiš kako kaže, Desingericu. Ajde, dobri smo ljudi, Vikice. Desingericu, kako ti kažeš, ko se ljuti, tuti, fruti. To je poznato u gradu. Vi čujete Vikicu, ko se ljuti, tuti, fruti. Ko se ljuti, fruti, tuti. Jao, pa fantastično. Šta kažete vas dvoje?",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "blizan. → blizanac.",
-     "Despericu. → Desingericu.",
-     "dobi → dobri",
-     "Despericu, → Desingericu,",
-     "gadu. → gradu.",
-     "je → pa"
     ],
     "rejected": null
    }
@@ -1260,35 +1231,6 @@
    }
   },
   {
-   "name": "20261230225858_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230225858_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230225858_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
-   "made_at": 1798671670,
-   "hook": "Mire podivljao usred rasprave",
-   "title": "Mire podivljao usred žestoke rasprave",
-   "caption": "Mire je potpuno izgubio živce tokom žestoke rasprave i svađe na serveru. Da li je u pravu?",
-   "layout": "split",
-   "duration": null,
-   "said": "stani, stani, stani. Gale, se žališ na zlija ili se ne žališ na zlija? Žalim se na zlija. Žalim se. E, to. Ne može od tebe da me ubija ikad, brajko. Kako auto ubijen kada me juriš tim? A kakve je veze ima što ti jurim, staneš pitaš bato šta ti treba? Da, to ne funkcioniše. Kako je veze ima? I kako ti vidiš dalje naš petoro u autu? Da li nije neko bio u drugu izletiti? Hoćemo se gale, hoćemo se derati, ovačićemo rat. Da",
-   "check": {
-    "ai": true,
-    "fixed": 12,
-    "dropped": 2,
-    "texts_fixed": [],
-    "examples": [
-     "ikte, → ikad,",
-     "bra. → brajko.",
-     "kak → kakve",
-     "vezi → veze",
-     "funkcioniš. → funkcioniše.",
-     "vezi → veze"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.jpg",
@@ -1642,6 +1584,21 @@
     "examples": [],
     "rejected": null
    }
+  },
+  {
+   "name": "20261231162240_00_reality_7724336748989304082_43.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231162240_00_reality_7724336748989304082_43.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231162240_00_reality_7724336748989304082_43.mp4",
+   "made_at": 1798734160,
+   "hook": "Ivan, Filip i Anđela u centru pažnje",
+   "title": "Ivan Marinković, Filip Đukić i Anđela Đuričić u centru pažnje",
+   "caption": "Ivan Marinković, Filip Đukić i Anđela Đuričić ponovo privlače pažnju rijaliti publike. Šta vi mislite o celoj situaciji?",
+   "layout": "reality",
+   "duration": 43,
+   "said": null,
+   "check": null
   }
  ]
 }
