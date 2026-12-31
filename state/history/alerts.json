@@ -256,5 +256,23 @@
   "at": 1798680336,
   "key": "empty:biciklom_crtaci",
   "text": "📭 biciklom_crtaci: no clips waiting, its next posts will be skipped"
+ },
+ {
+  "date": "2026-12-31",
+  "at": 1798704568,
+  "key": "low:kai",
+  "text": "🪫 kai: only 3 clip(s) waiting, the queue is almost empty"
+ },
+ {
+  "date": "2026-12-31",
+  "at": 1798704568,
+  "key": "low:yugo_reality",
+  "text": "🪫 yugo_reality: only 2 clip(s) waiting, the queue is almost empty"
+ },
+ {
+  "date": "2026-12-31",
+  "at": 1798704568,
+  "key": "low:biciklom_crtaci",
+  "text": "🪫 biciklom_crtaci: only 2 clip(s) waiting, the queue is almost empty"
  }
 ]
