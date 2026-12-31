@@ -2,12 +2,6 @@
  {
   "at": 1797930568,
   "agent": "ops",
-  "kind": "proposal",
-  "text": "2 new proposal(s) for your OK"
- },
- {
-  "at": 1797930568,
-  "agent": "ops",
   "kind": "done",
   "text": "Clip posting is fine: GTA posted 4 of 4 slots, Baka 2 of 2, and no GitHub jobs failed. But Gemini's free quota ran out, the Claude backup also fails, and tips and gtatips posted 0 in 24h."
  },
@@ -1798,5 +1792,11 @@
   "agent": "claude_director",
   "kind": "done",
   "text": "Checked 24h runs: timer OK (16 post runs, 4 agent runs), 1 commentator job timed out yesterday (next run fine). No approved builds, no code fixes needed."
+ },
+ {
+  "at": 1798714190,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
