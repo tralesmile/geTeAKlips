@@ -1,12 +1,12 @@
 {
- "focus": "Keep Mire and Ljatif drama clips flowing on TikTok, restock low queues, and verify clip download reliability.",
- "why": "Refilling empty clip queues prevents failed posts while drama clips maintain steady engagement across Balkan TikTok accounts.",
+ "focus": "Keep Mire and Ljatif drama clips flowing on TikTok while restocking critically low queues for YouTube and cartoon accounts.",
+ "why": "Balkan TikTok slots drive strong view numbers, but biciklom_crtaci is empty and yugo_reality needs monitoring after hitting YouTube limits.",
  "tasks": {
-  "ops": "Monitor clip downloaders for Kick and YouTube and verify automated refills for low queues like maligangster, yugo_reality, and kai.",
-  "analyst": "Compare view medians and 7-day totals for Mire and Ljatif drama clips on gta/tiktok and balkan2/tiktok against other Balkan streamers.",
-  "creator": "Draft energetic Serbian latinica hooks for newly clipped Mire and Ljatif drama moments ready for TikTok.",
-  "designer": "Check upper-zone banner text placement on upcoming Mire and Ljatif clip frames to keep streamer faces completely clear."
+  "ops": "Verify downloader reliability for Kick and Twitch streams, restock the empty biciklom_crtaci queue, and verify yugo_reality posts properly after the 09:00 YouTube limit reset.",
+  "analyst": "Compare view medians and drop-off rates between Mire and Ljatif drama clips on gta and balkan2 TikTok slots to find top-performing clip lengths.",
+  "creator": "Draft 6 punchy Serbian latinica hooks focused on confrontation and drama for upcoming Mire and Ljatif TikTok clips.",
+  "designer": "Audit hook banners and subtitle styling on queued Mire and Ljatif clips to confirm text is readable and does not cover streamer reactions."
  },
- "summary": "Focusing on restocking low queues, checking download reliability, and keeping Mire and Ljatif drama clips moving on TikTok.",
- "date": "2026-12-30"
+ "summary": "We are restocking low clip queues, monitoring YouTube upload limits, and preparing fresh Mire and Ljatif drama clips for TikTok.",
+ "date": "2026-12-31"
 }

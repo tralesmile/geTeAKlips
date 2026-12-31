@@ -1,35 +1,5 @@
 [
  {
-  "at": 1797860470,
-  "agent": "researcher",
-  "kind": "start",
-  "text": "research: Run after the Gemini quota resets, not in the afternoon. Find 5 current Balkan streamer disputes (not reality-show footage) that fit our 'tangible argument' pattern. Also find 2 Baka Prase angles, since that account has no clips. Give a source for each and mark anything you could not verify."
- },
- {
-  "at": 1797862000,
-  "agent": "designer",
-  "kind": "start",
-  "text": "design: Review the captions and first-frame text for the next 3 gta and balkan2 posts and make each one clearer and punchier. Write any caption-style change as a PROPOSAL for the owner. Do not change live posts."
- },
- {
-  "at": 1797862010,
-  "agent": "designer",
-  "kind": "done",
-  "text": "Reviewed 4 upcoming clips (reality, Ljatif, Genije, Zile) and boosted hooks/captions for higher engagement."
- },
- {
-  "at": 1797862011,
-  "agent": "orchestrator",
-  "kind": "start",
-  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
- },
- {
-  "at": 1797862016,
-  "agent": "orchestrator",
-  "kind": "done",
-  "text": "17 AI jobs failed due to empty API quotas, pausing carczarr_baka, but GTA drama clips (Mire, Ljatif) lead our 90k weekly views."
- },
- {
   "at": 1797862035,
   "agent": "researcher",
   "kind": "fail",
@@ -1798,5 +1768,35 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
+ },
+ {
+  "at": 1798704858,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ ops: Verify downloader reliability for Kick and Twitch streams, restock the empty biciklom_crtaci queue, and verify yugo_reality posts properly after the 09:00 YouTube limit reset."
+ },
+ {
+  "at": 1798704858,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ analyst: Compare view medians and drop-off rates between Mire and Ljatif drama clips on gta and balkan2 TikTok slots to find top-performing clip lengths."
+ },
+ {
+  "at": 1798704858,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ creator: Draft 6 punchy Serbian latinica hooks focused on confrontation and drama for upcoming Mire and Ljatif TikTok clips."
+ },
+ {
+  "at": 1798704859,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ designer: Audit hook banners and subtitle styling on queued Mire and Ljatif clips to confirm text is readable and does not cover streamer reactions."
+ },
+ {
+  "at": 1798704859,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "We are restocking low clip queues, monitoring YouTube upload limits, and preparing fresh Mire and Ljatif drama clips for TikTok."
  }
 ]
