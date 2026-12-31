@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 24,
-   "state": "working",
+   "runs": 25,
+   "state": "done",
    "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
    "job": "brief",
    "started_at": 1798715330,
-   "finished_at": 1798704859,
-   "last_ok": 1798704859,
-   "summary": "We are restocking low clip queues, monitoring YouTube upload limits, and preparing fresh Mire and Ljatif drama clips for TikTok."
+   "finished_at": 1798715416,
+   "last_ok": 1798715416,
+   "summary": "We posted 37 clips in 24 hours reaching 163,763 weekly views, but queues for Kai, yugo_reality, and biciklom_crtaci dropped to 2-3 clips."
   },
   "ops": {
    "runs": 15,
@@ -109,8 +109,8 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "orchestrator",
- "updated": 1798715330,
+ "current": null,
+ "updated": 1798715416,
  "done_today": {
   "2026-12-31": [
    "analyst/analyze",
@@ -118,6 +118,7 @@
    "creator/create",
    "designer/design",
    "ops/check",
+   "orchestrator/brief",
    "orchestrator/plan",
    "reporter/snapshot",
    "worker/apply"

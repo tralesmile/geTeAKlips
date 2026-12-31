@@ -2,12 +2,6 @@
  {
   "at": 1797930609,
   "agent": "researcher",
-  "kind": "proposal",
-  "text": "2 new proposal(s) for your OK"
- },
- {
-  "at": 1797930609,
-  "agent": "researcher",
   "kind": "done",
   "text": "Google Trends shows no Balkan streamer drama today, so I can't name a live streamer beef from this data. I used no web search. What we can use: football and fuel/weather topics, plus our own proof that 'Da li…?' question hooks on Mire clips work (best clip 11,127 views)."
  },
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
+ },
+ {
+  "at": 1798715416,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "We posted 37 clips in 24 hours reaching 163,763 weekly views, but queues for Kai, yugo_reality, and biciklom_crtaci dropped to 2-3 clips."
  }
 ]
