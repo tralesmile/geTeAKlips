@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797930580,
-  "agent": "researcher",
-  "kind": "start",
-  "text": "research: Find current live drama topics across Balkan streamers to guide new clips."
- },
- {
   "at": 1797930609,
   "agent": "researcher",
   "kind": "proposal",
@@ -1798,5 +1792,11 @@
   "agent": "worker",
   "kind": "done",
   "text": "handed to Claude 1: Downloader health‑check job · 0 waiting for your OK"
+ },
+ {
+  "at": 1798715331,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]

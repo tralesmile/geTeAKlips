@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 24,
-   "state": "done",
-   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
-   "job": "plan",
-   "started_at": 1798704571,
+   "state": "working",
+   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
+   "job": "brief",
+   "started_at": 1798715330,
    "finished_at": 1798704859,
    "last_ok": 1798704859,
    "summary": "We are restocking low clip queues, monitoring YouTube upload limits, and preparing fresh Mire and Ljatif drama clips for TikTok."
@@ -109,8 +109,8 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798714421,
+ "current": "orchestrator",
+ "updated": 1798715330,
  "done_today": {
   "2026-12-31": [
    "analyst/analyze",
