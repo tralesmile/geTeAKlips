@@ -102,15 +102,15 @@
   "new_proposals": 2
  },
  "worker": {
-  "summary": "applied 1: Move balkan2 14:07 slot to 18:07 · 3 waiting for your OK",
-  "applied": [
-   "Move balkan2 14:07 slot to 18:07"
+  "summary": "handed to Claude 1: Downloader health‑check job · 0 waiting for your OK",
+  "applied": [],
+  "handed_to_claude": [
+   "Downloader health‑check job"
   ],
-  "handed_to_claude": [],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798714339,
+  "at": 1798714421,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

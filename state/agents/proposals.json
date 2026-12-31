@@ -804,12 +804,13 @@
     "balkan2"
    ]
   },
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "medium",
    "note": "Numbers back Zile (1,437 avg) and Ljatif (1,011 avg) beating Mire (582 avg), though sample size is under 10 posts for Ljatif and Mire."
-  }
+  },
+  "done_at": 1798714421
  },
  {
   "id": "ops7081454400",
@@ -823,7 +824,7 @@
    "metric": "none",
    "on": []
   },
-  "status": "pending",
+  "status": "approved",
   "check": {
    "ok": true,
    "confidence": "medium",
@@ -842,12 +843,13 @@
    "metric": "none",
    "on": []
   },
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "low",
    "note": "Queue is at 0, but biciklom_crtaci has very thin performance data (4 posts, 14 views)."
-  }
+  },
+  "done_at": 1798714421
  },
  {
   "id": "ops7081454412",
