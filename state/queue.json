@@ -1,5 +1,5 @@
 {
- "updated": 1798719479,
+ "updated": 1798722727,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1276,31 +1276,6 @@
    }
   },
   {
-   "name": "20261230222052_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230222052_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230222052_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "made_at": 1798669418,
-   "hook": "Baka Prase ostao bez teksta zbog pregleda",
-   "title": "Baka Prase šokiran brojem pregleda na vlogu",
-   "caption": "Baka Prase ne može da veruje: vlog od sinoć ima 522.000 pregleda. Da li ti je ovaj vlog bio među gledanijim?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Tera, to je gledalo ono 90 botovi, Buraz. Doveo Karleušu, ne znam, posle mog livea, ako se sećate. Pa je Karleuša rekla da sam ja kupio najskuplji poklon. Buraz, ja sve te stvari pametim, bro. pričali ih početi da voli, Jack? Ma, Buraz, Jack, mene je jednom Jack iznervirao, jednom u životu, to je...",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "sjećate. → sećate",
-     "izdervirao, → iznervirao"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261230222052_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230222052_03_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
@@ -1675,6 +1650,122 @@
    "duration": 60,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20261231121438_00_kaicenat_clip1597072952_1.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231121438_00_kaicenat_clip1597072952_1.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231121438_00_kaicenat_clip1597072952_1.mp4",
+   "made_at": 1798719666,
+   "hook": "Why did Kai react like this?",
+   "title": "Kai Cenat's hilarious sudden reaction on stream",
+   "caption": "Kai Cenat completely loses his patience and has a massive reaction live on stream. What made him this mad? Let us know below!",
+   "layout": "gameplay",
+   "duration": null,
+   "said": "Oh, hell no. I'm not doing this no more, bro. What the fuck was that? Bro, what the fuck was that?",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+   "made_at": 1798720391,
+   "hook": "Ljatif u šoku zbog Marka Džepka",
+   "title": "Ljatif otkrio haos sa Markom Džepkom i Bakom",
+   "caption": "Ljatif prepričava haos oko buđenja Bake Praseta na vlogmasu i šta je Marko Džepak radio. Da li bi vi smeli ovo da uradite?",
+   "layout": "split",
+   "duration": null,
+   "said": "Činjenica, da je lakše bilo ubediti, to je, reći Krofni ni šta da uradi, nego Marko Jacku. Jer Marko Jack, mi mu pričamo, a sada što nam kaže. A, da skočeš na baku. I mi kao, ne, Marko, ne radimo to, nego radimo nešto drugo. A, da skočeš na baku. Ne, Marko, ne skačeš na baku, nego radimo...",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Krof → Krofni"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231123134_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+   "streamer": "ljatif",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231123134_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231123134_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+   "made_at": 1798720606,
+   "hook": "Ljatif video klinca na autoputu",
+   "title": "Ljatif ne veruje šta je klinac radio na autoputu",
+   "caption": "Ljatif opisuje ludaka koji je vozio trotinet 80 na sat po autoputu i pratio ih. Šta biste vi uradili u ovoj situaciji?",
+   "layout": "wide",
+   "duration": null,
+   "said": "Mi izlazimo na autoput, onda si dalje prati na trotinetu. Retard, mi, tip 80 na sat, 100 na autoputu, on je iza nas na trotinetu. Dečko, retard, vozi 80, 100 na sat, na trotinetu, na autoputu. Pa srba, brate, brate, brate, šta radiš, brate? Šta radiš? Pa druže, pokupiće ćete neki auto, neko će da ti, brate,",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "pokupit → pokupiće"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20261231124551_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231124551_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231124551_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.mp4",
+   "made_at": 1798721358,
+   "hook": "Tutz pravi haos u gejmu",
+   "title": "Tutz poludeo tokom partije",
+   "caption": "Tutz je totalno izgubio živce u toku meča dok je zvao ekipu da pušuje lejnu. Da li biste vi igrali sa njim?",
+   "layout": "split",
+   "duration": null,
+   "said": "mi da da jo, da jo, da jo. da zvukajnega",
+   "check": {
+    "ai": false,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": null,
+    "rejected": true
+   }
+  },
+  {
+   "name": "20261231124551_01_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231124551_01_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231124551_01_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.mp4",
+   "made_at": 1798721697,
+   "hook": "Šta je ovo nateralo Tutza da vrišti?",
+   "title": "Tutz potpuno izgubio kontrolu na strimu",
+   "caption": "Tutz je imao brutalnu reakciju usred lajva kada mu više ništa nije imalo smisla. Kako biste vi reagovali u ovoj situaciji?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Stvarno ljudi, brat? Wtf?",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Strati → Stvarno"
+    ],
+    "rejected": null
+   }
   }
  ]
 }

@@ -1,43 +1,5 @@
 [
  {
-  "name": "20261216171423_00_kaicenat_v2959980078_1184.mp4",
-  "request_id": "20f799db46e0406a97dd6d9f550ae2fa",
-  "posted_at": 1797451924,
-  "streamer": "kaicenat",
-  "hook": "Why did Kai Cenat say this live?",
-  "title": "Kai Cenat Explains The Viral Out of Context Clip",
-  "layout": "irl",
-  "source": "twitch-vod",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "kai",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261216182531_03_dom_01a25922-1aa8-726a-9f23-872069ec5a20_0.mp4",
-  "request_id": "cacec8dd08a741ecbde4992c635e4da3",
-  "posted_at": 1797452012,
-  "streamer": "dom",
-  "hook": "Dom compares Kai Cenat to LeBron",
-  "title": "Dom Reacts to Kai Cenat Massive Amazon Deal",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "dom",
-  "user": "dom",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "top3_kai_20261216.mp4",
   "request_id": "a379de2c8e304ea6a9cbef6a5c2a3c98",
   "posted_at": 1797452055,
@@ -8582,6 +8544,54 @@
   "check": null,
   "profile": "carczarr_story",
   "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261230222052_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+  "request_id": "2c06694525ad4499bcb9c46104b38326",
+  "posted_at": 1798722650,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase ostao bez teksta zbog pregleda",
+  "title": "Baka Prase \u0161okiran brojem pregleda na vlogu",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798669418,
+  "check": {
+   "ai": true,
+   "fixed": 2,
+   "dropped": 1
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798722723_toon_yugo_toons",
+  "request_id": "51ba322f6ef14bdaa24b0e855cec59a9",
+  "posted_at": 1798722723,
+  "streamer": "toon",
+  "hook": "Mujo kupuje pametni telefon",
+  "title": "Mujo kupuje pametni telefon",
+  "layout": "toon",
+  "source": "vic: tehnologija i kafana",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
+  "user": "tips",
   "direct": null,
   "links": {},
   "edit_style": false
