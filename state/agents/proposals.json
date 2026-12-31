@@ -920,7 +920,7 @@
     "gta"
    ]
   },
-  "status": "pending",
+  "status": "approved",
   "check": {
    "ok": true,
    "confidence": "high",
@@ -941,11 +941,12 @@
     "gta"
    ]
   },
-  "status": "pending",
+  "status": "noted",
   "check": {
    "ok": true,
    "confidence": "medium",
    "note": "Reduces text clutter over facecams on streamer clips like Zile."
-  }
+  },
+  "done_at": 1798714218
  }
 ]

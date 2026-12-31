@@ -388,13 +388,15 @@
   "new_proposals": 0
  },
  "worker": {
-  "summary": "nothing new approved · 7 waiting for your OK",
+  "summary": "handed to Claude 1: Log clip duration in performance reports · 5 waiting for your OK",
   "applied": [],
-  "handed_to_claude": [],
+  "handed_to_claude": [
+   "Log clip duration in performance reports"
+  ],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798711786,
+  "at": 1798714218,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  }
