@@ -2555,7 +2555,7 @@
   "request_id": "36d916d4015c4b1791a2bb4a274223f2",
   "direct": null,
   "likes": 0,
-  "views": 68
+  "views": 73
  },
  {
   "format": "chat",
@@ -2689,7 +2689,7 @@
   "request_id": "e2725e980d404953a8a38ff1b144186a",
   "direct": null,
   "likes": 0,
-  "views": 90
+  "views": 93
  },
  {
   "format": "chat",
@@ -2734,7 +2734,7 @@
   "request_id": "ea3417b04f4443a4a865ee60f3b5d91d",
   "direct": null,
   "likes": 0,
-  "views": 48
+  "views": 52
  },
  {
   "format": "chat",
@@ -2775,7 +2775,7 @@
   "request_id": "e318fdacd15b41e89a4a8f968e0a2375",
   "direct": null,
   "likes": 0,
-  "views": 181
+  "views": 183
  },
  {
   "format": "breaking",
@@ -2795,7 +2795,7 @@
   "request_id": "ff8717aa55744fc98b31cfe9a85e2652",
   "direct": null,
   "likes": 0,
-  "views": 234
+  "views": 241
  },
  {
   "format": "jokes",
@@ -2819,7 +2819,7 @@
   "request_id": "4dae217906b543efac2ee8b6547c1b1d",
   "direct": null,
   "likes": 0,
-  "views": 67
+  "views": 77
  },
  {
   "format": "chat",
@@ -2851,7 +2851,7 @@
   "request_id": "700f896a257d435cb85f8f96e13001da",
   "direct": null,
   "likes": 0,
-  "views": 173
+  "views": 174
  },
  {
   "format": "chat",
@@ -2993,7 +2993,7 @@
   "request_id": "5d25c62a501b4634a2bca5aeab6dcb69",
   "direct": null,
   "likes": 1,
-  "views": 218
+  "views": 219
  },
  {
   "format": "breaking",
@@ -3054,7 +3054,7 @@
   "request_id": "676f356ad18a4a919ae7959ad47ff620",
   "direct": null,
   "likes": 0,
-  "views": 207
+  "views": 209
  },
  {
   "format": "chat",
@@ -3115,7 +3115,7 @@
   "request_id": "8aed535b9d2443068fcd7074af3576e5",
   "direct": null,
   "likes": 0,
-  "views": 301
+  "views": 308
  },
  {
   "format": "chat",
@@ -3220,7 +3220,7 @@
   "request_id": "8b7d38188b344548835372a597577278",
   "direct": null,
   "likes": 1,
-  "views": 302
+  "views": 308
  },
  {
   "format": "chat",
@@ -3306,7 +3306,7 @@
   "request_id": "e3aed4dfc17147ffa7373ddd9cb7c48c",
   "direct": null,
   "likes": 0,
-  "views": 57
+  "views": 62
  },
  {
   "format": "breaking",
@@ -3321,7 +3321,7 @@
   "request_id": "bfde0733edce404f85ea58b554a83390",
   "direct": null,
   "likes": 0,
-  "views": 289
+  "views": 307
  },
  {
   "format": "jokes",
@@ -3386,7 +3386,7 @@
   "request_id": "1971b1b763994e92b65e6654f21dc096",
   "direct": null,
   "likes": 0,
-  "views": 161
+  "views": 165
  },
  {
   "format": "chat",
@@ -3423,7 +3423,7 @@
   "request_id": "8b61c36f926f48cfb2f261716af596f2",
   "direct": null,
   "likes": 0,
-  "views": 214
+  "views": 226
  },
  {
   "format": "breaking",
@@ -3441,49 +3441,8 @@
   "mode": "relatable",
   "posted_at": 1798719368,
   "request_id": "55743fe8155c4b0799881608e7206908",
-  "direct": null
- },
- {
-  "format": "chat",
-  "topic": "plava fascikla sa dokumentima",
-  "label": "PORODICA",
-  "text": "",
-  "title": "",
-  "items": [],
-  "slides": [],
-  "chat": [
-   {
-    "from": "Ja",
-    "text": "Mama gde mi je zdravstvena knjižica?"
-   },
-   {
-    "from": "Mama",
-    "text": "U plavoj fascikli u regalu."
-   },
-   {
-    "from": "Ja",
-    "text": "Ovde vidim samo garantni list za frižider Obod iz 1996. i račun za drva."
-   },
-   {
-    "from": "Baba",
-    "text": "Ne diraj taj račun, čuvaj to."
-   },
-   {
-    "from": "Ćale",
-    "text": "I nemoj da mi mešaš papire, sve je složeno po godinama."
-   },
-   {
-    "from": "Mama",
-    "text": "Gurni ruku dublje, odmah iza dedine vojne knjižice."
-   }
-  ],
-  "jokes": [],
-  "caption": "Svaka kuća na Balkanu ima ovu fasciklu koja je starija od pola ukućana. 😂 Koliko je stara vaša najstarija garancija u kući?",
-  "comment": "Da li i vaši čuvaju garancije za aparate koji više i ne postoje? 📁👇",
-  "as_reel": true,
-  "mode": "relatable",
-  "posted_at": 1798730192,
-  "request_id": "3b06806e3c624cb29fcdb1c03515017f",
-  "direct": null
+  "direct": null,
+  "likes": 1,
+  "views": 182
  }
 ]

@@ -1,11 +1,5 @@
 [
  {
-  "hook": "Why was this fan shocked by Kai",
-  "title": "Kai Cenat Meets Fan Who Cannot Believe It Is Him IRL",
-  "streamer": "kaicenat",
-  "views": 29832
- },
- {
   "hook": "Kad te majka obu\u010de za nastup na TV-u",
   "title": "Mama sa\u0161ila odelo",
   "streamer": "pink",
@@ -21,7 +15,7 @@
   "hook": "David Amaro peva Titovu pesmu",
   "title": "David Amaro peva Dru\u017ee Tito mi ti se kunemo u Zvezdama Granda",
   "streamer": "reality",
-  "views": 8346
+  "views": 8646
  },
  {
   "hook": "Pesma koja poga\u0111a pravo u srce",
@@ -39,12 +33,18 @@
   "hook": "Da li Zile ima peva\u010dki talenat?",
   "title": "Zile zapevao \u010duveni narodnjak na lajvu",
   "streamer": "zile",
-  "views": 5521
+  "views": 5526
  },
  {
   "hook": "Zile poludeo zbog datuma vajpa",
   "title": "Zile pobesneo tokom rasprave o Rust vajpu",
   "streamer": "zile",
-  "views": 4087
+  "views": 4210
+ },
+ {
+  "hook": "Za\u0161to je Ljatif ovo izgubio?",
+  "title": "Ljatif ostao bez teksta usred lajva",
+  "streamer": "ljatif",
+  "views": 3065
  }
 ]
