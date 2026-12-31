@@ -54,56 +54,52 @@
   "new_proposals": 3
  },
  "analyst": {
-  "summary": "Ljatif (1,011 avg) holds solid mid-tier views while Mire (582 avg) underperforms Zile (1,437 avg), who drove top clips on both gta and balkan2.",
+  "summary": "Ljatif outperforms Mire on TikTok (1,042 vs 783 avg views), but retention and duration data are currently missing from metrics.",
   "wins": [
-   "Zile delivered the #1 clip on gta/tiktok (5,490 views) and balkan2/tiktok (2,421 views), leading Balkan streamers with 1,437 avg views across 10 posts",
-   "Ljatif generated 7,077 total views across 7 posts (1,011 avg), solidly beating Delic (588 avg) and Mire (582 avg)"
+   "Ljatif drove balkan2 TikTok's top post (1,279 views) and averages 1,042 views across 7 TikTok clips",
+   "GTA TikTok slot maintains solid traction with 615 median views and 30,095 total views across 28 posts"
   ],
   "losses": [
-   "Mire averaged only 582 views across 6 posts (3,492 views total), falling below gta/tiktok's 676 view median",
-   "Mire and Ljatif queues dropped to 0 waiting clips, risking missed posting slots on balkan2 and gta"
+   "Mire lags behind Ljatif on TikTok averaging 783 views across 6 posts",
+   "Balkan2 TikTok slot median is 442 views, dragged down by low-performing afternoon slots like 14:07 (144 avg views)"
   ],
   "audience": [
    {
     "account": "gta/tiktok",
-    "who": "Balkan teens and young adults (ex-YU) following Balkan GTA RP and Kick drama",
-    "they_like": "High-conflict outbursts, singing fails, and loud arguments (Zile, Ljatif)",
-    "avoid": "Low-energy dialogue or slow conversational clips without clear drama hooks"
+    "who": "Balkan youth (SR/BiH/HR) into GTA RP, gaming drama, and streamer beefs",
+    "they_like": "High-energy arguments, Zile singing/comedy, Ljatif money disputes",
+    "avoid": "Slow narrative buildups and quiet talking clips"
    },
    {
     "account": "balkan2/tiktok",
-    "who": "Balkan streamer drama followers on TikTok",
-    "they_like": "Live stream rage moments and unhinged reactions (Zile, Baka Prase)",
-    "avoid": "Repetitive filler or muted gameplay without facecam drama"
+    "who": "Balkan TikTok viewers looking for quick streamer drama highlights",
+    "they_like": "Ljatif neighbor disputes and direct confrontations",
+    "avoid": "Unfocused multi-person GTA RP chatter without a clear hook"
    }
   ],
   "best_hours": [
-   "12:00 (avg 9,282 views across 7 posts — highest traction peak)",
-   "19:00 (avg 1,396 views across 21 posts — strong evening prime time)",
-   "13:00 (avg 862 views across 14 posts — solid midday engagement)"
+   "13:00 (avg 995 views across 14 posts) - midday peak for Balkan TikTok browsing",
+   "19:00 (avg 958 views across 21 posts) - prime evening leisure time in Balkans",
+   "18:00 (avg 694 views across 23 posts) - early evening traffic after school/work",
+   "Avoid 14:00 (avg 144 views across 14 posts) - consistent dead zone across channels"
   ],
   "findings": [
    {
-    "finding": "Ljatif beats lower-tier streamers but trails Zile significantly",
-    "evidence": "Ljatif averaged 1,011 views over 7 posts (7,077 views total) vs Zile's 1,437 avg over 10 posts and Baka Prase's 2,661 avg over 8 posts",
-    "action": "Keep Ljatif in the rotation at normal volume, but do not prioritize him over Zile"
+    "finding": "Ljatif delivers ~33% higher average views than Mire on TikTok",
+    "evidence": "ljatif/tiktok has 7 posts averaging 1,042 views; mireoriginal/tiktok has 6 posts averaging 783 views",
+    "action": "Prioritize Ljatif dispute moments when selecting drama clips for gta and balkan2"
    },
    {
-    "finding": "Mire underperforms account median on gta/tiktok",
-    "evidence": "Mire averaged 582 views (6 posts, 3,492 views total), below gta/tiktok median of 676 and barely matching Delic (588 avg)",
-    "action": "Treat Mire as secondary drama filler rather than a primary hook streamer"
-   },
-   {
-    "finding": "Zile dominates performance across both drama accounts",
-    "evidence": "Zile holds best clip on gta/tiktok (5,490 views) and balkan2/tiktok (2,421 views)",
-    "action": "Ensure Zile clips are restocked alongside Ljatif to sustain account medians"
+    "finding": "Clip duration and drop-off data are not tracked in the analytics digest",
+    "evidence": "Digest provides total views, averages, and account medians, but per-clip duration and retention rates are missing",
+    "action": "Add duration logging to clip stats so optimal video length can be measured accurately"
    }
   ],
   "agent": "analyst",
   "job": "analyze",
-  "at": 1798621858,
-  "task": "Compare view medians and 7-day totals for Mire and Ljatif drama clips on gta/tiktok and balkan2/tiktok against other Balkan streamers.",
-  "new_proposals": 1
+  "at": 1798708211,
+  "task": "Compare view medians and drop-off rates between Mire and Ljatif drama clips on gta and balkan2 TikTok slots to find top-performing clip lengths.",
+  "new_proposals": 2
  },
  "worker": {
   "summary": "nothing new approved · 1 waiting for your OK",

@@ -854,5 +854,52 @@
    ]
   },
   "status": "checking"
+ },
+ {
+  "id": "ana7082113420",
+  "at": 1798708211,
+  "by": "analyst",
+  "kind": "settings",
+  "title": "Move balkan2 14:07 slot to 18:07",
+  "why": "14:00 hour averages only 144 views across 14 posts, while 18:00 averages 694 views across 23 posts.",
+  "patch": {
+   "profiles": {
+    "balkan2": {
+     "times": [
+      "16:07",
+      "18:07",
+      "21:07"
+     ],
+     "platforms": [
+      "tiktok"
+     ],
+     "paused": false
+    }
+   }
+  },
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "balkan2"
+   ]
+  },
+  "status": "checking"
+ },
+ {
+  "id": "ana7082113421",
+  "at": 1798708211,
+  "by": "analyst",
+  "kind": "build",
+  "title": "Log clip duration in performance reports",
+  "why": "Duration and drop-off rate data are missing from digest stats, preventing retention analysis by clip length.",
+  "patch": null,
+  "measure": {
+   "metric": "none",
+   "on": [
+    "balkan2",
+    "gta"
+   ]
+  },
+  "status": "checking"
  }
 ]

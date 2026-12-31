@@ -21,14 +21,14 @@
    "summary": "Empty biciklom_crtaci queue, recent YouTube upload‑limit errors for yugo_reality, downloader reliability not confirmed"
   },
   "analyst": {
-   "runs": 13,
-   "state": "working",
+   "runs": 14,
+   "state": "done",
    "task": "Compare view medians and drop-off rates between Mire and Ljatif drama clips on gta and balkan2 TikTok slots to find top-performing clip lengths.",
    "job": "analyze",
    "started_at": 1798708147,
-   "finished_at": 1798621858,
-   "last_ok": 1798621858,
-   "summary": "Ljatif (1,011 avg) holds solid mid-tier views while Mire (582 avg) underperforms Zile (1,437 avg), who drove top clips on both gta and balkan2."
+   "finished_at": 1798708211,
+   "last_ok": 1798708211,
+   "summary": "Ljatif outperforms Mire on TikTok (1,042 vs 783 avg views), but retention and duration data are currently missing from metrics."
   },
   "researcher": {
    "runs": 4,
@@ -109,10 +109,11 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "analyst",
- "updated": 1798708147,
+ "current": null,
+ "updated": 1798708211,
  "done_today": {
   "2026-12-31": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot"
