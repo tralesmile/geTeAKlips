@@ -12,10 +12,10 @@
   },
   "ops": {
    "runs": 14,
-   "state": "done",
-   "task": "Monitor clip downloaders for Kick and YouTube and verify automated refills for low queues like maligangster, yugo_reality, and kai.",
+   "state": "working",
+   "task": "Verify downloader reliability for Kick and Twitch streams, restock the empty biciklom_crtaci queue, and verify yugo_reality posts properly after the 09:00 YouTube limit reset.",
    "job": "check",
-   "started_at": 1798621733,
+   "started_at": 1798708132,
    "finished_at": 1798621761,
    "last_ok": 1798621761,
    "summary": "Mire and Ljatif queues are empty (0 clips), and yugo_reality missed 3 uploads due to Upload-Post YouTube limits."
@@ -109,8 +109,8 @@
    "summary": "checked 1 suggestion(s) and 6 idea(s): 1 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798704859,
+ "current": "ops",
+ "updated": 1798708132,
  "done_today": {
   "2026-12-31": [
    "orchestrator/plan",
