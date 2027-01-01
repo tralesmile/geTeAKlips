@@ -517,5 +517,41 @@
    "Oskar za dramu! Teretana ili turska serija?"
   ],
   "at": 1798800869
+ },
+ "20270101131656_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4": {
+  "funny": 7,
+  "serbian": 9,
+  "top": "Kad shvatiš da kuća uvek dobija",
+  "lines": [
+   "Ovako izgleda kad ti blekdžek uzme dušu.",
+   "Diler vuče šesticu, baka bensedin – ukopa me!"
+  ],
+  "at": 1798820390
+ },
+ "20270101131656_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4": {
+  "failed": "could not convert string to float: '00:19'",
+  "at": 1798820434
+ },
+ "20270101131656_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4": {
+  "funny": 7,
+  "serbian": 9,
+  "top": "Kad slušaš pametne, a uleti keš",
+  "lines": [
+   "Miki objašnjava život bolje od Aristotela.",
+   "Ovako moj deda objašnjava testament na slavi.",
+   "Dok Miki mudruje, aparat kupuje stan!"
+  ],
+  "at": 1798821620
+ },
+ "20270101131656_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4": {
+  "funny": 7,
+  "serbian": 10,
+  "top": "Kad prođeš tehnički bez otvaranja haube",
+  "lines": [
+   "Pritisak dvesta sa sto, zovite Hitnu!",
+   "Ovako ćale slavi kad upali motorku na mrazu.",
+   "Pao zmaj, tastatura jedva diše. Koliki mu je pritisak?"
+  ],
+  "at": 1798822120
  }
 }
