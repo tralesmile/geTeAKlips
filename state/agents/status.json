@@ -89,14 +89,14 @@
    "summary": "Checked 24h runs: timer OK (16 post runs, 4 agent runs), 1 commentator job timed out yesterday (next run fine). No approved builds, no code fixes needed."
   },
   "reporter": {
-   "runs": 16,
-   "state": "working",
+   "runs": 17,
+   "state": "done",
    "task": "Save today's numbers and send alerts.",
    "job": "snapshot",
    "started_at": 1798790928,
-   "finished_at": 1798704569,
-   "last_ok": 1798704569,
-   "summary": "saved today's numbers: 13 accounts, 2,640 followers in total, queue 61; 3 alert(s) sent"
+   "finished_at": 1798790966,
+   "last_ok": 1798790966,
+   "summary": "saved today's numbers: 13 accounts, 2,643 followers in total, queue 62; 0 alert(s) sent"
   },
   "checker": {
    "runs": 7,
@@ -109,22 +109,14 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "reporter",
- "updated": 1798790928,
+ "current": null,
+ "updated": 1798790966,
  "done_today": {
-  "2026-12-31": [
-   "analyst/analyze",
-   "checker/check",
-   "creator/create",
-   "designer/design",
-   "ops/check",
-   "orchestrator/brief",
-   "orchestrator/plan",
-   "reporter/snapshot",
-   "worker/apply"
+  "2027-01-01": [
+   "reporter/snapshot"
   ]
  },
  "fails_today": {
-  "2026-12-31": {}
+  "2027-01-01": {}
  }
 }

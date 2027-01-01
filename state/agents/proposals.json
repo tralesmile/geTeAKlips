@@ -351,12 +351,19 @@
    }
   },
   "outcome": {
-   "state": "measuring",
+   "state": "measured",
    "metric": "median_views",
    "on": [
     "balkan2"
    ],
-   "until": 1798729171
+   "at": 1798790966,
+   "before": 527,
+   "after": 452,
+   "n_before": 18,
+   "n_after": 14,
+   "others": -0.13,
+   "change": -0.01,
+   "verdict": "no_effect"
   }
  },
  {

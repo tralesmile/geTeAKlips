@@ -1,5 +1,5 @@
 {
- "updated": 1798714421,
+ "updated": 1798790966,
  "lessons": [
   {
    "id": "n-des1071790170",
@@ -7,6 +7,13 @@
    "text": "The owner said no to: Standardize hook banner Y-offset to 22% height in clip renderer",
    "at": 1798219458,
    "expires": 1802107458
+  },
+  {
+   "id": "r-ana169696900",
+   "kind": "result",
+   "text": "Shift balkan2 afternoon slot from 17:07 to 16:07: made no real difference (median views per post 527 → 452)",
+   "at": 1798790966,
+   "expires": 1803974966
   },
   {
    "id": "n-ops8653480",
