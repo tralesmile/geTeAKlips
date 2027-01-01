@@ -1,5 +1,5 @@
 {
- "updated": 1798758561,
+ "updated": 1798763923,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1539,6 +1539,55 @@
     "dropped": 1,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101002411_00_kaicenat_clip4011625139_34.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101002411_00_kaicenat_clip4011625139_34.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101002411_00_kaicenat_clip4011625139_34.mp4",
+   "made_at": 1798763264,
+   "hook": "Did Kai Cenat height just get exposed?",
+   "title": "Kai Cenat Spots Something Suspicious On His Card",
+   "caption": "Kai Cenat was hyped about joining the team until he noticed his height listed on the card. Is he really 5'4?",
+   "layout": "gameplay",
+   "duration": null,
+   "said": "I'm on, that's a good pick too, you heard? I'm on the team. I'm on the team gaming, I'm on the gaming. Damn. That is lit. Agent C.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "game. → gaming,",
+     "team → gaming."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101003544_00_dom_01a2ca40-43b8-71d1-b198-91da4c560f1d_14144.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101003544_00_dom_01a2ca40-43b8-71d1-b198-91da4c560f1d_14144.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101003544_00_dom_01a2ca40-43b8-71d1-b198-91da4c560f1d_14144.mp4",
+   "made_at": 1798763824,
+   "hook": "How does Dom come up with this?",
+   "title": "Dom drops a hilarious final line on stream",
+   "caption": "Dom drops an absolute classic line to close out the stream. What was your favorite moment?",
+   "layout": "irl",
+   "duration": null,
+   "said": "you use yet? I don't think I can use Vinzos and",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Venzos → Vinzos"
+    ],
     "rejected": null
    }
   }
