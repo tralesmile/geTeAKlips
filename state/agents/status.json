@@ -22,10 +22,10 @@
   },
   "analyst": {
    "runs": 14,
-   "state": "done",
-   "task": "Compare view medians and drop-off rates between Mire and Ljatif drama clips on gta and balkan2 TikTok slots to find top-performing clip lengths.",
+   "state": "working",
+   "task": "Review 7-day account performance and measure engagement drops on low-queue channels.",
    "job": "analyze",
-   "started_at": 1798708147,
+   "started_at": 1798794563,
    "finished_at": 1798708211,
    "last_ok": 1798708211,
    "summary": "Ljatif outperforms Mire on TikTok (1,042 vs 783 avg views), but retention and duration data are currently missing from metrics."
@@ -109,8 +109,8 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798794561,
+ "current": "analyst",
+ "updated": 1798794563,
  "done_today": {
   "2027-01-01": [
    "ops/check",
