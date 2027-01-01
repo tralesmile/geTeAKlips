@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798016948,
-  "agent": "analyst",
-  "kind": "start",
-  "text": "analyze: Compare Mire versus Ljatif clip performance on gta/tiktok and balkan2/tiktok to highlight our top-performing hooks."
- },
- {
   "at": 1798016969,
   "agent": "analyst",
   "kind": "proposal",
@@ -1798,5 +1792,11 @@
   "agent": "reporter",
   "kind": "done",
   "text": "December 2026 report: 563 posts, 448,081 views (before: 5,580)"
+ },
+ {
+  "at": 1798830495,
+  "agent": "grower",
+  "kind": "start",
+  "text": "grow: Find what works best this week on each account and how to do more of it."
  }
 ]

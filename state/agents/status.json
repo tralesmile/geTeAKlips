@@ -116,10 +116,17 @@
    "finished_at": 1798829945,
    "last_ok": 1798829945,
    "summary": "All clear: nothing needed fixing"
+  },
+  "grower": {
+   "runs": 0,
+   "state": "working",
+   "task": "Find what works best this week on each account and how to do more of it.",
+   "job": "grow",
+   "started_at": 1798830495
   }
  },
- "current": null,
- "updated": 1798829945,
+ "current": "grower",
+ "updated": 1798830495,
  "done_today": {
   "2027-01-01": [
    "analyst/analyze",
