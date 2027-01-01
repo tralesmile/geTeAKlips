@@ -1051,5 +1051,49 @@
    "confidence": "high",
    "note": "Confirmed: 25 posts have a median of 2 views, and 14:00 and 20:00 are our weakest hours."
   }
+ },
+ {
+  "id": "gro8305283090",
+  "at": 1798830528,
+  "by": "grower",
+  "kind": "settings",
+  "title": "Pause dead yugomemi_baka IG slot",
+  "why": "Yugomemi IG has a median of 2 views over 25 posts this week, wasting posting slots.",
+  "patch": {
+   "profiles": {
+    "yugomemi_baka": {
+     "paused": true
+    }
+   }
+  },
+  "measure": {
+   "metric": "views",
+   "on": [
+    "yugomemi_baka"
+   ]
+  },
+  "status": "checking"
+ },
+ {
+  "id": "gro8305283101",
+  "at": 1798830528,
+  "by": "grower",
+  "kind": "settings",
+  "title": "Pause streamer tutz on GTA slot",
+  "why": "Tutz clips median 189 views, trailing the GTA slot median of 701 by over 70%.",
+  "patch": {
+   "streamers": {
+    "tutz": {
+     "paused": true
+    }
+   }
+  },
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "gta"
+   ]
+  },
+  "status": "checking"
  }
 ]

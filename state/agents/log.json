@@ -1,17 +1,5 @@
 [
  {
-  "at": 1798016969,
-  "agent": "analyst",
-  "kind": "proposal",
-  "text": "2 new proposal(s) for your OK"
- },
- {
-  "at": 1798016970,
-  "agent": "analyst",
-  "kind": "done",
-  "text": "Mire clips average 1,600 views on TikTok while Ljatif clips perform best when using money-curiosity hooks (1,355 best view on balkan2)."
- },
- {
   "at": 1798016972,
   "agent": "researcher",
   "kind": "start",
@@ -1798,5 +1786,17 @@
   "agent": "grower",
   "kind": "start",
   "text": "grow: Find what works best this week on each account and how to do more of it."
+ },
+ {
+  "at": 1798830528,
+  "agent": "grower",
+  "kind": "proposal",
+  "text": "2 new suggestion(s) for the Checker"
+ },
+ {
+  "at": 1798830528,
+  "agent": "grower",
+  "kind": "done",
+  "text": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind."
  }
 ]

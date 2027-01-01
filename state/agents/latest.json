@@ -495,5 +495,58 @@
   "at": 1798801793,
   "task": "Write last month's report.",
   "new_proposals": 0
+ },
+ "grower": {
+  "summary": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind.",
+  "working": [
+   {
+    "account": "gta/tiktok",
+    "what": "Ljatif and Zile drama clips",
+    "evidence": "Slot median 757 views; Ljatif hit 8,345 and Zile hit 4,578 views."
+   },
+   {
+    "account": "maligangster/tiktok",
+    "what": "Pinkove Zvezde funny/awkward TV moments",
+    "evidence": "18,708 views in 7 days; top clip reached 11,394 views."
+   },
+   {
+    "account": "yugo_reality/youtube",
+    "what": "Music and nostalgia reality moments",
+    "evidence": "Top clip hit 9,598 views; 17:00 slot beats median by 2.5x (median 698 vs 279)."
+   },
+   {
+    "account": "kai/youtube",
+    "what": "Split layout Kai Cenat clips",
+    "evidence": "Split layout delivers 3,245 median views (2.5x slot median of 1,284)."
+   }
+  ],
+  "not_working": [
+   {
+    "account": "yugomemi_baka/instagram",
+    "what": "Baka Prase clips on Instagram",
+    "evidence": "Median 2 views across 25 posts in 7 days (33 posts in 14 days)."
+   },
+   {
+    "account": "biciklom_crtaci/youtube",
+    "what": "Cartoon clips on YouTube",
+    "evidence": "6 posts generated only 40 views total (median 3)."
+   },
+   {
+    "account": "gta/tiktok",
+    "what": "Streamer tutz clips",
+    "evidence": "5 posts averaged 189 median views, trailing slot median 701 by 70%."
+   }
+  ],
+  "do_more": [
+   "Keep clipping Ljatif and Zile high-conflict moments for GTA TikTok.",
+   "Focus yugo_reality YouTube on singing and nostalgia clips at 17:07.",
+   "Prioritize split-screen layout on Kai Cenat YouTube Shorts."
+  ],
+  "winners_recycled": 9,
+  "agent": "grower",
+  "job": "grow",
+  "at": 1798830528,
+  "task": "Find what works best this week on each account and how to do more of it.",
+  "new_proposals": 2
  }
 }
