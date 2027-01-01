@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798016936,
-  "agent": "ops",
-  "kind": "start",
-  "text": "check: Verify the YouTube daily limit reset on yugo_reality after 09:00 and integrate the approved free Groq fallback for AI text generation."
- },
- {
   "at": 1798016946,
   "agent": "ops",
   "kind": "proposal",
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
+ },
+ {
+  "at": 1798801765,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "127k views in 7 days with a 62-clip queue; drama clips perform well while cartoon YouTube and Instagram meme slots waste capacity."
  }
 ]

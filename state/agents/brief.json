@@ -1,39 +1,35 @@
 {
- "headline": "Ljatif leads TikTok drama with 1,042 average views, while cartoon and reality queues run critically low.",
- "summary": "We posted 37 clips in 24 hours reaching 163,763 weekly views, but queues for Kai, yugo_reality, and biciklom_crtaci dropped to 2-3 clips.",
+ "headline": "We reached 127,438 views this week across 249 posts, led by TikTok drama and YouTube Shorts, but two accounts have near-zero reach.",
+ "summary": "127k views in 7 days with a 62-clip queue; drama clips perform well while cartoon YouTube and Instagram meme slots waste capacity.",
  "did": [
-  "Found Ljatif outperforms Mire on TikTok with 1,042 vs 783 average views (~33% higher).",
-  "Mapped top Balkan TikTok posting hours: 13:00 (995 avg views) and 19:00 (958 avg views), while 14:00 is dead (144 avg views).",
-  "Drafted 3 confrontation hooks for Mire GTA clips and 3 viral Balkan story scripts.",
-  "Audited queued clips and flagged subtitle clutter covering Zile's facecam and low contrast on Mire's text."
+  "Tracked 127,438 views across 13 accounts (38 posts in 24 hours); gta/tiktok led with 34,160 views and maligangster/tiktok brought the week's top clip at 11,394 views.",
+  "Verified that all 13 accounts are healthy with zero failed jobs or downloader errors.",
+  "Drafted new Serbian hook scripts for Mire and Ljatif drama clips, along with cartoon and group chat scripts.",
+  "Audited clip visuals and found wide horizontal clips leave blurred dead space and subtitles blocked by phone screen buttons."
  ],
- "why": "Ljatif drama brings the strongest engagement, but running out of queued clips on YouTube and cartoon channels stops posting and stalls growth.",
+ "why": "Balkan TikTok drama and Kai YouTube generate our bulk reach, while dead posting slots and low queues on top channels risk stalling view growth.",
  "where": [
-  "balkan2 (TikTok)",
-  "gta (TikTok)",
-  "mireoriginal (TikTok)",
-  "biciklom_crtaci (YouTube)",
-  "yugo_reality (YouTube)",
-  "kai (YouTube/TikTok)"
+  "gta/tiktok, maligangster/tiktok, kai/youtube, yugo_reality/youtube, biciklom_crtaci/youtube, yugomemi_baka/instagram."
  ],
  "improve": [
-  "Prioritize Ljatif dispute clips over Mire on balkan2 and gta TikTok slots.",
-  "Shift Balkan TikTok schedules away from 14:00 toward peak slots at 13:00 and 19:00.",
-  "Improve thumbnail contrast and clean up stacked text that covers streamer faces."
+  "Crop tightly on faces for horizontal clips and keep subtitles at least 15% above screen bottom so platform buttons do not cover text.",
+  "Restock queues for kai/youtube and yugo_reality/youtube immediately (both are down to 4 clips, which is 2 days of buffer).",
+  "Use specific names and conflict terms in Balkan titles (like Mire or Ljatif) to maintain higher click and watch rates."
  ],
  "build_next": [
-  "Add an upload-limit guard to pause yugo_reality when YouTube hits daily quotas until the 09:00 reset.",
-  "Add video duration and drop-off tracking to analytics to measure optimal clip length."
+  "Downloader health check for Kick, YouTube, and Twitch inside twice-daily system runs to prevent empty queues on top channels."
  ],
- "needs_you": [],
+ "needs_you": [
+  "Approve proposal ana7947494360: Pause biciklom_crtaci YouTube slot (5 posts earned only 37 total views, median 4).",
+  "Approve proposal ana7947494371: Reduce yugomemi_baka IG from 4 to 2 daily posts by dropping the 14:07 and 20:07 dead slots (median 2 views across 25 posts)."
+ ],
  "team": {
-  "reporter": "Recorded 13 accounts (2,640 followers, 61 queued clips) and alerted on 3 low queues.",
-  "ops": "Checked pipelines, flagged YouTube limit errors on yugo_reality, and identified empty cartoon stock.",
-  "analyst": "Compared Ljatif vs Mire view averages and identified top-performing posting hours.",
-  "creator": "Drafted 3 Serbian hooks for GTA confrontation clips and 3 chat/toon drama scripts.",
-  "designer": "Reviewed clip visual framing, warning that stacked text covers facecams.",
-  "claude_director": "Verified 24h cron runs and confirmed system timers and jobs are healthy."
+  "reporter": "Saved daily stats (13 accounts, 2,643 followers total, 62 queued clips, 0 alerts).",
+  "ops": "Monitored system health: zero failed jobs or downloader errors across 13 accounts.",
+  "analyst": "Reviewed 7-day stats and submitted 2 proposals to cut posting waste on dead channels.",
+  "creator": "Drafted Serbian hooks for Mire and Ljatif clips and created cartoon and chat scripts.",
+  "designer": "Audited visual layout of 4 clips and set subtitle height rules for mobile screens."
  },
- "date": "2026-12-31",
- "pending": 0
+ "date": "2027-01-01",
+ "pending": 2
 }

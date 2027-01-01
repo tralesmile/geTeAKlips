@@ -353,5 +353,45 @@
   "at": 1798798210,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
+ },
+ "orchestrator_brief": {
+  "headline": "We reached 127,438 views this week across 249 posts, led by TikTok drama and YouTube Shorts, but two accounts have near-zero reach.",
+  "summary": "127k views in 7 days with a 62-clip queue; drama clips perform well while cartoon YouTube and Instagram meme slots waste capacity.",
+  "did": [
+   "Tracked 127,438 views across 13 accounts (38 posts in 24 hours); gta/tiktok led with 34,160 views and maligangster/tiktok brought the week's top clip at 11,394 views.",
+   "Verified that all 13 accounts are healthy with zero failed jobs or downloader errors.",
+   "Drafted new Serbian hook scripts for Mire and Ljatif drama clips, along with cartoon and group chat scripts.",
+   "Audited clip visuals and found wide horizontal clips leave blurred dead space and subtitles blocked by phone screen buttons."
+  ],
+  "why": "Balkan TikTok drama and Kai YouTube generate our bulk reach, while dead posting slots and low queues on top channels risk stalling view growth.",
+  "where": [
+   "gta/tiktok, maligangster/tiktok, kai/youtube, yugo_reality/youtube, biciklom_crtaci/youtube, yugomemi_baka/instagram."
+  ],
+  "improve": [
+   "Crop tightly on faces for horizontal clips and keep subtitles at least 15% above screen bottom so platform buttons do not cover text.",
+   "Restock queues for kai/youtube and yugo_reality/youtube immediately (both are down to 4 clips, which is 2 days of buffer).",
+   "Use specific names and conflict terms in Balkan titles (like Mire or Ljatif) to maintain higher click and watch rates."
+  ],
+  "build_next": [
+   "Downloader health check for Kick, YouTube, and Twitch inside twice-daily system runs to prevent empty queues on top channels."
+  ],
+  "needs_you": [
+   "Approve proposal ana7947494360: Pause biciklom_crtaci YouTube slot (5 posts earned only 37 total views, median 4).",
+   "Approve proposal ana7947494371: Reduce yugomemi_baka IG from 4 to 2 daily posts by dropping the 14:07 and 20:07 dead slots (median 2 views across 25 posts)."
+  ],
+  "team": {
+   "reporter": "Saved daily stats (13 accounts, 2,643 followers total, 62 queued clips, 0 alerts).",
+   "ops": "Monitored system health: zero failed jobs or downloader errors across 13 accounts.",
+   "analyst": "Reviewed 7-day stats and submitted 2 proposals to cut posting waste on dead channels.",
+   "creator": "Drafted Serbian hooks for Mire and Ljatif clips and created cartoon and chat scripts.",
+   "designer": "Audited visual layout of 4 clips and set subtitle height rules for mobile screens."
+  },
+  "date": "2027-01-01",
+  "pending": 2,
+  "agent": "orchestrator",
+  "job": "brief",
+  "at": 1798801765,
+  "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
+  "new_proposals": 0
  }
 }
