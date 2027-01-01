@@ -1,6 +1,26 @@
 {
   "processed": [
     {
+      "id": "01a2565d-2a60-7637-baba-a4a9813a9f81",
+      "streamer": "zile",
+      "window": [
+        26546,
+        31946
+      ],
+      "result": "ok:2",
+      "at": "2026-12-10 00:28"
+    },
+    {
+      "id": "01a25cea-3e68-7449-8a8a-7959025254b4",
+      "streamer": "ljatif",
+      "window": [
+        3805,
+        9205
+      ],
+      "result": "ok:2",
+      "at": "2026-12-10 01:23"
+    },
+    {
       "id": "01a25cea-3e68-7449-8a8a-7959025254b4",
       "streamer": "ljatif",
       "window": [
@@ -1978,27 +1998,7 @@
         12703
       ],
       "result": "ok:2",
-      "at": "2027-01-01 16:47"
-    },
-    {
-      "id": "01a2ccb7-a488-7900-8ecc-6a0338db8c0f",
-      "streamer": "tutz",
-      "window": [
-        0,
-        3610
-      ],
-      "result": "ok:2",
-      "at": "2027-01-01 17:08"
-    },
-    {
-      "id": "01a2aa51-3f08-7f4c-ae75-0b072b6d9831",
-      "streamer": "bakaprase",
-      "window": [
-        0,
-        2016
-      ],
-      "result": "ok:5",
-      "at": "2027-01-01 17:41"
+      "at": "2027-01-01 18:18"
     }
   ],
   "progress": {
