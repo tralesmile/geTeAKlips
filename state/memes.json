@@ -3543,5 +3543,44 @@
   "posted_at": 1798806100,
   "request_id": "24fcbf823a7a46b0911035159b7c14cb",
   "direct": null
+ },
+ {
+  "format": "chat",
+  "topic": "balkanska majka i bose noge",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Ja",
+    "text": "Ljudi, izgleda da sam se prehladio, boli me stomak"
+   },
+   {
+    "from": "Mama",
+    "text": "Zato što hodaš bos po kući, sto puta sam ti rekla"
+   },
+   {
+    "from": "Ja",
+    "text": "Mama, na poslu sam, u cipelama sedim vec sest sati"
+   },
+   {
+    "from": "Mama",
+    "text": "Nema veze, to ti se uvuklo jutros kad si bez papuča otišao do kupatila"
+   },
+   {
+    "from": "Ćale",
+    "text": "Ko je dirao termostat, lepo je pisalo 21"
+   }
+  ],
+  "jokes": [],
+  "caption": "Za balkansku majku ne postoji medicina, samo papuče i supa iz kesice. Da li su i vama bose noge krive za apsolutno svaku bolest na svetu? 😂",
+  "comment": "Koliko pari vunenih čarapa i papuča trenutno imate u kući? 🩴",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798816953,
+  "request_id": "e719ea32bcdc4f9fb0ecc932d91dd4f5",
+  "direct": null
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": 1798812881,
+ "updated": 1798816957,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1315,64 +1315,6 @@
    }
   },
   {
-   "name": "20270101124350_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_12703.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101124350_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_12703.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101124350_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_12703.mp4",
-   "made_at": 1798808027,
-   "hook": "Zašto Zile urla na sav glas",
-   "title": "Zile podivljao u igri zbog municije",
-   "caption": "Zile je skroz poludeo tokom borbe i počeo da viče o milion metkova. Da li biste vi isto ovako reagovali?",
-   "layout": "split",
-   "duration": null,
-   "said": "brat, milion metkova lik ima u krmači. Milion metkova, brat, ima u krmači. Milion. jebem u krmači mater pičku. Samo levi klik treba stiskati na njoj. Cela politika igrice jebem u pas, jebe mi mu porodično stablo za sve mu jebe.",
-   "check": {
-    "ai": true,
-    "fixed": 7,
-    "dropped": 5,
-    "texts_fixed": [],
-    "examples": [
-     "Jebom → jebem",
-     "krmača → krmači",
-     "materu → mater",
-     "stiskat → stiskati",
-     "jebom → jebem",
-     "familijarna → porodično"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20270101124350_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_12703.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101124350_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_12703.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101124350_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_12703.mp4",
-   "made_at": 1798808705,
-   "hook": "Zile u panici tokom pucnjave",
-   "title": "Zile doživeo haos tokom napada u igri",
-   "caption": "Zile se našao usred žestoke pucnjave kada su ih iznenada napali pištoljima. Kako biste vi reagovali u ovoj situaciji?",
-   "layout": "split",
-   "duration": null,
-   "said": "ne znam šta, kao. Gde je to rani, ali. pao nijedna glava, a? Danas, pucali po štolima. Brate, znaš kad čučim i sekundu pre opucam ovaj kurac ovde. A znaš da se dok sad gađao, ajde",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "Gđo → Gde",
-     "nejedna → nijedna",
-     "prije → pre",
-     "doku → dok",
-     "gađio, → gađao",
-     "aj → ajde"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270101131656_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
@@ -1525,6 +1467,43 @@
    "hook": "Alen i Maja progovorili o razvodu",
    "title": "Alen i Maja progovorili o razvodu za praznike",
    "caption": "Poznati par je otkrio detalje svoga odnosa tokom novogodišnjih praznika. Da li ste iznenađeni ovim vestima?",
+   "layout": "reality",
+   "duration": 19,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20270101142911_00_kaicenat_clip2526828139_12.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101142911_00_kaicenat_clip2526828139_12.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101142911_00_kaicenat_clip2526828139_12.mp4",
+   "made_at": 1798814083,
+   "hook": "How did Kai Cenat react to Ray?",
+   "title": "Kai Cenat Finally Reunited With Ray",
+   "caption": "Kai Cenat has an emotional reunion with Ray on stream after not seeing each other. Is this Kai's best duo?",
+   "layout": "irl",
+   "duration": null,
+   "said": "How you been, bro? I love you, bro. I love you, too, bro. I miss you so much. I miss you, too, bro. Yo, please, man, help me, bro. Help me, bro. What happened? What happened? Bro, everybody treat me like shit. I get shot in my eye yesterday. Bro, like, everybody... Don't worry, bro. I want to throw it to you, bro. on, bro, bro. I want to throw it to you.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101144622_00_reality_7725834485601799431_19.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101144622_00_reality_7725834485601799431_19.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101144622_00_reality_7725834485601799431_19.mp4",
+   "made_at": 1798814782,
+   "hook": "Alen i Maja Hadrović pred razvodom",
+   "title": "Alen i Maja Hadrović pred razvodom? Istina o njihovom odnosu",
+   "caption": "Nakon najnovijih vesti, svi pričaju o odnosu Alena i Maje Hadrović. Da li mislite da je ovo kraj njihove ljubavi?",
    "layout": "reality",
    "duration": 19,
    "said": null,
