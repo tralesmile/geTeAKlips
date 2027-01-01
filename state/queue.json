@@ -1,5 +1,5 @@
 {
- "updated": 1798801830,
+ "updated": 1798806208,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -541,28 +541,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261231100343_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.mp4",
-   "streamer": "ljatif",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231100343_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231100343_01_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_2785.mp4",
-   "made_at": 1798711924,
-   "hook": "Ljatif moli za život u igri",
-   "title": "Ljatif vrišti i moli igrače da ga ne ubiju",
-   "caption": "Ljatif se našao bez opreme pa je morao da moli druge igrače da ga ne ubiju! Da li bi ga vi poštedeli?",
-   "layout": "wide",
-   "duration": null,
-   "said": "por! Aj, por! por! Don't kill me! mi justa. Treba sem a popo, ne oscargo, mi, chao.",
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": true
-   }
   },
   {
    "name": "20261231102427_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
