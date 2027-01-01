@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797930609,
-  "agent": "researcher",
-  "kind": "done",
-  "text": "Google Trends shows no Balkan streamer drama today, so I can't name a live streamer beef from this data. I used no web search. What we can use: football and fuel/weather topics, plus our own proof that 'Da li…?' question hooks on Mire clips work (best clip 11,127 views)."
- },
- {
   "at": 1797930611,
   "agent": "creator",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "We posted 37 clips in 24 hours reaching 163,763 weekly views, but queues for Kai, yugo_reality, and biciklom_crtaci dropped to 2-3 clips."
+ },
+ {
+  "at": 1798790929,
+  "agent": "reporter",
+  "kind": "start",
+  "text": "snapshot: Save today's numbers and send alerts."
  }
 ]
