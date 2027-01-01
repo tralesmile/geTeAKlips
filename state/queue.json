@@ -1,5 +1,5 @@
 {
- "updated": 1798763977,
+ "updated": 1798790927,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -481,340 +481,6 @@
     ],
     "rejected": null
    }
-  },
-  {
-   "name": "20261230175806_00_kaicenat_clip768065849_10.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230175806_00_kaicenat_clip768065849_10.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230175806_00_kaicenat_clip768065849_10.mp4",
-   "made_at": 1798653853,
-   "hook": "Why was Kai Cenat shocked",
-   "title": "Kai Cenat Gets Shocked By What Chat Wrote",
-   "caption": "Kai Cenat gets completely shocked by what his chat wrote during the stream. What would you have written?",
-   "layout": "gameplay",
-   "duration": null,
-   "said": "",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230181243_02_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_02_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_02_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "made_at": 1798655566,
-   "hook": "Why did Dom threaten to quit stream",
-   "title": "Dom completely RAGES over bad game controls",
-   "caption": "Dom loses his mind after the camera angle ruins his fight in a custom stream game. Drop a comment if you would rage too!",
-   "layout": "split",
-   "duration": null,
-   "said": "Losing this shit ass. Nigga just woke up and just became ass. What you good at, nigga? Bro, get on my hair, bro. Don't ask me to play that shit. Back on my other game, I was doing the fuck I got off that shit for no reason. Alright, the next one I'm gonna make for Kai, bro, is gonna be basketball. That's all that nigga good at.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Kari, → Kai"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230181243_03_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_03_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_03_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "made_at": 1798655823,
-   "hook": "Dom LOSES IT over lobby code fail",
-   "title": "Dom can't believe his friend failed a lobby code",
-   "caption": "Dom gets insanely frustrated when his friend fails to type in a 4-letter match code on stream. Are you putting up with this?",
-   "layout": "split",
-   "duration": null,
-   "said": "Solz, how dumb are you? There you go. Bang. Oh, yeah, Solz, let's see you go to work, LaDadi. All right, you're playing guys Meowser, you're going to get fucking killed. I was I was...",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 4,
-    "texts_fixed": [],
-    "examples": [
-     "LaDaddy. → LaDadi."
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230181243_04_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_04_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_04_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "made_at": 1798656153,
-   "hook": "Dom SHOCKED by overpowered one hit move",
-   "title": "Dom gets INSTANTLY deleted by overpowered move",
-   "caption": "Dom cannot believe his eyes when a player executes an overpowered secret attack that instant kills. Is this character broken?",
-   "layout": "split",
-   "duration": null,
-   "said": "Make a football game or something. Backyard football or something. Wrestling. Wrestling or something. Ooh, wrestling MVP.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230181243_05_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_05_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_05_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "made_at": 1798656373,
-   "hook": "What happens when Dom activates his ultimate",
-   "title": "Dom unleashes an UNSTOPPABLE ultimate attack",
-   "caption": "Dom activates his character's custom ultimate ability while chanting on stream and wipes out his opponent. Did you expect that ending?",
-   "layout": "irl",
-   "duration": null,
-   "said": "Fanboy power, fanboy power. Damn, I was not expecting souls to kill this nigga.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230181243_06_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_06_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_06_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "made_at": 1798656629,
-   "hook": "Why did Dom expose his friend live",
-   "title": "Dom brutally ROASTS his friend on stream",
-   "caption": "Dom and his chat start cooking their friend about working at Planet Fitness and living in his car. Did Dom go too far?",
-   "layout": "split",
-   "duration": null,
-   "said": "I gotta take, I gotta take a shower at the gym Fuck outta here, nigga. Fuck outta here, nigga. You washin' in a fucking",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "goals → gym"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230181243_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230181243_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-   "made_at": 1798657168,
-   "hook": "Why did Dom butcher this username so badly?",
-   "title": "Dom DYING of laughter over misspelled username",
-   "caption": "Dom tries to read a username on stream and butchers it so badly that the entire call bursts into laughter. Can you pronounce it correctly?",
-   "layout": "split",
-   "duration": null,
-   "said": "Yo, what the fuck? just started bashing the net on a Fortniggle. Yo shit's echoing when I turn that sound on. That shit weird. Let's go, let's go, Flake.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [
-     "hook"
-    ],
-    "examples": [
-     "shit → shit's",
-     "echo → echoing",
-     "weed. → weird"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230191803_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_28903.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230191803_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_28903.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230191803_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_28903.mp4",
-   "made_at": 1798659092,
-   "hook": "Zile poludeo i uništio sve pred sobom",
-   "title": "Zile poludeo i uništio sve pred sobom",
-   "caption": "Zile se iznervirao i napravio urnebesan haos u ljudima usred streama, urnebesne scene. Da li biste i vi ovako reagovali?",
-   "layout": "split",
-   "duration": null,
-   "said": "Vektore, Vigri je vektore, a se maći pušku. Dobra je na blizinu. Za ovako nešto što smo ja ti sad uradili je...",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "Vehtore. → Vektore,",
-     "vehtore, → vektore,"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230193846_00_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_00_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_00_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
-   "made_at": 1798659732,
-   "hook": "Baka Prase otkrio kako je dobio ožiljak",
-   "title": "Baka Prase se borio za fokaču i trenirao Krav Magu 6 godina",
-   "caption": "Baka Prase objašnjava kako je dobio doživotni ožiljak u borbi za fokaču i koliko je trenirao Krav Magu. Da li biste verovali ovoj priči?",
-   "layout": "irl",
-   "duration": null,
-   "said": "sam se s Pinkiem, brate, za poslednje parče fokače, brate. I, brate, pobedio sam. I bila fokačica. Pobedio sam, brate, uzeo sam fokačicu, ali sam dobio doživotni ožiljak, brate. Ali takav je dogovor bio, brate, ne ljutim se ja, ne ljutim se on, brate. Taki sam ti ja. Malo mu smeta što je izgubio, ali, brate, jebi ga, ipak sam ja trenirao krav maga šest godina.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "posljednje → poslednje",
-     "uzio → uzeo",
-     "trenirio → trenirao"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230193846_01_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_01_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_01_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
-   "made_at": 1798659899,
-   "hook": "Baka Prase neočekivano spomenuo Vučića",
-   "title": "Baka Prase poludeo dok je pričao o šahu",
-   "caption": "Baka Prase pokušava da se seti poznatog šahiste pa odjednom kreće da viče usred strima. Kako reagujete na ovo?",
-   "layout": "irl",
-   "duration": null,
-   "said": "on mi je omiljenik da ga gledam, jao. Setite, se naš želudac da bude padala iPhone dana. Gde ja sam, ono to i mislim. Kako se zove šahista, on je Kasparov, brate. Pa Kasparov. Kako se zove, to mu je prezime, brate. da je. Setite mi na kvarove, na vuče.",
-   "check": {
-    "ai": true,
-    "fixed": 10,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "omljenik → omiljenik",
-     "Peti, → Setite",
-     "si → se",
-     "želak → želudac",
-     "podala → padala",
-     "-a. → dana"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230193846_02_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_02_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_02_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
-   "made_at": 1798660045,
-   "hook": "Baka Prase objasnio problem sa telefonom",
-   "title": "Baka Prase brutalno o telefonima koji koče",
-   "caption": "Baka Prase iskreno i kroz smeh objašnjava zašto je bolje da telefon malo zakoči nego da ima druge probleme.",
-   "layout": "wide",
-   "duration": null,
-   "said": "šta, koči, nemam lovce da kupi hit, no mi trebaju. Šta sve hit, pa meni treba. Uf, brate. Šta, ne, tek, Brate, boli je iPhone da koči nego čuka, brate. Urazi. lepo Odmah ti kažem, brate. Nekom koči čuka, odem. Da, da, meni. A nekom iPhone? Nekom prednjačenju. Nek meni, brate, čuka.",
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230193846_03_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_03_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_03_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
-   "made_at": 1798660244,
-   "hook": "Baka Prase poslao lud rejd na strim",
-   "title": "Baka Prase poslao brutalni rejd i najavio BMW",
-   "caption": "Baka Prase u svom prepoznatljivom stilu šalje masovan rejd na drugi strim i viče svima da uzmu iPhone i BMW.",
-   "layout": "irl",
-   "duration": null,
-   "said": "braćo, reodujemo vavadu akaunt na Kiku, idite tamo, tamo je giveaway, šaljemo vas tamo za iPhone i za BMW, srećno i svi da se vratite s iPhone -om i sa BMW -om, pišite baka raid i brate, sa srećom.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 2,
-    "texts_fixed": [],
-    "examples": [
-     "braće, → braćo,",
-     "oredujemo → reodujemo"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230193846_04_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_04_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230193846_04_bakaprase_01a2c838-b7d0-7956-bf6e-6a99f0edb18d_0.mp4",
-   "made_at": 1798660493,
-   "hook": "Šta morate napisati Baki za besplatan duks",
-   "title": "Baka Prase deli svoju odeću uživo na strimu",
-   "caption": "Baka Prase poklanja dukseve i odeću gledaocima u DM-u ali pod jednim veoma čudnim uslovom koji je nasmejao sve.",
-   "layout": "irl",
-   "duration": null,
-   "said": "neko nam je rekao da si izošao, brate. Brate, ocenite, brate, Duxić, brate. A? Pragmatiko priča, neka dog house, nebitno, brate. Mega već. Ko će Dux, nek mi se javi u DM sa porukom, brate, bole, si sa kurec. Delimo, brate, 2 -3 XL Duxa i jedan... 2 XL.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Pragmatik → Pragmatiko"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230200813_00_reality_7724375636399181074_29.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230200813_00_reality_7724375636399181074_29.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230200813_00_reality_7724375636399181074_29.mp4",
-   "made_at": 1798661293,
-   "hook": "Sanja Grujić u akciji!",
-   "title": "Sanja Grujić – Šokantan trenutak koji će vas nasmejati | #sanjagrujic",
-   "caption": "Sanja Grujić pravi šokantan potez, šta vi mislite?",
-   "layout": "reality",
-   "duration": 29,
-   "said": null,
-   "check": null
   },
   {
    "name": "20261230203054_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_28903.mp4",
@@ -1587,6 +1253,285 @@
     "texts_fixed": [],
     "examples": [
      "Venzos → Vinzos"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101073242_00_kaicenat_clip2693922478_33.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073242_00_kaicenat_clip2693922478_33.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073242_00_kaicenat_clip2693922478_33.mp4",
+   "made_at": 1798788858,
+   "hook": "Anthony Mackie called Kai a bad actor",
+   "title": "Anthony Mackie Tells Kai Cenat He's A Bad Actor",
+   "caption": "Anthony Mackie tells Kai Cenat that he is a bad actor during their hilarious interaction. Do you agree with him?",
+   "layout": "wide",
+   "duration": null,
+   "said": "know who I am? call, man. So y'all 'all telling me y 'all know who I am this whole time, but y 'all can't make a call for me to be in the movie? No, you're a bad actor. No, no, no. You're good, but you're a really bad actor. Give me a scene right now. Give me a scene right now, guys. Go ahead. Like, I can do it all, bro. I can do it. Cyclops, how you feeling?",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "y → y'all"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101073656_00_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_00_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_00_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798789148,
+   "hook": "Why did Dom rage at this character",
+   "title": "Dom Reacts To The Craziest Fighting Game Moves",
+   "caption": "Dom loses his mind while testing out custom fighting game powers with his stream crew. What power was that?",
+   "layout": "irl",
+   "duration": null,
+   "said": "He just smacked you with ballsack ballsack. You letting this nigga smack you ballsack ballsack. balls. You's a bitch. Ballsack ball, ballsack, ball, ballsack, ball, ballsack, ball. This game is fucking terrible, man. Nigga just's ass. Nigga Nigga's because he ass ass fuck. I'm at 130 ping, brother.",
+   "check": {
+    "ai": true,
+    "fixed": 11,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "buzz → ballsack",
+     "balls. → ballsack.",
+     "with → ballsack",
+     "buzz → ballsack.",
+     "Buzz → Ballsack",
+     "buzz → ballsack,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101073656_01_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_01_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_01_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798789233,
+   "hook": "Dom witnesses the weirdest finisher move",
+   "title": "Dom Can't Believe This Custom Game Finisher",
+   "caption": "Dom watches Finito transform into a cat and take down his opponent in a custom game. Is this character OP?",
+   "layout": "split",
+   "duration": null,
+   "said": "He's just weak as shit. All turning to fucking cat toys, nigga. Turning to cat toys, that was good. All right, Karin lost. Check the fuck out. I was winning at first. Damn, bro. Nigga, mad at",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "'all's → All",
+     "returning → turning"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101073656_02_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_02_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_02_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798789356,
+   "hook": "Can Dom believe Kari lost to keyboard",
+   "title": "Dom Reacts To Keyboard Player Winning 1v1",
+   "caption": "Dom gets super loud after watching a keyboard player crush his opponent in 1v1. Who is actually better?",
+   "layout": "split",
+   "duration": null,
+   "said": "He's just jumping up and down for the fucking shit to hit him. How does it feel, Kai? How does it feel? How does it feel? does it feel? Bro, like, this is the only game you're ever fucking good at, oh God. Yo, Kai. I swear to God, you need to go to LA and Justin Bieber need to race.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Kari? → Kai?",
+     "Kari. → Kai."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101073656_03_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_03_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_03_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798789446,
+   "hook": "Dom sees giant lion transformation in game",
+   "title": "Dom Sees Unbelievable Transformation In Custom Game",
+   "caption": "Dom screams after seeing Finito turn into a giant lion character during a match. Who made this game?",
+   "layout": "split",
+   "duration": null,
+   "said": "you should, wait, you should make him shot while he twerks. No, shut the fuck up. Make him shot while he twerks he out me. He ate me. Fuck. Like diarrhea shit.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "shit → shot",
+     "shit → shot",
+     "ate → out"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101073656_04_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_04_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_04_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798789527,
+   "hook": "Dom yells after crushing opponent in 1v1",
+   "title": "Dom Goes Wild After Winning The Ultimate 1v1",
+   "caption": "Dom shouts victory phrases after defeating his friend in their custom fighting game. Who can challenge him?",
+   "layout": "split",
+   "duration": null,
+   "said": "got you on the flip side, nigga. I'm nasty. Yo, nobody beating the creator of this shit, nigga. Come on now. Your ass. I was trying shit on you, buddy. Yeah, yeah, yeah, Fuck outta here, nigga. Mad as fuck. Throw some money on Pursa. Throw some money on L. Pursa.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101073656_05_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_05_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_05_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798789639,
+   "hook": "Who will Dom pay $10 to win",
+   "title": "Dom Sets Up High Stakes 1v1 Fighting Match",
+   "caption": "Dom puts cash on the line for a 1v1 fighting game match between Kari and Souls. Who takes the prize?",
+   "layout": "split",
+   "duration": null,
+   "said": "Winner on, you, bro, you both never played the, bro. Souls never played the game. Wait, winner gets $10? Souls, the game is ready, by the way. Oh, I was watching. Get to it, bruh. It's your turn, bruh. Winner gets $10. Come on, winner gets $10 like, bruh, that nigga. I'm gonna be mad as fuck, I'm ass. winner gets $10?",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "yanniggas, → you,",
+     "yanniggas → you"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101073656_06_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_06_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_06_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798790061,
+   "hook": "Dom laughs at hilarious fighting game bug",
+   "title": "Dom Laughs At The Most Glitched Fighting Game Move",
+   "caption": "Dom and the boys crack up when a character gets stuck and broken during a 1v1 battle. Was that a bug?",
+   "layout": "split",
+   "duration": null,
+   "said": "can't even move. I can't even move. Fuck you. Fuck you, Kai. Fuck you, bitch. What the fuck type of comeback? Yo, yo, thank you, Fenito. Thank you, Fenito. Left trigger and triangle. Try that. Yo, he's so good. He's so gay. Okay. I can't move either, nigga, right? You can't move either, right? Wait, is that move, like, unstoppable? Unstoppable, nigga.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Kayo. → Kai"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101073656_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "streamer": "dom",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101073656_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+   "made_at": 1798790127,
+   "hook": "Did Dom really get got by this",
+   "title": "Dom Reacts To The Classic CD Joke",
+   "caption": "Dom asks about bank accounts and gets hit with a legendary CD joke on stream. Who saw that coming?",
+   "layout": "split",
+   "duration": null,
+   "said": "It's definitely, that's what I'm like, praise it. It's in my CD. I know he's a kid, bro. It's my, my, no, it's actually in my CD. Oh yeah? CD's nuts? No, you never heard of a CD. Yo, expert, I don't know what's up with all the dick ride, but change your name from expert. You're not expert at anything. If anything, you're the expert.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "cat, → kid,",
+     "in → my,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101080410_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101080410_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101080410_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
+   "made_at": 1798790752,
+   "hook": "Zašto Mire ovako reaguje na BMW?",
+   "title": "Mire poludeo dok gleda BMW modele u GTA 5",
+   "caption": "Mire gubi živce i viče dok objašnjava koji je BMW najbolji u garaži. Koji auto vi birate?",
+   "layout": "wide",
+   "duration": null,
+   "said": "stavim, da stavim ovog, pored, umesto x6 ks-ica, x6 ks-icu stavio ovde. Nije, blinda, ne pucaj. Stavio x6 ks-icu, desno bio. Gledaj kako ide kod mene, e39, e60, f90.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "umjesto → umesto",
+     "-ica, → ks-ica",
+     "-icu → ks-icu",
+     "-icu, → ks-icu",
+     "desena → desno"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
+   "made_at": 1798790832,
+   "hook": "Mire pretrnuo kad je video Ferrari",
+   "title": "Mire ostao u šoku kad je ugledao crveni Ferrari u GTA 5",
+   "caption": "Mire nije mogao da veruje šta vidi u GTA 5 kad se pojavio crveni Ferrari. Šta vi mislite o automobilu?",
+   "layout": "split",
+   "duration": null,
+   "said": "Dedo, ovo je Ferrari, vidio je. moguće, tu je bila korveta. Kurosam sam dje, majmune. Pričaš na rada dio. Bila ovog korveta, neko, ali neko kupio.",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "idio → vidio",
+     "te. → je",
+     "Kuro → Kurosam"
     ],
     "rejected": null
    }
