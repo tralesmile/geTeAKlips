@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798013463,
-  "agent": "orchestrator",
-  "kind": "done",
-  "text": "Focusing on Mire and Ljatif TikTok clips today while setting up free AI fallbacks to stop afternoon post blocks."
- },
- {
   "at": 1798016936,
   "agent": "ops",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "claude_director",
   "kind": "done",
   "text": "Checked: timer firing hourly, posts/clips/agents all green, no errors in 24h. Built: downloader health check (Kick/YouTube/Twitch) in the twice-daily health run."
+ },
+ {
+  "at": 1798801728,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]
