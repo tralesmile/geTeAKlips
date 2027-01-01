@@ -27,5 +27,16 @@
   "at": 1798791031,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
+ },
+ "ops": {
+  "health": "good",
+  "summary": "13 accounts healthy with 127k views in 7 days; zero downloader errors or failed GitHub actions.",
+  "issues": [],
+  "failed_jobs": [],
+  "agent": "ops",
+  "job": "check",
+  "at": 1798794561,
+  "task": "Monitor pipeline queues and verify downloader health for YouTube and cartoon source streams.",
+  "new_proposals": 0
  }
 }

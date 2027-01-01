@@ -17,41 +17,15 @@
   "new_proposals": 0
  },
  "ops": {
-  "health": "warning",
-  "summary": "Empty biciklom_crtaci queue, recent YouTube upload‑limit errors for yugo_reality, downloader reliability not confirmed",
-  "issues": [
-   {
-    "title": "biciklom_crtaci queue empty",
-    "cause": "No clips have been generated for the crtaci streamer",
-    "fix": "Run the clip generator for ‘crtaci’ and enqueue at least 5 new clips",
-    "who": "bot"
-   },
-   {
-    "title": "yugo_reality upload failures",
-    "cause": "YouTube daily upload limit reached; slot still tries to post",
-    "fix": "Add a guard that pauses the yugo_reality slot when the daily limit is hit and resumes after 09:00",
-    "who": "bot"
-   },
-   {
-    "title": "Kick/Twitch downloader reliability unknown",
-    "cause": "No recent success/failure logs for these sources",
-    "fix": "Schedule a quick download test for a known Kick and Twitch stream and log the result",
-    "who": "bot"
-   }
-  ],
-  "failed_jobs": [
-   {
-    "job": "Commentator versions for Instagram",
-    "failed": 1,
-    "of": 4,
-    "url": "https://github.com/tralesmile/geTeAKlips/actions/runs/52756548003"
-   }
-  ],
+  "health": "good",
+  "summary": "13 accounts healthy with 127k views in 7 days; zero downloader errors or failed GitHub actions.",
+  "issues": [],
+  "failed_jobs": [],
   "agent": "ops",
   "job": "check",
-  "at": 1798708145,
-  "task": "Verify downloader reliability for Kick and Twitch streams, restock the empty biciklom_crtaci queue, and verify yugo_reality posts properly after the 09:00 YouTube limit reset.",
-  "new_proposals": 3
+  "at": 1798794561,
+  "task": "Monitor pipeline queues and verify downloader health for YouTube and cartoon source streams.",
+  "new_proposals": 0
  },
  "analyst": {
   "summary": "Ljatif outperforms Mire on TikTok (1,042 vs 783 avg views), but retention and duration data are currently missing from metrics.",
