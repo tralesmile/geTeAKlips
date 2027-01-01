@@ -1,0 +1,711 @@
+{
+ "id": "month-2026-12",
+ "kind": "month",
+ "title": "December 2026",
+ "start": "2026-12-01",
+ "end": "2027-01-01",
+ "made_at": 1798801769,
+ "totals": {
+  "posts": 563,
+  "views": 448081,
+  "prev_posts": 28,
+  "prev_views": 5580,
+  "followers_change": 33
+ },
+ "accounts": {
+  "default/instagram": {
+   "name": "carczarr IG",
+   "posts": 62,
+   "views": 8031,
+   "median": 149,
+   "engagement": 1.63,
+   "best": {
+    "hook": "Zile prošao neprijatelju ispred nosa",
+    "views": 224,
+    "slot": "default"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 702,
+    "end": 699,
+    "change": -3
+   },
+   "trend": "new"
+  },
+  "default/tiktok": {
+   "name": "carczarr TikTok",
+   "posts": 66,
+   "views": 64760,
+   "median": 452,
+   "engagement": 8.26,
+   "best": {
+    "hook": "Baka Prase otkrio ishod borbe",
+    "views": 9890,
+    "slot": "carczarr_baka"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 9,
+    "end": 10,
+    "change": 1
+   },
+   "trend": "new"
+  },
+  "kai/instagram": {
+   "name": "yugomemi IG",
+   "posts": 33,
+   "views": 2483,
+   "median": 2,
+   "engagement": 2.42,
+   "best": {
+    "hook": "Baka Prase otkrio ishod borbe",
+    "views": 473,
+    "slot": "yugomemi_baka"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 12,
+    "end": 12,
+    "change": 0
+   },
+   "trend": "new"
+  },
+  "kai/youtube": {
+   "name": "MaloGaze YouTube",
+   "posts": 26,
+   "views": 96679,
+   "median": 1312,
+   "engagement": 0.61,
+   "best": {
+    "hook": "Why did this fan confront Kai Cenat?",
+    "views": 31091,
+    "slot": "kai"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 4,
+    "end": 16,
+    "change": 12
+   },
+   "trend": "new"
+  },
+  "gta/tiktok": {
+   "name": "@marlog2 TikTok",
+   "posts": 69,
+   "views": 152025,
+   "median": 780,
+   "engagement": 1.73,
+   "best": {
+    "hook": "Ljatif objasnio dramu oko bačenog telefona",
+    "views": 34540,
+    "slot": "gta"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 38,
+    "end": 47,
+    "change": 9
+   },
+   "trend": "new"
+  },
+  "tips/instagram": {
+   "name": "yugoslovenko IG",
+   "posts": 131,
+   "views": 26656,
+   "median": 167,
+   "engagement": 0.53,
+   "best": {
+    "hook": "mama i slanje slike hrane",
+    "views": 1627,
+    "slot": "tips"
+   },
+   "prev_views": 5580,
+   "prev_median": 179,
+   "followers": {
+    "start": 1628,
+    "end": 1624,
+    "change": -4
+   },
+   "trend": "flat"
+  },
+  "gta/instagram": {
+   "name": "@tipsterko IG",
+   "posts": 0,
+   "views": 0,
+   "median": 0,
+   "engagement": 0,
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 52,
+    "end": 52,
+    "change": 0
+   },
+   "trend": "new"
+  },
+  "default/youtube": {
+   "name": "carczarr YouTube",
+   "posts": 9,
+   "views": 31,
+   "median": 3,
+   "engagement": 122.58,
+   "best": {
+    "hook": "Zašto Genije ne veruje ovom glumcu?",
+    "views": 7,
+    "slot": "default"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 85,
+    "end": 85,
+    "change": 0
+   },
+   "trend": "new"
+  },
+  "kai/tiktok": {
+   "name": "MaloGaze TikTok",
+   "posts": 66,
+   "views": 14223,
+   "median": 221,
+   "engagement": 2.28,
+   "best": {
+    "hook": "The Hardest Would You Rather Ever (Gen Z Edition)",
+    "views": 574,
+    "slot": "malogaze_wyr"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 5,
+    "end": 6,
+    "change": 1
+   },
+   "trend": "new"
+  },
+  "tips/youtube": {
+   "name": "Reality YouTube",
+   "posts": 21,
+   "views": 33700,
+   "median": 166,
+   "engagement": 3.36,
+   "best": {
+    "hook": "Rudolf Mijačević pobednik Supertalenta 2026",
+    "views": 10564,
+    "slot": "yugo_reality"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 39,
+    "end": 56,
+    "change": 17
+   },
+   "trend": "new"
+  },
+  "tips/tiktok": {
+   "name": "MaliGangster TikTok",
+   "posts": 33,
+   "views": 27709,
+   "median": 298,
+   "engagement": 2.26,
+   "best": {
+    "hook": "Kad te majka obuče za nastup na TV-u",
+    "views": 11394,
+    "slot": "maligangster"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 0,
+    "end": 0,
+    "change": 0
+   },
+   "trend": "new"
+  },
+  "dom/youtube": {
+   "name": "Biciklom YouTube",
+   "posts": 5,
+   "views": 37,
+   "median": 4,
+   "engagement": 13.51,
+   "best": {
+    "hook": "Kad brat objašnjava rusku salatu",
+    "views": 25,
+    "slot": "biciklom_crtaci"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 4,
+    "end": 4,
+    "change": 0
+   },
+   "trend": "new"
+  },
+  "dom/tiktok": {
+   "name": "Biciklom TikTok",
+   "posts": 20,
+   "views": 10402,
+   "median": 177,
+   "engagement": 14.55,
+   "best": {
+    "hook": "How did Dom not guess this?",
+    "views": 4997,
+    "slot": "dom"
+   },
+   "prev_views": 0,
+   "prev_median": 0,
+   "followers": {
+    "start": 29,
+    "end": 29,
+    "change": 0
+   },
+   "trend": "new"
+  }
+ },
+ "kinds": {
+  "meme:breaking": {
+   "posts": 21,
+   "views": 6480,
+   "median": 301,
+   "engagement": 0.26,
+   "best": {
+    "hook": "nestanak struje i slava",
+    "views": 512
+   }
+  },
+  "meme:tweet": {
+   "posts": 1,
+   "views": 249,
+   "median": 249,
+   "engagement": 0.8,
+   "best": {
+    "hook": "ćale i polazak na more",
+    "views": 249
+   }
+  },
+  "clip": {
+   "posts": 360,
+   "views": 409592,
+   "median": 249,
+   "engagement": 2.98,
+   "best": {
+    "hook": "Ljatif objasnio dramu oko bačenog telefona",
+    "views": 34540
+   }
+  },
+  "meme:chat": {
+   "posts": 45,
+   "views": 10717,
+   "median": 216,
+   "engagement": 0.34,
+   "best": {
+    "hook": "mama i slanje slike hrane",
+    "views": 1627
+   }
+  },
+  "wyr": {
+   "posts": 13,
+   "views": 2568,
+   "median": 182,
+   "engagement": 1.36,
+   "best": {
+    "hook": "The Hardest Would You Rather Ever (Gen Z Edition)",
+    "views": 574
+   }
+  },
+  "meme:carousel": {
+   "posts": 2,
+   "views": 337,
+   "median": 168,
+   "engagement": 0.0,
+   "best": {
+    "hook": "svadba, svaki put isto",
+    "views": 170
+   }
+  },
+  "meme:list": {
+   "posts": 3,
+   "views": 495,
+   "median": 166,
+   "engagement": 0.2,
+   "best": {
+    "hook": "komšije i bušilica u subotu",
+    "views": 178
+   }
+  },
+  "toon": {
+   "posts": 107,
+   "views": 16837,
+   "median": 148,
+   "engagement": 1.4,
+   "best": {
+    "hook": "What if gravity doubled?",
+    "views": 533
+   }
+  },
+  "meme:jokes": {
+   "posts": 10,
+   "views": 803,
+   "median": 79,
+   "engagement": 0.0,
+   "best": {
+    "hook": "kratki balkan vicevi za smeh",
+    "views": 109
+   }
+  },
+  "quiz": {
+   "posts": 1,
+   "views": 3,
+   "median": 3,
+   "engagement": 100.0,
+   "best": {
+    "hook": "Pogodi igrača: Legenda Serije A i heroj nacije! ⚽",
+    "views": 3
+   }
+  }
+ },
+ "streamers": {
+  "stale": {
+   "posts": 4,
+   "views": 5534,
+   "median": 846,
+   "engagement": 0.99,
+   "best": {
+    "hook": "Kako je Stale uspeo ovo da uradi?",
+    "views": 3061
+   }
+  },
+  "top3-kai": {
+   "posts": 17,
+   "views": 9542,
+   "median": 778,
+   "engagement": 1.01,
+   "best": {
+    "hook": "Top 3 Kai Cenat moments of the day 😂 15.12. #shorts",
+    "views": 1091
+   }
+  },
+  "zile": {
+   "posts": 40,
+   "views": 44223,
+   "median": 646,
+   "engagement": 1.21,
+   "best": {
+    "hook": "Da li Zile ima pevački talenat?",
+    "views": 5521
+   }
+  },
+  "ljatif": {
+   "posts": 20,
+   "views": 63706,
+   "median": 575,
+   "engagement": 1.97,
+   "best": {
+    "hook": "Ljatif objasnio dramu oko bačenog telefona",
+    "views": 34540
+   }
+  },
+  "create": {
+   "posts": 1,
+   "views": 465,
+   "median": 465,
+   "engagement": 1.51,
+   "best": {
+    "hook": "60 Days Without Humans Visualized",
+    "views": 465
+   }
+  },
+  "genije": {
+   "posts": 26,
+   "views": 42751,
+   "median": 458,
+   "engagement": 1.49,
+   "best": {
+    "hook": "Genije kupio Ladu pa se pokajao",
+    "views": 13637
+   }
+  },
+  "delic": {
+   "posts": 14,
+   "views": 7136,
+   "median": 404,
+   "engagement": 1.08,
+   "best": {
+    "hook": "Delić poludeo tokom sparing treninga",
+    "views": 1260
+   }
+  },
+  "reality": {
+   "posts": 21,
+   "views": 34514,
+   "median": 279,
+   "engagement": 3.28,
+   "best": {
+    "hook": "Rudolf Mijačević pobednik Supertalenta 2026",
+    "views": 10564
+   }
+  },
+  "kaicenat": {
+   "posts": 44,
+   "views": 101727,
+   "median": 257,
+   "engagement": 0.69,
+   "best": {
+    "hook": "Why did this fan confront Kai Cenat?",
+    "views": 31091
+   }
+  },
+  "mireoriginal": {
+   "posts": 26,
+   "views": 22254,
+   "median": 256,
+   "engagement": 2.0,
+   "best": {
+    "hook": "Da li Mire stvarno botuje preglede?",
+    "views": 11554
+   }
+  },
+  "lux27": {
+   "posts": 4,
+   "views": 1029,
+   "median": 242,
+   "engagement": 2.04,
+   "best": {
+    "hook": "Zašto je Lux napao Marka Jacka?",
+    "views": 461
+   }
+  },
+  "pink": {
+   "posts": 53,
+   "views": 29709,
+   "median": 229,
+   "engagement": 2.19,
+   "best": {
+    "hook": "Kad te majka obuče za nastup na TV-u",
+    "views": 11394
+   }
+  }
+ },
+ "top": [
+  {
+   "hook": "Ljatif objasnio dramu oko bačenog telefona",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 34540
+  },
+  {
+   "hook": "Why did this fan confront Kai Cenat?",
+   "slot": "kai",
+   "kind": "clip",
+   "views": 31091
+  },
+  {
+   "hook": "Why was this fan shocked by Kai",
+   "slot": "kai",
+   "kind": "clip",
+   "views": 29832
+  },
+  {
+   "hook": "Genije kupio Ladu pa se pokajao",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 13637
+  },
+  {
+   "hook": "Da li Mire stvarno botuje preglede?",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 11554
+  },
+  {
+   "hook": "Kad te majka obuče za nastup na TV-u",
+   "slot": "maligangster",
+   "kind": "clip",
+   "views": 11394
+  },
+  {
+   "hook": "Genije odbrusio svima koji traže pare",
+   "slot": "gta",
+   "kind": "clip",
+   "views": 11008
+  },
+  {
+   "hook": "Rudolf Mijačević pobednik Supertalenta 2026",
+   "slot": "yugo_reality",
+   "kind": "clip",
+   "views": 10564
+  },
+  {
+   "hook": "Baka Prase otkrio ishod borbe",
+   "slot": "carczarr_baka",
+   "kind": "clip",
+   "views": 9890
+  },
+  {
+   "hook": "David Amaro peva Titovu pesmu",
+   "slot": "yugo_reality",
+   "kind": "clip",
+   "views": 9598
+  }
+ ],
+ "health": {
+  "jobs": {
+   "AI agents": {
+    "ok": 73,
+    "failed": 0
+   },
+   "Check Gemini keys": {
+    "ok": 6,
+    "failed": 1
+   },
+   "Deploy Clip Studio API": {
+    "ok": 8,
+    "failed": 0
+   },
+   "Post clip": {
+    "ok": 201,
+    "failed": 0
+   },
+   "Make clips": {
+    "ok": 118,
+    "failed": 0
+   },
+   "Health check": {
+    "ok": 22,
+    "failed": 0
+   },
+   "Daily stats": {
+    "ok": 12,
+    "failed": 0
+   },
+   "YouTube Top 3": {
+    "ok": 44,
+    "failed": 0
+   },
+   "Probe sources": {
+    "ok": 3,
+    "failed": 0
+   },
+   "Test a new format": {
+    "ok": 5,
+    "failed": 0
+   },
+   "Test subtitles": {
+    "ok": 1,
+    "failed": 0
+   },
+   "Trend radar": {
+    "ok": 12,
+    "failed": 0
+   },
+   "Pinkove Zvezde now": {
+    "ok": 2,
+    "failed": 0
+   },
+   "Analyze a video": {
+    "ok": 2,
+    "failed": 0
+   },
+   "Fix GTA titles on YouTube": {
+    "ok": 2,
+    "failed": 0
+   },
+   "Style samples (review only)": {
+    "ok": 2,
+    "failed": 0
+   },
+   "Cartoon dub samples (review only)": {
+    "ok": 2,
+    "failed": 2
+   },
+   "Cartoon dubs (Biciklom YouTube)": {
+    "ok": 6,
+    "failed": 2
+   },
+   "Overnight stories with Kaggle moving shots": {
+    "ok": 4,
+    "failed": 0
+   },
+   "Kaggle AI video (free GPU)": {
+    "ok": 2,
+    "failed": 0
+   },
+   "Create: post": {
+    "ok": 2,
+    "failed": 0
+   },
+   "Commentator versions for Instagram": {
+    "ok": 13,
+    "failed": 2
+   },
+   "3D motion sample (review only)": {
+    "ok": 1,
+    "failed": 0
+   },
+   "Create: render": {
+    "ok": 5,
+    "failed": 0
+   },
+   "Create: script": {
+    "ok": 5,
+    "failed": 0
+   },
+   "Create: start": {
+    "ok": 7,
+    "failed": 0
+   },
+   "Create page test": {
+    "ok": 44,
+    "failed": 0
+   },
+   "Create: change": {
+    "ok": 3,
+    "failed": 0
+   },
+   "Commentator samples (review only)": {
+    "ok": 2,
+    "failed": 1
+   },
+   "Create: make": {
+    "ok": 3,
+    "failed": 0
+   },
+   "AI report": {
+    "ok": 1,
+    "failed": 0
+   }
+  },
+  "errors": {
+   "ai": 17,
+   "post/yugo_reality": 13,
+   "agents/researcher": 4,
+   "agents/creator": 4,
+   "post/yugomemi_baka": 4,
+   "post/maligangster": 3,
+   "agents/designer": 3,
+   "agents/orchestrator": 2,
+   "clips/ljatif": 2,
+   "post/biciklom_whatif": 1,
+   "post/carczarr_baka": 1,
+   "post/dom": 1
+  }
+ },
+ "team": {
+  "proposals": 50,
+  "approved": 18,
+  "rejected": 9
+ },
+ "tips": {
+  "settled": 32,
+  "won": 22
+ },
+ "goals": [],
+ "comment": "* What worked best (Accounts & Type): @marlog2 TikTok (152,025 views) and MaloGaze YouTube (96,679 views) performed best, heavily driven by the clip format which brought in 409,592 total views across all channels.\n* Top post: \"Ljatif objasnio dramu oko bačenog telefona\" on @marlog2 TikTok with 34,540 views.\n* What is weak: carczarr YouTube (31 views on 9 posts) and Biciklom YouTube (37 views on 5 posts) had minimal reach, while @tipsterko IG posted 0 content. toon posts also underperformed with a low 148 median views across 107 posts.\n* Best thing to do next: Focus video production primarily on clip content for @marlog2 TikTok and MaloGaze YouTube while reducing effort on low-view YouTube accounts.\n* Goals at risk: No specific target goals are set in this report to track."
+}

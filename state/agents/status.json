@@ -89,14 +89,14 @@
    "summary": "Checked: timer firing hourly, posts/clips/agents all green, no errors in 24h. Built: downloader health check (Kick/YouTube/Twitch) in the twice-daily health run."
   },
   "reporter": {
-   "runs": 17,
-   "state": "working",
+   "runs": 18,
+   "state": "done",
    "task": "Write last month's report.",
    "job": "monthly",
    "started_at": 1798801767,
-   "finished_at": 1798790966,
-   "last_ok": 1798790966,
-   "summary": "saved today's numbers: 13 accounts, 2,643 followers in total, queue 62; 0 alert(s) sent"
+   "finished_at": 1798801793,
+   "last_ok": 1798801793,
+   "summary": "December 2026 report: 563 posts, 448,081 views (before: 5,580)"
   },
   "checker": {
    "runs": 8,
@@ -109,8 +109,8 @@
    "summary": "checked 2 suggestion(s) and 6 idea(s): 2 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": "reporter",
- "updated": 1798801767,
+ "current": null,
+ "updated": 1798801793,
  "done_today": {
   "2027-01-01": [
    "analyst/analyze",
@@ -120,6 +120,7 @@
    "ops/check",
    "orchestrator/brief",
    "orchestrator/plan",
+   "reporter/monthly",
    "reporter/snapshot",
    "worker/apply"
   ]

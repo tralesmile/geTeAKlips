@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798016946,
-  "agent": "ops",
-  "kind": "done",
-  "text": "YouTube limit reset confirmed for yugo_reality after 09:00; ready to add free Groq AI fallback."
- },
- {
   "at": 1798016948,
   "agent": "analyst",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "reporter",
   "kind": "start",
   "text": "monthly: Write last month's report."
+ },
+ {
+  "at": 1798801793,
+  "agent": "reporter",
+  "kind": "done",
+  "text": "December 2026 report: 563 posts, 448,081 views (before: 5,580)"
  }
 ]

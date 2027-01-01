@@ -486,5 +486,14 @@
   "at": 1798798152,
   "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
   "new_proposals": 0
+ },
+ "reporter_monthly": {
+  "summary": "December 2026 report: 563 posts, 448,081 views (before: 5,580)",
+  "report": "month-2026-12",
+  "agent": "reporter",
+  "job": "monthly",
+  "at": 1798801793,
+  "task": "Write last month's report.",
+  "new_proposals": 0
  }
 }

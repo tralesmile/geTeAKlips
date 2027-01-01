@@ -393,5 +393,14 @@
   "at": 1798801765,
   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
   "new_proposals": 0
+ },
+ "reporter_monthly": {
+  "summary": "December 2026 report: 563 posts, 448,081 views (before: 5,580)",
+  "report": "month-2026-12",
+  "agent": "reporter",
+  "job": "monthly",
+  "at": 1798801793,
+  "task": "Write last month's report.",
+  "new_proposals": 0
  }
 }
