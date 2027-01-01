@@ -52,10 +52,10 @@
   },
   "designer": {
    "runs": 11,
-   "state": "done",
-   "task": "Audit hook banners and subtitle styling on queued Mire and Ljatif clips to confirm text is readable and does not cover streamer reactions.",
+   "state": "working",
+   "task": "Audit visual formatting and check subtitle placement on new cartoon and YouTube clips.",
    "job": "design",
-   "started_at": 1798708384,
+   "started_at": 1798794773,
    "finished_at": 1798708547,
    "summary": "Audited queued clips: Zile's facecam is crowded by stacked text boxes, while Mire's thumbnail lacks a readable hook banner and contrasts poorly with dark foliage.",
    "last_ok": 1798708547
@@ -109,8 +109,8 @@
    "summary": "checked 6 suggestion(s) and 6 idea(s): 6 passed, 0 blocked, 0 idea(s) removed"
   }
  },
- "current": null,
- "updated": 1798794772,
+ "current": "designer",
+ "updated": 1798794773,
  "done_today": {
   "2027-01-01": [
    "analyst/analyze",
