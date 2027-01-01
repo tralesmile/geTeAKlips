@@ -1,5 +1,5 @@
 {
- "updated": 1798834348,
+ "updated": 1798838889,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1223,33 +1223,6 @@
    }
   },
   {
-   "name": "20270101131656_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "made_at": 1798810753,
-   "hook": "Baka Prase i Miki o devojkama",
-   "title": "Baka Prase u šoku zbog Mikijeve priče",
-   "caption": "Baka Prase is shocked by Miki talking about girls and cameras on stream. Would you agree?",
-   "layout": "split",
-   "duration": null,
-   "said": "Volim. Izvijen, evo. A ne bih voleo da uhvatiš da si šta. Pa kad se snimaju kamere, ne. Kad su van kamere, možda bi. lud. Znao sam. Privatno da se ništa ne zna.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "uvatiš → uhvatiš",
-     "šva. → šta"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270101131656_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
@@ -1531,35 +1504,6 @@
    }
   },
   {
-   "name": "20270101180651_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101180651_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101180651_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
-   "made_at": 1798827387,
-   "hook": "Kako su Zilu uspeli sve ukrasti?",
-   "title": "Zile u neverici šta su mu sve pokrali!",
-   "caption": "Zile ostao u totalnom šoku kad je shvatio šta su mu sve pokrali, od kola do opreme! Da li biste vi poludeli na njegovom mestu?",
-   "layout": "split",
-   "duration": null,
-   "said": "Pazi, povukao, lamba. Ništa, ništa. Pa šta će uzeti, kralju, sve pokupio i tamo, kad je to desilo se, četiri lamba, šest BMWova, trinaest djevojaka, bog, Alah, isus, marija, buda, svi došli sa onim.",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "plaži, → Pazi,",
-     "povuku, → povukao",
-     "kralje, → kralju,",
-     "trines → trinaest",
-     "djevojaca, → djevojaka,",
-     "ala, → Alah,"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270101180651_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101180651_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.jpg",
@@ -1585,6 +1529,99 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20270101202210_00_kaicenat_clip952630737_21.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101202210_00_kaicenat_clip952630737_21.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101202210_00_kaicenat_clip952630737_21.mp4",
+   "made_at": 1798835085,
+   "hook": "Kai Cenat hears a wild rumor",
+   "title": "Kai Cenat Reacts To Crazy Rumors",
+   "caption": "Kai Cenat calls out wild rumors during the stream and has a hilarious reaction. What would you do in this situation?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Oh, another thing. I've been hearing some rumors. Don't tell me you made me roommates with Waltuh. We setC. You a crazy nigga. No, no, no, listen, listen, listen, You have to go see who your roommate is. I don't know where the fuck you get those roommate, okay? All right. Here you go. I'm going to see you. All right, I'm going to see you, gang.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 2,
+    "texts_fixed": [],
+    "examples": [
+     "wardrobe. → Waltuh",
+     "see. → setC",
+     "hit → get",
+     "roommates, → roommate"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101202507_r_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4",
+   "streamer": "ljatif",
+   "thumb": null,
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101202507_r_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4",
+   "made_at": 1798835109,
+   "hook": "Zašto je Ljatif ovo izgubio?",
+   "title": "Ljatif ostao bez teksta usred lajva",
+   "caption": "Ljatif doživeo totalni šok u lajvu i ostao bez teksta. Ko je ovo osetio na svojoj koži? #ljatif #balkan #sok",
+   "layout": "split",
+   "duration": null,
+   "said": "Zapevci, spusti prosa, zapenki.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Zapenki, → Zapevci"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101202511_r_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "streamer": "stale",
+   "thumb": null,
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101202511_r_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+   "made_at": 1798835113,
+   "hook": "Kako je Stale uspeo ovo da uradi?",
+   "title": "Stale doživeo povredu na lajvu tokom sparinga",
+   "caption": "Stale je hteo lagan sparing na lajvu ali je odmah nastradao zglob. Da li je Stale u pravu što kuka?",
+   "layout": "split",
+   "duration": null,
+   "said": "Znači je okej, može? Može. Pa udari mi ruku, jebem u usta, da te jebem. Šta bi? U zglob si mu udario. Jao debil. Majki ti. Jao. Ufff. Ufff. Ufff. Izvini, izvini.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "title",
+     "caption"
+    ],
+    "examples": [
+     "te → u"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101203816_00_reality_7723346622234594578_43.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101203816_00_reality_7723346622234594578_43.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101203816_00_reality_7723346622234594578_43.mp4",
+   "made_at": 1798835896,
+   "hook": "Sanja Grujić i njen plan u Eliti",
+   "title": "Sanja Grujić otkrila plan u Eliti",
+   "caption": "Sanja Grujić nam otkriva detalje svog plana u rijalitiju. Da li misliš da će joj plan uspeti?",
+   "layout": "reality",
+   "duration": 43,
+   "said": null,
+   "check": null
   }
  ]
 }
