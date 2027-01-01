@@ -1009,7 +1009,12 @@
     "biciklom_crtaci"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "low",
+   "note": "Accurate that 5 posts generated only 37 views, but confidence is low due to small sample size."
+  }
  },
  {
   "id": "ana7947494371",
@@ -1038,6 +1043,11 @@
     "yugomemi_baka"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Confirmed: 25 posts have a median of 2 views, and 14:00 and 20:00 are our weakest hours."
+  }
  }
 ]
