@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798013361,
-  "agent": "reporter",
-  "kind": "done",
-  "text": "saved today's numbers: 12 accounts, 2,605 followers in total, queue 90; 0 alert(s) sent"
- },
- {
   "at": 1798013363,
   "agent": "orchestrator",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "Audited 4 clip visuals: top hook banners are clean but YouTube panel/reality crops leave too much blurred dead space and small subtitles on mobile screens."
+ },
+ {
+  "at": 1798798130,
+  "agent": "checker",
+  "kind": "start",
+  "text": "check: Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones."
  }
 ]
