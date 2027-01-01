@@ -141,7 +141,8 @@ ARCHITECTURE.md        This file.   CLAUDE.md / AGENTS.md: rules for assistants.
 | `analysis.py` | Twice-weekly AI report (state/reports/), best posting times per slot (`apply_auto_times` writes studio.json when a slot has auto times on), hook A/B results. |
 | `radar.py` | Trend radar: recent activity of current + candidate streamers, our 7-day performance, suggestions (clip more / pause / add); with switch `radar_auto` it applies them to studio.json. Writes state/radar.json (shown on radar.html). |
 | `analyze_video.py` | "Analyze a video" feature: Gemini watches a YouTube/TikTok/IG link and answers a question → state/analyses/. |
-| `health.py` | Twice-daily health report to the phone (clips made, queue size, failures). |
+| `health.py` | Twice-daily health report to the phone (clips made, queue size, failures, downloader check). |
+| `downloadcheck.py` | Downloader probe inside the health run: lists the newest video of one active streamer per site (Kick, Twitch, YouTube), no download. Failure → Clip Studio Problems (`downloader/<site>`) + phone report; result in `state/downloader_health.json` (committed by health-check.yml). |
 | `create.py` | The engine of the Create page (§4e): one step of one video project per run (`start`, `script`, `make`, `render`, `change`, `post`). |
 | `create_rules.py` | Create page: every connected account once (`targets`), the owner's rules for what may go where and the honest platform check (`check`). |
 | `watch.py` | Gemini watches a video link or file and answers in JSON (small copy, Files API for big ones, key rotation); download errors in plain words (`CantOpen`). |
@@ -754,3 +755,4 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   trusting digest.json, which can be ~13 h old (gave false alerts for kai, yugo_reality, maligangster, biciklom_crtaci).
 - 31 Dec: cartoon dubs (crtaci) stay in the queue up to 30 days (`cartoon_dubs.max_age_hours`, 720) instead of the
   36 h stale rule for stream clips; 3 finished dubs had been thrown away, leaving Biciklom with 0.
+- 1 Jan 2027: downloader health check (approved proposal ops7081454400): the twice-daily health run now tests Kick/Twitch/YouTube listing and warns on the phone if a site stops working (`clipper/downloadcheck.py`).

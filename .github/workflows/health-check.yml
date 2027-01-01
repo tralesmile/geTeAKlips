@@ -8,7 +8,7 @@ on:
 
 permissions:
   actions: read
-  contents: read
+  contents: write
 
 jobs:
   check:
@@ -16,13 +16,23 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2   # YouTube needs a JS runtime for yt-dlp
+        with:
+          deno-version: v2.x
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pyyaml requests
+      - run: pip install -r requirements.txt
       - name: Send health report
         env:
           GH_TOKEN: ${{ github.token }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+          YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
         run: python -m clipper.health
+      - name: Save downloader result
+        run: |
+          git config user.name "clip-bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          git add state/downloader_health.json state/errors.json
+          git diff --cached --quiet || (git commit -m "Downloader check" && for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*7)); done)

@@ -831,12 +831,14 @@
    "metric": "none",
    "on": []
   },
-  "status": "approved",
+  "status": "done",
   "check": {
    "ok": true,
    "confidence": "medium",
    "note": "Useful preventative check, though no download failures are recorded today."
-  }
+  },
+  "done_at": 1798800244,
+  "result": "Health run now lists one streamer per site (Kick/YouTube/Twitch) twice a day and warns on phone + Problems if a downloader breaks"
  },
  {
   "id": "ops7081454401",

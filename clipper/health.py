@@ -99,6 +99,12 @@ def main():
     if queued == 0:
         problems.append("⚠️ Queue is empty: nothing left to post")
     problems += low_slots()
+    try:                                   # downloader probe (Kick/Twitch/YouTube listing), Claude Director
+        from .downloadcheck import check, problems as dl_problems
+        check()
+        problems += dl_problems()
+    except Exception as e:
+        problems.append(f"⚠️ downloader check failed: {str(e)[:80]}")
     if not runs:
         problems.append("⚠️ No workflow ran in the last 13h (are Actions enabled?)")
 
