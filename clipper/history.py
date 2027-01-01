@@ -342,6 +342,9 @@ def alerts(cfg, row):
         fresh = sum(1 for x in plog if x.get("profile") == slot and x.get("posted_at", 0) >= now - 86400)
         if fresh:
             s["posted_24h"] = fresh
+    # 1 Jan (owner): empty/low queues and failing jobs are handled by the Investigator (clipper/investigator.py),
+    # which fixes them or tells the owner; here they are only recorded (no phone push).
+    quiet = {"empty", "low", "zero", "job", "drop", "quota"}
     for slot, s in (dg.get("slots") or {}).items():
         if s.get("kind") == "clips" and not s.get("paused") and s.get("waiting_clips") == 0:
             out.append(("empty:" + slot, f"📭 {slot}: no clips waiting, its next posts will be skipped"))
@@ -373,6 +376,7 @@ def alerts(cfg, row):
     for k, t in new:
         sent.append({"date": today(), "at": int(now), "key": k, "text": t})
     jsave(DIR / "alerts.json", sent[-300:])
+    new = [(k, t) for k, t in new if k.split(":")[0] not in quiet]
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if new and topic:
         try:

@@ -372,6 +372,7 @@ views.posts = () => {
 const SWITCHES = [["posting", "Posting (all accounts)", "Master switch for every post"], ["clip_making", "Making new clips", "Downloads + AI picking of moments"],
   ["memes", "Yugoslovenko memes", ""], ["tips", "Tipsterko tips", ""], ["top3", "YouTube Top 3", ""], ["pinkove_zvezde", "Pinkove Zvezde clips", ""],
   ["recycle", "Re-post winners", "Clips with 5K+ views go to your other accounts"],
+  ["investigator", "Investigator fixes problems itself", "Every hour it re-runs failed jobs once and starts clip makers for accounts running low; off = it only looks and reports"],
   ["kaggle_video", "Free AI moving shots (Kaggle)", "Stories are prepared overnight; their first picture really moves (Kaggle's free GPU)"],
   ["depth_motion", "3D motion on AI pictures", "AI pictures move like a camera shot (near things move more) instead of a flat zoom"],
   ["backup_repost", "Backup: re-post old winners", "No new clip for a slot → re-post its best clip from 21+ days ago, new title"], ["reports", "AI reports (Mon + Thu)", ""],

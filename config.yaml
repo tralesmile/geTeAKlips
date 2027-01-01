@@ -593,6 +593,8 @@ agents:
        role: "Applies what you approved; hands approved builds to Claude"}
     - {id: reporter, name: Reporter, emoji: "📑", engine: code,
        role: "Saves the day's numbers (followers, views, jobs), sends alerts, writes the weekly and monthly reports"}
+    - {id: investigator, name: Investigator, emoji: "🕵️", engine: code,
+       role: "Every hour: finds problems, fixes what it can (re-runs, starts clip makers), hands code bugs to Claude, tells you only what needs you"}
     - {id: claude_director, name: Claude Director, emoji: "🧠", engine: claude,
        role: "Claude: daily health check, fixes bugs, builds one approved feature a day"}
     - {id: claude_strategist, name: Claude Strategist, emoji: "♟️", engine: claude,

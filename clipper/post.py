@@ -760,9 +760,7 @@ def main():
                 assets = drop_already_posted(queue_assets())
         except Exception as e:  # one account's problem shouldn't block the others
             print(f"[{profile}] error: {e}", file=sys.stderr)
-            log_error(f"post/{profile}", e)
-            from .common import alert
-            alert(f"postfail/{profile}", f"Post failed: {profile}", str(e)[:300])
+            log_error(f"post/{profile}", e)      # the Investigator tells the owner if it keeps failing (1 Jan)
             failed = True
     write_queue_index()
     if dry:

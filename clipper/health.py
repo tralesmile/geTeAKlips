@@ -92,13 +92,21 @@ def main():
         lines.append(f"🧠 Claude (paid backup): ${claude_spent():.2f} today, ${claude_spent(yday):.2f} yesterday")
     except Exception:
         pass
-    for name, stats in by_name.items():
-        for url in stats["failed"]:
-            problems.append(f"❌ {name} failed: {url}")
-    problems += [f"⚠️ {e}" for e in errors]
+    # 1 Jan (owner): the Investigator (clipper/investigator.py) fixes failed jobs and low queues itself every hour;
+    # this report only lists what it fixed and what still needs the owner.
+    try:
+        from .investigator import today_summary
+        fixed, owner_items, claude_items = today_summary()
+        if fixed:
+            lines.append(f"🕵️ Fixed by the Investigator today: {len(fixed)}")
+            lines += [f"   ✔ {x['text'][:110]}" for x in fixed[-3:]]
+        if claude_items:
+            lines.append(f"🧠 Code problems handed to Claude: {len(claude_items)} (fixed in the next Director run)")
+        problems += [f"👉 {x['text'][:200]}" for x in owner_items]
+    except Exception as e:
+        problems.append(f"⚠️ investigator summary failed: {str(e)[:80]}")
     if queued == 0:
         problems.append("⚠️ Queue is empty: nothing left to post")
-    problems += low_slots()
     try:                                   # downloader probe (Kick/Twitch/YouTube listing), Claude Director
         from .downloadcheck import check, problems as dl_problems
         check()
@@ -108,17 +116,15 @@ def main():
     if not runs:
         problems.append("⚠️ No workflow ran in the last 13h (are Actions enabled?)")
 
-    title = "✅ Clip bot healthy" if not problems else f"⚠️ Clip bot: {len(problems)} problem(s)"
+    title = "✅ Clip bot healthy" if not problems else f"⚠️ Clip bot: {len(problems)} thing(s) need you"
     body = "\n".join(lines + problems[:8])
-    if problems:
-        body += "\n👉 Send this to Claude to fix."
     print(title)
     print(body)
 
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if topic:
         msg = {"topic": topic, "title": title, "message": body, "tags": ["robot"],
-               "priority": 4 if problems else 3}
+               "priority": 4 if problems else 2}
         email = os.environ.get("ALERT_EMAIL", "").strip()
         if problems and email:
             msg["email"] = email  # ntfy forwards problem reports by email too

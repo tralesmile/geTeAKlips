@@ -245,10 +245,27 @@ Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedul
 | 10:05 | 🎨 Designer | looks at the next 4 queue thumbnails (Gemini vision) + hooks/captions |
 | 10:20 | ✅ Checker | compares every new suggestion and idea with the facts; blocks invented, repeated or vague ones; marks evidence high/medium/low and what a suggestion would replace |
 | 10:35 | ⚙️ Worker | (code, no AI) applies approved settings, cancels and takes back what the owner asks, hands approved builds to Claude |
+| hourly | 🕵️ Investigator | (code, no AI) finds problems and fixes what it can before they reach the owner, see below |
 | 11:41 | 🧠 Claude Director | Claude task: health check, fixes, builds one approved proposal |
 | 12:05 | 🧭 Orchestrator | brief: daily brief (state/agents/brief.json) + phone push (ntfy) |
 | Mon 08:23 | ♟️ Claude Strategist | Claude task: weekly web research + proposals |
 
+- **🕵️ Investigator** (`clipper/investigator.py`, `investigator.yml`, every hour from the Cloudflare timer; built
+  1 Jan 2027 at the owner's request: "catch and fix problems before they reach me"). Each problem gets one outcome:
+  *fixed* (re-runs a failed job once if it is in `RERUN`, i.e. never `post.yml`; starts the maker for an account
+  with less than a day of clips: `dubs.yml` for crtaci (09-22 h), `pink-now.yml` when an episode waits,
+  `make-clips.yml` otherwise, `komentar.yml` when under 4 Instagram versions are ready; each at most every 3 h),
+  *watch* (timeouts, yt-dlp, Upload-Post daily limit, Gemini quota), *claude* (still failing after the re-run, the
+  same error 3+ times in 24 h, an account at 0 clips after its maker ran: written to
+  `state/agents/investigations.json`; the Claude Director fixes these first and closes them with
+  `python -m clipper.investigator close <id> "note"`), or *owner* (phone alert once a day per problem: account
+  blocked/flagged, key or login broken, payment, a job still failing 4+ times (post.yml 3+), no clips left that
+  nothing can make, a Pink episode to upload). Saved in `state/agents/investigator.json` (7 days).
+  Switch `investigator` (off = looks and reports, never starts or re-runs). Because of it, these no longer push to
+  the phone: history alerts `empty/low/zero/job/drop/quota` (still saved), "Post failed", "AI team agent failed 3×";
+  the health report lists what it fixed plus only the owner items, and is silent (priority 2) when all is well.
+  Still pushed directly: "Missed post" (no clip for a slot), a platform blocking an account, suggestions waiting,
+  a Create video that didn't post, follower drops.
 - **No overlap:** all Gemini jobs run inside `agents.yml`, which allows one run at a time and does due jobs in
   order; they finish before posting starts (13:07). A late start still runs (up to `catch_up_hours`, 6). A job that fails (for example Gemini quota used up) is tried again by the next runs, up to 3 times a day.
   Started by GitHub's schedule and by the Cloudflare timer (`jobsFor()`, hours 9–12), because GitHub skips schedules.
@@ -758,3 +775,6 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 1 Jan 2027: downloader health check (approved proposal ops7081454400): the twice-daily health run now tests Kick/Twitch/YouTube listing and warns on the phone if a site stops working (`clipper/downloadcheck.py`).
 - 1 Jan: commentator (komentar) stops after 60 min and saves its log after every clip; a run with many new Pink
   clips had hit the 80-min limit and lost its log, so it would have redone the same clips.
+- 1 Jan 2027 (owner): 🕵️ Investigator agent, hourly: re-runs failed jobs once, starts clip makers for low accounts,
+  hands code bugs to the Claude Director (`state/agents/investigations.json`), phones the owner only for what needs
+  him; noisy alerts (low queue, failed jobs, post failed, agent failed) no longer push; health report quieter.

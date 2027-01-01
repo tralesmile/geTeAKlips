@@ -1,0 +1,41 @@
+name: Investigator
+
+# 🕵️ Finds problems every hour and fixes what it can before they reach the owner (clipper/investigator.py):
+# re-runs a failed job once, starts clip makers for accounts running low, hands code bugs to the Claude Director,
+# and sends a phone alert only for what needs the owner. Started by the Cloudflare timer every hour (worker jobsFor).
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: investigator
+  cancel-in-progress: false
+
+jobs:
+  investigate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Wait for this hour's jobs to start
+        run: sleep 240
+      - name: Investigate and fix
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python -m clipper.investigator
+      - name: Save findings
+        if: always()
+        run: |
+          git config user.name "clip-bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          git add state/agents/ state/alerts.json 2>/dev/null || git add state/agents/
+          git diff --cached --quiet || (git commit -m "Investigator: hourly check" && for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*7)); done)

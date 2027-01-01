@@ -435,9 +435,9 @@ function jobsFor(date) {
   const h = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", hour: "2-digit", hourCycle: "h23" }).format(date));
   const sunday = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Skopje", weekday: "short" }).format(date) === "Sun";
   // cartoon dubs at 10:08, after the free Gemini quota resets (~09:00); GitHub's own cron for them never fired (27 Dec)
-  if (h >= 9 && h <= 12 && date.getUTCMinutes() < 30) return [...(h === 12 ? ["post.yml"] : []), ...(h === 10 ? ["dubs.yml"] : []), ...(h === 11 ? ["komentar.yml"] : []), "agents.yml"];   // AI agent team (morning)
+  if (h >= 9 && h <= 12 && date.getUTCMinutes() < 30) return [...(h === 12 ? ["post.yml"] : []), ...(h === 10 ? ["dubs.yml"] : []), ...(h === 11 ? ["komentar.yml"] : []), "agents.yml", "investigator.yml"];   // AI agent team (morning)
   if (h > 1 && h < 12) return [];                // nothing is posted 02:00-11:59
-  return ["post.yml", ...(h % 2 ? ["make-clips.yml"] : []), ...(h >= 21 ? ["compile.yml"] : []),
+  return ["post.yml", "investigator.yml", ...(h % 2 ? ["make-clips.yml"] : []), ...(h >= 21 ? ["compile.yml"] : []),
           ...(sunday && h === 19 ? ["dubs.yml?mode=weekly"] : []),
           ...([14, 17, 20].includes(h) ? ["komentar.yml"] : []),
           ...(h === 0 ? ["stories.yml"] : [])];   // overnight stories with Kaggle moving shots (28 Dec)   // Instagram commentator versions (27 Dec)   // Sunday: the week's cartoons as one video

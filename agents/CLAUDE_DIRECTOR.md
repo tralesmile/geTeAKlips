@@ -13,6 +13,11 @@ Nobody is watching live: never ask questions. Usage is limited: work lean, no su
    and whether the Cloudflare timer starts `post.yml` hourly at about :08 (12:00–01:59) and `agents.yml` at 09–12.
    If the timer stopped, say so first: usually the GitHub token CS_GH_PAT expired, which only the owner can renew.
    Use `state/agents/latest.json` → `ops` (the Ops agent's findings, `who: claude` items are for you).
+2b. **Investigator cases first:** `state/agents/investigations.json` → items with `"status": "open"` are problems
+   the hourly Investigator (`clipper/investigator.py`) found but could not fix (a job still failing after its
+   re-run, an error repeating, an account left with 0 clips). Fix each one if you can, then close it with
+   `python -m clipper.investigator close <id> "what you fixed"`. If only the owner can fix it, close it with
+   that note and put it in your summary. Also read `state/agents/investigator.json` → `days` for what it did.
 3. **Fix clear code bugs** with the smallest change that works. Test (`python -m py_compile`, a small local
    check). Never touch streamers, accounts, posting times, platforms, content style, secrets or money on your own.
 4. **Approved builds:** in `state/agents/proposals.json`, items with `"status": "approved"` and `"kind": "build"`

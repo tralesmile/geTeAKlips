@@ -915,8 +915,7 @@ def run_job(cfg, agent, job, d=None):
     if not ok:
         fails[key] = fails.get(key, 0) + 1
     st["fails_today"] = {today(): fails}
-    if not ok and fails[key] >= 3:
-        alert(f"agentfail/{key}", f"AI team: {agent} failed 3 times today", f"{job}: {msg[:300]}")
+    # (1 Jan: no phone alert here any more; the Investigator decides what reaches the owner)
     if ok or fails[key] >= 3:                  # a failed job is retried by the next runs (max 3 tries a day)
         st["done_today"] = {today(): sorted(set(((st.get("done_today") or {}).get(today()) or []) + [key]))}
     jsave("status.json", st)
