@@ -11,6 +11,7 @@ const OF_LOOK = {                       // shirt, hair, extra drawing
   designer: ["#d8648f", "#a8583a", '<path d="M8 39l5-8 2 1.2-5 8z" fill="#ffbe5c"/>'],
   checker: ["#5fb8c9", "#4a4a55", '<g fill="none" stroke="#ffbe5c" stroke-width="2"><circle cx="11" cy="32" r="4"/><path d="M13.5 35l4 4.5"/></g>'],
   worker: ["#7d8799", "#3a3a3a", '<path d="M21.5 11a10.5 9 0 0 1 21 0z" fill="#ffbe5c"/><rect x="20" y="10.5" width="24" height="2.2" rx="1" fill="#e79f33"/>'],
+  grower: ["#5a9e4b", "#6b3b2a", '<path d="M32 4q-4 3-1 7 4-1 1-7z" fill="#7cc46a"/>'],
   investigator: ["#6b7a4f", "#3b2d26", '<path d="M21 12.500q11-9 22 0l3 1.500H18z" fill="#5a4a34"/><rect x="22" y="11" width="20" height="2" fill="#3b2f22"/>'],
   claude_director: ["#5a55c8", "#c9c3bb", '<path d="M32 25l2 3-2 7-2-7z" fill="#ff8a96"/>'],
   claude_strategist: ["#a85fb8", "#26242e", '<path d="M10 40h7l-1.2-3h-4.600zM11.5 37v-3.500h4V37zM10.8 31h1.400v1.200h1.100V31h1.400v1.200h1.100V31h1.400v2.800h-6.400z" fill="#e9ecf8"/>'],

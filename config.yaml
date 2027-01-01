@@ -479,8 +479,12 @@ llm:
 
 # Re-post winners (clipper/recycle.py, runs with make-clips): a clip with this many
 # views goes to the other accounts that post the same streamer.
+growth:                          # 🌱 Grower (clipper/growth.py): a winner = 3x its account's median views
+  ratio: 3
+  min_views: 800
 recycle:
   min_views: 5000
+  relative_min_views: 800          # Grower winners are re-posted from this many views (1 Jan 2027)
   after_hours: 36
   max_per_day: 3
 
@@ -593,6 +597,8 @@ agents:
        role: "Applies what you approved; hands approved builds to Claude"}
     - {id: reporter, name: Reporter, emoji: "📑", engine: code,
        role: "Saves the day's numbers (followers, views, jobs), sends alerts, writes the weekly and monthly reports"}
+    - {id: grower, name: Grower, emoji: "🌱", engine: gemini,
+       role: "Finds this week's winners per account, re-posts them to sister accounts, steers new clips that way, suggests how to do more of it"}
     - {id: investigator, name: Investigator, emoji: "🕵️", engine: code,
        role: "Every hour: finds problems, fixes what it can (re-runs, starts clip makers), hands code bugs to Claude, tells you only what needs you"}
     - {id: claude_director, name: Claude Director, emoji: "🧠", engine: claude,
@@ -604,6 +610,7 @@ agents:
     - [orchestrator, plan, "09:05"]
     - [ops, check, "09:20"]
     - [analyst, analyze, "09:35"]
+    - [grower, grow, "09:42"]          # 1 Jan 2027: what works now, do more of it (clipper/growth.py)
     - [creator, create, "09:50"]
     - [designer, design, "10:05"]
     - [checker, check, "10:20"]

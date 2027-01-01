@@ -1,0 +1,280 @@
+{
+ "at": 1798830471,
+ "slots": {
+  "default": {
+   "posts_14d": 6,
+   "median": 172,
+   "winners": []
+  },
+  "balkan2": {
+   "posts_14d": 30,
+   "median": 452,
+   "winners": []
+  },
+  "kai": {
+   "posts_14d": 25,
+   "median": 1284,
+   "winners": []
+  },
+  "dom": {
+   "posts_14d": 10,
+   "median": 312,
+   "winners": []
+  },
+  "gta": {
+   "posts_14d": 50,
+   "median": 701,
+   "winners": [
+    {
+     "hook": "Ljatif u šoku zbog Marka Džepka",
+     "views": 8345,
+     "streamer": "ljatif",
+     "hour": "19:00",
+     "name": "20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4"
+    },
+    {
+     "hook": "Zile poludeo zbog datuma vajpa",
+     "views": 4578,
+     "streamer": "zile",
+     "hour": "13:00",
+     "name": "20261229103118_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4"
+    },
+    {
+     "hook": "Zašto je Ljatif ovo izgubio?",
+     "views": 3096,
+     "streamer": "ljatif",
+     "hour": "13:00",
+     "name": "20261228071736_00_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4"
+    },
+    {
+     "hook": "Kako je Stale uspeo ovo da uradi?",
+     "views": 3061,
+     "streamer": "stale",
+     "hour": "13:00",
+     "name": "20261226185048_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4"
+    }
+   ]
+  },
+  "tips": {
+   "posts_14d": 47,
+   "median": 209,
+   "winners": []
+  },
+  "malogaze_wyr": {
+   "posts_14d": 13,
+   "median": 182,
+   "winners": []
+  },
+  "carczarr_story": {
+   "posts_14d": 26,
+   "median": 140,
+   "winners": []
+  },
+  "yugo_toons": {
+   "posts_14d": 37,
+   "median": 147,
+   "winners": []
+  },
+  "malogaze_aita": {
+   "posts_14d": 6,
+   "median": 89,
+   "winners": []
+  },
+  "carczarr_auto": {
+   "posts_14d": 13,
+   "median": 138,
+   "winners": []
+  },
+  "yugo_reality": {
+   "posts_14d": 21,
+   "median": 279,
+   "winners": [
+    {
+     "hook": "David Amaro peva Titovu pesmu",
+     "views": 9598,
+     "streamer": "reality",
+     "hour": "17:00",
+     "name": "20261227112157_00_reality_7723726964187499815_60.mp4"
+    },
+    {
+     "hook": "Pesma koja pogađa pravo u srce",
+     "views": 8214,
+     "streamer": "reality",
+     "hour": "21:00",
+     "name": "20261225164747_00_reality_7722830171870432545_53.mp4"
+    },
+    {
+     "hook": "Seka Aleksić napravila spektakl u Banjaluci",
+     "views": 897,
+     "streamer": "reality",
+     "hour": "15:00",
+     "name": "20261227130911_00_reality_7723399065010048295_21.mp4"
+    }
+   ]
+  },
+  "maligangster": {
+   "posts_14d": 33,
+   "median": 298,
+   "winners": [
+    {
+     "hook": "Kad te majka obuče za nastup na TV-u",
+     "views": 11394,
+     "streamer": "pink",
+     "hour": "18:00",
+     "name": "20261220152642_5_pink_videoplayback_1806.mp4"
+    }
+   ]
+  },
+  "malogaze_whatif": {
+   "posts_14d": 24,
+   "median": 254,
+   "winners": []
+  },
+  "carczarr_baka": {
+   "posts_14d": 22,
+   "median": 307,
+   "winners": [
+    {
+     "hook": "Dom confronts a troll in chat",
+     "views": 7800,
+     "streamer": "dom",
+     "hour": "23:00",
+     "name": "20261229084822_00_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4"
+    }
+   ]
+  },
+  "yugomemi_baka": {
+   "posts_14d": 33,
+   "median": 2,
+   "winners": []
+  },
+  "plavimikimaus": {
+   "posts_14d": 19,
+   "median": 59,
+   "winners": []
+  },
+  "biciklom_crtaci": {
+   "posts_14d": 5,
+   "median": 4,
+   "winners": []
+  }
+ },
+ "winners": [
+  "20261220152642_5_pink_videoplayback_1806.mp4",
+  "20261225164747_00_reality_7722830171870432545_53.mp4",
+  "20261226185048_00_stale_01a2b303-1b58-7bd5-b26e-2fc9151a8a71_0.mp4",
+  "20261227112157_00_reality_7723726964187499815_60.mp4",
+  "20261227130911_00_reality_7723399065010048295_21.mp4",
+  "20261228071736_00_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4",
+  "20261229084822_00_dom_01a2bc41-7868-736a-920a-f8324d5edb48_0.mp4",
+  "20261229103118_00_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
+  "20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4"
+ ],
+ "patterns": [
+  {
+   "slot": "kai",
+   "what": "layout split",
+   "posts": 3,
+   "median": 3245,
+   "vs_slot": 2.5
+  },
+  {
+   "slot": "yugo_reality",
+   "what": "hour 17:00",
+   "posts": 7,
+   "median": 698,
+   "vs_slot": 2.5
+  },
+  {
+   "slot": "carczarr_baka",
+   "what": "hook style B",
+   "posts": 8,
+   "median": 645,
+   "vs_slot": 2.1
+  },
+  {
+   "slot": "carczarr_baka",
+   "what": "streamer bakaprase",
+   "posts": 14,
+   "median": 582,
+   "vs_slot": 1.9
+  },
+  {
+   "slot": "plavimikimaus",
+   "what": "hour 21:00",
+   "posts": 6,
+   "median": 110,
+   "vs_slot": 1.9
+  },
+  {
+   "slot": "plavimikimaus",
+   "what": "hour 18:00",
+   "posts": 5,
+   "median": 109,
+   "vs_slot": 1.8
+  },
+  {
+   "slot": "plavimikimaus",
+   "what": "layout wide",
+   "posts": 3,
+   "median": 109,
+   "vs_slot": 1.8
+  },
+  {
+   "slot": "carczarr_baka",
+   "what": "hour 19:00",
+   "posts": 11,
+   "median": 522,
+   "vs_slot": 1.7
+  },
+  {
+   "slot": "maligangster",
+   "what": "layout wide",
+   "posts": 4,
+   "median": 477,
+   "vs_slot": 1.6
+  },
+  {
+   "slot": "carczarr_baka",
+   "what": "layout split",
+   "posts": 14,
+   "median": 466,
+   "vs_slot": 1.5
+  },
+  {
+   "slot": "gta",
+   "what": "layout irl",
+   "posts": 5,
+   "median": 291,
+   "vs_slot": 0.4
+  },
+  {
+   "slot": "tips",
+   "what": "hour 16:00",
+   "posts": 10,
+   "median": 84,
+   "vs_slot": 0.4
+  },
+  {
+   "slot": "gta",
+   "what": "streamer tutz",
+   "posts": 5,
+   "median": 189,
+   "vs_slot": 0.3
+  },
+  {
+   "slot": "gta",
+   "what": "layout wide",
+   "posts": 3,
+   "median": 240,
+   "vs_slot": 0.3
+  },
+  {
+   "slot": "yugo_reality",
+   "what": "hour 21:00",
+   "posts": 4,
+   "median": 47,
+   "vs_slot": 0.2
+  }
+ ]
+}

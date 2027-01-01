@@ -331,6 +331,25 @@ def analyst(cfg, d, task):
                '"action": "..."}], ' + PROPOSAL_SCHEMA + "}\n" + PATCH_HELP)
 
 
+def grower(cfg, d, task):
+    """🌱 Grower (1 Jan 2027): what works right now, and how to do more of it (clipper/growth.py)."""
+    from . import growth
+    live("grower", step="Finding this week's winners", pct=20)
+    g = growth.build(cfg)
+    ctx = (base_context(cfg, d, ("streamers_7d", "hours_7d", "top_posts_7d", "audience_notes")) +
+           f"\nPer account, last 14 days (median views) and its winners of the last 7 days (3x its median):\n"
+           f"{J(g.get('slots'), 5000)}\nWhat beats or trails each account's median (groups of 3+ posts):\n"
+           f"{J(g.get('patterns'), 3000)}\nAlready automatic: these winners are re-posted to sister accounts "
+           f"and the clip picker is told what works. Suggest only the bigger moves that need the owner: more "
+           f"clips of a winning streamer (queue_target), posting at hours that win, pausing what keeps losing.")
+    out = ask(cfg, "grower", task, ctx,
+              '{"summary": "one line", "working": [{"account": "...", "what": "...", "evidence": "numbers"}], '
+              '"not_working": [{"account": "...", "what": "...", "evidence": "numbers"}], '
+              '"do_more": ["concrete next step"], ' + PROPOSAL_SCHEMA + "}\n" + PATCH_HELP)
+    out["winners_recycled"] = len(g.get("winners") or [])
+    return out
+
+
 def trends():
     out = {}
     for geo in ("RS", "MK", "HR", "US"):
@@ -839,12 +858,13 @@ JOBS = {("orchestrator", "plan"): orchestrator_plan, ("ops", "check"): ops, ("an
         ("checker", "check"): checker, ("creator", "create"): creator, ("designer", "design"): designer,
         ("worker", "apply"): worker, ("orchestrator", "brief"): orchestrator_brief,
         ("reporter", "snapshot"): reporter_snapshot, ("reporter", "weekly"): reporter_report("week"),
-        ("reporter", "monthly"): reporter_report("month")}
+        ("reporter", "monthly"): reporter_report("month"), ("grower", "grow"): grower}
 CHECK_TASK = "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones."
 DEFAULT_TASKS = {
     "plan": "Read the numbers and set today's focus; give each agent one concrete task.",
     "check": "Check the last 24 hours: failed jobs, errors, missed posts, empty queues. Say what broke and who fixes it.",
     "analyze": "Find what works and what doesn't per account, hour, streamer and hook; describe each audience.",
+    "grow": "Find what works best this week on each account and how to do more of it.",
     "create": "Find today's trends, write stronger hooks for clips we really have, and new format ideas.",
     "design": "Review the next thumbnails, hooks and captions; make them stronger.",
     "apply": "Apply what the owner approved.",

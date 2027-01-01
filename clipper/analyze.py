@@ -201,8 +201,13 @@ def winners_note():
     if not best:
         return ""
     lines = "\n".join(f'- "{w["hook"]}" ({w["views"]} views)' for w in best if w.get("hook"))
-    return (f"On our own accounts these hooks got the most views, so write hooks in a "
-            f"similar style (don't copy them):\n{lines}\n\n") if lines else ""
+    try:                              # 1 Jan: the Grower's "what works this week" (clipper/growth.py)
+        from .growth import note_for_clips
+        now_note = note_for_clips()
+    except Exception:
+        now_note = ""
+    return ((f"On our own accounts these hooks got the most views, so write hooks in a "
+             f"similar style (don't copy them):\n{lines}\n\n") if lines else "") + now_note
 
 
 def pick_clips(transcript, cfg, credit, duration, window_start=0.0, n=None, hint="",

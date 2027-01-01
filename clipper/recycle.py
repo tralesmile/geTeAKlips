@@ -38,6 +38,12 @@ def main():
     except Exception:
         print("no posted copies yet")
         return
+    try:                              # 1 Jan: the Grower's winners (3x their account's median) count too
+        from .growth import load as growth
+        relative = set(growth().get("winners") or [])
+    except Exception:
+        relative = set()
+    rel_min = rc.get("relative_min_views", 800)
     cands = []
     for p in posts:
         name = p.get("name", "")
@@ -46,7 +52,7 @@ def main():
         age = time.time() - p.get("posted_at", 0)
         views = max([(x or {}).get("views") or 0 for x in
                      ((stats.get(name) or {}).get("per_platform") or {}).values()] or [0])
-        if views >= min_views and after <= age <= 7 * 86400:
+        if (views >= min_views or (name in relative and views >= rel_min)) and after <= age <= 7 * 86400:
             cands.append((views, p))
     cands.sort(key=lambda x: -x[0])
     for views, p in cands[: max(0, per_day - made_today)]:

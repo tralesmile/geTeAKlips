@@ -245,11 +245,19 @@ Claude scheduled tasks (§4b). Settings: `config.yaml → agents` (team, schedul
 | 10:05 | 🎨 Designer | looks at the next 4 queue thumbnails (Gemini vision) + hooks/captions |
 | 10:20 | ✅ Checker | compares every new suggestion and idea with the facts; blocks invented, repeated or vague ones; marks evidence high/medium/low and what a suggestion would replace |
 | 10:35 | ⚙️ Worker | (code, no AI) applies approved settings, cancels and takes back what the owner asks, hands approved builds to Claude |
+| 09:42 | 🌱 Grower | this week's winners per account (3x its median, `clipper/growth.py` → `state/agents/growth.json`); suggests the bigger moves, see below |
 | hourly | 🕵️ Investigator | (code, no AI) finds problems and fixes what it can before they reach the owner, see below |
 | 11:41 | 🧠 Claude Director | Claude task: health check, fixes, builds one approved proposal |
 | 12:05 | 🧭 Orchestrator | brief: daily brief (state/agents/brief.json) + phone push (ntfy) |
 | Mon 08:23 | ♟️ Claude Strategist | Claude task: weekly web research + proposals |
 
+- **🌱 Grower** (built 1 Jan 2027, owner: "do more of what is working"). Code (`growth.build`): per slot the
+  14-day median views, its winners of the last 7 days (≥ `growth.ratio` 3× the median and ≥ `growth.min_views`
+  800, older than 24 h) and which streamer / hour / hook style / layout beats or trails the median (groups of 3+,
+  slots with median ≥ 20). Automatic (owner agreed, no settings change): `recycle.py` also re-posts these winners
+  to sister accounts from `recycle.relative_min_views` (800) instead of only 5,000+ views; `analyze.winners_note`
+  adds "what is working this week" to the clip picker. Gemini (`agents.grower`) turns it into findings and at most
+  3 suggestions (queue_target, times, pauses), which the Checker checks before the owner sees them.
 - **🕵️ Investigator** (`clipper/investigator.py`, `investigator.yml`, every hour from the Cloudflare timer; built
   1 Jan 2027 at the owner's request: "catch and fix problems before they reach me"). Each problem gets one outcome:
   *fixed* (re-runs a failed job once if it is in `RERUN`, i.e. never `post.yml`; starts the maker for an account
@@ -778,3 +786,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 1 Jan 2027 (owner): 🕵️ Investigator agent, hourly: re-runs failed jobs once, starts clip makers for low accounts,
   hands code bugs to the Claude Director (`state/agents/investigations.json`), phones the owner only for what needs
   him; noisy alerts (low queue, failed jobs, post failed, agent failed) no longer push; health report quieter.
+- 1 Jan 2027 (owner): 🌱 Grower agent (09:42): finds each account's winners (3x its median), re-posts them to sister
+  accounts (recycle from 800 views for these), tells the clip picker what works, suggests bigger moves.
