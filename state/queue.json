@@ -1,5 +1,5 @@
 {
- "updated": 1798816957,
+ "updated": 1798820044,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -697,34 +697,6 @@
    }
   },
   {
-   "name": "20261231182520_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "made_at": 1798741886,
-   "hook": "Baka Prase otkrio kako ga Jack izdao",
-   "title": "Baka Prase otkrio zašto je poludeo na Marka Jacka",
-   "caption": "Baka Prase je ispričao kako ga je Marko Jack jednom iznervirao kada mu je likovao kuću usred lajva. Da li biste mu oprostili ovo?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Imao sam neprijatelje tad. Morao sam tebra da držim što više stvari u tajnosti. On mentalno upalio live i pokazao kuću. Razumeš? I to je ono što je mene iznerviralo. A stvarno sam ljudi imao baš onako zajebanu situaciju. Tamo je zapaljen brabus bio itd. itd. Razumeš? Nije bila situacija za zajebanciju. I to je mene iznerviralo. Ali inače ovako, on mene iznervira i ovako nešto. Burazeru.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "neprijeditelje → neprijatelje",
-     "mental → mentalno",
-     "upavio → upalio",
-     "iznervirovalo. → iznerviralo",
-     "Tam → Tamo"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20261231182520_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
@@ -1278,21 +1250,6 @@
    }
   },
   {
-   "name": "20270101100949_0_crtaci_POPEYEMeetsSindbadTheSailor1936_754.mp4",
-   "streamer": "crtaci",
-   "thumb": null,
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101100949_0_crtaci_POPEYEMeetsSindbadTheSailor1936_754.mp4",
-   "made_at": 1798798189,
-   "hook": "Kad oteraš Pasata kod seoskih majstora",
-   "title": "Popaj i popravka Pasata kod majstora | Crtani #11",
-   "caption": "Popaj je samo hteo mali servis, a dočekala ga je žestoka stručna debata dva majstora. Glasovi su AI.",
-   "layout": "wide",
-   "duration": null,
-   "said": null,
-   "check": null
-  },
-  {
    "name": "20270101121843_00_kaicenat_clip2526828139_12.mp4",
    "streamer": "kaicenat",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101121843_00_kaicenat_clip2526828139_12.jpg",
@@ -1493,21 +1450,6 @@
     "examples": [],
     "rejected": null
    }
-  },
-  {
-   "name": "20270101144622_00_reality_7725834485601799431_19.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101144622_00_reality_7725834485601799431_19.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101144622_00_reality_7725834485601799431_19.mp4",
-   "made_at": 1798814782,
-   "hook": "Alen i Maja Hadrović pred razvodom",
-   "title": "Alen i Maja Hadrović pred razvodom? Istina o njihovom odnosu",
-   "caption": "Nakon najnovijih vesti, svi pričaju o odnosu Alena i Maje Hadrović. Da li mislite da je ovo kraj njihove ljubavi?",
-   "layout": "reality",
-   "duration": 19,
-   "said": null,
-   "check": null
   }
  ]
 }

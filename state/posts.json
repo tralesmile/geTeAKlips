@@ -1,81 +1,5 @@
 [
  {
-  "name": "20261217165801_01_mireoriginal_01a27fc4-4960-7d80-8cb3-66eceed37fb6_0.mp4",
-  "request_id": "2ecfc4ecff4c41e093244ba962ab7fa6",
-  "posted_at": 1797628314,
-  "streamer": "mireoriginal",
-  "hook": "Mire raskrinkao la\u017ene balkanske servere",
-  "title": "Mire objasnio najve\u0107u prevaru balkanskih servera",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "1797632120_story_biciklom_story",
-  "request_id": "225f0e7d553d432ba8342142cf49a3e8",
-  "posted_at": 1797632120,
-  "streamer": "story",
-  "hook": "He stole my car to impress her",
-  "title": "He stole my car to impress her",
-  "layout": "story",
-  "source": "Stolen car revenge",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": "biciklom_story",
-  "user": "dom",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "1797632226_wyr_malogaze_wyr",
-  "request_id": "eb4be36e30c945fe9c4ddc7c47769a1d",
-  "posted_at": 1797632226,
-  "streamer": "wyr",
-  "hook": "The Hardest 'Would You Rather' Ever (Gen Z Edition)",
-  "title": "The Hardest 'Would You Rather' Ever (Gen Z Edition)",
-  "layout": "wyr",
-  "source": "Free takeout delivery every day for life",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": "malogaze_wyr",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261218012149_01_dom_01a24e3d-9f18-716e-8c89-c676f483856f_17869.mp4",
-  "request_id": "7a05c9161a1448b6845a1563f6a16da9",
-  "posted_at": 1797639094,
-  "streamer": "dom",
-  "hook": "Did Dom really mean to do that?",
-  "title": "Dom Makes a Huge Mistake in GTA 6",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "dom",
-  "user": "dom",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261219081425_01_kaicenat_v2962301983_6625.mp4",
   "request_id": "c20f9e17551748debb3d675288245f73",
   "posted_at": 1797682293,
@@ -8824,5 +8748,102 @@
   "direct": null,
   "links": {},
   "edit_style": true
+ },
+ {
+  "name": "20261231182520_00_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+  "request_id": "0096ad12534c487d93b204a21e68fa9f",
+  "posted_at": 1798819902,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase otkrio kako ga Jack izdao",
+  "title": "Baka Prase otkrio za\u0161to je poludeo na Marka Jacka",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798741886,
+  "check": {
+   "ai": true,
+   "fixed": 5,
+   "dropped": 0
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20270101144622_00_reality_7725834485601799431_19.mp4",
+  "request_id": "e0b1ca7796c54cf69a2e6ad6b2246991",
+  "posted_at": 1798819959,
+  "streamer": "reality",
+  "hook": "Alen i Maja Hadrovi\u0107 pred razvodom",
+  "title": "Alen i Maja Hadrovi\u0107 pred razvodom? Istina o njihovom odnosu",
+  "layout": "reality",
+  "source": "republika.rijaliti",
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798814782,
+  "check": null,
+  "profile": "yugo_reality",
+  "user": "tips",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=dOQbPsEyCKQ"
+  },
+  "edit_style": false
+ },
+ {
+  "name": "20270101100949_0_crtaci_POPEYEMeetsSindbadTheSailor1936_754.mp4",
+  "request_id": "f41d5ebf3074460d80cb922001ff22ab",
+  "posted_at": 1798820005,
+  "streamer": "crtaci",
+  "hook": "Kad otera\u0161 Pasata kod seoskih majstora",
+  "title": "Popaj i popravka Pasata kod majstora | Crtani #11",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "youtube"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798798189,
+  "check": null,
+  "profile": "biciklom_crtaci",
+  "user": "dom",
+  "direct": null,
+  "links": {
+   "YouTube": "https://www.youtube.com/watch?v=-U09egKJPPw"
+  },
+  "edit_style": false
+ },
+ {
+  "name": "20270101100949_0_crtaci_POPEYEMeetsSindbadTheSailor1936_754.mp4",
+  "request_id": "32dcac2a110e4797a92e872b0b9ec2b3",
+  "posted_at": 1798820024,
+  "streamer": "crtaci",
+  "hook": "Kad otera\u0161 Pasata kod seoskih majstora",
+  "title": "Popaj i popravka Pasata kod majstora | Crtani #11",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798798189,
+  "check": null,
+  "profile": "yugoslovenko_crtani",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "mirror_of": "biciklom_crtaci",
+  "edit_style": false
  }
 ]
