@@ -1,5 +1,5 @@
 {
- "updated": 1798809213,
+ "updated": 1798812881,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -297,33 +297,6 @@
      "izvinjam → izvinjavam",
      "ošto → ostao",
      "takviće. → takmičare"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230163437_7_pink_videoplayback_4262.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230163437_7_pink_videoplayback_4262.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230163437_7_pink_videoplayback_4262.mp4",
-   "made_at": 1798648724,
-   "hook": "Desingerica kad sazna za svoje korene",
-   "title": "Desingerica Rumun",
-   "caption": "Desingerica priča tečni rumunski pred celom nacijom 🇷🇴 Da li ste znali za ovaj njegov skriveni talenat?",
-   "layout": "gameplay",
-   "duration": null,
-   "said": "Cefal, buketerije, kartofilje. Ne, ne, ne, govoriš rumunski. E, majče moja, ja govorim rumunski, ti ne govoriš. Pa nauči ga. Ti se oblačiš rumunski. Pa nema veze, ni ja ne govorim slovenački. Ja sam vrede, Desingerica, rumun. Rumunjesku. Kako kaže naš rumun? Rumunjesče. Kakva je?",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "čefač, → Cefal",
-     "buketarije, → buketerije",
-     "kartofile. → kartofilje",
-     "bajče → majče"
     ],
     "rejected": null
    }
@@ -867,31 +840,6 @@
    }
   },
   {
-   "name": "20270101002411_00_kaicenat_clip4011625139_34.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101002411_00_kaicenat_clip4011625139_34.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101002411_00_kaicenat_clip4011625139_34.mp4",
-   "made_at": 1798763264,
-   "hook": "Did Kai Cenat height just get exposed?",
-   "title": "Kai Cenat Spots Something Suspicious On His Card",
-   "caption": "Kai Cenat was hyped about joining the team until he noticed his height listed on the card. Is he really 5'4?",
-   "layout": "gameplay",
-   "duration": null,
-   "said": "I'm on, that's a good pick too, you heard? I'm on the team. I'm on the team gaming, I'm on the gaming. Damn. That is lit. Agent C.",
-   "check": {
-    "ai": true,
-    "fixed": 2,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "game. → gaming,",
-     "team → gaming."
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270101003544_00_dom_01a2ca40-43b8-71d1-b198-91da4c560f1d_14144.mp4",
    "streamer": "dom",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101003544_00_dom_01a2ca40-43b8-71d1-b198-91da4c560f1d_14144.jpg",
@@ -1330,21 +1278,6 @@
    }
   },
   {
-   "name": "20270101083604_00_reality_7725563654657150215_60.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101083604_00_reality_7725563654657150215_60.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101083604_00_reality_7725563654657150215_60.mp4",
-   "made_at": 1798792564,
-   "hook": "Anđela i Gastoz ponovo u centru pažnje",
-   "title": "Anđela Đuričić i Gastoz ponovo zajedno u akciji!",
-   "caption": "Da li će Anđela i Gastoz uskoro zvanično potvrditi svoju vezu? Šta vi mislite o njima?",
-   "layout": "reality",
-   "duration": 60,
-   "said": null,
-   "check": null
-  },
-  {
    "name": "20270101100949_0_crtaci_POPEYEMeetsSindbadTheSailor1936_754.mp4",
    "streamer": "crtaci",
    "thumb": null,
@@ -1438,6 +1371,164 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20270101131656_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "made_at": 1798809868,
+   "hook": "Baka Prase zove zbog kondoma",
+   "title": "Baka Prase se šokirao kad je video kondom u stanu",
+   "caption": "Baka Prase gets surprised during a live phone call about apartment drama. What would you do?",
+   "layout": "split",
+   "duration": null,
+   "said": "teo sam te pitao samo, brate, što, je bio iskorišten kondom, te vrata, kod Miki je na gajbi? Iskorišten kondom. Pa, Meni, kod iskorišten, a bio iskorišten kondom jedan. Pa, dobro, da mi je kako izgleda kada iskorišten. ha, ha, da ga motivišeš? Pa, da. Bravo, bravo, nije, bravo, bravo, bravo,",
+   "check": {
+    "ai": true,
+    "fixed": 9,
+    "dropped": 3,
+    "texts_fixed": [],
+    "examples": [
+     "iskorišen → iskorišten",
+     "vra, → vrata",
+     "Iskorišen → Iskorišten",
+     "neni, → Meni",
+     "kut → kod",
+     "iskorišen, → iskorišten"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101131656_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "made_at": 1798810211,
+   "hook": "Baka Prase poludeo od sreće",
+   "title": "Baka Prase poludeo u uživo prenosu",
+   "caption": "Baka Prase je poludeo od sreće u lajvu. Koliko je jako ovo bilo?!",
+   "layout": "split",
+   "duration": null,
+   "said": "Bravo, jebote. Kako zakuca zmaja. Bravo. Hvala kurcu, jebote. Kako je krenalo, mislio sam da, brate, teška kurčina, vreća. Ne damo se.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "Fala → Hvala",
+     "misli → mislio",
+     "će → sam",
+     "bude, → da",
+     "vred. → vreća"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101131656_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "made_at": 1798810753,
+   "hook": "Baka Prase i Miki o devojkama",
+   "title": "Baka Prase u šoku zbog Mikijeve priče",
+   "caption": "Baka Prase is shocked by Miki talking about girls and cameras on stream. Would you agree?",
+   "layout": "split",
+   "duration": null,
+   "said": "Volim. Izvijen, evo. A ne bih voleo da uhvatiš da si šta. Pa kad se snimaju kamere, ne. Kad su van kamere, možda bi. lud. Znao sam. Privatno da se ništa ne zna.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "uvatiš → uhvatiš",
+     "šva. → šta"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101131656_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "made_at": 1798811233,
+   "hook": "Da li je Baka Prase ovo izveo",
+   "title": "Baka Prase napravio brutalan momenat",
+   "caption": "Baka Prase goes wild with a crazy beatbox freestyle during stream. Did he kill it?",
+   "layout": "split",
+   "duration": null,
+   "said": "evo, ček da pustim. Gledaš da jedi, sve malo, okej. Kada toga ćeš malo ovako, masiraš leđa, samo... Gospodin, baka je demon, ja sam to znao u napred. Ne, ovo je, ode, ode, ode, ovo u net.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Gleš → Gledaš",
+     "smasiram → sve",
+     "leđi, → leđa,",
+     "det. → net."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101131656_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
+   "made_at": 1798811736,
+   "hook": "Kako je Baka Prase ovo preživeo",
+   "title": "Baka Prase ostao bez reči u uživo prenosu",
+   "caption": "Baka Prase doživljava epski nervni slom zbog neverovatnog momenta na lajvu. Kakva reakcija!",
+   "layout": "irl",
+   "duration": null,
+   "said": "Kec ni jednu desetku mi ne da riba na devet, izvuče pet i umesto da baštuje sa desetkom izvuče šest.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 1,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "Kjeca → Kec",
+     "izuče → izvuče",
+     "umjesto → umesto",
+     "bastuje → baštuje",
+     "izuče → izvuče"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101141341_00_reality_7725834485601799431_19.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101141341_00_reality_7725834485601799431_19.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101141341_00_reality_7725834485601799431_19.mp4",
+   "made_at": 1798812821,
+   "hook": "Alen i Maja progovorili o razvodu",
+   "title": "Alen i Maja progovorili o razvodu za praznike",
+   "caption": "Poznati par je otkrio detalje svoga odnosa tokom novogodišnjih praznika. Da li ste iznenađeni ovim vestima?",
+   "layout": "reality",
+   "duration": 19,
+   "said": null,
+   "check": null
   }
  ]
 }
