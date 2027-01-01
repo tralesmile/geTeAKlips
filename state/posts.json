@@ -1,62 +1,5 @@
 [
  {
-  "name": "1797708525_toon_yugo_toons",
-  "request_id": "305672e612ea463f9b29926883e91cce",
-  "posted_at": 1797708525,
-  "streamer": "toon",
-  "hook": "Mujo re\u0161ava podelu pice",
-  "title": "Mujo re\u0161ava podelu pice",
-  "layout": "toon",
-  "source": "vic: podela pice vic",
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": "yugo_toons",
-  "user": "tips",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "1797708560_toon_carczarr_story",
-  "request_id": "fbc0307ac6f04ce3aabcfef3fced76d2",
-  "posted_at": 1797708560,
-  "streamer": "toon",
-  "hook": "Kako upaliti Yuga na slavi",
-  "title": "Kako upaliti Yuga na slavi",
-  "layout": "toon",
-  "source": "prica: Yugo na slavi",
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": "carczarr_story",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "1797708727_toon_malogaze_aita",
-  "request_id": "b1fb26985dde46e8b1a3939f6bcbd806",
-  "posted_at": 1797708727,
-  "streamer": "toon",
-  "hook": "I Accused My Roommate Of Theft",
-  "title": "I Accused My Roommate Of Theft",
-  "layout": "toon",
-  "source": "aita: Stolen Rent Money",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": "malogaze_aita",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "1797708788_toon_carczarr_stabi",
   "request_id": "d50a8d9402954d929de8637bd2722bd6",
   "posted_at": 1797708788,
@@ -8861,6 +8804,80 @@
    "dropped": 0
   },
   "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20270101171456_04_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+  "request_id": "d626cbc839264f8eadd6a19e189adfef",
+  "posted_at": 1798827372,
+  "streamer": "bakaprase",
+  "hook": "Kako je Hrvatica odmah pristala na Beograd",
+  "title": "Baka Prase o potezu devojke iz Zagreba",
+  "layout": "irl",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798825278,
+  "check": {
+   "ai": true,
+   "fixed": 2,
+   "dropped": 0
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20270101165615_00_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.mp4",
+  "request_id": "af685c6dab4c49de8019993e58787dba",
+  "posted_at": 1798827958,
+  "streamer": "tutz",
+  "hook": "Tutz poludeo usred partije",
+  "title": "Tutz izgubio \u017eivce zbog lika sa 1 HP",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798823111,
+  "check": {
+   "ai": true,
+   "fixed": 5,
+   "dropped": 1
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798828097_toon_yugo_toons",
+  "request_id": "cfd88dec5ee74178a7f306fb3a1e362d",
+  "posted_at": 1798828097,
+  "streamer": "toon",
+  "hook": "Kad spoji\u0161 sve balkanske praznike!",
+  "title": "Kad spoji\u0161 sve balkanske praznike!",
+  "layout": "toon",
+  "source": "prica: Balkanski prazni\u010dni haos",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "check": null,
+  "profile": "yugo_toons",
   "user": "tips",
   "direct": null,
   "links": {},

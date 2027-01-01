@@ -1,5 +1,5 @@
 {
- "updated": 1798825098,
+ "updated": 1798828101,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1454,37 +1454,6 @@
    }
   },
   {
-   "name": "20270101165615_00_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101165615_00_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101165615_00_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.mp4",
-   "made_at": 1798823111,
-   "hook": "Tutz poludeo usred partije",
-   "title": "Tutz izgubio živce zbog lika sa 1 HP",
-   "caption": "Tutz je totalno poludeo kad je protivnik preživeo sa 1 HP čak sedam puta zaredom. Da li se i vama ovo dešava u gejmu?",
-   "layout": "split",
-   "duration": null,
-   "said": "ne mogu da verujem šta se dešava, brate. Lik je sedmi puta pobegao sa HP -om u ovom gejmu. Šta se dešava, jebote, s igricom? Šta, ništa u brate. Lik mi leti po mapi, brate. Vrti u krug.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 1,
-    "texts_fixed": [
-     "title",
-     "caption"
-    ],
-    "examples": [
-     "sedavnje → sedmi",
-     "pobego → pobegao",
-     "1HP → HP",
-     "igritom? → igricom",
-     "ni → ništa"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270101165615_01_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.mp4",
    "streamer": "tutz",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101165615_01_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.jpg",
@@ -1611,6 +1580,77 @@
     "examples": [
      "stigo. → stigao",
      "značko, → značkom"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101174851_00_reality_7725469906233462017_38.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101174851_00_reality_7725469906233462017_38.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101174851_00_reality_7725469906233462017_38.mp4",
+   "made_at": 1798825731,
+   "hook": "I Bog bi zaplakao na ovo",
+   "title": "\"I Bog bi zaplakao\": Milanova reakcija u Eliti",
+   "caption": "Milan je ostao zatečen dešavanjima za stolom i poslao snažnu poruku svima. Šta vi mislite o ovakvim situacijama?",
+   "layout": "reality",
+   "duration": 38,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20270101180651_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101180651_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101180651_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
+   "made_at": 1798827387,
+   "hook": "Kako su Zilu uspeli sve ukrasti?",
+   "title": "Zile u neverici šta su mu sve pokrali!",
+   "caption": "Zile ostao u totalnom šoku kad je shvatio šta su mu sve pokrali, od kola do opreme! Da li biste vi poludeli na njegovom mestu?",
+   "layout": "split",
+   "duration": null,
+   "said": "Pazi, povukao, lamba. Ništa, ništa. Pa šta će uzeti, kralju, sve pokupio i tamo, kad je to desilo se, četiri lamba, šest BMWova, trinaest djevojaka, bog, Alah, isus, marija, buda, svi došli sa onim.",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "plaži, → Pazi,",
+     "povuku, → povukao",
+     "kralje, → kralju,",
+     "trines → trinaest",
+     "djevojaca, → djevojaka,",
+     "ala, → Alah,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101180651_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101180651_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101180651_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
+   "made_at": 1798827498,
+   "hook": "Zašto Zile ovoliko viče na njih?",
+   "title": "Zile poludeo jer mu smetaju na poslu!",
+   "caption": "Zile totalno izgubio živce kad su počeli da mu se deru na radnom mestu i prave haos! Kako biste vi reagovali u ovoj situaciji?",
+   "layout": "split",
+   "duration": null,
+   "said": "Dolaziš na moje radno mesto ovde, je li majmune, ne. Ubi ga. Ja, druže, šaljem nešto za fakultet, čujem, druže, nekome ruke i dere se. Miram li ti sunce, ti jebe.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Doležiš → Dolaziš",
+     "mjesto → mesto",
+     "majmu, → majmune",
+     "roke → ruke"
     ],
     "rejected": null
    }
