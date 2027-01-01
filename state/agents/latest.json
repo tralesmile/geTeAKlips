@@ -1,18 +1,18 @@
 {
  "orchestrator_plan": {
   "focus": "Keep Mire and Ljatif drama clips flowing on TikTok while restocking critically low queues for YouTube and cartoon accounts.",
-  "why": "Balkan TikTok slots drive strong view numbers, but biciklom_crtaci is empty and yugo_reality needs monitoring after hitting YouTube limits.",
+  "why": "Total weekly views stand at 127,438 across 249 posts with a 65-clip queue, but cartoon and YouTube queues are critically low.",
   "tasks": {
-   "ops": "Verify downloader reliability for Kick and Twitch streams, restock the empty biciklom_crtaci queue, and verify yugo_reality posts properly after the 09:00 YouTube limit reset.",
-   "analyst": "Compare view medians and drop-off rates between Mire and Ljatif drama clips on gta and balkan2 TikTok slots to find top-performing clip lengths.",
-   "creator": "Draft 6 punchy Serbian latinica hooks focused on confrontation and drama for upcoming Mire and Ljatif TikTok clips.",
-   "designer": "Audit hook banners and subtitle styling on queued Mire and Ljatif clips to confirm text is readable and does not cover streamer reactions."
+   "ops": "Monitor pipeline queues and verify downloader health for YouTube and cartoon source streams.",
+   "analyst": "Review 7-day account performance and measure engagement drops on low-queue channels.",
+   "creator": "Draft Serbian hook scripts for incoming Ljatif and Mire TikTok clips and cartoon shorts.",
+   "designer": "Audit visual formatting and check subtitle placement on new cartoon and YouTube clips."
   },
-  "summary": "We are restocking low clip queues, monitoring YouTube upload limits, and preparing fresh Mire and Ljatif drama clips for TikTok.",
-  "date": "2026-12-31",
+  "summary": "127k views in 7 days; keeping TikTok drama flowing while restocking empty YouTube and cartoon queues.",
+  "date": "2027-01-01",
   "agent": "orchestrator",
   "job": "plan",
-  "at": 1798704859,
+  "at": 1798791031,
   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
   "new_proposals": 0
  },
