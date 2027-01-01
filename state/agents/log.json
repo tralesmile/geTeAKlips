@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797934798,
-  "agent": "worker",
-  "kind": "start",
-  "text": "apply: Apply what the owner approved."
- },
- {
   "at": 1797934805,
   "agent": "worker",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "127k views in 7 days; keeping TikTok drama flowing while restocking empty YouTube and cartoon queues."
+ },
+ {
+  "at": 1798794553,
+  "agent": "ops",
+  "kind": "start",
+  "text": "check: Monitor pipeline queues and verify downloader health for YouTube and cartoon source streams."
  }
 ]

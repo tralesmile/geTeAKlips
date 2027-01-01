@@ -1,11 +1,11 @@
 {
- "made_at": 1798790928,
- "made_local": "2027-01-01 09:08",
+ "made_at": 1798794552,
+ "made_local": "2027-01-01 10:09",
  "totals": {
   "views_7d": 127438,
   "posts_7d": 249,
   "posts_24h": 38,
-  "queue": 65
+  "queue": 62
  },
  "accounts_7d": {
   "gta/tiktok": {
@@ -361,15 +361,15 @@
  "errors_24h": {},
  "queue_by_streamer": {
   "pink": 18,
+  "zile": 4,
+  "bakaprase": 8,
   "kaicenat": 4,
-  "dom": 8,
-  "zile": 5,
-  "bakaprase": 13,
-  "reality": 5,
-  "mireoriginal": 4,
+  "mireoriginal": 6,
+  "reality": 4,
   "crtaci": 3,
   "ljatif": 1,
   "tutz": 4,
+  "dom": 10,
   "delic": 0,
   "genije": 0,
   "lux27": 0,
@@ -398,7 +398,7 @@
     "genije",
     "lux27"
    ],
-   "waiting_clips": 10
+   "waiting_clips": 11
   },
   "balkan2": {
    "kind": "clips",
@@ -420,7 +420,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 10
+   "waiting_clips": 11
   },
   "carczarr_baka": {
    "kind": "clips",
@@ -436,7 +436,7 @@
    "streamers": [
     "bakaprase"
    ],
-   "waiting_clips": 13
+   "waiting_clips": 8
   },
   "yugomemi_baka": {
    "kind": "clips",
@@ -454,7 +454,7 @@
    "streamers": [
     "bakaprase"
    ],
-   "waiting_clips": 13
+   "waiting_clips": 8
   },
   "kai": {
    "kind": "clips",
@@ -496,7 +496,7 @@
     "stale",
     "galaksy"
    ],
-   "waiting_clips": 14
+   "waiting_clips": 15
   },
   "tips": {
    "kind": "memes",
@@ -632,7 +632,7 @@
    "streamers": [
     "reality"
    ],
-   "waiting_clips": 5
+   "waiting_clips": 4
   },
   "pink": {
    "kind": "clips",
@@ -653,7 +653,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 28
+   "waiting_clips": 29
   },
   "maligangster": {
    "kind": "clips",
@@ -701,7 +701,7 @@
    "streamers": [
     "dom"
    ],
-   "waiting_clips": 8
+   "waiting_clips": 10
   }
  },
  "tipsterko": {
@@ -858,27 +858,27 @@
  "followers": {
   "carczarr YouTube": {
    "followers": 85,
-   "views_30d": 78,
+   "views_30d": 79,
    "change_7d": 0
   },
   "carczarr TikTok": {
    "followers": 10,
-   "views_30d": 6003,
+   "views_30d": 6051,
    "change_7d": 0
   },
   "carczarr IG": {
-   "followers": 699,
-   "views_30d": 21413,
-   "change_7d": 0
+   "followers": 700,
+   "views_30d": 19954,
+   "change_7d": 1
   },
   "MaloGaze YouTube": {
    "followers": 16,
-   "views_30d": 104756,
+   "views_30d": 107367,
    "change_7d": 2
   },
   "MaloGaze TikTok": {
    "followers": 6,
-   "views_30d": 4392,
+   "views_30d": 4488,
    "change_7d": 1
   },
   "yugomemi IG": {
@@ -888,32 +888,32 @@
   },
   "@marlog2 TikTok": {
    "followers": 48,
-   "views_30d": 30266,
+   "views_30d": 31327,
    "change_7d": 8
   },
   "@tipsterko IG": {
    "followers": 52,
-   "views_30d": 257,
+   "views_30d": 228,
    "change_7d": 0
   },
   "Reality YouTube": {
    "followers": 58,
-   "views_30d": 21386,
+   "views_30d": 24841,
    "change_7d": 16
   },
   "MaliGangster TikTok": {
    "followers": 0,
-   "views_30d": 7414,
+   "views_30d": 7781,
    "change_7d": 0
   },
   "yugoslovenko IG": {
    "followers": 1623,
-   "views_30d": 40111,
+   "views_30d": 38281,
    "change_7d": -2
   },
   "Biciklom YouTube": {
    "followers": 4,
-   "views_30d": 42,
+   "views_30d": 30,
    "change_7d": null
   },
   "Biciklom TikTok": {
