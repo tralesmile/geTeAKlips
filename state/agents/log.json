@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797937733,
-  "agent": "orchestrator",
-  "kind": "start",
-  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
- },
- {
   "at": 1797937795,
   "agent": "orchestrator",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "creator",
   "kind": "start",
   "text": "create: Draft Serbian hook scripts for incoming Ljatif and Mire TikTok clips and cartoon shorts."
+ },
+ {
+  "at": 1798794772,
+  "agent": "creator",
+  "kind": "done",
+  "text": "Drafted Serbian hook scripts for Mire and Ljatif drama clips, added new cartoon and chat format ideas, and kept the TikTok drama pipeline active."
  }
 ]

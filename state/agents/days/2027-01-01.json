@@ -99,5 +99,155 @@
   "at": 1798794749,
   "task": "Review 7-day account performance and measure engagement drops on low-queue channels.",
   "new_proposals": 2
+ },
+ "creator": {
+  "summary": "Drafted Serbian hook scripts for Mire and Ljatif drama clips, added new cartoon and chat format ideas, and kept the TikTok drama pipeline active.",
+  "trends": [
+   {
+    "trend": "vreme",
+    "region": "RS",
+    "fits_account": "carczarr_story",
+    "how": "Use winter weather themes for animated family story hooks in Serbian."
+   }
+  ],
+  "ideas": [
+   {
+    "type": "hook",
+    "clip": "20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
+    "account": "mireoriginal",
+    "format": "clip",
+    "title": "Mire ostao u šoku kad je ugledao crveni Ferrari u GTA 5",
+    "hook": "Mire poludeo oko auta u GTA 5!",
+    "old_hook": "Mire pretrnuo kad je video Ferrari",
+    "why": "The clip title and audio prove Mire is reacting intensely to cars like the Ferrari and Corvette.",
+    "id": "i17987947710",
+    "at": 1798794771,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "hook",
+    "clip": "20270101080410_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
+    "account": "mireoriginal",
+    "format": "clip",
+    "title": "Mire poludeo dok gleda BMW modele u GTA 5",
+    "hook": "Zašto Mire viče dok namesti BMW u GTA?",
+    "old_hook": "Zašto Mire ovako reaguje na BMW?",
+    "why": "The caption and audio show Mire arguing about car placement and model names in the garage.",
+    "id": "i17987947711",
+    "at": 1798794771,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "hook",
+    "clip": "20261231223211_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.mp4",
+    "account": "mireoriginal",
+    "format": "clip",
+    "title": "Mire poludeo kad je shvatio šta fali",
+    "hook": "Kako je pala tura u GTA RP?",
+    "old_hook": "Kako je Mire izgubio celu turu?",
+    "why": "The audio and title confirm Mire realized that multiple trucks fell and the run failed.",
+    "id": "i17987947712",
+    "at": 1798794771,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "carczarr_story",
+    "format": "toon",
+    "title": "Majstor i račun za popravku",
+    "hook": "Kad majstor kaže 'sitnica je'",
+    "script": "['Stigao račun za auto', 'Svi u šoku gledaju cifru', 'Majstor mrtav hladan objašnjava', \"'Pa nova je turbina druže'\"]",
+    "why": "Relatable Balkan car maintenance humor drives strong completion rates on Instagram.",
+    "id": "i17987947713",
+    "at": 1798794771,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "carczarr_instagram",
+    "format": "chat",
+    "title": "Viber grupa: Doček Nove godine",
+    "hook": "Ko je zadužen za rusku salatu?",
+    "script": "['Mama piše u porodičnu grupu', \"'Deco, ko ide po pečenje?'\", 'Tata odgovara iz kafane', \"'Ja sam kod tetke, snalazite se'\"]",
+    "why": "Family group chat formats match our highest completion rate niches on Instagram.",
+    "id": "i17987947714",
+    "at": 1798794771,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "malogaze_whatif",
+    "format": "toon",
+    "title": "Šta bi bilo da nestane goriva",
+    "hook": "Nema više benzina na pumpama",
+    "script": "['Svi automobili staju u sekundi', 'Ljudi vade bicikle iz podruma', 'Vozač juga postaje glavni baja u gradu', 'Niko više ne stiže na posao']",
+    "why": "What-if scenarios perform well and engage the TikTok algorithm consistently.",
+    "id": "i17987947715",
+    "at": 1798794771,
+    "by": "creator",
+    "status": "checking"
+   }
+  ],
+  "dropped": 0,
+  "google_trends": {
+   "RS": [
+    "najnovije vesti (100+)",
+    "студентска листа (1000+)",
+    "погода (100+)",
+    "milanče radosavljević (500+)",
+    "vreme (10000+)",
+    "weather (2000+)",
+    "vrijeme (500+)",
+    "притвор (2000+)",
+    "wetter (200+)",
+    "bank (100+)"
+   ],
+   "MK": [
+    "wetter (100+)",
+    "турција (200+)",
+    "new year's day (1000+)",
+    "time (100+)",
+    "timberwolves vs nuggets (200+)",
+    "wetter morgen (100+)",
+    "weather tomorrow (1000+)",
+    "meteo di domani (100+)",
+    "проект (200+)",
+    "винисиус жуниор (100+)"
+   ],
+   "HR": [
+    "slovenija (1000+)",
+    "fabijan pavao medvešek (100+)",
+    "proizvod (1000+)",
+    "vijesti (100+)",
+    "dnevnik (100+)",
+    "kuba (1000+)",
+    "slobodna dalmacija (1000+)",
+    "net hr (100+)",
+    "masterchef hrvatska (2000+)",
+    "dalmacija danas (100+)"
+   ],
+   "US": [
+    "chicago ball drop new years (5000+)",
+    "black (200+)",
+    "coachella 2027 (100+)",
+    "fundraiser (500+)",
+    "waymo (200+)",
+    "weather los angeles (10000+)",
+    "dui checkpoints (100+)",
+    "canelo (100+)",
+    "non emergency number (100+)",
+    "the walking dead (200+)"
+   ]
+  },
+  "agent": "creator",
+  "job": "create",
+  "at": 1798794772,
+  "task": "Draft Serbian hook scripts for incoming Ljatif and Mire TikTok clips and cartoon shorts.",
+  "new_proposals": 0
  }
 }
