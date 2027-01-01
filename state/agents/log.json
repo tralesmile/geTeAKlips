@@ -2,12 +2,6 @@
  {
   "at": 1798016946,
   "agent": "ops",
-  "kind": "proposal",
-  "text": "1 new proposal(s) for your OK"
- },
- {
-  "at": 1798016946,
-  "agent": "ops",
   "kind": "done",
   "text": "YouTube limit reset confirmed for yugo_reality after 09:00; ready to add free Groq AI fallback."
  },
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "127k views in 7 days with a 62-clip queue; drama clips perform well while cartoon YouTube and Instagram meme slots waste capacity."
+ },
+ {
+  "at": 1798801767,
+  "agent": "reporter",
+  "kind": "start",
+  "text": "monthly: Write last month's report."
  }
 ]
