@@ -123,77 +123,77 @@
   "new_proposals": 0
  },
  "designer": {
-  "summary": "Audited queued clips: Zile's facecam is crowded by stacked text boxes, while Mire's thumbnail lacks a readable hook banner and contrasts poorly with dark foliage.",
+  "summary": "Audited 4 clip visuals: top hook banners are clean but YouTube panel/reality crops leave too much blurred dead space and small subtitles on mobile screens.",
   "reviews": [
    {
     "n": 1,
-    "clip": "20261231003342_00_reality_7724493696967773447_14.mp4",
-    "score": 7,
-    "thumb": "Top white banner is well placed above the face, but secondary subtitle below clutters the chest area.",
-    "better_hook": "Kako je Sanja Grujić ućutkala ceo sto?"
+    "clip": "20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
+    "score": 8,
+    "thumb": "Facecam is well positioned, but the gameplay half is dim; boost exposure on the car area so the red Ferrari immediately pops.",
+    "better_hook": "Mire u neverici kad je ugledao Ferrari u garazi!"
    },
    {
     "n": 2,
-    "clip": "20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
-    "score": 4,
-    "thumb": "No hook banner visible at top; yellow text blends into dark leaves and streamer reaction is completely missing.",
-    "better_hook": "Mire otkrio zašto više neće da ćuti"
+    "clip": "20270101073656_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+    "score": 7,
+    "thumb": "The browser text in the lower half is too tiny to read on phone screens; crop tightly onto the screen text and Dom's face.",
+    "better_hook": "Chat baited Dom into the oldest trap ever"
    },
    {
     "n": 3,
-    "clip": "20261230222052_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
+    "clip": "20270101073242_00_kaicenat_clip2693922478_33.mp4",
     "score": 6,
-    "thumb": "Slot machine graphics dominate while Baka's facecam is tiny in the corner; needs a clear top hook box.",
-    "better_hook": "Baka Prase odbio da joj plati stan?"
+    "thumb": "Top black banner is too small and thin for YouTube Shorts feed, and wide panel video leaves excessive blurred green borders; increase banner font size and punch zoom into Kai and Anthony.",
+    "better_hook": "Anthony Mackie humbled Kai Cenat on live camera"
    },
    {
     "n": 4,
-    "clip": "20261230220804_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
-    "score": 5,
-    "thumb": "Two stacked banners cover Zile's chin, neck, and mic; remove the black summary box so the streamer reaction stays open.",
-    "better_hook": "Zile shvatio ko mu je upao u bazu"
+    "clip": "20261231203204_00_reality_7725549974343257350_9.mp4",
+    "score": 7,
+    "thumb": "White text box is legible, but center video box is small with washed out contrast; sharpen and crop closer to the standing interaction.",
+    "better_hook": "Skandal u Eliti: Djukicev otac javno ponizio Lauru!"
    }
   ],
   "style_rules": [
-   "Keep only one top hook banner per clip; secondary explanatory boxes crowd streamer facecams.",
-   "Subtitle text over dark GTA foliage requires a solid or semi-transparent backplate for legibility.",
-   "Framing questions with specific conflict ('Kako je...', 'Zašto...') beats generic statements."
+   "Balkan drama hooks perform best when calling out specific names and conflict keywords (Ljatif u soku, Djukicev otac odbio).",
+   "Horizontal panel clips must zoom in on key faces to prevent tiny figures and blurred dead space on 9:16 mobile feeds.",
+   "Subtitles must sit at least 15% above screen bottom so platform UI buttons (like, share, sound title) do not cover words."
   ],
   "looked_at": [
    {
     "n": 1,
-    "clip": "20261231003342_00_reality_7724493696967773447_14.mp4",
-    "streamer": "reality",
-    "hook": "Kad Sanja Grujić probija sve prepreke",
-    "caption": "Sanja je uspela da pređe najteži izazov, šta vi mislite da je sledeće?"
+    "clip": "20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
+    "streamer": "mireoriginal",
+    "hook": "Mire pretrnuo kad je video Ferrari",
+    "caption": "Mire nije mogao da veruje šta vidi u GTA 5 kad se pojavio crveni Ferrari. Šta vi mislite o automobilu?"
    },
    {
     "n": 2,
-    "clip": "20261230225858_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_15061.mp4",
-    "streamer": "mireoriginal",
-    "hook": "Mire napokon otvorio dušu",
-    "caption": "Mire nije više mogao da ćuti dok ga optužuju pa je svima odbrusio na streamu. Šta vi mislite?"
+    "clip": "20270101073656_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
+    "streamer": "dom",
+    "hook": "Did Dom really get got by this",
+    "caption": "Dom asks about bank accounts and gets hit with a legendary CD joke on stream. Who saw that coming?"
    },
    {
     "n": 3,
-    "clip": "20261230222052_04_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-    "streamer": "bakaprase",
-    "hook": "Baka Prase o ženi koja traži pare",
-    "caption": "Baka Prase priča o ženi koja je tražila pomoć za renoviranje kuće i zašto ne može svima da da novac. Šta bi ti uradio?"
+    "clip": "20270101073242_00_kaicenat_clip2693922478_33.mp4",
+    "streamer": "kaicenat",
+    "hook": "Anthony Mackie called Kai a bad actor",
+    "caption": "Anthony Mackie tells Kai Cenat that he is a bad actor during their hilarious interaction. Do you agree with him?"
    },
    {
     "n": 4,
-    "clip": "20261230220804_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_23503.mp4",
-    "streamer": "zile",
-    "hook": "Zašto je Zile odjednom paničio",
-    "caption": "Zile u potpunom šoku shvata da kola oko njih ne pripadaju njegovoj ekipi! Kakva panika usred gejma!"
+    "clip": "20261231203204_00_reality_7725549974343257350_9.mp4",
+    "streamer": "reality",
+    "hook": "Đukićev otac odbio rukovanje sa Laurom",
+    "caption": "Tokom susreta u rijalitiju, Đukićev otac je odlučio da ne pruži ruku Lauri. Da li opravdavate ovakav njegov postupak?"
    }
   ],
   "agent": "designer",
   "job": "design",
-  "at": 1798708547,
-  "task": "Audit hook banners and subtitle styling on queued Mire and Ljatif clips to confirm text is readable and does not cover streamer reactions.",
-  "new_proposals": 1
+  "at": 1798794987,
+  "task": "Audit visual formatting and check subtitle placement on new cartoon and YouTube clips.",
+  "new_proposals": 0
  },
  "orchestrator_brief": {
   "headline": "Ljatif leads TikTok drama with 1,042 average views, while cartoon and reality queues run critically low.",

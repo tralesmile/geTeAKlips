@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798013333,
-  "agent": "reporter",
-  "kind": "start",
-  "text": "snapshot: Save today's numbers and send alerts."
- },
- {
   "at": 1798013361,
   "agent": "reporter",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "designer",
   "kind": "start",
   "text": "design: Audit visual formatting and check subtitle placement on new cartoon and YouTube clips."
+ },
+ {
+  "at": 1798794987,
+  "agent": "designer",
+  "kind": "done",
+  "text": "Audited 4 clip visuals: top hook banners are clean but YouTube panel/reality crops leave too much blurred dead space and small subtitles on mobile screens."
  }
 ]
