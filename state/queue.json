@@ -1,5 +1,5 @@
 {
- "updated": 1798828101,
+ "updated": 1798829426,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1651,6 +1651,35 @@
      "mjesto → mesto",
      "majmu, → majmune",
      "roke → ruke"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101183023_r_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
+   "streamer": "zile",
+   "thumb": null,
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101183023_r_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
+   "made_at": 1798828225,
+   "hook": "Zile poludeo zbog datuma vajpa",
+   "title": "Zile pobesneo tokom rasprave o Rust vajpu",
+   "caption": "Zile se posvađao sa saigračima oko datuma novog vajpa u Rustu i potpuno poludeo. Kad vi krećete novi vajp?",
+   "layout": "split",
+   "duration": null,
+   "said": "Pa, znači si ti da ću vajpovati kući i igrati Vajp, Buraz. Kako 31. vajp šta pričaš ti? Jesi ti, dečko, retardiran, ja kažem u subotu. Ne, ti, mi pričamo za Rust, izvini, želim, mi pričamo za Rustov game. Kako si utripovao, sam si rekao da je vajp, Buraz tamo nekog posle. Sve nam je otišlo.",
+   "check": {
+    "ai": true,
+    "fixed": 11,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "bledjeti → vajpovati",
+     "Vibe, → Vajp",
+     "Vibe → vajp",
+     "Esi → Jesi",
+     "rasti, → Rust",
+     "zvini, → izvini"
     ],
     "rejected": null
    }
