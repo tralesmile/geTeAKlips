@@ -1,5 +1,5 @@
 {
- "updated": 1798829426,
+ "updated": 1798830636,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1242,36 +1242,6 @@
      "neni, → Meni",
      "kut → kod",
      "iskorišen, → iskorišten"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20270101131656_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101131656_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_2016.mp4",
-   "made_at": 1798810211,
-   "hook": "Baka Prase poludeo od sreće",
-   "title": "Baka Prase poludeo u uživo prenosu",
-   "caption": "Baka Prase je poludeo od sreće u lajvu. Koliko je jako ovo bilo?!",
-   "layout": "split",
-   "duration": null,
-   "said": "Bravo, jebote. Kako zakuca zmaja. Bravo. Hvala kurcu, jebote. Kako je krenalo, mislio sam da, brate, teška kurčina, vreća. Ne damo se.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption"
-    ],
-    "examples": [
-     "Fala → Hvala",
-     "misli → mislio",
-     "će → sam",
-     "bude, → da",
-     "vred. → vreća"
     ],
     "rejected": null
    }
