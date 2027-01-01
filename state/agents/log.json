@@ -1,11 +1,5 @@
 [
  {
-  "at": 1797934143,
-  "agent": "designer",
-  "kind": "start",
-  "text": "design: Review screen text overlay and hook placement on upcoming GTA TikTok clips."
- },
- {
   "at": 1797934258,
   "agent": "designer",
   "kind": "proposal",
@@ -1798,5 +1792,11 @@
   "agent": "reporter",
   "kind": "done",
   "text": "saved today's numbers: 13 accounts, 2,643 followers in total, queue 62; 0 alert(s) sent"
+ },
+ {
+  "at": 1798790968,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
  }
 ]
