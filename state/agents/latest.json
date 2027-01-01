@@ -89,15 +89,13 @@
   "new_proposals": 2
  },
  "worker": {
-  "summary": "handed to Claude 1: Downloader health‑check job · 0 waiting for your OK",
+  "summary": "nothing new approved · 2 waiting for your OK",
   "applied": [],
-  "handed_to_claude": [
-   "Downloader health‑check job"
-  ],
+  "handed_to_claude": [],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798714421,
+  "at": 1798798210,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

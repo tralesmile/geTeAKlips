@@ -3,12 +3,6 @@
   "at": 1798013462,
   "agent": "orchestrator",
   "kind": "handoff",
-  "text": "→ analyst: Compare Mire versus Ljatif clip performance on gta/tiktok and balkan2/tiktok to highlight our top-performing hooks."
- },
- {
-  "at": 1798013462,
-  "agent": "orchestrator",
-  "kind": "handoff",
   "text": "→ researcher: Find recent high-drama moments and trending topics from ex-YU streamer live feeds to add to the clip pipeline."
  },
  {
@@ -1798,5 +1792,11 @@
   "agent": "worker",
   "kind": "start",
   "text": "apply: Apply what the owner approved."
+ },
+ {
+  "at": 1798798210,
+  "agent": "worker",
+  "kind": "done",
+  "text": "nothing new approved · 2 waiting for your OK"
  }
 ]
