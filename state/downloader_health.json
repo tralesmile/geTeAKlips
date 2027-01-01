@@ -1,0 +1,15 @@
+{
+ "at": 1798828520,
+ "sites": {
+  "youtube": {
+   "ok": true,
+   "streamer": "kaicenat",
+   "error": ""
+  },
+  "kick": {
+   "ok": true,
+   "streamer": "dom",
+   "error": ""
+  }
+ }
+}
