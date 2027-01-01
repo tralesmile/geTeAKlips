@@ -1,5 +1,5 @@
 {
- "updated": 1798830636,
+ "updated": 1798834348,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -133,30 +133,6 @@
      "očekio → očekivao",
      "Ete, → Eto",
      "Bukvalo. → Bukvalno"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230161243_1_pink_videoplayback_1379.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230161243_1_pink_videoplayback_1379.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230161243_1_pink_videoplayback_1379.mp4",
-   "made_at": 1798647368,
-   "hook": "Karleuša kad nekome treba da ulepša dan",
-   "title": "Plastična jabuka",
-   "caption": "Karleuša nema filter kad ocenjuje takmičare 🍏 Da li je bila previše surova ili je u pravu?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Pa makar i falš, da bi neko obratio pažnju u šou biznisu na tebe. Lepa, mlada, lepo pevaš, ali kao jedna lepa, plastična jabuka koja sem tog prvog izgleda, tako da kažem, nema ni miris, ni ukus. Od sada bit ću rigorozno...",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "šov → šou"
     ],
     "rejected": null
    }
@@ -1555,21 +1531,6 @@
    }
   },
   {
-   "name": "20270101174851_00_reality_7725469906233462017_38.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101174851_00_reality_7725469906233462017_38.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101174851_00_reality_7725469906233462017_38.mp4",
-   "made_at": 1798825731,
-   "hook": "I Bog bi zaplakao na ovo",
-   "title": "\"I Bog bi zaplakao\": Milanova reakcija u Eliti",
-   "caption": "Milan je ostao zatečen dešavanjima za stolom i poslao snažnu poruku svima. Šta vi mislite o ovakvim situacijama?",
-   "layout": "reality",
-   "duration": 38,
-   "said": null,
-   "check": null
-  },
-  {
    "name": "20270101180651_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101180651_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.jpg",
@@ -1621,35 +1582,6 @@
      "mjesto → mesto",
      "majmu, → majmune",
      "roke → ruke"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20270101183023_r_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
-   "streamer": "zile",
-   "thumb": null,
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101183023_r_zile_01a2bd15-db80-7228-a63b-d38b0eed0eac_34880.mp4",
-   "made_at": 1798828225,
-   "hook": "Zile poludeo zbog datuma vajpa",
-   "title": "Zile pobesneo tokom rasprave o Rust vajpu",
-   "caption": "Zile se posvađao sa saigračima oko datuma novog vajpa u Rustu i potpuno poludeo. Kad vi krećete novi vajp?",
-   "layout": "split",
-   "duration": null,
-   "said": "Pa, znači si ti da ću vajpovati kući i igrati Vajp, Buraz. Kako 31. vajp šta pričaš ti? Jesi ti, dečko, retardiran, ja kažem u subotu. Ne, ti, mi pričamo za Rust, izvini, želim, mi pričamo za Rustov game. Kako si utripovao, sam si rekao da je vajp, Buraz tamo nekog posle. Sve nam je otišlo.",
-   "check": {
-    "ai": true,
-    "fixed": 11,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "bledjeti → vajpovati",
-     "Vibe, → Vajp",
-     "Vibe → vajp",
-     "Esi → Jesi",
-     "rasti, → Rust",
-     "zvini, → izvini"
     ],
     "rejected": null
    }
