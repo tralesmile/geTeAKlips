@@ -364,8 +364,13 @@ def queue():
     print(f"[komentar] {len(todo)} clips need a commentator version ({', '.join(sorted(want))})")
     WORK.mkdir(parents=True, exist_ok=True)
     made = 0
+    start = time.time()
+    save = lambda: log_path.write_text(json.dumps(done, ensure_ascii=False, indent=1))  # noqa: E731
     for n in todo:
         if made >= int(os.environ.get("COUNT", "3")):
+            break
+        if time.time() - start > 60 * 60:     # 1 Jan: stop before the 80-min step limit, the next run goes on
+            print("[komentar] 60 min used, the rest waits for the next run")
             break
         for f in (n, n[:-4] + ".json"):
             run(["gh", "release", "download", "queue", "-R", REPO, "-p", f, "-D", WORK, "--clobber"], check=False)
@@ -381,10 +386,12 @@ def queue():
         except Exception as e:
             print(f"[komentar] {n}: failed: {e}")
             done[n] = {"failed": str(e)[:200], "at": int(time.time())}
+            save()
             continue
         f = int(c.get("checks", {}).get("funny") or 0)
         done[n] = {"funny": f, "serbian": c.get("checks", {}).get("serbian"), "top": c.get("top"),
                    "lines": [l["text"] for l in c.get("lines", [])], "at": int(time.time())}
+        save()                  # saved after every clip, so a cut-off run never redoes the same clips
         if f < 6:
             print(f"[komentar] {n}: not funny enough ({f}/10), no Instagram version")
             continue

@@ -756,3 +756,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
 - 31 Dec: cartoon dubs (crtaci) stay in the queue up to 30 days (`cartoon_dubs.max_age_hours`, 720) instead of the
   36 h stale rule for stream clips; 3 finished dubs had been thrown away, leaving Biciklom with 0.
 - 1 Jan 2027: downloader health check (approved proposal ops7081454400): the twice-daily health run now tests Kick/Twitch/YouTube listing and warns on the phone if a site stops working (`clipper/downloadcheck.py`).
+- 1 Jan: commentator (komentar) stops after 60 min and saves its log after every clip; a run with many new Pink
+  clips had hit the 80-min limit and lost its log, so it would have redone the same clips.
