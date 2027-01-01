@@ -982,5 +982,62 @@
    "note": "Reduces text clutter over facecams on streamer clips like Zile."
   },
   "done_at": 1798714218
+ },
+ {
+  "id": "ana7947494360",
+  "at": 1798794749,
+  "by": "analyst",
+  "kind": "settings",
+  "title": "Pause biciklom_crtaci YouTube slot",
+  "why": "5 posts generated only 37 views total (median 4 views) with only 3 clips left in queue.",
+  "patch": {
+   "profiles": {
+    "biciklom_crtaci": {
+     "times": [
+      "17:07"
+     ],
+     "platforms": [
+      "youtube"
+     ],
+     "paused": true
+    }
+   }
+  },
+  "measure": {
+   "metric": "none",
+   "on": [
+    "biciklom_crtaci"
+   ]
+  },
+  "status": "checking"
+ },
+ {
+  "id": "ana7947494371",
+  "at": 1798794749,
+  "by": "analyst",
+  "kind": "settings",
+  "title": "Reduce yugomemi_baka IG slots from 4 to 2",
+  "why": "Account median is 2 views across 25 posts and posting at 14:07 and 20:07 hits our lowest-performing hours (avg 144 and 53).",
+  "patch": {
+   "profiles": {
+    "yugomemi_baka": {
+     "times": [
+      "17:07",
+      "22:07"
+     ],
+     "platforms": [
+      "instagram"
+     ],
+     "paused": false
+    }
+   }
+  },
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "yugomemi_baka"
+   ]
+  },
+  "status": "checking"
  }
 ]

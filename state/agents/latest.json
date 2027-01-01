@@ -28,51 +28,64 @@
   "new_proposals": 0
  },
  "analyst": {
-  "summary": "Ljatif outperforms Mire on TikTok (1,042 vs 783 avg views), but retention and duration data are currently missing from metrics.",
+  "summary": "Total views reached 127k over 7 days, led by Balkan TikTok drama and Kai YouTube, but Biciklom YouTube and Yugomemi IG are posting to near-zero views.",
   "wins": [
-   "Ljatif drove balkan2 TikTok's top post (1,279 views) and averages 1,042 views across 7 TikTok clips",
-   "GTA TikTok slot maintains solid traction with 615 median views and 30,095 total views across 28 posts"
+   "gta/tiktok produced 34,160 views with 620 median; Ljatif clips hit up to 8,345 views.",
+   "yugo_reality/youtube pulled 19,769 views and added 16 subscribers (best clip hit 9,598 views).",
+   "maligangster/tiktok delivered the week's biggest hit at 11,394 views.",
+   "kai/youtube stays reliable with 16,104 views and a 1,213 median across 14 posts."
   ],
   "losses": [
-   "Mire lags behind Ljatif on TikTok averaging 783 views across 6 posts",
-   "Balkan2 TikTok slot median is 442 views, dragged down by low-performing afternoon slots like 14:07 (144 avg views)"
+   "biciklom_crtaci/youtube is dead: 5 posts earned only 37 views total (median 4).",
+   "yugomemi_baka/instagram posts 4 times daily for a median of only 2 views (25 posts, 2,004 views total).",
+   "Low queue accounts (kai and yugo_reality at 4 waiting clips) risk running dry in under 48 hours."
   ],
   "audience": [
    {
     "account": "gta/tiktok",
-    "who": "Balkan youth (SR/BiH/HR) into GTA RP, gaming drama, and streamer beefs",
-    "they_like": "High-energy arguments, Zile singing/comedy, Ljatif money disputes",
-    "avoid": "Slow narrative buildups and quiet talking clips"
+    "who": "Balkan teens and young adults into Kick/Twitch streamers",
+    "they_like": "Ljatif, Marko Dzepko and Delic conflict/shouting clips",
+    "avoid": "Generic quiet gameplay without drama"
    },
    {
-    "account": "balkan2/tiktok",
-    "who": "Balkan TikTok viewers looking for quick streamer drama highlights",
-    "they_like": "Ljatif neighbor disputes and direct confrontations",
-    "avoid": "Unfocused multi-person GTA RP chatter without a clear hook"
+    "account": "yugo_reality/youtube",
+    "who": "Ex-YU diaspora and regional reality TV followers",
+    "they_like": "Singing, nostalgic music references, and Zadruga controversies",
+    "avoid": "Short out-of-context clips without emotional hooks"
+   },
+   {
+    "account": "kai/youtube",
+    "who": "Global Gen-Z English-speaking Shorts viewers",
+    "they_like": "Kai caught off guard, loud reactions, stream crashes",
+    "avoid": "Slow intro setups longer than 2 seconds"
    }
   ],
   "best_hours": [
-   "13:00 (avg 995 views across 14 posts) - midday peak for Balkan TikTok browsing",
-   "19:00 (avg 958 views across 21 posts) - prime evening leisure time in Balkans",
-   "18:00 (avg 694 views across 23 posts) - early evening traffic after school/work",
-   "Avoid 14:00 (avg 144 views across 14 posts) - consistent dead zone across channels"
+   "12:00: 7 posts, avg 1,357 views; Kai YouTube slot captures early peak audience",
+   "13:00: 14 posts, avg 998 views; strong midday lunch break engagement on TikTok",
+   "18:00: 24 posts, avg 668 views; prime after-school and work commuting window"
   ],
   "findings": [
    {
-    "finding": "Ljatif delivers ~33% higher average views than Mire on TikTok",
-    "evidence": "ljatif/tiktok has 7 posts averaging 1,042 views; mireoriginal/tiktok has 6 posts averaging 783 views",
-    "action": "Prioritize Ljatif dispute moments when selecting drama clips for gta and balkan2"
+    "finding": "Biciklom YouTube has collapsed into zero reach with low queue.",
+    "evidence": "5 posts got 37 views combined (median 4 views), while queue sits at only 3 clips.",
+    "action": "Pause the biciklom_crtaci YouTube slot to stop wasting rendering and posting capacity."
    },
    {
-    "finding": "Clip duration and drop-off data are not tracked in the analytics digest",
-    "evidence": "Digest provides total views, averages, and account medians, but per-clip duration and retention rates are missing",
-    "action": "Add duration logging to clip stats so optimal video length can be measured accurately"
+    "finding": "Kai YouTube engagement remains high despite critical queue level.",
+    "evidence": "14 posts generated 16,104 views (median 1,213), but queue holds only 4 waiting clips (2 days of buffer).",
+    "action": "Maintain posting cadence while restocking downloads immediately."
+   },
+   {
+    "finding": "Yugomemi IG posts during dead hours and delivers almost no reach.",
+    "evidence": "20:00 is our worst hour (avg 53 views) and 14:00 is second-worst (avg 144); yugomemi_baka posts at both and has a median of 2 views across 25 posts.",
+    "action": "Cut yugomemi_baka from 4 posts to 2 posts daily, dropping the 14:07 and 20:07 slots."
    }
   ],
   "agent": "analyst",
   "job": "analyze",
-  "at": 1798708211,
-  "task": "Compare view medians and drop-off rates between Mire and Ljatif drama clips on gta and balkan2 TikTok slots to find top-performing clip lengths.",
+  "at": 1798794749,
+  "task": "Review 7-day account performance and measure engagement drops on low-queue channels.",
   "new_proposals": 2
  },
  "worker": {
