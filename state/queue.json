@@ -1,5 +1,5 @@
 {
- "updated": 1798820044,
+ "updated": 1798825098,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -186,32 +186,6 @@
      "bi → bih",
      "uvete → uhvatite",
      "moj → mom"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230162241_3_pink_videoplayback_1768.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230162241_3_pink_videoplayback_1768.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230162241_3_pink_videoplayback_1768.mp4",
-   "made_at": 1798647827,
-   "hook": "Profesori kad vide da popuštaš sa ocenama",
-   "title": "Dve vaspitne",
-   "caption": "Dve vaspitne i odmah ide pevanje kako treba 💀 Kako vi rešavate iznenadni pad motivacije?",
-   "layout": "split",
-   "duration": null,
-   "said": "Nije pomoć to što vi mislite. Ispljuni kandidata, opleti ga i ja ili sam mu pomogao. Bože, začuvaj. Trgni ga i šamaraj ga ako treba. Trgni se, budalo, trgni se. Čega da se trgne, pevački je bila odlična. niko neće biti vesna.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Ispljuji → Ispljuni",
-     "li → ili",
-     "palabra, → budalo"
     ],
     "rejected": null
    }
@@ -1037,34 +1011,6 @@
    }
   },
   {
-   "name": "20270101080410_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101080410_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101080410_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
-   "made_at": 1798790752,
-   "hook": "Zašto Mire ovako reaguje na BMW?",
-   "title": "Mire poludeo dok gleda BMW modele u GTA 5",
-   "caption": "Mire gubi živce i viče dok objašnjava koji je BMW najbolji u garaži. Koji auto vi birate?",
-   "layout": "wide",
-   "duration": null,
-   "said": "stavim, da stavim ovog, pored, umesto x6 ks-ica, x6 ks-icu stavio ovde. Nije, blinda, ne pucaj. Stavio x6 ks-icu, desno bio. Gledaj kako ide kod mene, e39, e60, f90.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "umjesto → umesto",
-     "-ica, → ks-ica",
-     "-icu → ks-icu",
-     "-icu, → ks-icu",
-     "desena → desno"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.jpg",
@@ -1448,6 +1394,224 @@
     "dropped": 0,
     "texts_fixed": [],
     "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101163530_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101163530_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101163530_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
+   "made_at": 1798821605,
+   "hook": "Zašto je Zile ovde izgubio živce?",
+   "title": "Zile totalno poludio nakon haosa na streamu",
+   "caption": "Zile totalno poludeo i izgorio od živaca usred haosa na streamu! Koja reakcija, brat nije mogao verovati šta ga je snašlo. #zile #balkan #smijesno",
+   "layout": "split",
+   "duration": null,
+   "said": "Kakav tajming? Kakav tajming? Išta. Tamo. Tamo mi je došlo.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 3,
+    "texts_fixed": [
+     "hook",
+     "caption"
+    ],
+    "examples": [
+     "Lijšta. → Išta"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101163530_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101163530_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101163530_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
+   "made_at": 1798822075,
+   "hook": "Zile zaboravio ko je glavni ovde",
+   "title": "Zile preuzeo kontrolu i napravio totalni haos",
+   "caption": "Zile svima pokazao ko je gazda i kako se drži red na streamu! Nema tu igranja sa njim. #zile #balkan #gaming",
+   "layout": "irl",
+   "duration": null,
+   "said": "mirni bre. mirni bre, slušaj ga. Koga zove? Slušaj, sad si kod mene, na moje područje, kod mene na poslu, ja ovde dirigujem. Jesi čuo bili mezi? Mrš odavde i da...",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 2,
+    "texts_fixed": [
+     "hook"
+    ],
+    "examples": [
+     "vić. → bre",
+     "vić, → bre",
+     "Čegu → Koga",
+     "bil → bili"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101165615_00_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101165615_00_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101165615_00_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.mp4",
+   "made_at": 1798823111,
+   "hook": "Tutz poludeo usred partije",
+   "title": "Tutz izgubio živce zbog lika sa 1 HP",
+   "caption": "Tutz je totalno poludeo kad je protivnik preživeo sa 1 HP čak sedam puta zaredom. Da li se i vama ovo dešava u gejmu?",
+   "layout": "split",
+   "duration": null,
+   "said": "ne mogu da verujem šta se dešava, brate. Lik je sedmi puta pobegao sa HP -om u ovom gejmu. Šta se dešava, jebote, s igricom? Šta, ništa u brate. Lik mi leti po mapi, brate. Vrti u krug.",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 1,
+    "texts_fixed": [
+     "title",
+     "caption"
+    ],
+    "examples": [
+     "sedavnje → sedmi",
+     "pobego → pobegao",
+     "1HP → HP",
+     "igritom? → igricom",
+     "ni → ništa"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101165615_01_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.mp4",
+   "streamer": "tutz",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101165615_01_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101165615_01_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.mp4",
+   "made_at": 1798823317,
+   "hook": "Tutz ne veruje šta mu rade",
+   "title": "Tutz ne može da veruje da lik ne umire",
+   "caption": "Tutz ne može da veruje da lik već 11 minuta šeta sa 1 HP-om i ne planira da crkne. Da li je ovo čist skill ili teška sreća?",
+   "layout": "split",
+   "duration": null,
+   "said": "Što me nerviraju ovakve gejmovi, vrate, koji kurac je ova, Lik, jedan HP ima 11 minute, ima jedan HP i neće.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101171456_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101171456_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101171456_00_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "made_at": 1798823901,
+   "hook": "Šta Marko Jack radi u Bakinom krevetu",
+   "title": "Baka Prase u šoku zbog Marka Jacka",
+   "caption": "Baka Prase se probudio i zatekao Marka Jacka u svom krevetu nakon celog haosa. Šta biste vi uradili na njegovom mestu?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Ja se budim. Ja, ja to jedno čekam. Ja se budim i vidim Marka Jacka u svom krevetu.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook",
+     "title",
+     "caption",
+     "comment"
+    ],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101171456_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101171456_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101171456_01_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "made_at": 1798824304,
+   "hook": "Baka Prase otkrio šta radi Marko Džek",
+   "title": "Baka Prase o buđenju sa Markom Džekom",
+   "caption": "Baka Prase priča kako ga je Marko Džek probudio u krevetu samo dan nakon drame. Da li ste očekivali ovakvo buđenje?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Zamislite to, buđenje, buraz. brate, juče mi lik prozivao, juče mi jebo majku. Danas me budi buraz u krevet. A, brate, pa baš slatko, šta, pa vi se volite, vas vojica se volite. Ja otvaram oči joj kao, e, bako, ajde, ustani i skače lik na mene.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "bra, → brate",
+     "kremet. → krevet",
+     "zvojice → vojica",
+     "ustoj → ustani"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101171456_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101171456_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101171456_02_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "made_at": 1798824711,
+   "hook": "Zašto proveravaju Baku Praseta na granici",
+   "title": "Baka Prase zadržan na granici",
+   "caption": "Baka Prase otkrio detalje drame na granici i zašto su čekali više od sat vremena. Da li je ovo preterano?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Stani po strani. Evo kunem. Sat vremena sam bio na hrvatskoj granici. Sat vremena. Stali smo na hrvatskoj granici i čekali. Ja pitam šta. Kaže, brate, naređenje od Ozgo rade proveru na tebi. Brate, je omogućavam sam ja tolika glavuđa da ja kad dođem...",
+   "check": {
+    "ai": true,
+    "fixed": 5,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "kuneanse. → kunem",
+     "pitan → pitam",
+     "što. → šta.",
+     "Burac, → Brate,",
+     "omoguća → omogućavam"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270101171456_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101171456_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101171456_03_bakaprase_01a2aa51-3f08-7f4c-ae75-0b072b6d9831_0.mp4",
+   "made_at": 1798824875,
+   "hook": "Baku Praseta opkolilo devet policajaca u civilu",
+   "title": "Baku Praseta presreli policajci u civilu",
+   "caption": "Baka Prase prepričava scenu kada ga je u civilu presrelo devet policajaca. Da li biste se uplašili?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Zatim ja izlazim iz kola, vidim još jedan auto stigao. Kad ono, stiže još dva automobila, izlazi osam ili devet policajaca. U civilu svi ovako, ono sa značkom, to je bilo letos inače. I Buraz, ja rekao, ja kažem, ovo nije slučajno, jel da? Kaže, nije, nije, kaže...",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [
+     "stigo. → stigao",
+     "značko, → značkom"
+    ],
     "rejected": null
    }
   }

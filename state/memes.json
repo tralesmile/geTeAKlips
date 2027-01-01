@@ -3582,5 +3582,44 @@
   "posted_at": 1798816953,
   "request_id": "e719ea32bcdc4f9fb0ecc932d91dd4f5",
   "direct": null
+ },
+ {
+  "format": "chat",
+  "topic": "Ćale odbija navigaciju na putovanju",
+  "label": "PORODIČNI PUT",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Skreni desno ovde, navigacija kaže da je tu isključenje za auto-put."
+   },
+   {
+    "from": "Ćale",
+    "text": "Ma kakva navigacija, znam ja ovaj put napamet još od osamdeset devete."
+   },
+   {
+    "from": "Ja",
+    "text": "Tata, vozimo po nekom makadamu i njivi već pet kilometara."
+   },
+   {
+    "from": "Ćale",
+    "text": "To je nova prečica, sad ćemo izaći pravo na benzinsku pumpu."
+   },
+   {
+    "from": "Mama",
+    "text": "Upravo smo prošli pored dve krave i zaglavljenog traktora."
+   }
+  ],
+  "jokes": [],
+  "caption": "Svaki put kad ćale preuzme volan i odluči da je pametniji od satelita. 🚗💨 Koliko puta ste završili u kukuruzu zbog njegove 'sigurne prečice'? 😂👇",
+  "comment": "Da li i tvoj ćale više veruje svom sećanju iz 1998. nego Google Maps-u? 🚗 Prati @yugoslovenko!",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798824213,
+  "request_id": "67c5ac4f782e4b2cba301a44a61ccf66",
+  "direct": null
  }
 ]
