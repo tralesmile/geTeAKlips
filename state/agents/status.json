@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 28,
-   "state": "working",
+   "runs": 29,
+   "state": "done",
    "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
    "job": "brief",
    "started_at": 1798888129,
-   "finished_at": 1798877474,
-   "last_ok": 1798877474,
-   "summary": "Pushing Balkan drama clips on TikTok while refilling low Kai and Reality YouTube queues."
+   "finished_at": 1798888198,
+   "last_ok": 1798888198,
+   "summary": "Balkan conflict clips and Kai Shorts deliver top numbers, but Kai and reality YouTube buffers need refilling."
   },
   "ops": {
    "runs": 17,
@@ -128,8 +128,8 @@
    "summary": "Ljatif, Pink reality, and Kai split-screen lead this week with 10k+ peaks; tutz clips and late-night reality slots lag behind."
   }
  },
- "current": "orchestrator",
- "updated": 1798888129,
+ "current": null,
+ "updated": 1798888198,
  "done_today": {
   "2027-01-02": [
    "analyst/analyze",
@@ -138,6 +138,7 @@
    "designer/design",
    "grower/grow",
    "ops/check",
+   "orchestrator/brief",
    "orchestrator/plan",
    "reporter/snapshot",
    "worker/apply"

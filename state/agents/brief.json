@@ -1,35 +1,50 @@
 {
- "headline": "We reached 127,438 views this week across 249 posts, led by TikTok drama and YouTube Shorts, but two accounts have near-zero reach.",
- "summary": "127k views in 7 days with a 62-clip queue; drama clips perform well while cartoon YouTube and Instagram meme slots waste capacity.",
+ "headline": "Ljatif drama and Kai split-screens dominate our views while two YouTube queues run low.",
+ "summary": "Balkan conflict clips and Kai Shorts deliver top numbers, but Kai and reality YouTube buffers need refilling.",
  "did": [
-  "Tracked 127,438 views across 13 accounts (38 posts in 24 hours); gta/tiktok led with 34,160 views and maligangster/tiktok brought the week's top clip at 11,394 views.",
-  "Verified that all 13 accounts are healthy with zero failed jobs or downloader errors.",
-  "Drafted new Serbian hook scripts for Mire and Ljatif drama clips, along with cartoon and group chat scripts.",
-  "Audited clip visuals and found wide horizontal clips leave blurred dead space and subtitles blocked by phone screen buttons."
+  "Applied pause on biciklom_crtaci YouTube slot (worker)",
+  "Logged 37 posts in 24 hours across 13 accounts with 64 queued clips total (reporter)",
+  "Flagged low queues: Kai Cenat YouTube down to 3 clips and reality YouTube to 5 clips (ops)",
+  "Found Ljatif clips average 1,795 views on GTA TikTok versus Mire at 461 views (analyst)",
+  "Noticed tutz streamer clips lag at 164 median views (0.2x slot median) while Pink reality hit 11,394 views (grower)",
+  "Wrote 3 Serbian drama hooks and 3 chat/cartoon scripts (creator)",
+  "Audited vertical subtitles to keep text above lower TikTok UI overlays (designer)",
+  "Confirmed all GitHub Actions green and built clip length into stats display (claude_director)"
  ],
- "why": "Balkan TikTok drama and Kai YouTube generate our bulk reach, while dead posting slots and low queues on top channels risk stalling view growth.",
+ "why": "Focusing editing and posting slots on high-performing drama and creators directly maximizes view counts while preventing low queues from stalling daily uploads.",
  "where": [
-  "gta/tiktok, maligangster/tiktok, kai/youtube, yugo_reality/youtube, biciklom_crtaci/youtube, yugomemi_baka/instagram."
+  "GTA TikTok",
+  "Kai Cenat YouTube",
+  "yugo_reality YouTube",
+  "maligangster TikTok",
+  "carczarr_story Instagram",
+  "biciklom_crtaci YouTube"
  ],
  "improve": [
-  "Crop tightly on faces for horizontal clips and keep subtitles at least 15% above screen bottom so platform buttons do not cover text.",
-  "Restock queues for kai/youtube and yugo_reality/youtube immediately (both are down to 4 clips, which is 2 days of buffer).",
-  "Use specific names and conflict terms in Balkan titles (like Mire or Ljatif) to maintain higher click and watch rates."
+  "Prioritize Ljatif and Zile conflict clips over routine GTA RP (Ljatif averages 1,795 views vs Mire 461)",
+  "Use split-screen layout for Kai Cenat clips (3,245 view median, 2.5x slot baseline)",
+  "Shift yugo_reality evening upload away from 21:00 (150 median) to peak 17:00-19:00 window (700+ views)"
  ],
  "build_next": [
-  "Downloader health check for Kick, YouTube, and Twitch inside twice-daily system runs to prevent empty queues on top channels."
+  "P1 Viber family chat generator for carczarr_story humor content"
  ],
  "needs_you": [
-  "Approve proposal ana7947494360: Pause biciklom_crtaci YouTube slot (5 posts earned only 37 total views, median 4).",
-  "Approve proposal ana7947494371: Reduce yugomemi_baka IG from 4 to 2 daily posts by dropping the 14:07 and 20:07 dead slots (median 2 views across 25 posts)."
+  "Approve gro8305283090: Pause dead yugomemi_baka IG slot",
+  "Approve gro8305283101: Pause streamer tutz on GTA slot (164 median views)",
+  "Approve ana8810796270: Focus GTA TikTok clips on personal clashes over routine RP",
+  "Approve gro8811491871: Move yugo_reality night slot to 19:07",
+  "Approve gro8811491872: Build P1 Viber family chat generator"
  ],
  "team": {
-  "reporter": "Saved daily stats (13 accounts, 2,643 followers total, 62 queued clips, 0 alerts).",
-  "ops": "Monitored system health: zero failed jobs or downloader errors across 13 accounts.",
-  "analyst": "Reviewed 7-day stats and submitted 2 proposals to cut posting waste on dead channels.",
-  "creator": "Drafted Serbian hooks for Mire and Ljatif clips and created cartoon and chat scripts.",
-  "designer": "Audited visual layout of 4 clips and set subtitle height rules for mobile screens."
+  "worker": "Applied pause on biciklom_crtaci YouTube slot.",
+  "reporter": "Captured daily snapshot: 13 accounts, 2,652 followers, queue 64.",
+  "ops": "Monitored 37 daily posts and flagged low clip queues on Kai and reality YouTube.",
+  "analyst": "Analyzed TikTok drama performance: Ljatif 1,795 avg views vs Mire 461.",
+  "grower": "Identified weekly top performers (Ljatif, Kai split-screen) and weak slots (tutz, 21:00 reality).",
+  "creator": "Drafted 3 streamer drama hooks and 3 text/cartoon scripts.",
+  "designer": "Reviewed caption layouts to prevent TikTok UI from covering text.",
+  "claude_director": "Verified workflows and added clip length into stats view."
  },
- "date": "2027-01-01",
- "pending": 2
+ "date": "2027-01-02",
+ "pending": 5
 }

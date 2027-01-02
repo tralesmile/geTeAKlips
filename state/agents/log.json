@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798103462,
-  "agent": "analyst",
-  "kind": "done",
-  "text": "Ljatif clips on balkan2 reach a 309 view median, trailing gta/tiktok's 592 median, though per-streamer data on gta remains thin."
- },
- {
   "at": 1798103464,
   "agent": "researcher",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
+ },
+ {
+  "at": 1798888198,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "Balkan conflict clips and Kai Shorts deliver top numbers, but Kai and reality YouTube buffers need refilling."
  }
 ]
