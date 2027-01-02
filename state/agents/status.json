@@ -90,10 +90,10 @@
   },
   "reporter": {
    "runs": 18,
-   "state": "done",
-   "task": "Write last month's report.",
-   "job": "monthly",
-   "started_at": 1798801767,
+   "state": "working",
+   "task": "Save today's numbers and send alerts.",
+   "job": "snapshot",
+   "started_at": 1798877330,
    "finished_at": 1798801793,
    "last_ok": 1798801793,
    "summary": "December 2026 report: 563 posts, 448,081 views (before: 5,580)"
@@ -128,8 +128,8 @@
    "summary": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind."
   }
  },
- "current": null,
- "updated": 1798849708,
+ "current": "reporter",
+ "updated": 1798877330,
  "done_today": {
   "2027-01-02": [
    "worker/apply"
