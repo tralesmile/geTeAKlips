@@ -22,10 +22,10 @@
   },
   "analyst": {
    "runs": 15,
-   "state": "done",
-   "task": "Review 7-day account performance and measure engagement drops on low-queue channels.",
+   "state": "working",
+   "task": "Compare median views of Mire versus Ljatif clips on GTA TikTok to find our highest-performing drama angle.",
    "job": "analyze",
-   "started_at": 1798794563,
+   "started_at": 1798880993,
    "finished_at": 1798794749,
    "last_ok": 1798794749,
    "summary": "Total views reached 127k over 7 days, led by Balkan TikTok drama and Kai YouTube, but Biciklom YouTube and Yugomemi IG are posting to near-zero views."
@@ -128,8 +128,8 @@
    "summary": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind."
   }
  },
- "current": null,
- "updated": 1798880992,
+ "current": "analyst",
+ "updated": 1798880993,
  "done_today": {
   "2027-01-02": [
    "ops/check",
