@@ -1,12 +1,12 @@
 {
- "updated": 1798825635,
- "typical_avg": 974,
+ "updated": 1798907971,
+ "typical_avg": 761,
  "rows": [
   {
    "vods": 12,
    "vods_7d": null,
    "hours": 49.6,
-   "avg_vod_views": 702937,
+   "avg_vod_views": 707175,
    "last": null,
    "latest_title": "🟨LOSING MY MIND🟨",
    "name": "caseoh_",
@@ -17,13 +17,13 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 14059
+   "score": 14144
   },
   {
    "vods": 12,
    "vods_7d": null,
    "hours": 77.8,
-   "avg_vod_views": 600003,
+   "avg_vod_views": 601338,
    "last": null,
    "latest_title": "🔴HAPPY NEW YEAR🔴WATCHING BALL DROP🔴NYE IN NYC🔴LATE NIGHT VIBEZ🔴YAY🔴",
    "name": "jasontheween",
@@ -34,15 +34,15 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 12000
+   "score": 12027
   },
   {
    "vods": 12,
    "vods_7d": null,
-   "hours": 29.5,
-   "avg_vod_views": 446055,
+   "hours": 30.8,
+   "avg_vod_views": 476956,
    "last": null,
-   "latest_title": "Highlight: [730/730] 🚨 2 YEARS OF DAILY STREAMS 🚨 JYNXZI vs HIKARU NAKAMURA @ 3P",
+   "latest_title": "[730/1095] ♟️ CHESS TO 800 ELO ♟️ R6 SOLO TO CHAMPION ♟️",
    "name": "jynxzi",
    "credit": "Jynxzi",
    "platform": "twitch",
@@ -51,15 +51,15 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 8921
+   "score": 9539
   },
   {
    "vods": 12,
    "vods_7d": null,
-   "hours": 55.0,
-   "avg_vod_views": 360089,
+   "hours": 57.3,
+   "avg_vod_views": 377568,
    "last": null,
-   "latest_title": "Highlight: 🎉 THROWING RON A SURPRISE PARTY 🎉 NEW YEARS 🎉 2027 TONIGHT 🎉 WHITE RO",
+   "latest_title": "vod 100 celebs no gamble",
    "name": "lacy",
    "credit": "LACY",
    "platform": "twitch",
@@ -69,13 +69,13 @@
    "queue_target": null,
    "suggestion": "",
    "action": null,
-   "score": 7202
+   "score": 7551
   },
   {
    "vods": 12,
    "vods_7d": 4,
    "hours": 17.8,
-   "avg_vod_views": 260492,
+   "avg_vod_views": 261088,
    "last": 1798741336,
    "latest_title": "Cookies with friends",
    "name": "adinross",
@@ -86,13 +86,13 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 5290
+   "score": 5302
   },
   {
    "vods": 4,
-   "vods_7d": 4,
+   "vods_7d": 2,
    "hours": 2.1,
-   "avg_vod_views": 28549,
+   "avg_vod_views": 28642,
    "last": 1798398274,
    "latest_title": "REUNION SA LOKIJEM",
    "name": "stale",
@@ -102,19 +102,19 @@
    "paused": false,
    "perf": {
     "posts": 2,
-    "avg": 1932,
-    "best": 3064
+    "avg": 1938,
+    "best": 3069
    },
    "queue_target": 3,
    "suggestion": "",
    "action": null,
-   "score": 4515
+   "score": 4489
   },
   {
    "vods": 12,
    "vods_7d": 3,
    "hours": 34.7,
-   "avg_vod_views": 1537,
+   "avg_vod_views": 1576,
    "last": 1798673850,
    "latest_title": "NOVA GODINA KUCA NA VRATIMA",
    "name": "ljatif",
@@ -123,20 +123,42 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 9,
-    "avg": 1739,
-    "best": 10311
+    "posts": 8,
+    "avg": 2041,
+    "best": 11068
    },
    "queue_target": 3,
-   "suggestion": "",
-   "action": null,
-   "score": 3569
+   "suggestion": "Strong: 2041 avg views vs 761 typical → clip more",
+   "action": "boost",
+   "score": 4174
   },
   {
    "vods": 12,
-   "vods_7d": 7,
+   "vods_7d": 4,
+   "hours": 47.0,
+   "avg_vod_views": 142794,
+   "last": 1798839595,
+   "latest_title": "SREĆNA NOVA 2027. GODINA - PRVI LIVE SA MILENOM",
+   "name": "bakaprase",
+   "credit": "Baka Prase",
+   "platform": "kick",
+   "ours": true,
+   "paused": false,
+   "perf": {
+    "posts": 30,
+    "avg": 119,
+    "best": 685
+   },
+   "queue_target": 12,
+   "suggestion": "Weak: 119 avg views vs 761 typical → pause",
+   "action": "pause",
+   "score": 3174
+  },
+  {
+   "vods": 12,
+   "vods_7d": 6,
    "hours": 74.7,
-   "avg_vod_views": 17194,
+   "avg_vod_views": 17372,
    "last": 1798689539,
    "latest_title": "LAST STREAM OF 2026",
    "name": "dom",
@@ -146,19 +168,19 @@
    "paused": false,
    "perf": {
     "posts": 7,
-    "avg": 1312,
+    "avg": 1286,
     "best": 7800
    },
    "queue_target": null,
    "suggestion": "",
    "action": null,
-   "score": 3108
+   "score": 3039
   },
   {
    "vods": 12,
    "vods_7d": null,
    "hours": 24.8,
-   "avg_vod_views": 150968,
+   "avg_vod_views": 151608,
    "last": null,
    "latest_title": "🎆 LAST STREAM OF THE YEAR 🎆 PRO TRIO SRCIMS 🎆 MASSIVE DAY 🎆 COME NOW",
    "name": "clix",
@@ -170,29 +192,7 @@
    "queue_target": null,
    "suggestion": "",
    "action": null,
-   "score": 3019
-  },
-  {
-   "vods": 12,
-   "vods_7d": 3,
-   "hours": 46.3,
-   "avg_vod_views": 129911,
-   "last": 1798655490,
-   "latest_title": "VAVADA DELI BMW I MILION AJFONA - KOCKMAS 30/31",
-   "name": "bakaprase",
-   "credit": "Baka Prase",
-   "platform": "kick",
-   "ours": true,
-   "paused": false,
-   "perf": {
-    "posts": 32,
-    "avg": 126,
-    "best": 685
-   },
-   "queue_target": 12,
-   "suggestion": "Weak: 126 avg views vs 974 typical → pause",
-   "action": "pause",
-   "score": 2910
+   "score": 3032
   },
   {
    "error": "command failed (1): yt-dlp\nERROR: [youtube:tab] @kaicenat: This channel does not have a streams tab\n",
@@ -203,41 +203,41 @@
    "paused": false,
    "perf": {
     "posts": 14,
-    "avg": 1213,
-    "best": 3899
+    "avg": 1290,
+    "best": 4864
    },
    "queue_target": 6,
    "suggestion": "",
    "action": null,
-   "score": 2426
+   "score": 2580
   },
   {
    "vods": 12,
-   "vods_7d": 4,
-   "hours": 113.8,
-   "avg_vod_views": 1193,
-   "last": 1798556557,
-   "latest_title": "🔥 | Stigo update , crkle slusalice i tako....| 🙏|💥 |🔥 |",
+   "vods_7d": 6,
+   "hours": 108.0,
+   "avg_vod_views": 1230,
+   "last": 1798896525,
+   "latest_title": "🔥 | FRESH WIPE ! Srecna nova godina | 🙏|💥 |🔥 |",
    "name": "zile",
    "credit": "Zile",
    "platform": "kick",
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 15,
-    "avg": 974,
-    "best": 5277
+    "posts": 16,
+    "avg": 864,
+    "best": 5553
    },
    "queue_target": 5,
    "suggestion": "",
    "action": null,
-   "score": 2052
+   "score": 1873
   },
   {
    "vods": 1,
    "vods_7d": 0,
    "hours": 24.0,
-   "avg_vod_views": 18146,
+   "avg_vod_views": 18359,
    "last": 1797685328,
    "latest_title": "24H HUMANITARNI STREAM ZA POMOC LJUDIMA IZ BARICA - SVE PARE OD KICKA I DONACIJA",
    "name": "delic",
@@ -246,22 +246,22 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 7,
-    "avg": 597,
-    "best": 1262
+    "posts": 6,
+    "avg": 658,
+    "best": 1268
    },
    "queue_target": 3,
    "suggestion": "no streams in the last 7 days",
    "action": null,
-   "score": 1557
+   "score": 1683
   },
   {
    "vods": 12,
    "vods_7d": 4,
-   "hours": 75.6,
-   "avg_vod_views": 2565,
-   "last": 1798644835,
-   "latest_title": "Nastavljamo ilegalu sa spedicijom [ BalkanOriginal RP ]",
+   "hours": 67.5,
+   "avg_vod_views": 2581,
+   "last": 1798893278,
+   "latest_title": "Prvi live u novoj godini [ BalkanOriginal RP ]",
    "name": "mireoriginal",
    "credit": "Mire",
    "platform": "kick",
@@ -269,19 +269,19 @@
    "paused": false,
    "perf": {
     "posts": 7,
-    "avg": 664,
-    "best": 2031
+    "avg": 399,
+    "best": 1066
    },
    "queue_target": 3,
    "suggestion": "",
    "action": null,
-   "score": 1459
+   "score": 930
   },
   {
    "vods": 12,
-   "vods_7d": 5,
+   "vods_7d": 4,
    "hours": 7.9,
-   "avg_vod_views": 2434,
+   "avg_vod_views": 2460,
    "last": 1798583397,
    "latest_title": "PARTIZAN OSVAJA EVROLIGU - late night live",
    "name": "lux27",
@@ -290,20 +290,20 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 3,
-    "avg": 317,
-    "best": 463
+    "posts": 2,
+    "avg": 244,
+    "best": 255
    },
    "queue_target": 3,
    "suggestion": "",
    "action": null,
-   "score": 783
+   "score": 617
   },
   {
    "vods": 12,
    "vods_7d": 4,
    "hours": 39.9,
-   "avg_vod_views": 3816,
+   "avg_vod_views": 3818,
    "last": 1798730917,
    "latest_title": "NAVUKO SE NA DEADLOCK",
    "name": "tutz",
@@ -312,21 +312,21 @@
    "ours": true,
    "paused": false,
    "perf": {
-    "posts": 2,
-    "avg": 126,
-    "best": 135
+    "posts": 4,
+    "avg": 120,
+    "best": 143
    },
    "queue_target": 3,
    "suggestion": "",
    "action": null,
-   "score": 408
+   "score": 396
   },
   {
    "vods": 12,
-   "vods_7d": 8,
-   "hours": 80.4,
-   "avg_vod_views": 1197,
-   "last": 1798743802,
+   "vods_7d": 9,
+   "hours": 73.3,
+   "avg_vod_views": 1202,
+   "last": 1798840846,
    "latest_title": "🌴 GTA 𝐕𝐈 - DRUGI DAN🌴🍸🦩OVO JE PREDOBRO 🦩🍸 🏝️POLAKO ULAZIMO U PRICU 🏝️",
    "name": "galaksy",
    "credit": "Galaksy",
@@ -337,14 +337,14 @@
    "queue_target": 2,
    "suggestion": "",
    "action": null,
-   "score": 184
+   "score": 204
   },
   {
    "vods": 12,
-   "vods_7d": 8,
-   "hours": 80.4,
-   "avg_vod_views": 1197,
-   "last": 1798743802,
+   "vods_7d": 9,
+   "hours": 73.3,
+   "avg_vod_views": 1202,
+   "last": 1798840846,
    "latest_title": "🌴 GTA 𝐕𝐈 - DRUGI DAN🌴🍸🦩OVO JE PREDOBRO 🦩🍸 🏝️POLAKO ULAZIMO U PRICU 🏝️",
    "name": "galaksy",
    "credit": "Galaksy",
@@ -354,14 +354,14 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 184
+   "score": 204
   },
   {
-   "vods": 3,
-   "vods_7d": 3,
-   "hours": 96.0,
-   "avg_vod_views": 595,
-   "last": 1798723240,
+   "vods": 4,
+   "vods_7d": 4,
+   "hours": 144.0,
+   "avg_vod_views": 547,
+   "last": 1798896043,
    "latest_title": "NOVOGODIŠNJI HIT MARATON 24/7",
    "name": "lovalova_rs",
    "credit": "Lovalova",
@@ -371,13 +371,13 @@
    "note": "",
    "suggestion": "Candidate: active and watched → worth a test",
    "action": "add",
-   "score": 72
+   "score": 91
   },
   {
    "vods": 12,
    "vods_7d": 1,
    "hours": 247.1,
-   "avg_vod_views": 2531,
+   "avg_vod_views": 2552,
    "last": 1798307786,
    "latest_title": "COMEBACK❄️PLJACKE⏱️GTA V🔫REVOLUCIJARP✊",
    "name": "genije",
