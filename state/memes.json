@@ -3712,5 +3712,44 @@
   "direct": null,
   "likes": 0,
   "views": 20
+ },
+ {
+  "format": "chat",
+  "topic": "odlazak kod tetke",
+  "label": "PORODICA",
+  "text": "",
+  "title": "",
+  "items": [],
+  "slides": [],
+  "chat": [
+   {
+    "from": "Tetka",
+    "text": "Sine, kad stižeš kod tetke, skuvala sam supu"
+   },
+   {
+    "from": "Ja",
+    "text": "Evo krećem sad, stižem za pola sata"
+   },
+   {
+    "from": "Tetka",
+    "text": "Nemoj slučajno da si jeo usput, ima sarme i pečenja, nemoj da se blamiram pred komšijama"
+   },
+   {
+    "from": "Ja",
+    "text": "Tetka, nisam gladan, stvarno"
+   },
+   {
+    "from": "Tetka",
+    "text": "Ćuti tu, spakovala sam ti tri tegle ajvara i burek za poneti"
+   }
+  ],
+  "jokes": [],
+  "caption": "Klasika pred ručak kod tetke, nema izlečenja od ovoga 😂 Da li ste i vi uvek gladni po njenom mišljenju? 👇",
+  "comment": "Koliko tegli ajvara ponesete kući? 🫙",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798910879,
+  "request_id": "82de5e5d2d214476bc0afc522b1a2f44",
+  "direct": null
  }
 ]

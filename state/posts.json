@@ -1,100 +1,5 @@
 [
  {
-  "name": "1797790720_toon_yugo_toons",
-  "request_id": "ca9f22112e4e4fc3a6ae4efffe8fcb23",
-  "posted_at": 1797790720,
-  "streamer": "toon",
-  "hook": "Kad dijaspora do\u0111e za praznike",
-  "title": "Kad dijaspora do\u0111e za praznike",
-  "layout": "toon",
-  "source": "prica: dijaspora za bo\u017ei\u0107",
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": "yugo_toons",
-  "user": "tips",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261220182053_00_delic_01a28e65-3880-7864-89f9-68286c4f6bd2_70353.mp4",
-  "request_id": "131d8b4b5cf7455684e03e4060481f00",
-  "posted_at": 1797793819,
-  "streamer": "delic",
-  "hook": "Deli\u0107 otkrio cifru od milion dinara",
-  "title": "Deli\u0107 otkrio koliko je zaradio na lajvu",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "default",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "1797794110_toon_malogaze_aita",
-  "request_id": "f15f724475cb4ec2be631571bb496051",
-  "posted_at": 1797794110,
-  "streamer": "toon",
-  "hook": "Kicked Bride Out Before Wedding",
-  "title": "Kicked Bride Out Before Wedding",
-  "layout": "toon",
-  "source": "aita: Roommate wedding betrayal",
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": "malogaze_aita",
-  "user": "kai",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261220152209_0_pink_videoplayback_685.mp4",
-  "request_id": "758b96077f2c454bb0b0e2b64b767e0d",
-  "posted_at": 1797794190,
-  "streamer": "pink",
-  "hook": "Kad poku\u0161a\u0161 da objasni\u0161 \u017eiriju da nije za 4 glasa",
-  "title": "Ognjen protiv \u017eirija",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "instagram"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": "pink",
-  "user": "tips",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261220111236_00_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_26675.mp4",
-  "request_id": "1b984bdd211a4583a2b7b3def761df99",
-  "posted_at": 1797797475,
-  "streamer": "mireoriginal",
-  "hook": "Da li \u010dituju protiv Mirea u igri?",
-  "title": "Mire izgubio \u017eivce zbog nemogu\u0107eg kill-a",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "balkan2",
-  "user": "default",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261220153003_9_pink_videoplayback_2996.mp4",
   "request_id": "ba6dbfcbcccd40ba8e466d06394e508a",
   "posted_at": 1797797574,
@@ -9007,6 +8912,134 @@
   "links": {
    "YouTube": "https://www.youtube.com/watch?v=JjxsT_Fo-LE"
   },
+  "edit_style": false
+ },
+ {
+  "name": "20270102073448_r_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+  "request_id": "59525a41e3b2472faf7b460234d75610",
+  "posted_at": 1798909821,
+  "streamer": "ljatif",
+  "hook": "Ljatif u \u0161oku zbog Marka D\u017eepka",
+  "title": "Ljatif otkrio haos sa Markom D\u017eepkom i Bakom",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": "20261231123134_00_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+  "made_at": 1798875290,
+  "duration": null,
+  "check": {
+   "ai": true,
+   "fixed": 1,
+   "dropped": 0
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798911342_toon_carczarr_story",
+  "request_id": "b1161250ff6b41f2a59b45fb2b713531",
+  "posted_at": 1798911342,
+  "streamer": "toon",
+  "hook": "Kad baba \u010dipuje stari Yugo",
+  "title": "Kad baba \u010dipuje stari Yugo",
+  "layout": "toon",
+  "source": "prica: Pametna baba Yugo",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "duration": null,
+  "check": null,
+  "profile": "carczarr_story",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "1798911440_toon_malogaze_whatif",
+  "request_id": "a4c323ef59784b8abb1f31e42b8b30bc",
+  "posted_at": 1798911440,
+  "streamer": "toon",
+  "hook": "What if all volcanoes erupted?",
+  "title": "What if all volcanoes erupted?",
+  "layout": "toon",
+  "source": "whatif: All volcanoes erupt",
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "duration": null,
+  "check": null,
+  "profile": "malogaze_whatif",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261229233008_2_pink_videoplayback_5709.mp4",
+  "request_id": "a515d4b4b1a9498b897093c4e26be220",
+  "posted_at": 1798911523,
+  "streamer": "pink",
+  "hook": "Kad sam sebi tap\u0161e\u0161 jer te niko drugi ne\u0107e",
+  "title": "Svoj najve\u0107i fan",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798587100,
+  "duration": null,
+  "check": {
+   "ai": true,
+   "fixed": 5,
+   "dropped": 0
+  },
+  "profile": "maligangster",
+  "user": "tips",
+  "direct": null,
+  "links": {},
+  "edit_style": false
+ },
+ {
+  "name": "20261229233008_2_pink_videoplayback_5709.mp4",
+  "request_id": "761b07f3d9124ee7bf2c4f77ef164a41",
+  "posted_at": 1798911545,
+  "streamer": "pink",
+  "hook": "Kad sam sebi tap\u0161e\u0161 jer te niko drugi ne\u0107e",
+  "title": "Svoj najve\u0107i fan",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": 1798587100,
+  "duration": null,
+  "check": {
+   "ai": true,
+   "fixed": 5,
+   "dropped": 0
+  },
+  "profile": "plavimikimaus",
+  "user": "dom",
+  "direct": null,
+  "links": {},
+  "mirror_of": "maligangster",
   "edit_style": false
  }
 ]

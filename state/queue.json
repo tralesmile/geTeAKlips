@@ -1,5 +1,5 @@
 {
- "updated": 1798906232,
+ "updated": 1798911556,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -49,34 +49,6 @@
      "ošto → ostro",
      "bosanac. → Bosandžija",
      "takviće. → takmičare"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261229233008_2_pink_videoplayback_5709.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233008_2_pink_videoplayback_5709.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261229233008_2_pink_videoplayback_5709.mp4",
-   "made_at": 1798587100,
-   "hook": "Kad sam sebi tapšeš jer te niko drugi neće",
-   "title": "Svoj najveći fan",
-   "caption": "Realnost kad uradiš nešto dobro, ali ekipa bojkotuje. 🤝 Ko se ovako teši? 👇",
-   "layout": "wide",
-   "duration": null,
-   "said": "Ovo je fejk, pa da. Ali ti si sebi aplaudirajte. liče, ne razumeš. Toliko se voli da ne mogu da opiče. Ja moram da uvedem, što kažem, ja ću sam sebi da opalim aplauz. Jelena, razlika je, super, super, super. Ali ti kada aplaudiraš, niko ne, kada Bosanica aplaudira, niko ne. A kada ja aplaudiram, ide aplauza, naravno.",
-   "check": {
-    "ai": true,
-    "fixed": 5,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "sam → si",
-     "nikona → niko",
-     "aplaudira, → ne",
-     "nikona → niko",
-     "aplaudira. → ne"
     ],
     "rejected": null
    }
@@ -1346,30 +1318,6 @@
    }
   },
   {
-   "name": "20270102073448_r_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
-   "streamer": "ljatif",
-   "thumb": null,
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102073448_r_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
-   "made_at": 1798875290,
-   "hook": "Ljatif u šoku zbog Marka Džepka",
-   "title": "Ljatif otkrio haos sa Markom Džepkom i Bakom",
-   "caption": "Ljatif prepričava haos oko buđenja Bake Praseta na vlogmasu i šta je Marko Džepak radio. Da li bi vi smeli ovo da uradite?",
-   "layout": "split",
-   "duration": null,
-   "said": "Činjenica, da je lakše bilo ubediti, to je, reći Krofni ni šta da uradi, nego Marko Jacku. Jer Marko Jack, mi mu pričamo, a sada što nam kaže. A, da skočeš na baku. I mi kao, ne, Marko, ne radimo to, nego radimo nešto drugo. A, da skočeš na baku. Ne, Marko, ne skačeš na baku, nego radimo...",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Krof → Krofni"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270102104404_0_crtaci_Popeye-Parlez-Vous-Woo-1956_57.mp4",
    "streamer": "crtaci",
    "thumb": null,
@@ -1459,6 +1407,90 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20270102161751_00_reality_7726143382476557607_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102161751_00_reality_7726143382476557607_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102161751_00_reality_7726143382476557607_60.mp4",
+   "made_at": 1798906671,
+   "hook": "Terza i Milica ponovo zajedno",
+   "title": "Terza i Milica Veličković ponovo zajedno u Eliti!",
+   "caption": "Terza i Milica Veličković su obnovili svoju romansu u Eliti. Da li mislite da će ova ljubav potrajati?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20270102162147_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102162147_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102162147_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
+   "made_at": 1798907807,
+   "hook": "Zile uzeo 350 hiljada u kesu",
+   "title": "Zile uzeo 350 hiljada u kesu usred akcije",
+   "caption": "Zile ne može da veruje koliko je para i znački uzeo odjednom. Da li je ovo najveći ulov do sada?",
+   "layout": "split",
+   "duration": 19.0,
+   "said": "Brate, luta mi je bacalo u priču.",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption",
+     "comment"
+    ],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102162147_01_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102162147_01_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102162147_01_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
+   "made_at": 1798908135,
+   "hook": "Zile se pravda na šta troši pare",
+   "title": "Zile objasnio zašto mu hitno treba 200 evra",
+   "caption": "Zile pokušava da ubedi čet zašto mu hitno treba 200 evra i da nije ono što misle. Šta vi kažete?",
+   "layout": "split",
+   "duration": 14.0,
+   "said": "drugo nešto, za neke obaveze, da poplaćam, pa onda ću ti, odem. A ti sutra.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [
+     "hook",
+     "title",
+     "caption",
+     "comment"
+    ],
+    "examples": [
+     "idem. → odem"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102165002_00_reality_7726143382476557607_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102165002_00_reality_7726143382476557607_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102165002_00_reality_7726143382476557607_60.mp4",
+   "made_at": 1798908602,
+   "hook": "Terza i Milica ponovo zajedno",
+   "title": "Terza i Milica Veličković ponovo zajedno u Eliti!",
+   "caption": "Terza i Milica Veličković su obnovili svoju romansu u Eliti. Da li mislite da će ova veza ovoga puta potrajati?",
+   "layout": "reality",
+   "duration": 60,
+   "said": null,
+   "check": null
   }
  ]
 }
