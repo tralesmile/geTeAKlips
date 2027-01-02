@@ -1,5 +1,5 @@
 {
- "updated": 1798902938,
+ "updated": 1798906232,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1150,21 +1150,6 @@
    "check": null
   },
   {
-   "name": "20270102000732_00_reality_7725936842469657864_60.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102000732_00_reality_7725936842469657864_60.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102000732_00_reality_7725936842469657864_60.mp4",
-   "made_at": 1798848452,
-   "hook": "Sanja i Milica u novom blamu",
-   "title": "Sanja Grujić i Milica Veličković blam #shorts",
-   "caption": "Ovaj trenutak je definitivno obeležio dan, a šta vi mislite o njihovom ponašanju?",
-   "layout": "reality",
-   "duration": 60,
-   "said": null,
-   "check": null
-  },
-  {
    "name": "20270102071259_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
    "streamer": "mireoriginal",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102071259_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.jpg",
@@ -1419,6 +1404,58 @@
     "texts_fixed": [],
     "examples": [
      "Lacey's → Lacy's"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102154919_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102154919_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102154919_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
+   "made_at": 1798905330,
+   "hook": "Šta Zile zapravo planira u Skoplju?",
+   "title": "Zile ima posebne zahteve za Skoplje",
+   "caption": "Zile otkrio chat-u šta tačno očekuje kada ode u Skoplje i zašto hoće samo da uživa. Da li ga razumete?",
+   "layout": "split",
+   "duration": 18.0,
+   "said": "Kada se premereš. Debeli lux. Debeli ultra premium, čestite. Nice idiot, civilian, what the fuck?",
+   "check": {
+    "ai": true,
+    "fixed": 0,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption"
+    ],
+    "examples": [],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102154919_01_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
+   "streamer": "zile",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102154919_01_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102154919_01_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
+   "made_at": 1798905851,
+   "hook": "Sa kim je ovo Zile upravo seo?",
+   "title": "Zile u šoku nakon susreta sa likom",
+   "caption": "Zile nije mogao da veruje s kim je seo za sto i šta je primetio na ruci. Kako biste vi odreagovali?",
+   "layout": "split",
+   "duration": 14.0,
+   "said": "Dva prsta moj na ruci fale.",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 0,
+    "texts_fixed": [
+     "caption",
+     "comment"
+    ],
+    "examples": [
+     "mo → moj",
+     "roci → ruci"
     ],
     "rejected": null
    }
