@@ -1,5 +1,5 @@
 {
- "updated": 1798844970,
+ "updated": 1798848671,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1467,6 +1467,36 @@
    "caption": "Sanja Grujić nam otkriva detalje svog plana u rijalitiju. Da li misliš da će joj plan uspeti?",
    "layout": "reality",
    "duration": 43,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20270102000234_r_reality_7723399065010048295_21.mp4",
+   "streamer": "reality",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102000234_r_reality_7723399065010048295_21.mp4",
+   "made_at": 1798848156,
+   "hook": "Seka Aleksić napravila spektakl u Banjaluci",
+   "title": "Seka Aleksić napravila spektakl u Banjaluci!",
+   "caption": "Seka Aleksić je priredila nezaboravno veče i dovela atmosferu do usijanja u Banjaluci. Koju njenu pesmu najviše volite da slušate uživo?",
+   "layout": "reality",
+   "duration": 21,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20270102000732_00_reality_7725936842469657864_60.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102000732_00_reality_7725936842469657864_60.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102000732_00_reality_7725936842469657864_60.mp4",
+   "made_at": 1798848452,
+   "hook": "Sanja i Milica u novom blamu",
+   "title": "Sanja Grujić i Milica Veličković blam #shorts",
+   "caption": "Ovaj trenutak je definitivno obeležio dan, a šta vi mislite o njihovom ponašanju?",
+   "layout": "reality",
+   "duration": 60,
    "said": null,
    "check": null
   }
