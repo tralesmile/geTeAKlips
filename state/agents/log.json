@@ -2,12 +2,6 @@
  {
   "at": 1798100095,
   "agent": "orchestrator",
-  "kind": "handoff",
-  "text": "→ designer: Review upcoming gta/tiktok clip thumbnails to ensure hook text sits in the 15-30% top zone above game HUD elements."
- },
- {
-  "at": 1798100095,
-  "agent": "orchestrator",
   "kind": "done",
   "text": "gta/tiktok leads with 51,704 views (7d); focus today is Mire/Ljatif drama, checking dom TikTok block, and filling kai queue (3 clips left)."
  },
@@ -1798,5 +1792,11 @@
   "agent": "designer",
   "kind": "done",
   "text": "Audited clip typography: subtitles at 70%+ height risk TikTok UI overlap; switching numbers to digits ('50%') sharpens hooks."
+ },
+ {
+  "at": 1798884529,
+  "agent": "checker",
+  "kind": "start",
+  "text": "check: Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones."
  }
 ]
