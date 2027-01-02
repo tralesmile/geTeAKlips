@@ -3752,6 +3752,40 @@
   "request_id": "82de5e5d2d214476bc0afc522b1a2f44",
   "direct": null,
   "likes": 0,
-  "views": 179
+  "views": 176
+ },
+ {
+  "format": "chat",
+  "topic": "džeparac od babe kradom",
+  "label": "PORODICA",
+  "chat": [
+   {
+    "from": "Mama",
+    "text": "Jesi stigao kod babe?"
+   },
+   {
+    "from": "Ja",
+    "text": "Jesam mama, evo baš ručamo"
+   },
+   {
+    "from": "Baba",
+    "text": "Stavila sam mu 50 evra u džep da ima za grad nemojte da ga grdite"
+   },
+   {
+    "from": "Mama",
+    "text": "Mama opet mu daješ pare od penzije! Nenade vrati joj to odmah!"
+   },
+   {
+    "from": "Ja",
+    "text": "Baba je rekla ako vratim da me više ne voli, izvinjavam se ali nemam izbora"
+   }
+  ],
+  "caption": "Svaki odlazak kod babe završi kao međunarodni diplomatski incident 💸 Da li i vaša baba deli penziju čim uđete na vrata?",
+  "comment": "Koliko vam baba obično ubaci u džep kad kreneš kući? 😂👇",
+  "as_reel": true,
+  "mode": "relatable",
+  "posted_at": 1798925060,
+  "request_id": "d42ed4ee755c4eb0b25af44aebedae9e",
+  "direct": null
  }
 ]

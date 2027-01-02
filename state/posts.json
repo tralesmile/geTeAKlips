@@ -1,43 +1,5 @@
 [
  {
-  "name": "20261220161947_00_dom_01a24e3d-9f18-716e-8c89-c676f483856f_0.mp4",
-  "request_id": "76cb2859206840b1ab38460bd68baed7",
-  "posted_at": 1797814379,
-  "streamer": "dom",
-  "hook": "Why did Dom get so mad here?",
-  "title": "Dom Snaps on Chat Over Gym Accusations Before GTA 6",
-  "layout": "irl",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "dom",
-  "user": "dom",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261221063352_00_zile_01a29394-9530-7eb6-9f12-b928195e81a9_45348.mp4",
-  "request_id": "4f4e10174bd847868a298434a6d918c7",
-  "posted_at": 1797855077,
-  "streamer": "zile",
-  "hook": "Zile ostao bez teksta zbog love",
-  "title": "Zile ostao u \u0161oku kada je vidio koliko je novca pukao",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "1797855722_toon_carczarr_story",
   "request_id": "32889e671a2f47d28cb61c8698da5c62",
   "posted_at": 1797855722,
@@ -9098,5 +9060,59 @@
   "direct": null,
   "links": {},
   "edit_style": false
+ },
+ {
+  "name": "20270102182734_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+  "request_id": "10b8ad19f7594cf08fcf16d8420e47d1",
+  "posted_at": 1798924233,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase urla zbog poruka",
+  "title": "Baka Prase poludeo jer devojke javljaju Mileni \u0161ta radi",
+  "layout": "wide",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798915600,
+  "duration": 20.0,
+  "check": {
+   "ai": true,
+   "fixed": 2,
+   "dropped": 1
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20270102154919_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
+  "request_id": "59ea46c81bcb4b4ca8fd568a3f0ef6e9",
+  "posted_at": 1798924294,
+  "streamer": "zile",
+  "hook": "\u0160ta Zile zapravo planira u Skoplju?",
+  "title": "Zile ima posebne zahteve za Skoplje",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798905330,
+  "duration": 18.0,
+  "check": {
+   "ai": true,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]
