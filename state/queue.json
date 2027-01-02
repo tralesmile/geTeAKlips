@@ -1,5 +1,5 @@
 {
- "updated": 1798875708,
+ "updated": 1798888214,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -449,72 +449,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261231203204_00_reality_7725549974343257350_9.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231203204_00_reality_7725549974343257350_9.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231203204_00_reality_7725549974343257350_9.mp4",
-   "made_at": 1798749124,
-   "hook": "Đukićev otac odbio rukovanje sa Laurom",
-   "title": "Đukićev otac odbio da pruži ruku Lauri",
-   "caption": "Tokom susreta u rijalitiju, Đukićev otac je odlučio da ne pruži ruku Lauri. Da li opravdavate ovakav njegov postupak?",
-   "layout": "reality",
-   "duration": 9,
-   "said": null,
-   "check": null
-  },
-  {
-   "name": "20261231223211_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231223211_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231223211_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.mp4",
-   "made_at": 1798756460,
-   "hook": "Zašto Mire ovoliko vrišti na radiju?",
-   "title": "Mire u totalnoj panici zbog policije",
-   "caption": "Mire u totalnom haosu tokom potere sa policijom u GTA RP, inspektor im napravio zasedu! Kako biste vi pobegli?",
-   "layout": "split",
-   "duration": null,
-   "said": "Daj, samo reci gde, ko je zaustavio. Kod ovog otpada, u u šendiju, gde je ona pumpa. Svima da uđeš gore, ona prodavnica i ona. Idi, Nikola, nestaj. Samo gde je pumpa ta, posjeti me, brate. Aha, znam. Da.",
-   "check": {
-    "ai": true,
-    "fixed": 6,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "gdje, → gde",
-     "zaustavlje. → zaustavio",
-     "sendiju, → u šendiju",
-     "gdje → gde",
-     "Niki, → Nikola",
-     "gdje → gde"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261231223211_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231223211_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231223211_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_9661.mp4",
-   "made_at": 1798756693,
-   "hook": "Kako je Mire izgubio celu turu?",
-   "title": "Mire poludeo kad je shvatio šta fali",
-   "caption": "Mire shvatio da je pala cela tura i da fali roba tokom posla u GTA RP, totalni šok! Ko je ovde kriv za pad?",
-   "layout": "split",
-   "duration": null,
-   "said": "pune, palo se. O, vrat. Kako pada toliko u pičku. Ajde, ovako, ajde, ajde, ostavite, ako ima neko slučajno oružje kod sebe, ostavite svo oružje i startajte površi jednu turu. Znači, pala su na minimum dva kamione.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
   },
   {
    "name": "20270101003544_00_dom_01a2ca40-43b8-71d1-b198-91da4c560f1d_14144.mp4",
@@ -1261,33 +1195,6 @@
    }
   },
   {
-   "name": "20270101202210_00_kaicenat_clip952630737_21.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101202210_00_kaicenat_clip952630737_21.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101202210_00_kaicenat_clip952630737_21.mp4",
-   "made_at": 1798835085,
-   "hook": "Kai Cenat hears a wild rumor",
-   "title": "Kai Cenat Reacts To Crazy Rumors",
-   "caption": "Kai Cenat calls out wild rumors during the stream and has a hilarious reaction. What would you do in this situation?",
-   "layout": "irl",
-   "duration": null,
-   "said": "Oh, another thing. I've been hearing some rumors. Don't tell me you made me roommates with Waltuh. We setC. You a crazy nigga. No, no, no, listen, listen, listen, You have to go see who your roommate is. I don't know where the fuck you get those roommate, okay? All right. Here you go. I'm going to see you. All right, I'm going to see you, gang.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 2,
-    "texts_fixed": [],
-    "examples": [
-     "wardrobe. → Waltuh",
-     "see. → setC",
-     "hit → get",
-     "roommates, → roommate"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270101202507_r_ljatif_01a2b980-02c0-7e62-9ec1-184ac25a593a_0.mp4",
    "streamer": "ljatif",
    "thumb": null,
@@ -1602,6 +1509,21 @@
     ],
     "rejected": null
    }
+  },
+  {
+   "name": "20270102104404_0_crtaci_Popeye-Parlez-Vous-Woo-1956_57.mp4",
+   "streamer": "crtaci",
+   "thumb": null,
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102104404_0_crtaci_Popeye-Parlez-Vous-Woo-1956_57.mp4",
+   "made_at": 1798886644,
+   "hook": "Kad počne finale turske serije",
+   "title": "Popaj hoće fudbal, a Olivija gleda Sulejmana! | Crtani #12",
+   "caption": "Popaj se bori za daljinski zbog seoskog derbija, dok Olivija hipnotisano prati finale serije. Čak je i Badža zaboravio na kradeni vajfaj kad je čuo šokantan obrt! Glasovi su AI.",
+   "layout": "wide",
+   "duration": null,
+   "said": null,
+   "check": null
   }
  ]
 }
