@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798037972,
-  "agent": "worker",
-  "kind": "done",
-  "text": "applied 1: Shift balkan2 afternoon slot from 17:07 to 16:07; handed to Claude 1: Integrate free Groq fallback for AI text generation · 0 waiting for your OK"
- },
- {
   "at": 1798099732,
   "agent": "reporter",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "analyst",
   "kind": "done",
   "text": "Ljatif outperforms Mire on TikTok with 1,795 average views versus 461, led by interpersonal drama and shock hooks."
+ },
+ {
+  "at": 1798881081,
+  "agent": "grower",
+  "kind": "start",
+  "text": "grow: Find what works best this week on each account and how to do more of it."
  }
 ]

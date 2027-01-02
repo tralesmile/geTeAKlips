@@ -119,17 +119,17 @@
   },
   "grower": {
    "runs": 1,
-   "state": "done",
+   "state": "working",
    "task": "Find what works best this week on each account and how to do more of it.",
    "job": "grow",
-   "started_at": 1798830495,
+   "started_at": 1798881081,
    "finished_at": 1798830528,
    "last_ok": 1798830528,
    "summary": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind."
   }
  },
- "current": null,
- "updated": 1798881079,
+ "current": "grower",
+ "updated": 1798881081,
  "done_today": {
   "2027-01-02": [
    "analyst/analyze",
