@@ -159,5 +159,150 @@
   "at": 1798881149,
   "task": "Find what works best this week on each account and how to do more of it.",
   "new_proposals": 2
+ },
+ "creator": {
+  "summary": "Wrote 3 grounded hooks for Ljatif and Mire drama clips plus 3 engagement-focused format ideas.",
+  "trends": [
+   {
+    "trend": "Zimske vremenske prilike i poledica",
+    "region": "RS",
+    "fits_account": "carczarr_auto",
+    "how": "Use winter driving conditions for Balkan car humor reels"
+   }
+  ],
+  "ideas": [
+   {
+    "type": "hook",
+    "clip": "20270102073448_r_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+    "account": "ljatif",
+    "format": "clip",
+    "title": "Ljatif otkrio haos sa Markom Džepkom i Bakom",
+    "hook": "Ljatif otkrio šta je Marko Džepak hteo da uradi Baki",
+    "old_hook": "Ljatif u šoku zbog Marka Džepka",
+    "why": "Mentions specific names and actions from the transcript without inventing unstated details",
+    "id": "i17988811910",
+    "at": 1798881191,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "hook",
+    "clip": "20270102071259_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
+    "account": "mireoriginal",
+    "format": "clip",
+    "title": "Mire se žestoko posvađao i izgubio živce tokom lajva",
+    "hook": "Mire poludeo zbog poruka i pogrešnih informacija",
+    "old_hook": "Mire poludeo zbog užasnih vesti",
+    "why": "Directly highlights Mire's frustration over messages mentioned in the audio",
+    "id": "i17988811911",
+    "at": 1798881191,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "hook",
+    "clip": "20270102071259_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
+    "account": "mireoriginal",
+    "format": "clip",
+    "title": "Mire umire od smeha u lajvu i pravi totalni haos",
+    "hook": "Mire nije mogao da se suzdrži kad je video Alena",
+    "old_hook": "Mire jedva zadržao smeh u lajvu",
+    "why": "Uses the exact trigger (Alen in voice chat) that made Mire laugh",
+    "id": "i17988811912",
+    "at": 1798881191,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "carczarr_story",
+    "format": "chat",
+    "title": "Slava i nepozvani gosti",
+    "hook": "Brat ubacio 50 ljudi u porodičnu grupu",
+    "script": "['Mama: Ko su ovi nepoznati ljudi u Viber grupi?!', 'Brat: Stavio sam sve iz kraja za slavu da ne zovem pojedinačno.', 'Tata: Pravimo ručak za šestoro, a ne festival!', 'Brat: Rano kažete, već su svi potvrdili dolazak...']",
+    "why": "Family Viber group chaos drives high completion rates on ex-YU Instagram",
+    "id": "i17988811913",
+    "at": 1798881191,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "carczarr_auto",
+    "format": "toon",
+    "title": "Zimska dijagnoza majstora",
+    "hook": "Kad auto pišti na minus 15",
+    "script": "['Vozač: Majstore, nešto struže pod haubom kad je hladno.', 'Majstor: To ti je fabrički znak da je zima.', \"Vozač: Je l' treba da se popravi?\", 'Majstor: Jok, samo pojačaj radio dok se ne ugreje.']",
+    "why": "Relatable Balkan mechanic humor gets heavy sharing on auto accounts",
+    "id": "i17988811914",
+    "at": 1798881191,
+    "by": "creator",
+    "status": "checking"
+   },
+   {
+    "type": "format",
+    "account": "malogaze_whatif",
+    "format": "toon",
+    "title": "What if sleep was optional?",
+    "hook": "What if humans never needed to sleep?",
+    "script": "['Standard work shifts would instantly double to 16 hours.', 'Coffee shops around the world would go out of business.', 'Nightlife would run 24/7 without stopping.', 'But human memory storage would overload in 5 years.']",
+    "why": "Hypothetical scenario shorts attract high completion from US viewers",
+    "id": "i17988811915",
+    "at": 1798881191,
+    "by": "creator",
+    "status": "checking"
+   }
+  ],
+  "dropped": 0,
+  "google_trends": {
+   "RS": [
+    "dubai (100+)",
+    "лоренцо музети (200+)",
+    "митар бошњаковић (500+)",
+    "јово бакић (500+)",
+    "időjárás (1000+)",
+    "nyugdíj (100+)",
+    "мирко поледица (200+)",
+    "саобраћајна незгода (200+)",
+    "кк мега (200+)",
+    "iran (500+)"
+   ],
+   "MK": [
+    "куба (200+)",
+    "србија (500+)",
+    "дожд (500+)",
+    "русија (200+)",
+    "al-nassr vs al-hilal (100+)"
+   ],
+   "HR": [
+    "dubai (100+)",
+    "sir (100+)",
+    "benzin (500+)",
+    "hnk hajduk split (1000+)",
+    "telegram hr (2000+)",
+    "nikola vlašić (100+)",
+    "vreme (200+)",
+    "vrijeme (20000+)",
+    "weather (1000+)",
+    "wetter (500+)"
+   ],
+   "US": [
+    "justin bieber (200+)",
+    "blade (100+)",
+    "paul giamatti (100+)",
+    "karbala (200+)",
+    "floyd mayweather fight (500+)",
+    "marlon (100+)",
+    "tobacco (5000+)",
+    "gofundme (100+)",
+    "lil durk (200+)",
+    "cairns taipans (200+)"
+   ]
+  },
+  "agent": "creator",
+  "job": "create",
+  "at": 1798881191,
+  "task": "Write 5 catchy Serbian hooks for incoming Mire and Ljatif drama clips on GTA and Balkan2.",
+  "new_proposals": 0
  }
 }
