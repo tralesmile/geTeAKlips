@@ -89,15 +89,15 @@
   "new_proposals": 2
  },
  "worker": {
-  "summary": "applied 1: Reduce yugomemi_baka IG slots from 4 to 2 · 3 waiting for your OK",
+  "summary": "applied 1: Pause biciklom_crtaci YouTube slot · 2 waiting for your OK",
   "applied": [
-   "Reduce yugomemi_baka IG slots from 4 to 2"
+   "Pause biciklom_crtaci YouTube slot"
   ],
   "handed_to_claude": [],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798849466,
+  "at": 1798849708,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

@@ -1015,11 +1015,29 @@
     "biciklom_crtaci"
    ]
   },
-  "status": "pending",
+  "status": "applied",
   "check": {
    "ok": true,
    "confidence": "low",
    "note": "Accurate that 5 posts generated only 37 views, but confidence is low due to small sample size."
+  },
+  "undo": {
+   "profiles": {
+    "biciklom_crtaci": {
+     "times": [
+      "17:07"
+     ],
+     "platforms": [
+      "youtube"
+     ],
+     "paused": false
+    }
+   }
+  },
+  "done_at": 1798849708,
+  "outcome": {
+   "state": "not_measured",
+   "why": "paused, so there are no new posts to compare"
   }
  },
  {

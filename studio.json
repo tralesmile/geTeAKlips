@@ -54,6 +54,15 @@
         "instagram"
       ],
       "paused": false
+    },
+    "biciklom_crtaci": {
+      "times": [
+        "17:07"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "paused": true
     }
   },
   "streamers": {

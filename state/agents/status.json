@@ -61,14 +61,14 @@
    "last_ok": 1798794987
   },
   "worker": {
-   "runs": 32,
+   "runs": 33,
    "state": "done",
    "task": "Apply what the owner approved.",
    "job": "apply",
    "started_at": 1798849480,
-   "finished_at": 1798798210,
-   "last_ok": 1798798210,
-   "summary": "nothing new approved · 2 waiting for your OK"
+   "finished_at": 1798849708,
+   "last_ok": 1798849708,
+   "summary": "applied 1: Pause biciklom_crtaci YouTube slot · 2 waiting for your OK"
   },
   "claude_strategist": {
    "runs": 2,
@@ -128,8 +128,8 @@
    "summary": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind."
   }
  },
- "current": "worker",
- "updated": 1798849480,
+ "current": null,
+ "updated": 1798849708,
  "done_today": {
   "2027-01-02": [
    "worker/apply"
