@@ -1,5 +1,5 @@
 {
- "updated": 1798895823,
+ "updated": 1798899231,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -106,33 +106,6 @@
      "otik → otok",
      "skoraj. → skoro",
      "rećiš → Reći ćeš"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261230155629_0_pink_videoplayback_802.mp4",
-   "streamer": "pink",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230155629_0_pink_videoplayback_802.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261230155629_0_pink_videoplayback_802.mp4",
-   "made_at": 1798647160,
-   "hook": "Kad u školi optuže tebe a stvarno nisi ti",
-   "title": "Žvaka na stolici",
-   "caption": "Zorici zalepili žvaku na stolicu, osumnjičeni odmah pronađen 😂 Ko je po vama krivac ovde?",
-   "layout": "wide",
-   "duration": null,
-   "said": "je stavio žvaku na moje zelene? Izvini, molim. je tvoja? Mislim da je Despić mi to je tvoja, okej. A nisam ja. Jesi to ti? Da, da, nisam ja, nisam ja. Despiće, Despiće. Despiće, Kako si video, ba, to meni čudno. To i mi žvaka na zelene. Da ne može da pritisne. Ja sam očekivao da da se zalepim, da, dobro, okej. Eto, vidite čime moramo da se bavimo ovde, okej. Kao u vrtiću. Bukvalno. To su novi.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "pritisme. → pritisne",
-     "očekio → očekivao",
-     "Ete, → Eto",
-     "Bukvalo. → Bukvalno"
     ],
     "rejected": null
    }
@@ -1480,30 +1453,6 @@
    "check": null
   },
   {
-   "name": "20270102121529_01_kaicenat_clip3794046886_4.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102121529_01_kaicenat_clip3794046886_4.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102121529_01_kaicenat_clip3794046886_4.mp4",
-   "made_at": 1798892674,
-   "hook": "Kai Cenat shops for matching watches",
-   "title": "Kai Cenat Goes Shopping For Matching Watches",
-   "caption": "Kai Cenat goes shopping IRL to buy matching watches for his closest friends. Would you do this for your squad?",
-   "layout": "wide",
-   "duration": 21.0,
-   "said": "You've never been to a jewelry store? No, I have, but I don't often go. Like, wife usually comes to me. Gotcha. Yeah, yeah. It's a much nicer experience when you come in person. Yeah, it is. It is. You can see at least your options. You can see everything. Yeah. I have a question. So, we're trying to, like, look for, like, I'm trying to look at, like, matching watches for my friends.",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "office. → options."
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270102122456_r_kaicenat_clip2464853347_0.mp4",
    "streamer": "kaicenat",
    "thumb": null,
@@ -1526,21 +1475,6 @@
     ],
     "rejected": null
    }
-  },
-  {
-   "name": "20270102123103_00_reality_7726117096668597512_37.mp4",
-   "streamer": "reality",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102123103_00_reality_7726117096668597512_37.jpg",
-   "hook_style": null,
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102123103_00_reality_7726117096668597512_37.mp4",
-   "made_at": 1798893063,
-   "hook": "Stanija već slavi 2027. godinu",
-   "title": "Stanija Dobrojević i doček Nove 2027. godine",
-   "caption": "Stanija Dobrojević je svojom novogodišnjom čestitkom privukla veliku pažnju na mrežama. Kako vi komentarišete ovu izjavu?",
-   "layout": "reality",
-   "duration": 37,
-   "said": null,
-   "check": null
   }
  ]
 }
