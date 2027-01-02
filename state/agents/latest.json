@@ -102,14 +102,12 @@
   "new_proposals": 0
  },
  "reporter": {
-  "results": [
-   "Shift balkan2 afternoon slot from 17:07 to 16:07: made no real difference (median views per post 527 → 452)"
-  ],
-  "summary": "saved today's numbers: 13 accounts, 2,643 followers in total, queue 62; 0 alert(s) sent",
+  "results": [],
+  "summary": "saved today's numbers: 13 accounts, 2,652 followers in total, queue 64; 0 alert(s) sent",
   "alerts": [],
   "agent": "reporter",
   "job": "snapshot",
-  "at": 1798790966,
+  "at": 1798877364,
   "task": "Save today's numbers and send alerts.",
   "new_proposals": 0
  },
