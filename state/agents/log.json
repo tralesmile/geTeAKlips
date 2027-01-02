@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798103389,
-  "agent": "analyst",
-  "kind": "start",
-  "text": "analyze: Compare median view performance for Ljatif (309 median on balkan2) against overall gta/tiktok median (592), noting thin per-streamer data on gta."
- },
- {
   "at": 1798103462,
   "agent": "analyst",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "claude_director",
   "kind": "done",
   "text": "Checked: all workflows green, no errors in 24h; Kai (3) and reality YT (5) queues low, bot jobs handle it. Built: clip length in stats (proposal ana7082113421)."
+ },
+ {
+  "at": 1798888129,
+  "agent": "orchestrator",
+  "kind": "start",
+  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
  }
 ]
