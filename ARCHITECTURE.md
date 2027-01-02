@@ -792,3 +792,4 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   had re-posted the same Baka clip twice to yugomemi.
 - 2 Jan: clip length is now saved (`duration` in the clip's json by make.py, copied into state/posts.json by post.py)
   and the daily stats report shows "Avg views by clip length" (under 20s / 20-35s / 35s+). Older posts have no length.
+- 2 Jan (owner): yugomemi (yugomemi_baka) posts at 20:07 and 22:07 (17:07 posts got 0-7 views; 20:07/22:07 got most hits).
