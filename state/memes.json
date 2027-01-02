@@ -2993,7 +2993,7 @@
   "request_id": "5d25c62a501b4634a2bca5aeab6dcb69",
   "direct": null,
   "likes": 1,
-  "views": 224
+  "views": 225
  },
  {
   "format": "breaking",
@@ -3013,7 +3013,7 @@
   "request_id": "9aec7fad8e984dfbaac9901c9826dec1",
   "direct": null,
   "likes": 0,
-  "views": 393
+  "views": 396
  },
  {
   "format": "chat",
@@ -3095,7 +3095,7 @@
   "request_id": "a72c261e57254951964bc07d99d57b8f",
   "direct": null,
   "likes": 0,
-  "views": 243
+  "views": 244
  },
  {
   "format": "breaking",
@@ -3115,7 +3115,7 @@
   "request_id": "8aed535b9d2443068fcd7074af3576e5",
   "direct": null,
   "likes": 0,
-  "views": 329
+  "views": 330
  },
  {
   "format": "chat",
@@ -3164,7 +3164,7 @@
   "request_id": "8170c50eb1a44c25902bf8592e35bcc5",
   "direct": null,
   "likes": 3,
-  "views": 356
+  "views": 360
  },
  {
   "format": "chat",
@@ -3200,7 +3200,7 @@
   "request_id": "bd31a53737a542e1840a43e3fb414bcc",
   "direct": null,
   "likes": 1,
-  "views": 160
+  "views": 161
  },
  {
   "format": "breaking",
@@ -3423,7 +3423,7 @@
   "request_id": "8b61c36f926f48cfb2f261716af596f2",
   "direct": null,
   "likes": 0,
-  "views": 235
+  "views": 238
  },
  {
   "format": "breaking",
@@ -3544,7 +3544,7 @@
   "request_id": "24fcbf823a7a46b0911035159b7c14cb",
   "direct": null,
   "likes": 0,
-  "views": 217
+  "views": 220
  },
  {
   "format": "chat",
@@ -3646,7 +3646,7 @@
   "request_id": "ed6cd600f1d244d5816973580e7512f5",
   "direct": null,
   "likes": 1,
-  "views": 269
+  "views": 278
  },
  {
   "format": "chat",
@@ -3687,7 +3687,7 @@
   "request_id": "93dcb775ef7349d194b7193e3d5d03c3",
   "direct": null,
   "likes": 1,
-  "views": 176
+  "views": 186
  },
  {
   "format": "jokes",
@@ -3711,7 +3711,7 @@
   "request_id": "d33fc447df0e4b128ee27ffed54e2af7",
   "direct": null,
   "likes": 0,
-  "views": 20
+  "views": 48
  },
  {
   "format": "chat",
@@ -3750,6 +3750,8 @@
   "mode": "relatable",
   "posted_at": 1798910879,
   "request_id": "82de5e5d2d214476bc0afc522b1a2f44",
-  "direct": null
+  "direct": null,
+  "likes": 0,
+  "views": 176
  }
 ]
