@@ -1,5 +1,5 @@
 {
- "updated": 1798892415,
+ "updated": 1798895823,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -449,30 +449,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20270101003544_00_dom_01a2ca40-43b8-71d1-b198-91da4c560f1d_14144.mp4",
-   "streamer": "dom",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101003544_00_dom_01a2ca40-43b8-71d1-b198-91da4c560f1d_14144.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101003544_00_dom_01a2ca40-43b8-71d1-b198-91da4c560f1d_14144.mp4",
-   "made_at": 1798763824,
-   "hook": "How does Dom come up with this?",
-   "title": "Dom drops a hilarious final line on stream",
-   "caption": "Dom drops an absolute classic line to close out the stream. What was your favorite moment?",
-   "layout": "irl",
-   "duration": null,
-   "said": "you use yet? I don't think I can use Vinzos and",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Venzos → Vinzos"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20270101073656_00_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
@@ -1500,6 +1476,69 @@
    "caption": "Popaj se bori za daljinski zbog seoskog derbija, dok Olivija hipnotisano prati finale serije. Čak je i Badža zaboravio na kradeni vajfaj kad je čuo šokantan obrt! Glasovi su AI.",
    "layout": "wide",
    "duration": null,
+   "said": null,
+   "check": null
+  },
+  {
+   "name": "20270102121529_01_kaicenat_clip3794046886_4.mp4",
+   "streamer": "kaicenat",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102121529_01_kaicenat_clip3794046886_4.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102121529_01_kaicenat_clip3794046886_4.mp4",
+   "made_at": 1798892674,
+   "hook": "Kai Cenat shops for matching watches",
+   "title": "Kai Cenat Goes Shopping For Matching Watches",
+   "caption": "Kai Cenat goes shopping IRL to buy matching watches for his closest friends. Would you do this for your squad?",
+   "layout": "wide",
+   "duration": 21.0,
+   "said": "You've never been to a jewelry store? No, I have, but I don't often go. Like, wife usually comes to me. Gotcha. Yeah, yeah. It's a much nicer experience when you come in person. Yeah, it is. It is. You can see at least your options. You can see everything. Yeah. I have a question. So, we're trying to, like, look for, like, I'm trying to look at, like, matching watches for my friends.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "office. → options."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102122456_r_kaicenat_clip2464853347_0.mp4",
+   "streamer": "kaicenat",
+   "thumb": null,
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102122456_r_kaicenat_clip2464853347_0.mp4",
+   "made_at": 1798892698,
+   "hook": "Kai Cenat caught off guard completely",
+   "title": "Kai Cenat's Sudden Switch Up Is Hilarious",
+   "caption": "Kai Cenat was talking until he got called out and switched up instantly. Did you see his reaction?",
+   "layout": "wide",
+   "duration": null,
+   "said": "you charge for that? What? Snitch Do I charge? You charge. We're going to pay you to snitch. Silky got weed. Right down, right down. Silky got weed. Silky got weed, Lacy's fat. Keep going. Got weed. Jason, I, is kind of wide. Lacey's.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "Lacey's → Lacy's"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102123103_00_reality_7726117096668597512_37.mp4",
+   "streamer": "reality",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102123103_00_reality_7726117096668597512_37.jpg",
+   "hook_style": null,
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102123103_00_reality_7726117096668597512_37.mp4",
+   "made_at": 1798893063,
+   "hook": "Stanija već slavi 2027. godinu",
+   "title": "Stanija Dobrojević i doček Nove 2027. godine",
+   "caption": "Stanija Dobrojević je svojom novogodišnjom čestitkom privukla veliku pažnju na mrežama. Kako vi komentarišete ovu izjavu?",
+   "layout": "reality",
+   "duration": 37,
    "said": null,
    "check": null
   }
