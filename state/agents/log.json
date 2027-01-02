@@ -3,12 +3,6 @@
   "at": 1798100094,
   "agent": "orchestrator",
   "kind": "handoff",
-  "text": "→ analyst: Compare median view performance for Ljatif (309 median on balkan2) against overall gta/tiktok median (592), noting thin per-streamer data on gta."
- },
- {
-  "at": 1798100094,
-  "agent": "orchestrator",
-  "kind": "handoff",
   "text": "→ researcher: Find current Balkan streamer drama trends and money-related clip hooks that fit balkan2 and gta slots."
  },
  {
@@ -1798,5 +1792,11 @@
   "agent": "creator",
   "kind": "done",
   "text": "Wrote 3 grounded hooks for Ljatif and Mire drama clips plus 3 engagement-focused format ideas."
+ },
+ {
+  "at": 1798881200,
+  "agent": "designer",
+  "kind": "start",
+  "text": "design: Audit caption and subtitle height on vertical clips so lower TikTok buttons do not cover the text."
  }
 ]
