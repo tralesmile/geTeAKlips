@@ -41,65 +41,53 @@
   "new_proposals": 0
  },
  "analyst": {
-  "summary": "Total views reached 127k over 7 days, led by Balkan TikTok drama and Kai YouTube, but Biciklom YouTube and Yugomemi IG are posting to near-zero views.",
+  "summary": "Ljatif outperforms Mire on TikTok with 1,795 average views versus 461, led by interpersonal drama and shock hooks.",
   "wins": [
-   "gta/tiktok produced 34,160 views with 620 median; Ljatif clips hit up to 8,345 views.",
-   "yugo_reality/youtube pulled 19,769 views and added 16 subscribers (best clip hit 9,598 views).",
-   "maligangster/tiktok delivered the week's biggest hit at 11,394 views.",
-   "kai/youtube stays reliable with 16,104 views and a 1,213 median across 14 posts."
+   "Ljatif is the top performer on GTA TikTok with 1,795 avg views (best post hit 10,752 views)",
+   "gta slot on TikTok leads overall performance with 36,553 views across 28 posts (median 663)",
+   "Kai Cenat YouTube Shorts remain strong with 1,312 median views"
   ],
   "losses": [
-   "biciklom_crtaci/youtube is dead: 5 posts earned only 37 views total (median 4).",
-   "yugomemi_baka/instagram posts 4 times daily for a median of only 2 views (25 posts, 2,004 views total).",
-   "Low queue accounts (kai and yugo_reality at 4 waiting clips) risk running dry in under 48 hours."
+   "Mire clips underperform on TikTok at 461 average views across 6 posts",
+   "Biciklom YouTube sits at 5 median views across 6 posts",
+   "yugomemi Instagram has low engagement with a median of 2 views across 25 posts"
   ],
   "audience": [
    {
-    "account": "gta/tiktok",
-    "who": "Balkan teens and young adults into Kick/Twitch streamers",
-    "they_like": "Ljatif, Marko Dzepko and Delic conflict/shouting clips",
-    "avoid": "Generic quiet gameplay without drama"
+    "account": "gta",
+    "who": "Balkan youth (ex-YU diaspora and local) watching GTA RP streamer beefs",
+    "they_like": "Direct interpersonal shock and streamer clashes ('Ljatif u šoku zbog...')",
+    "avoid": "Routine gameplay without interpersonal conflict"
    },
    {
-    "account": "yugo_reality/youtube",
-    "who": "Ex-YU diaspora and regional reality TV followers",
-    "they_like": "Singing, nostalgic music references, and Zadruga controversies",
-    "avoid": "Short out-of-context clips without emotional hooks"
-   },
-   {
-    "account": "kai/youtube",
-    "who": "Global Gen-Z English-speaking Shorts viewers",
-    "they_like": "Kai caught off guard, loud reactions, stream crashes",
-    "avoid": "Slow intro setups longer than 2 seconds"
+    "account": "kai",
+    "who": "English-speaking teens and young adults into US creator culture",
+    "they_like": "High-energy reactions and unexpected streamer moments ('caught off guard')",
+    "avoid": "Long-winded unedited segments"
    }
   ],
   "best_hours": [
-   "12:00: 7 posts, avg 1,357 views; Kai YouTube slot captures early peak audience",
-   "13:00: 14 posts, avg 998 views; strong midday lunch break engagement on TikTok",
-   "18:00: 24 posts, avg 668 views; prime after-school and work commuting window"
+   "12:00 avg 1,653 views across 7 posts (strong lunchtime engagement)",
+   "13:00 avg 1,064 views across 14 posts (consistent midday peak)",
+   "15:00 avg 750 views across 29 posts (reliable high-volume window)"
   ],
   "findings": [
    {
-    "finding": "Biciklom YouTube has collapsed into zero reach with low queue.",
-    "evidence": "5 posts got 37 views combined (median 4 views), while queue sits at only 3 clips.",
-    "action": "Pause the biciklom_crtaci YouTube slot to stop wasting rendering and posting capacity."
+    "finding": "Ljatif is significantly more viral than Mire on TikTok drama clips",
+    "evidence": "Ljatif averaged 1,795 views (9 posts, best 10,752) while Mire averaged 461 views (6 posts, data thin)",
+    "action": "Prioritize Ljatif clips that focus on specific interpersonal disputes and reactions rather than Mire RP clips"
    },
    {
-    "finding": "Kai YouTube engagement remains high despite critical queue level.",
-    "evidence": "14 posts generated 16,104 views (median 1,213), but queue holds only 4 waiting clips (2 days of buffer).",
-    "action": "Maintain posting cadence while restocking downloads immediately."
-   },
-   {
-    "finding": "Yugomemi IG posts during dead hours and delivers almost no reach.",
-    "evidence": "20:00 is our worst hour (avg 53 views) and 14:00 is second-worst (avg 144); yugomemi_baka posts at both and has a median of 2 views across 25 posts.",
-    "action": "Cut yugomemi_baka from 4 posts to 2 posts daily, dropping the 14:07 and 20:07 slots."
+    "finding": "Shock and reaction hooks drive outlier views on GTA TikTok",
+    "evidence": "Hook 'Ljatif u šoku zbog Marka Džepka' delivered 10,752 views, pushing gta TikTok to 36,553 total views",
+    "action": "Frame Balkan drama titles around named character clashes and emotional reactions"
    }
   ],
   "agent": "analyst",
   "job": "analyze",
-  "at": 1798794749,
-  "task": "Review 7-day account performance and measure engagement drops on low-queue channels.",
-  "new_proposals": 2
+  "at": 1798881079,
+  "task": "Compare median views of Mire versus Ljatif clips on GTA TikTok to find our highest-performing drama angle.",
+  "new_proposals": 1
  },
  "worker": {
   "summary": "applied 1: Pause biciklom_crtaci YouTube slot · 2 waiting for your OK",

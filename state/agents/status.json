@@ -21,14 +21,14 @@
    "summary": "All jobs passing and 37 posts in 24h, but Kai Cenat (3 clips) and Reality YouTube (5 clips) queues are low."
   },
   "analyst": {
-   "runs": 15,
-   "state": "working",
+   "runs": 16,
+   "state": "done",
    "task": "Compare median views of Mire versus Ljatif clips on GTA TikTok to find our highest-performing drama angle.",
    "job": "analyze",
    "started_at": 1798880993,
-   "finished_at": 1798794749,
-   "last_ok": 1798794749,
-   "summary": "Total views reached 127k over 7 days, led by Balkan TikTok drama and Kai YouTube, but Biciklom YouTube and Yugomemi IG are posting to near-zero views."
+   "finished_at": 1798881079,
+   "last_ok": 1798881079,
+   "summary": "Ljatif outperforms Mire on TikTok with 1,795 average views versus 461, led by interpersonal drama and shock hooks."
   },
   "researcher": {
    "runs": 4,
@@ -128,10 +128,11 @@
    "summary": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind."
   }
  },
- "current": "analyst",
- "updated": 1798880993,
+ "current": null,
+ "updated": 1798881079,
  "done_today": {
   "2027-01-02": [
+   "analyst/analyze",
    "ops/check",
    "orchestrator/plan",
    "reporter/snapshot",

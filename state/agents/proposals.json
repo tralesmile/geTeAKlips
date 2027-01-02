@@ -1150,5 +1150,21 @@
    "ok": null,
    "note": "The Checker could not look at this one"
   }
+ },
+ {
+  "id": "ana8810796270",
+  "at": 1798881079,
+  "by": "analyst",
+  "kind": "idea",
+  "title": "Focus GTA TikTok clips on personal clashes over routine RP",
+  "why": "Ljatif drama hooks naming specific rivals achieved 10,752 views, while Mire gameplay averaged only 461 views across 6 posts.",
+  "patch": null,
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "gta"
+   ]
+  },
+  "status": "checking"
  }
 ]

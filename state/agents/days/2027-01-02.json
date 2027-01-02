@@ -62,5 +62,54 @@
   "at": 1798880992,
   "task": "Check downloader automation for Kai Cenat and reality YouTube streams to rebuild low clip queues.",
   "new_proposals": 0
+ },
+ "analyst": {
+  "summary": "Ljatif outperforms Mire on TikTok with 1,795 average views versus 461, led by interpersonal drama and shock hooks.",
+  "wins": [
+   "Ljatif is the top performer on GTA TikTok with 1,795 avg views (best post hit 10,752 views)",
+   "gta slot on TikTok leads overall performance with 36,553 views across 28 posts (median 663)",
+   "Kai Cenat YouTube Shorts remain strong with 1,312 median views"
+  ],
+  "losses": [
+   "Mire clips underperform on TikTok at 461 average views across 6 posts",
+   "Biciklom YouTube sits at 5 median views across 6 posts",
+   "yugomemi Instagram has low engagement with a median of 2 views across 25 posts"
+  ],
+  "audience": [
+   {
+    "account": "gta",
+    "who": "Balkan youth (ex-YU diaspora and local) watching GTA RP streamer beefs",
+    "they_like": "Direct interpersonal shock and streamer clashes ('Ljatif u šoku zbog...')",
+    "avoid": "Routine gameplay without interpersonal conflict"
+   },
+   {
+    "account": "kai",
+    "who": "English-speaking teens and young adults into US creator culture",
+    "they_like": "High-energy reactions and unexpected streamer moments ('caught off guard')",
+    "avoid": "Long-winded unedited segments"
+   }
+  ],
+  "best_hours": [
+   "12:00 avg 1,653 views across 7 posts (strong lunchtime engagement)",
+   "13:00 avg 1,064 views across 14 posts (consistent midday peak)",
+   "15:00 avg 750 views across 29 posts (reliable high-volume window)"
+  ],
+  "findings": [
+   {
+    "finding": "Ljatif is significantly more viral than Mire on TikTok drama clips",
+    "evidence": "Ljatif averaged 1,795 views (9 posts, best 10,752) while Mire averaged 461 views (6 posts, data thin)",
+    "action": "Prioritize Ljatif clips that focus on specific interpersonal disputes and reactions rather than Mire RP clips"
+   },
+   {
+    "finding": "Shock and reaction hooks drive outlier views on GTA TikTok",
+    "evidence": "Hook 'Ljatif u šoku zbog Marka Džepka' delivered 10,752 views, pushing gta TikTok to 36,553 total views",
+    "action": "Frame Balkan drama titles around named character clashes and emotional reactions"
+   }
+  ],
+  "agent": "analyst",
+  "job": "analyze",
+  "at": 1798881079,
+  "task": "Compare median views of Mire versus Ljatif clips on GTA TikTok to find our highest-performing drama angle.",
+  "new_proposals": 1
  }
 }
