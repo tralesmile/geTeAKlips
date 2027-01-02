@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798099764,
-  "agent": "orchestrator",
-  "kind": "start",
-  "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
- },
- {
   "at": 1798100094,
   "agent": "orchestrator",
   "kind": "handoff",
@@ -1798,5 +1792,11 @@
   "agent": "grower",
   "kind": "done",
   "text": "Ljatif, Pink reality, and Kai split-screen lead this week with 10k+ peaks; tutz clips and late-night reality slots lag behind."
+ },
+ {
+  "at": 1798881151,
+  "agent": "creator",
+  "kind": "start",
+  "text": "create: Write 5 catchy Serbian hooks for incoming Mire and Ljatif drama clips on GTA and Balkan2."
  }
 ]

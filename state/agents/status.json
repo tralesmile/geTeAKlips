@@ -42,10 +42,10 @@
   },
   "creator": {
    "runs": 12,
-   "state": "done",
-   "task": "Draft Serbian hook scripts for incoming Ljatif and Mire TikTok clips and cartoon shorts.",
+   "state": "working",
+   "task": "Write 5 catchy Serbian hooks for incoming Mire and Ljatif drama clips on GTA and Balkan2.",
    "job": "create",
-   "started_at": 1798794751,
+   "started_at": 1798881151,
    "finished_at": 1798794772,
    "summary": "Drafted Serbian hook scripts for Mire and Ljatif drama clips, added new cartoon and chat format ideas, and kept the TikTok drama pipeline active.",
    "last_ok": 1798794772
@@ -128,8 +128,8 @@
    "summary": "Ljatif, Pink reality, and Kai split-screen lead this week with 10k+ peaks; tutz clips and late-night reality slots lag behind."
   }
  },
- "current": null,
- "updated": 1798881149,
+ "current": "creator",
+ "updated": 1798881151,
  "done_today": {
   "2027-01-02": [
    "analyst/analyze",
