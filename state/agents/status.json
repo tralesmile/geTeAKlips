@@ -61,14 +61,14 @@
    "last_ok": 1798794987
   },
   "worker": {
-   "runs": 31,
-   "state": "working",
+   "runs": 32,
+   "state": "done",
    "task": "Apply what the owner approved.",
    "job": "apply",
    "started_at": 1798849372,
-   "finished_at": 1798798210,
-   "last_ok": 1798798210,
-   "summary": "nothing new approved · 2 waiting for your OK"
+   "finished_at": 1798849466,
+   "last_ok": 1798849466,
+   "summary": "applied 1: Reduce yugomemi_baka IG slots from 4 to 2 · 3 waiting for your OK"
   },
   "claude_strategist": {
    "runs": 2,
@@ -128,24 +128,14 @@
    "summary": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind."
   }
  },
- "current": "worker",
- "updated": 1798849372,
+ "current": null,
+ "updated": 1798849466,
  "done_today": {
-  "2027-01-01": [
-   "analyst/analyze",
-   "checker/check",
-   "creator/create",
-   "designer/design",
-   "grower/grow",
-   "ops/check",
-   "orchestrator/brief",
-   "orchestrator/plan",
-   "reporter/monthly",
-   "reporter/snapshot",
+  "2027-01-02": [
    "worker/apply"
   ]
  },
  "fails_today": {
-  "2027-01-01": {}
+  "2027-01-02": {}
  }
 }

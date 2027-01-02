@@ -89,13 +89,15 @@
   "new_proposals": 2
  },
  "worker": {
-  "summary": "nothing new approved · 2 waiting for your OK",
-  "applied": [],
+  "summary": "applied 1: Reduce yugomemi_baka IG slots from 4 to 2 · 3 waiting for your OK",
+  "applied": [
+   "Reduce yugomemi_baka IG slots from 4 to 2"
+  ],
   "handed_to_claude": [],
   "rejected": [],
   "agent": "worker",
   "job": "apply",
-  "at": 1798798210,
+  "at": 1798849466,
   "task": "Apply what the owner approved.",
   "new_proposals": 0
  },

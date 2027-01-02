@@ -1,166 +1,174 @@
 {
- "made_at": 1798830499,
- "made_local": "2027-01-01 20:08",
+ "made_at": 1798849375,
+ "made_local": "2027-01-02 01:22",
  "totals": {
-  "views_7d": 135104,
+  "views_7d": 125674,
   "posts_7d": 252,
-  "posts_24h": 37,
-  "queue": 68
+  "posts_24h": 38,
+  "queue": 61
  },
  "accounts_7d": {
   "gta/tiktok": {
-   "posts": 27,
-   "views": 37436,
-   "median": 757,
-   "best": 10311,
+   "posts": 28,
+   "views": 36209,
+   "median": 660,
+   "best": 10646,
    "best_hook": "Ljatif u šoku zbog Marka Džepka",
    "best_streamer": "ljatif"
   },
-  "yugo_reality/youtube": {
-   "posts": 15,
-   "views": 20757,
-   "median": 181,
-   "best": 10005,
-   "best_hook": "David Amaro peva Titovu pesmu",
-   "best_streamer": "reality"
-  },
   "maligangster/tiktok": {
    "posts": 19,
-   "views": 18708,
-   "median": 298,
+   "views": 19192,
+   "median": 432,
    "best": 11394,
    "best_hook": "Kad te majka obuče za nastup na TV-u",
    "best_streamer": "pink"
   },
   "kai/youtube": {
    "posts": 14,
-   "views": 16983,
-   "median": 1213,
-   "best": 3899,
+   "views": 17733,
+   "median": 1312,
+   "best": 3947,
    "best_hook": "Kai Cenat caught off guard completely",
    "best_streamer": "kaicenat"
   },
+  "yugo_reality/youtube": {
+   "posts": 15,
+   "views": 16185,
+   "median": 192,
+   "best": 10218,
+   "best_hook": "David Amaro peva Titovu pesmu",
+   "best_streamer": "reality"
+  },
   "carczarr_baka/tiktok": {
    "posts": 13,
-   "views": 11216,
-   "median": 261,
+   "views": 11145,
+   "median": 190,
    "best": 7800,
    "best_hook": "Dom confronts a troll in chat",
    "best_streamer": "dom"
   },
   "balkan2/tiktok": {
    "posts": 17,
-   "views": 6480,
-   "median": 432,
-   "best": 1143,
-   "best_hook": "Zašto je Zile vrisnuo tokom akcije",
-   "best_streamer": "zile"
-  },
-  "malogaze_wyr/tiktok": {
-   "posts": 7,
-   "views": 4552,
-   "median": 151,
-   "best": 3694,
-   "best_hook": "Gamer vs. Real Life: Ultimate Dilemma",
-   "best_streamer": "wyr"
+   "views": 5474,
+   "median": 326,
+   "best": 653,
+   "best_hook": "Zašto je Delić ovako poludio?",
+   "best_streamer": "delic"
   },
   "malogaze_whatif/tiktok": {
    "posts": 15,
-   "views": 3773,
-   "median": 242,
+   "views": 3965,
+   "median": 266,
    "best": 533,
    "best_hook": "What if gravity doubled?",
    "best_streamer": "toon"
   },
   "yugo_toons/instagram": {
    "posts": 20,
-   "views": 2807,
-   "median": 139,
-   "best": 182,
+   "views": 2785,
+   "median": 136,
+   "best": 183,
    "best_hook": "Babina pametna aplikacija napravila haos",
    "best_streamer": "toon"
   },
+  "None/youtube": {
+   "posts": 7,
+   "views": 1833,
+   "median": 0,
+   "best": 834,
+   "best_hook": "Top 3 Kai Cenat moments of the day 😂 27.12. #shorts",
+   "best_streamer": "top3-kai"
+  },
   "yugomemi_baka/instagram": {
    "posts": 25,
-   "views": 2000,
+   "views": 1604,
    "median": 2,
    "best": 473,
    "best_hook": "Baka Prase otkrio ishod borbe",
    "best_streamer": "bakaprase"
   },
-  "None/youtube": {
-   "posts": 7,
-   "views": 1826,
-   "median": 2,
-   "best": 834,
-   "best_hook": "Top 3 Kai Cenat moments of the day 😂 27.12. #shorts",
-   "best_streamer": "top3-kai"
-  },
   "carczarr_story/instagram": {
    "posts": 14,
-   "views": 1203,
-   "median": 80,
+   "views": 1335,
+   "median": 94,
    "best": 166,
    "best_hook": "Plan za taštu propao skroz",
    "best_streamer": "toon"
   },
   "plavimikimaus/instagram": {
-   "posts": 11,
-   "views": 958,
-   "median": 57,
+   "posts": 10,
+   "views": 913,
+   "median": 85,
    "best": 165,
    "best_hook": "Drugarice kad te vide posle glou-apa",
    "best_streamer": "pink"
   },
+  "malogaze_wyr/tiktok": {
+   "posts": 6,
+   "views": 870,
+   "median": 135,
+   "best": 216,
+   "best_hook": "The Ultimate Gen Z Dilemma: Pick Your Poison",
+   "best_streamer": "wyr"
+  },
   "carczarr_auto/instagram": {
-   "posts": 7,
-   "views": 817,
-   "median": 133,
-   "best": 174,
-   "best_hook": "Kako je Jugo osvojio Ameriku?",
+   "posts": 6,
+   "views": 643,
+   "median": 112,
+   "best": 168,
+   "best_hook": "Renault 4: Mali auto za sve!",
    "best_streamer": "toon"
   },
   "yugoslovenko_crtani/instagram": {
    "posts": 5,
-   "views": 319,
-   "median": 44,
+   "views": 328,
+   "median": 46,
    "best": 160,
    "best_hook": "Badža se hvali, pa nadrlja!",
    "best_streamer": "crtaci"
   },
   "biciklom_crtaci/youtube": {
    "posts": 6,
-   "views": 40,
-   "median": 3,
+   "views": 43,
+   "median": 4,
    "best": 25,
    "best_hook": "Kad brat objašnjava rusku salatu",
    "best_streamer": "crtaci"
   }
  },
  "accounts_prev_7d": {
-  "gta/tiktok": {
+  "malogaze_wyr/tiktok": {
    "posts": 1,
-   "views": 246,
-   "median": 246,
-   "best": 246,
-   "best_hook": "Delić otkrio šta ako izgubi",
-   "best_streamer": "delic"
-  },
-  "yugo_toons/instagram": {
-   "posts": 1,
-   "views": 146,
-   "median": 146,
-   "best": 146,
-   "best_hook": "Misterija nestale rakije u podrumu",
-   "best_streamer": "toon"
+   "views": 3694,
+   "median": 3694,
+   "best": 3694,
+   "best_hook": "Gamer vs. Real Life: Ultimate Dilemma",
+   "best_streamer": "wyr"
   },
   "carczarr_baka/tiktok": {
    "posts": 1,
-   "views": 2,
-   "median": 2,
-   "best": 2,
-   "best_hook": "Baka Prase sprema haos za konferenciju",
-   "best_streamer": "bakaprase"
+   "views": 261,
+   "median": 261,
+   "best": 261,
+   "best_hook": "Dom got spoiled on GTA 6",
+   "best_streamer": "dom"
+  },
+  "carczarr_auto/instagram": {
+   "posts": 1,
+   "views": 174,
+   "median": 174,
+   "best": 174,
+   "best_hook": "Kako je Jugo osvojio Ameriku?",
+   "best_streamer": "toon"
+  },
+  "yugo_toons/instagram": {
+   "posts": 1,
+   "views": 151,
+   "median": 151,
+   "best": 151,
+   "best_hook": "Misterija porodičnog stabla",
+   "best_streamer": "toon"
   }
  },
  "streamers_7d": {
@@ -170,47 +178,43 @@
   },
   "ljatif/tiktok": {
    "posts": 9,
-   "avg": 1739
-  },
-  "reality/youtube": {
-   "posts": 15,
-   "avg": 1383
+   "avg": 1780
   },
   "dom/tiktok": {
-   "posts": 7,
-   "avg": 1311
+   "posts": 6,
+   "avg": 1486
   },
   "kaicenat/youtube": {
    "posts": 14,
-   "avg": 1213
+   "avg": 1266
+  },
+  "reality/youtube": {
+   "posts": 15,
+   "avg": 1079
   },
   "pink/tiktok": {
    "posts": 19,
-   "avg": 984
+   "avg": 1010
   },
   "zile/tiktok": {
-   "posts": 15,
-   "avg": 974
-  },
-  "mireoriginal/tiktok": {
-   "posts": 7,
-   "avg": 663
+   "posts": 16,
+   "avg": 863
   },
   "delic/tiktok": {
    "posts": 6,
    "avg": 656
   },
-  "wyr/tiktok": {
-   "posts": 7,
-   "avg": 650
-  },
   "create/tiktok": {
    "posts": 1,
    "avg": 465
   },
-  "bakaprase/tiktok": {
+  "mireoriginal/tiktok": {
    "posts": 6,
-   "avg": 339
+   "avg": 457
+  },
+  "bakaprase/tiktok": {
+   "posts": 7,
+   "avg": 317
   },
   "lux27/tiktok": {
    "posts": 3,
@@ -218,115 +222,119 @@
   },
   "top3-kai/youtube": {
    "posts": 7,
-   "avg": 260
+   "avg": 261
   },
   "toon/tiktok": {
    "posts": 14,
-   "avg": 236
+   "avg": 250
   },
-  "tutz/tiktok": {
-   "posts": 2,
-   "avg": 126
+  "wyr/tiktok": {
+   "posts": 6,
+   "avg": 145
   },
   "toon/instagram": {
-   "posts": 41,
-   "avg": 117
+   "posts": 40,
+   "avg": 119
+  },
+  "tutz/tiktok": {
+   "posts": 3,
+   "avg": 115
   },
   "pink/instagram": {
-   "posts": 11,
-   "avg": 87
-  },
-  "bakaprase/instagram": {
-   "posts": 25,
-   "avg": 80
+   "posts": 10,
+   "avg": 91
   },
   "crtaci/instagram": {
    "posts": 5,
-   "avg": 63
+   "avg": 65
+  },
+  "bakaprase/instagram": {
+   "posts": 25,
+   "avg": 64
   },
   "crtaci/youtube": {
    "posts": 6,
-   "avg": 6
+   "avg": 7
   }
  },
  "hours_7d": {
   "12:00": {
    "posts": 7,
-   "avg": 1517
+   "avg": 1589
   },
   "13:00": {
    "posts": 14,
-   "avg": 1041
+   "avg": 1058
   },
   "19:00": {
-   "posts": 18,
-   "avg": 818
+   "posts": 21,
+   "avg": 737
   },
   "18:00": {
    "posts": 24,
-   "avg": 647
-  },
-  "21:00": {
-   "posts": 29,
-   "avg": 607
-  },
-  "22:00": {
-   "posts": 13,
-   "avg": 581
-  },
-  "23:00": {
-   "posts": 28,
-   "avg": 555
-  },
-  "16:00": {
-   "posts": 10,
-   "avg": 520
-  },
-  "17:00": {
-   "posts": 22,
-   "avg": 494
+   "avg": 675
   },
   "15:00": {
    "posts": 29,
-   "avg": 462
+   "avg": 593
+  },
+  "16:00": {
+   "posts": 10,
+   "avg": 536
+  },
+  "17:00": {
+   "posts": 22,
+   "avg": 507
+  },
+  "23:00": {
+   "posts": 24,
+   "avg": 470
+  },
+  "22:00": {
+   "posts": 13,
+   "avg": 396
+  },
+  "21:00": {
+   "posts": 28,
+   "avg": 290
   },
   "01:00": {
    "posts": 7,
-   "avg": 261
+   "avg": 267
   },
   "14:00": {
    "posts": 14,
-   "avg": 141
+   "avg": 142
   },
   "20:00": {
    "posts": 7,
-   "avg": 53
+   "avg": 62
   }
  },
  "hook_ab_7d": {
   "hook A/youtube": {
    "posts": 8,
-   "avg": 1667
+   "avg": 1733
   },
   "hook A/tiktok": {
-   "posts": 32,
-   "avg": 1103
+   "posts": 33,
+   "avg": 1084
   },
   "hook B/tiktok": {
    "posts": 25,
-   "avg": 792
+   "avg": 681
   },
   "hook B/youtube": {
    "posts": 6,
-   "avg": 607
-  },
-  "hook A/instagram": {
-   "posts": 15,
-   "avg": 87
+   "avg": 644
   },
   "hook B/instagram": {
    "posts": 10,
    "avg": 68
+  },
+  "hook A/instagram": {
+   "posts": 15,
+   "avg": 61
   }
  },
  "top_posts_7d": [
@@ -340,19 +348,13 @@
    "profile": "gta",
    "streamer": "ljatif",
    "hook": "Ljatif u šoku zbog Marka Džepka",
-   "views": 10311
+   "views": 10646
   },
   {
    "profile": "yugo_reality",
    "streamer": "reality",
    "hook": "David Amaro peva Titovu pesmu",
-   "views": 10005
-  },
-  {
-   "profile": "yugo_reality",
-   "streamer": "reality",
-   "hook": "Pesma koja pogađa pravo u srce",
-   "views": 8214
+   "views": 10218
   },
   {
    "profile": "carczarr_baka",
@@ -364,37 +366,43 @@
    "profile": "gta",
    "streamer": "zile",
    "hook": "Zile poludeo zbog datuma vajpa",
-   "views": 5277
+   "views": 5388
   },
   {
    "profile": "kai",
    "streamer": "kaicenat",
    "hook": "Kai Cenat caught off guard completely",
-   "views": 3899
+   "views": 3947
   },
   {
-   "profile": "malogaze_wyr",
-   "streamer": "wyr",
-   "hook": "Gamer vs. Real Life: Ultimate Dilemma",
-   "views": 3694
+   "profile": "yugo_reality",
+   "streamer": "reality",
+   "hook": "Anđela i Gastoz ponovo u centru pažnje",
+   "views": 3381
+  },
+  {
+   "profile": "gta",
+   "streamer": "ljatif",
+   "hook": "Zašto je Ljatif ovo izgubio?",
+   "views": 3140
   }
  ],
  "errors_24h": {},
  "queue_by_streamer": {
-  "pink": 16,
+  "pink": 15,
   "crtaci": 3,
-  "zile": 8,
-  "tutz": 5,
-  "dom": 10,
+  "tutz": 3,
+  "kaicenat": 4,
+  "bakaprase": 13,
   "reality": 5,
-  "kaicenat": 3,
-  "bakaprase": 15,
   "mireoriginal": 3,
-  "ljatif": 0,
+  "dom": 8,
+  "zile": 5,
+  "ljatif": 1,
+  "stale": 1,
   "delic": 0,
   "genije": 0,
   "lux27": 0,
-  "stale": 0,
   "galaksy": 0
  },
  "slots": {
@@ -419,7 +427,7 @@
     "genije",
     "lux27"
    ],
-   "waiting_clips": 11
+   "waiting_clips": 9
   },
   "balkan2": {
    "kind": "clips",
@@ -441,7 +449,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 11
+   "waiting_clips": 9
   },
   "carczarr_baka": {
    "kind": "clips",
@@ -457,7 +465,7 @@
    "streamers": [
     "bakaprase"
    ],
-   "waiting_clips": 15
+   "waiting_clips": 13
   },
   "yugomemi_baka": {
    "kind": "clips",
@@ -475,7 +483,7 @@
    "streamers": [
     "bakaprase"
    ],
-   "waiting_clips": 15
+   "waiting_clips": 13
   },
   "kai": {
    "kind": "clips",
@@ -491,7 +499,7 @@
    "streamers": [
     "kaicenat"
    ],
-   "waiting_clips": 3
+   "waiting_clips": 4
   },
   "gta": {
    "kind": "clips",
@@ -517,7 +525,7 @@
     "stale",
     "galaksy"
    ],
-   "waiting_clips": 16
+   "waiting_clips": 13
   },
   "tips": {
    "kind": "memes",
@@ -614,7 +622,7 @@
     "tiktok"
    ],
    "paused": false,
-   "posted_24h": 2
+   "posted_24h": 3
   },
   "malogaze_aita": {
    "kind": "toon",
@@ -674,7 +682,7 @@
     "lux27",
     "genije"
    ],
-   "waiting_clips": 27
+   "waiting_clips": 24
   },
   "maligangster": {
    "kind": "clips",
@@ -691,7 +699,7 @@
    "streamers": [
     "pink"
    ],
-   "waiting_clips": 16
+   "waiting_clips": 15
   },
   "biciklom_crtaci": {
    "kind": "clips",
@@ -722,7 +730,7 @@
    "streamers": [
     "dom"
    ],
-   "waiting_clips": 10
+   "waiting_clips": 8
   }
  },
  "tipsterko": {

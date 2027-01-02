@@ -838,7 +838,11 @@
    "note": "Useful preventative check, though no download failures are recorded today."
   },
   "done_at": 1798800244,
-  "result": "Health run now lists one streamer per site (Kick/YouTube/Twitch) twice a day and warns on phone + Problems if a downloader breaks"
+  "result": "Health run now lists one streamer per site (Kick/YouTube/Twitch) twice a day and warns on phone + Problems if a downloader breaks",
+  "outcome": {
+   "state": "not_measured",
+   "why": "no number to compare for this one"
+  }
  },
  {
   "id": "ops7081454401",
@@ -1045,11 +1049,36 @@
     "yugomemi_baka"
    ]
   },
-  "status": "pending",
+  "status": "applied",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Confirmed: 25 posts have a median of 2 views, and 14:00 and 20:00 are our weakest hours."
+  },
+  "undo": {
+   "profiles": {
+    "yugomemi_baka": {
+     "times": [
+      "14:07",
+      "17:07",
+      "20:07",
+      "22:07"
+     ],
+     "platforms": [
+      "instagram"
+     ],
+     "paused": false
+    }
+   }
+  },
+  "done_at": 1798849466,
+  "outcome": {
+   "state": "measuring",
+   "metric": "median_views",
+   "on": [
+    "yugomemi_baka"
+   ],
+   "until": 1799540666
   }
  },
  {
@@ -1072,7 +1101,11 @@
     "yugomemi_baka"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": null,
+   "note": "The Checker could not look at this one"
+  }
  },
  {
   "id": "gro8305283101",
@@ -1094,6 +1127,10 @@
     "gta"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": null,
+   "note": "The Checker could not look at this one"
+  }
  }
 ]

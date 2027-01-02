@@ -16,16 +16,896 @@
   ],
   "per_platform": {
    "tiktok": {
-    "views": 32,
-    "likes": 1,
+    "views": 279,
+    "likes": 4,
     "comments": 1,
     "shares": 0
    }
   },
-  "views": 32,
-  "likes": 1,
+  "views": 279,
+  "likes": 4,
   "comments": 1,
   "shares": 0,
   "first_seen": 1798767896
+ },
+ {
+  "id": "fbc86eebd8734c1fa4c3ec8d18fac73e",
+  "at": 1798801822,
+  "slot": "kai",
+  "user": "kai",
+  "kind": "clip",
+  "streamer": "kaicenat",
+  "hook": "Anthony Mackie called Kai a bad actor",
+  "hook_style": "A",
+  "layout": "wide",
+  "source": "twitch-clip",
+  "recycled": false,
+  "platforms": [
+   "youtube"
+  ],
+  "per_platform": {
+   "youtube": {
+    "views": 1449,
+    "likes": 12,
+    "comments": 1,
+    "shares": 2
+   }
+  },
+  "views": 1449,
+  "likes": 12,
+  "comments": 1,
+  "shares": 2,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "ab1979f428aa4f43a334131be2a0e7ac",
+  "at": 1798805463,
+  "slot": "gta",
+  "user": "gta",
+  "kind": "clip",
+  "streamer": "ljatif",
+  "hook": "Ljatif moli za život u igri",
+  "hook_style": "A",
+  "layout": "wide",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 129,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 129,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "24fcbf823a7a46b0911035159b7c14cb",
+  "at": 1798806100,
+  "slot": "tips",
+  "user": "tips",
+  "kind": "meme:breaking",
+  "hook": "kesa sa kesama u kući",
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {},
+  "views": 203,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "7f82f1fe38af40a48e40825c0ed6608c",
+  "at": 1798806205,
+  "slot": "carczarr_story",
+  "user": "default",
+  "kind": "toon",
+  "streamer": "toon",
+  "hook": "Kad pametni zvučnik zna sve tajne",
+  "hook_style": null,
+  "layout": "toon",
+  "source": "prica: baba pametna tehnologija",
+  "recycled": false,
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {
+   "instagram": {
+    "views": 114,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 114,
+  "likes": 2,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "5d392070418b47509bfb803aeaae9364",
+  "at": 1798809107,
+  "slot": "yugomemi_baka",
+  "user": "kai",
+  "kind": "clip",
+  "streamer": "bakaprase",
+  "hook": "Ko je ovdje zeznuo stvar?",
+  "hook_style": "B",
+  "layout": "wide",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {
+   "instagram": {
+    "views": 3,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 3,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "2403bac89dc144e4bb79ffafede8081c",
+  "at": 1798809210,
+  "slot": "yugo_toons",
+  "user": "tips",
+  "kind": "toon",
+  "streamer": "toon",
+  "hook": "Mujo i mišji fudbal",
+  "hook_style": null,
+  "layout": "toon",
+  "source": "vic: Mujo kod doktora",
+  "recycled": false,
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {
+   "instagram": {
+    "views": 127,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 127,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "3aaf43cad0084d20abefc247e67d80a1",
+  "at": 1798812598,
+  "slot": "kai",
+  "user": "kai",
+  "kind": "clip",
+  "streamer": "kaicenat",
+  "hook": "Did Kai Cenat height just get exposed?",
+  "hook_style": "B",
+  "layout": "gameplay",
+  "source": "twitch-clip",
+  "recycled": false,
+  "platforms": [
+   "youtube"
+  ],
+  "per_platform": {
+   "youtube": {
+    "views": 976,
+    "likes": 7,
+    "comments": 1,
+    "shares": 2
+   }
+  },
+  "views": 976,
+  "likes": 7,
+  "comments": 1,
+  "shares": 2,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "140b6a76cbc54703ad01c8970056aefb",
+  "at": 1798812644,
+  "slot": "yugo_reality",
+  "user": "tips",
+  "kind": "clip",
+  "streamer": "reality",
+  "hook": "Anđela i Gastoz ponovo u centru pažnje",
+  "hook_style": null,
+  "layout": "reality",
+  "source": "republika.rijaliti",
+  "recycled": false,
+  "platforms": [
+   "youtube"
+  ],
+  "per_platform": {
+   "youtube": {
+    "views": 3381,
+    "likes": 173,
+    "comments": 11,
+    "shares": 235
+   }
+  },
+  "views": 3381,
+  "likes": 173,
+  "comments": 11,
+  "shares": 235,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "c8569db0b9d04e71a1a34a0d316c585d",
+  "at": 1798812872,
+  "slot": "maligangster",
+  "user": "tips",
+  "kind": "clip",
+  "streamer": "pink",
+  "hook": "Desingerica kad sazna za svoje korene",
+  "hook_style": null,
+  "layout": "gameplay",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 652,
+    "likes": 6,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 652,
+  "likes": 6,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "a5b71ba4cd394fe5b1cbef705dffd419",
+  "at": 1798816573,
+  "slot": "balkan2",
+  "user": "default",
+  "kind": "clip",
+  "streamer": "zile",
+  "hook": "Zašto Zile urla na sav glas",
+  "hook_style": "B",
+  "layout": "split",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 103,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 103,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "fe535690ead94dacacfe2e97153f8a6b",
+  "at": 1798816772,
+  "slot": "gta",
+  "user": "gta",
+  "kind": "clip",
+  "streamer": "zile",
+  "hook": "Zile u panici tokom pucnjave",
+  "hook_style": "A",
+  "layout": "split",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 275,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 275,
+  "likes": 2,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "e719ea32bcdc4f9fb0ecc932d91dd4f5",
+  "at": 1798816953,
+  "slot": "tips",
+  "user": "tips",
+  "kind": "meme:chat",
+  "hook": "balkanska majka i bose noge",
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {},
+  "views": 30,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "0096ad12534c487d93b204a21e68fa9f",
+  "at": 1798819902,
+  "slot": "yugomemi_baka",
+  "user": "kai",
+  "kind": "clip",
+  "streamer": "bakaprase",
+  "hook": "Baka Prase otkrio kako ga Jack izdao",
+  "hook_style": "A",
+  "layout": "wide",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {
+   "instagram": {
+    "views": 7,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 7,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "e0b1ca7796c54cf69a2e6ad6b2246991",
+  "at": 1798819959,
+  "slot": "yugo_reality",
+  "user": "tips",
+  "kind": "clip",
+  "streamer": "reality",
+  "hook": "Alen i Maja Hadrović pred razvodom",
+  "hook_style": null,
+  "layout": "reality",
+  "source": "republika.rijaliti",
+  "recycled": false,
+  "platforms": [
+   "youtube"
+  ],
+  "per_platform": {
+   "youtube": {
+    "views": 17,
+    "likes": 0,
+    "comments": 1,
+    "shares": 235
+   }
+  },
+  "views": 17,
+  "likes": 0,
+  "comments": 1,
+  "shares": 235,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "f41d5ebf3074460d80cb922001ff22ab",
+  "at": 1798820005,
+  "slot": "biciklom_crtaci",
+  "user": "dom",
+  "kind": "clip",
+  "streamer": "crtaci",
+  "hook": "Kad oteraš Pasata kod seoskih majstora",
+  "hook_style": null,
+  "layout": "wide",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "youtube"
+  ],
+  "per_platform": {
+   "youtube": {
+    "views": 4,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 4,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "32dcac2a110e4797a92e872b0b9ec2b3",
+  "at": 1798820024,
+  "slot": "yugoslovenko_crtani",
+  "user": "tips",
+  "kind": "clip",
+  "streamer": "crtaci",
+  "hook": "Kad oteraš Pasata kod seoskih majstora",
+  "hook_style": null,
+  "layout": "wide",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {
+   "instagram": {
+    "views": 26,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 26,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "f694500718e2418fb2d83620d6155371",
+  "at": 1798823980,
+  "slot": "balkan2",
+  "user": "default",
+  "kind": "clip",
+  "streamer": "mireoriginal",
+  "hook": "Zašto Mire ovako reaguje na BMW?",
+  "hook_style": "B",
+  "layout": "wide",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 87,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 87,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "67c5ac4f782e4b2cba301a44a61ccf66",
+  "at": 1798824213,
+  "slot": "tips",
+  "user": "tips",
+  "kind": "meme:chat",
+  "hook": "Ćale odbija navigaciju na putovanju",
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {},
+  "views": 138,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "b89dd6dc66044f90abad30b7877ec1d0",
+  "at": 1798824323,
+  "slot": "carczarr_story",
+  "user": "default",
+  "kind": "toon",
+  "streamer": "toon",
+  "hook": "Svi balkanski praznici u jednom danu!",
+  "hook_style": null,
+  "layout": "toon",
+  "source": "prica: Svi praznici odjednom",
+  "recycled": false,
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {
+   "instagram": {
+    "views": 38,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 38,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "296e1a952b0141e3ad64028ece692ca1",
+  "at": 1798824782,
+  "slot": "malogaze_whatif",
+  "user": "kai",
+  "kind": "toon",
+  "streamer": "toon",
+  "hook": "What If Oxygen Vanished 5 Seconds?",
+  "hook_style": null,
+  "layout": "toon",
+  "source": "whatif: Oxygen Vanishing Science",
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 153,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 153,
+  "likes": 2,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "8c5b903d180a4fc38e441fe005494907",
+  "at": 1798825080,
+  "slot": "maligangster",
+  "user": "tips",
+  "kind": "clip",
+  "streamer": "pink",
+  "hook": "Profesori kad vide da popuštaš sa ocenama",
+  "hook_style": null,
+  "layout": "split",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 432,
+    "likes": 6,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 432,
+  "likes": 6,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "d626cbc839264f8eadd6a19e189adfef",
+  "at": 1798827372,
+  "slot": "carczarr_baka",
+  "user": "default",
+  "kind": "clip",
+  "streamer": "bakaprase",
+  "hook": "Kako je Hrvatica odmah pristala na Beograd",
+  "hook_style": "B",
+  "layout": "irl",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 190,
+    "likes": 8,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 190,
+  "likes": 8,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "af685c6dab4c49de8019993e58787dba",
+  "at": 1798827958,
+  "slot": "gta",
+  "user": "gta",
+  "kind": "clip",
+  "streamer": "tutz",
+  "hook": "Tutz poludeo usred partije",
+  "hook_style": "A",
+  "layout": "split",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 89,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 89,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "cfd88dec5ee74178a7f306fb3a1e362d",
+  "at": 1798828097,
+  "slot": "yugo_toons",
+  "user": "tips",
+  "kind": "toon",
+  "streamer": "toon",
+  "hook": "Kad spojiš sve balkanske praznike!",
+  "hook_style": null,
+  "layout": "toon",
+  "source": "prica: Balkanski praznični haos",
+  "recycled": false,
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {
+   "instagram": {
+    "views": 117,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 117,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "05ce4f4bd9f5466ebaf2207c9bf11d31",
+  "at": 1798830625,
+  "slot": "yugomemi_baka",
+  "user": "kai",
+  "kind": "clip",
+  "streamer": "bakaprase",
+  "hook": "Baka Prase poludeo od sreće",
+  "hook_style": "A",
+  "layout": "split",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {
+   "instagram": {
+    "views": 66,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 66,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "efeccec9f4a0483a83f98871c7b54410",
+  "at": 1798834235,
+  "slot": "balkan2",
+  "user": "default",
+  "kind": "clip",
+  "streamer": "zile",
+  "hook": "Zile poludeo zbog datuma vajpa",
+  "hook_style": "A",
+  "layout": "split",
+  "source": null,
+  "recycled": true,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 24,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "views": 24,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "973710a64a7c4e6aa4c83f174153f263",
+  "at": 1798834279,
+  "slot": "yugo_reality",
+  "user": "tips",
+  "kind": "clip",
+  "streamer": "reality",
+  "hook": "I Bog bi zaplakao na ovo",
+  "hook_style": null,
+  "layout": "reality",
+  "source": "light..or..dark",
+  "recycled": false,
+  "platforms": [
+   "youtube"
+  ],
+  "per_platform": {
+   "youtube": {
+    "views": 29,
+    "likes": 0,
+    "comments": 1,
+    "shares": 235
+   }
+  },
+  "views": 29,
+  "likes": 0,
+  "comments": 1,
+  "shares": 235,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "b7ce9736c2c240cfb4d094a1765e9b99",
+  "at": 1798834337,
+  "slot": "maligangster",
+  "user": "tips",
+  "kind": "clip",
+  "streamer": "pink",
+  "hook": "Karleuša kad nekome treba da ulepša dan",
+  "hook_style": null,
+  "layout": "wide",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 54,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "views": 54,
+  "likes": 1,
+  "comments": 0,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "1b6e64a0fd06473e84163207350a166b",
+  "at": 1798834593,
+  "slot": null,
+  "user": null,
+  "kind": "clip",
+  "streamer": "top3-kai",
+  "hook": "Top 3 Kai Cenat moments of the day 😂 01.01. #shorts",
+  "hook_style": null,
+  "layout": "top3",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "youtube"
+  ],
+  "per_platform": {
+   "youtube": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  "views": 0,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "fafd8fbbdf714d2fb0e1ba6593cffaa9",
+  "at": 1798837906,
+  "slot": "yugomemi_baka",
+  "user": "kai",
+  "kind": "clip",
+  "streamer": "bakaprase",
+  "hook": "Baka Prase i Miki o devojkama",
+  "hook_style": "A",
+  "layout": "split",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {
+   "instagram": {
+    "views": 0,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 0,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "081330a33f0c4a8d8d2f78b8518854dc",
+  "at": 1798838010,
+  "slot": "gta",
+  "user": "gta",
+  "kind": "clip",
+  "streamer": "zile",
+  "hook": "Kako su Zilu uspeli sve ukrasti?",
+  "hook_style": "B",
+  "layout": "split",
+  "source": null,
+  "recycled": false,
+  "platforms": [
+   "tiktok"
+  ],
+  "per_platform": {
+   "tiktok": {
+    "views": 41,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  "views": 41,
+  "likes": 0,
+  "comments": 1,
+  "shares": 0,
+  "first_seen": 1798849466
+ },
+ {
+  "id": "ed6cd600f1d244d5816973580e7512f5",
+  "at": 1798838885,
+  "slot": "tips",
+  "user": "tips",
+  "kind": "meme:breaking",
+  "hook": "balkanska kuhinja sarma",
+  "platforms": [
+   "instagram"
+  ],
+  "per_platform": {},
+  "views": 201,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "first_seen": 1798849466
  }
 ]
