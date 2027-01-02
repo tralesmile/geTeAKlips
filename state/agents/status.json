@@ -2,10 +2,10 @@
  "agents": {
   "orchestrator": {
    "runs": 27,
-   "state": "done",
-   "task": "Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him.",
-   "job": "brief",
-   "started_at": 1798801728,
+   "state": "working",
+   "task": "Read the numbers and set today's focus; give each agent one concrete task.",
+   "job": "plan",
+   "started_at": 1798877366,
    "finished_at": 1798801765,
    "last_ok": 1798801765,
    "summary": "127k views in 7 days with a 62-clip queue; drama clips perform well while cartoon YouTube and Instagram meme slots waste capacity."
@@ -128,8 +128,8 @@
    "summary": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind."
   }
  },
- "current": null,
- "updated": 1798877364,
+ "current": "orchestrator",
+ "updated": 1798877366,
  "done_today": {
   "2027-01-02": [
    "reporter/snapshot",
