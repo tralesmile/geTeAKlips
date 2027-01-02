@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798022535,
-  "agent": "claude_director",
-  "kind": "done",
-  "text": "Checked workflows (all green), errors (Gemini quota/Claude credit low, YouTube limit on yugo_reality), approved builds. Built ops8653481: skipped slots log a Problem + failed AI call list. Next in line: Groq/Cloudflare backups (needs your Groq key)."
- },
- {
   "at": 1798024134,
   "agent": "orchestrator",
   "kind": "start",
@@ -1798,5 +1792,11 @@
   "agent": "orchestrator",
   "kind": "done",
   "text": "Pushing Balkan drama clips on TikTok while refilling low Kai and Reality YouTube queues."
+ },
+ {
+  "at": 1798880931,
+  "agent": "ops",
+  "kind": "start",
+  "text": "check: Check downloader automation for Kai Cenat and reality YouTube streams to rebuild low clip queues."
  }
 ]
