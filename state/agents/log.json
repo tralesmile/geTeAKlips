@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798016972,
-  "agent": "researcher",
-  "kind": "start",
-  "text": "research: Find recent high-drama moments and trending topics from ex-YU streamer live feeds to add to the clip pipeline."
- },
- {
   "at": 1798017078,
   "agent": "researcher",
   "kind": "proposal",
@@ -1798,5 +1792,11 @@
   "agent": "grower",
   "kind": "done",
   "text": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind."
+ },
+ {
+  "at": 1798849372,
+  "agent": "worker",
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
