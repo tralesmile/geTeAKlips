@@ -1,11 +1,5 @@
 [
  {
-  "at": 1798024134,
-  "agent": "orchestrator",
-  "kind": "start",
-  "text": "brief: Write the owner's daily brief: what we did, why, where, how to improve, what to build, what you need from him."
- },
- {
   "at": 1798024167,
   "agent": "orchestrator",
   "kind": "done",
@@ -1798,5 +1792,11 @@
   "agent": "ops",
   "kind": "start",
   "text": "check: Check downloader automation for Kai Cenat and reality YouTube streams to rebuild low clip queues."
+ },
+ {
+  "at": 1798880992,
+  "agent": "ops",
+  "kind": "done",
+  "text": "All jobs passing and 37 posts in 24h, but Kai Cenat (3 clips) and Reality YouTube (5 clips) queues are low."
  }
 ]
