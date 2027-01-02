@@ -1,5 +1,5 @@
 {
- "updated": 1798913842,
+ "updated": 1798917065,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1238,35 +1238,6 @@
    }
   },
   {
-   "name": "20270102072552_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
-   "made_at": 1798875213,
-   "hook": "Kako je vatromet napravio paniku",
-   "title": "Baka Prase priča kako je vatromet pogodio zgradu",
-   "caption": "Baka Prase ispričao smešnu priču o tome kako je vatromet počeo da gruva po automobilima i zgradama za Novu godinu. Kakva priča!",
-   "layout": "split",
-   "duration": null,
-   "said": "Po nama, po autima, po kući, ljudi beže s terase, haos, opšta u ulici. Brat moj, okrenut, u paketu vatra me ti zapali ovde. Žena viče, meni Ovi trčeni iz ulice smeju, kako je.",
-   "check": {
-    "ai": true,
-    "fixed": 8,
-    "dropped": 8,
-    "texts_fixed": [],
-    "examples": [
-     "terasa, → terase",
-     "opšti → opšta",
-     "okrenona, → okrenut",
-     "pačke → paketu",
-     "ovdje. → ovde",
-     "trceni → trčeni"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270102072552_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.jpg",
@@ -1439,6 +1410,135 @@
    "duration": 60,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20270102182734_00_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102182734_00_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102182734_00_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+   "made_at": 1798915302,
+   "hook": "Baka Prase ispituje Milenu o drugima",
+   "title": "Baka Prase ispituje Milenu da li je imala drugog tokom raskida",
+   "caption": "Baka Prase rešio da sazna pravu istinu od Milene pred celim lajvom. Da li verujete u njenu priču?",
+   "layout": "wide",
+   "duration": 18.0,
+   "said": "Imao pitanje, da li je Milena imala nekog drugog za vreme raskida? Bravo, bravo, star postajemo prava pitanja. Odgovori? Ne. zakuni se? Kunem se. A, laže, vidi. Kunem se. A, dobro, dobro, naučile. Nemoš ovako, ako ostaviš ovako, način da lažeš. to bi da jesam. Vidiš, ovde piše l. A i nisam ova ni vremena, kako da...",
+   "check": {
+    "ai": true,
+    "fixed": 3,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "postavamo → postajemo",
+     "nučile. → naučile",
+     "ovdje → ovde"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102182734_01_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102182734_01_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102182734_01_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+   "made_at": 1798915449,
+   "hook": "Zašto svi misle da je fejk?",
+   "title": "Baka Prase pobesneo zbog komentara o fejk raskidu",
+   "caption": "Baka Prase izgubio živce kada su ljudi u četu krenuli da pišu da je ceo raskid bio fejk. Šta vi mislite o ovome?",
+   "layout": "irl",
+   "duration": 17.0,
+   "said": "Dosta ljudi piše da je fake raskid. Kao, e, znali smo. Šta ste bre znali bre? Pa kako je fake raskid? Čekaj, kako je fake raskid? Zato što ste se pomirili onda je fake raskid, ne razumem. Ne kontam.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "raskit. → raskid.",
+     "raskit? → raskid?",
+     "raskit? → raskid?",
+     "raskit, → raskid,"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102182734_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102182734_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102182734_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+   "made_at": 1798915600,
+   "hook": "Baka Prase urla zbog poruka",
+   "title": "Baka Prase poludeo jer devojke javljaju Mileni šta radi",
+   "caption": "Baka Prase doživeo nervni slom na lajvu zbog devojaka koje šalju Mileni snimke iz izlazaka. Da li je u pravu?",
+   "layout": "wide",
+   "duration": 20.0,
+   "said": "da što se neka random kurva meša u naš odnos? Ja nisam mogla ni da patim za tobom, jer nisam imala za kim da patim, razumeš? Dobro, brate, ali što se random kurva neka meša u naš odnos? Šta ona ima tebi da javlja, brate, šta ja radim u izlasku? Šta ti je olakša, bre, nije nego hteo će ti nat...",
+   "check": {
+    "ai": true,
+    "fixed": 2,
+    "dropped": 1,
+    "texts_fixed": [],
+    "examples": [
+     "izlazku? → izlasku",
+     "htio → hteo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102182734_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102182734_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102182734_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+   "made_at": 1798916154,
+   "hook": "Baka Prase otkrio ogroman trošak",
+   "title": "Baka Prase priznao: Košta me pola miliona evra!",
+   "caption": "Baka Prase otkrio šokantnu cifru koju mora da uloži u predstojeći događaj. Da li vredi dati ovolike pare?",
+   "layout": "wide",
+   "duration": 17.0,
+   "said": "Morati ćemo da limitiramo kupovinu karata, zato što meni na kraju dana nije samo lova, tu bitno da se vrati, pošto ulaganje će biti, inače trošak BFC će mi izaći oko pola miliona evra, by the way, ali to vam ćemo pričati više sutra.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Morat → Morati"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102182734_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102182734_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102182734_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_0.mp4",
+   "made_at": 1798916332,
+   "hook": "Baka Prase priznao zašto je besan",
+   "title": "Baka Prase poludeo jer mu se Milena nije javila",
+   "caption": "Baka Prase opisao trenutak kada je čekao da mu se Milena prva javi posle svađe. Kako biste vi postupili na njegovom mestu?",
+   "layout": "wide",
+   "duration": 18.0,
+   "said": "da. Bio sam ljut! On je bio ljut. Jer ja sam očekivao da kad ja nju, kao ostavim, kao mi raskinu, da će ona kaže ne i onda će kao mi da se prepravimo, možda se i pomirimo, razumeš? Da. I, mislim, nisam tek se ja nju ostavio, nego smo ponovo došli iz proza do toga da ne može ništa.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "še → se",
+     "pokonavno → ponovo",
+     "poroza → proza",
+     "niša... → ništa"
+    ],
+    "rejected": null
+   }
   }
  ]
 }

@@ -1,24 +1,5 @@
 [
  {
-  "name": "20261220013223_01_ljatif_01a2908c-0080-73db-b6e8-407996ae04a4_809.mp4",
-  "request_id": "ebf8ed896dc64a66b52b700fa122b700",
-  "posted_at": 1797801092,
-  "streamer": "ljatif",
-  "hook": "Ljatif odbrusio svima zbog lo\u0161e statistike",
-  "title": "Ljatif brutalno odbrusio ekipi zbog statistike!",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "A",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "1797804808_toon_carczarr_auto",
   "request_id": "ba0fa6400b964ed18aa6cd7fbb5e83ba",
   "posted_at": 1797804808,
@@ -9061,5 +9042,32 @@
   "direct": null,
   "links": {},
   "edit_style": false
+ },
+ {
+  "name": "20270102072552_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+  "request_id": "09236f463a494599b46b808f8e66ae60",
+  "posted_at": 1798917054,
+  "streamer": "bakaprase",
+  "hook": "Kako je vatromet napravio paniku",
+  "title": "Baka Prase pri\u010da kako je vatromet pogodio zgradu",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798875213,
+  "duration": null,
+  "check": {
+   "ai": true,
+   "fixed": 8,
+   "dropped": 8
+  },
+  "profile": "yugomemi_baka",
+  "user": "kai",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]
