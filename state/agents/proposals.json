@@ -1166,5 +1166,47 @@
    ]
   },
   "status": "checking"
+ },
+ {
+  "id": "gro8811491871",
+  "at": 1798881149,
+  "by": "grower",
+  "kind": "settings",
+  "title": "Move yugo_reality night slot to 19:07",
+  "why": "Posts at 21:00 sit at 150 median views (0.5x slot median), while 19:00 averages 747 views across the network.",
+  "patch": {
+   "profiles": {
+    "yugo_reality": {
+     "times": [
+      "15:07",
+      "17:07",
+      "19:07"
+     ]
+    }
+   }
+  },
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "yugo_reality"
+   ]
+  },
+  "status": "checking"
+ },
+ {
+  "id": "gro8811491872",
+  "at": 1798881149,
+  "by": "grower",
+  "kind": "build",
+  "title": "Build P1 Viber family chat generator",
+  "why": "GROWTH_PLAN P1 chat format delivers high completion and needs no image allowance, ready to replace flat IG formats.",
+  "patch": null,
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "carczarr_story"
+   ]
+  },
+  "status": "checking"
  }
 ]

@@ -111,5 +111,53 @@
   "at": 1798881079,
   "task": "Compare median views of Mire versus Ljatif clips on GTA TikTok to find our highest-performing drama angle.",
   "new_proposals": 1
+ },
+ "grower": {
+  "summary": "Ljatif, Pink reality, and Kai split-screen lead this week with 10k+ peaks; tutz clips and late-night reality slots lag behind.",
+  "working": [
+   {
+    "account": "gta",
+    "what": "Ljatif and Zile shock/conflict clips",
+    "evidence": "Ljatif hit 10,752 views (slot median 700) and Zile hit 5,438 views; Ljatif averages 1,795 views across TikTok."
+   },
+   {
+    "account": "kai",
+    "what": "Split-layout Kai Cenat clips",
+    "evidence": "Split layout holds a 3,245 view median (2.5x slot median of 1,312), with top clip at 4,336 views."
+   },
+   {
+    "account": "maligangster",
+    "what": "Relatable Pinkove Zvezde TV moments",
+    "evidence": "Kad te majka obuče reached 11,394 views; account 7d views at 19,781 with 573 median."
+   },
+   {
+    "account": "yugo_reality",
+    "what": "Nostalgic and conflict reality moments",
+    "evidence": "David Amaro singing Tito song reached 10,295 views; streamer reality averages 1,408 views on YouTube."
+   }
+  ],
+  "not_working": [
+   {
+    "account": "gta",
+    "what": "Tutz streamer clips",
+    "evidence": "6 posts with a 164 median view count, performing at 0.2x the account median."
+   },
+   {
+    "account": "yugo_reality",
+    "what": "21:07 posting slot",
+    "evidence": "5 posts at 21:00 hold a 150 median (0.5x slot median of 332), while 17:00-19:00 peak hours average 700+ views."
+   }
+  ],
+  "do_more": [
+   "Prioritize Ljatif and Zile high-energy reaction clips for GTA and Balkan2 slots.",
+   "Use split-screen layout for upcoming Kai Cenat YouTube clips.",
+   "Shift yugo_reality evening upload to peak viewing hours."
+  ],
+  "winners_recycled": 8,
+  "agent": "grower",
+  "job": "grow",
+  "at": 1798881149,
+  "task": "Find what works best this week on each account and how to do more of it.",
+  "new_proposals": 2
  }
 }

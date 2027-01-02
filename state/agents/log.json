@@ -1,17 +1,5 @@
 [
  {
-  "at": 1798099732,
-  "agent": "reporter",
-  "kind": "start",
-  "text": "snapshot: Save today's numbers and send alerts."
- },
- {
-  "at": 1798099762,
-  "agent": "reporter",
-  "kind": "done",
-  "text": "saved today's numbers: 12 accounts, 2,607 followers in total, queue 76; 0 alert(s) sent"
- },
- {
   "at": 1798099764,
   "agent": "orchestrator",
   "kind": "start",
@@ -1798,5 +1786,17 @@
   "agent": "grower",
   "kind": "start",
   "text": "grow: Find what works best this week on each account and how to do more of it."
+ },
+ {
+  "at": 1798881149,
+  "agent": "grower",
+  "kind": "proposal",
+  "text": "2 new suggestion(s) for the Checker"
+ },
+ {
+  "at": 1798881149,
+  "agent": "grower",
+  "kind": "done",
+  "text": "Ljatif, Pink reality, and Kai split-screen lead this week with 10k+ peaks; tutz clips and late-night reality slots lag behind."
  }
 ]
