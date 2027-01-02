@@ -51,14 +51,14 @@
    "last_ok": 1798881191
   },
   "designer": {
-   "runs": 12,
-   "state": "working",
+   "runs": 13,
+   "state": "done",
    "task": "Audit caption and subtitle height on vertical clips so lower TikTok buttons do not cover the text.",
    "job": "design",
    "started_at": 1798881200,
-   "finished_at": 1798794987,
-   "summary": "Audited 4 clip visuals: top hook banners are clean but YouTube panel/reality crops leave too much blurred dead space and small subtitles on mobile screens.",
-   "last_ok": 1798794987
+   "finished_at": 1798881433,
+   "summary": "Audited clip typography: subtitles at 70%+ height risk TikTok UI overlap; switching numbers to digits ('50%') sharpens hooks.",
+   "last_ok": 1798881433
   },
   "worker": {
    "runs": 33,
@@ -128,12 +128,13 @@
    "summary": "Ljatif, Pink reality, and Kai split-screen lead this week with 10k+ peaks; tutz clips and late-night reality slots lag behind."
   }
  },
- "current": "designer",
- "updated": 1798881200,
+ "current": null,
+ "updated": 1798881433,
  "done_today": {
   "2027-01-02": [
    "analyst/analyze",
    "creator/create",
+   "designer/design",
    "grower/grow",
    "ops/check",
    "orchestrator/plan",

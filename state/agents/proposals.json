@@ -1208,5 +1208,22 @@
    ]
   },
   "status": "checking"
+ },
+ {
+  "id": "des8814330620",
+  "at": 1798881433,
+  "by": "designer",
+  "kind": "idea",
+  "title": "Raise subtitle vertical baseline to 60% height",
+  "why": "Subtitles sitting lower than 68% height overlap with TikTok caption overlays and mobile action buttons.",
+  "patch": null,
+  "measure": {
+   "metric": "median_views",
+   "on": [
+    "gta",
+    "balkan2"
+   ]
+  },
+  "status": "checking"
  }
 ]

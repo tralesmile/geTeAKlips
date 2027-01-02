@@ -122,77 +122,77 @@
   "new_proposals": 0
  },
  "designer": {
-  "summary": "Audited 4 clip visuals: top hook banners are clean but YouTube panel/reality crops leave too much blurred dead space and small subtitles on mobile screens.",
+  "summary": "Audited clip typography: subtitles at 70%+ height risk TikTok UI overlap; switching numbers to digits ('50%') sharpens hooks.",
   "reviews": [
    {
     "n": 1,
-    "clip": "20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
-    "score": 8,
-    "thumb": "Facecam is well positioned, but the gameplay half is dim; boost exposure on the car area so the red Ferrari immediately pops.",
-    "better_hook": "Mire u neverici kad je ugledao Ferrari u garazi!"
+    "clip": "20270102072552_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+    "score": 7,
+    "thumb": "Top banner clean and readable. Main subtitle text 'MONETIZACIJU' sits safely around 60% Y-height, above TikTok UI elements.",
+    "better_hook": "Zašto Baka uzima 50% svake zarade?"
    },
    {
     "n": 2,
-    "clip": "20270101073656_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-    "score": 7,
-    "thumb": "The browser text in the lower half is too tiny to read on phone screens; crop tightly onto the screen text and Dom's face.",
-    "better_hook": "Chat baited Dom into the oldest trap ever"
+    "clip": "20270102071259_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
+    "score": 6,
+    "thumb": "Yellow subtitle 'POZDRAVLJAM' sits near 72% Y-height, placing it directly in the TikTok sound/caption overlay zone on smaller mobile screens.",
+    "better_hook": "Mire umro od smeha čim je Alen ušao"
    },
    {
     "n": 3,
-    "clip": "20270101073242_00_kaicenat_clip2693922478_33.mp4",
-    "score": 6,
-    "thumb": "Top black banner is too small and thin for YouTube Shorts feed, and wide panel video leaves excessive blurred green borders; increase banner font size and punch zoom into Kai and Anthony.",
-    "better_hook": "Anthony Mackie humbled Kai Cenat on live camera"
+    "clip": "20270102000732_00_reality_7725936842469657864_60.mp4",
+    "score": 5,
+    "thumb": "Top hook banner is clear, but wide camera shot leaves too much blurred space at top/bottom and subjects appear small.",
+    "better_hook": "Šta su Sanja i Milica opet uradile?"
    },
    {
     "n": 4,
-    "clip": "20261231203204_00_reality_7725549974343257350_9.mp4",
+    "clip": "20270101202210_00_kaicenat_clip952630737_21.mp4",
     "score": 7,
-    "thumb": "White text box is legible, but center video box is small with washed out contrast; sharpen and crop closer to the standing interaction.",
-    "better_hook": "Skandal u Eliti: Djukicev otac javno ponizio Lauru!"
+    "thumb": "Clear split view with good speaker positioning. Center subtitle 'LISTEN LISTEN YOU' is high enough to clear TikTok bottom overlays.",
+    "better_hook": "Kai Cenat confronts the wildest rumor live"
    }
   ],
   "style_rules": [
-   "Balkan drama hooks perform best when calling out specific names and conflict keywords (Ljatif u soku, Djukicev otac odbio).",
-   "Horizontal panel clips must zoom in on key faces to prevent tiny figures and blurred dead space on 9:16 mobile feeds.",
-   "Subtitles must sit at least 15% above screen bottom so platform UI buttons (like, share, sound title) do not cover words."
+   "Position animated subtitles between 55% and 62% vertical frame height so TikTok description text and audio tickers do not obscure words.",
+   "Use digits instead of spelled-out Serbian numbers in hooks ('50%' instead of 'pedeset posto') for faster scanning on mobile feeds.",
+   "For reality TV clips, crop or zoom shots to keep faces prominent above center screen."
   ],
   "looked_at": [
    {
     "n": 1,
-    "clip": "20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
-    "streamer": "mireoriginal",
-    "hook": "Mire pretrnuo kad je video Ferrari",
-    "caption": "Mire nije mogao da veruje šta vidi u GTA 5 kad se pojavio crveni Ferrari. Šta vi mislite o automobilu?"
+    "clip": "20270102072552_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+    "streamer": "bakaprase",
+    "hook": "Zašto Baka Prase uzima pedeset posto",
+    "caption": "Baka Prase u razgovoru objašnjava novčani dogovor i zahteva pedeset posto od zarade. Da li biste vi pristali na ovaj dogovor?"
    },
    {
     "n": 2,
-    "clip": "20270101073656_07_dom_01a2c541-93f8-7482-8dfd-eda31cc4cafc_15405.mp4",
-    "streamer": "dom",
-    "hook": "Did Dom really get got by this",
-    "caption": "Dom asks about bank accounts and gets hit with a legendary CD joke on stream. Who saw that coming?"
+    "clip": "20270102071259_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
+    "streamer": "mireoriginal",
+    "hook": "Mire jedva zadržao smeh u lajvu",
+    "caption": "Mire pokušava da bude ozbiljan ali ne ide, urnebesan momenat iz lajva koji vas tera na smeh. Ko je ovo ispratio?"
    },
    {
     "n": 3,
-    "clip": "20270101073242_00_kaicenat_clip2693922478_33.mp4",
-    "streamer": "kaicenat",
-    "hook": "Anthony Mackie called Kai a bad actor",
-    "caption": "Anthony Mackie tells Kai Cenat that he is a bad actor during their hilarious interaction. Do you agree with him?"
+    "clip": "20270102000732_00_reality_7725936842469657864_60.mp4",
+    "streamer": "reality",
+    "hook": "Sanja i Milica u novom blamu",
+    "caption": "Ovaj trenutak je definitivno obeležio dan, a šta vi mislite o njihovom ponašanju?"
    },
    {
     "n": 4,
-    "clip": "20261231203204_00_reality_7725549974343257350_9.mp4",
-    "streamer": "reality",
-    "hook": "Đukićev otac odbio rukovanje sa Laurom",
-    "caption": "Tokom susreta u rijalitiju, Đukićev otac je odlučio da ne pruži ruku Lauri. Da li opravdavate ovakav njegov postupak?"
+    "clip": "20270101202210_00_kaicenat_clip952630737_21.mp4",
+    "streamer": "kaicenat",
+    "hook": "Kai Cenat hears a wild rumor",
+    "caption": "Kai Cenat calls out wild rumors during the stream and has a hilarious reaction. What would you do in this situation?"
    }
   ],
   "agent": "designer",
   "job": "design",
-  "at": 1798794987,
-  "task": "Audit visual formatting and check subtitle placement on new cartoon and YouTube clips.",
-  "new_proposals": 0
+  "at": 1798881433,
+  "task": "Audit caption and subtitle height on vertical clips so lower TikTok buttons do not cover the text.",
+  "new_proposals": 1
  },
  "orchestrator_brief": {
   "headline": "We reached 127,438 views this week across 249 posts, led by TikTok drama and YouTube Shorts, but two accounts have near-zero reach.",

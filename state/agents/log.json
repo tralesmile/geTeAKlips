@@ -1,17 +1,5 @@
 [
  {
-  "at": 1798100094,
-  "agent": "orchestrator",
-  "kind": "handoff",
-  "text": "→ researcher: Find current Balkan streamer drama trends and money-related clip hooks that fit balkan2 and gta slots."
- },
- {
-  "at": 1798100094,
-  "agent": "orchestrator",
-  "kind": "handoff",
-  "text": "→ creator: Write 5 short drama hooks in Serbian latinica for new Mire and Ljatif clips."
- },
- {
   "at": 1798100095,
   "agent": "orchestrator",
   "kind": "handoff",
@@ -1798,5 +1786,17 @@
   "agent": "designer",
   "kind": "start",
   "text": "design: Audit caption and subtitle height on vertical clips so lower TikTok buttons do not cover the text."
+ },
+ {
+  "at": 1798881433,
+  "agent": "designer",
+  "kind": "proposal",
+  "text": "1 new suggestion(s) for the Checker"
+ },
+ {
+  "at": 1798881433,
+  "agent": "designer",
+  "kind": "done",
+  "text": "Audited clip typography: subtitles at 70%+ height risk TikTok UI overlap; switching numbers to digits ('50%') sharpens hooks."
  }
 ]

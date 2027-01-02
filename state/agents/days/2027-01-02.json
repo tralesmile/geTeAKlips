@@ -304,5 +304,78 @@
   "at": 1798881191,
   "task": "Write 5 catchy Serbian hooks for incoming Mire and Ljatif drama clips on GTA and Balkan2.",
   "new_proposals": 0
+ },
+ "designer": {
+  "summary": "Audited clip typography: subtitles at 70%+ height risk TikTok UI overlap; switching numbers to digits ('50%') sharpens hooks.",
+  "reviews": [
+   {
+    "n": 1,
+    "clip": "20270102072552_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+    "score": 7,
+    "thumb": "Top banner clean and readable. Main subtitle text 'MONETIZACIJU' sits safely around 60% Y-height, above TikTok UI elements.",
+    "better_hook": "Zašto Baka uzima 50% svake zarade?"
+   },
+   {
+    "n": 2,
+    "clip": "20270102071259_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
+    "score": 6,
+    "thumb": "Yellow subtitle 'POZDRAVLJAM' sits near 72% Y-height, placing it directly in the TikTok sound/caption overlay zone on smaller mobile screens.",
+    "better_hook": "Mire umro od smeha čim je Alen ušao"
+   },
+   {
+    "n": 3,
+    "clip": "20270102000732_00_reality_7725936842469657864_60.mp4",
+    "score": 5,
+    "thumb": "Top hook banner is clear, but wide camera shot leaves too much blurred space at top/bottom and subjects appear small.",
+    "better_hook": "Šta su Sanja i Milica opet uradile?"
+   },
+   {
+    "n": 4,
+    "clip": "20270101202210_00_kaicenat_clip952630737_21.mp4",
+    "score": 7,
+    "thumb": "Clear split view with good speaker positioning. Center subtitle 'LISTEN LISTEN YOU' is high enough to clear TikTok bottom overlays.",
+    "better_hook": "Kai Cenat confronts the wildest rumor live"
+   }
+  ],
+  "style_rules": [
+   "Position animated subtitles between 55% and 62% vertical frame height so TikTok description text and audio tickers do not obscure words.",
+   "Use digits instead of spelled-out Serbian numbers in hooks ('50%' instead of 'pedeset posto') for faster scanning on mobile feeds.",
+   "For reality TV clips, crop or zoom shots to keep faces prominent above center screen."
+  ],
+  "looked_at": [
+   {
+    "n": 1,
+    "clip": "20270102072552_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+    "streamer": "bakaprase",
+    "hook": "Zašto Baka Prase uzima pedeset posto",
+    "caption": "Baka Prase u razgovoru objašnjava novčani dogovor i zahteva pedeset posto od zarade. Da li biste vi pristali na ovaj dogovor?"
+   },
+   {
+    "n": 2,
+    "clip": "20270102071259_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
+    "streamer": "mireoriginal",
+    "hook": "Mire jedva zadržao smeh u lajvu",
+    "caption": "Mire pokušava da bude ozbiljan ali ne ide, urnebesan momenat iz lajva koji vas tera na smeh. Ko je ovo ispratio?"
+   },
+   {
+    "n": 3,
+    "clip": "20270102000732_00_reality_7725936842469657864_60.mp4",
+    "streamer": "reality",
+    "hook": "Sanja i Milica u novom blamu",
+    "caption": "Ovaj trenutak je definitivno obeležio dan, a šta vi mislite o njihovom ponašanju?"
+   },
+   {
+    "n": 4,
+    "clip": "20270101202210_00_kaicenat_clip952630737_21.mp4",
+    "streamer": "kaicenat",
+    "hook": "Kai Cenat hears a wild rumor",
+    "caption": "Kai Cenat calls out wild rumors during the stream and has a hilarious reaction. What would you do in this situation?"
+   }
+  ],
+  "agent": "designer",
+  "job": "design",
+  "at": 1798881433,
+  "task": "Audit caption and subtitle height on vertical clips so lower TikTok buttons do not cover the text.",
+  "new_proposals": 1
  }
 }
