@@ -1794,9 +1794,9 @@
   "text": "apply: Apply what the owner approved."
  },
  {
-  "at": 1798849467,
+  "at": 1798849481,
   "agent": "worker",
-  "kind": "done",
-  "text": "applied 1: Reduce yugomemi_baka IG slots from 4 to 2 · 3 waiting for your OK"
+  "kind": "start",
+  "text": "apply: Apply what the owner approved."
  }
 ]
