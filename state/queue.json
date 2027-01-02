@@ -1,5 +1,5 @@
 {
- "updated": 1798888214,
+ "updated": 1798892415,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1033,28 +1033,6 @@
      "Čegu → Koga",
      "bil → bili"
     ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20270101165615_01_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101165615_01_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101165615_01_tutz_01a2ccb7-a488-7900-8ecc-6a0338db8c0f_0.mp4",
-   "made_at": 1798823317,
-   "hook": "Tutz ne veruje šta mu rade",
-   "title": "Tutz ne može da veruje da lik ne umire",
-   "caption": "Tutz ne može da veruje da lik već 11 minuta šeta sa 1 HP-om i ne planira da crkne. Da li je ovo čist skill ili teška sreća?",
-   "layout": "split",
-   "duration": null,
-   "said": "Što me nerviraju ovakve gejmovi, vrate, koji kurac je ova, Lik, jedan HP ima 11 minute, ima jedan HP i neće.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [],
     "rejected": null
    }
   },
