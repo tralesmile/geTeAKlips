@@ -1,16 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a25cd9-3af0-71ae-8a79-3125cb42d9e0",
-      "streamer": "genije",
-      "window": [
-        45387,
-        50787
-      ],
-      "result": "ok:2",
-      "at": "2026-12-10 15:03"
-    },
-    {
       "id": "01a25aef-c240-7746-895b-d66fb6252b28",
       "streamer": "zile",
       "window": [
@@ -1999,6 +1989,16 @@
       ],
       "result": "ok:2",
       "at": "2027-01-02 16:42"
+    },
+    {
+      "id": "01a2d331-eff8-73c0-b3a1-8f3b7d48170b",
+      "streamer": "bakaprase",
+      "window": [
+        0,
+        4288
+      ],
+      "result": "ok:5",
+      "at": "2027-01-02 18:58"
     }
   ],
   "progress": {
