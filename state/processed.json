@@ -1,26 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a2565d-2a60-7637-baba-a4a9813a9f81",
-      "streamer": "zile",
-      "window": [
-        26546,
-        31946
-      ],
-      "result": "ok:2",
-      "at": "2026-12-10 00:28"
-    },
-    {
-      "id": "01a25cea-3e68-7449-8a8a-7959025254b4",
-      "streamer": "ljatif",
-      "window": [
-        3805,
-        9205
-      ],
-      "result": "ok:2",
-      "at": "2026-12-10 01:23"
-    },
-    {
       "id": "01a25cea-3e68-7449-8a8a-7959025254b4",
       "streamer": "ljatif",
       "window": [
@@ -1999,6 +1979,26 @@
       ],
       "result": "ok:2",
       "at": "2027-01-01 18:18"
+    },
+    {
+      "id": "01a2c796-22b8-789f-b5d2-4a48474cc778",
+      "streamer": "mireoriginal",
+      "window": [
+        0,
+        4261
+      ],
+      "result": "ok:2",
+      "at": "2027-01-02 07:16"
+    },
+    {
+      "id": "01a2d331-eff8-73c0-b3a1-8f3b7d48170b",
+      "streamer": "bakaprase",
+      "window": [
+        4288,
+        9688
+      ],
+      "result": "ok:5",
+      "at": "2027-01-02 07:34"
     }
   ],
   "progress": {
@@ -2146,7 +2146,8 @@
     "01a2ca40-43b8-71d1-b198-91da4c560f1d": 24944.0,
     "01a2c541-93f8-7482-8dfd-eda31cc4cafc": 26205.0,
     "01a2aa51-3f08-7f4c-ae75-0b072b6d9831": 7416.0,
-    "01a2ccb7-a488-7900-8ecc-6a0338db8c0f": 3610.0
+    "01a2ccb7-a488-7900-8ecc-6a0338db8c0f": 3610.0,
+    "01a2d331-eff8-73c0-b3a1-8f3b7d48170b": 9688.0
   },
   "moments_done": [
     "tw:4107031754",
