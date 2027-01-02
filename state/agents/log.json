@@ -1,35 +1,5 @@
 [
  {
-  "at": 1798020616,
-  "agent": "designer",
-  "kind": "done",
-  "text": "Adjusting hook text box positioning upwards across all next thumbnails to prevent overlap with game HUDs and subtitles."
- },
- {
-  "at": 1798020618,
-  "agent": "worker",
-  "kind": "start",
-  "text": "apply: Apply what the owner approved."
- },
- {
-  "at": 1798020633,
-  "agent": "worker",
-  "kind": "done",
-  "text": "nothing new approved · 5 waiting for your OK"
- },
- {
-  "at": 1798022506,
-  "agent": "claude_director",
-  "kind": "start",
-  "text": "Daily check, fixes and approved builds"
- },
- {
-  "at": 1798022535,
-  "agent": "claude_director",
-  "kind": "done",
-  "text": "built ops8653481: Slots that post nothing or are skipped (blocked) now show in Problems; failed AI calls are listed in state/ai_failed.json."
- },
- {
   "at": 1798022535,
   "agent": "claude_director",
   "kind": "done",
@@ -1798,5 +1768,35 @@
   "agent": "orchestrator",
   "kind": "start",
   "text": "plan: Read the numbers and set today's focus; give each agent one concrete task."
+ },
+ {
+  "at": 1798877473,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ ops: Check downloader automation for Kai Cenat and reality YouTube streams to rebuild low clip queues."
+ },
+ {
+  "at": 1798877473,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ analyst: Compare median views of Mire versus Ljatif clips on GTA TikTok to find our highest-performing drama angle."
+ },
+ {
+  "at": 1798877474,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ creator: Write 5 catchy Serbian hooks for incoming Mire and Ljatif drama clips on GTA and Balkan2."
+ },
+ {
+  "at": 1798877474,
+  "agent": "orchestrator",
+  "kind": "handoff",
+  "text": "→ designer: Audit caption and subtitle height on vertical clips so lower TikTok buttons do not cover the text."
+ },
+ {
+  "at": 1798877474,
+  "agent": "orchestrator",
+  "kind": "done",
+  "text": "Pushing Balkan drama clips on TikTok while refilling low Kai and Reality YouTube queues."
  }
 ]

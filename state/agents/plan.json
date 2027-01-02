@@ -1,12 +1,12 @@
 {
- "focus": "Keep Mire and Ljatif drama clips flowing on TikTok while restocking critically low queues for YouTube and cartoon accounts.",
- "why": "Total weekly views stand at 127,438 across 249 posts with a 65-clip queue, but cartoon and YouTube queues are critically low.",
+ "focus": "Keep Mire and Ljatif drama clips flowing on TikTok and restock low queues for Kai and Reality YouTube accounts.",
+ "why": "Balkan drama drives our top views (GTA TikTok hit 36,553 views), while Kai YouTube has only 3 waiting clips and Reality YouTube has 5.",
  "tasks": {
-  "ops": "Monitor pipeline queues and verify downloader health for YouTube and cartoon source streams.",
-  "analyst": "Review 7-day account performance and measure engagement drops on low-queue channels.",
-  "creator": "Draft Serbian hook scripts for incoming Ljatif and Mire TikTok clips and cartoon shorts.",
-  "designer": "Audit visual formatting and check subtitle placement on new cartoon and YouTube clips."
+  "ops": "Check downloader automation for Kai Cenat and reality YouTube streams to rebuild low clip queues.",
+  "analyst": "Compare median views of Mire versus Ljatif clips on GTA TikTok to find our highest-performing drama angle.",
+  "creator": "Write 5 catchy Serbian hooks for incoming Mire and Ljatif drama clips on GTA and Balkan2.",
+  "designer": "Audit caption and subtitle height on vertical clips so lower TikTok buttons do not cover the text."
  },
- "summary": "127k views in 7 days; keeping TikTok drama flowing while restocking empty YouTube and cartoon queues.",
- "date": "2027-01-01"
+ "summary": "Pushing Balkan drama clips on TikTok while refilling low Kai and Reality YouTube queues.",
+ "date": "2027-01-02"
 }

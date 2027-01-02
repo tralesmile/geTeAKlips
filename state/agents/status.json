@@ -1,14 +1,14 @@
 {
  "agents": {
   "orchestrator": {
-   "runs": 27,
-   "state": "working",
+   "runs": 28,
+   "state": "done",
    "task": "Read the numbers and set today's focus; give each agent one concrete task.",
    "job": "plan",
    "started_at": 1798877366,
-   "finished_at": 1798801765,
-   "last_ok": 1798801765,
-   "summary": "127k views in 7 days with a 62-clip queue; drama clips perform well while cartoon YouTube and Instagram meme slots waste capacity."
+   "finished_at": 1798877474,
+   "last_ok": 1798877474,
+   "summary": "Pushing Balkan drama clips on TikTok while refilling low Kai and Reality YouTube queues."
   },
   "ops": {
    "runs": 16,
@@ -128,10 +128,11 @@
    "summary": "Balkan drama on TikTok, Pink TV clips, and Kai YouTube drove 135k views, while Yugomemi IG and streamer tutz lag behind."
   }
  },
- "current": "orchestrator",
- "updated": 1798877366,
+ "current": null,
+ "updated": 1798877474,
  "done_today": {
   "2027-01-02": [
+   "orchestrator/plan",
    "reporter/snapshot",
    "worker/apply"
   ]
