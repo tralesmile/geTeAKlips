@@ -1,5 +1,5 @@
 {
- "updated": 1798911603,
+ "updated": 1798913842,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -1238,33 +1238,6 @@
    }
   },
   {
-   "name": "20270102072552_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
-   "made_at": 1798875107,
-   "hook": "Baka Prase ponovo ima napad",
-   "title": "Baka Prase vrišti u kameru",
-   "caption": "Baka Prase u svom prepoznatljivom stilu počeo da viče u kameru i napravio ludnicu u uživo prenosu. Ko je ispratio ceo lajv?",
-   "layout": "split",
-   "duration": null,
-   "said": "Šta ova, se video. Ovaj dojebine. Proširi ga! Zavisi te Ujebo te.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "oba, → ova",
-     "vidio. → video.",
-     "dojeđine. → dojebine.",
-     "Ujepo → Ujebo"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270102072552_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
    "streamer": "bakaprase",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.jpg",
@@ -1422,31 +1395,6 @@
    "duration": 60,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20270102162147_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102162147_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102162147_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
-   "made_at": 1798907807,
-   "hook": "Zile uzeo 350 hiljada u kesu",
-   "title": "Zile uzeo 350 hiljada u kesu usred akcije",
-   "caption": "Zile ne može da veruje koliko je para i znački uzeo odjednom. Da li je ovo najveći ulov do sada?",
-   "layout": "split",
-   "duration": 19.0,
-   "said": "Brate, luta mi je bacalo u priču.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [
-     "caption",
-     "comment"
-    ],
-    "examples": [],
-    "rejected": null
-   }
   },
   {
    "name": "20270102162147_01_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",

@@ -1,62 +1,5 @@
 [
  {
-  "name": "20261220153003_9_pink_videoplayback_2996.mp4",
-  "request_id": "ba6dbfcbcccd40ba8e466d06394e508a",
-  "posted_at": 1797797574,
-  "streamer": "pink",
-  "hook": "Kad ti Karleu\u0161a ka\u017ee da si vokalni Terminator",
-  "title": "Vokalni Terminator",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": "maligangster",
-  "user": "tips",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261219082845_02_dom_01a24e3d-9f18-716e-8c89-c676f483856f_7069.mp4",
-  "request_id": "0ff9540f50b84be396bd9f2d788a9a6d",
-  "posted_at": 1797797660,
-  "streamer": "dom",
-  "hook": "Can Dom survive GTA 6 without ammo?",
-  "title": "Dom gets attacked by dogs with no ammo in GTA 6",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "dom",
-  "user": "dom",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "top3_kai_20261220.mp4",
-  "request_id": "2ef1945453c147f693ff145de0dc3e86",
-  "posted_at": 1797797721,
-  "streamer": "top3-kai",
-  "hook": "Top 3 Kai Cenat moments of the day \ud83d\ude02 20.12. #shorts",
-  "title": "Top 3 Kai Cenat moments of the day \ud83d\ude02 20.12. #shorts",
-  "layout": "top3",
-  "source": null,
-  "platforms": [
-   "youtube"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": null,
-  "user": null,
-  "direct": null,
-  "links": {}
- },
- {
   "name": "20261220013223_01_ljatif_01a2908c-0080-73db-b6e8-407996ae04a4_809.mp4",
   "request_id": "ebf8ed896dc64a66b52b700fa122b700",
   "posted_at": 1797801092,
@@ -9040,6 +8983,83 @@
   "direct": null,
   "links": {},
   "mirror_of": "maligangster",
+  "edit_style": false
+ },
+ {
+  "name": "20270102072552_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+  "request_id": "ccbb69fd8aee47f78f91d3a451802145",
+  "posted_at": 1798913408,
+  "streamer": "bakaprase",
+  "hook": "Baka Prase ponovo ima napad",
+  "title": "Baka Prase vri\u0161ti u kameru",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798875107,
+  "duration": null,
+  "check": {
+   "ai": true,
+   "fixed": 4,
+   "dropped": 0
+  },
+  "profile": "carczarr_baka",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20270102162147_00_zile_01a2d331-d888-7ca9-a2ef-d0bf58e7c978_6816.mp4",
+  "request_id": "cc06996919da4e649498a1e286f197d5",
+  "posted_at": 1798913512,
+  "streamer": "zile",
+  "hook": "Zile uzeo 350 hiljada u kesu",
+  "title": "Zile uzeo 350 hiljada u kesu usred akcije",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798907807,
+  "duration": 19.0,
+  "check": {
+   "ai": true,
+   "fixed": 0,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "1798913838_toon_yugo_toons",
+  "request_id": "88c53a0846c24e77b11e6aed449e9120",
+  "posted_at": 1798913838,
+  "streamer": "toon",
+  "hook": "Zaboravljena godi\u0161njica u op\u0161tem haosu",
+  "title": "Zaboravljena godi\u0161njica u op\u0161tem haosu",
+  "layout": "toon",
+  "source": "prica: balkanski prazni\u010dni haos",
+  "platforms": [
+   "instagram"
+  ],
+  "hook_style": null,
+  "recycled_from": null,
+  "made_at": null,
+  "duration": null,
+  "check": null,
+  "profile": "yugo_toons",
+  "user": "tips",
+  "direct": null,
+  "links": {},
   "edit_style": false
  }
 ]
