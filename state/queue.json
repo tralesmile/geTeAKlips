@@ -1,5 +1,5 @@
 {
- "updated": 1798899231,
+ "updated": 1798902938,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -600,32 +600,6 @@
    }
   },
   {
-   "name": "20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
-   "streamer": "mireoriginal",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
-   "made_at": 1798790832,
-   "hook": "Mire pretrnuo kad je video Ferrari",
-   "title": "Mire ostao u šoku kad je ugledao crveni Ferrari u GTA 5",
-   "caption": "Mire nije mogao da veruje šta vidi u GTA 5 kad se pojavio crveni Ferrari. Šta vi mislite o automobilu?",
-   "layout": "split",
-   "duration": null,
-   "said": "Dedo, ovo je Ferrari, vidio je. moguće, tu je bila korveta. Kurosam sam dje, majmune. Pričaš na rada dio. Bila ovog korveta, neko, ali neko kupio.",
-   "check": {
-    "ai": true,
-    "fixed": 3,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "idio → vidio",
-     "te. → je",
-     "Kuro → Kurosam"
-    ],
-    "rejected": null
-   }
-  },
-  {
    "name": "20270101081342_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_18103.mp4",
    "streamer": "zile",
    "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101081342_00_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_18103.jpg",
@@ -1090,33 +1064,6 @@
     "examples": [
      "stigo. → stigao",
      "značko, → značkom"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20270101180651_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
-   "streamer": "zile",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101180651_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270101180651_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
-   "made_at": 1798827498,
-   "hook": "Zašto Zile ovoliko viče na njih?",
-   "title": "Zile poludeo jer mu smetaju na poslu!",
-   "caption": "Zile totalno izgubio živce kad su počeli da mu se deru na radnom mestu i prave haos! Kako biste vi reagovali u ovoj situaciji?",
-   "layout": "split",
-   "duration": null,
-   "said": "Dolaziš na moje radno mesto ovde, je li majmune, ne. Ubi ga. Ja, druže, šaljem nešto za fakultet, čujem, druže, nekome ruke i dere se. Miram li ti sunce, ti jebe.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Doležiš → Dolaziš",
-     "mjesto → mesto",
-     "majmu, → majmune",
-     "roke → ruke"
     ],
     "rejected": null
    }

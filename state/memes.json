@@ -3686,5 +3686,27 @@
   "posted_at": 1798892305,
   "request_id": "93dcb775ef7349d194b7193e3d5d03c3",
   "direct": null
+ },
+ {
+  "format": "jokes",
+  "topic": "balkanski humor i vicevi",
+  "label": "DNEVNA DOZA",
+  "text": "",
+  "title": "4 kratka vica za danas, četvrti objasnio život",
+  "items": [],
+  "slides": [],
+  "chat": [],
+  "jokes": [
+   "Zaustavlja saobracajac caleta:\n- Gospodine, presli ste punu liniju, vozili 90 gde je 50 i niste vezani.\n- Dobro bre komso, jel ima nesto da sam uradio kako treba?\n- Ima, naduvali ste nula promila, to me i plasi.",
+   "Pita uciteljica:\n- Perice, sta je to patriotizam?\n- To je kad cale gleda utakmicu reprezentacije, psuje televizor dva sata bez prestanka, a sutra kupi dres istog tog igraca kog je psovao.",
+   "Dosao deda kod doktora:\n- Ciko, ako hocete da dozivite devedesetu, morate odmah da ostavite kafu, masno i rakiju.\n- Doktore moj, a sta ce mi onda devedeseta?",
+   "Pita sin oca:\n- Cale, zasto se majstor uvek prvo uhvati za glavu kad udje u kupatilo?\n- Sine, to je stari obicaj kojim najavljuje da ce popravka kostati trista evra vise nego sto je rekao."
+  ],
+  "caption": "Malo smeha nikome nije škodilo. Koji vam je najjači? 😂👇",
+  "comment": "Koji vic pobeđuje? 1, 2, 3 ili 4? 👇",
+  "mode": "vicevi",
+  "posted_at": 1798902935,
+  "request_id": "d33fc447df0e4b128ee27ffed54e2af7",
+  "direct": null
  }
 ]

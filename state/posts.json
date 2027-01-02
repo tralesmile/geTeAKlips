@@ -1,43 +1,5 @@
 [
  {
-  "name": "20261220153053_10_pink_videoplayback_3447.mp4",
-  "request_id": "e0590482ff3b4a87a561c6088d50b898",
-  "posted_at": 1797787098,
-  "streamer": "pink",
-  "hook": "Kad Karleu\u0161a hvali pravu radnu peva\u010dicu",
-  "title": "Karleu\u0161a o radnim peva\u010dima",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": null,
-  "recycled_from": null,
-  "profile": "maligangster",
-  "user": "tips",
-  "direct": null,
-  "links": {}
- },
- {
-  "name": "20261220164444_01_mireoriginal_01a28ee7-4190-7995-9f1f-db811db75d8e_21275.mp4",
-  "request_id": "9c800830575149d9849c7e93e8d2d045",
-  "posted_at": 1797790232,
-  "streamer": "mireoriginal",
-  "hook": "Da li je Mire ovo ozbiljno rekao?",
-  "title": "Mire ostao u \u0161oku nakon ove izjave",
-  "layout": "split",
-  "source": null,
-  "platforms": [
-   "tiktok"
-  ],
-  "hook_style": "B",
-  "recycled_from": null,
-  "profile": "gta",
-  "user": "gta",
-  "direct": null,
-  "links": {}
- },
- {
   "name": "1797790448_quiz_carczarr_quiz",
   "request_id": "6fb93160c3c64d8cbf788df2737bdfca",
   "posted_at": 1797790448,
@@ -8986,5 +8948,59 @@
   "direct": null,
   "links": {},
   "edit_style": false
+ },
+ {
+  "name": "20270101080410_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_4261.mp4",
+  "request_id": "407f67defc7d46049f232679c37a6cee",
+  "posted_at": 1798902791,
+  "streamer": "mireoriginal",
+  "hook": "Mire pretrnuo kad je video Ferrari",
+  "title": "Mire ostao u \u0161oku kad je ugledao crveni Ferrari u GTA 5",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "A",
+  "recycled_from": null,
+  "made_at": 1798790832,
+  "duration": null,
+  "check": {
+   "ai": true,
+   "fixed": 3,
+   "dropped": 0
+  },
+  "profile": "balkan2",
+  "user": "default",
+  "direct": null,
+  "links": {},
+  "edit_style": true
+ },
+ {
+  "name": "20270101180651_01_zile_01a2c253-1ec8-796c-90a2-7c4f455a84dd_7303.mp4",
+  "request_id": "7df1b59a03f14d1c9e825bb45398aef8",
+  "posted_at": 1798902879,
+  "streamer": "zile",
+  "hook": "Za\u0161to Zile ovoliko vi\u010de na njih?",
+  "title": "Zile poludeo jer mu smetaju na poslu!",
+  "layout": "split",
+  "source": null,
+  "platforms": [
+   "tiktok"
+  ],
+  "hook_style": "B",
+  "recycled_from": null,
+  "made_at": 1798827498,
+  "duration": null,
+  "check": {
+   "ai": true,
+   "fixed": 4,
+   "dropped": 0
+  },
+  "profile": "gta",
+  "user": "gta",
+  "direct": null,
+  "links": {},
+  "edit_style": true
  }
 ]
