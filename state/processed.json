@@ -1,16 +1,6 @@
 {
   "processed": [
     {
-      "id": "01a25cea-3e68-7449-8a8a-7959025254b4",
-      "streamer": "ljatif",
-      "window": [
-        0,
-        3805
-      ],
-      "result": "ok:2",
-      "at": "2026-12-10 02:18"
-    },
-    {
       "id": "01a25cd9-3af0-71ae-8a79-3125cb42d9e0",
       "streamer": "genije",
       "window": [
@@ -1999,6 +1989,16 @@
       ],
       "result": "ok:5",
       "at": "2027-01-02 07:34"
+    },
+    {
+      "id": "01a2d331-d888-7ca9-a2ef-d0bf58e7c978",
+      "streamer": "zile",
+      "window": [
+        6816,
+        12216
+      ],
+      "result": "ok:2",
+      "at": "2027-01-02 16:04"
     }
   ],
   "progress": {
@@ -2147,7 +2147,8 @@
     "01a2c541-93f8-7482-8dfd-eda31cc4cafc": 26205.0,
     "01a2aa51-3f08-7f4c-ae75-0b072b6d9831": 7416.0,
     "01a2ccb7-a488-7900-8ecc-6a0338db8c0f": 3610.0,
-    "01a2d331-eff8-73c0-b3a1-8f3b7d48170b": 9688.0
+    "01a2d331-eff8-73c0-b3a1-8f3b7d48170b": 9688.0,
+    "01a2d331-d888-7ca9-a2ef-d0bf58e7c978": 12216.0
   },
   "moments_done": [
     "tw:4107031754",
