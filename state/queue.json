@@ -1,5 +1,5 @@
 {
- "updated": 1798850346,
+ "updated": 1798875708,
  "clips": [
   {
    "name": "20261229232152_0_pink_videoplayback_803.mp4",
@@ -449,123 +449,6 @@
    "duration": null,
    "said": null,
    "check": null
-  },
-  {
-   "name": "20261231124551_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231124551_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231124551_00_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.mp4",
-   "made_at": 1798721358,
-   "hook": "Tutz pravi haos u gejmu",
-   "title": "Tutz poludeo tokom partije",
-   "caption": "Tutz je totalno izgubio živce u toku meča dok je zvao ekipu da pušuje lejnu. Da li biste vi igrali sa njim?",
-   "layout": "split",
-   "duration": null,
-   "said": "mi da da jo, da jo, da jo. da zvukajnega",
-   "check": {
-    "ai": false,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": null,
-    "rejected": true
-   }
-  },
-  {
-   "name": "20261231124551_01_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.mp4",
-   "streamer": "tutz",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231124551_01_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231124551_01_tutz_01a2c8aa-9440-7b3f-b62b-206deb9f41aa_517.mp4",
-   "made_at": 1798721697,
-   "hook": "Šta je ovo nateralo Tutza da vrišti?",
-   "title": "Tutz potpuno izgubio kontrolu na strimu",
-   "caption": "Tutz je imao brutalnu reakciju usred lajva kada mu više ništa nije imalo smisla. Kako biste vi reagovali u ovoj situaciji?",
-   "layout": "irl",
-   "duration": null,
-   "said": "Stvarno ljudi, brat? Wtf?",
-   "check": {
-    "ai": true,
-    "fixed": 1,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [
-     "Strati → Stvarno"
-    ],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261231141645_00_kaicenat_clip905163824_1.mp4",
-   "streamer": "kaicenat",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231141645_00_kaicenat_clip905163824_1.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231141645_00_kaicenat_clip905163824_1.mp4",
-   "made_at": 1798726696,
-   "hook": "Kai Cenat gets pressed at Popeyes",
-   "title": "Kai Cenat Getting Food With Agent In The Van",
-   "caption": "Kai Cenat and Agent get into a funny situation while ordering food in the van. What would you order?",
-   "layout": "wide",
-   "duration": null,
-   "said": "Medium sweet tea. That might be a small in Popeye's world. Okay, a sweet tea. Alright, dude. We might have to rotate seats, bro. Yeah, we will. She's pulling up right now. She on your ass because you said something about her smile. She can say about her smile, dude.",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261231182520_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
-   "hook_style": "A",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_01_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "made_at": 1798742034,
-   "hook": "Baka Prase otkrio istinu o Jacku",
-   "title": "Baka Prase iskreno o Marku Jacku",
-   "caption": "Baka Prase je bez dlake na jeziku objasnio kakav je zapravo Marko Jack i zašto ga gotivi. Šta vi mislite o Marku Jacku?",
-   "layout": "irl",
-   "duration": null,
-   "said": "Znaš, Marko Jack je ono, priča za sebe, ali Buraz, lik je ono, lik i donosi preglede, a i na kraju dana Buraz, ono, nije frik. Ludak jeste, ali nije frik. Boki 13 je frikčina Buraz. Boki 13 je baš onako gadan, brate. Gadan, brate. Pa znate da je Boki 13 imao onu emisiju Tebra neki...",
-   "check": {
-    "ai": true,
-    "fixed": 0,
-    "dropped": 0,
-    "texts_fixed": [],
-    "examples": [],
-    "rejected": null
-   }
-  },
-  {
-   "name": "20261231182520_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "streamer": "bakaprase",
-   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.jpg",
-   "hook_style": "B",
-   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20261231182520_02_bakaprase_01a2b49b-5340-7d1c-8025-d208f90d7d7a_3670.mp4",
-   "made_at": 1798742341,
-   "hook": "Koliko košta novi Ferari Bake Praseta?",
-   "title": "Baka Prase otkrio koliko je platio Ferari",
-   "caption": "Baka Prase je šokirao gledaoce kada je otkrio koliko tačno košta njegov novi Ferari. Da li vredi dati ovolike pare za auto?",
-   "layout": "irl",
-   "duration": null,
-   "said": "Tako da, tako da, dragi moji gledaoci, biće će to jak klip, ali, znači šta je fora što ne žurim nigde i mogao sam da moći ću tačno danas da spavam, ono, do.",
-   "check": {
-    "ai": true,
-    "fixed": 4,
-    "dropped": 1,
-    "texts_fixed": [],
-    "examples": [
-     "gledovci, → gledaoci",
-     "bit → biće",
-     "ja → jak",
-     "tače → tačno"
-    ],
-    "rejected": null
-   }
   },
   {
    "name": "20261231203204_00_reality_7725549974343257350_9.mp4",
@@ -1499,6 +1382,226 @@
    "duration": 60,
    "said": null,
    "check": null
+  },
+  {
+   "name": "20270102071259_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102071259_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102071259_00_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
+   "made_at": 1798874085,
+   "hook": "Mire poludeo zbog užasnih vesti",
+   "title": "Mire se žestoko posvađao i izgubio živce tokom lajva",
+   "caption": "Mire totalno izgubio živce i počeo da se svađa u lajvu, nikad ga niste videli ovakvog! Ko je ovde u pravu?",
+   "layout": "irl",
+   "duration": null,
+   "said": "obzirom da je ona moja, zavadićemo se. Pa ti pogrešno informišu ne, ne, ne, priča nije oko Mire. Šta nije oko Mire? A slao poruke ovako.",
+   "check": {
+    "ai": true,
+    "fixed": 7,
+    "dropped": 5,
+    "texts_fixed": [],
+    "examples": [
+     "zavadit → zavadićemo",
+     "spograšno → pogrešno",
+     "informaju → informišu",
+     "priprav → priča",
+     "mude. → Mire",
+     "mude? → Mire"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102071259_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
+   "streamer": "mireoriginal",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102071259_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102071259_01_mireoriginal_01a2c796-22b8-789f-b5d2-4a48474cc778_0.mp4",
+   "made_at": 1798874167,
+   "hook": "Mire jedva zadržao smeh u lajvu",
+   "title": "Mire umire od smeha u lajvu i pravi totalni haos",
+   "caption": "Mire pokušava da bude ozbiljan ali ne ide, urnebesan momenat iz lajva koji vas tera na smeh. Ko je ovo ispratio?",
+   "layout": "irl",
+   "duration": null,
+   "said": "vreme, prvo te molim, pa te pozdravljam. Jače od mene, jače od mene. Da ne bi bilo problemovan. Znao sam, čim je video Alena u vojsu, da će krenut opet. Ajde, čao. Ajde. Ajmo u ulicu. Treba će ja tebe da da ti čovek u sobi, ajde. Pa izašao ima, pa te to mene u rupu. Ajde, vidimo se komšo.",
+   "check": {
+    "ai": true,
+    "fixed": 8,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "pozdoravam. → pozdravljam.",
+     "vidio → video",
+     "vojsmu, → vojsu,",
+     "krenet → krenut",
+     "Preba → Treba",
+     "čovanko → čovek"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102072552_00_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_00_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_00_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+   "made_at": 1798874873,
+   "hook": "Baka Prase besan zbog gledanosti",
+   "title": "Baka Prase besan jer ga gleda malo ljudi",
+   "caption": "Baka Prase se iznervirao u uživo prenosu jer ga je u petak uveče gledalo manje ljudi nego inače. Da li ga vi pratite?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Gledajte, glupiramo. Šta, brate, repriza nove godine, petak veče, gleda samo tri hiljade ljudi, brate. Propadaš. Propadam, brate. Loša priča, buraz. Aha, nova, repriza, nova, petak veče, gleda koliko ljudi, buraz, tri hiljade, ovo ne nije, buraz. Baš tragično, brate.",
+   "check": {
+    "ai": true,
+    "fixed": 8,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "večer, → veče",
+     "trihijede → tri hiljade",
+     "Larno, → Aha, nova",
+     "tjera, → nova",
+     "večer, → veče",
+     "trihijede, → tri hiljade"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102072552_01_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_01_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_01_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+   "made_at": 1798874969,
+   "hook": "Da li je ovo najbolji momenat Bake Praseta",
+   "title": "Baka Prase vrišti u uživo prenosu",
+   "caption": "Baka Prase doživeo neverovatnu reakciju u uživo prenosu i počeo da vrišti pred hiljadama gledalaca. Šta vi mislite o ovome?",
+   "layout": "irl",
+   "duration": null,
+   "said": "Alo, dvadeset hiljade, dve. hiljade. Dvaj šta, će ti gledaoci? Kako para? Šta kako para bre? trideset, hiljada evra. Tris hiljada, da. Šta uradi igra? A kako ja uzimam?",
+   "check": {
+    "ai": true,
+    "fixed": 6,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "dvih → dvadeset",
+     "desetiljada. → dve",
+     "Desetiljada. → hiljade",
+     "če → će",
+     "glede? → gledaoci?",
+     "vrat, → trideset"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102072552_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.jpg",
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_02_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+   "made_at": 1798875107,
+   "hook": "Baka Prase ponovo ima napad",
+   "title": "Baka Prase vrišti u kameru",
+   "caption": "Baka Prase u svom prepoznatljivom stilu počeo da viče u kameru i napravio ludnicu u uživo prenosu. Ko je ispratio ceo lajv?",
+   "layout": "split",
+   "duration": null,
+   "said": "Šta ova, se video. Ovaj dojebine. Proširi ga! Zavisi te Ujebo te.",
+   "check": {
+    "ai": true,
+    "fixed": 4,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "oba, → ova",
+     "vidio. → video.",
+     "dojeđine. → dojebine.",
+     "Ujepo → Ujebo"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102072552_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_03_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+   "made_at": 1798875213,
+   "hook": "Kako je vatromet napravio paniku",
+   "title": "Baka Prase priča kako je vatromet pogodio zgradu",
+   "caption": "Baka Prase ispričao smešnu priču o tome kako je vatromet počeo da gruva po automobilima i zgradama za Novu godinu. Kakva priča!",
+   "layout": "split",
+   "duration": null,
+   "said": "Po nama, po autima, po kući, ljudi beže s terase, haos, opšta u ulici. Brat moj, okrenut, u paketu vatra me ti zapali ovde. Žena viče, meni Ovi trčeni iz ulice smeju, kako je.",
+   "check": {
+    "ai": true,
+    "fixed": 8,
+    "dropped": 8,
+    "texts_fixed": [],
+    "examples": [
+     "terasa, → terase",
+     "opšti → opšta",
+     "okrenona, → okrenut",
+     "pačke → paketu",
+     "ovdje. → ovde",
+     "trceni → trčeni"
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102072552_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+   "streamer": "bakaprase",
+   "thumb": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.jpg",
+   "hook_style": "B",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102072552_04_bakaprase_01a2d331-eff8-73c0-b3a1-8f3b7d48170b_4288.mp4",
+   "made_at": 1798875283,
+   "hook": "Zašto Baka Prase uzima pedeset posto",
+   "title": "Baka Prase se dogovara oko zarade sa Krofom",
+   "caption": "Baka Prase u razgovoru objašnjava novčani dogovor i zahteva pedeset posto od zarade. Da li biste vi pristali na ovaj dogovor?",
+   "layout": "split",
+   "duration": null,
+   "said": "Šta si rekao? Šta sam rekao? Za monetarizaciju, nije problem. Monetarizaciju, bravo! Monetarizaciju, jebote. Monetarizaciju. Znači, 50 ide meni. može, nije problem. Dogovarano, brate, je.",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "jebate. → jebote."
+    ],
+    "rejected": null
+   }
+  },
+  {
+   "name": "20270102073448_r_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+   "streamer": "ljatif",
+   "thumb": null,
+   "hook_style": "A",
+   "url": "https://github.com/tralesmile/geTeAKlips/releases/download/queue/20270102073448_r_ljatif_01a2c950-de90-731d-9c28-3fde8e919f72_0.mp4",
+   "made_at": 1798875290,
+   "hook": "Ljatif u šoku zbog Marka Džepka",
+   "title": "Ljatif otkrio haos sa Markom Džepkom i Bakom",
+   "caption": "Ljatif prepričava haos oko buđenja Bake Praseta na vlogmasu i šta je Marko Džepak radio. Da li bi vi smeli ovo da uradite?",
+   "layout": "split",
+   "duration": null,
+   "said": "Činjenica, da je lakše bilo ubediti, to je, reći Krofni ni šta da uradi, nego Marko Jacku. Jer Marko Jack, mi mu pričamo, a sada što nam kaže. A, da skočeš na baku. I mi kao, ne, Marko, ne radimo to, nego radimo nešto drugo. A, da skočeš na baku. Ne, Marko, ne skačeš na baku, nego radimo...",
+   "check": {
+    "ai": true,
+    "fixed": 1,
+    "dropped": 0,
+    "texts_fixed": [],
+    "examples": [
+     "Krof → Krofni"
+    ],
+    "rejected": null
+   }
   }
  ]
 }
