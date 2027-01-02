@@ -73,9 +73,10 @@
   "talking trees science",
   "human body reflex",
   "Oxygen Vanishing Science",
-  "Earth core fall"
+  "Earth core fall",
+  "All volcanoes erupt"
  ],
- "toon_turn_carczarr_story": 26,
+ "toon_turn_carczarr_story": 28,
  "toon_used_prica": [
   "zima yugo slava",
   "Baba i tehnologija",
@@ -115,9 +116,12 @@
   "porodične zgode na slavi",
   "baba pametna tehnologija",
   "Svi praznici odjednom",
-  "Balkanski praznični haos"
+  "Balkanski praznični haos",
+  "Balkanski pametni Yugo",
+  "Pametna baba Yugo",
+  "balkanski praznični haos"
  ],
- "toon_turn_carczarr_auto": 14,
+ "toon_turn_carczarr_auto": 15,
  "toon_used_auto": [
   "Golf 2 legenda",
   "Legenda Zastava 101",
@@ -132,9 +136,10 @@
   "Legenda Fiat Punto",
   "Renault 4 istorija",
   "legenda balkanskih puteva",
-  "Polovni automobili Balkan"
+  "Polovni automobili Balkan",
+  "Grejanje motora zimi"
  ],
- "toon_turn_yugo_toons": 39,
+ "toon_turn_yugo_toons": 42,
  "toon_used_vic": [
   "punica-konac",
   "amerika",
@@ -161,7 +166,9 @@
   "tehnologija i kafana",
   "mujo haso sat",
   "Mujo kod doktora",
-  "Perica u školi"
+  "Perica u školi",
+  "Mujo tesne cipele",
+  "pica i logika"
  ],
  "toon_turn_carczarr_stabi": 1,
  "toon_used_stabi": [
@@ -178,7 +185,7 @@
   "Family wedding drama",
   "Neighbor Money Revenge"
  ],
- "toon_turn_malogaze_whatif": 22,
+ "toon_turn_malogaze_whatif": 23,
  "titles_used": [
   "Gamer vs. Real Life: Ultimate Dilemma",
   "The Ultimate Gen Z Dilemma: Pick Your Poison",
