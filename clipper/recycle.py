@@ -55,6 +55,16 @@ def main():
         if (views >= min_views or (name in relative and views >= rel_min)) and after <= age <= 7 * 86400:
             cands.append((views, p))
     cands.sort(key=lambda x: -x[0])
+    # 2 Jan: two runs at once re-posted the same clip twice (yugomemi got it at 14:11 and 17:10 on 26 Dec);
+    # also skip a clip whose re-post copy is already waiting in the queue or was posted before
+    try:
+        queued = {a["name"] for a in json.loads(run(
+            ["gh", "api", f"repos/{_repo()}/releases/tags/queue"], capture=True))["assets"]}
+    except Exception:
+        queued = set()
+    have = {n.split("_", 2)[2] for n in queued | posted | {p.get("name", "") for p in posts}
+            if n.count("_") >= 2 and n.split("_")[1] == "r"}
+    cands = [(v, p) for v, p in cands if p["name"].split("_", 2)[2] not in have]
     for views, p in cands[: max(0, per_day - made_today)]:
         name = p["name"]
         parts = name.split("_", 2)                          # stamp, idx, rest

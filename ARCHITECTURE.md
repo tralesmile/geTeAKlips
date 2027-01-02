@@ -788,3 +788,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   him; noisy alerts (low queue, failed jobs, post failed, agent failed) no longer push; health report quieter.
 - 1 Jan 2027 (owner): 🌱 Grower agent (09:42): finds each account's winners (3x its median), re-posts them to sister
   accounts (recycle from 800 views for these), tells the clip picker what works, suggests bigger moves.
+- 2 Jan: recycle.py skips a clip whose re-post copy already exists (queue, posted or posts.json); two runs at once
+  had re-posted the same Baka clip twice to yugomemi.
