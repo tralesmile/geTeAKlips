@@ -1121,8 +1121,9 @@
   },
   "status": "pending",
   "check": {
-   "ok": null,
-   "note": "The Checker could not look at this one"
+   "ok": true,
+   "confidence": "high",
+   "note": "Yugomemi IG has 25 posts with a median of 2 views and 64 average."
   }
  },
  {
@@ -1147,8 +1148,9 @@
   },
   "status": "pending",
   "check": {
-   "ok": null,
-   "note": "The Checker could not look at this one"
+   "ok": true,
+   "confidence": "low",
+   "note": "Tutz averages 118 views across 3 posts, well below the GTA slot average, though sample size is small."
   }
  },
  {
@@ -1165,7 +1167,12 @@
     "gta"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "medium",
+   "note": "True: Ljatif drama reached 10,752 views while Mire averaged 461 views on 6 posts."
+  }
  },
  {
   "id": "gro8811491871",
@@ -1191,7 +1198,12 @@
     "yugo_reality"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "19:00 network average is 747 views compared to 317 views at 21:00 across 20+ posts."
+  }
  },
  {
   "id": "gro8811491872",
@@ -1207,7 +1219,12 @@
     "carczarr_story"
    ]
   },
-  "status": "checking"
+  "status": "pending",
+  "check": {
+   "ok": true,
+   "confidence": "high",
+   "note": "Matches GROWTH_PLAN P1 priority for Viber chat format using free Gemini and Pillow."
+  }
  },
  {
   "id": "des8814330620",
@@ -1224,6 +1241,8 @@
     "balkan2"
    ]
   },
-  "status": "checking"
+  "status": "blocked",
+  "done_at": 1798884539,
+  "result": "Owner already rejected standardizing renderer hook/text baseline heights."
  }
 ]

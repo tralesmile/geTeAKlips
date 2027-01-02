@@ -377,5 +377,45 @@
   "at": 1798881433,
   "task": "Audit caption and subtitle height on vertical clips so lower TikTok buttons do not cover the text.",
   "new_proposals": 1
+ },
+ "checker": {
+  "summary": "checked 6 suggestion(s) and 6 idea(s): 5 passed, 1 blocked, 0 idea(s) removed",
+  "checked": [
+   {
+    "title": "Pause dead yugomemi_baka IG slot",
+    "result": "passed",
+    "note": "Yugomemi IG has 25 posts with a median of 2 views and 64 average."
+   },
+   {
+    "title": "Pause streamer tutz on GTA slot",
+    "result": "passed",
+    "note": "Tutz averages 118 views across 3 posts, well below the GTA slot average, though sample size is small."
+   },
+   {
+    "title": "Focus GTA TikTok clips on personal clashes over routine RP",
+    "result": "passed",
+    "note": "True: Ljatif drama reached 10,752 views while Mire averaged 461 views on 6 posts."
+   },
+   {
+    "title": "Move yugo_reality night slot to 19:07",
+    "result": "passed",
+    "note": "19:00 network average is 747 views compared to 317 views at 21:00 across 20+ posts."
+   },
+   {
+    "title": "Build P1 Viber family chat generator",
+    "result": "passed",
+    "note": "Matches GROWTH_PLAN P1 priority for Viber chat format using free Gemini and Pillow."
+   },
+   {
+    "title": "Raise subtitle vertical baseline to 60% height",
+    "result": "blocked",
+    "note": "Owner already rejected standardizing renderer hook/text baseline heights."
+   }
+  ],
+  "agent": "checker",
+  "job": "check",
+  "at": 1798884539,
+  "task": "Compare every new suggestion and idea with the facts; stop invented, repeated or contradicting ones.",
+  "new_proposals": 0
  }
 }

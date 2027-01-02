@@ -1,6 +1,13 @@
 {
- "updated": 1798877364,
+ "updated": 1798884539,
  "lessons": [
+  {
+   "id": "b-des8814330620",
+   "kind": "blocked",
+   "at": 1798884539,
+   "expires": 1800094139,
+   "text": "The Checker blocked \"Raise subtitle vertical baseline to 60% height\": Owner already rejected standardizing renderer hook/text baseline heights."
+  },
   {
    "id": "n-des1071790170",
    "kind": "no",
