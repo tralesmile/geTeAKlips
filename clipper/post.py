@@ -78,6 +78,7 @@ def log_post(name, meta, resp, platforms, profile=None, user=None, extra_links=N
                 "source": meta.get("source"), "platforms": platforms,
                 "hook_style": meta.get("hook_style"), "recycled_from": meta.get("recycled_from"),
                 "made_at": meta.get("made_at"),        # for the clip journey in Clip Studio
+                "duration": meta.get("duration"),      # clip length in seconds (for the length report)
                 "check": {k: (meta.get("caption_check") or {}).get(k) for k in ("ai", "fixed", "dropped")}
                 if meta.get("caption_check") else None,
                 "profile": profile, "user": user, "direct": dict(DIRECT_IDS) or None,

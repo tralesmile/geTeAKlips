@@ -960,12 +960,14 @@
     "gta"
    ]
   },
-  "status": "approved",
+  "status": "done",
   "check": {
    "ok": true,
    "confidence": "high",
    "note": "Duration and retention metrics are currently missing from the performance reports."
-  }
+  },
+  "done_at": 1798886548,
+  "result": "Clip length saved at make time and in posts.json; daily stats report now shows average views by clip length. Older posts have no length; fills in from new clips."
  },
  {
   "id": "des7085472220",

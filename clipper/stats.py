@@ -180,6 +180,14 @@ def main():
     if by_streamer:
         lines.append("Avg views by streamer: " + ", ".join(
             f"{k} {avg(v):,}" for k, v in sorted(by_streamer.items(), key=lambda x: -avg(x[1]))))
+    by_len = defaultdict(list)
+    for r in rows:
+        d = r.get("duration")
+        if d:
+            by_len["under 20s" if d < 20 else "20-35s" if d < 35 else "35s+"].append(r["views"])
+    if len(by_len) > 1:
+        lines.append("Avg views by clip length: " + ", ".join(
+            f"{k} {avg(v):,} ({len(v)})" for k, v in sorted(by_len.items(), key=lambda x: -avg(x[1]))))
     if len(by_hour) > 1:
         best = max(by_hour.items(), key=lambda x: avg(x[1]))
         lines.append(f"Best posting time so far: {best[0]} ({avg(best[1]):,} avg views)")

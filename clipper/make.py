@@ -264,6 +264,7 @@ def render_clip(streamer, url, c, folder, base, cfg):
                     safety=safe, style=look,
                     cover_ms=getattr(edit.render, "cover_ms", 500),
                     said=" ".join(w[2].strip() for w in words)[:700],   # real words, for the AI Creator + Checker
+                    duration=round(c["end"] - c["start"], 1) if c.get("end") and c.get("start") is not None else None,
                     made_at=int(time.time()))
         if streamer.get("tags") is not None:   # own hashtags (e.g. Balkan account)
             meta["tags"] = streamer["tags"]

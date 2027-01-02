@@ -790,3 +790,5 @@ Zile queue 5, irl clips posted last, memes mostly "relatable" + a daily `vicevi`
   accounts (recycle from 800 views for these), tells the clip picker what works, suggests bigger moves.
 - 2 Jan: recycle.py skips a clip whose re-post copy already exists (queue, posted or posts.json); two runs at once
   had re-posted the same Baka clip twice to yugomemi.
+- 2 Jan: clip length is now saved (`duration` in the clip's json by make.py, copied into state/posts.json by post.py)
+  and the daily stats report shows "Avg views by clip length" (under 20s / 20-35s / 35s+). Older posts have no length.
